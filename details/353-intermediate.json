@@ -1,0 +1,43 @@
+{
+  "title": "Why you are probably sitting down for too long",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sitting fills most of our day — at the office, on the bus, at home. But research going back decades shows that staying seated for too long can raise the risk of serious health problems like cardiovascular disease and type 2 diabetes. In 1953, epidemiologist Jeremy Morris found that London bus drivers were more than twice as likely as conductors to develop coronary heart disease. The two groups matched in age, sex, and income; the big difference was that conductors stood and climbed stairs all day while drivers stayed seated. Scientists' main idea is that sitting reduces blood flow in the legs, which may cause blood to pool in the calves. In one study of 21 young healthy volunteers, calves grew nearly 1cm (0.4in) after just two hours of sitting. Researchers generally agree that 120-180 minutes of uninterrupted sitting is probably too long. Notably, sedentary behavior is different from a lack of exercise — you can work out every day and still sit too much. Social psychologist Benjamin Gardner believes society has simply made moving around less necessary: \"as things get more efficient, we don't have to move around so much.\" The good news is that small changes help: standing up often, taking light walks, using height-adjustable desks, or even fidgeting your legs. In one new study, wearable devices already tracked people's sitting and standing around the clock — they could soon send reminders when you sit for too long.",
+  "sentences": [
+    "Sitting fills most of our day — at the office, on the bus, at home.",
+    "But research going back decades shows that staying seated for too long can raise the risk of serious health problems like cardiovascular disease and type 2 diabetes.",
+    "In 1953, epidemiologist Jeremy Morris found that London bus drivers were more than twice as likely as conductors to develop coronary heart disease.",
+    "The two groups matched in age, sex, and income; the big difference was that conductors stood and climbed stairs all day while drivers stayed seated.",
+    "Scientists' main idea is that sitting reduces blood flow in the legs, which may cause blood to pool in the calves.",
+    "In one study of 21 young healthy volunteers, calves grew nearly 1cm (0.4in) after just two hours of sitting.",
+    "Researchers generally agree that 120-180 minutes of uninterrupted sitting is probably too long.",
+    "Notably, sedentary behavior is different from a lack of exercise — you can work out every day and still sit too much.",
+    "Social psychologist Benjamin Gardner believes society has simply made moving around less necessary: \"as things get more efficient, we don't have to move around so much.\"",
+    "The good news is that small changes help: standing up often, taking light walks, using height-adjustable desks, or even fidgeting your legs.",
+    "In one new study, wearable devices already tracked people's sitting and standing around the clock — they could soon send reminders when you sit for too long."
+  ],
+  "questions": [
+    {
+      "question": "What did Jeremy Morris find about London bus drivers?",
+      "options": [
+        "They were less likely to get heart disease than conductors.",
+        "They had healthier legs because they sat all day.",
+        "They were more than twice as likely to get heart disease as conductors.",
+        "They climbed more stairs than conductors during their workday."
+      ],
+      "answer": "They were more than twice as likely to get heart disease as conductors."
+    },
+    {
+      "question": "Why were London bus drivers more than twice as likely as conductors to develop coronary heart disease?",
+      "options": [
+        "The drivers were older and had lower incomes than the conductors.",
+        "The conductors stood and climbed stairs, while the drivers stayed seated.",
+        "The drivers exercised more often but ate less healthy food.",
+        "The conductors worked shorter hours and had fewer passengers."
+      ],
+      "answer": "The conductors stood and climbed stairs, while the drivers stayed seated."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240722-why-you-are-probably-sitting-down-for-too-long"
+}

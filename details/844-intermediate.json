@@ -1,0 +1,43 @@
+{
+  "title": "The truth about saturated fat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Health experts in many countries have told people to limit saturated fat for decades, but many now ignore that advice. Diets like keto and paleo, and the trend of adding butter to coffee, can easily push people past the official limit — 20g a day for women and 30g for men in the UK. Mainstream nutrition science says too much saturated fat raises cholesterol, which can \"furr up\" arteries and raise the chance of a heart attack or stroke. Lynne Garton, a dietitian with the charity Heart UK, finds the new trend worrying: UK adults already get 12.5% of their calories from saturated fat, Americans 11%, and Australians 12%. Still, the story isn't simple. Some studies question a direct link between saturated fat and heart disease, but they often miss what replaces the fat. Research shows that swapping 5% of calories from saturated fat for polyunsaturated fats cut the risk of death by 19%, and monounsaturated fats by 11%. Replacing it with whole grains also helped. But when sugar and refined starches took its place, heart attack risk actually went up. Other work suggests the \"food matrix\" matters — calcium may explain why cheese and yogurt affect cholesterol less than bacon. The overall message: eat a Mediterranean-style diet rich in vegetables, whole grains, nuts, and oily fish.",
+  "sentences": [
+    "Health experts in many countries have told people to limit saturated fat for decades, but many now ignore that advice.",
+    "Diets like keto and paleo, and the trend of adding butter to coffee, can easily push people past the official limit — 20g a day for women and 30g for men in the UK.",
+    "Mainstream nutrition science says too much saturated fat raises cholesterol, which can \"furr up\" arteries and raise the chance of a heart attack or stroke.",
+    "Lynne Garton, a dietitian with the charity Heart UK, finds the new trend worrying: UK adults already get 12.5% of their calories from saturated fat, Americans 11%, and Australians 12%.",
+    "Still, the story isn't simple.",
+    "Some studies question a direct link between saturated fat and heart disease, but they often miss what replaces the fat.",
+    "Research shows that swapping 5% of calories from saturated fat for polyunsaturated fats cut the risk of death by 19%, and monounsaturated fats by 11%.",
+    "Replacing it with whole grains also helped.",
+    "But when sugar and refined starches took its place, heart attack risk actually went up.",
+    "Other work suggests the \"food matrix\" matters — calcium may explain why cheese and yogurt affect cholesterol less than bacon.",
+    "The overall message: eat a Mediterranean-style diet rich in vegetables, whole grains, nuts, and oily fish."
+  ],
+  "questions": [
+    {
+      "question": "What can eating too much saturated fat raise?",
+      "options": [
+        "Cholesterol",
+        "Blood sugar",
+        "Body temperature",
+        "Bone strength"
+      ],
+      "answer": "Cholesterol"
+    },
+    {
+      "question": "What was the result when researchers replaced 5% of calories from saturated fat with polyunsaturated fats?",
+      "options": [
+        "The risk of death fell by 19%.",
+        "The risk of death rose by 19%.",
+        "Cholesterol levels doubled.",
+        "Heart attack risk did not change at all."
+      ],
+      "answer": "The risk of death fell by 19%."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190712-saturated-fat-worse-than-unsaturated-fat"
+}

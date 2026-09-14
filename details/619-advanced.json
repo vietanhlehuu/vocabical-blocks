@@ -1,0 +1,54 @@
+{
+  "title": "How colours affect the way you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The story begins in an unlikely place: prison cells painted flamingo pink. In the 1970s, researcher Alexander Schauss persuaded a naval correctional facility to test his theory that a specific pink — eventually dubbed Baker-Miller Pink — could soothe aggressive behavior. His results suggested he was right: a memorandum from the Bureau of Naval Personnel stated that 15 minutes of exposure was enough for aggression and the potential for violence to abate. The idea spread widely; by 2014, one in five Swiss prisons and police stations had a pink cell. Yet Schauss's findings were never successfully replicated — a rigorous 2015 study conducted under controlled conditions found no evidence that pink reduces aggressiveness, and a separate Swiss study of 59 male inmates found no difference between pink and white cells. Even so, evidence suggests color does shape us in ways we don't notice. Red draws immediate emotional responses (perhaps because it was the third color term to evolve across nearly 100 languages studied), a hitchhiker in a red shirt was picked up more often, and red drinks consistently read as sweetest in a survey of over 5,300 people. Flavorist Marie Wright of ADM Nutrition says brightening a strawberry flavor's redness made volunteers perceive more sweetness, allowing sugar cuts of 10-20% — though those tests remain unpublished. Psychologist Charles Spence attributes such effects to ingrained social associations built from marketing and everyday eating, not any universal law. Similar cross-sensory links appear elsewhere: Atefeh Yazdanparast and Seth Ketron found volunteers chose the lightest shade as softest in 91.2% of cases, and lighter-colored products drew higher purchase intentions. Karen Schloss of the University of Wisconsin-Madison shows darker colors signal larger quantities on maps — which can mislead if designers reverse it — while her recycling-bin work suggests color meanings are contextual. Studies on children hint that performance drops around red versus gray, but researchers caution that the broader literature remains contradictory and the therapeutic claims outpace the evidence.",
+  "sentences": [
+    "The story begins in an unlikely place: prison cells painted flamingo pink.",
+    "In the 1970s, researcher Alexander Schauss persuaded a naval correctional facility to test his theory that a specific pink — eventually dubbed Baker-Miller Pink — could soothe aggressive behavior.",
+    "His results suggested he was right: a memorandum from the Bureau of Naval Personnel stated that 15 minutes of exposure was enough for aggression and the potential for violence to abate.",
+    "The idea spread widely; by 2014, one in five Swiss prisons and police stations had a pink cell.",
+    "Yet Schauss's findings were never successfully replicated — a rigorous 2015 study conducted under controlled conditions found no evidence that pink reduces aggressiveness, and a separate Swiss study of 59 male inmates found no difference between pink and white cells.",
+    "Even so, evidence suggests color does shape us in ways we don't notice.",
+    "Red draws immediate emotional responses (perhaps because it was the third color term to evolve across nearly 100 languages studied), a hitchhiker in a red shirt was picked up more often, and red drinks consistently read as sweetest in a survey of over 5,300 people.",
+    "Flavorist Marie Wright of ADM Nutrition says brightening a strawberry flavor's redness made volunteers perceive more sweetness, allowing sugar cuts of 10-20% — though those tests remain unpublished.",
+    "Psychologist Charles Spence attributes such effects to ingrained social associations built from marketing and everyday eating, not any universal law.",
+    "Similar cross-sensory links appear elsewhere: Atefeh Yazdanparast and Seth Ketron found volunteers chose the lightest shade as softest in 91.2% of cases, and lighter-colored products drew higher purchase intentions.",
+    "Karen Schloss of the University of Wisconsin-Madison shows darker colors signal larger quantities on maps — which can mislead if designers reverse it — while her recycling-bin work suggests color meanings are contextual.",
+    "Studies on children hint that performance drops around red versus gray, but researchers caution that the broader literature remains contradictory and the therapeutic claims outpace the evidence."
+  ],
+  "questions": [
+    {
+      "question": "What pink color did many jails copy?",
+      "options": [
+        "Baker-Miller Pink",
+        "Naval Rose",
+        "Prison Calm Pink",
+        "Schauss White"
+      ],
+      "answer": "Baker-Miller Pink"
+    },
+    {
+      "question": "What did a properly controlled 2015 study find about pink cells?",
+      "options": [
+        "Pink reduced aggressiveness in every participant.",
+        "Pink showed no evidence of reducing aggressiveness.",
+        "Pink worked only after several hours of exposure.",
+        "Pink was more effective than white only for male inmates."
+      ],
+      "answer": "Pink showed no evidence of reducing aggressiveness."
+    },
+    {
+      "question": "Which conclusion best reflects the article's overall view of color-based therapeutic claims?",
+      "options": [
+        "Color effects are universal, so therapeutic claims about them are well established.",
+        "Color can influence perception and behavior, but therapeutic claims remain ahead of contradictory evidence.",
+        "Color has no meaningful influence because every study has failed to find an effect.",
+        "Color affects only taste, while claims about behavior and learning are unsupported."
+      ],
+      "answer": "Color can influence perception and behavior, but therapeutic claims remain ahead of contradictory evidence."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220713-the-hidden-meaning-of-your-favourite-colour"
+}

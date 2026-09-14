@@ -1,0 +1,57 @@
+{
+  "title": "Mud, water and wood: The system that kept a 1604-year-old city afloat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Venice is, as locals put it, an upside-down forest. The city, which turned 1604 years old on March 25, stands on millions of short wooden piles — larch, oak, alder, pine, spruce, and elm — pounded tip-down into the mud centuries ago. \"Concrete or steel piles are designed [with a guarantee to last] 50 years today,\" says Alexander Puzrin, a geomechanics professor at ETH Zurich, yet Venice's inverted forest has carried stone palazzos and bell towers for well over a millennium. The scale is remarkable: 14,000 tightly packed poles under the Rialto bridge alone, and 10,000 oaks beneath the San Marco Basilica, built in 832AD. Crews called battipali drove roughly nine piles per square meter in a spiral, working from the outer edge toward the center and singing songs to keep the rhythm. Oak was prized so highly that it was later reserved for ships. What makes Venice unique is friction. In Amsterdam and other northern European cities, piles reach bedrock and work like table legs, explains Thomas Leslie, an architecture professor at the University of Illinois. Venetian piles are too short for that; instead, dense packing stiffens the soil, and hydrostatic pressure lets the ground grip the wood. Chicago builders were still stacking trunks in the 1880s before they caught on. Ten years ago, teams from the universities of Padova and Venice core-drilled the foundations, including the Frari belltower, which has sunk one millimeter a year since 1440, some 60 centimeters in total. They found the wood damaged — bacteria do attack it even without oxygen — but the water filling the emptied cells keeps each pile's shape, and pressure holds the whole system together. Remove any one element — wood, water, or mud — and Macchioni warns it collapses. How many more centuries it lasts is not known; it depends on the environment staying the same. Meanwhile, wood is fashionable again, valued as a carbon sink and earthquake-resistant, even if nobody today could build an entire city on it.",
+  "sentences": [
+    "Venice is, as locals put it, an upside-down forest.",
+    "The city, which turned 1604 years old on March 25, stands on millions of short wooden piles — larch, oak, alder, pine, spruce, and elm — pounded tip-down into the mud centuries ago.",
+    "\"Concrete or steel piles are designed [with a guarantee to last] 50 years today,\" says Alexander Puzrin, a geomechanics professor at ETH Zurich, yet Venice's inverted forest has carried stone palazzos and bell towers for well over a millennium.",
+    "The scale is remarkable: 14,000 tightly packed poles under the Rialto bridge alone, and 10,000 oaks beneath the San Marco Basilica, built in 832AD.",
+    "Crews called battipali drove roughly nine piles per square meter in a spiral, working from the outer edge toward the center and singing songs to keep the rhythm.",
+    "Oak was prized so highly that it was later reserved for ships.",
+    "What makes Venice unique is friction.",
+    "In Amsterdam and other northern European cities, piles reach bedrock and work like table legs, explains Thomas Leslie, an architecture professor at the University of Illinois.",
+    "Venetian piles are too short for that; instead, dense packing stiffens the soil, and hydrostatic pressure lets the ground grip the wood.",
+    "Chicago builders were still stacking trunks in the 1880s before they caught on.",
+    "Ten years ago, teams from the universities of Padova and Venice core-drilled the foundations, including the Frari belltower, which has sunk one millimeter a year since 1440, some 60 centimeters in total.",
+    "They found the wood damaged — bacteria do attack it even without oxygen — but the water filling the emptied cells keeps each pile's shape, and pressure holds the whole system together.",
+    "Remove any one element — wood, water, or mud — and Macchioni warns it collapses.",
+    "How many more centuries it lasts is not known; it depends on the environment staying the same.",
+    "Meanwhile, wood is fashionable again, valued as a carbon sink and earthquake-resistant, even if nobody today could build an entire city on it."
+  ],
+  "questions": [
+    {
+      "question": "Why do bacteria eat Venice's wooden poles slowly?",
+      "options": [
+        "There is no air deep in the mud.",
+        "The wood is covered with paint.",
+        "The poles are made of metal.",
+        "The city replaces the poles every year."
+      ],
+      "answer": "There is no air deep in the mud."
+    },
+    {
+      "question": "How do Venice's short wooden piles support buildings even though they do not reach bedrock?",
+      "options": [
+        "Dense soil grips the piles through friction and hydrostatic pressure.",
+        "The piles rest directly on a thick layer of bedrock.",
+        "The workers tied every pile to a metal support system.",
+        "The buildings float because the water lifts the wood."
+      ],
+      "answer": "Dense soil grips the piles through friction and hydrostatic pressure."
+    },
+    {
+      "question": "Which statement best explains both what makes Venice's foundation system different from Amsterdam's and what its long-term survival depends on?",
+      "options": [
+        "Venice's piles rely on dense soil gripping the wood rather than on bedrock, and the system depends on the water, mud, and wood remaining unchanged.",
+        "Venice's piles reach bedrock like Amsterdam's, and their survival depends mainly on replacing damaged wood.",
+        "Venice uses steel piles instead of wood, and the system remains safe even if the surrounding mud dries out.",
+        "Venice's buildings are supported only by the water, while Amsterdam's piles depend on bacteria to strengthen the soil."
+      ],
+      "answer": "Venice's piles rely on dense soil gripping the wood rather than on bedrock, and the system depends on the water, mud, and wood remaining unchanged."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250324-the-ancient-forest-that-supports-venice"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Hydroelectricity is a hidden source of methane emissions. These people want to solve that",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hydroelectric dams look like clean energy, but they hide a problem. The water behind them contains dissolved methane, a greenhouse gas more than 80 times stronger than carbon dioxide over a 20-year period. When water rushes through the turbines, it is like opening a bottle of soda: the pressure drops, bubbles form, and the methane escapes into the air. Dams and their reservoirs release almost one billion tonnes of carbon dioxide equivalent each year, much of it as methane. Worldwide, about three billion tonnes of the 51 billion tonnes of greenhouse gases people emit every year come from water. Reservoirs alone give off 22 million tonnes of methane annually. Now start-ups want to capture that gas before it escapes and burn it as biogas. Bluemethane, a start-up working with United Utilities in north-west England, is building technology that traps methane bubbles using gravity instead of pumps, so it needs very little energy. Its team is measuring methane in 20 hydropower reservoirs, from Brazil to Cameroon, to find the best places to install it.",
+  "sentences": [
+    "Hydroelectric dams look like clean energy, but they hide a problem.",
+    "The water behind them contains dissolved methane, a greenhouse gas more than 80 times stronger than carbon dioxide over a 20-year period.",
+    "When water rushes through the turbines, it is like opening a bottle of soda: the pressure drops, bubbles form, and the methane escapes into the air.",
+    "Dams and their reservoirs release almost one billion tonnes of carbon dioxide equivalent each year, much of it as methane.",
+    "Worldwide, about three billion tonnes of the 51 billion tonnes of greenhouse gases people emit every year come from water.",
+    "Reservoirs alone give off 22 million tonnes of methane annually.",
+    "Now start-ups want to capture that gas before it escapes and burn it as biogas.",
+    "Bluemethane, a start-up working with United Utilities in north-west England, is building technology that traps methane bubbles using gravity instead of pumps, so it needs very little energy.",
+    "Its team is measuring methane in 20 hydropower reservoirs, from Brazil to Cameroon, to find the best places to install it."
+  ],
+  "questions": [
+    {
+      "question": "What gas can big dams release into the air?",
+      "options": [
+        "Oxygen",
+        "Methane",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Why does methane escape when water rushes through the turbines?",
+      "options": [
+        "The water becomes warmer and turns the gas into steam",
+        "The pressure drops, so bubbles form and carry the gas out",
+        "The turbines add oxygen that pushes the gas into the air",
+        "The dam releases the gas through special pipes"
+      ],
+      "answer": "The pressure drops, so bubbles form and carry the gas out"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240326-how-hydroelectric-dams-are-a-hidden-source-of-carbon-emissions"
+}

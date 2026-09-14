@@ -1,0 +1,50 @@
+{
+  "title": "Maps have ‘north’ at the top, but it could’ve been different",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We take it for granted that north sits at the top of every map, but historian Jerry Brotton of Queen Mary University, London argues there is no sound reason for it beyond a historical habit. For most of history, mapmakers pointed any which way: early Chinese maps put the Emperor at the top because he lived in the north of the country and his subjects looked up toward him, ancient Egyptians placed east — the direction of sunrise — up top, Islamic mapmakers favored south toward Mecca because most early Muslim cultures lay north of it, and medieval Christian Mappa Mundi put east toward the Garden of Eden with Jerusalem in the center. Even Columbus described the world with east at the top, heading toward paradise in a medieval frame of mind. Mercator's 1569 map, the first to account for the Earth's curvature so sailors could cross long distances without overshooting their destination, probably cemented north-up — though Brotton notes Mercator projected the poles to infinity and said nobody cared about sailing to them. Astrophysicist Daniel Mortlock points out that from space, there's simply no up or down; our entire solar system sits off kilter by about 63 degrees compared to the rest of the Milky Way. Psychologist Brian Meier adds a twist: people unconsciously treat north as up and up as good. In his experiments, they preferred northern neighborhoods in a hypothetical city and plotted the richest fictitious residents in the north, the poorest in the south — a bias that vanished the moment participants looked at the map upside down. South-up maps are easy to find online, and Mortlock, an Australian, thinks we should flip our view more often.",
+  "sentences": [
+    "We take it for granted that north sits at the top of every map, but historian Jerry Brotton of Queen Mary University, London argues there is no sound reason for it beyond a historical habit.",
+    "For most of history, mapmakers pointed any which way: early Chinese maps put the Emperor at the top because he lived in the north of the country and his subjects looked up toward him, ancient Egyptians placed east — the direction of sunrise — up top, Islamic mapmakers favored south toward Mecca because most early Muslim cultures lay north of it, and medieval Christian Mappa Mundi put east toward the Garden of Eden with Jerusalem in the center.",
+    "Even Columbus described the world with east at the top, heading toward paradise in a medieval frame of mind.",
+    "Mercator's 1569 map, the first to account for the Earth's curvature so sailors could cross long distances without overshooting their destination, probably cemented north-up — though Brotton notes Mercator projected the poles to infinity and said nobody cared about sailing to them.",
+    "Astrophysicist Daniel Mortlock points out that from space, there's simply no up or down; our entire solar system sits off kilter by about 63 degrees compared to the rest of the Milky Way.",
+    "Psychologist Brian Meier adds a twist: people unconsciously treat north as up and up as good.",
+    "In his experiments, they preferred northern neighborhoods in a hypothetical city and plotted the richest fictitious residents in the north, the poorest in the south — a bias that vanished the moment participants looked at the map upside down.",
+    "South-up maps are easy to find online, and Mortlock, an Australian, thinks we should flip our view more often."
+  ],
+  "questions": [
+    {
+      "question": "What helped make north-up maps normal?",
+      "options": [
+        "A famous map from 1569",
+        "The invention of the compass",
+        "A law made by ancient emperors",
+        "A change in the Earth's shape"
+      ],
+      "answer": "A famous map from 1569"
+    },
+    {
+      "question": "Why did early Chinese maps put the Emperor at the top?",
+      "options": [
+        "Because north was the darkest direction",
+        "Because the Emperor wanted to show the map to sailors",
+        "Because he lived in the north of the country",
+        "Because east was the direction of sunrise"
+      ],
+      "answer": "Because he lived in the north of the country"
+    },
+    {
+      "question": "Which explanation best captures why north-up became standard, even though it has no scientific basis?",
+      "options": [
+        "A historical habit became standard through Mercator's 1569 projection, while psychology may explain why people prefer north as up",
+        "Scientists proved that north is physically above every other direction, so mapmakers followed this discovery when making maps",
+        "Mercator chose north because sailors could reach the North Pole more easily than other destinations, rather than for his projection",
+        "Cultures everywhere chose north because they all believed darkness came from the south, despite their different traditions"
+      ],
+      "answer": "A historical habit became standard through Mercator's 1569 projection, while psychology may explain why people prefer north as up"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160614-maps-have-north-at-the-top-but-it-couldve-been-different"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How Australia became the world's greatest lithium supplier",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Australia has become the world's biggest supplier of lithium, a soft metal needed for electric-car batteries. In 2021 it produced roughly half of the world's supply, and one mine did much of that work. Greenbushes in Western Australia started as a tin mine in 1888, and lithium turned up there in 1980. Today it's the largest lithium mine on Earth, producing over a fifth of global output in 2021. Demand keeps climbing fast. Spodumene, a lithium-rich rock used in batteries, jumped from $415 a tonne in January 2021 to $4,994 (£4,300) by October 2022. The International Energy Agency expects demand to grow more than 40 times current levels by 2040. But mining causes problems. Open-cut mines scar the land, dust can pollute waterways, and heavy rain can wash minerals into rivers. Environmentalists near Darwin worry that a new mine may have hurt a nearby creek. Experts say better rules, cleaner refineries and recycling could cut the damage, yet Australia recycles only 10% of its lithium-ion battery waste.",
+  "sentences": [
+    "Australia has become the world's biggest supplier of lithium, a soft metal needed for electric-car batteries.",
+    "In 2021 it produced roughly half of the world's supply, and one mine did much of that work.",
+    "Greenbushes in Western Australia started as a tin mine in 1888, and lithium turned up there in 1980.",
+    "Today it's the largest lithium mine on Earth, producing over a fifth of global output in 2021.",
+    "Demand keeps climbing fast.",
+    "Spodumene, a lithium-rich rock used in batteries, jumped from $415 a tonne in January 2021 to $4,994 (£4,300) by October 2022.",
+    "The International Energy Agency expects demand to grow more than 40 times current levels by 2040.",
+    "But mining causes problems.",
+    "Open-cut mines scar the land, dust can pollute waterways, and heavy rain can wash minerals into rivers.",
+    "Environmentalists near Darwin worry that a new mine may have hurt a nearby creek.",
+    "Experts say better rules, cleaner refineries and recycling could cut the damage, yet Australia recycles only 10% of its lithium-ion battery waste."
+  ],
+  "questions": [
+    {
+      "question": "What does the Greenbushes mine produce more than a fifth of today?",
+      "options": [
+        "The world's lithium",
+        "The world's tin",
+        "The world's electric cars",
+        "The world's phone batteries"
+      ],
+      "answer": "The world's lithium"
+    },
+    {
+      "question": "How did the price of spodumene change between January 2021 and October 2022?",
+      "options": [
+        "It fell from $4,994 to $415 a tonne.",
+        "It rose from $415 to $4,994 a tonne.",
+        "It stayed at about $415 a tonne.",
+        "It rose from $4,994 to more than $40,000 a tonne."
+      ],
+      "answer": "It rose from $415 to $4,994 a tonne."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221110-how-australia-became-the-worlds-greatest-lithium-supplier"
+}

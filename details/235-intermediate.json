@@ -1,0 +1,42 @@
+{
+  "title": "Still booting after all these years: The people stuck using ancient Windows computers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "All around the world, computers running very old versions of Windows are still doing serious work. Windows 95 turns 30 on 24 August 2025, and machines from that era are still everywhere. Elvis Montiero, an ATM technician in Newark, New Jersey, says many cash machines still run Windows XP or even Windows NT from 1993, because upgrades are costly and the old systems are reliable. Microsoft ended official support for Windows XP back in 2014. In Germany, Deutsche Bahn looked for an IT worker with knowledge of Windows 3.11 and MS-DOS; a spokesperson explained that trains have a long service life, up to 30 years or longer. San Francisco's Muni Metro trains still need a floppy disk each morning to load their control system, though officials plan to retire it over the coming decade. In San Diego, John Watts runs huge LightJet photo printers on Windows 2000, since new licenses would cost $50,000 to $60,000. Psychiatrist Eric Zabriskie says logging into his Veterans Affairs computer sometimes took 15 minutes. Software developer M Scott Ford blames \"deferred maintenance\": organizations chase new features instead of improving what they already have. The VA is replacing its record system from 1997 with a modern one by 2031, and experts warn that cybersecurity around outdated software is a huge worry.",
+  "sentences": [
+    "All around the world, computers running very old versions of Windows are still doing serious work.",
+    "Windows 95 turns 30 on 24 August 2025, and machines from that era are still everywhere.",
+    "Elvis Montiero, an ATM technician in Newark, New Jersey, says many cash machines still run Windows XP or even Windows NT from 1993, because upgrades are costly and the old systems are reliable.",
+    "Microsoft ended official support for Windows XP back in 2014.",
+    "In Germany, Deutsche Bahn looked for an IT worker with knowledge of Windows 3.11 and MS-DOS; a spokesperson explained that trains have a long service life, up to 30 years or longer.",
+    "San Francisco's Muni Metro trains still need a floppy disk each morning to load their control system, though officials plan to retire it over the coming decade.",
+    "In San Diego, John Watts runs huge LightJet photo printers on Windows 2000, since new licenses would cost $50,000 to $60,000.",
+    "Psychiatrist Eric Zabriskie says logging into his Veterans Affairs computer sometimes took 15 minutes.",
+    "Software developer M Scott Ford blames \"deferred maintenance\": organizations chase new features instead of improving what they already have.",
+    "The VA is replacing its record system from 1997 with a modern one by 2031, and experts warn that cybersecurity around outdated software is a huge worry."
+  ],
+  "questions": [
+    {
+      "question": "What did Microsoft stop doing in 2014?",
+      "options": [
+        "Supporting Windows XP",
+        "Making floppy disks",
+        "Building ATM machines",
+        "Running trains in Germany"
+      ],
+      "answer": "Supporting Windows XP"
+    },
+    {
+      "question": "Why do many ATMs still use Windows XP or Windows NT, according to the summary?",
+      "options": [
+        "Because upgrades are costly and the old systems are reliable",
+        "Because Microsoft still officially supports both systems",
+        "Because the machines are used only for games and entertainment",
+        "Because newer versions cannot connect to banking networks"
+      ],
+      "answer": "Because upgrades are costly and the old systems are reliable"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250516-the-people-stuck-using-ancient-windows-computers"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "The world’s most nutritious foods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Researchers analyzed more than 1,000 raw foods and ranked the ones that give the best balance of daily nutrition without too much of any single nutrient. Each food got a nutritional score, and the scientists published a list of the top 100. Almonds finished first with a score of 97, followed by the sweet fruit cherimoya at 96 and ocean perch at 89. Surprises included pork fat at number 8 (score 73), since it is more unsaturated than lamb or beef fat and provides B vitamins. Leafy greens and fish filled much of the list: watercress scored 68, Swiss chard 78, and pumpkin seeds 84. One interesting detail is that spinach appears twice. Fresh spinach ranks number 45, but frozen spinach ranks number 24, because freezing helps prevent its nutrients from degrading. There are cautions, too. A few listed foods are endangered species, which the article says should not be eaten. Fish such as perch and pike may contain mercury, so pregnant women are told to avoid or limit them. The rankings come from a scientific study called \"Uncovering the Nutritional Landscape of Food,\" published in the journal PLoS ONE, with data from the US Department of Agriculture's nutrient database.",
+  "sentences": [
+    "Researchers analyzed more than 1,000 raw foods and ranked the ones that give the best balance of daily nutrition without too much of any single nutrient.",
+    "Each food got a nutritional score, and the scientists published a list of the top 100.",
+    "Almonds finished first with a score of 97, followed by the sweet fruit cherimoya at 96 and ocean perch at 89.",
+    "Surprises included pork fat at number 8 (score 73), since it is more unsaturated than lamb or beef fat and provides B vitamins.",
+    "Leafy greens and fish filled much of the list: watercress scored 68, Swiss chard 78, and pumpkin seeds 84.",
+    "One interesting detail is that spinach appears twice.",
+    "Fresh spinach ranks number 45, but frozen spinach ranks number 24, because freezing helps prevent its nutrients from degrading.",
+    "There are cautions, too.",
+    "A few listed foods are endangered species, which the article says should not be eaten.",
+    "Fish such as perch and pike may contain mercury, so pregnant women are told to avoid or limit them.",
+    "The rankings come from a scientific study called \"Uncovering the Nutritional Landscape of Food,\" published in the journal PLoS ONE, with data from the US Department of Agriculture's nutrient database."
+  ],
+  "questions": [
+    {
+      "question": "Which food came first?",
+      "options": [
+        "Cherimoya",
+        "Almonds",
+        "Ocean perch",
+        "Watercress"
+      ],
+      "answer": "Almonds"
+    },
+    {
+      "question": "Why did frozen spinach rank higher than fresh spinach?",
+      "options": [
+        "Freezing helps prevent its nutrients from degrading.",
+        "Fresh spinach contains too much mercury.",
+        "Frozen spinach has more calories than fresh spinach.",
+        "Scientists tested only frozen spinach."
+      ],
+      "answer": "Freezing helps prevent its nutrients from degrading."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180126-the-100-most-nutritious-foods"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "How traffic noise hurts children's brains",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Traffic noise is quietly shaping how children learn, and researchers have been documenting it since the 1970s. At Public School 98 in Manhattan, an elevated subway rumbled past roughly 15 times a day; Arline Bronzaft, an associate professor of psychology at Herbert H. Lehman College, found in 1975 that students on the track side of the building trailed their quieter classmates by three to four months in reading scores. After her findings, the Transit Authority installed rubber pads on the tracks and the Board of Education added sound-absorbing materials to classrooms. The problem has only grown. The UN has called urban noise a \"global public health menace\"; it already leads to 12,000 premature deaths a year in the European Union, affects an estimated 100 million Americans, and ranks just behind air pollution among environmental health threats. A landmark 2022 study led by Maria Foraster followed 2,700 children ages seven to 10 across 38 Barcelona schools, testing them four times a year. Road traffic noise slowed working memory and attention, and sudden fluctuations — honks, engine revving — proved more distracting than steady sound, even below average levels. The researchers zeroed in on these fluctuations because no international guidelines account for them: every peak is a distraction that can erode attention and working memory, as Foraster explains. The WHO recommends under 35 decibels in classrooms; more than half of Barcelona's population endures over 65 decibels between 8am and 10pm. Related research adds layers of concern: Birkbeck University work shows children aged 5-11 with weaker selective attention and inhibitory control are especially vulnerable, poorer areas suffer worse noise (a 2023 Texas study found the most exposed schools served disproportionately Black and Hispanic students), and Iroise Dumontheill warns chronic noise-driven stress could affect memory systems and mental health into adulthood. The fix, Foraster argues, lies in urban design. Barcelona's \"superilles\" — small neighborhoods closed to through traffic, first introduced in 1993 — have measurably helped: San Antoni's superblock cut daytime noise by 3.5 decibels, a 5.2% reduction. With 503 superblocks planned by 2030 and cities from Buenos Aires to Los Angeles following suit, quieter streets might even make children happier — Kirkham's pandemic-era research suggests there is an emotional component, not just a cognitive one.",
+  "sentences": [
+    "Traffic noise is quietly shaping how children learn, and researchers have been documenting it since the 1970s.",
+    "At Public School 98 in Manhattan, an elevated subway rumbled past roughly 15 times a day; Arline Bronzaft, an associate professor of psychology at Herbert H. Lehman College, found in 1975 that students on the track side of the building trailed their quieter classmates by three to four months in reading scores.",
+    "After her findings, the Transit Authority installed rubber pads on the tracks and the Board of Education added sound-absorbing materials to classrooms.",
+    "The problem has only grown.",
+    "The UN has called urban noise a \"global public health menace\"; it already leads to 12,000 premature deaths a year in the European Union, affects an estimated 100 million Americans, and ranks just behind air pollution among environmental health threats.",
+    "A landmark 2022 study led by Maria Foraster followed 2,700 children ages seven to 10 across 38 Barcelona schools, testing them four times a year.",
+    "Road traffic noise slowed working memory and attention, and sudden fluctuations — honks, engine revving — proved more distracting than steady sound, even below average levels.",
+    "The researchers zeroed in on these fluctuations because no international guidelines account for them: every peak is a distraction that can erode attention and working memory, as Foraster explains.",
+    "The WHO recommends under 35 decibels in classrooms; more than half of Barcelona's population endures over 65 decibels between 8am and 10pm.",
+    "Related research adds layers of concern: Birkbeck University work shows children aged 5-11 with weaker selective attention and inhibitory control are especially vulnerable, poorer areas suffer worse noise (a 2023 Texas study found the most exposed schools served disproportionately Black and Hispanic students), and Iroise Dumontheill warns chronic noise-driven stress could affect memory systems and mental health into adulthood.",
+    "The fix, Foraster argues, lies in urban design.",
+    "Barcelona's \"superilles\" — small neighborhoods closed to through traffic, first introduced in 1993 — have measurably helped: San Antoni's superblock cut daytime noise by 3.5 decibels, a 5.2% reduction.",
+    "With 503 superblocks planned by 2030 and cities from Buenos Aires to Los Angeles following suit, quieter streets might even make children happier — Kirkham's pandemic-era research suggests there is an emotional component, not just a cognitive one."
+  ],
+  "questions": [
+    {
+      "question": "How far behind were students on the noisy side in reading?",
+      "options": [
+        "Three to four months",
+        "About one week",
+        "One full year",
+        "They were not behind"
+      ],
+      "answer": "Three to four months"
+    },
+    {
+      "question": "According to the Barcelona study, what effect did sudden noises, such as honks and engine revving, have on children?",
+      "options": [
+        "They were especially distracting, even when overall noise levels were below average",
+        "They improved working memory when traffic was heavy",
+        "They affected sleep but did not affect attention",
+        "They were less distracting than steady background noise"
+      ],
+      "answer": "They were especially distracting, even when overall noise levels were below average"
+    },
+    {
+      "question": "Why did the Barcelona researchers focus on sudden fluctuations in traffic noise rather than only on average noise levels?",
+      "options": [
+        "International guidelines did not account for these peaks, which could repeatedly distract children and erode attention and working memory",
+        "Average noise levels had no connection at all to children's learning or health",
+        "Sudden fluctuations were easier to measure because the study used only one school",
+        "The researchers wanted to prove that traffic noise improves memory when it remains steady"
+      ],
+      "answer": "International guidelines did not account for these peaks, which could repeatedly distract children and erode attention and working memory"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240621-how-traffic-noise-pollution-harms-childrens-health-and-development"
+}

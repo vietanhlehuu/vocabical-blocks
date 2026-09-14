@@ -1,0 +1,36 @@
+{
+  "title": "The argument for switching off lights at night",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many birds die when they crash into bright city buildings. A volunteer (works for free) named Stephen Maciejewski walks the streets of Philadelphia and picks up dead birds. One October 2020 morning, he found about 400 dead birds. Usually he finds only 20. Around 1,500 birds died that night. Fog and clouds confused the birds. City lights may have pulled them into glass buildings. Now Philadelphia has a program called \"Lights Out Philly.\" Buildings turn off or lower their lights from midnight to 06:00. This happens when birds migrate. Too much light at night also hurts insects, turtles, fish, and bats. It can even change how people sleep. Turning lights off works right away. It also saves money.",
+  "sentences": [
+    "Many birds die when they crash into bright city buildings.",
+    "A volunteer (works for free) named Stephen Maciejewski walks the streets of Philadelphia and picks up dead birds.",
+    "One October 2020 morning, he found about 400 dead birds.",
+    "Usually he finds only 20.",
+    "Around 1,500 birds died that night.",
+    "Fog and clouds confused the birds.",
+    "City lights may have pulled them into glass buildings.",
+    "Now Philadelphia has a program called \"Lights Out Philly.\"",
+    "Buildings turn off or lower their lights from midnight to 06:00.",
+    "This happens when birds migrate.",
+    "Too much light at night also hurts insects, turtles, fish, and bats.",
+    "It can even change how people sleep.",
+    "Turning lights off works right away.",
+    "It also saves money."
+  ],
+  "questions": [
+    {
+      "question": "What time do Philadelphia buildings turn off or lower their lights during bird migration?",
+      "options": [
+        "From 18:00 to midnight",
+        "From midnight to 06:00",
+        "From 06:00 to noon",
+        "All day and all night"
+      ],
+      "answer": "From midnight to 06:00"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210719-why-light-pollution-is-harming-our-wildlife"
+}

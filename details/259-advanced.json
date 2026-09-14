@@ -1,0 +1,56 @@
+{
+  "title": "Your feet are home to billions of bacteria. How often should you wash them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Feet are easy to overlook in the shower, yet both the UK's National Health Service and the US Centers for Disease Control advise washing them daily with soap and water. The reason lies in the sheer biology of the foot. The soles contain 600 sweat glands per square centimeter of skin, more than any other body region, and while sweat is odorless, its mix of salts, glucose and amino acids feeds an enormous microbial population. Every square centimeter of human skin hosts between 10,000 and one million bacteria, and warm, damp feet trapped in socks and shoes are prime real estate for species such as Corynebacterium and Staphylococcus, along with more fungal biodiversity than any other body region. The evidence for washing is striking. When researchers swabbed the soles of 40 volunteers, those who washed twice a day carried around 8,800 bacteria per square centimeter, compared with over one million among those washing every other day. A 2014 study of 16 subjects found that 98.6% of sole bacteria were Staphylococci, whose feeding produces isovaleric acid, the compound behind foot odor's distinct cheesy note. Hygiene also guards against athlete's foot, cellulitis and staph infections, which enter through cracks that heal slowly on feet. For people with diabetes, daily washing is non-negotiable: higher levels of pathogenic bacteria, weakened immune responses and wounds that don't heal mean infections can escalate to amputation. Yet there's a genuine counterargument. Some experts contend that for most people daily washing offers little benefit and may strip beneficial microbes that repel pathogens, hydrate skin and repair wounds, causing dryness, irritation or worse. Antibacterial soaps could even foster antibiotic-resistant strains. Dermatologists generally suggest that healthy people wash every couple of days, adjusting upward if they exercise. Just as important as frequency is technique: physically scrubbing with soapy water rather than letting it trickle past, then drying thoroughly, since lingering dampness between the toes invites fungal infection.",
+  "sentences": [
+    "Feet are easy to overlook in the shower, yet both the UK's National Health Service and the US Centers for Disease Control advise washing them daily with soap and water.",
+    "The reason lies in the sheer biology of the foot.",
+    "The soles contain 600 sweat glands per square centimeter of skin, more than any other body region, and while sweat is odorless, its mix of salts, glucose and amino acids feeds an enormous microbial population.",
+    "Every square centimeter of human skin hosts between 10,000 and one million bacteria, and warm, damp feet trapped in socks and shoes are prime real estate for species such as Corynebacterium and Staphylococcus, along with more fungal biodiversity than any other body region.",
+    "The evidence for washing is striking.",
+    "When researchers swabbed the soles of 40 volunteers, those who washed twice a day carried around 8,800 bacteria per square centimeter, compared with over one million among those washing every other day.",
+    "A 2014 study of 16 subjects found that 98.6% of sole bacteria were Staphylococci, whose feeding produces isovaleric acid, the compound behind foot odor's distinct cheesy note.",
+    "Hygiene also guards against athlete's foot, cellulitis and staph infections, which enter through cracks that heal slowly on feet.",
+    "For people with diabetes, daily washing is non-negotiable: higher levels of pathogenic bacteria, weakened immune responses and wounds that don't heal mean infections can escalate to amputation.",
+    "Yet there's a genuine counterargument.",
+    "Some experts contend that for most people daily washing offers little benefit and may strip beneficial microbes that repel pathogens, hydrate skin and repair wounds, causing dryness, irritation or worse.",
+    "Antibacterial soaps could even foster antibiotic-resistant strains.",
+    "Dermatologists generally suggest that healthy people wash every couple of days, adjusting upward if they exercise.",
+    "Just as important as frequency is technique: physically scrubbing with soapy water rather than letting it trickle past, then drying thoroughly, since lingering dampness between the toes invites fungal infection."
+  ],
+  "questions": [
+    {
+      "question": "What can bacteria make sweat smell like?",
+      "options": [
+        "Fresh flowers",
+        "Old cheese",
+        "Sweet fruit",
+        "Wet grass"
+      ],
+      "answer": "Old cheese"
+    },
+    {
+      "question": "In the study, how did the number of bacteria on the feet differ between people who washed twice a day and those who washed every other day?",
+      "options": [
+        "Twice-a-day washing was linked to around 8,800 bacteria per square centimeter, while every-other-day washing was linked to over one million.",
+        "Twice-a-day washing was linked to over one million bacteria per square centimeter, while every-other-day washing was linked to around 8,800.",
+        "Both washing routines were linked to about 8,800 bacteria per square centimeter.",
+        "Neither washing routine changed the number of bacteria on the feet."
+      ],
+      "answer": "Twice-a-day washing was linked to around 8,800 bacteria per square centimeter, while every-other-day washing was linked to over one million."
+    },
+    {
+      "question": "Why does the advanced summary present daily foot washing as essential for people with diabetes, while allowing healthy people to wash every couple of days?",
+      "options": [
+        "Diabetes can involve more pathogenic bacteria, weaker immune responses, and slow-healing wounds, so infections may become much more serious.",
+        "Healthy people have no bacteria on their feet, but people with diabetes do.",
+        "Daily washing completely removes all bacteria and is the only way to prevent amputation.",
+        "People with diabetes produce no sweat, so they need extra washing to replace lost moisture."
+      ],
+      "answer": "Diabetes can involve more pathogenic bacteria, weaker immune responses, and slow-healing wounds, so infections may become much more serious."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250321-how-often-should-you-wash-your-feet"
+}

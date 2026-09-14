@@ -1,0 +1,51 @@
+{
+  "title": "How daylight saving time affects your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Twice a year, roughly 70 countries — home to over a quarter of the world's population — shift their clocks, and a growing body of research suggests the habit takes a real toll on health. The spring change is the worst offender. In 2014, US researchers found heart attack hospital admissions soared 24% on the Monday after clocks moved forward, a pattern echoed in Sweden, Croatia, Germany, Brazil, Finland and Mexico; a meta-analysis put the overall rise at a modest but significant 4%. Strokes climb in the weeks afterward, and one US study estimated a 6% increase in fatal traffic accidents, attributed to the lost hour of sleep. The mechanism, explains David Ray, an endocrinology professor at the University of Oxford, is circadian disruption: evening light suppresses melatonin, darker mornings cut sleep short, and the whole population ends up living about an hour misaligned for six months. The autumn change looks gentler — people sleep just 33 minutes longer, then lose sleep through the week — though Danish register data from 1995 to 2012 showed an 11% rise in major depressive episodes in the 10 weeks after the fall transition. Still, Joan Costa-i-Font of LSE, tracking 30,000 people from 1984 to 2018, found the autumn shift brought modest benefits: about 40 minutes more sleep, more energy, better mood. The spring change, by contrast, cut life satisfaction by around 1.44%, and his study concluded the twice-yearly ritual costs economies over €750 ($881, £655) per capita annually. The European parliament voted in 2019 to scrap the clock changes but never implemented it, partly because countries disagree on which time to keep — and most circadian biologists, Ray notes, think winter time is probably better for us — the opposite of what most people prefer.",
+  "sentences": [
+    "Twice a year, roughly 70 countries — home to over a quarter of the world's population — shift their clocks, and a growing body of research suggests the habit takes a real toll on health.",
+    "The spring change is the worst offender.",
+    "In 2014, US researchers found heart attack hospital admissions soared 24% on the Monday after clocks moved forward, a pattern echoed in Sweden, Croatia, Germany, Brazil, Finland and Mexico; a meta-analysis put the overall rise at a modest but significant 4%.",
+    "Strokes climb in the weeks afterward, and one US study estimated a 6% increase in fatal traffic accidents, attributed to the lost hour of sleep.",
+    "The mechanism, explains David Ray, an endocrinology professor at the University of Oxford, is circadian disruption: evening light suppresses melatonin, darker mornings cut sleep short, and the whole population ends up living about an hour misaligned for six months.",
+    "The autumn change looks gentler — people sleep just 33 minutes longer, then lose sleep through the week — though Danish register data from 1995 to 2012 showed an 11% rise in major depressive episodes in the 10 weeks after the fall transition.",
+    "Still, Joan Costa-i-Font of LSE, tracking 30,000 people from 1984 to 2018, found the autumn shift brought modest benefits: about 40 minutes more sleep, more energy, better mood.",
+    "The spring change, by contrast, cut life satisfaction by around 1.44%, and his study concluded the twice-yearly ritual costs economies over €750 ($881, £655) per capita annually.",
+    "The European parliament voted in 2019 to scrap the clock changes but never implemented it, partly because countries disagree on which time to keep — and most circadian biologists, Ray notes, think winter time is probably better for us — the opposite of what most people prefer."
+  ],
+  "questions": [
+    {
+      "question": "What happens to clocks in spring?",
+      "options": [
+        "They go forward.",
+        "They go back.",
+        "They stay the same.",
+        "They change every month."
+      ],
+      "answer": "They go forward."
+    },
+    {
+      "question": "Why can the spring clock change lead to more fatal car accidents, according to the summary?",
+      "options": [
+        "People lose sleep.",
+        "People get too much sunlight.",
+        "People drive longer distances.",
+        "People stop using their inner clocks."
+      ],
+      "answer": "People lose sleep."
+    },
+    {
+      "question": "Which statement best captures the summary's nuanced comparison of the spring and autumn clock changes?",
+      "options": [
+        "Spring is worse overall, while autumn appears gentler but has both a depression risk and some modest benefits.",
+        "Autumn is worse overall because people sleep less and life satisfaction falls.",
+        "Both changes have exactly the same health and economic effects.",
+        "Spring improves mood and sleep, while autumn causes the main health problems."
+      ],
+      "answer": "Spring is worse overall, while autumn appears gentler but has both a depression risk and some modest benefits."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251024-how-daylight-saving-time-affects-our-health"
+}

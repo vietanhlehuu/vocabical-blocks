@@ -1,0 +1,43 @@
+{
+  "title": "Bad skin influences age, not just looks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your skin may do far more than reflect how you have lived — new research suggests it can actively shape your health. Scientists say weathered or unhealthy skin is emerging as a major risk factor for almost every age-related disease. The evidence goes back to the Baltimore Longitudinal Study, which began in 1958 and followed thousands of adults for decades. By 1982, men who had been judged to look especially old for their age were more likely to be dead, and later research found that 99% of patients who looked at least 10 years older than they should had health problems. The explanation may be inflammation. As skin ages — from time or from ultraviolet light, which is responsible for over 80% of visible skin changes — it releases inflammatory chemicals. These enter the bloodstream and can damage organs like the heart and brain. Aged skin has been linked to cardiovascular disease, type 2 diabetes, cognitive impairment, Alzheimer's, and Parkinson's disease. The good news is that protection works. People who wore broad-spectrum SPF15 sunscreen every day for four and a half years showed no further signs of skin aging. Moisturizing helps too: in one study, adults over 65 applied a cream twice a day for three years, and while the control group's thinking declined significantly, those who moisturized did not deteriorate.",
+  "sentences": [
+    "Your skin may do far more than reflect how you have lived — new research suggests it can actively shape your health.",
+    "Scientists say weathered or unhealthy skin is emerging as a major risk factor for almost every age-related disease.",
+    "The evidence goes back to the Baltimore Longitudinal Study, which began in 1958 and followed thousands of adults for decades.",
+    "By 1982, men who had been judged to look especially old for their age were more likely to be dead, and later research found that 99% of patients who looked at least 10 years older than they should had health problems.",
+    "The explanation may be inflammation.",
+    "As skin ages — from time or from ultraviolet light, which is responsible for over 80% of visible skin changes — it releases inflammatory chemicals.",
+    "These enter the bloodstream and can damage organs like the heart and brain.",
+    "Aged skin has been linked to cardiovascular disease, type 2 diabetes, cognitive impairment, Alzheimer's, and Parkinson's disease.",
+    "The good news is that protection works.",
+    "People who wore broad-spectrum SPF15 sunscreen every day for four and a half years showed no further signs of skin aging.",
+    "Moisturizing helps too: in one study, adults over 65 applied a cream twice a day for three years, and while the control group's thinking declined significantly, those who moisturized did not deteriorate."
+  ],
+  "questions": [
+    {
+      "question": "What can chemicals from damaged skin do?",
+      "options": [
+        "They can travel in the blood and hurt the heart and brain.",
+        "They can make the skin produce more sunscreen.",
+        "They can make old skin look young again.",
+        "They can stop all diseases caused by aging."
+      ],
+      "answer": "They can travel in the blood and hurt the heart and brain."
+    },
+    {
+      "question": "What happened to the thinking of adults over 65 who used moisturizing cream twice a day for three years, compared with the control group?",
+      "options": [
+        "Their thinking did not deteriorate, while the control group's thinking declined significantly.",
+        "Their thinking declined significantly, while the control group's thinking improved.",
+        "Both groups showed the same improvement in thinking.",
+        "Neither group was tested for changes in thinking."
+      ],
+      "answer": "Their thinking did not deteriorate, while the control group's thinking declined significantly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230823-the-curious-ways-your-skin-shapes-your-health"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "The fuel that could transform shipping",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Shipping accounts for 3% of global greenhouse gas emissions, and on a business-as-usual path those emissions could grow by up to 50% by 2050 — which is why governments pledged in 2018 to halve them by 2050. In Belgium, the 16-passenger ferry Hydroville, running between Kruibeke and Antwerp, launched three years ago as the world's first hydrogen-powered passenger vessel, and its owner CMB is already building an 80-person ferry in Japan for early 2021. Diane Gilpin of the Smart Green Shipping Alliance calls small boats a \"proving ground\" for scaling clean tech to merchant vessels. Green hydrogen, made by electrolysis using renewable electricity, can be emission-free across its whole lifecycle, as Marie Hubatova of the Environmental Defence Fund notes — yet only 0.1% of hydrogen is currently produced that way, and Xiaoli Mao of the ICCT describes a chicken-and-egg problem: producers need demand before they will invest. Storage is the real obstacle for long distances; liquid hydrogen requires cryogenic temperatures of -253C (-423F) and takes up roughly eight times more space than marine gas oil, though ICCT analysis found 43% of China-US voyages could run on it without sacrificing cargo. Many experts favor green ammonia instead — Tristan Smith of University College London calls it the \"Goldilocks fuel,\" easier and cheaper to store — though it is toxic and conversion costs extra energy. Smith expects trials to 2025, early-mover uptake by 2030, then wider rollout, while one major report suggests shipping could almost fully decarbonize by 2035 with known technologies. Both Hubatova and Mao stress, however, that without stringent regulation from bodies like the International Maritime Organisation, progress will stay limited.",
+  "sentences": [
+    "Shipping accounts for 3% of global greenhouse gas emissions, and on a business-as-usual path those emissions could grow by up to 50% by 2050 — which is why governments pledged in 2018 to halve them by 2050.",
+    "In Belgium, the 16-passenger ferry Hydroville, running between Kruibeke and Antwerp, launched three years ago as the world's first hydrogen-powered passenger vessel, and its owner CMB is already building an 80-person ferry in Japan for early 2021.",
+    "Diane Gilpin of the Smart Green Shipping Alliance calls small boats a \"proving ground\" for scaling clean tech to merchant vessels.",
+    "Green hydrogen, made by electrolysis using renewable electricity, can be emission-free across its whole lifecycle, as Marie Hubatova of the Environmental Defence Fund notes — yet only 0.1% of hydrogen is currently produced that way, and Xiaoli Mao of the ICCT describes a chicken-and-egg problem: producers need demand before they will invest.",
+    "Storage is the real obstacle for long distances; liquid hydrogen requires cryogenic temperatures of -253C (-423F) and takes up roughly eight times more space than marine gas oil, though ICCT analysis found 43% of China-US voyages could run on it without sacrificing cargo.",
+    "Many experts favor green ammonia instead — Tristan Smith of University College London calls it the \"Goldilocks fuel,\" easier and cheaper to store — though it is toxic and conversion costs extra energy.",
+    "Smith expects trials to 2025, early-mover uptake by 2030, then wider rollout, while one major report suggests shipping could almost fully decarbonize by 2035 with known technologies.",
+    "Both Hubatova and Mao stress, however, that without stringent regulation from bodies like the International Maritime Organisation, progress will stay limited."
+  ],
+  "questions": [
+    {
+      "question": "What clean fuel does the Hydroville use?",
+      "options": [
+        "Hydrogen",
+        "Coal",
+        "Natural gas",
+        "Solar power"
+      ],
+      "answer": "Hydrogen"
+    },
+    {
+      "question": "Why may green ammonia be a better shipping fuel than green hydrogen?",
+      "options": [
+        "It is easier to store, although it is toxic.",
+        "It is produced entirely from fossil fuels.",
+        "It takes up eight times more space than marine fuel.",
+        "It can be used without any extra energy for conversion."
+      ],
+      "answer": "It is easier to store, although it is toxic."
+    },
+    {
+      "question": "What does the advanced summary imply is needed for clean shipping technologies to expand beyond a few early adopters?",
+      "options": [
+        "Stringent regulation from bodies such as the International Maritime Organisation",
+        "A return to fossil fuels until hydrogen becomes cheaper",
+        "The elimination of all safety rules for toxic fuels",
+        "More cargo space on every voyage before trials can begin"
+      ],
+      "answer": "Stringent regulation from bodies such as the International Maritime Organisation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201127-how-hydrogen-fuel-could-decarbonise-shipping"
+}

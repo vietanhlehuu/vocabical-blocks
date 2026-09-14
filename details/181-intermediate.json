@@ -1,0 +1,40 @@
+{
+  "title": "Harnessing the superpowers of the most resilient life form on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tardigrades are tiny eight-legged animals, usually no bigger than 1mm, that can survive conditions that would kill almost anything else. Scientists have found around 1,500 species so far. They normally live in damp places like moss, but they have also been discovered in the Himalayas, at the bottom of the ocean, and in Antarctica. In 2007, they became the first-known animals to survive a trip into space, and some of the females even laid healthy eggs there. Tests show they can handle radiation up to 1,000 times the lethal dose for humans, heat of 150C (302F), and cold just above absolute zero. Their main trick is the \"tun\" state: when they dry out, they pull in their legs and their metabolism slows to 0.01% of its normal rate. Special proteins called TDPs protect their cells during drying, and another protein, Dsup, shields their DNA from radiation damage. Scientists hope to use these abilities to protect cancer patients from radiotherapy side effects and to keep vaccines and medicines stable without refrigeration.",
+  "sentences": [
+    "Tardigrades are tiny eight-legged animals, usually no bigger than 1mm, that can survive conditions that would kill almost anything else.",
+    "Scientists have found around 1,500 species so far.",
+    "They normally live in damp places like moss, but they have also been discovered in the Himalayas, at the bottom of the ocean, and in Antarctica.",
+    "In 2007, they became the first-known animals to survive a trip into space, and some of the females even laid healthy eggs there.",
+    "Tests show they can handle radiation up to 1,000 times the lethal dose for humans, heat of 150C (302F), and cold just above absolute zero.",
+    "Their main trick is the \"tun\" state: when they dry out, they pull in their legs and their metabolism slows to 0.01% of its normal rate.",
+    "Special proteins called TDPs protect their cells during drying, and another protein, Dsup, shields their DNA from radiation damage.",
+    "Scientists hope to use these abilities to protect cancer patients from radiotherapy side effects and to keep vaccines and medicines stable without refrigeration."
+  ],
+  "questions": [
+    {
+      "question": "Where have tardigrades been found?",
+      "options": [
+        "Only in warm forests",
+        "On mountains, in the ocean, and in Antarctica",
+        "Only in rivers and lakes",
+        "On farms and in deserts"
+      ],
+      "answer": "On mountains, in the ocean, and in Antarctica"
+    },
+    {
+      "question": "What happens to a tardigrade's metabolism when it dries out and enters the tun state?",
+      "options": [
+        "It speeds up to twice its normal rate",
+        "It slows to 0.01% of its normal rate",
+        "It stops permanently",
+        "It changes only when the animal enters space"
+      ],
+      "answer": "It slows to 0.01% of its normal rate"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250917-harnessing-the-superpowers-of-the-most-resilient-life-form-on-earth"
+}

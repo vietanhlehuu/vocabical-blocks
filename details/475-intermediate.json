@@ -1,0 +1,43 @@
+{
+  "title": "How bubble curtains protect porpoises from wind farm noise",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Offshore wind farms are spreading quickly across Europe's North Sea and Baltic Sea, and building them makes intense underwater noise. The loudest step is pile-driving, when steel foundations are hammered thousands of times into the seabed. Harbour porpoises depend on hearing to hunt, navigate, and communicate, so this noise can hurt them or drive them away; a 2013 study found porpoises fled more than 20km (12 miles) from a construction site. To fix this, German engineers developed the big bubble curtain, a perforated hose on the seabed around the work area. Pumped air rises as bubbles, which slow down and break up the sound waves. Countries including Germany, Denmark, the Netherlands, and Belgium plan to grow North Sea offshore wind capacity to 300GW by 2050, so protecting wildlife matters more than ever. The results look strong. Germany has measured noise at every pile-driving event since 2011, covering more than 1,000 turbine foundations, and since 2014 the sound has stayed below the country's official threshold. Officials report a reduction of over 99 percent at 750 meters (2,460ft), achieved by cutting noise by 20 decibels. At the Dutch Hollandse Kust Zuid wind farm, which has 139 turbines, workers used a double bubble curtain and noise stayed below the Dutch limit. Some experts still warn these measures may not be enough for a porpoise population already weakened by fishing, pollution, and other human threats.",
+  "sentences": [
+    "Offshore wind farms are spreading quickly across Europe's North Sea and Baltic Sea, and building them makes intense underwater noise.",
+    "The loudest step is pile-driving, when steel foundations are hammered thousands of times into the seabed.",
+    "Harbour porpoises depend on hearing to hunt, navigate, and communicate, so this noise can hurt them or drive them away; a 2013 study found porpoises fled more than 20km (12 miles) from a construction site.",
+    "To fix this, German engineers developed the big bubble curtain, a perforated hose on the seabed around the work area.",
+    "Pumped air rises as bubbles, which slow down and break up the sound waves.",
+    "Countries including Germany, Denmark, the Netherlands, and Belgium plan to grow North Sea offshore wind capacity to 300GW by 2050, so protecting wildlife matters more than ever.",
+    "The results look strong.",
+    "Germany has measured noise at every pile-driving event since 2011, covering more than 1,000 turbine foundations, and since 2014 the sound has stayed below the country's official threshold.",
+    "Officials report a reduction of over 99 percent at 750 meters (2,460ft), achieved by cutting noise by 20 decibels.",
+    "At the Dutch Hollandse Kust Zuid wind farm, which has 139 turbines, workers used a double bubble curtain and noise stayed below the Dutch limit.",
+    "Some experts still warn these measures may not be enough for a porpoise population already weakened by fishing, pollution, and other human threats."
+  ],
+  "questions": [
+    {
+      "question": "What does Germany's big bubble curtain do?",
+      "options": [
+        "It breaks up loud underwater sound.",
+        "It makes the sea safer for building turbines.",
+        "It helps porpoises find food and swim.",
+        "It stops wind turbines from making electricity."
+      ],
+      "answer": "It breaks up loud underwater sound."
+    },
+    {
+      "question": "Why can pile-driving noise harm harbour porpoises or drive them away from a construction site?",
+      "options": [
+        "They depend on hearing to hunt, navigate, and communicate.",
+        "Their food disappears when steel foundations are built.",
+        "They can live only far from every offshore wind farm.",
+        "Their fins are damaged by construction ships."
+      ],
+      "answer": "They depend on hearing to hunt, navigate, and communicate."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231106-the-big-bubble-curtains-protecting-porpoises-from-wind-farm-noise"
+}

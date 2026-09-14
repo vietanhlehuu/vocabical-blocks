@@ -1,0 +1,56 @@
+{
+  "title": "Is it really possible to 'bank' sleep for later?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sleep banking — extending your sleep over several nights ahead of a period when rest will be scarce — has picked up momentum among wellness enthusiasts on TikTok, but the science behind it is more contested than the trend suggests. The concept was introduced in 2009 by researchers at the Walter Reed Army Institute of Research in Silver Spring, led by Tracy Rupp, now at Utah State University, who wanted to help soldiers stay sharp before missions. In their study, 24 military personnel spent either seven or ten hours in bed nightly; the following week everyone was restricted to three hours. Those who had banked the extra sleep showed less decline in alertness and returned to baseline performance faster. Later research has been encouraging: a 2023 study of doctors at a Miami hospital found that banking around 90 minutes of sleep for three nights improved performance across two weeks of night shifts, and athletes have benefited too, from sailors in short regattas to basketball players, who extended sleep over five-to-seven weeks and shot and sprinted better. Yet the approach remains controversial. Skeptics note it's hard to tell whether the body truly \"stores\" sleep or simply catches up on pre-existing sleep debt, and a scientific review of shift-worker studies highlighted potential bias in how some research was conducted. Elizabeth Klerman of Massachusetts General Hospital and Harvard Medical School goes further: because there's no evidence people can sleep when they're not tired, she argues sleep is more like a credit card than a piggy bank — \"you can build up a debt, but you can't build up a surplus.\" She also worries that believing in sleep banking might lead people to shortchange themselves on something fundamentally important to their health. Proponents counter that extra sleep gives the brain more time to wash out neuronal waste and replenish glycogen stores. Michael Howell of the University of Minnesota suggests adding 30 to 60 minutes of sleep for one to two weeks before a demanding event, ideally by setting the alarm later, and he endorses napping as long as it doesn't cut into nighttime sleep. Klerman cautions against afternoon naps over 45 minutes because they can trigger sleep inertia. Most adults function best on seven to nine hours a night, and anyone regularly needing more than 12 should check for an underlying issue. Both sides agree a regular schedule matters more than any shortcut.",
+  "sentences": [
+    "Sleep banking — extending your sleep over several nights ahead of a period when rest will be scarce — has picked up momentum among wellness enthusiasts on TikTok, but the science behind it is more contested than the trend suggests.",
+    "The concept was introduced in 2009 by researchers at the Walter Reed Army Institute of Research in Silver Spring, led by Tracy Rupp, now at Utah State University, who wanted to help soldiers stay sharp before missions.",
+    "In their study, 24 military personnel spent either seven or ten hours in bed nightly; the following week everyone was restricted to three hours.",
+    "Those who had banked the extra sleep showed less decline in alertness and returned to baseline performance faster.",
+    "Later research has been encouraging: a 2023 study of doctors at a Miami hospital found that banking around 90 minutes of sleep for three nights improved performance across two weeks of night shifts, and athletes have benefited too, from sailors in short regattas to basketball players, who extended sleep over five-to-seven weeks and shot and sprinted better.",
+    "Yet the approach remains controversial.",
+    "Skeptics note it's hard to tell whether the body truly \"stores\" sleep or simply catches up on pre-existing sleep debt, and a scientific review of shift-worker studies highlighted potential bias in how some research was conducted.",
+    "Elizabeth Klerman of Massachusetts General Hospital and Harvard Medical School goes further: because there's no evidence people can sleep when they're not tired, she argues sleep is more like a credit card than a piggy bank — \"you can build up a debt, but you can't build up a surplus.\"",
+    "She also worries that believing in sleep banking might lead people to shortchange themselves on something fundamentally important to their health.",
+    "Proponents counter that extra sleep gives the brain more time to wash out neuronal waste and replenish glycogen stores.",
+    "Michael Howell of the University of Minnesota suggests adding 30 to 60 minutes of sleep for one to two weeks before a demanding event, ideally by setting the alarm later, and he endorses napping as long as it doesn't cut into nighttime sleep.",
+    "Klerman cautions against afternoon naps over 45 minutes because they can trigger sleep inertia.",
+    "Most adults function best on seven to nine hours a night, and anyone regularly needing more than 12 should check for an underlying issue.",
+    "Both sides agree a regular schedule matters more than any shortcut."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the soldiers who slept ten hours a night before they were limited to three hours?",
+      "options": [
+        "They stayed more awake than the other group.",
+        "They became more tired than the other group.",
+        "They were allowed to sleep for ten hours again.",
+        "They could not sleep at all during the next week."
+      ],
+      "answer": "They stayed more awake than the other group."
+    },
+    {
+      "question": "Why do some researchers believe that getting extra sleep before a busy period can help people cope with later sleep deprivation?",
+      "options": [
+        "It may help the brain stockpile resources and maintain alertness.",
+        "It guarantees that people will not need sleep during the busy period.",
+        "It teaches the body to sleep whenever people choose to.",
+        "It replaces the need for a regular sleep schedule."
+      ],
+      "answer": "It may help the brain stockpile resources and maintain alertness."
+    },
+    {
+      "question": "Which statement best captures the main qualification surrounding the reported benefits of sleep banking?",
+      "options": [
+        "The benefits may reflect recovery from existing sleep debt rather than stored sleep, and some studies may be biased.",
+        "The benefits are certain because every study used the same participants and conditions.",
+        "The benefits apply only to healthy adults who sleep more than twelve hours every night.",
+        "The benefits are rejected by all researchers because extra sleep cannot improve performance."
+      ],
+      "answer": "The benefits may reflect recovery from existing sleep debt rather than stored sleep, and some studies may be biased."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260130-is-it-really-possible-to-bank-sleep-for-later"
+}

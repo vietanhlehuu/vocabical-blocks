@@ -1,0 +1,40 @@
+{
+  "title": "A high-carb diet may explain why Okinawans live so long",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People on Japan's Okinawa Islands have the longest life expectancy in the world, and most of those years are healthy ones. For every 100,000 people, Okinawa has 68 centenarians — more than three times the US rate — and they are 40% more likely to reach 100 than other Japanese people. One possible reason is their unusual diet, built around sweet potato instead of rice, with lots of vegetables and soy but little meat or fish. It has about a 10:1 ratio of carbohydrates to protein, the opposite of popular low-carb diets. Researcher Samantha Solon-Biet's animal studies suggest this exact ratio extends lifespan and reduces signs of brain aging. Genes may help too, along with low smoking rates, active lives, and strong social ties. The Okinawa Centenarian Study began in 1975, and by 2016 it had examined 1,000 centenarians; almost two thirds of them lived independently until age 97. But scientists warn it is far too early to recommend the diet, and one expert says protein needs may rise after age 65.",
+  "sentences": [
+    "People on Japan's Okinawa Islands have the longest life expectancy in the world, and most of those years are healthy ones.",
+    "For every 100,000 people, Okinawa has 68 centenarians — more than three times the US rate — and they are 40% more likely to reach 100 than other Japanese people.",
+    "One possible reason is their unusual diet, built around sweet potato instead of rice, with lots of vegetables and soy but little meat or fish.",
+    "It has about a 10:1 ratio of carbohydrates to protein, the opposite of popular low-carb diets.",
+    "Researcher Samantha Solon-Biet's animal studies suggest this exact ratio extends lifespan and reduces signs of brain aging.",
+    "Genes may help too, along with low smoking rates, active lives, and strong social ties.",
+    "The Okinawa Centenarian Study began in 1975, and by 2016 it had examined 1,000 centenarians; almost two thirds of them lived independently until age 97.",
+    "But scientists warn it is far too early to recommend the diet, and one expert says protein needs may rise after age 65."
+  ],
+  "questions": [
+    {
+      "question": "What food do people in Okinawa eat a lot of?",
+      "options": [
+        "Sweet potatoes",
+        "Meat",
+        "Fish",
+        "Eggs"
+      ],
+      "answer": "Sweet potatoes"
+    },
+    {
+      "question": "How does the Okinawan diet differ from popular low-carb diets?",
+      "options": [
+        "It has many more carbohydrates than protein.",
+        "It removes all carbohydrates from the diet.",
+        "It has more protein than carbohydrates.",
+        "It contains only meat and fish."
+      ],
+      "answer": "It has many more carbohydrates than protein."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190116-a-high-carb-diet-may-explain-why-okinawans-live-so-long"
+}

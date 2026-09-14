@@ -1,0 +1,42 @@
+{
+  "title": "We're getting mealtimes wrong - here's the best time to have dinner",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new field called chrononutrition suggests that when we eat matters as much as what we eat. Our internal body clock, or circadian rhythm, controls how we process food. Scientist Marta Garaulet noticed this at her weight-loss clinic: two patients ate exactly the same diet, but the one who lunched around 13:00 lost much more weight over six weeks. Later, her team followed 420 adults on the same 20-week program; earlier-lunch eaters lost more weight, faster. In another trial, 32 women ate identical meals for two weeks, and later eaters had worse blood sugar control. Frank Scheer of Brigham and Women's Hospital explains that we are biologically different in the morning than in the evening. In a 2022 study of more than 800 adults, a drink taken one hour before bedtime raised blood sugar more than when taken four hours earlier, partly because melatonin rises before sleep. Later eating is also linked to more hunger and more fat storage. And in one large French study, people who ate breakfast later had a higher risk of cardiovascular disease. The advice: eat regularly, make your largest meal earlier in the day, keep dinner light, and finish it at least three hours before bed.",
+  "sentences": [
+    "A new field called chrononutrition suggests that when we eat matters as much as what we eat.",
+    "Our internal body clock, or circadian rhythm, controls how we process food.",
+    "Scientist Marta Garaulet noticed this at her weight-loss clinic: two patients ate exactly the same diet, but the one who lunched around 13:00 lost much more weight over six weeks.",
+    "Later, her team followed 420 adults on the same 20-week program; earlier-lunch eaters lost more weight, faster.",
+    "In another trial, 32 women ate identical meals for two weeks, and later eaters had worse blood sugar control.",
+    "Frank Scheer of Brigham and Women's Hospital explains that we are biologically different in the morning than in the evening.",
+    "In a 2022 study of more than 800 adults, a drink taken one hour before bedtime raised blood sugar more than when taken four hours earlier, partly because melatonin rises before sleep.",
+    "Later eating is also linked to more hunger and more fat storage.",
+    "And in one large French study, people who ate breakfast later had a higher risk of cardiovascular disease.",
+    "The advice: eat regularly, make your largest meal earlier in the day, keep dinner light, and finish it at least three hours before bed."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the patient who ate lunch earlier?",
+      "options": [
+        "The patient lost more weight.",
+        "The patient lost less weight.",
+        "The patient ate more food.",
+        "The patient had better blood sugar control."
+      ],
+      "answer": "The patient lost more weight."
+    },
+    {
+      "question": "According to the studies described, what was generally associated with eating later?",
+      "options": [
+        "Better blood sugar control, less hunger, and less fat storage",
+        "Worse blood sugar control, more hunger, and more fat storage",
+        "Faster weight loss, less hunger, and less fat storage",
+        "No changes in blood sugar, hunger, or fat storage"
+      ],
+      "answer": "Worse blood sugar control, more hunger, and more fat storage"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260807-whats-the-best-time-of-day-to-have-dinner"
+}

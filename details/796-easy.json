@@ -1,0 +1,33 @@
+{
+  "title": "How our daily travel harms the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people drive to work every day. Road vehicles make almost three quarters of the pollution from travel. The average UK gas car makes 180g of CO2 per kilometer. In the US, it is 650g. Walking short trips is an easy first step. In England, about 60% of very short trips are made by car. One group helps children walk to school. After five weeks, walking went up 23% at those schools. A bus makes about half the CO2 of a one-person car trip. Big cars make much more CO2 than small cars. People can also share rides or ride a bike.",
+  "sentences": [
+    "Many people drive to work every day.",
+    "Road vehicles make almost three quarters of the pollution from travel.",
+    "The average UK gas car makes 180g of CO2 per kilometer.",
+    "In the US, it is 650g.",
+    "Walking short trips is an easy first step.",
+    "In England, about 60% of very short trips are made by car.",
+    "One group helps children walk to school.",
+    "After five weeks, walking went up 23% at those schools.",
+    "A bus makes about half the CO2 of a one-person car trip.",
+    "Big cars make much more CO2 than small cars.",
+    "People can also share rides or ride a bike."
+  ],
+  "questions": [
+    {
+      "question": "What happened at the schools after five weeks of the walk-to-school program?",
+      "options": [
+        "Walking increased by 23%.",
+        "Car journeys increased by 23%.",
+        "Walking stopped completely.",
+        "Bus use doubled."
+      ],
+      "answer": "Walking increased by 23%."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20200317-climate-change-cut-carbon-emissions-from-your-commute"
+}

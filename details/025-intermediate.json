@@ -1,0 +1,44 @@
+{
+  "title": "Chess on wheels: The psychology of the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Tour de France, now in its 113th edition, is seen as one of the toughest bike races in the world. The rider with the fastest total time over three weeks wins the famous yellow jersey. But the race is also a mental contest, and game theory — the study of how competing people make decisions — helps explain its strange moves. Almost every day, a few riders try to break away from the main group, called the peloton, even though they rarely win the stage. The reason is money: teams depend on sponsors, who want their brands shown on global TV. A rider in a breakaway gets that coverage. Physics matters too. At around 25mph (40km/h), air resistance is huge, so riders take turns at the front to share the hard work. That makes it very difficult for a small group to stay away. On flat stages, only 2% of breakaways survive to win; on mountain stages, where wind matters less, the success rate rises into the 40s. And even when a breakaway looks safe, the riders often stop working together near the finish, because each one wants to save energy for the sprint. The group slows down, the peloton catches them, and everyone loses.",
+  "sentences": [
+    "The Tour de France, now in its 113th edition, is seen as one of the toughest bike races in the world.",
+    "The rider with the fastest total time over three weeks wins the famous yellow jersey.",
+    "But the race is also a mental contest, and game theory — the study of how competing people make decisions — helps explain its strange moves.",
+    "Almost every day, a few riders try to break away from the main group, called the peloton, even though they rarely win the stage.",
+    "The reason is money: teams depend on sponsors, who want their brands shown on global TV.",
+    "A rider in a breakaway gets that coverage.",
+    "Physics matters too.",
+    "At around 25mph (40km/h), air resistance is huge, so riders take turns at the front to share the hard work.",
+    "That makes it very difficult for a small group to stay away.",
+    "On flat stages, only 2% of breakaways survive to win; on mountain stages, where wind matters less, the success rate rises into the 40s.",
+    "And even when a breakaway looks safe, the riders often stop working together near the finish, because each one wants to save energy for the sprint.",
+    "The group slows down, the peloton catches them, and everyone loses."
+  ],
+  "questions": [
+    {
+      "question": "Why do teams send riders ahead even when the riders probably will not win?",
+      "options": [
+        "To get their sponsors' names on TV",
+        "To make the race last longer",
+        "To avoid riding on mountain roads",
+        "To guarantee the fastest total time"
+      ],
+      "answer": "To get their sponsors' names on TV"
+    },
+    {
+      "question": "Why are breakaways much more likely to succeed on mountain stages than on flat stages?",
+      "options": [
+        "Because wind and air resistance matter less in the mountains",
+        "Because the peloton stops riding on mountain stages",
+        "Because sponsors pay more for mountain-stage winners",
+        "Because breakaways are larger on flat stages"
+      ],
+      "answer": "Because wind and air resistance matter less in the mountains"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260723-chess-on-wheels-the-psychology-of-the-tour-de-france"
+}

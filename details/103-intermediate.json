@@ -1,0 +1,41 @@
+{
+  "title": "The ancient reason there are 60 minutes in an hour",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Why does an hour have 60 minutes and a minute have 60 seconds? The answer goes back about 5,000 years. The Sumerians, who lived in Mesopotamia (roughly modern-day Iraq) from around 5300-1940BC, created one of the first writing systems, and their number system was based on 60 instead of 10. One theory says they counted the 12 joints on the fingers of one hand, then used five fingers on the other hand to track groups, reaching 60. Nobody knows for sure, and experts say there isn't much evidence for where 60 came from. Still, the system worked well: 60 can be divided by one, two, three, four, five, six, 10, 12, 15, 20, 30, and 60, with no fractions needed. The ancient Egyptians were the first known civilization to divide the day into hours, showing up in religious texts from around 2500BC. The Babylonians later adopted the Sumerian system and split the hour into 30 ancient minutes called ush, each about four of our minutes. France tried decimal time in October 1793, with 10-hour days, but it lasted only 17 months.",
+  "sentences": [
+    "Why does an hour have 60 minutes and a minute have 60 seconds?",
+    "The answer goes back about 5,000 years.",
+    "The Sumerians, who lived in Mesopotamia (roughly modern-day Iraq) from around 5300-1940BC, created one of the first writing systems, and their number system was based on 60 instead of 10.",
+    "One theory says they counted the 12 joints on the fingers of one hand, then used five fingers on the other hand to track groups, reaching 60.",
+    "Nobody knows for sure, and experts say there isn't much evidence for where 60 came from.",
+    "Still, the system worked well: 60 can be divided by one, two, three, four, five, six, 10, 12, 15, 20, 30, and 60, with no fractions needed.",
+    "The ancient Egyptians were the first known civilization to divide the day into hours, showing up in religious texts from around 2500BC.",
+    "The Babylonians later adopted the Sumerian system and split the hour into 30 ancient minutes called ush, each about four of our minutes.",
+    "France tried decimal time in October 1793, with 10-hour days, but it lasted only 17 months."
+  ],
+  "questions": [
+    {
+      "question": "Where did the Sumerians live?",
+      "options": [
+        "Egypt",
+        "Mesopotamia",
+        "France",
+        "Babylonia"
+      ],
+      "answer": "Mesopotamia"
+    },
+    {
+      "question": "Why was the Sumerian base-60 system useful for practical work?",
+      "options": [
+        "It could be divided evenly by many numbers.",
+        "It was based on the number of days in a year.",
+        "It always produced larger numbers than base 10.",
+        "It was easier to write than the first writing systems."
+      ],
+      "answer": "It could be divided evenly by many numbers."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260320-the-ancient-reason-there-are-60-minutes-in-an-hour-and-60-seconds-in-a-minute"
+}

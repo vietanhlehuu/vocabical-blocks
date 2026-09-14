@@ -1,0 +1,42 @@
+{
+  "title": "Chile's Atacama Desert is one of the darkest places on Earth. But now the light is intruding",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Chile's Atacama Desert has some of the darkest night skies on Earth, which is why the European Southern Observatory runs its Paranal base there. The site sits at 2,600m (8,500ft), about 81 miles (130km) from the nearest city, Antofagasta. Astronomers say it stayed dark not because of strong laws, but because so few people live nearby. Now that's changing. Around 80% of the world's people already live under light-polluted skies, and a recent study found the sky brightened by almost 10% a year between 2011-2022. Someone who could see 250 stars at the start would see only 100 by the end. By 2022, two-thirds of major telescopes had passed a critical brightness limit. The biggest threat came from a mining and energy megaproject called Inna, run by AES Andes, which Eso warned could increase light pollution over some telescopes by as much as 50%. In early 2026 the company canceled it, citing business priorities — but Chile's laws haven't changed, so astronomers worry another project could come during 2026. They want stronger rules, especially since Paranal is one of only six observatories left with less than 1% light contamination.",
+  "sentences": [
+    "Chile's Atacama Desert has some of the darkest night skies on Earth, which is why the European Southern Observatory runs its Paranal base there.",
+    "The site sits at 2,600m (8,500ft), about 81 miles (130km) from the nearest city, Antofagasta.",
+    "Astronomers say it stayed dark not because of strong laws, but because so few people live nearby.",
+    "Now that's changing.",
+    "Around 80% of the world's people already live under light-polluted skies, and a recent study found the sky brightened by almost 10% a year between 2011-2022.",
+    "Someone who could see 250 stars at the start would see only 100 by the end.",
+    "By 2022, two-thirds of major telescopes had passed a critical brightness limit.",
+    "The biggest threat came from a mining and energy megaproject called Inna, run by AES Andes, which Eso warned could increase light pollution over some telescopes by as much as 50%.",
+    "In early 2026 the company canceled it, citing business priorities — but Chile's laws haven't changed, so astronomers worry another project could come during 2026.",
+    "They want stronger rules, especially since Paranal is one of only six observatories left with less than 1% light contamination."
+  ],
+  "questions": [
+    {
+      "question": "What did the company do in early 2026?",
+      "options": [
+        "It stopped the project.",
+        "It built a new observatory.",
+        "It moved the project to space.",
+        "It passed a new law to protect the sky."
+      ],
+      "answer": "It stopped the project."
+    },
+    {
+      "question": "According to the intermediate summary, why did Paranal stay dark for so long?",
+      "options": [
+        "Because very few people lived nearby.",
+        "Because strong laws controlled all nearby lighting.",
+        "Because the observatory was far below sea level.",
+        "Because the company had already canceled Inna."
+      ],
+      "answer": "Because very few people lived nearby."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260528-the-battle-for-darkness-in-chiles-atacama-desert"
+}

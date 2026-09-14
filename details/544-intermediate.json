@@ -1,0 +1,41 @@
+{
+  "title": "What it takes to make a suit fit for the Moon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2025, Nasa's Artemis III mission plans to return humans to the Moon, and the astronauts will wear new suits designed by Axiom Space, a company founded in 2016 that already flew the first private astronaut mission. About 90% of its team has worked on spacewalks their whole careers, many after leaving Nasa. Axiom spacewalk manager Mark Greeley said the team redesigned the pressure garment system and cut 20lbs (9kg) from the suit's weight while improving movement. The helmet now tilts down because astronauts mostly look at the ground while walking. The Moon has only one-sixth of Earth's gravity, so suits must be light. Temperatures are extreme there: about 14 days of daylight followed by 14 days of night, ranging from -253C (-424F) to 120C (250F). White suits reflect heat. Dust damaged the Apollo suits, so keeping it out is critical. Once complete, the AxEMU suit must pass tests underwater or in a thermal vacuum chamber.",
+  "sentences": [
+    "In 2025, Nasa's Artemis III mission plans to return humans to the Moon, and the astronauts will wear new suits designed by Axiom Space, a company founded in 2016 that already flew the first private astronaut mission.",
+    "About 90% of its team has worked on spacewalks their whole careers, many after leaving Nasa.",
+    "Axiom spacewalk manager Mark Greeley said the team redesigned the pressure garment system and cut 20lbs (9kg) from the suit's weight while improving movement.",
+    "The helmet now tilts down because astronauts mostly look at the ground while walking.",
+    "The Moon has only one-sixth of Earth's gravity, so suits must be light.",
+    "Temperatures are extreme there: about 14 days of daylight followed by 14 days of night, ranging from -253C (-424F) to 120C (250F).",
+    "White suits reflect heat.",
+    "Dust damaged the Apollo suits, so keeping it out is critical.",
+    "Once complete, the AxEMU suit must pass tests underwater or in a thermal vacuum chamber."
+  ],
+  "questions": [
+    {
+      "question": "What colour will the real Moon suits be, and why?",
+      "options": [
+        "White, so they reflect heat",
+        "Black, so they absorb heat",
+        "Red, so astronauts can see one another",
+        "Blue, so they match the night sky"
+      ],
+      "answer": "White, so they reflect heat"
+    },
+    {
+      "question": "Why is it important for the new Moon suit to be light?",
+      "options": [
+        "Because the Moon has no daylight",
+        "Because the Moon has only one-sixth of Earth's gravity",
+        "Because astronauts will wear it only underwater",
+        "Because the suit must absorb as much heat as possible"
+      ],
+      "answer": "Because the Moon has only one-sixth of Earth's gravity"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230418-what-it-takes-to-make-a-suit-fit-for-the-moon"
+}

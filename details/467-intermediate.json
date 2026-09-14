@@ -1,0 +1,43 @@
+{
+  "title": "How did time begin, and how will it end?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists generally agree that the Universe began about 13.8 billion years ago in the Big Bang, when everything was compressed into an extremely tiny dot and then expanded very fast. Most physicists say it's meaningless to ask what happened before, because time itself began with the Universe. Still, much remains unknown: some physicists argue singularities (points infinitely small and dense) don't really exist, and dark matter and dark energy make things harder to explain. Since the Big Bang, time has moved in only one direction. One explanation involves entropy, a measure of disorder, which keeps increasing. But this idea has a problem: scientists have no evidence the Universe started in a low-entropy state. For the far future, cosmologists see several possible endings. The Big Crunch and Big Rip now seem unlikely. Vacuum decay could destroy everything, but only trillions of years from now. The most widely accepted ending is the heat death: galaxies spread so far apart that stars run out of fuel and go dark. Then entropy can't increase, and we may lose the arrow of time.",
+  "sentences": [
+    "Scientists generally agree that the Universe began about 13.8 billion years ago in the Big Bang, when everything was compressed into an extremely tiny dot and then expanded very fast.",
+    "Most physicists say it's meaningless to ask what happened before, because time itself began with the Universe.",
+    "Still, much remains unknown: some physicists argue singularities (points infinitely small and dense) don't really exist, and dark matter and dark energy make things harder to explain.",
+    "Since the Big Bang, time has moved in only one direction.",
+    "One explanation involves entropy, a measure of disorder, which keeps increasing.",
+    "But this idea has a problem: scientists have no evidence the Universe started in a low-entropy state.",
+    "For the far future, cosmologists see several possible endings.",
+    "The Big Crunch and Big Rip now seem unlikely.",
+    "Vacuum decay could destroy everything, but only trillions of years from now.",
+    "The most widely accepted ending is the heat death: galaxies spread so far apart that stars run out of fuel and go dark.",
+    "Then entropy can't increase, and we may lose the arrow of time."
+  ],
+  "questions": [
+    {
+      "question": "What do most scientists say about what came before the Big Bang?",
+      "options": [
+        "The question has no answer because time began with the Universe.",
+        "The Universe was already very large and full of stars.",
+        "Time moved backward before the Universe began.",
+        "Scientists know that another Universe existed before it."
+      ],
+      "answer": "The question has no answer because time began with the Universe."
+    },
+    {
+      "question": "What problem do scientists face when they explain the one-way direction of time using entropy?",
+      "options": [
+        "They have no evidence that the Universe began in a low-entropy state.",
+        "They have proved that entropy stopped increasing after the Big Bang.",
+        "They know that entropy measures the speed of light instead of disorder.",
+        "They have found that time changes direction whenever galaxies spread apart."
+      ],
+      "answer": "They have no evidence that the Universe began in a low-entropy state."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231115-how-did-time-begin-and-how-will-it-end"
+}

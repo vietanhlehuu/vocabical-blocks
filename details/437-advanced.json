@@ -1,0 +1,52 @@
+{
+  "title": "Why do some people feel tired all the time?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Waking up exhausted after a solid eight hours is far more common than you'd think. A 2023 meta-analysis spanning 91 studies across three continents found one in five adults worldwide experienced general fatigue lasting up to six months despite no underlying medical conditions. In the US, 44% of more than 1,000 adults surveyed by the National Sleep Foundation in 2019 reported feeling sleepy two to four days a week, while a 2022 YouGov poll found one in eight UK adults were tired \"all the time\". Yet scientists' grasp of fatigue remains remarkably thin — even defining it is tricky, since it spans physical, cognitive, and emotional dimensions and differs from mere sleepiness. Women report it more than men, and prolonged fatigue carries higher risks of death, anxiety, and depression; in the UK it's implicated in 20% of accidents on major roads. Quantity of sleep isn't the whole story — quality matters too. Interrupted sleep disrupts the glymphatic system, the brain's overnight waste-clearance process that flushes out debris like beta-amyloid plaques, and sleep timed against your circadian rhythm yields almost no REM sleep, which has been linked with depression, dementia, and Parkinson's disease. When patients complain of persistent fatigue, family physician Rosalind Adam first rules out medical causes — thyroid disorders, hormone imbalances, low B12, folate, vitamin D, iron, or magnesium — though blood tests show up normal in 90% of primary care cases. Common culprits among healthy people are chronic stress (which keeps cortisol elevated and leaves you \"tired but wired\"), sleep apnea, dehydration, plus caffeine and alcohol: caffeine's five-hour half-life means a noon coffee still leaves a quarter of it in your system at midnight, while alcohol fragments sleep and blocks REM. The remedies are unglamorous — balanced diet, sleep hygiene, mindfulness, exercise, hydration — and, as Adam notes, implementing them is another matter entirely.",
+  "sentences": [
+    "Waking up exhausted after a solid eight hours is far more common than you'd think.",
+    "A 2023 meta-analysis spanning 91 studies across three continents found one in five adults worldwide experienced general fatigue lasting up to six months despite no underlying medical conditions.",
+    "In the US, 44% of more than 1,000 adults surveyed by the National Sleep Foundation in 2019 reported feeling sleepy two to four days a week, while a 2022 YouGov poll found one in eight UK adults were tired \"all the time\".",
+    "Yet scientists' grasp of fatigue remains remarkably thin — even defining it is tricky, since it spans physical, cognitive, and emotional dimensions and differs from mere sleepiness.",
+    "Women report it more than men, and prolonged fatigue carries higher risks of death, anxiety, and depression; in the UK it's implicated in 20% of accidents on major roads.",
+    "Quantity of sleep isn't the whole story — quality matters too.",
+    "Interrupted sleep disrupts the glymphatic system, the brain's overnight waste-clearance process that flushes out debris like beta-amyloid plaques, and sleep timed against your circadian rhythm yields almost no REM sleep, which has been linked with depression, dementia, and Parkinson's disease.",
+    "When patients complain of persistent fatigue, family physician Rosalind Adam first rules out medical causes — thyroid disorders, hormone imbalances, low B12, folate, vitamin D, iron, or magnesium — though blood tests show up normal in 90% of primary care cases.",
+    "Common culprits among healthy people are chronic stress (which keeps cortisol elevated and leaves you \"tired but wired\"), sleep apnea, dehydration, plus caffeine and alcohol: caffeine's five-hour half-life means a noon coffee still leaves a quarter of it in your system at midnight, while alcohol fragments sleep and blocks REM.",
+    "The remedies are unglamorous — balanced diet, sleep hygiene, mindfulness, exercise, hydration — and, as Adam notes, implementing them is another matter entirely."
+  ],
+  "questions": [
+    {
+      "question": "What can make a person feel tired even after sleeping?",
+      "options": [
+        "Waking up many times during the night",
+        "Drinking enough water every day",
+        "Having normal blood test results",
+        "Going to bed at the same time"
+      ],
+      "answer": "Waking up many times during the night"
+    },
+    {
+      "question": "Why do doctors often order blood tests when a patient has ongoing fatigue?",
+      "options": [
+        "To rule out medical causes of the fatigue",
+        "To prove that the patient is sleeping for eight hours",
+        "To measure how many times the patient wakes up",
+        "To show that stress is the only possible cause"
+      ],
+      "answer": "To rule out medical causes of the fatigue"
+    },
+    {
+      "question": "What does the article suggest about persistent fatigue in people who appear otherwise healthy?",
+      "options": [
+        "Even when tests are normal, lifestyle-related causes still matter, although the recommended changes can be hard to put into practice",
+        "Normal blood tests prove that fatigue is caused only by getting too little sleep",
+        "Because fatigue is poorly understood, doctors cannot recommend any useful remedies",
+        "Eight hours of sleep always provides enough recovery when no illness is found"
+      ],
+      "answer": "Even when tests are normal, lifestyle-related causes still matter, although the recommended changes can be hard to put into practice"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240125-why-do-some-people-feel-tired-all-the-time"
+}

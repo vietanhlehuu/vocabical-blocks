@@ -1,0 +1,42 @@
+{
+  "title": "The quest to map the mysteries of the ocean floor",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The bottom of the ocean may hold more surprises than the surface of Mars, yet scientists have mapped only 15% of it. The seafloor is as varied as the land, with deep valleys and mountains that shape ocean currents, weather, and fisheries. In 2017, an international team led by the non-profit group Gebco started work on the first complete map of the world's oceans. Its Seabed 2030 project aims to finish the job by 2030, using sonar data from ships everywhere. Modern ships send out fan-shaped sound waves to measure depth, but some remote waters rarely see any ships, so Gebco hopes cargo boats and fishing vessels will share their data too. Robot submarines called AUVs can survey places too deep for towed equipment. During the search for Malaysian Airlines Flight 370, which disappeared in 2014, they were needed because the Indian Ocean was too deep and its currents too strong. The map raises worries, though. Companies want oil, rare metals, and diamonds from the deep sea, and some ecologists fear better maps will help them mine areas that could harm marine life. Scientists say deep sea mining's environmental impact is still unknown.",
+  "sentences": [
+    "The bottom of the ocean may hold more surprises than the surface of Mars, yet scientists have mapped only 15% of it.",
+    "The seafloor is as varied as the land, with deep valleys and mountains that shape ocean currents, weather, and fisheries.",
+    "In 2017, an international team led by the non-profit group Gebco started work on the first complete map of the world's oceans.",
+    "Its Seabed 2030 project aims to finish the job by 2030, using sonar data from ships everywhere.",
+    "Modern ships send out fan-shaped sound waves to measure depth, but some remote waters rarely see any ships, so Gebco hopes cargo boats and fishing vessels will share their data too.",
+    "Robot submarines called AUVs can survey places too deep for towed equipment.",
+    "During the search for Malaysian Airlines Flight 370, which disappeared in 2014, they were needed because the Indian Ocean was too deep and its currents too strong.",
+    "The map raises worries, though.",
+    "Companies want oil, rare metals, and diamonds from the deep sea, and some ecologists fear better maps will help them mine areas that could harm marine life.",
+    "Scientists say deep sea mining's environmental impact is still unknown."
+  ],
+  "questions": [
+    {
+      "question": "How much of the ocean floor has been mapped?",
+      "options": [
+        "15%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": "15%"
+    },
+    {
+      "question": "Why were autonomous underwater vehicles needed during the search for Flight MH370?",
+      "options": [
+        "The Indian Ocean was too deep and its currents too strong for towed sonar equipment.",
+        "The search area was too shallow for ships to collect sonar data.",
+        "Cargo boats and fishing vessels refused to share their mapping data.",
+        "Scientists wanted to map the surface of Mars before searching the ocean."
+      ],
+      "answer": "The Indian Ocean was too deep and its currents too strong for towed sonar equipment."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180404-the-quest-to-map-the-mysteries-of-the-ocean-floor"
+}

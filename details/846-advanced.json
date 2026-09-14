@@ -1,0 +1,58 @@
+{
+  "title": "Apollo in 50 numbers: The technology",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo program pushed spaceflight and computing to their limits, and some of the technology now looks alarmingly simple. The Apollo Guidance Computer, developed at MIT, steered the spacecraft the quarter of a million or so miles to the Moon and down to a precise spot on the surface. Squeezed into a small suitcase-sized box, it packed in thousands of integrated circuits — an order so significant that Nasa's appetite for chips helped drive the rapid expansion of Silicon Valley. Its memory, 74 KB of ROM and 4 KB of RAM, is the rough equivalent of a 1980s home computer such as the Sinclair ZX Spectrum or Commodore 64. Capacity wasn't the point, though; reliability was. Its software was hard-wired into coils and, crucially, it couldn't crash. In Houston, Nasa ran five IBM 360 mainframes analyzing speed, trajectory, and health in real time, with a standby machine in case one failed at a critical moment. Yet some tools would have been familiar to 19th-century explorers: without pocket calculators, astronauts worked with slide rules and took star sightings using sextants. The most famous test came during the first landing. Five minutes after Neil Armstrong ignited the descent engine, 1201 and 1202 program alarms sounded in his headset. Neither Armstrong nor Capcom Charlie Duke knew what they meant, and the tension in their voices suggested the landing might be called off. Flight director Gerry Griffin recalled that the alarms were the computer saying it was overworked, putting aside calculations it didn't need; guidance officer Steve Bales calmly gave the go-ahead — mission controllers had seen a similar warning in simulations days earlier. Griffin stressed it was a huge team effort — far beyond the 20 or so people in the control room and three astronauts, with MIT staff listening in on the same conversations. Apollo carried other miniaturized marvels too, including nine cassette players whose mixtapes Rusty Schweickart found almost overwhelming in orbit. Apollo 15's crew deployed a 36kg (79lb) satellite that beamed back data for about six months; its Apollo 16 successor, launched in April 1972, lasted only six weeks before crashing into the Moon. And mission controllers believe the Saturn V's circular computer ring — some 22 feet in diameter — saved the command module when Apollo 12 was struck by lightning during launch.",
+  "sentences": [
+    "The Apollo program pushed spaceflight and computing to their limits, and some of the technology now looks alarmingly simple.",
+    "The Apollo Guidance Computer, developed at MIT, steered the spacecraft the quarter of a million or so miles to the Moon and down to a precise spot on the surface.",
+    "Squeezed into a small suitcase-sized box, it packed in thousands of integrated circuits — an order so significant that Nasa's appetite for chips helped drive the rapid expansion of Silicon Valley.",
+    "Its memory, 74 KB of ROM and 4 KB of RAM, is the rough equivalent of a 1980s home computer such as the Sinclair ZX Spectrum or Commodore 64.",
+    "Capacity wasn't the point, though; reliability was.",
+    "Its software was hard-wired into coils and, crucially, it couldn't crash.",
+    "In Houston, Nasa ran five IBM 360 mainframes analyzing speed, trajectory, and health in real time, with a standby machine in case one failed at a critical moment.",
+    "Yet some tools would have been familiar to 19th-century explorers: without pocket calculators, astronauts worked with slide rules and took star sightings using sextants.",
+    "The most famous test came during the first landing.",
+    "Five minutes after Neil Armstrong ignited the descent engine, 1201 and 1202 program alarms sounded in his headset.",
+    "Neither Armstrong nor Capcom Charlie Duke knew what they meant, and the tension in their voices suggested the landing might be called off.",
+    "Flight director Gerry Griffin recalled that the alarms were the computer saying it was overworked, putting aside calculations it didn't need; guidance officer Steve Bales calmly gave the go-ahead — mission controllers had seen a similar warning in simulations days earlier.",
+    "Griffin stressed it was a huge team effort — far beyond the 20 or so people in the control room and three astronauts, with MIT staff listening in on the same conversations.",
+    "Apollo carried other miniaturized marvels too, including nine cassette players whose mixtapes Rusty Schweickart found almost overwhelming in orbit.",
+    "Apollo 15's crew deployed a 36kg (79lb) satellite that beamed back data for about six months; its Apollo 16 successor, launched in April 1972, lasted only six weeks before crashing into the Moon.",
+    "And mission controllers believe the Saturn V's circular computer ring — some 22 feet in diameter — saved the command module when Apollo 12 was struck by lightning during launch."
+  ],
+  "questions": [
+    {
+      "question": "How much memory did the Apollo Guidance Computer have?",
+      "options": [
+        "74 KB",
+        "4 KB",
+        "120 KB",
+        "360 KB"
+      ],
+      "answer": "74 KB"
+    },
+    {
+      "question": "Why did mission controllers allow the Moon landing to continue after the 1201 and 1202 alarms sounded?",
+      "options": [
+        "The computer was busy, had set aside calculations it did not need immediately, and controllers had seen similar warnings in simulations.",
+        "The alarms showed that the spacecraft had already landed safely.",
+        "The astronauts had repaired the computer before the alarms sounded.",
+        "The Houston computers had stopped tracking the spacecraft."
+      ],
+      "answer": "The computer was busy, had set aside calculations it did not need immediately, and controllers had seen similar warnings in simulations."
+    },
+    {
+      "question": "What does the Apollo Guidance Computer's limited capacity, combined with its hard-wired reliability and the support of mission controllers, best suggest about how the missions succeeded?",
+      "options": [
+        "Success depended more on reliable specialized systems and coordinated human judgment than on having large computing capacity.",
+        "Success depended mainly on replacing the spacecraft computer with modern high-capacity machines.",
+        "Success was possible because the astronauts did not need computers during the most difficult parts of the missions.",
+        "Success depended only on the computer's memory, while mission controllers played no important role."
+      ],
+      "answer": "Success depended more on reliable specialized systems and coordinated human judgment than on having large computing capacity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190704-apollo-in-50-numbers-the-technology"
+}

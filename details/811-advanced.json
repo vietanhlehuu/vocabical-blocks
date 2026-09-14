@@ -1,0 +1,56 @@
+{
+  "title": "Can we heat buildings without burning fossil fuels?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Keeping buildings warm is one of the stubborn ironies of climate change: the very systems that make homes livable — gas boilers, wood stoves, electric heaters tied to dirty grids — release the carbon dioxide that warms the planet. Brussels offers an unlikely answer buried underground. Its sewers hold a constant 12-15C even in the depths of winter, warmed by waste water from sinks, baths, and showers. Olivier Broers, head of investment at the city's water company Vivaqua, has built a prototype converter — a thin zigzagging pipe fixed to the tunnel floor — that harvests this warmth and feeds it to a heat pump above ground. The pump, essentially a \"reverse refrigerator,\" compresses and condenses refrigerant to deliver water at 50-70C. The system isn't flawless: refrigerants can be potent greenhouse gases if they leak, and pumps need some electricity. Still, Broers says it yields five to six times the energy it consumes, and calculates that 20km of fitted sewer pipes could save 26,000 tonnes of CO2 annually — roughly 4,300 households' worth of gas boilers. With about 1,900km of tunnels, an analysis by the Université Libre de Bruxelles suggests sewers could supply up to 35% of the city with renewable heat. The idea has ancient roots, echoing 5,000-year-old Korean ondols and Roman hypocausts. In east London, Bere:Architects retrofitted a family home with deep insulation, triple glazing, and a mechanical ventilator that recycles heat from stale air — a change that also eased the owner's father's asthma by filtering polluted air. Architect Justin Bere insists insulation matters as much as the heat source itself. Meanwhile, Brussels has embraced solar gains: slanted timber balconies admit low winter sun while shading summer heat, and software now tailors each building's angles to its coordinates on the planet. Five years ago the city passed the world's first passive house law, making strict efficiency standards mandatory; Luxembourg followed in 2017, and Norwich's passive council houses won the RIBA Stirling Prize last year. As engineer Hannah Jones puts it, the win shows heat efficiency is now a top priority.",
+  "sentences": [
+    "Keeping buildings warm is one of the stubborn ironies of climate change: the very systems that make homes livable — gas boilers, wood stoves, electric heaters tied to dirty grids — release the carbon dioxide that warms the planet.",
+    "Brussels offers an unlikely answer buried underground.",
+    "Its sewers hold a constant 12-15C even in the depths of winter, warmed by waste water from sinks, baths, and showers.",
+    "Olivier Broers, head of investment at the city's water company Vivaqua, has built a prototype converter — a thin zigzagging pipe fixed to the tunnel floor — that harvests this warmth and feeds it to a heat pump above ground.",
+    "The pump, essentially a \"reverse refrigerator,\" compresses and condenses refrigerant to deliver water at 50-70C.",
+    "The system isn't flawless: refrigerants can be potent greenhouse gases if they leak, and pumps need some electricity.",
+    "Still, Broers says it yields five to six times the energy it consumes, and calculates that 20km of fitted sewer pipes could save 26,000 tonnes of CO2 annually — roughly 4,300 households' worth of gas boilers.",
+    "With about 1,900km of tunnels, an analysis by the Université Libre de Bruxelles suggests sewers could supply up to 35% of the city with renewable heat.",
+    "The idea has ancient roots, echoing 5,000-year-old Korean ondols and Roman hypocausts.",
+    "In east London, Bere:Architects retrofitted a family home with deep insulation, triple glazing, and a mechanical ventilator that recycles heat from stale air — a change that also eased the owner's father's asthma by filtering polluted air.",
+    "Architect Justin Bere insists insulation matters as much as the heat source itself.",
+    "Meanwhile, Brussels has embraced solar gains: slanted timber balconies admit low winter sun while shading summer heat, and software now tailors each building's angles to its coordinates on the planet.",
+    "Five years ago the city passed the world's first passive house law, making strict efficiency standards mandatory; Luxembourg followed in 2017, and Norwich's passive council houses won the RIBA Stirling Prize last year.",
+    "As engineer Hannah Jones puts it, the win shows heat efficiency is now a top priority."
+  ],
+  "questions": [
+    {
+      "question": "What does the pipe take from the sewer?",
+      "options": [
+        "Heat",
+        "Fresh water",
+        "Carbon dioxide",
+        "Sunlight"
+      ],
+      "answer": "Heat"
+    },
+    {
+      "question": "Why can the sewer water in Brussels be used to heat homes?",
+      "options": [
+        "It stays warm even in winter.",
+        "It contains no harmful chemicals.",
+        "It is heated by solar panels underground.",
+        "It comes from a newly built reservoir."
+      ],
+      "answer": "It stays warm even in winter."
+    },
+    {
+      "question": "What does the Brussels sewer-heating example most clearly suggest about reducing emissions from buildings?",
+      "options": [
+        "Using a renewable heat source works best when buildings also limit heat loss.",
+        "A new heat source can remove the need for insulation and efficient windows.",
+        "Sewer heat is the only practical way for cities to meet strict climate goals.",
+        "Reducing emissions depends mainly on replacing sewers with solar panels."
+      ],
+      "answer": "Using a renewable heat source works best when buildings also limit heat loss."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200204-what-is-the-most-sustainable-way-to-heat-homes"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "It's so hot, heatwaves are underwater",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The ocean has been running a fever of its own. The World Meteorological Organization reports that June and the first days of July were hotter than any in recorded history, and records did not stop at the shoreline. Global sea surface temperatures were higher than in any previous June, with North Atlantic satellite readings described as \"off the charts\", and in early August the daily global average hit 20.96C (69.73F), breaking a 2016 record. Waters around Florida were exceptionally warm, a large heatwave formed off the US and Canadian coast in May, and another built up in the western Mediterranean near the Strait of Gibraltar, where coasts ran 2-4C above normal and some spots 5C above average. Unusual warmth also appeared around Ireland, the UK and Australia, and scientists suspect a possible heatwave south of Greenland in the Labrador Sea. Carlo Buontempo, director of the Copernicus Climate Change Service, calls the North Atlantic event \"truly unprecedented\", while Pacific swings tied to El Nino were expected — though NOAA is watching a Gulf of Alaska heatwave dating to late 2022. The full causes remain unsettled. Greenhouse gas emissions are a key driver: about 90% of excess heat from human-caused climate change is stored in the ocean, and the rate of heat accumulation has doubled over two decades. Falling shipping aerosols and an unusual lack of Saharan dust may have contributed, though experts do not think El Nino drove the North Atlantic event. Past events show the damage these heatwaves can do: a 2010/2011 heatwave off Western Australia devastated fish stocks and kelp forests; the worst coral bleaching ever seen struck the Great Barrier Reef in 2016; and mass deaths of corals and seaweed hit the Mediterranean in 2015-19. They also favor invasive species — Japanese kelp took over in New Zealand after a 2017-2018 Tasman Sea heatwave killed native bull kelp — and a 2012 north-west Atlantic heatwave shifted when and how much seafood could be caught. High sea surface temperatures can fuel hurricanes, and the North Atlantic's warmth drives drought-and-rain cycles in central Africa. Mercator Ocean has already recorded a significant phytoplankton drop in the western North Atlantic, threatening the region's food chain and CO2 uptake. \"I am concerned as a climate scientist that we are further than we thought we are,\" says oceanographer Karina von Schuckmann — even if emissions stopped tomorrow, the oceans would keep warming for years.",
+  "sentences": [
+    "The ocean has been running a fever of its own.",
+    "The World Meteorological Organization reports that June and the first days of July were hotter than any in recorded history, and records did not stop at the shoreline.",
+    "Global sea surface temperatures were higher than in any previous June, with North Atlantic satellite readings described as \"off the charts\", and in early August the daily global average hit 20.96C (69.73F), breaking a 2016 record.",
+    "Waters around Florida were exceptionally warm, a large heatwave formed off the US and Canadian coast in May, and another built up in the western Mediterranean near the Strait of Gibraltar, where coasts ran 2-4C above normal and some spots 5C above average.",
+    "Unusual warmth also appeared around Ireland, the UK and Australia, and scientists suspect a possible heatwave south of Greenland in the Labrador Sea.",
+    "Carlo Buontempo, director of the Copernicus Climate Change Service, calls the North Atlantic event \"truly unprecedented\", while Pacific swings tied to El Nino were expected — though NOAA is watching a Gulf of Alaska heatwave dating to late 2022.",
+    "The full causes remain unsettled.",
+    "Greenhouse gas emissions are a key driver: about 90% of excess heat from human-caused climate change is stored in the ocean, and the rate of heat accumulation has doubled over two decades.",
+    "Falling shipping aerosols and an unusual lack of Saharan dust may have contributed, though experts do not think El Nino drove the North Atlantic event.",
+    "Past events show the damage these heatwaves can do: a 2010/2011 heatwave off Western Australia devastated fish stocks and kelp forests; the worst coral bleaching ever seen struck the Great Barrier Reef in 2016; and mass deaths of corals and seaweed hit the Mediterranean in 2015-19.",
+    "They also favor invasive species — Japanese kelp took over in New Zealand after a 2017-2018 Tasman Sea heatwave killed native bull kelp — and a 2012 north-west Atlantic heatwave shifted when and how much seafood could be caught.",
+    "High sea surface temperatures can fuel hurricanes, and the North Atlantic's warmth drives drought-and-rain cycles in central Africa.",
+    "Mercator Ocean has already recorded a significant phytoplankton drop in the western North Atlantic, threatening the region's food chain and CO2 uptake.",
+    "\"I am concerned as a climate scientist that we are further than we thought we are,\" says oceanographer Karina von Schuckmann — even if emissions stopped tomorrow, the oceans would keep warming for years."
+  ],
+  "questions": [
+    {
+      "question": "What was the average global sea surface temperature in early August?",
+      "options": [
+        "20.16C (68.29F)",
+        "20.96C (69.73F)",
+        "21.96C (71.53F)",
+        "19.96C (67.93F)"
+      ],
+      "answer": "20.96C (69.73F)"
+    },
+    {
+      "question": "What did Karina von Schuckmann warn would happen even if humans stopped putting CO2 into the air tomorrow?",
+      "options": [
+        "The oceans would immediately become cooler.",
+        "The oceans would keep warming for many years.",
+        "All marine heatwaves would end within one week.",
+        "The oceans would stop storing extra heat."
+      ],
+      "answer": "The oceans would keep warming for many years."
+    },
+    {
+      "question": "Which statement best reflects the advanced summary’s explanation of the North Atlantic heatwave’s causes?",
+      "options": [
+        "El Nino was the main cause, and scientists had already settled the rest.",
+        "Greenhouse-gas warming was a key driver, but other possible contributors were being considered and the full causes remained unsettled.",
+        "Falling shipping aerosols and reduced Saharan dust were proven to be the only causes.",
+        "The event was expected because it was part of the normal Pacific swings tied to El Nino."
+      ],
+      "answer": "Greenhouse-gas warming was a key driver, but other possible contributors were being considered and the full causes remained unsettled."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230720-theres-a-heatwave-in-the-sea-and-scientists-are-worried"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "The controversial machine sending CO2 to the ocean and making hydrogen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A Los Angeles start-up called Equatic says it has built a machine that does two things at once: it removes CO2 from the air and stores it in the ocean, and it produces green hydrogen, a clean fuel for areas like shipping, aviation, and industry. In early 2023, the company began running two pilot plants on barges in Singapore and Los Angeles, each removing about 30-40 tonnes of CO2 a year — roughly the yearly emissions of around eight cars. Equatic is now building what will be the world's largest ocean-based CO2 removal plant in Singapore, made to remove 4,000 tonnes of CO2 and produce about 100 tonnes of hydrogen a year. An even bigger commercial plant is planned in Quebec, Canada, able to remove over 100,000 tonnes, though it won't open before the end of 2026. The company plans to earn money by selling carbon credits, which let other companies pay for CO2 removal. But not everyone thinks this is a good idea. Mary Church of the Center for International Environmental Law says marine CO2 removal is \"simply too risky\" and could alter ocean chemistry. In 2023, an open letter warning about these risks had been signed by over 400 scientists.",
+  "sentences": [
+    "A Los Angeles start-up called Equatic says it has built a machine that does two things at once: it removes CO2 from the air and stores it in the ocean, and it produces green hydrogen, a clean fuel for areas like shipping, aviation, and industry.",
+    "In early 2023, the company began running two pilot plants on barges in Singapore and Los Angeles, each removing about 30-40 tonnes of CO2 a year — roughly the yearly emissions of around eight cars.",
+    "Equatic is now building what will be the world's largest ocean-based CO2 removal plant in Singapore, made to remove 4,000 tonnes of CO2 and produce about 100 tonnes of hydrogen a year.",
+    "An even bigger commercial plant is planned in Quebec, Canada, able to remove over 100,000 tonnes, though it won't open before the end of 2026.",
+    "The company plans to earn money by selling carbon credits, which let other companies pay for CO2 removal.",
+    "But not everyone thinks this is a good idea.",
+    "Mary Church of the Center for International Environmental Law says marine CO2 removal is \"simply too risky\" and could alter ocean chemistry.",
+    "In 2023, an open letter warning about these risks had been signed by over 400 scientists."
+  ],
+  "questions": [
+    {
+      "question": "How much CO2 did each pilot machine remove in a year?",
+      "options": [
+        "About 30-40 tonnes of CO2",
+        "About 100 tonnes of hydrogen",
+        "About 4,000 tonnes of CO2",
+        "More than 100,000 tonnes of CO2"
+      ],
+      "answer": "About 30-40 tonnes of CO2"
+    },
+    {
+      "question": "What does Equatic plan to sell so that other companies can pay for CO2 removal?",
+      "options": [
+        "Carbon credits",
+        "Green electricity",
+        "Oxygen-selective anodes",
+        "Barges carrying seawater"
+      ],
+      "answer": "Carbon credits"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241217-the-controversial-machine-using-marine-carbon-removal-to-store-co2-in-the-ocean"
+}

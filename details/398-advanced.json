@@ -1,0 +1,54 @@
+{
+  "title": "'I am stoked': What it feels like to fly through a solar eclipse",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A total solar eclipse will cross North America on Monday, April 8, putting an estimated 31 million people in its path, and many more are expected to travel for an event visible across large swathes of the US and Mexico. Weather, though, can ruin even the best-laid plans — as anyone who remembers the August 1999 eclipse in the UK, when clouds blotted out the show, can tell you. And since totality falls over a given location just once every 375 years on average, the surest way to see one is to climb above the weather entirely. That's exactly what four Nasa pilots will do, flying two specialized WB-57 aircraft off the coast of Mexico to chase the moon's shadow from southwest to northeast at an altitude of 50,000ft (15km). Cruising at 460mph (740 km/h), the planes obviously can't keep up with the shadow itself, which moves at about 1,600mph (2,500 km/h), but riding along with it stretches their time in darkness to seven minutes against just four on the ground. On one aircraft, pilot and sensor equipment operator Tony Casey will drive a camera and telescope system in the nose, shooting the sun in infrared and visible light to study the corona — its atmosphere — while also looking for a dust ring and asteroids near the sun. Because the field of view covers only a third of the sun, he'll move the camera between each side while talking to the team on the ground, homing in on anything interesting such as a flare. Similar experiments flew during the 2017 eclipse that crossed the US. Casey hopes for a quick glance with his own eyes — \"I am stoked,\" he says — but must first verify that totality has been achieved before using the very expensive instrument, and will mostly keep his eye on the screen so it isn't drifting. Getting above the light scattering that makes the sky blue should give returns no ground site can match. The WB-57s suit this work thanks to a range of about 2,500 miles (4,000km) and some six and a half hours aloft; Casey has already flown them to photograph Artemis I in November 2022 and SpaceX's Starship debut in April 2023. For a guy from a small town in Northwest Alabama, he keeps himself firmly grounded.",
+  "sentences": [
+    "A total solar eclipse will cross North America on Monday, April 8, putting an estimated 31 million people in its path, and many more are expected to travel for an event visible across large swathes of the US and Mexico.",
+    "Weather, though, can ruin even the best-laid plans — as anyone who remembers the August 1999 eclipse in the UK, when clouds blotted out the show, can tell you.",
+    "And since totality falls over a given location just once every 375 years on average, the surest way to see one is to climb above the weather entirely.",
+    "That's exactly what four Nasa pilots will do, flying two specialized WB-57 aircraft off the coast of Mexico to chase the moon's shadow from southwest to northeast at an altitude of 50,000ft (15km).",
+    "Cruising at 460mph (740 km/h), the planes obviously can't keep up with the shadow itself, which moves at about 1,600mph (2,500 km/h), but riding along with it stretches their time in darkness to seven minutes against just four on the ground.",
+    "On one aircraft, pilot and sensor equipment operator Tony Casey will drive a camera and telescope system in the nose, shooting the sun in infrared and visible light to study the corona — its atmosphere — while also looking for a dust ring and asteroids near the sun.",
+    "Because the field of view covers only a third of the sun, he'll move the camera between each side while talking to the team on the ground, homing in on anything interesting such as a flare.",
+    "Similar experiments flew during the 2017 eclipse that crossed the US.",
+    "Casey hopes for a quick glance with his own eyes — \"I am stoked,\" he says — but must first verify that totality has been achieved before using the very expensive instrument, and will mostly keep his eye on the screen so it isn't drifting.",
+    "Getting above the light scattering that makes the sky blue should give returns no ground site can match.",
+    "The WB-57s suit this work thanks to a range of about 2,500 miles (4,000km) and some six and a half hours aloft; Casey has already flown them to photograph Artemis I in November 2022 and SpaceX's Starship debut in April 2023.",
+    "For a guy from a small town in Northwest Alabama, he keeps himself firmly grounded."
+  ],
+  "questions": [
+    {
+      "question": "How will the four Nasa pilots avoid clouds during the eclipse?",
+      "options": [
+        "They will fly above the clouds.",
+        "They will wait for the clouds to disappear on the ground.",
+        "They will fly under the clouds in Mexico.",
+        "They will use a camera to remove the clouds."
+      ],
+      "answer": "They will fly above the clouds."
+    },
+    {
+      "question": "Why will the pilots experience total darkness for seven minutes, while people on the ground will experience it for only four minutes?",
+      "options": [
+        "The planes will move faster than the Moon’s shadow.",
+        "The planes will follow the path of totality from high above the ground.",
+        "The pilots will create a second eclipse with their cameras.",
+        "The clouds will make the eclipse last longer for the pilots."
+      ],
+      "answer": "The planes will follow the path of totality from high above the ground."
+    },
+    {
+      "question": "Which statement best explains how Casey’s work combines a scientific goal with a practical limitation of the aircraft’s camera system?",
+      "options": [
+        "He studies the Sun’s corona and nearby objects, but must move the camera because its view covers only part of the Sun.",
+        "He photographs the whole Sun at once, so he can spend the eclipse looking only through the aircraft window.",
+        "He avoids using expensive instruments because the aircraft cannot remain in total darkness for long enough.",
+        "He studies clouds around the aircraft, but the camera can record only ordinary visible light."
+      ],
+      "answer": "He studies the Sun’s corona and nearby objects, but must move the camera because its view covers only part of the Sun."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240328-nasa-jets-chase-solar-eclipse"
+}

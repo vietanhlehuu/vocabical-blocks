@@ -1,0 +1,52 @@
+{
+  "title": "Could your swimwear attract sharks?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sharks have carried a reputation for poor eyesight for decades, but researchers such as Sam Gruber, who founded the American Elasmobranch Society and died in 2019, began dismantling it in the 1970s. Working with the US Navy, whose scientists wondered whether bright life preservers drew sharks to sailors after disasters like the sinking of the USS Indianapolis, Gruber showed that shark eyes contain rods and cones, giving some species sharper vision than expected. Later work by Nathan Hart at Macquarie University in Australia examined opsins, the light-sensitive proteins behind color vision, and concluded that many, if not all, shark species studied are monochromatic, apparently losing color vision at several points in their evolutionary history. Gavin Naylor, director of the Florida Program of Shark Research, notes that pelagic hunters like the oceanic whitetip have relatively few cones. What draws a shark's eye, he says, is not yellow itself but yellow set against darker colors in a pattern — in other words, contrast. Context matters, too: great white attacks happen more often in turbid water, and an underwater-camera study by Hart and Laura Ryan found swimmers hard to tell from seals, especially when visibility drops. There are quirks: lemon sharks responded more to green in the evening and yellow by day, a phenomenon called the Purkinje shift, and a reflective layer called the tapetum lucidem helps sharks see in low light. Efforts to exploit this have a mixed record: Valerie Taylor tested wetsuits that mimicked sea snakes in the 1970s, and in 2013 Shark Mitigation Systems sold banded and blue-gray suits, but neither deterred every species, since tiger sharks eat sea snakes. The International Shark Attack File still says the benefit of being rescued far outweighs the minimal risk of attracting a shark, though its authors prefer dark blue or black dive gear and tuck watches under wetsuit cuffs. Naylor adds that shiny watches or GoPro cameras may matter more than swimwear, and he thinks inexperienced juveniles cause many bites while learning what is worth eating.",
+  "sentences": [
+    "Sharks have carried a reputation for poor eyesight for decades, but researchers such as Sam Gruber, who founded the American Elasmobranch Society and died in 2019, began dismantling it in the 1970s.",
+    "Working with the US Navy, whose scientists wondered whether bright life preservers drew sharks to sailors after disasters like the sinking of the USS Indianapolis, Gruber showed that shark eyes contain rods and cones, giving some species sharper vision than expected.",
+    "Later work by Nathan Hart at Macquarie University in Australia examined opsins, the light-sensitive proteins behind color vision, and concluded that many, if not all, shark species studied are monochromatic, apparently losing color vision at several points in their evolutionary history.",
+    "Gavin Naylor, director of the Florida Program of Shark Research, notes that pelagic hunters like the oceanic whitetip have relatively few cones.",
+    "What draws a shark's eye, he says, is not yellow itself but yellow set against darker colors in a pattern — in other words, contrast.",
+    "Context matters, too: great white attacks happen more often in turbid water, and an underwater-camera study by Hart and Laura Ryan found swimmers hard to tell from seals, especially when visibility drops.",
+    "There are quirks: lemon sharks responded more to green in the evening and yellow by day, a phenomenon called the Purkinje shift, and a reflective layer called the tapetum lucidem helps sharks see in low light.",
+    "Efforts to exploit this have a mixed record: Valerie Taylor tested wetsuits that mimicked sea snakes in the 1970s, and in 2013 Shark Mitigation Systems sold banded and blue-gray suits, but neither deterred every species, since tiger sharks eat sea snakes.",
+    "The International Shark Attack File still says the benefit of being rescued far outweighs the minimal risk of attracting a shark, though its authors prefer dark blue or black dive gear and tuck watches under wetsuit cuffs.",
+    "Naylor adds that shiny watches or GoPro cameras may matter more than swimwear, and he thinks inexperienced juveniles cause many bites while learning what is worth eating."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find about most sharks?",
+      "options": [
+        "Most sharks see colors very well.",
+        "Most sharks cannot see colors well.",
+        "Most sharks cannot see light and dark differences.",
+        "Most sharks have bad eyesight in clear water."
+      ],
+      "answer": "Most sharks cannot see colors well."
+    },
+    {
+      "question": "Why do great white attacks happen more often in turbid water?",
+      "options": [
+        "Swimmers move faster in turbid water.",
+        "Turbid water makes sharks see colors more clearly.",
+        "A swimmer's shape and motion may look like a seal's.",
+        "Seals are found only in turbid water."
+      ],
+      "answer": "A swimmer's shape and motion may look like a seal's."
+    },
+    {
+      "question": "Which statement best explains what the research suggests about yellow swimwear and shark attention?",
+      "options": [
+        "Yellow swimwear attracts sharks because most sharks see yellow clearly.",
+        "Yellow alone is not the main issue; a strong contrast with darker colors may stand out to sharks.",
+        "Yellow swimwear is safe because sharks cannot see any colors or patterns.",
+        "Yellow is always more important to sharks than shiny watches or cameras."
+      ],
+      "answer": "Yellow alone is not the main issue; a strong contrast with darker colors may stand out to sharks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230720-yum-yum-yellow-are-sharks-attracted-to-bright-colours"
+}

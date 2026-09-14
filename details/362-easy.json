@@ -1,0 +1,36 @@
+{
+  "title": "The search for the random numbers that run our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mads Haahr found a strange way to make random numbers. It was 1997. He and three friends bought a $10 radio in Berkeley, California. They wanted the crackly noise between stations. It comes from storms and electrical activity in the air. Computers are bad at making random numbers. Their outputs can be guessed. The friends built a generator (a machine that makes numbers). It turned radio noise into random numbers. Their casino idea did not make them rich. But Haahr put his generator on a website called random.org. Today the site uses nine radio receivers (they catch radio signals). People use it to pick lottery winners and workers for drug screening. People must trust that the numbers are truly random.",
+  "sentences": [
+    "Mads Haahr found a strange way to make random numbers.",
+    "It was 1997.",
+    "He and three friends bought a $10 radio in Berkeley, California.",
+    "They wanted the crackly noise between stations.",
+    "It comes from storms and electrical activity in the air.",
+    "Computers are bad at making random numbers.",
+    "Their outputs can be guessed.",
+    "The friends built a generator (a machine that makes numbers).",
+    "It turned radio noise into random numbers.",
+    "Their casino idea did not make them rich.",
+    "But Haahr put his generator on a website called random.org.",
+    "Today the site uses nine radio receivers (they catch radio signals).",
+    "People use it to pick lottery winners and workers for drug screening.",
+    "People must trust that the numbers are truly random."
+  ],
+  "questions": [
+    {
+      "question": "What did Haahr's generator turn radio noise into?",
+      "options": [
+        "random numbers",
+        "lottery tickets",
+        "radio signals",
+        "encryption keys"
+      ],
+      "answer": "random numbers"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240704-the-search-for-the-random-numbers-that-run-our-lives"
+}

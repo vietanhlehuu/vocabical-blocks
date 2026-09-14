@@ -1,0 +1,40 @@
+{
+  "title": "The pollution causing harmful algal blooms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Harmful algal blooms (HABs) happen when certain algae grow very quickly because extra nutrients, like nitrogen and phosphorus from farm fertilizer and human sewage, wash into rivers, lakes, and the sea. Many types of algae can turn toxic at this scale, and rising temperatures make the problem worse. The numbers show how serious it has become. In 2014, a bloom on Lake Erie forced Toledo, Ohio to issue a \"do not drink\" order that affected nearly 500,000 people for three days, and more than 100 fell sick. By 2021, the US issued nearly 1,700 HAB-related health warnings, and HABs are now a problem in all 50 states. Other countries face it too: a 2019 toxic bloom in Norway killed millions of salmon, and Scotland's shellfish industry loses 15% of turnover each year. People exposed to these toxins can suffer rashes, fevers, and liver or kidney damage, though experts note blooms may last longer as the world warms. Solutions include restoring floodplains, paying farmers for better practices, and using floating solar panels to block sunlight.",
+  "sentences": [
+    "Harmful algal blooms (HABs) happen when certain algae grow very quickly because extra nutrients, like nitrogen and phosphorus from farm fertilizer and human sewage, wash into rivers, lakes, and the sea.",
+    "Many types of algae can turn toxic at this scale, and rising temperatures make the problem worse.",
+    "The numbers show how serious it has become.",
+    "In 2014, a bloom on Lake Erie forced Toledo, Ohio to issue a \"do not drink\" order that affected nearly 500,000 people for three days, and more than 100 fell sick.",
+    "By 2021, the US issued nearly 1,700 HAB-related health warnings, and HABs are now a problem in all 50 states.",
+    "Other countries face it too: a 2019 toxic bloom in Norway killed millions of salmon, and Scotland's shellfish industry loses 15% of turnover each year.",
+    "People exposed to these toxins can suffer rashes, fevers, and liver or kidney damage, though experts note blooms may last longer as the world warms.",
+    "Solutions include restoring floodplains, paying farmers for better practices, and using floating solar panels to block sunlight."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Toledo's tap water in 2014?",
+      "options": [
+        "Almost 500,000 people could not drink it for three days.",
+        "The city had no water for three weeks.",
+        "Scientists found that the water was safe to drink.",
+        "Millions of salmon died in the city."
+      ],
+      "answer": "Almost 500,000 people could not drink it for three days."
+    },
+    {
+      "question": "Why do harmful algal blooms grow so quickly, according to the summary?",
+      "options": [
+        "Extra nutrients from farm fertilizer and human sewage wash into the water.",
+        "Less sunlight reaches the water because floating solar panels block it.",
+        "Farmers stop using nitrogen and phosphorus near rivers and lakes.",
+        "Cooler temperatures make every type of algae grow more quickly."
+      ],
+      "answer": "Extra nutrients from farm fertilizer and human sewage wash into the water."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230110-the-pollution-causing-harmful-algal-blooms"
+}

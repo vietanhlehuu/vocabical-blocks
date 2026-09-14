@@ -1,0 +1,41 @@
+{
+  "title": "The mysterious pairs of planets we still can't explain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the Orion Nebula, a cloud of dust and gas about 1,500 light years from Earth, scientists using the James Webb Space Telescope (JWST) found something surprising: pairs of Jupiter-sized planets floating through space with no star to orbit. Mark McCaughrean and Samuel Pearson discovered 42 pairs of these objects, plus one group of three. They call them Jupiter Mass Binary Objects, or Jumbos. Their masses range from half of Jupiter's mass up to 13 times that of Jupiter. Astronomers are confused because planets should form around stars, and two ejected planets would rarely stay together as a pair. Some researchers think pairs of planets could be thrown out of a star system together under just the right conditions. Others believe Jumbos form directly from collapsing clouds of gas, like stars do. A few astronomers even wonder if some might be dim stars disguised by dust. New observations with JWST and radio telescopes may help solve the mystery.",
+  "sentences": [
+    "In the Orion Nebula, a cloud of dust and gas about 1,500 light years from Earth, scientists using the James Webb Space Telescope (JWST) found something surprising: pairs of Jupiter-sized planets floating through space with no star to orbit.",
+    "Mark McCaughrean and Samuel Pearson discovered 42 pairs of these objects, plus one group of three.",
+    "They call them Jupiter Mass Binary Objects, or Jumbos.",
+    "Their masses range from half of Jupiter's mass up to 13 times that of Jupiter.",
+    "Astronomers are confused because planets should form around stars, and two ejected planets would rarely stay together as a pair.",
+    "Some researchers think pairs of planets could be thrown out of a star system together under just the right conditions.",
+    "Others believe Jumbos form directly from collapsing clouds of gas, like stars do.",
+    "A few astronomers even wonder if some might be dim stars disguised by dust.",
+    "New observations with JWST and radio telescopes may help solve the mystery."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in the Orion Nebula?",
+      "options": [
+        "42 pairs of planets floating without stars",
+        "42 stars orbiting one large planet",
+        "One cloud containing three young stars",
+        "A group of planets orbiting the Sun"
+      ],
+      "answer": "42 pairs of planets floating without stars"
+    },
+    {
+      "question": "Why are astronomers confused by the Jumbos?",
+      "options": [
+        "They are too bright to be seen by the JWST.",
+        "Planets should form around stars, and ejected planets would rarely remain together.",
+        "The objects are all larger than the Sun.",
+        "Scientists have found no possible way for gas clouds to collapse."
+      ],
+      "answer": "Planets should form around stars, and ejected planets would rarely remain together."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240522-the-mystery-of-orions-free-floating-giant-twin-planets"
+}

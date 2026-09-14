@@ -1,0 +1,53 @@
+{
+  "title": "What is longtermism?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In making the case for longtermism, the Oxford philosopher William MacAskill asks us to see humanity as an adolescent — most of its life lies ahead. An estimated 118 billion people have already lived, but vastly more may yet be born, so decisions made this century could shape civilization's entire trajectory. The moral core of the idea is modest enough: future people count, much as social movements taught us to count people distant from us in space. After all, nobody would accept \"they don't exist yet\" as a reason to ignore a genocide a thousand years out. The first practical priority is survival. Pandemics rank among the gravest threats — Metaculus currently puts the odds of one killing over 95% of humanity this century at almost 1% — and advances in biotechnology raise the parallel risk of engineered pathogens used as bioweapons. Kevin Esvelt of MIT founded the Nucleic Acid Observatory to monitor wastewater for emerging diseases, and champions far-UVC lighting that might sterilize rooms without harming people; groups like the Oxford Pandemic Sciences Institute and the start-up Alvea are pushing vaccine readiness too. But survival isn't everything: values matter, and advanced AI could entrench authoritarian power or, in the worst case, produce systems whose goals conflict with our own — hence efforts like Stuart Russell's Centre for Human-Compatible AI. MacAskill insists none of this shortchanges the present. The Biological Weapons Convention runs on less than the average McDonald's restaurant earns, and cutting fossil fuel pollution would save some of the 3.6 million people who die from it yearly. His book What We Owe the Future was due in September 2022.",
+  "sentences": [
+    "In making the case for longtermism, the Oxford philosopher William MacAskill asks us to see humanity as an adolescent — most of its life lies ahead.",
+    "An estimated 118 billion people have already lived, but vastly more may yet be born, so decisions made this century could shape civilization's entire trajectory.",
+    "The moral core of the idea is modest enough: future people count, much as social movements taught us to count people distant from us in space.",
+    "After all, nobody would accept \"they don't exist yet\" as a reason to ignore a genocide a thousand years out.",
+    "The first practical priority is survival.",
+    "Pandemics rank among the gravest threats — Metaculus currently puts the odds of one killing over 95% of humanity this century at almost 1% — and advances in biotechnology raise the parallel risk of engineered pathogens used as bioweapons.",
+    "Kevin Esvelt of MIT founded the Nucleic Acid Observatory to monitor wastewater for emerging diseases, and champions far-UVC lighting that might sterilize rooms without harming people; groups like the Oxford Pandemic Sciences Institute and the start-up Alvea are pushing vaccine readiness too.",
+    "But survival isn't everything: values matter, and advanced AI could entrench authoritarian power or, in the worst case, produce systems whose goals conflict with our own — hence efforts like Stuart Russell's Centre for Human-Compatible AI.",
+    "MacAskill insists none of this shortchanges the present.",
+    "The Biological Weapons Convention runs on less than the average McDonald's restaurant earns, and cutting fossil fuel pollution would save some of the 3.6 million people who die from it yearly.",
+    "His book What We Owe the Future was due in September 2022."
+  ],
+  "questions": [
+    {
+      "question": "What does longtermism say we should care about?",
+      "options": [
+        "People who will live in the future",
+        "Only people who are alive today",
+        "Animals that lived millions of years ago",
+        "The weather on other planets"
+      ],
+      "answer": "People who will live in the future"
+    },
+    {
+      "question": "Why are researchers monitoring wastewater, according to the summary?",
+      "options": [
+        "To measure how much clean energy people use",
+        "To find new diseases as early as possible",
+        "To predict which people will support longtermism",
+        "To test whether AI can replace human researchers"
+      ],
+      "answer": "To find new diseases as early as possible"
+    },
+    {
+      "question": "How does MacAskill respond to the concern that focusing on humanity’s long-term future shortchanges people who are alive now?",
+      "options": [
+        "He says future-focused work can also protect people today, such as by reducing fossil-fuel pollution.",
+        "He says present-day problems should be ignored until humanity has survived for another 700,000 years.",
+        "He says only advanced AI research can help both future people and people alive today.",
+        "He says protecting the future matters more because current people are less important morally."
+      ],
+      "answer": "He says future-focused work can also protect people today, such as by reducing fossil-fuel pollution."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220805-what-is-longtermism-and-why-does-it-matter"
+}

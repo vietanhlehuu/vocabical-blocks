@@ -1,0 +1,52 @@
+{
+  "title": "The 'typhoon-proof' wind farms powering China's coast",
+  "introduction": null,
+  "language": "en",
+  "main_content": "China is racing to build offshore wind farms that can both withstand tropical cyclones and harvest their energy — a challenge born of geography, since the same coastline that faces typhoons from May to November also has some of the world's best offshore wind resources. Guangdong alone holds about 15% of all offshore turbines worldwide, and the country plans to connect roughly 170 GW of new offshore capacity over the next decade, about 60% of it in typhoon-prone waters. The stakes are high. Super typhoon Saomei wrecked 27 turbines in Zhejiang in 2006, causing $70m (£52m) in losses, yet a typical Chinese offshore farm should expect at least 100 typhoons over its 25-year life. Standards exist — China's \"typhoon-type\" benchmark requires surviving 198km/h (123mph) average winds for 10 minutes, and the IEC's \"typhoon-class\" guideline calls for 205km/h (127mph) sustained winds plus 290km/h (180mph) gusts — though neither is mandatory. Innovation runs deep: Mingyang's OceanX, a floating platform with two counter-rotating turbines that produce 4.29% more electricity than one equivalent turbine, rode out winds of 152km/h (94mph) during Ragasa on ultra-high-performance concrete four times tougher than normal. Goldwind's carbon-fiber turbines generated 2.1 GWh through typhoon Yagi, guided by early-warning systems. Still, failures persist: newly installed turbines at a seaside farm in Wenchang snapped during Yagi's 223km/h (139mph) gusts because they weren't yet connected to power, and at least five machines collapsed in Yangjiang during Ragasa, which could cost up to 468 million yuan ($66m). Researchers also warn of \"rapid intensification\" — a 2023 paper found typhoons intensifying quickly near the coast tripled between 1980 and 2020 — and see promise in flexible \"downwind\" blades inspired by palm trees. Experts like Xiaoli Guo Larsén call the whole endeavor a fascinating engineering challenge: destructive storms, yes, but also an opportunity to build the ultimate turbines.",
+  "sentences": [
+    "China is racing to build offshore wind farms that can both withstand tropical cyclones and harvest their energy — a challenge born of geography, since the same coastline that faces typhoons from May to November also has some of the world's best offshore wind resources.",
+    "Guangdong alone holds about 15% of all offshore turbines worldwide, and the country plans to connect roughly 170 GW of new offshore capacity over the next decade, about 60% of it in typhoon-prone waters.",
+    "The stakes are high.",
+    "Super typhoon Saomei wrecked 27 turbines in Zhejiang in 2006, causing $70m (£52m) in losses, yet a typical Chinese offshore farm should expect at least 100 typhoons over its 25-year life.",
+    "Standards exist — China's \"typhoon-type\" benchmark requires surviving 198km/h (123mph) average winds for 10 minutes, and the IEC's \"typhoon-class\" guideline calls for 205km/h (127mph) sustained winds plus 290km/h (180mph) gusts — though neither is mandatory.",
+    "Innovation runs deep: Mingyang's OceanX, a floating platform with two counter-rotating turbines that produce 4.29% more electricity than one equivalent turbine, rode out winds of 152km/h (94mph) during Ragasa on ultra-high-performance concrete four times tougher than normal.",
+    "Goldwind's carbon-fiber turbines generated 2.1 GWh through typhoon Yagi, guided by early-warning systems.",
+    "Still, failures persist: newly installed turbines at a seaside farm in Wenchang snapped during Yagi's 223km/h (139mph) gusts because they weren't yet connected to power, and at least five machines collapsed in Yangjiang during Ragasa, which could cost up to 468 million yuan ($66m).",
+    "Researchers also warn of \"rapid intensification\" — a 2023 paper found typhoons intensifying quickly near the coast tripled between 1980 and 2020 — and see promise in flexible \"downwind\" blades inspired by palm trees.",
+    "Experts like Xiaoli Guo Larsén call the whole endeavor a fascinating engineering challenge: destructive storms, yes, but also an opportunity to build the ultimate turbines."
+  ],
+  "questions": [
+    {
+      "question": "When do typhoons usually come to southern China?",
+      "options": [
+        "From May to November",
+        "From January to March",
+        "Only during September",
+        "Throughout the entire year"
+      ],
+      "answer": "From May to November"
+    },
+    {
+      "question": "Why do companies follow strict standards when building wind turbines in China?",
+      "options": [
+        "Because storms can seriously damage turbines",
+        "Because turbines must be built only on land",
+        "Because international guidelines ban offshore wind farms",
+        "Because storms make turbines produce too much electricity"
+      ],
+      "answer": "Because storms can seriously damage turbines"
+    },
+    {
+      "question": "What makes China's offshore wind project both especially difficult and especially promising?",
+      "options": [
+        "The same coastline has powerful typhoons but also excellent offshore wind resources",
+        "The country has no storms, so turbines must create their own strong winds",
+        "The best wind resources are far inland, while all typhoons stay at sea",
+        "The turbines are easy to build because storms make offshore conditions calm"
+      ],
+      "answer": "The same coastline has powerful typhoons but also excellent offshore wind resources"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251006-the-typhoon-proof-wind-farms-powering-chinas-coast"
+}

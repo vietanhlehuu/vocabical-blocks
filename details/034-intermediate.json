@@ -1,0 +1,44 @@
+{
+  "title": "How period trackers share your private details",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Period tracker apps may share your private health information, according to new research from the Mozilla Foundation. Mozilla tested six popular apps: Flo, Clue, Stardust, Spot On, Period Calendar and Euki. Stardust was the only app found sending detailed reproductive health data to another company. It passes information about pregnancy status, birth control, moods and symptoms to a data company called RudderStack, which isn't named in the app's privacy policy. A Stardust spokesperson says RudderStack works only as a technical pipeline and is contractually prohibited from selling or using the data. Still, many of the apps send ID numbers to advertising platforms run by Google, Meta, Microsoft and TikTok. This is usually legal. But experts worry the data could be used in criminal cases, especially since the US Supreme Court overturned federal abortion protections in 2022. Police have already obtained other kinds of data from tech companies and used it against women. There's good news too: Mozilla says most apps don't share health details, and some have improved. Euki is the only app Mozilla recommends without reservations. It keeps everything on your device, doesn't need an account, and even has a decoy feature showing fake information if someone snoops.",
+  "sentences": [
+    "Period tracker apps may share your private health information, according to new research from the Mozilla Foundation.",
+    "Mozilla tested six popular apps: Flo, Clue, Stardust, Spot On, Period Calendar and Euki.",
+    "Stardust was the only app found sending detailed reproductive health data to another company.",
+    "It passes information about pregnancy status, birth control, moods and symptoms to a data company called RudderStack, which isn't named in the app's privacy policy.",
+    "A Stardust spokesperson says RudderStack works only as a technical pipeline and is contractually prohibited from selling or using the data.",
+    "Still, many of the apps send ID numbers to advertising platforms run by Google, Meta, Microsoft and TikTok.",
+    "This is usually legal.",
+    "But experts worry the data could be used in criminal cases, especially since the US Supreme Court overturned federal abortion protections in 2022.",
+    "Police have already obtained other kinds of data from tech companies and used it against women.",
+    "There's good news too: Mozilla says most apps don't share health details, and some have improved.",
+    "Euki is the only app Mozilla recommends without reservations.",
+    "It keeps everything on your device, doesn't need an account, and even has a decoy feature showing fake information if someone snoops."
+  ],
+  "questions": [
+    {
+      "question": "Which app does Mozilla say is the best choice?",
+      "options": [
+        "Euki",
+        "Flo",
+        "Stardust",
+        "Spot On"
+      ],
+      "answer": "Euki"
+    },
+    {
+      "question": "Why are experts worried that period-tracking app data could cause problems for users?",
+      "options": [
+        "The data could be used in criminal cases.",
+        "The apps could stop working after one year.",
+        "The data could make advertisements disappear.",
+        "The apps could prevent users from creating accounts."
+      ],
+      "answer": "The data could be used in criminal cases."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260715-how-period-trackers-share-womens-private-details"
+}

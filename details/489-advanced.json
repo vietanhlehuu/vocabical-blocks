@@ -1,0 +1,49 @@
+{
+  "title": "The robot aircraft with a nightmarish nuclear mission",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When the United States detonated two nuclear bombs at Bikini Atoll in July 1946 — Operation Crossroads' airborne and underwater tests, run by a task force of more than 42,000 personnel, 250 ships, and 150 aircraft — the blast and radiation posed obvious risks to any crewed observer. The solution was a fleet of freshly built Grumman Hellcats and Boeing B-17 Flying Fortresses that had been 'droned' with radio-controlled instruments and, in the B-17s, television cameras, letting controllers fly them from a nearby control aircraft or a truck on the ground. Their guns and bombs gave way to air scoops, collection bags, filter boxes, Geiger counters, and radio-commanded cameras. The drones flew east to west through and above the mushroom clouds at altitudes from 10,000ft to 28,000ft (3,040 to 8,534m); only when the second cloud rose lower than expected did some fail to detect radiation. There were close calls — one Hellcat's controls failed, another emerged white with ice, and a control plane nearly strayed into the billowing cloud — yet the operation marked the first all-pilotless B-17 takeoffs, flights, and landings, with only minor damage: blown-in doors and windows, and one bomber overrunning its landing after its brakes were damaged. Smithsonian curator Roger Connor notes these tests established the Cold War paradigm of using drones for missions too 'dull, dirty, or dangerous' for other aircraft; two B-17s then flew 2,174 miles (3,500km) from Hawaii to California, setting an unmanned flight record. Cornell professor Sarah Kreps cites estimates suggesting the work accelerated drone development by at least a year, though she sees it as one data point in a century-long, punctuated evolution — a largely forgotten lineage that Connor says still works 'in the shadows,' deliberately unpublicized.",
+  "sentences": [
+    "When the United States detonated two nuclear bombs at Bikini Atoll in July 1946 — Operation Crossroads' airborne and underwater tests, run by a task force of more than 42,000 personnel, 250 ships, and 150 aircraft — the blast and radiation posed obvious risks to any crewed observer.",
+    "The solution was a fleet of freshly built Grumman Hellcats and Boeing B-17 Flying Fortresses that had been 'droned' with radio-controlled instruments and, in the B-17s, television cameras, letting controllers fly them from a nearby control aircraft or a truck on the ground.",
+    "Their guns and bombs gave way to air scoops, collection bags, filter boxes, Geiger counters, and radio-commanded cameras.",
+    "The drones flew east to west through and above the mushroom clouds at altitudes from 10,000ft to 28,000ft (3,040 to 8,534m); only when the second cloud rose lower than expected did some fail to detect radiation.",
+    "There were close calls — one Hellcat's controls failed, another emerged white with ice, and a control plane nearly strayed into the billowing cloud — yet the operation marked the first all-pilotless B-17 takeoffs, flights, and landings, with only minor damage: blown-in doors and windows, and one bomber overrunning its landing after its brakes were damaged.",
+    "Smithsonian curator Roger Connor notes these tests established the Cold War paradigm of using drones for missions too 'dull, dirty, or dangerous' for other aircraft; two B-17s then flew 2,174 miles (3,500km) from Hawaii to California, setting an unmanned flight record.",
+    "Cornell professor Sarah Kreps cites estimates suggesting the work accelerated drone development by at least a year, though she sees it as one data point in a century-long, punctuated evolution — a largely forgotten lineage that Connor says still works 'in the shadows,' deliberately unpublicized."
+  ],
+  "questions": [
+    {
+      "question": "Why did the military use remote-controlled planes at Bikini Atoll?",
+      "options": [
+        "The bombs were too dangerous for normal planes to watch.",
+        "The military had no pilots available after the war.",
+        "The planes were too small to carry human pilots.",
+        "Scientists wanted to test planes made for peaceful travel."
+      ],
+      "answer": "The bombs were too dangerous for normal planes to watch."
+    },
+    {
+      "question": "What equipment replaced the drones' guns and bombs during Operation Crossroads?",
+      "options": [
+        "Geiger counters, air scoops, filter boxes, and cameras",
+        "Extra engines, fuel tanks, and stronger landing gear",
+        "Radar systems, machine guns, and underwater microphones",
+        "Passenger seats, medical kits, and emergency parachutes"
+      ],
+      "answer": "Geiger counters, air scoops, filter boxes, and cameras"
+    },
+    {
+      "question": "Which statement best captures the historical significance of the Bikini tests according to the advanced summary?",
+      "options": [
+        "They established drones as useful for missions too dull, dirty, or dangerous for people, while also representing one stage in a much longer and uneven development.",
+        "They immediately created the complete drone technology used by all modern militaries and ended further development.",
+        "They were mainly a failed experiment because most drones could not detect radiation and suffered extensive damage.",
+        "They mattered only because they set a flight record, with no important effect on how drones were later used."
+      ],
+      "answer": "They established drones as useful for missions too dull, dirty, or dangerous for people, while also representing one stage in a much longer and uneven development."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231009-the-robot-aircraft-with-a-nightmarish-nuclear-mission"
+}

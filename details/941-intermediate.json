@@ -1,0 +1,43 @@
+{
+  "title": "The builder who changed how the world keeps time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "William Willett was a builder from Chislehurst, a suburb in south-east London. One summer morning in 1905, while riding his horse, he noticed how many curtains stayed closed against the sunlight. His solution was simple: move the clocks forward before each summer. In 1907 he self-published a pamphlet called Waste of Daylight, which proposed advancing time by four 20-minute steps in April and moving it back in September. He argued this would cut lighting costs and give people more free time. Politicians such as David Lloyd George and Winston Churchill supported him, but Prime Minister Herbert Asquith opposed the plan, and a bill failed narrowly in 1909. Willett kept campaigning until he died of influenza in 1915. A year later, wartime coal shortages changed everything. Britain needed longer evenings to save coal, and after Germany passed its own law on 30 April 1916, Britain followed with its Summer Time Act on 17 May. People still argue about clock changes: supporters say they save energy and reduce accidents, while critics mention dark mornings and disrupted sleep. Today about a quarter of the world's 7.4 billion people still use daylight saving time.",
+  "sentences": [
+    "William Willett was a builder from Chislehurst, a suburb in south-east London.",
+    "One summer morning in 1905, while riding his horse, he noticed how many curtains stayed closed against the sunlight.",
+    "His solution was simple: move the clocks forward before each summer.",
+    "In 1907 he self-published a pamphlet called Waste of Daylight, which proposed advancing time by four 20-minute steps in April and moving it back in September.",
+    "He argued this would cut lighting costs and give people more free time.",
+    "Politicians such as David Lloyd George and Winston Churchill supported him, but Prime Minister Herbert Asquith opposed the plan, and a bill failed narrowly in 1909.",
+    "Willett kept campaigning until he died of influenza in 1915.",
+    "A year later, wartime coal shortages changed everything.",
+    "Britain needed longer evenings to save coal, and after Germany passed its own law on 30 April 1916, Britain followed with its Summer Time Act on 17 May.",
+    "People still argue about clock changes: supporters say they save energy and reduce accidents, while critics mention dark mornings and disrupted sleep.",
+    "Today about a quarter of the world's 7.4 billion people still use daylight saving time."
+  ],
+  "questions": [
+    {
+      "question": "Why did Britain move its clocks forward in 1916?",
+      "options": [
+        "To save coal during the war",
+        "To give miners shorter working days",
+        "To follow a plan by William Willett that had become law",
+        "To make summer mornings brighter"
+      ],
+      "answer": "To save coal during the war"
+    },
+    {
+      "question": "What change did William Willett propose in his 1907 pamphlet, Waste of Daylight?",
+      "options": [
+        "Four 20-minute advances in April, reversed in September",
+        "A one-hour advance every morning during summer",
+        "A two-hour advance in April, with no change in September",
+        "Four 20-minute delays in April, reversed in September"
+      ],
+      "answer": "Four 20-minute advances in April, reversed in September"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160310-the-builder-who-changed-how-the-world-keeps-time"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Is a vegan diet healthy for children?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Raising vegan children is possible, but the science says it takes real planning — and India's ancient meat-free cooking traditions may offer useful lessons. In 2010, Ashish Kumar Jain, then 28 and working as an IT professional in the UK, saw a video about the dairy industry's treatment of calves; he and his wife went vegan and raised their daughter Arul in Indore, in the central Indian state of Madhya Pradesh. She's now a healthy 11-year-old and a vegan advocate herself. India's example matters because an estimated 400 million Indians — 39% of the population — identify as vegetarian, versus roughly 5% in the US, and its plant-centered cuisine adapts readily to vegan needs. The stakes for children are higher than for adults: professor Mary Fewtrell of University College London notes that infants need maximum nutrients and energy in small volumes, and misguided veganism has caused rare tragedies — a Milan toddler removed from his parents in 2016 over dangerously low calcium, and a Belgian couple convicted in 2017 after their seven-month-old died from dehydration and malnourishment on vegetable milk. The key evidence comes from a 2021 study in the American Journal of Clinical Nutrition comparing 52 vegan, 63 vegetarian, and 72 omnivorous Polish children aged 5-10. The vegans were leaner with better cardiovascular markers such as lower cholesterol — potentially lowering heart disease risk later — but were 3cm (1.2in) shorter on average, with less fat mass, possible later puberty, and lower bone mineral density. Co-author Jonathan Wells calls shortness no cause for alarm, since later puberty can extend growing years, but flags bone density as genuinely concerning because it peaks by the early 20s; instead of cardiovascular disease, these children may face bone disease like osteoporosis as they age. Notably, vegetarians ate more junk food and had the highest calcium intake, while nearly a third of plant-based children received no B12 supplementation at all. The Academy of Nutrition and Dietetics says well-planned vegan diets work for all life stages provided B12 is covered, and dietitians recommend protein-rich traditional foods — millets, lentils, beans, tofu — with about 1g of protein per kilogram of body weight. A meat-based diet carries its own mixed evidence around hormones in milk, which researchers say warrants more study in children.",
+  "sentences": [
+    "Raising vegan children is possible, but the science says it takes real planning — and India's ancient meat-free cooking traditions may offer useful lessons.",
+    "In 2010, Ashish Kumar Jain, then 28 and working as an IT professional in the UK, saw a video about the dairy industry's treatment of calves; he and his wife went vegan and raised their daughter Arul in Indore, in the central Indian state of Madhya Pradesh.",
+    "She's now a healthy 11-year-old and a vegan advocate herself.",
+    "India's example matters because an estimated 400 million Indians — 39% of the population — identify as vegetarian, versus roughly 5% in the US, and its plant-centered cuisine adapts readily to vegan needs.",
+    "The stakes for children are higher than for adults: professor Mary Fewtrell of University College London notes that infants need maximum nutrients and energy in small volumes, and misguided veganism has caused rare tragedies — a Milan toddler removed from his parents in 2016 over dangerously low calcium, and a Belgian couple convicted in 2017 after their seven-month-old died from dehydration and malnourishment on vegetable milk.",
+    "The key evidence comes from a 2021 study in the American Journal of Clinical Nutrition comparing 52 vegan, 63 vegetarian, and 72 omnivorous Polish children aged 5-10.",
+    "The vegans were leaner with better cardiovascular markers such as lower cholesterol — potentially lowering heart disease risk later — but were 3cm (1.2in) shorter on average, with less fat mass, possible later puberty, and lower bone mineral density.",
+    "Co-author Jonathan Wells calls shortness no cause for alarm, since later puberty can extend growing years, but flags bone density as genuinely concerning because it peaks by the early 20s; instead of cardiovascular disease, these children may face bone disease like osteoporosis as they age.",
+    "Notably, vegetarians ate more junk food and had the highest calcium intake, while nearly a third of plant-based children received no B12 supplementation at all.",
+    "The Academy of Nutrition and Dietetics says well-planned vegan diets work for all life stages provided B12 is covered, and dietitians recommend protein-rich traditional foods — millets, lentils, beans, tofu — with about 1g of protein per kilogram of body weight.",
+    "A meat-based diet carries its own mixed evidence around hormones in milk, which researchers say warrants more study in children."
+  ],
+  "questions": [
+    {
+      "question": "What do children need from pills or special foods?",
+      "options": [
+        "Vitamin C",
+        "Extra calcium",
+        "Vitamin B12",
+        "More cholesterol"
+      ],
+      "answer": "Vitamin B12"
+    },
+    {
+      "question": "What did the researchers identify as the concerning finding in the vegan group?",
+      "options": [
+        "They had higher blood cholesterol.",
+        "They had lower bone mineral density.",
+        "They ate more junk food than the vegetarian children.",
+        "They received too much vitamin B12 from fortified foods."
+      ],
+      "answer": "They had lower bone mineral density."
+    },
+    {
+      "question": "Why did the study's co-author view the vegan children's shorter average height as less alarming than their lower bone mineral density?",
+      "options": [
+        "Shorter children can usually gain more weight during adolescence.",
+        "Later puberty may allow them to keep growing for longer, while bone density peaks by the early 20s.",
+        "Lower bone density is linked to better cardiovascular health in adulthood.",
+        "The study found that shorter children had higher calcium intake."
+      ],
+      "answer": "Later puberty may allow them to keep growing for longer, while bone density peaks by the early 20s."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220525-is-a-vegan-diet-healthy-for-kids"
+}

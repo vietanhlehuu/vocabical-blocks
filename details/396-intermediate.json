@@ -1,0 +1,40 @@
+{
+  "title": "Exploding craters and overflowing landfills are unexpected sources of methane",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new satellite now watches for methane leaks from oil and gas fields, but the problem goes far beyond fossil fuels. Methane drives 20-30% of the warming the planet has seen, and over 20 years it traps more than 80 times as much heat as CO2, even though it does not last as long. Human activities cause 60% of emissions, while natural sources make up the rest. In Siberia's Yamal and Gyda peninsulas, giant craters have exploded open, possibly when gas builds up under thawing permafrost, though scientists are not sure exactly why they form. Glaciers hide surprises too: a 2023 study found methane levels up to 250 times higher than the air in meltwater from three glaciers in Canada's Yukon territory. Dams release almost one billion tonnes of CO2-equivalent methane each year from rotting matter at the bottom of reservoirs, and a UK company called Bluemethane wants to capture it as fuel. Farming remains the largest human source, with cattle a big part of it, but cutting these emissions is hard because governments avoid telling people what to eat, and public records of livestock sites are so scarce that satellites often don't know where to look. One simple fix exists for landfills: composting food scraps instead of throwing them away.",
+  "sentences": [
+    "A new satellite now watches for methane leaks from oil and gas fields, but the problem goes far beyond fossil fuels.",
+    "Methane drives 20-30% of the warming the planet has seen, and over 20 years it traps more than 80 times as much heat as CO2, even though it does not last as long.",
+    "Human activities cause 60% of emissions, while natural sources make up the rest.",
+    "In Siberia's Yamal and Gyda peninsulas, giant craters have exploded open, possibly when gas builds up under thawing permafrost, though scientists are not sure exactly why they form.",
+    "Glaciers hide surprises too: a 2023 study found methane levels up to 250 times higher than the air in meltwater from three glaciers in Canada's Yukon territory.",
+    "Dams release almost one billion tonnes of CO2-equivalent methane each year from rotting matter at the bottom of reservoirs, and a UK company called Bluemethane wants to capture it as fuel.",
+    "Farming remains the largest human source, with cattle a big part of it, but cutting these emissions is hard because governments avoid telling people what to eat, and public records of livestock sites are so scarce that satellites often don't know where to look.",
+    "One simple fix exists for landfills: composting food scraps instead of throwing them away."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of the planet's warming so far is caused by methane?",
+      "options": [
+        "20-30%",
+        "5-10%",
+        "40-50%",
+        "60-70%"
+      ],
+      "answer": "20-30%"
+    },
+    {
+      "question": "Why is it difficult to reduce methane emissions from farming?",
+      "options": [
+        "Farming produces methane only during winter.",
+        "Governments avoid telling people what to eat, and livestock records are scarce.",
+        "Satellites can measure methane only over oceans.",
+        "Cattle produce less methane than most other human activities."
+      ],
+      "answer": "Governments avoid telling people what to eat, and livestock records are scarce."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240402-the-surprising-sources-of-methane"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Scientists are regrowing human teeth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists worldwide are harnessing regenerative medicine to regrow teeth rather than simply patching them, and demand is striking: biochemist Hannele Ruohola-Baker, associate director of the University of Washington Institute for Stem Cell and Regenerative Medicine, says people email her nearly every day begging to join her experiments. Some surveys suggest upwards of 70% of adults fear going to the dentist, yet some beg her for experiments stranger than any routine visit. The stakes go beyond appearance. While it was historically underappreciated, oral health is increasingly understood as key to systemic health: bacteria from gum disease have been linked to heart disease, respiratory infections, and Alzheimer's disease, and tooth loss is associated with more illness and earlier death. Current dentistry falls short. Fillings show wide variability in durability, lasting anywhere from about five to 20 years, and patients often endure repeated interventions because these fixes repair damage rather than restore biological function. Implants have their own flaws: lacking nerves, they let people unknowingly bite down hard enough to crack them, bacteria can attach to them, and artificial crowns need replacement after about 15 years at a cost that can reach thousands of dollars, depending on insurance. The research takes several forms. Anne George at the University of Illinois, Chicago, studies proteins that help dentine grow and mineralize, work that could one day prompt damaged teeth to repair cavity damage with new dentine on their own. Ruohola-Baker's team used chemical signals to turn stem cells into ameloblasts and odontoblasts, producing a tooth organoid that secretes enamel proteins; her long-term goal is embedding engineered cells in a patient's mouth and letting \"nature take care of the rest.\" At King's College London, Ana Angelova Volponi combined adult human gum cells with mouse tooth-forming cells to create a hybrid structure with developing roots. And Pamela Yelick of Tufts grew human-like teeth in Yucatan minipigs, pairing human dentine-forming cells with enamel-forming cells from unerupted teeth in discarded pig jaws; after three months, tooth-like structures developed at a rate close to natural pig teeth. Still, human trials remain years away. Experiments with non-human primates must happen first, requiring more research, time, and money. In the meantime, the work is teaching scientists how hard and soft tissues work together. Volponi is confident safe, sustainable regenerative dental solutions will eventually arrive: \"It's not very clear, but it's hopeful.\"",
+  "sentences": [
+    "Scientists worldwide are harnessing regenerative medicine to regrow teeth rather than simply patching them, and demand is striking: biochemist Hannele Ruohola-Baker, associate director of the University of Washington Institute for Stem Cell and Regenerative Medicine, says people email her nearly every day begging to join her experiments.",
+    "Some surveys suggest upwards of 70% of adults fear going to the dentist, yet some beg her for experiments stranger than any routine visit.",
+    "The stakes go beyond appearance.",
+    "While it was historically underappreciated, oral health is increasingly understood as key to systemic health: bacteria from gum disease have been linked to heart disease, respiratory infections, and Alzheimer's disease, and tooth loss is associated with more illness and earlier death.",
+    "Current dentistry falls short.",
+    "Fillings show wide variability in durability, lasting anywhere from about five to 20 years, and patients often endure repeated interventions because these fixes repair damage rather than restore biological function.",
+    "Implants have their own flaws: lacking nerves, they let people unknowingly bite down hard enough to crack them, bacteria can attach to them, and artificial crowns need replacement after about 15 years at a cost that can reach thousands of dollars, depending on insurance.",
+    "The research takes several forms.",
+    "Anne George at the University of Illinois, Chicago, studies proteins that help dentine grow and mineralize, work that could one day prompt damaged teeth to repair cavity damage with new dentine on their own.",
+    "Ruohola-Baker's team used chemical signals to turn stem cells into ameloblasts and odontoblasts, producing a tooth organoid that secretes enamel proteins; her long-term goal is embedding engineered cells in a patient's mouth and letting \"nature take care of the rest.\"",
+    "At King's College London, Ana Angelova Volponi combined adult human gum cells with mouse tooth-forming cells to create a hybrid structure with developing roots.",
+    "And Pamela Yelick of Tufts grew human-like teeth in Yucatan minipigs, pairing human dentine-forming cells with enamel-forming cells from unerupted teeth in discarded pig jaws; after three months, tooth-like structures developed at a rate close to natural pig teeth.",
+    "Still, human trials remain years away.",
+    "Experiments with non-human primates must happen first, requiring more research, time, and money.",
+    "In the meantime, the work is teaching scientists how hard and soft tissues work together.",
+    "Volponi is confident safe, sustainable regenerative dental solutions will eventually arrive: \"It's not very clear, but it's hopeful.\""
+  ],
+  "questions": [
+    {
+      "question": "How long do today's man-made fillings usually last?",
+      "options": [
+        "About five to 20 years",
+        "About three months",
+        "About 15 years",
+        "For a lifetime"
+      ],
+      "answer": "About five to 20 years"
+    },
+    {
+      "question": "Why do people often need repeated dental treatments even when fillings repair the visible damage?",
+      "options": [
+        "Because repairs fix damage rather than restore biological function",
+        "Because fillings always fall out after three months",
+        "Because dental problems are unrelated to biological function",
+        "Because scientists have stopped testing new treatments"
+      ],
+      "answer": "Because repairs fix damage rather than restore biological function"
+    },
+    {
+      "question": "What does the article imply about the long-term promise of regenerative dental research, despite the fact that human trials are still years away?",
+      "options": [
+        "The research is promising but will require more research, time, and money before it can become a safe solution",
+        "The research has already produced a safe and sustainable treatment for people",
+        "The research will mainly improve the appearance of teeth without affecting health",
+        "The research shows that artificial implants are already better than natural teeth"
+      ],
+      "answer": "The research is promising but will require more research, time, and money before it can become a safe solution"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260717-goodbye-implants-scientists-are-regrowing-teeth"
+}

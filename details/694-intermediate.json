@@ -1,0 +1,40 @@
+{
+  "title": "The subtle influence of the Moon on Earth's weather",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People have long watched the Moon for signs of weather changes, and science shows it really does affect Earth in subtle ways. Its gravity creates the daily tides, but its orbit also wobbles plus or minus 5 degrees relative to Earth's equator over an 18.6-year cycle, called the lunar nodal cycle, first documented in 1728. When the orbit lines up with the equator, tides grow larger. Nasa warns that rising sea levels combined with this cycle will cause a dramatic increase in high-tide floods during the 2030s — possibly four times more flooding from one decade to the next, according to scientist Benjamin Hamlington. Coastal wildlife is affected too. At the cycle's peak, frequent tides carry killifish into mosquito habitat, and these predators cut mosquito numbers; at the low point, mosquitoes get time to breed. Scientists also worry that repeated flooding could drown salt marshes, which serve as nurseries for more than 75% of all fishery species. Meanwhile, researchers report the Moon may even help predict El Niño events through its 18.6-year cycle.",
+  "sentences": [
+    "People have long watched the Moon for signs of weather changes, and science shows it really does affect Earth in subtle ways.",
+    "Its gravity creates the daily tides, but its orbit also wobbles plus or minus 5 degrees relative to Earth's equator over an 18.6-year cycle, called the lunar nodal cycle, first documented in 1728.",
+    "When the orbit lines up with the equator, tides grow larger.",
+    "Nasa warns that rising sea levels combined with this cycle will cause a dramatic increase in high-tide floods during the 2030s — possibly four times more flooding from one decade to the next, according to scientist Benjamin Hamlington.",
+    "Coastal wildlife is affected too.",
+    "At the cycle's peak, frequent tides carry killifish into mosquito habitat, and these predators cut mosquito numbers; at the low point, mosquitoes get time to breed.",
+    "Scientists also worry that repeated flooding could drown salt marshes, which serve as nurseries for more than 75% of all fishery species.",
+    "Meanwhile, researchers report the Moon may even help predict El Niño events through its 18.6-year cycle."
+  ],
+  "questions": [
+    {
+      "question": "What happens when the Moon lines up with Earth's equator?",
+      "options": [
+        "The tides get bigger.",
+        "The tides stop for one day.",
+        "The ocean becomes colder.",
+        "The Moon moves closer to Earth."
+      ],
+      "answer": "The tides get bigger."
+    },
+    {
+      "question": "Why do mosquito numbers decrease when the lunar nodal cycle reaches its peak?",
+      "options": [
+        "Frequent tides carry killifish into mosquito habitat, and these predators reduce mosquito numbers.",
+        "Higher temperatures prevent mosquito eggs from hatching.",
+        "The Moon's light scares adult mosquitoes away from the coast.",
+        "Salt marshes produce more food for fish during every low tide."
+      ],
+      "answer": "Frequent tides carry killifish into mosquito habitat, and these predators reduce mosquito numbers."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210820-the-subtle-influence-of-the-moon-on-earths-weather"
+}

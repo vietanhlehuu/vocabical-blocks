@@ -1,0 +1,54 @@
+{
+  "title": "The truth about whether you need less sleep as you get older",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The notion that we need less sleep as we get older is widely accepted wisdom, but the science tells a more complicated story. Up to half of older people report some kind of sleep disturbance, and roughly a quarter to a third experience insomnia — typically either trouble falling asleep at the start of the night or waking too early and being unable to get back to sleep. Poor sleep can have a long-term impact on the immune system, cause daytime sleepiness, and raise accident risk — so it matters whether older people genuinely need fewer hours or are simply being shortchanged by their own biology. One hypothesis holds that aging disrupts circadian rhythms, shifting the body clock earlier so people rise before they've had enough rest. A Russian study had 130 participants stay awake for an entire day and overnight in a lab while researchers tracked their self-reported sleepiness and slow-wave brain activity against a week of sleep diaries; older volunteers' sleepiness peaked at different times from the younger group's. Fresh data from Entrain, a University of Michigan app built to fight jet lag, drew sleep information from 5,000 users worldwide and showed the older cohort was homogenous — mostly early risers — while oddly, men in their 40s slept least. Researcher Arcady Putilov suggests two mechanisms: the processes behind slow-wave sleep weaken in middle age, and circadian signals like body-temperature changes and melatonin release fade later on. Counterintuitively, a Brigham Women's Hospital study where participants could sleep 16 hours a day found 60-to-72-year-olds averaged just 7.5 hours versus nearly nine for 18-to-32-year-olds — though sleep debt or body clocks could explain the gap. And when researchers at the University of Surrey deliberately deprived older adults of deep sleep by blasting noise whenever slow-wave activity appeared, the tired seniors napped just as readily as the young, hinting they can sleep fine when they truly need it. After reviewing 320 studies, an expert panel convened by the National Sleep Foundation recommends seven to nine hours nightly for adults up to 64 and seven to eight hours for those over 65. Yet the circadian-shift theory seems compelling too, so it's not yet possible to call the 'less sleep' idea a myth. What's clear is that lying awake unrefreshed through long mornings deserves serious attention — and a Cochrane review found cognitive behavioral therapy can help adults over 60 and is worth doctors considering before sleeping pills.",
+  "sentences": [
+    "The notion that we need less sleep as we get older is widely accepted wisdom, but the science tells a more complicated story.",
+    "Up to half of older people report some kind of sleep disturbance, and roughly a quarter to a third experience insomnia — typically either trouble falling asleep at the start of the night or waking too early and being unable to get back to sleep.",
+    "Poor sleep can have a long-term impact on the immune system, cause daytime sleepiness, and raise accident risk — so it matters whether older people genuinely need fewer hours or are simply being shortchanged by their own biology.",
+    "One hypothesis holds that aging disrupts circadian rhythms, shifting the body clock earlier so people rise before they've had enough rest.",
+    "A Russian study had 130 participants stay awake for an entire day and overnight in a lab while researchers tracked their self-reported sleepiness and slow-wave brain activity against a week of sleep diaries; older volunteers' sleepiness peaked at different times from the younger group's.",
+    "Fresh data from Entrain, a University of Michigan app built to fight jet lag, drew sleep information from 5,000 users worldwide and showed the older cohort was homogenous — mostly early risers — while oddly, men in their 40s slept least.",
+    "Researcher Arcady Putilov suggests two mechanisms: the processes behind slow-wave sleep weaken in middle age, and circadian signals like body-temperature changes and melatonin release fade later on.",
+    "Counterintuitively, a Brigham Women's Hospital study where participants could sleep 16 hours a day found 60-to-72-year-olds averaged just 7.5 hours versus nearly nine for 18-to-32-year-olds — though sleep debt or body clocks could explain the gap.",
+    "And when researchers at the University of Surrey deliberately deprived older adults of deep sleep by blasting noise whenever slow-wave activity appeared, the tired seniors napped just as readily as the young, hinting they can sleep fine when they truly need it.",
+    "After reviewing 320 studies, an expert panel convened by the National Sleep Foundation recommends seven to nine hours nightly for adults up to 64 and seven to eight hours for those over 65.",
+    "Yet the circadian-shift theory seems compelling too, so it's not yet possible to call the 'less sleep' idea a myth.",
+    "What's clear is that lying awake unrefreshed through long mornings deserves serious attention — and a Cochrane review found cognitive behavioral therapy can help adults over 60 and is worth doctors considering before sleeping pills."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists think changes with age and may make older people wake too early?",
+      "options": [
+        "The body clock",
+        "The immune system",
+        "The number of brain cells",
+        "The need for food"
+      ],
+      "answer": "The body clock"
+    },
+    {
+      "question": "What pattern did the University of Michigan's Entrain app data show for most older users?",
+      "options": [
+        "They woke late and went to bed late.",
+        "They woke early and went to bed early.",
+        "They slept at exactly the same times as younger users.",
+        "They stayed awake all day and night."
+      ],
+      "answer": "They woke early and went to bed early."
+    },
+    {
+      "question": "What is the most justified interpretation of the evidence about older adults' apparently shorter sleep?",
+      "options": [
+        "Older adults definitely need fewer hours because aging permanently reduces their ability to sleep.",
+        "The shorter sleep proves that older adults are healthier than younger adults.",
+        "It may reflect earlier body clocks or accumulated sleep debt, not necessarily a genuinely lower need for sleep.",
+        "Older adults cannot sleep during the day, even when they are severely tired."
+      ],
+      "answer": "It may reflect earlier body clocks or accumulated sleep debt, not necessarily a genuinely lower need for sleep."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160516-the-truth-about-whether-you-need-less-sleep-as-you-get-older"
+}

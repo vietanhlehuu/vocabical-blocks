@@ -1,0 +1,40 @@
+{
+  "title": "Your old phone is full of untapped precious metals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every smartphone contains small amounts of precious metals. A typical iPhone is estimated to hold around 0.034g of gold, 0.34g of silver, 0.015g of palladium, and less than one-thousandth of a gram of platinum, plus about 25g of aluminum and 15g of copper. These amounts seem tiny, but more than two billion people own smartphones, so the total adds up fast. In fact, one metric ton of iPhones would deliver 300 times more gold than a ton of gold ore, and 6.5 times more silver than a ton of silver ore. The problem is that users upgrade roughly every 11 months, yet barely 10% of old phones get recycled. Much of this e-waste ends up dumped in countries such as China, where poorly paid workers and children break electronics apart using dangerous chemicals. In Guiyu, a town in southeastern China, e-waste has caused health problems and polluted soil, rivers, and air. Materials scientist Veena Sahajwalla from the University of New South Wales offers one answer: small \"micro-factories\" that smash phones apart, recover circuit boards with a robotic arm, and extract valuable metals in a tiny furnace — all inside something the size of a shipping container.",
+  "sentences": [
+    "Every smartphone contains small amounts of precious metals.",
+    "A typical iPhone is estimated to hold around 0.034g of gold, 0.34g of silver, 0.015g of palladium, and less than one-thousandth of a gram of platinum, plus about 25g of aluminum and 15g of copper.",
+    "These amounts seem tiny, but more than two billion people own smartphones, so the total adds up fast.",
+    "In fact, one metric ton of iPhones would deliver 300 times more gold than a ton of gold ore, and 6.5 times more silver than a ton of silver ore.",
+    "The problem is that users upgrade roughly every 11 months, yet barely 10% of old phones get recycled.",
+    "Much of this e-waste ends up dumped in countries such as China, where poorly paid workers and children break electronics apart using dangerous chemicals.",
+    "In Guiyu, a town in southeastern China, e-waste has caused health problems and polluted soil, rivers, and air.",
+    "Materials scientist Veena Sahajwalla from the University of New South Wales offers one answer: small \"micro-factories\" that smash phones apart, recover circuit boards with a robotic arm, and extract valuable metals in a tiny furnace — all inside something the size of a shipping container."
+  ],
+  "questions": [
+    {
+      "question": "What does Veena Sahajwalla want to build?",
+      "options": [
+        "Small factories that safely recover metals from old phones",
+        "A new phone every 11 months",
+        "A shipping company for e-waste",
+        "A factory that makes more aluminum"
+      ],
+      "answer": "Small factories that safely recover metals from old phones"
+    },
+    {
+      "question": "Why can the small amounts of precious metals in individual smartphones become valuable when considered across all smartphones?",
+      "options": [
+        "Because more than two billion smartphones make the total amount add up quickly",
+        "Because each smartphone contains a full kilogram of gold",
+        "Because users keep their phones for many years before replacing them",
+        "Because recycling centers add precious metals to old phones"
+      ],
+      "answer": "Because more than two billion smartphones make the total amount add up quickly"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20161017-your-old-phone-is-full-of-precious-metals"
+}

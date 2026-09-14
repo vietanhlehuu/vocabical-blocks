@@ -1,0 +1,54 @@
+{
+  "title": "How your microbiome can improve your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When antibiotics failed to cure Amanda Kabage's mysterious gastrointestinal illness in 2012, she took matters into her own hands, tracking down a University of Minnesota researcher and persuading him to let her into a trial of an experimental treatment. She had spent months losing weight (20lbs, or 9kg) before being diagnosed with C. diff, a bacterium that turns toxic when it grows unchecked, often after strong antibiotics wreck the gut's ecosystem. A recent review put the global burden at roughly 323 cases per 100,000 people, some 25 million cases worldwide, and over 20% of cases now involve antibiotic-resistant bacteria. Yet two weeks after her 2013 fecal microbiota transplantation, Kabage was fully recovered after 14 months of suffering. Her story captures how far thinking has shifted: the trillions of microbes we host help digest food, fend off pathogens, and shape our wellbeing, and researchers hope to harness them deliberately. The idea is ancient, but FMT only re-entered modern medicine in 1958, and Alexander Khoruts' work standardizing frozen stool preparations made it practical. OpenBiome, founded in 2011, has supplied more than 60,000 treatments, screening donors like a \"blood bank for stool\". Still, safety worries persist: after six stool-bank patients were hospitalized, the FDA raised concerns, pushing companies like Finch Therapeutics (CP101) and Rebiotix (RBX2660) toward refined microbial drugs that may reach consumers by the end of 2022. Personalizing such therapies won't be simple, though. While 99.9% of human genomes match, only 10-20% of gut microbes are shared between any two people, and the microbiome's millions of genes dwarf our own 23,000. Projects like the Global Microbiome Conservancy are cataloging microbes disappearing from industrialized guts, while Tim Spector's Zoe app studies how diet reshapes them. As Christian Lodberg Hvas cautions, some hopes are realistic, and many are illusions.",
+  "sentences": [
+    "When antibiotics failed to cure Amanda Kabage's mysterious gastrointestinal illness in 2012, she took matters into her own hands, tracking down a University of Minnesota researcher and persuading him to let her into a trial of an experimental treatment.",
+    "She had spent months losing weight (20lbs, or 9kg) before being diagnosed with C. diff, a bacterium that turns toxic when it grows unchecked, often after strong antibiotics wreck the gut's ecosystem.",
+    "A recent review put the global burden at roughly 323 cases per 100,000 people, some 25 million cases worldwide, and over 20% of cases now involve antibiotic-resistant bacteria.",
+    "Yet two weeks after her 2013 fecal microbiota transplantation, Kabage was fully recovered after 14 months of suffering.",
+    "Her story captures how far thinking has shifted: the trillions of microbes we host help digest food, fend off pathogens, and shape our wellbeing, and researchers hope to harness them deliberately.",
+    "The idea is ancient, but FMT only re-entered modern medicine in 1958, and Alexander Khoruts' work standardizing frozen stool preparations made it practical.",
+    "OpenBiome, founded in 2011, has supplied more than 60,000 treatments, screening donors like a \"blood bank for stool\".",
+    "Still, safety worries persist: after six stool-bank patients were hospitalized, the FDA raised concerns, pushing companies like Finch Therapeutics (CP101) and Rebiotix (RBX2660) toward refined microbial drugs that may reach consumers by the end of 2022.",
+    "Personalizing such therapies won't be simple, though.",
+    "While 99.9% of human genomes match, only 10-20% of gut microbes are shared between any two people, and the microbiome's millions of genes dwarf our own 23,000.",
+    "Projects like the Global Microbiome Conservancy are cataloging microbes disappearing from industrialized guts, while Tim Spector's Zoe app studies how diet reshapes them.",
+    "As Christian Lodberg Hvas cautions, some hopes are realistic, and many are illusions."
+  ],
+  "questions": [
+    {
+      "question": "What happened two weeks after doctors put healthy gut germs into Amanda's body?",
+      "options": [
+        "She felt normal again.",
+        "She lost another 20lbs.",
+        "She needed stronger antibiotics.",
+        "She stopped eating solid food."
+      ],
+      "answer": "She felt normal again."
+    },
+    {
+      "question": "According to the summary, why can strong antibiotics sometimes cause C. diff to become a serious illness?",
+      "options": [
+        "They upset the gut's healthy balance of microbes.",
+        "They add too many helpful microbes to the gut.",
+        "They prevent C. diff from releasing toxins.",
+        "They make every person's microbiome identical."
+      ],
+      "answer": "They upset the gut's healthy balance of microbes."
+    },
+    {
+      "question": "Why does the summary suggest that personalizing microbiome treatments will be difficult, even though human genomes are almost identical?",
+      "options": [
+        "People share very few gut microbes, and the microbiome contains far more genes than humans do.",
+        "People share nearly all of the same gut microbes, but their genomes are very different.",
+        "The microbiome has fewer genes than humans, so it cannot be studied separately.",
+        "Personalized treatments are impossible because antibiotics always destroy every microbe."
+      ],
+      "answer": "People share very few gut microbes, and the microbiome contains far more genes than humans do."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211115-how-your-microbiome-can-improve-your-health"
+}

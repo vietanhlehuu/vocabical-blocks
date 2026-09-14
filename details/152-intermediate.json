@@ -1,0 +1,40 @@
+{
+  "title": "Bit flips: How cosmic rays grounded a fleet of aircraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On October 30, 2025, a JetBlue Airbus A320 flying from Cancun to Newark suddenly dropped in altitude. The pilot said three people seemed to have cuts on their heads, and at least 15 passengers went to the hospital after the plane landed in Florida. Airbus investigated and said the likely cause was a \"bit flip\": a tiny particle from space struck the plane's computer and changed one small piece of stored data. The affected computer controlled moving parts of the wings and tail. Aviation regulators ordered urgent software updates for more than 6,000 A320-family jets — one of the largest recalls in aviation history — and about 900 of them also needed new computer hardware. Many airlines finished the updates within hours; by December 1, fewer than 100 planes were still waiting. Scientists say such events are very hard to prove, because the particles leave no trace behind. A similar Qantas incident in 2008 was also never pinned down for sure.",
+  "sentences": [
+    "On October 30, 2025, a JetBlue Airbus A320 flying from Cancun to Newark suddenly dropped in altitude.",
+    "The pilot said three people seemed to have cuts on their heads, and at least 15 passengers went to the hospital after the plane landed in Florida.",
+    "Airbus investigated and said the likely cause was a \"bit flip\": a tiny particle from space struck the plane's computer and changed one small piece of stored data.",
+    "The affected computer controlled moving parts of the wings and tail.",
+    "Aviation regulators ordered urgent software updates for more than 6,000 A320-family jets — one of the largest recalls in aviation history — and about 900 of them also needed new computer hardware.",
+    "Many airlines finished the updates within hours; by December 1, fewer than 100 planes were still waiting.",
+    "Scientists say such events are very hard to prove, because the particles leave no trace behind.",
+    "A similar Qantas incident in 2008 was also never pinned down for sure."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the JetBlue plane during the flight?",
+      "options": [
+        "It suddenly lost height.",
+        "It landed in Cancun.",
+        "It lost all its computers.",
+        "It flew to Mexico from the US."
+      ],
+      "answer": "It suddenly lost height."
+    },
+    {
+      "question": "According to Airbus, what most likely caused the bit flip on the plane?",
+      "options": [
+        "A tiny particle from space struck the plane’s computer and changed stored data.",
+        "A solar flare directly damaged the plane’s wings.",
+        "A pilot entered the wrong destination into the computer.",
+        "A computer update removed the software controlling the tail."
+      ],
+      "answer": "A tiny particle from space struck the plane’s computer and changed stored data."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251201-how-cosmic-rays-grounded-thousands-of-aircraft"
+}

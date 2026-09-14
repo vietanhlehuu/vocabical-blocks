@@ -1,0 +1,45 @@
+{
+  "title": "The scientists looking for alien vegetation",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists are looking for a surprising kind of alien life: plants. On Earth, most life by weight is vegetation — about 450 of the 550 gigatonnes of carbon in living things — so plants elsewhere could be common too. Nancy Kiang, a biometeorologist at Nasa's Goddard Institute for Space Studies, believes photosynthesis could work on other planets. In 1990, Carl Sagan used the Galileo spacecraft to test whether we could spot life on Earth from space. It found lots of oxygen and chlorophyll, but oxygen alone isn't proof anymore, since empty planets can sometimes have it too. One strong clue is the \"red edge\": plants reflect near-infrared light strongly while absorbing red. Alien planets might show this sign at different wavelengths, though. Early Earth may even have been purple, covered by halobacteria using the pigment retinal. Depending on their star, alien plants might look yellow, orange, red, or even black. Actually finding them is hard. Astronomers usually study distant planets during transits, when they pass in front of their star. Kiang says these limits will last at least two more decades. The Habitable Worlds Observatory should eventually take direct images, and the Extremely Large Telescope in Chile, expected by 2028, will study promising targets.",
+  "sentences": [
+    "Scientists are looking for a surprising kind of alien life: plants.",
+    "On Earth, most life by weight is vegetation — about 450 of the 550 gigatonnes of carbon in living things — so plants elsewhere could be common too.",
+    "Nancy Kiang, a biometeorologist at Nasa's Goddard Institute for Space Studies, believes photosynthesis could work on other planets.",
+    "In 1990, Carl Sagan used the Galileo spacecraft to test whether we could spot life on Earth from space.",
+    "It found lots of oxygen and chlorophyll, but oxygen alone isn't proof anymore, since empty planets can sometimes have it too.",
+    "One strong clue is the \"red edge\": plants reflect near-infrared light strongly while absorbing red.",
+    "Alien planets might show this sign at different wavelengths, though.",
+    "Early Earth may even have been purple, covered by halobacteria using the pigment retinal.",
+    "Depending on their star, alien plants might look yellow, orange, red, or even black.",
+    "Actually finding them is hard.",
+    "Astronomers usually study distant planets during transits, when they pass in front of their star.",
+    "Kiang says these limits will last at least two more decades.",
+    "The Habitable Worlds Observatory should eventually take direct images, and the Extremely Large Telescope in Chile, expected by 2028, will study promising targets."
+  ],
+  "questions": [
+    {
+      "question": "Why is Lake Hillier pink?",
+      "options": [
+        "Tiny purple living things give the water its color.",
+        "The lake reflects light from a nearby red star.",
+        "Scientists added a special color to the water.",
+        "Black plants grow all around the lake."
+      ],
+      "answer": "Tiny purple living things give the water its color."
+    },
+    {
+      "question": "Why do scientists no longer consider oxygen alone to be definite proof of life on another planet?",
+      "options": [
+        "Barren planets can sometimes have oxygen too.",
+        "Plants never produce oxygen in space.",
+        "The Galileo spacecraft could not detect oxygen.",
+        "Oxygen exists only around red dwarf stars."
+      ],
+      "answer": "Barren planets can sometimes have oxygen too."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231026-the-scientists-looking-for-alien-vegetation"
+}

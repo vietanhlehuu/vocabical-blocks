@@ -1,0 +1,43 @@
+{
+  "title": "A fiery end? How the ISS will end its life in orbit",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The International Space Station, which has orbited Earth since construction began in 1998, will be brought down in 2031. The station has hosted more than 250 visitors from 20 countries since its first crew arrived in November 2000, but much of its hardware is decades old, and experts worry it could become dangerous or uncontrollable in orbit. \"It is a significant challenge,\" says astronomer Jonathan McDowell. Nasa's plan is to push the 400-metric-ton station into the atmosphere so it splashes down safely in the Pacific Ocean. In 2024, Nasa chose SpaceX to develop a \"deorbit vehicle\" for the job, after earlier estimates put a \"space tug\" at just shy of $1bn (£800m). Events start in 2026, when the orbit will naturally drop from 400km (250 miles) to about 320km (200 miles) by mid-2030. A final crew will remove equipment, and Russian Progress spacecraft are then set to give the station a last push. However, problems with some Progress vehicles and worsening politics with Russia have led Nasa to look at other options. During re-entry at about 29,000km/h (18,000 mph), the solar panels will tear off first, and then the modules will burn at thousands of degrees. Any surviving debris is targeted at Point Nemo, far from people. Some companies, including CisLunar Industries and Astroscale, want to reuse parts instead, but Nasa has not asked for such proposals yet.",
+  "sentences": [
+    "The International Space Station, which has orbited Earth since construction began in 1998, will be brought down in 2031.",
+    "The station has hosted more than 250 visitors from 20 countries since its first crew arrived in November 2000, but much of its hardware is decades old, and experts worry it could become dangerous or uncontrollable in orbit.",
+    "\"It is a significant challenge,\" says astronomer Jonathan McDowell.",
+    "Nasa's plan is to push the 400-metric-ton station into the atmosphere so it splashes down safely in the Pacific Ocean.",
+    "In 2024, Nasa chose SpaceX to develop a \"deorbit vehicle\" for the job, after earlier estimates put a \"space tug\" at just shy of $1bn (£800m).",
+    "Events start in 2026, when the orbit will naturally drop from 400km (250 miles) to about 320km (200 miles) by mid-2030.",
+    "A final crew will remove equipment, and Russian Progress spacecraft are then set to give the station a last push.",
+    "However, problems with some Progress vehicles and worsening politics with Russia have led Nasa to look at other options.",
+    "During re-entry at about 29,000km/h (18,000 mph), the solar panels will tear off first, and then the modules will burn at thousands of degrees.",
+    "Any surviving debris is targeted at Point Nemo, far from people.",
+    "Some companies, including CisLunar Industries and Astroscale, want to reuse parts instead, but Nasa has not asked for such proposals yet."
+  ],
+  "questions": [
+    {
+      "question": "Where will the remaining parts of the space station fall?",
+      "options": [
+        "The Atlantic Ocean",
+        "Point Nemo in the Pacific Ocean",
+        "A large city",
+        "The Moon"
+      ],
+      "answer": "Point Nemo in the Pacific Ocean"
+    },
+    {
+      "question": "Why is NASA considering alternatives to using Russian Progress spacecraft for the station's final push?",
+      "options": [
+        "The spacecraft are too small to reach the station.",
+        "Some spacecraft have had problems, and relations with Russia have worsened.",
+        "The station will already be too low for any spacecraft to reach it.",
+        "NASA has decided to keep the station in orbit permanently."
+      ],
+      "answer": "Some spacecraft have had problems, and relations with Russia have worsened."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230502-a-fiery-end-how-the-iss-will-end-its-life-in-orbit"
+}

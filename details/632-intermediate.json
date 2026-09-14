@@ -1,0 +1,44 @@
+{
+  "title": "Is a vegan diet healthy for children?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Is a vegan diet safe for kids? In 2010, Ashish Kumar Jain, then a 28-year-old IT professional in the UK, watched a video about cruelty in the dairy industry. He and his wife went vegan and later raised their daughter Arul in Indore, India, as a vegan too. She is now a healthy 11-year-old. Jain says India's long tradition of meat-free cooking made the switch easier. Around 400 million Indians — 39% of the population — are vegetarian, compared to about 5% in the US, though vegetarian diets usually include dairy while vegan ones avoid all animal products. For children, though, planning matters more. A 2021 study in the American Journal of Clinical Nutrition compared 52 vegan, 63 vegetarian, and 72 omnivore Polish children aged 5-10. The vegan kids were leaner, with better markers of cardiovascular risk like lower blood cholesterol. But they were 3cm (1.2in) shorter on average and had lower bone mineral density — the only finding the researchers called concerning. Nearly a third of the vegetarian or vegan children got no vitamin B12 supplements or fortified foods, even though experts recommend them. Badly planned vegan diets have even caused rare tragedies, like a case in Milan in 2016 where a one-year-old was taken from his parents after tests showed dangerously low calcium.",
+  "sentences": [
+    "Is a vegan diet safe for kids?",
+    "In 2010, Ashish Kumar Jain, then a 28-year-old IT professional in the UK, watched a video about cruelty in the dairy industry.",
+    "He and his wife went vegan and later raised their daughter Arul in Indore, India, as a vegan too.",
+    "She is now a healthy 11-year-old.",
+    "Jain says India's long tradition of meat-free cooking made the switch easier.",
+    "Around 400 million Indians — 39% of the population — are vegetarian, compared to about 5% in the US, though vegetarian diets usually include dairy while vegan ones avoid all animal products.",
+    "For children, though, planning matters more.",
+    "A 2021 study in the American Journal of Clinical Nutrition compared 52 vegan, 63 vegetarian, and 72 omnivore Polish children aged 5-10.",
+    "The vegan kids were leaner, with better markers of cardiovascular risk like lower blood cholesterol.",
+    "But they were 3cm (1.2in) shorter on average and had lower bone mineral density — the only finding the researchers called concerning.",
+    "Nearly a third of the vegetarian or vegan children got no vitamin B12 supplements or fortified foods, even though experts recommend them.",
+    "Badly planned vegan diets have even caused rare tragedies, like a case in Milan in 2016 where a one-year-old was taken from his parents after tests showed dangerously low calcium."
+  ],
+  "questions": [
+    {
+      "question": "What do children need from pills or special foods?",
+      "options": [
+        "Vitamin C",
+        "Extra calcium",
+        "Vitamin B12",
+        "More cholesterol"
+      ],
+      "answer": "Vitamin B12"
+    },
+    {
+      "question": "What did the researchers identify as the concerning finding in the vegan group?",
+      "options": [
+        "They had higher blood cholesterol.",
+        "They had lower bone mineral density.",
+        "They ate more junk food than the vegetarian children.",
+        "They received too much vitamin B12 from fortified foods."
+      ],
+      "answer": "They had lower bone mineral density."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220525-is-a-vegan-diet-healthy-for-kids"
+}

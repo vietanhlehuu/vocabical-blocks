@@ -1,0 +1,41 @@
+{
+  "title": "Visualising the Great Pacific Garbage Patch",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1997, Captain Charles Moore was sailing from Hawaii to California when he noticed plastic bobbing in the water. He had discovered the Great Pacific Garbage Patch (GPGP), more than a thousand miles from land. Swirling currents called gyres act like a trash vortex, pulling in plastics from across the ocean. Despite what many people believe, it isn't a floating island. You can't see it from space or walk across it — Moore says the ocean looks like a murky soup of different-sized plastics, which makes it hard to photograph. A 2018 study predicted at least 79,000 tonnes of plastic float inside an area of 1.6 million sq km (618,000 sq miles), about twice the size of Texas. Microplastics make up 94% of an estimated 1.8 trillion pieces. The patches keep growing, and plastic harms turtles, birds, and fish. The Ocean Cleanup, founded by Boyan Slat, aims to clean 90% of the patch's plastic by 2040.",
+  "sentences": [
+    "In 1997, Captain Charles Moore was sailing from Hawaii to California when he noticed plastic bobbing in the water.",
+    "He had discovered the Great Pacific Garbage Patch (GPGP), more than a thousand miles from land.",
+    "Swirling currents called gyres act like a trash vortex, pulling in plastics from across the ocean.",
+    "Despite what many people believe, it isn't a floating island.",
+    "You can't see it from space or walk across it — Moore says the ocean looks like a murky soup of different-sized plastics, which makes it hard to photograph.",
+    "A 2018 study predicted at least 79,000 tonnes of plastic float inside an area of 1.6 million sq km (618,000 sq miles), about twice the size of Texas.",
+    "Microplastics make up 94% of an estimated 1.8 trillion pieces.",
+    "The patches keep growing, and plastic harms turtles, birds, and fish.",
+    "The Ocean Cleanup, founded by Boyan Slat, aims to clean 90% of the patch's plastic by 2040."
+  ],
+  "questions": [
+    {
+      "question": "What did Captain Charles Moore find in 1997?",
+      "options": [
+        "The Great Pacific Garbage Patch",
+        "A new island near Hawaii",
+        "A group of ocean turtles",
+        "A clean area of the Pacific Ocean"
+      ],
+      "answer": "The Great Pacific Garbage Patch"
+    },
+    {
+      "question": "Why is the Great Pacific Garbage Patch difficult to photograph?",
+      "options": [
+        "It is a murky soup of plastics in different sizes.",
+        "It is hidden under a solid island of natural rock.",
+        "It moves quickly between Hawaii and California.",
+        "It is visible only from space, not from the ocean."
+      ],
+      "answer": "It is a murky soup of plastics in different sizes."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240115-visualising-the-great-pacific-garbage-patch"
+}

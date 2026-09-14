@@ -1,0 +1,50 @@
+{
+  "title": "Lithium batteries’ big unanswered question",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The shift away from gasoline is accelerating — General Motors plans to stop selling combustion vehicles by 2035, Audi by 2033, and BloombergNEF projects two-thirds of passenger vehicle sales will be electric by 2040 — yet the lithium-ion batteries powering that future pose an awkward question: what happens when they die? Only about 5% are recycled globally, largely because conventional methods don't transfer well to batteries that are bigger, heavier, and dangerous to take apart carelessly. Shredding everything into a mixture yields expensive processes and low-value products, as physical chemist Andrew Abbott of the University of Leicester puts it, making recycling costlier than mining new lithium. The environmental bill starts early, too: extracting one tonne of lithium requires 500,000 gallons (2,273,000 liters) of water, and in Chile's Atacama Salt Flats mining has been linked to declining vegetation, hotter daytime temperatures, and worsening drought in national reserve areas. Shirley Meng of the University of California, San Diego champions \"direct recycling\" — refurbishing the valuable cathode rather than dissolving it — and likens battery degradation to a bookshelf collapsing over years of use, one that chemists can reassemble with heat or chemical treatment so materials return to the factory line. Abbott's team at the Faraday Institution's ReLib Project is pursuing robotic disassembly and an ultrasonic probe, similar to a dentist's cleaning tool, which blasts coatings off surfaces and handles 100 times more material than hydrometallurgy at under half the cost of virgin production — though it currently works only on production scrap, with a demonstrator unit they hope to showcase in a production facility within 18 months. Meanwhile, Jodie Lutkenhaus of Texas A&M is developing Organic Radical Batteries that degrade on command into amino acids, though the materials remain expensive and the technology can't yet power EVs or grids. With China currently by far the largest producer of these batteries — and also ahead when it comes to recycling them — scientists argue for standardized sorting streams, barcoding cells for AI-assisted disassembly, and diversifying the storage portfolio — because around 2025, millions of EV batteries hit their end-of-life just as the industry needs them gearing up for a second life.",
+  "sentences": [
+    "The shift away from gasoline is accelerating — General Motors plans to stop selling combustion vehicles by 2035, Audi by 2033, and BloombergNEF projects two-thirds of passenger vehicle sales will be electric by 2040 — yet the lithium-ion batteries powering that future pose an awkward question: what happens when they die?",
+    "Only about 5% are recycled globally, largely because conventional methods don't transfer well to batteries that are bigger, heavier, and dangerous to take apart carelessly.",
+    "Shredding everything into a mixture yields expensive processes and low-value products, as physical chemist Andrew Abbott of the University of Leicester puts it, making recycling costlier than mining new lithium.",
+    "The environmental bill starts early, too: extracting one tonne of lithium requires 500,000 gallons (2,273,000 liters) of water, and in Chile's Atacama Salt Flats mining has been linked to declining vegetation, hotter daytime temperatures, and worsening drought in national reserve areas.",
+    "Shirley Meng of the University of California, San Diego champions \"direct recycling\" — refurbishing the valuable cathode rather than dissolving it — and likens battery degradation to a bookshelf collapsing over years of use, one that chemists can reassemble with heat or chemical treatment so materials return to the factory line.",
+    "Abbott's team at the Faraday Institution's ReLib Project is pursuing robotic disassembly and an ultrasonic probe, similar to a dentist's cleaning tool, which blasts coatings off surfaces and handles 100 times more material than hydrometallurgy at under half the cost of virgin production — though it currently works only on production scrap, with a demonstrator unit they hope to showcase in a production facility within 18 months.",
+    "Meanwhile, Jodie Lutkenhaus of Texas A&M is developing Organic Radical Batteries that degrade on command into amino acids, though the materials remain expensive and the technology can't yet power EVs or grids.",
+    "With China currently by far the largest producer of these batteries — and also ahead when it comes to recycling them — scientists argue for standardized sorting streams, barcoding cells for AI-assisted disassembly, and diversifying the storage portfolio — because around 2025, millions of EV batteries hit their end-of-life just as the industry needs them gearing up for a second life."
+  ],
+  "questions": [
+    {
+      "question": "What does General Motors want to stop selling by 2035?",
+      "options": [
+        "Gas-powered cars",
+        "Electric cars",
+        "Lithium batteries",
+        "Battery recycling machines"
+      ],
+      "answer": "Gas-powered cars"
+    },
+    {
+      "question": "Why are only about 5% of lithium batteries recycled worldwide, according to the intermediate summary?",
+      "options": [
+        "Because most batteries are too small to collect",
+        "Because shredding produces low-value products, making recycling more expensive than mining fresh lithium",
+        "Because electric cars are expected to disappear by 2040",
+        "Because recycling uses more water than mining lithium"
+      ],
+      "answer": "Because shredding produces low-value products, making recycling more expensive than mining fresh lithium"
+    },
+    {
+      "question": "Which statement best describes both the promise and the current limitation of Andrew Abbott's team's ultrasonic recycling method?",
+      "options": [
+        "It handles 100 times more material than hydrometallurgy at under half the cost of virgin production, but currently works only on production scrap",
+        "It works on all used EV batteries today, but costs more than producing batteries from virgin materials",
+        "It handles 100 times less material than hydrometallurgy, but already powers electric vehicles and national grids",
+        "It is designed mainly for organic batteries, but cannot remove coatings from battery surfaces"
+      ],
+      "answer": "It handles 100 times more material than hydrometallurgy at under half the cost of virgin production, but currently works only on production scrap"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220105-lithium-batteries-big-unanswered-question"
+}

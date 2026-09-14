@@ -1,0 +1,40 @@
+{
+  "title": "The mystery over why human brains have shrunk over time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern human brains are about 13% smaller than those of Homo sapiens who lived 100,000 years ago, and researchers still argue about why. Scientist Ian Tattersall thinks the change began when humans invented language and started thinking with abstract symbols instead of processing information in a \"brute-force\" way. Smaller, better-organized brains could do the same work while using less energy. But other researchers say the timing does not match. Cognitive scientist Jeff Morgan Stibel studied 298 skulls from the past 50,000 years and found brains have been shrinking for about 17,000 years, tracking periods of climate warming. He notes the brain is only about 2% of body mass but uses over 20% of our resting energy, so smaller brains may release heat better. Others point to the rise of complex societies about 3,000 years ago, or to farming diets that might lack vitamins. The truth is unclear because old fossils are rare.",
+  "sentences": [
+    "Modern human brains are about 13% smaller than those of Homo sapiens who lived 100,000 years ago, and researchers still argue about why.",
+    "Scientist Ian Tattersall thinks the change began when humans invented language and started thinking with abstract symbols instead of processing information in a \"brute-force\" way.",
+    "Smaller, better-organized brains could do the same work while using less energy.",
+    "But other researchers say the timing does not match.",
+    "Cognitive scientist Jeff Morgan Stibel studied 298 skulls from the past 50,000 years and found brains have been shrinking for about 17,000 years, tracking periods of climate warming.",
+    "He notes the brain is only about 2% of body mass but uses over 20% of our resting energy, so smaller brains may release heat better.",
+    "Others point to the rise of complex societies about 3,000 years ago, or to farming diets that might lack vitamins.",
+    "The truth is unclear because old fossils are rare."
+  ],
+  "questions": [
+    {
+      "question": "How are modern human brains different from brains 100,000 years ago?",
+      "options": [
+        "They are about 13% smaller.",
+        "They are about 13% larger.",
+        "They are about the same size.",
+        "They are too rare to compare."
+      ],
+      "answer": "They are about 13% smaller."
+    },
+    {
+      "question": "According to Ian Tattersall's idea, why could humans have developed smaller brains after inventing language?",
+      "options": [
+        "Abstract symbols let a better-organized brain do the same work with less energy.",
+        "Language made humans stop sharing information with one another.",
+        "Language caused the climate to become warmer and reduced brain size.",
+        "Abstract symbols gave humans more vitamins for brain growth."
+      ],
+      "answer": "Abstract symbols let a better-organized brain do the same work with less energy."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240517-the-human-brain-has-been-shrinking-and-no-one-quite-knows-why"
+}

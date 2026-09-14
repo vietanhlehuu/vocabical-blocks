@@ -1,0 +1,53 @@
+{
+  "title": "TV channels are using AI-generated presenters to read the news. The question is, will we trust them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Channel 1, a Los Angeles start-up created by entrepreneurs Adam Mosam and Scott Zabielski, plans to roll out AI-generated news on a streaming channel later this year. Its 22-minute promotional video featured polished synthetic anchors reading the day's headlines, part of a global wave that includes Fedha at Kuwait News, Hermes on Greek state broadcaster ERT in May 2023, and Zae-In, a deepfake that presented for South Korea's SBS for five months. The pitch goes beyond novelty: AI can personalize coverage for individual viewers and translate scripts and interviews across languages. Whether audiences will buy it is another matter. Trust in TV newsreaders has fallen to an all-time low — just 42% of Britons trust them, per Ipsos, down 16 percentage points in a year — pushing viewers toward influencers who trade on parasocial connection, a term University of Chicago academics coined in the 1950s. Christine H Tran of the University of Toronto wonders whether AI personalities can inspire that same parasociality when viewers know there's no life beyond the screen. Mosam concedes \"you'll never have the same connection with an AI,\" yet argues audiences aren't seeking impartiality anyway. Nic Newman of the Reuters Institute figures actors once read the news without much fuss, so AI anchors might work for short bulletins — but humanity will remain crucial for full programmes. Practical limits loom, too: Channel 1 keeps nearly a dozen staff checking scripts through a 13-step process designed to catch hallucinations, and it relied heavily on footage from human journalists. Without that raw material, Newman warns, \"the AI has absolutely nothing to work on.\" Newsgathering solely by AI isn't in the company's plans.",
+  "sentences": [
+    "Channel 1, a Los Angeles start-up created by entrepreneurs Adam Mosam and Scott Zabielski, plans to roll out AI-generated news on a streaming channel later this year.",
+    "Its 22-minute promotional video featured polished synthetic anchors reading the day's headlines, part of a global wave that includes Fedha at Kuwait News, Hermes on Greek state broadcaster ERT in May 2023, and Zae-In, a deepfake that presented for South Korea's SBS for five months.",
+    "The pitch goes beyond novelty: AI can personalize coverage for individual viewers and translate scripts and interviews across languages.",
+    "Whether audiences will buy it is another matter.",
+    "Trust in TV newsreaders has fallen to an all-time low — just 42% of Britons trust them, per Ipsos, down 16 percentage points in a year — pushing viewers toward influencers who trade on parasocial connection, a term University of Chicago academics coined in the 1950s.",
+    "Christine H Tran of the University of Toronto wonders whether AI personalities can inspire that same parasociality when viewers know there's no life beyond the screen.",
+    "Mosam concedes \"you'll never have the same connection with an AI,\" yet argues audiences aren't seeking impartiality anyway.",
+    "Nic Newman of the Reuters Institute figures actors once read the news without much fuss, so AI anchors might work for short bulletins — but humanity will remain crucial for full programmes.",
+    "Practical limits loom, too: Channel 1 keeps nearly a dozen staff checking scripts through a 13-step process designed to catch hallucinations, and it relied heavily on footage from human journalists.",
+    "Without that raw material, Newman warns, \"the AI has absolutely nothing to work on.\"",
+    "Newsgathering solely by AI isn't in the company's plans."
+  ],
+  "questions": [
+    {
+      "question": "Where is Channel 1 based?",
+      "options": [
+        "Los Angeles",
+        "Kuwait",
+        "Greece",
+        "South Korea"
+      ],
+      "answer": "Los Angeles"
+    },
+    {
+      "question": "According to Channel 1, what is one way AI could improve its news service for viewers?",
+      "options": [
+        "By tailoring stories to each viewer",
+        "By removing all human journalists",
+        "By making every viewer watch the same stories",
+        "By limiting news to one language"
+      ],
+      "answer": "By tailoring stories to each viewer"
+    },
+    {
+      "question": "Which conclusion is best supported by the summary about the likely role and practical limits of AI anchors at Channel 1?",
+      "options": [
+        "AI anchors may suit short bulletins, but full programmes still need human input and human-produced material.",
+        "AI anchors are ready to gather all news independently without staff or human footage.",
+        "AI anchors will probably gain trust because viewers prefer them to influencers and human presenters.",
+        "AI anchors can create reliable news without checks because their scripts cannot contain hallucinations."
+      ],
+      "answer": "AI anchors may suit short bulletins, but full programmes still need human input and human-produced material."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240126-ai-news-anchors-why-audiences-might-find-digitally-generated-tv-presenters-hard-to-trust"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "This 123-year-old air-con system has lessons for managing today's sweltering heat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Royal Victoria Hospital in Belfast, Northern Ireland, installed an air conditioning system in 1903, making it one of the first mechanically cooled public buildings in the world. A giant fan drew air across coconut fiber ropes that workers kept wet, and the cool, clean air traveled down a 150m-long corridor to the wards. It kept the rooms at 18C while it was 26C outside, and the wet ropes also trapped soot from the polluted city. Cooling still saves lives today. One study found that air conditioning prevents around 195,000 deaths each year among people older than 65. After a deadly European heatwave in 2003, which killed more than 20,000 people, researchers noted that patients managed without air conditioning had a 76% increased risk of death. Cities are now building cool public spaces, like a grass-cooled station in Jodhpur, India, and Spain is creating a network of climate shelters. But air conditioning already uses 7% of the world's electricity, so experts worry about the cost and the pollution.",
+  "sentences": [
+    "The Royal Victoria Hospital in Belfast, Northern Ireland, installed an air conditioning system in 1903, making it one of the first mechanically cooled public buildings in the world.",
+    "A giant fan drew air across coconut fiber ropes that workers kept wet, and the cool, clean air traveled down a 150m-long corridor to the wards.",
+    "It kept the rooms at 18C while it was 26C outside, and the wet ropes also trapped soot from the polluted city.",
+    "Cooling still saves lives today.",
+    "One study found that air conditioning prevents around 195,000 deaths each year among people older than 65.",
+    "After a deadly European heatwave in 2003, which killed more than 20,000 people, researchers noted that patients managed without air conditioning had a 76% increased risk of death.",
+    "Cities are now building cool public spaces, like a grass-cooled station in Jodhpur, India, and Spain is creating a network of climate shelters.",
+    "But air conditioning already uses 7% of the world's electricity, so experts worry about the cost and the pollution."
+  ],
+  "questions": [
+    {
+      "question": "What did the giant red fan pull air over?",
+      "options": [
+        "Ropes made from coconut fiber",
+        "A row of metal pipes",
+        "Wet cotton blankets",
+        "Large blocks of ice"
+      ],
+      "answer": "Ropes made from coconut fiber"
+    },
+    {
+      "question": "Why did the wet coconut-fiber ropes help make the air cleaner as it traveled to the wards?",
+      "options": [
+        "They trapped soot from the polluted city air.",
+        "They produced fresh oxygen inside the hospital.",
+        "They prevented all germs from entering the building.",
+        "They removed the heat by absorbing sunlight."
+      ],
+      "answer": "They trapped soot from the polluted city air."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260709-this-belfast-hospital-pioneered-air-con-for-the-public-in-1903"
+}

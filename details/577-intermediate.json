@@ -1,0 +1,40 @@
+{
+  "title": "What is the lowest-carbon protein?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Animal products cause most food-related emissions but provide only 20% of the world's calories, while all of food production accounts for 35% of human-caused greenhouse gases. Beef has the highest footprint of any common protein: 49.9kg of CO2e per 100g of protein, followed by lamb and mutton at 19.9kg. Cows and sheep are ruminants (animals that release methane while digesting food), and methane warms the planet 84 times more than CO2 over 20 years. Cheese is easy to overlook — at 10.8kg it generates almost twice as much as chicken (5.7kg), and more than pork (7.6kg) or eggs (4.2kg). Yogurt is surprisingly low at 2.7kg. Plants do even better: peas emit just 0.4kg per 100g of protein, about 90 times less than beef, and tofu comes in at 2.0kg. Fish varies widely — farmed prawns reach 18.2kg, but farmed mussels and other bivalves score very well, while wild ones caught by dredging emit five to 10 times more. Researchers say cutting back on animal products matters most: if the whole world went vegan, food emissions would fall by up to 70% by 2050.",
+  "sentences": [
+    "Animal products cause most food-related emissions but provide only 20% of the world's calories, while all of food production accounts for 35% of human-caused greenhouse gases.",
+    "Beef has the highest footprint of any common protein: 49.9kg of CO2e per 100g of protein, followed by lamb and mutton at 19.9kg.",
+    "Cows and sheep are ruminants (animals that release methane while digesting food), and methane warms the planet 84 times more than CO2 over 20 years.",
+    "Cheese is easy to overlook — at 10.8kg it generates almost twice as much as chicken (5.7kg), and more than pork (7.6kg) or eggs (4.2kg).",
+    "Yogurt is surprisingly low at 2.7kg.",
+    "Plants do even better: peas emit just 0.4kg per 100g of protein, about 90 times less than beef, and tofu comes in at 2.0kg.",
+    "Fish varies widely — farmed prawns reach 18.2kg, but farmed mussels and other bivalves score very well, while wild ones caught by dredging emit five to 10 times more.",
+    "Researchers say cutting back on animal products matters most: if the whole world went vegan, food emissions would fall by up to 70% by 2050."
+  ],
+  "questions": [
+    {
+      "question": "Which food makes 49.9kg of CO2e per 100g of protein?",
+      "options": [
+        "Beef",
+        "Chicken",
+        "Peas",
+        "Yogurt"
+      ],
+      "answer": "Beef"
+    },
+    {
+      "question": "What is the relationship between animal products and the world's food-related emissions and calories?",
+      "options": [
+        "They provide most calories and cause few emissions",
+        "They cause most food emissions but provide only 20% of the world's calories",
+        "They cause 35% of food emissions and provide 70% of the world's calories",
+        "They provide 20% of the world's calories and cause only 5.7% of food emissions"
+      ],
+      "answer": "They cause most food emissions but provide only 20% of the world's calories"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221214-what-is-the-lowest-carbon-protein"
+}

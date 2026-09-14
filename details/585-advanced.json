@@ -1,0 +1,52 @@
+{
+  "title": "The floating solar panels that track the Sun",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Oostvoornse Meer, a lake in the southwestern Netherlands, floats a small circular island named Proteus, after the Greek sea god. Built by the Portuguese company SolarisFloat as a pilot, it carries 180 rotating solar panels totaling 73 kWp — tiny by global standards, but a test of combining two ideas: floating solar and Sun-tracking. Both are booming separately. Worldwide floating capacity jumped from 70 MWp in 2015 to 1,300 MWp in 2020, the market is expected to grow 43% a year to $24.5bn (£21.7bn) by 2031, and solar PV overall has grown almost 12-fold in a decade, from 72GW in 2011 to 843GW in 2021. Land scarcity drives much of the interest: solar needs roughly 40-50 times more space than coal, and covering just 10% of man-made reservoirs could yield 20 terawatts, per an analysis by Singapore's Seris. Water's cooling effect boosts output by up to 15%, while tracking with double-sided panels could add another 35%; SolarisFloat claims up to 40% over static land installations. Floating farms may also curb evaporation and toxic algae — a Jordan reservoir saw 42% less evaporation while producing 425 MWh annually — and pairing with hydropower could turn reservoirs into giant batteries; panels on just 1% of Africa's hydropower reservoirs could raise dam generation by 58%. Yet caveats abound. Less than 1% of solar today floats; corrosion, mooring and installation costs are real hurdles, trackers add capital and maintenance expense, and it remains to be seen what winds and waves such platforms can absorb. Lancaster University's Alona Armstrong warns floating panels could change water stratification in ways both beneficial and harmful — \"it's all about ensuring it's done well and in the right place.\"",
+  "sentences": [
+    "In Oostvoornse Meer, a lake in the southwestern Netherlands, floats a small circular island named Proteus, after the Greek sea god.",
+    "Built by the Portuguese company SolarisFloat as a pilot, it carries 180 rotating solar panels totaling 73 kWp — tiny by global standards, but a test of combining two ideas: floating solar and Sun-tracking.",
+    "Both are booming separately.",
+    "Worldwide floating capacity jumped from 70 MWp in 2015 to 1,300 MWp in 2020, the market is expected to grow 43% a year to $24.5bn (£21.7bn) by 2031, and solar PV overall has grown almost 12-fold in a decade, from 72GW in 2011 to 843GW in 2021.",
+    "Land scarcity drives much of the interest: solar needs roughly 40-50 times more space than coal, and covering just 10% of man-made reservoirs could yield 20 terawatts, per an analysis by Singapore's Seris.",
+    "Water's cooling effect boosts output by up to 15%, while tracking with double-sided panels could add another 35%; SolarisFloat claims up to 40% over static land installations.",
+    "Floating farms may also curb evaporation and toxic algae — a Jordan reservoir saw 42% less evaporation while producing 425 MWh annually — and pairing with hydropower could turn reservoirs into giant batteries; panels on just 1% of Africa's hydropower reservoirs could raise dam generation by 58%.",
+    "Yet caveats abound.",
+    "Less than 1% of solar today floats; corrosion, mooring and installation costs are real hurdles, trackers add capital and maintenance expense, and it remains to be seen what winds and waves such platforms can absorb.",
+    "Lancaster University's Alona Armstrong warns floating panels could change water stratification in ways both beneficial and harmful — \"it's all about ensuring it's done well and in the right place.\""
+  ],
+  "questions": [
+    {
+      "question": "What is Proteus?",
+      "options": [
+        "A round floating island with solar panels",
+        "A Portuguese solar power company",
+        "A way to measure solar power",
+        "A lake in the Netherlands"
+      ],
+      "answer": "A round floating island with solar panels"
+    },
+    {
+      "question": "Why is floating solar growing quickly in countries such as Japan and Singapore?",
+      "options": [
+        "Because farmland is becoming scarce",
+        "Because storms make land-based panels stop working",
+        "Because floating panels are cheaper to install than land-based panels",
+        "Because these countries have no lakes or reservoirs"
+      ],
+      "answer": "Because farmland is becoming scarce"
+    },
+    {
+      "question": "Why is Proteus significant as a pilot project, even though its 73 kWp capacity is tiny by global standards?",
+      "options": [
+        "It tests the combination of floating solar and Sun-tracking",
+        "It proves that floating solar has already replaced land-based solar worldwide",
+        "It is the world's largest floating solar farm",
+        "It shows that solar panels can work without sunlight"
+      ],
+      "answer": "It tests the combination of floating solar and Sun-tracking"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221116-the-floating-solar-panels-that-track-the-sun"
+}

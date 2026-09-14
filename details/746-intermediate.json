@@ -1,0 +1,42 @@
+{
+  "title": "The fuel that could transform shipping",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Shipping produces 3% of the world's greenhouse gases, and emissions could grow by up to 50% by 2050 if nothing changes. In 2018, governments promised to cut shipping emissions in half by 2050, but progress has been slow. One answer may be hydrogen. In Belgium, the ferry Hydroville, which carries 16 passengers between Kruibeke and Antwerp, became the world's first hydrogen-powered passenger vessel three years ago. Its owner, CMB, is building more hydrogen boats, including an 80-person ferry in Japan planned for early 2021. Green hydrogen is made by splitting water with renewable electricity, but it is expensive — only 0.1% of hydrogen today is produced this way. Most hydrogen still comes from fossil fuels. Storing it is hard too: as a liquid it must be kept at -253C (-423F) and takes up about eight times more space than regular marine fuel. Still, an ICCT analysis found that 43% of voyages between China and the United States could run on hydrogen without losing cargo space. Many experts think green ammonia, made from hydrogen, may be even better because it is easier to store, though it is toxic.",
+  "sentences": [
+    "Shipping produces 3% of the world's greenhouse gases, and emissions could grow by up to 50% by 2050 if nothing changes.",
+    "In 2018, governments promised to cut shipping emissions in half by 2050, but progress has been slow.",
+    "One answer may be hydrogen.",
+    "In Belgium, the ferry Hydroville, which carries 16 passengers between Kruibeke and Antwerp, became the world's first hydrogen-powered passenger vessel three years ago.",
+    "Its owner, CMB, is building more hydrogen boats, including an 80-person ferry in Japan planned for early 2021.",
+    "Green hydrogen is made by splitting water with renewable electricity, but it is expensive — only 0.1% of hydrogen today is produced this way.",
+    "Most hydrogen still comes from fossil fuels.",
+    "Storing it is hard too: as a liquid it must be kept at -253C (-423F) and takes up about eight times more space than regular marine fuel.",
+    "Still, an ICCT analysis found that 43% of voyages between China and the United States could run on hydrogen without losing cargo space.",
+    "Many experts think green ammonia, made from hydrogen, may be even better because it is easier to store, though it is toxic."
+  ],
+  "questions": [
+    {
+      "question": "What clean fuel does the Hydroville use?",
+      "options": [
+        "Hydrogen",
+        "Coal",
+        "Natural gas",
+        "Solar power"
+      ],
+      "answer": "Hydrogen"
+    },
+    {
+      "question": "Why may green ammonia be a better shipping fuel than green hydrogen?",
+      "options": [
+        "It is easier to store, although it is toxic.",
+        "It is produced entirely from fossil fuels.",
+        "It takes up eight times more space than marine fuel.",
+        "It can be used without any extra energy for conversion."
+      ],
+      "answer": "It is easier to store, although it is toxic."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201127-how-hydrogen-fuel-could-decarbonise-shipping"
+}

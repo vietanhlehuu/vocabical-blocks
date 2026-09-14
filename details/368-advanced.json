@@ -1,0 +1,55 @@
+{
+  "title": "Life in a heat dome: The American West is figuring out how to keep cool",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The American West is under another heat dome, with extreme heat warnings from 11 to 13 July and temperatures of 100-106F (38-41C). Around 80% of Americans live in urban areas, where the heat island effect — dark asphalt and concrete that store the sun's energy and release it after sunset — can push temperatures up to 11C (20F) higher than less populated surroundings, keeping neighborhoods hot even at night. Elderly people, children and low-income communities suffer most, and Climate Central found 41 million people living in areas with extreme heat island temperatures across 14 cities, including Albuquerque, Fresno and Las Vegas. Yet in 2022, scientists examined 175 municipal plans from the 50 most populous US cities; most mentioned heat, but \"few included\" strategies to address it. \"The knowledge is there, but the things that need to be done are not being done,\" says Steffen Lehmann of the University of Nevada's Urban Futures Lab. Austin requires 50% tree canopy by 2050, and Phoenix approved more than $1.4m for up to 1,800 trees. New York has coated more than 10 million square feet of rooftops white, cutting indoor temperatures by 30%, and a clean white roof stays about 31C (56F) cooler on a summer afternoon. But light-colored sidewalks can bounce sunlight into pedestrians, who then absorb the heat themselves. In Phoenix, coated streets were 5.5C (10F) cooler at the surface, yet the air just 6ft away measured only 0.16C (0.3F) cooler — and Los Angeles's paint costs $40,000 per mile and lasts seven years. Data helps cities aim their spending: Albuquerque residents logged more than 67,000 temperature points, exposing neighborhood gaps of nearly 9.4C (17F), and with Nasa satellite images overlaid on social vulnerability data the city now helps low-income families cut energy bills by around $300 a year — 104 homes improved so far, with a fresh $2 million grant to serve six times as many. Las Vegas, the second fastest-warming US city behind Reno, hit about 46.1C (115F) this June and plans to plant 60,000 trees by 2050, including 1,000 replacing parking spaces at a basketball stadium — a controversial step in such a car-dependent city. Even trees have a catch: they can add humidity, which carries its own health risks. \"I don't need to see what Las Vegas looks like now, I need to see what it looks like in 20 years time.\"",
+  "sentences": [
+    "The American West is under another heat dome, with extreme heat warnings from 11 to 13 July and temperatures of 100-106F (38-41C).",
+    "Around 80% of Americans live in urban areas, where the heat island effect — dark asphalt and concrete that store the sun's energy and release it after sunset — can push temperatures up to 11C (20F) higher than less populated surroundings, keeping neighborhoods hot even at night.",
+    "Elderly people, children and low-income communities suffer most, and Climate Central found 41 million people living in areas with extreme heat island temperatures across 14 cities, including Albuquerque, Fresno and Las Vegas.",
+    "Yet in 2022, scientists examined 175 municipal plans from the 50 most populous US cities; most mentioned heat, but \"few included\" strategies to address it.",
+    "\"The knowledge is there, but the things that need to be done are not being done,\" says Steffen Lehmann of the University of Nevada's Urban Futures Lab.",
+    "Austin requires 50% tree canopy by 2050, and Phoenix approved more than $1.4m for up to 1,800 trees.",
+    "New York has coated more than 10 million square feet of rooftops white, cutting indoor temperatures by 30%, and a clean white roof stays about 31C (56F) cooler on a summer afternoon.",
+    "But light-colored sidewalks can bounce sunlight into pedestrians, who then absorb the heat themselves.",
+    "In Phoenix, coated streets were 5.5C (10F) cooler at the surface, yet the air just 6ft away measured only 0.16C (0.3F) cooler — and Los Angeles's paint costs $40,000 per mile and lasts seven years.",
+    "Data helps cities aim their spending: Albuquerque residents logged more than 67,000 temperature points, exposing neighborhood gaps of nearly 9.4C (17F), and with Nasa satellite images overlaid on social vulnerability data the city now helps low-income families cut energy bills by around $300 a year — 104 homes improved so far, with a fresh $2 million grant to serve six times as many.",
+    "Las Vegas, the second fastest-warming US city behind Reno, hit about 46.1C (115F) this June and plans to plant 60,000 trees by 2050, including 1,000 replacing parking spaces at a basketball stadium — a controversial step in such a car-dependent city.",
+    "Even trees have a catch: they can add humidity, which carries its own health risks.",
+    "\"I don't need to see what Las Vegas looks like now, I need to see what it looks like in 20 years time.\""
+  ],
+  "questions": [
+    {
+      "question": "Why do cities plant trees in hot areas?",
+      "options": [
+        "To give shade and make hot areas cooler",
+        "To reflect more sunlight onto walkers",
+        "To replace all city roofs with white paint",
+        "To make summer temperatures higher"
+      ],
+      "answer": "To give shade and make hot areas cooler"
+    },
+    {
+      "question": "How does the heat-island effect make cities hotter than nearby less-built-up areas?",
+      "options": [
+        "Dark roads and buildings soak up the sun’s heat",
+        "Trees in nearby areas release extra sunlight into cities",
+        "White roofs make all city air warmer",
+        "Cooling stations move hot air into less-built-up areas"
+      ],
+      "answer": "Dark roads and buildings soak up the sun’s heat"
+    },
+    {
+      "question": "What does the Phoenix street-paint example suggest about the difference between cooling a surface and cooling the air nearby?",
+      "options": [
+        "A much cooler surface may produce only a very small reduction in nearby air temperature",
+        "A cooler surface always makes the nearby air equally cool",
+        "Cooling the nearby air is much easier than cooling the street surface",
+        "Street paint cools the air more than it cools the surface"
+      ],
+      "answer": "A much cooler surface may produce only a very small reduction in nearby air temperature"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240613-how-to-cool-down-urban-heat-islands-in-americas-heatwaves"
+}

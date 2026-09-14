@@ -1,0 +1,54 @@
+{
+  "title": "The switch that saved a Moon mission from disaster",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Four months after Apollo 11, Nasa tried something harder: Apollo 12 would make a precision landing within moonwalking distance of the unmanned Surveyor 3 probe in the Ocean of Storms. At 11.22 on 14 November 1969, the 111-meter Saturn 5 rose from Cape Canaveral through stormy skies — and 36 seconds into flight, it was hit by two lightning strikes. The rocket had, as flight director Gerry Griffin put it, generated its own lightning: ionized exhaust created a conductive path between charged clouds and the ground. Nearly every electrical system in the capsule died. Yet the Saturn 5's guidance computer, arranged in a ring around the upper stage, kept flying the planned trajectory. The save came from John Aaron, a 25-year-old engineer who recommended an obscure switch: \"SCE to Aux\" — Signal Conditioning Equipment to auxiliary. Neither Griffin nor Conrad recognized the command at first, but Al Bean knew it, flipped it, and the capsule came back online. Four days later, Conrad and Bean landed meters from Surveyor 3 and carried out dozens of experiments, deploying instruments that sent data for almost a decade. The public story went differently. Bean accidentally pointed the new color TV camera at the Sun, apparently ruining its sensors, so CBS aired two actors simulating a Moonwalk while NBC used puppeteer Bil Baird's astronaut marionettes. Those strange stand-ins later fueled Moon-landing conspiracy theories. With the My Lai massacre dominating headlines — and, as Smithsonian curator Teasel Muir-Harmony notes, less US interest than during Apollo 11, though enthusiasm abroad stayed high — no network carried Apollo 13's launch live in April 1970.",
+  "sentences": [
+    "Four months after Apollo 11, Nasa tried something harder: Apollo 12 would make a precision landing within moonwalking distance of the unmanned Surveyor 3 probe in the Ocean of Storms.",
+    "At 11.22 on 14 November 1969, the 111-meter Saturn 5 rose from Cape Canaveral through stormy skies — and 36 seconds into flight, it was hit by two lightning strikes.",
+    "The rocket had, as flight director Gerry Griffin put it, generated its own lightning: ionized exhaust created a conductive path between charged clouds and the ground.",
+    "Nearly every electrical system in the capsule died.",
+    "Yet the Saturn 5's guidance computer, arranged in a ring around the upper stage, kept flying the planned trajectory.",
+    "The save came from John Aaron, a 25-year-old engineer who recommended an obscure switch: \"SCE to Aux\" — Signal Conditioning Equipment to auxiliary.",
+    "Neither Griffin nor Conrad recognized the command at first, but Al Bean knew it, flipped it, and the capsule came back online.",
+    "Four days later, Conrad and Bean landed meters from Surveyor 3 and carried out dozens of experiments, deploying instruments that sent data for almost a decade.",
+    "The public story went differently.",
+    "Bean accidentally pointed the new color TV camera at the Sun, apparently ruining its sensors, so CBS aired two actors simulating a Moonwalk while NBC used puppeteer Bil Baird's astronaut marionettes.",
+    "Those strange stand-ins later fueled Moon-landing conspiracy theories.",
+    "With the My Lai massacre dominating headlines — and, as Smithsonian curator Teasel Muir-Harmony notes, less US interest than during Apollo 11, though enthusiasm abroad stayed high — no network carried Apollo 13's launch live in April 1970."
+  ],
+  "questions": [
+    {
+      "question": "What did John Aaron tell the crew to do after lightning hit the rocket?",
+      "options": [
+        "Flip one switch: SCE to Aux",
+        "Land immediately on the Moon",
+        "Turn off the guidance computer",
+        "Point the TV camera at the Sun"
+      ],
+      "answer": "Flip one switch: SCE to Aux"
+    },
+    {
+      "question": "Why did the first live color TV broadcast from the Moon end early?",
+      "options": [
+        "The camera was accidentally pointed at the Sun and was apparently damaged.",
+        "The astronauts landed far from Surveyor 3 and lost the signal.",
+        "Lightning destroyed all of the mission's scientific instruments.",
+        "Television networks refused to show any pictures from the Moon."
+      ],
+      "answer": "The camera was accidentally pointed at the Sun and was apparently damaged."
+    },
+    {
+      "question": "Which conclusion best captures the contrast between Apollo 12's public image and its scientific and engineering results?",
+      "options": [
+        "Although its TV coverage failed and US interest was lower, the mission was highly successful scientifically and technically.",
+        "Because the TV camera failed, Apollo 12 also failed to reach its scientific and engineering goals.",
+        "The mission attracted more US attention than Apollo 11 because its experiments lasted almost a decade.",
+        "Its unusual television substitutes proved that the astronauts' landing near Surveyor 3 was false."
+      ],
+      "answer": "Although its TV coverage failed and US interest was lower, the mission was highly successful scientifically and technically."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191108-the-switch-that-saved-a-moon-mission-from-disaster"
+}

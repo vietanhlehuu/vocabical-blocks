@@ -1,0 +1,40 @@
+{
+  "title": "How to improve your sense of direction",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ralph Street grew up with orienteering, a sport where you race between points using only a map and a compass. He took up the sport at nine years old, and he now competes internationally from Oslo, Norway. Research suggests ordinary people can build the same skills. Kids who move independently around varied places tend to navigate better as adults — animal experiments suggest passive motion doesn't make you pay attention, says psychologist Nora Newcombe of Temple University. People who grew up in spatially complex cities like Prague also do better than those from simpler ones like Chicago. The idea that women are naturally worse navigators is largely a myth tied to culture: in gender-egalitarian societies, like the Mbendjele BaYaka in the Republic of Congo, men and women showed equal accuracy in pointing tests. In the brain, navigation involves the hippocampus; London cab drivers even show growth there. To improve, notice cues like the sun, wind, and slopes, accept some risk of getting lost, keep north at the top of your map app, and aim for seven hours of sleep — a study of people aged 54 and older linked that amount to the best performance.",
+  "sentences": [
+    "Ralph Street grew up with orienteering, a sport where you race between points using only a map and a compass.",
+    "He took up the sport at nine years old, and he now competes internationally from Oslo, Norway.",
+    "Research suggests ordinary people can build the same skills.",
+    "Kids who move independently around varied places tend to navigate better as adults — animal experiments suggest passive motion doesn't make you pay attention, says psychologist Nora Newcombe of Temple University.",
+    "People who grew up in spatially complex cities like Prague also do better than those from simpler ones like Chicago.",
+    "The idea that women are naturally worse navigators is largely a myth tied to culture: in gender-egalitarian societies, like the Mbendjele BaYaka in the Republic of Congo, men and women showed equal accuracy in pointing tests.",
+    "In the brain, navigation involves the hippocampus; London cab drivers even show growth there.",
+    "To improve, notice cues like the sun, wind, and slopes, accept some risk of getting lost, keep north at the top of your map app, and aim for seven hours of sleep — a study of people aged 54 and older linked that amount to the best performance."
+  ],
+  "questions": [
+    {
+      "question": "What sport does Ralph Street race in?",
+      "options": [
+        "Orienteering",
+        "Swimming",
+        "Cycling",
+        "Ski jumping"
+      ],
+      "answer": "Orienteering"
+    },
+    {
+      "question": "Why do children who move independently through varied places tend to navigate better as adults?",
+      "options": [
+        "Active movement makes them pay attention to their surroundings.",
+        "Passive motion automatically creates stronger navigation skills.",
+        "Varied places prevent children from learning any fixed routes.",
+        "Children learn navigation mainly by memorizing city maps."
+      ],
+      "answer": "Active movement makes them pay attention to their surroundings."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": null
+}

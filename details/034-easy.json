@@ -1,0 +1,35 @@
+{
+  "title": "How period trackers share your private details",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some period apps share your private health details. The group Mozilla looked at six period tracking apps: Flo, Clue, Stardust, Spot On, Period Calendar and Euki. Most apps do not share your health information. But Stardust sends health facts to a company called RudderStack. These facts include pregnancy status and moods. Many apps also send ID numbers to big ad companies. Some of them are Google, Meta and TikTok. This is legal. But experts worry the police could ask for this data. In 2022, the highest court in the US ended federal abortion protections. One app, Euki, keeps all your data on your own phone. You do not need an account. Mozilla says it is the best choice.",
+  "sentences": [
+    "Some period apps share your private health details.",
+    "The group Mozilla looked at six period tracking apps: Flo, Clue, Stardust, Spot On, Period Calendar and Euki.",
+    "Most apps do not share your health information.",
+    "But Stardust sends health facts to a company called RudderStack.",
+    "These facts include pregnancy status and moods.",
+    "Many apps also send ID numbers to big ad companies.",
+    "Some of them are Google, Meta and TikTok.",
+    "This is legal.",
+    "But experts worry the police could ask for this data.",
+    "In 2022, the highest court in the US ended federal abortion protections.",
+    "One app, Euki, keeps all your data on your own phone.",
+    "You do not need an account.",
+    "Mozilla says it is the best choice."
+  ],
+  "questions": [
+    {
+      "question": "Which app does Mozilla say is the best choice?",
+      "options": [
+        "Euki",
+        "Flo",
+        "Stardust",
+        "Spot On"
+      ],
+      "answer": "Euki"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260715-how-period-trackers-share-womens-private-details"
+}

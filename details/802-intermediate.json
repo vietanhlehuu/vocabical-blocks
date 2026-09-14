@@ -1,0 +1,42 @@
+{
+  "title": "The countries building miniature nuclear reactors",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Companies and governments around the world are developing small modular reactors (SMRs), a smaller type of nuclear power plant. In Corvallis, Oregon, the company Nuscale has invested more than $900m in the technology and says it will break ground on a 720-megawatt plant in Idaho within two years. The US Department of Energy has already put $317m into the project. Other countries are moving too: Russia has launched a floating 70MW reactor in the Arctic Ocean, China announced plans for its own floating design in 2016, three Canadian provinces signed an agreement to study SMRs, and the Rolls-Royce Consortium in the UK is working on a 440MW version. Supporters say small reactors could help cut CO2 emissions by mid-century, since large plants often cost more than $10bn and suffer long delays and budget overruns. SMRs are easier to turn on and leave running, which helps them balance variable wind and solar power. Critics respond that nuclear remains one of the costliest forms of energy. Nuscale is offering power at a cap of 6.5 cents per kilowatt-hour, while Los Angeles accepted a bid for solar with battery storage at just 2 cents per kWh. More than a third of US nuclear plants are unprofitable or set to close, and nuclear supplied only 10.8% of the world's electricity in 2015, down from 17.6% in 1996. Safety and radioactive waste remain unsolved problems.",
+  "sentences": [
+    "Companies and governments around the world are developing small modular reactors (SMRs), a smaller type of nuclear power plant.",
+    "In Corvallis, Oregon, the company Nuscale has invested more than $900m in the technology and says it will break ground on a 720-megawatt plant in Idaho within two years.",
+    "The US Department of Energy has already put $317m into the project.",
+    "Other countries are moving too: Russia has launched a floating 70MW reactor in the Arctic Ocean, China announced plans for its own floating design in 2016, three Canadian provinces signed an agreement to study SMRs, and the Rolls-Royce Consortium in the UK is working on a 440MW version.",
+    "Supporters say small reactors could help cut CO2 emissions by mid-century, since large plants often cost more than $10bn and suffer long delays and budget overruns.",
+    "SMRs are easier to turn on and leave running, which helps them balance variable wind and solar power.",
+    "Critics respond that nuclear remains one of the costliest forms of energy.",
+    "Nuscale is offering power at a cap of 6.5 cents per kilowatt-hour, while Los Angeles accepted a bid for solar with battery storage at just 2 cents per kWh.",
+    "More than a third of US nuclear plants are unprofitable or set to close, and nuclear supplied only 10.8% of the world's electricity in 2015, down from 17.6% in 1996.",
+    "Safety and radioactive waste remain unsolved problems."
+  ],
+  "questions": [
+    {
+      "question": "What does Nuscale hope its first plant will do by 2027?",
+      "options": [
+        "Start running",
+        "Close permanently",
+        "Produce only wind power",
+        "Move to Russia"
+      ],
+      "answer": "Start running"
+    },
+    {
+      "question": "Why do supporters say SMRs can help balance variable wind and solar power?",
+      "options": [
+        "They are easier to turn on and leave running.",
+        "They produce more electricity than every large plant.",
+        "They make wind and sunlight available at all times.",
+        "They eliminate the need for batteries and other energy sources."
+      ],
+      "answer": "They are easier to turn on and leave running."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200309-are-small-nuclear-power-plants-safe-and-efficient"
+}

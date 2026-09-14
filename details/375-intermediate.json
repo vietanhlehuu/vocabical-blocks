@@ -1,0 +1,43 @@
+{
+  "title": "The satellites using radar to peer at Earth in minute detail",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At any one moment, clouds cover around two-thirds of the world, which stops normal satellites from seeing much of the planet. Synthetic aperture radar (SAR) solves this problem. It sends microwave signals down from space, and they pass right through clouds, smoke, and darkness. Start-ups such as Iceye and Capella Space now combine this older technology with cheap nanosatellites in low-Earth orbit. The results have been useful. In 2022, SAR satellites revealed the scale of the Russian invasion of Ukraine as it happened. A year later, they tracked the Hawaii wildfires almost in real-time, and this year they quickly showed the damage from the Baltimore Francis Scott Key Bridge incident. Nasa scientist Cathleen Jones uses SAR to check whether the California Aqueduct is sinking, down to the centimeter, and to find oil spills after hurricanes in the Gulf of Mexico, where as many as 25 named storms are expected this season. She measures light reflectivity, because oil makes water look flatter and darker on an image. Experts say falling costs are driving the change. Eric Jensen of Iceye says his company now builds satellites 100 times cheaper than 20 years ago and launches them four to five times faster.",
+  "sentences": [
+    "At any one moment, clouds cover around two-thirds of the world, which stops normal satellites from seeing much of the planet.",
+    "Synthetic aperture radar (SAR) solves this problem.",
+    "It sends microwave signals down from space, and they pass right through clouds, smoke, and darkness.",
+    "Start-ups such as Iceye and Capella Space now combine this older technology with cheap nanosatellites in low-Earth orbit.",
+    "The results have been useful.",
+    "In 2022, SAR satellites revealed the scale of the Russian invasion of Ukraine as it happened.",
+    "A year later, they tracked the Hawaii wildfires almost in real-time, and this year they quickly showed the damage from the Baltimore Francis Scott Key Bridge incident.",
+    "Nasa scientist Cathleen Jones uses SAR to check whether the California Aqueduct is sinking, down to the centimeter, and to find oil spills after hurricanes in the Gulf of Mexico, where as many as 25 named storms are expected this season.",
+    "She measures light reflectivity, because oil makes water look flatter and darker on an image.",
+    "Experts say falling costs are driving the change.",
+    "Eric Jensen of Iceye says his company now builds satellites 100 times cheaper than 20 years ago and launches them four to five times faster."
+  ],
+  "questions": [
+    {
+      "question": "In what conditions can synthetic aperture radar see the ground?",
+      "options": [
+        "Through clouds and at night",
+        "Only clear skies",
+        "Oceans and mountains",
+        "Buildings and roads"
+      ],
+      "answer": "Through clouds and at night"
+    },
+    {
+      "question": "Why does oil appear flatter and darker in a SAR image?",
+      "options": [
+        "Oil makes water look flatter and darker",
+        "Oil reflects all microwave signals brightly",
+        "Oil makes clouds block the satellite's view",
+        "Oil causes the satellite to stop measuring light"
+      ],
+      "answer": "Oil makes water look flatter and darker"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240524-the-satellites-using-radar-to-peer-at-earth-in-minute-detail"
+}

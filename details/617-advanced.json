@@ -1,0 +1,56 @@
+{
+  "title": "What science says about staying cool in a heatwave",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heatwaves kill far more people than most of us realize. One set of estimates attributes roughly 356,000 deaths worldwide to extreme heat in 2019 alone, though the true toll carries great uncertainty — the World Health Organization put deaths at 166,000 across 1998–2017. What isn't in doubt is that exposure keeps growing: human-induced climate change made the 2023 \"heat dome\" over Texas and Louisiana five times more likely, temperatures climbed past 119F (48C), and by mid-July some 110 million Americans were under heat warnings. The World Weather Attribution group judged the May–June 2024 heatwaves in California, Nevada, Arizona and Mexico 35 times more likely because of warming. The practical advice starts simply: stay out of the sun between 11am and 3pm, drink plenty of fluids, and lean toward water-rich foods like strawberries, cucumber, lettuce and watermelon. Spicy dishes can even help by making you sweat. Loose clothing matters more than color — a 1980s study of Bedouin tribes found little difference between light and dark fabrics. Think twice before opening every window: if it's hotter outside than in, you're giving away your cool haven, so shut the curtains instead. Fans are thought to help up to about 35C (95F); beyond that they may worsen dehydration, and the evidence overall remains patchy thanks to a shortage of good randomized trials. Sleep suffers too. The ideal bedroom sits around 19–21C, and, counterintuitively, a thin sheet beats no sheet at all, since bare skin disrupts the body's overnight temperature control; late-night snacking doesn't help either. Learn the warning signs: heat exhaustion brings faintness, clammy skin and cramps, while heatstroke — confusion, vomiting, hot dry skin — demands immediate medical attention. Thirst signals dehydration once about 2% of body weight is lost, and milk or coconut water can replace salts sweated out. The vulnerable need extra care: never use sunscreen on babies under six months, never leave a child in a car — one can warm by 11C (20F) in ten minutes — and skip dog walks on scorching days.",
+  "sentences": [
+    "Heatwaves kill far more people than most of us realize.",
+    "One set of estimates attributes roughly 356,000 deaths worldwide to extreme heat in 2019 alone, though the true toll carries great uncertainty — the World Health Organization put deaths at 166,000 across 1998–2017.",
+    "What isn't in doubt is that exposure keeps growing: human-induced climate change made the 2023 \"heat dome\" over Texas and Louisiana five times more likely, temperatures climbed past 119F (48C), and by mid-July some 110 million Americans were under heat warnings.",
+    "The World Weather Attribution group judged the May–June 2024 heatwaves in California, Nevada, Arizona and Mexico 35 times more likely because of warming.",
+    "The practical advice starts simply: stay out of the sun between 11am and 3pm, drink plenty of fluids, and lean toward water-rich foods like strawberries, cucumber, lettuce and watermelon.",
+    "Spicy dishes can even help by making you sweat.",
+    "Loose clothing matters more than color — a 1980s study of Bedouin tribes found little difference between light and dark fabrics.",
+    "Think twice before opening every window: if it's hotter outside than in, you're giving away your cool haven, so shut the curtains instead.",
+    "Fans are thought to help up to about 35C (95F); beyond that they may worsen dehydration, and the evidence overall remains patchy thanks to a shortage of good randomized trials.",
+    "Sleep suffers too.",
+    "The ideal bedroom sits around 19–21C, and, counterintuitively, a thin sheet beats no sheet at all, since bare skin disrupts the body's overnight temperature control; late-night snacking doesn't help either.",
+    "Learn the warning signs: heat exhaustion brings faintness, clammy skin and cramps, while heatstroke — confusion, vomiting, hot dry skin — demands immediate medical attention.",
+    "Thirst signals dehydration once about 2% of body weight is lost, and milk or coconut water can replace salts sweated out.",
+    "The vulnerable need extra care: never use sunscreen on babies under six months, never leave a child in a car — one can warm by 11C (20F) in ten minutes — and skip dog walks on scorching days."
+  ],
+  "questions": [
+    {
+      "question": "When should people stay out of the sun during a heatwave?",
+      "options": [
+        "Between 11am and 3pm",
+        "Between 3pm and 7pm",
+        "Only before 11am",
+        "Only after sunset"
+      ],
+      "answer": "Between 11am and 3pm"
+    },
+    {
+      "question": "Why does the summary advise people not to open every window when the air outside is hotter than the air inside?",
+      "options": [
+        "It can let hot air in and reduce the benefit of the cooler indoor space.",
+        "It prevents fans from working at temperatures below 35C (95F).",
+        "It makes the room too dark for people to sleep.",
+        "It causes people to lose more water through sweating immediately."
+      ],
+      "answer": "It can let hot air in and reduce the benefit of the cooler indoor space."
+    },
+    {
+      "question": "What does the summary imply about the evidence linking human-caused warming to recent heat events?",
+      "options": [
+        "Warming made both the 2023 US heat dome and the 2024 regional heatwaves more likely, although the reported likelihood increases differed.",
+        "Warming made the 2023 US heat dome more likely, but it reduced the chance of the 2024 regional heatwaves.",
+        "The two events were equally likely to result from warming because both affected exactly the same places.",
+        "The evidence proves that warming was the only cause of every recent heatwave mentioned."
+      ],
+      "answer": "Warming made both the 2023 US heat dome and the 2024 regional heatwaves more likely, although the reported likelihood increases differed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220718-the-tips-from-science-for-staying-cool-in-a-heatwave"
+}

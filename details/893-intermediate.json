@@ -1,0 +1,43 @@
+{
+  "title": "The giant coal plant converting to green energy",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The UK plans to end coal-fired electricity by 2025, and one huge power station is trying to survive the change. Drax, the largest power plant in Western Europe, wants to stop burning coal entirely by 2023. Its owners hope to burn only natural gas and biomass instead — wood pellets crushed into powder. That switch is not simple. Unlike coal, biomass clogs equipment, falls apart into dust on conveyor belts, and must be kept dry at all times. It can even catch fire as it slowly reacts with air. Drax spent £700m converting the plant and built four domes, each 50 meters high, to store the pellets safely. Every day, 16 covered trains deliver more wood pellets. The shift away from coal is happening fast: in April, Britain went more than three days without any coal power, and since the start of 2018 it has managed 1,000 hours without coal. In 2012, coal made up 45% of the country's power mix; today it is very low. But critics note that biomass releases more CO2 per unit of electricity than coal, so its green label is disputed.",
+  "sentences": [
+    "The UK plans to end coal-fired electricity by 2025, and one huge power station is trying to survive the change.",
+    "Drax, the largest power plant in Western Europe, wants to stop burning coal entirely by 2023.",
+    "Its owners hope to burn only natural gas and biomass instead — wood pellets crushed into powder.",
+    "That switch is not simple.",
+    "Unlike coal, biomass clogs equipment, falls apart into dust on conveyor belts, and must be kept dry at all times.",
+    "It can even catch fire as it slowly reacts with air.",
+    "Drax spent £700m converting the plant and built four domes, each 50 meters high, to store the pellets safely.",
+    "Every day, 16 covered trains deliver more wood pellets.",
+    "The shift away from coal is happening fast: in April, Britain went more than three days without any coal power, and since the start of 2018 it has managed 1,000 hours without coal.",
+    "In 2012, coal made up 45% of the country's power mix; today it is very low.",
+    "But critics note that biomass releases more CO2 per unit of electricity than coal, so its green label is disputed."
+  ],
+  "questions": [
+    {
+      "question": "By what year does the UK want to stop using coal to make electricity?",
+      "options": [
+        "2025",
+        "2023",
+        "2018",
+        "2012"
+      ],
+      "answer": "2025"
+    },
+    {
+      "question": "Why must Drax keep its biomass fuel dry at all times?",
+      "options": [
+        "Because dry pellets produce more CO2.",
+        "Because damp pellets can swell into a useless porridge-like mix.",
+        "Because wet pellets are too light for covered trains.",
+        "Because dry pellets cannot catch fire."
+      ],
+      "answer": "Because damp pellets can swell into a useless porridge-like mix."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180821-the-giant-coal-plant-converting-to-green-energy"
+}

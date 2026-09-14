@@ -1,0 +1,53 @@
+{
+  "title": "Why are the world’s best loudspeakers so expensive?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "High-end loudspeakers sit at the strange meeting point of extreme engineering and eye-catching design, and their prices match. Bowers & Wilkins' Diamond 802 pair runs £14,000 ($21,500); the eccentrically seashell-shaped Nautilus retails at £60,000 ($92,100). Elsewhere, the Magico M Project units fetch £130,000 ($200,000), while the space-age Transmission Audio Ultimate system sells for over £1m ($1.5m). Much of the money goes into parts listeners never see. Danny Haikin, the brand director at Bowers & Wilkins, says the cabinet is probably the single biggest cost on the Diamond 802: its curved body is built from 20 layers of beech with multiple coats of lacquer, then polished for days. Stiffness matters because a resonating cabinet would act like an extra drive unit and muddy the sound. The tweeters use synthetic diamond domes grown in a 1,500C oven that replicates volcanic conditions — about £1,000 for the diamond alone — since the material is both hard and light. Testing is just as exotic: at the University of Salford, researchers probe speakers with lasers that detect tiny distortion, and rotate them inside anechoic chambers lined with foam wedges to measure how evenly sound projects across a room. Yet the experts themselves hedge. Rob Oldfield notes tests show people believe a speaker sounds better when they find it attractive, and both he and Haikin agree technical measurements reveal little about how a speaker actually sounds — Haikin calls any loudspeaker 'a fundamentally compromised device.' Oldfield, for his part, happily listens on tinny Bluetooth speakers, though he concedes he isn't representative of the audio world.",
+  "sentences": [
+    "High-end loudspeakers sit at the strange meeting point of extreme engineering and eye-catching design, and their prices match.",
+    "Bowers & Wilkins' Diamond 802 pair runs £14,000 ($21,500); the eccentrically seashell-shaped Nautilus retails at £60,000 ($92,100).",
+    "Elsewhere, the Magico M Project units fetch £130,000 ($200,000), while the space-age Transmission Audio Ultimate system sells for over £1m ($1.5m).",
+    "Much of the money goes into parts listeners never see.",
+    "Danny Haikin, the brand director at Bowers & Wilkins, says the cabinet is probably the single biggest cost on the Diamond 802: its curved body is built from 20 layers of beech with multiple coats of lacquer, then polished for days.",
+    "Stiffness matters because a resonating cabinet would act like an extra drive unit and muddy the sound.",
+    "The tweeters use synthetic diamond domes grown in a 1,500C oven that replicates volcanic conditions — about £1,000 for the diamond alone — since the material is both hard and light.",
+    "Testing is just as exotic: at the University of Salford, researchers probe speakers with lasers that detect tiny distortion, and rotate them inside anechoic chambers lined with foam wedges to measure how evenly sound projects across a room.",
+    "Yet the experts themselves hedge.",
+    "Rob Oldfield notes tests show people believe a speaker sounds better when they find it attractive, and both he and Haikin agree technical measurements reveal little about how a speaker actually sounds — Haikin calls any loudspeaker 'a fundamentally compromised device.'",
+    "Oldfield, for his part, happily listens on tinny Bluetooth speakers, though he concedes he isn't representative of the audio world."
+  ],
+  "questions": [
+    {
+      "question": "What part of the speaker is made of diamond?",
+      "options": [
+        "The small dome that makes high sounds",
+        "The wooden cabinet",
+        "The testing room",
+        "The speaker cables"
+      ],
+      "answer": "The small dome that makes high sounds"
+    },
+    {
+      "question": "Why does the cabinet account for much of the Diamond 802's high price?",
+      "options": [
+        "It uses 20 layers of beech, many coats of lacquer, and days of polishing.",
+        "It contains a large natural diamond that costs more than £1m.",
+        "It is tested by researchers in several special rooms without echo.",
+        "It is designed to add its own sound to the music."
+      ],
+      "answer": "It uses 20 layers of beech, many coats of lacquer, and days of polishing."
+    },
+    {
+      "question": "What do the experts' comments suggest about the relationship between technical measurements and the experience of listening to an expensive loudspeaker?",
+      "options": [
+        "Measurements fully determine how good a speaker sounds to every listener.",
+        "Measurements reveal limited information, because sound quality is partly subjective and can be influenced by appearance.",
+        "Listening is unnecessary when a speaker uses advanced materials and precise engineering.",
+        "Expensive speakers sound worse because their cabinets are designed to resonate."
+      ],
+      "answer": "Measurements reveal limited information, because sound quality is partly subjective and can be influenced by appearance."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150813-in-search-of-the-perfect-sound"
+}

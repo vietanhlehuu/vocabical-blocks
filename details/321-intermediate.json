@@ -1,0 +1,44 @@
+{
+  "title": "Why you might want to change your bedclothes more often",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We spend a third of our lives in bed, but our sheets are far from clean. They hold millions of bacteria, fungi, dust mites, and viruses, all feeding on sweat, dead skin, and food bits. People shed 500 million skin cells a day, which dust mites eat. The mites and their droppings can trigger allergies, asthma, and eczema. In 2013, researchers at the Institut Pasteur de Lille in France found dirty hospital sheets were full of Staphylococcus bacteria; one type, S. aureus, can cause skin infections or even pneumonia in patients with weak immune systems. In 2018, scientists in Nigeria found E. coli in unwashed hospital bedclothes. At home it's usually less serious, but a 2013 test by the bed company Amerisleep found about three million bacteria per square inch on a week-old pillowcase - some 17,000 times more than on a toilet seat. Fungi are also common. Researcher David Denning and his colleagues studied six pillows aged between 18 months and 20 years, and all contained fungi, especially Aspergillus fumigatus. Washing doesn't always help, because fungi survive temperatures up to 50C (122F). Most experts say to wash bed covers weekly, and ironing lowers the bacterial count too. If you don't have asthma or sinus problems, Denning suggests changing your pillow every two years; if you do, replace it every three to six months.",
+  "sentences": [
+    "We spend a third of our lives in bed, but our sheets are far from clean.",
+    "They hold millions of bacteria, fungi, dust mites, and viruses, all feeding on sweat, dead skin, and food bits.",
+    "People shed 500 million skin cells a day, which dust mites eat.",
+    "The mites and their droppings can trigger allergies, asthma, and eczema.",
+    "In 2013, researchers at the Institut Pasteur de Lille in France found dirty hospital sheets were full of Staphylococcus bacteria; one type, S. aureus, can cause skin infections or even pneumonia in patients with weak immune systems.",
+    "In 2018, scientists in Nigeria found E. coli in unwashed hospital bedclothes.",
+    "At home it's usually less serious, but a 2013 test by the bed company Amerisleep found about three million bacteria per square inch on a week-old pillowcase - some 17,000 times more than on a toilet seat.",
+    "Fungi are also common.",
+    "Researcher David Denning and his colleagues studied six pillows aged between 18 months and 20 years, and all contained fungi, especially Aspergillus fumigatus.",
+    "Washing doesn't always help, because fungi survive temperatures up to 50C (122F).",
+    "Most experts say to wash bed covers weekly, and ironing lowers the bacterial count too.",
+    "If you don't have asthma or sinus problems, Denning suggests changing your pillow every two years; if you do, replace it every three to six months."
+  ],
+  "questions": [
+    {
+      "question": "What do dust mites eat?",
+      "options": [
+        "Dead skin cells",
+        "Bacteria",
+        "Pillow feathers",
+        "Food scraps"
+      ],
+      "answer": "Dead skin cells"
+    },
+    {
+      "question": "Why can dirty hospital sheets be especially dangerous for some patients?",
+      "options": [
+        "They make patients spend more time in bed",
+        "Some bacteria on them can cause infections or pneumonia in people with weak immune systems",
+        "They contain more dust mites than every pillow at home",
+        "Washing hospital sheets makes all fungi grow faster"
+      ],
+      "answer": "Some bacteria on them can cause infections or pneumonia in people with weak immune systems"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240926-how-often-should-you-wash-your-sheets-and-pillows"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Lithium batteries’ big unanswered question",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many cars will soon run on batteries instead of gas. General Motors wants to stop selling gas-powered cars by 2035. Audi has a goal of 2033. But there is a big problem. Lithium batteries (they hold a light metal called lithium) are hard to recycle. Only about 5% of them are recycled today. So most old batteries just go to waste. Mining the metal also uses a lot of water. It takes 500,000 gallons to mine one tonne (about 2,200 pounds) of lithium. Scientists are working on better ways to recycle them. One team found a new way. It can handle 100 times more material in the same time. They hope to show it in a factory soon.",
+  "sentences": [
+    "Many cars will soon run on batteries instead of gas.",
+    "General Motors wants to stop selling gas-powered cars by 2035.",
+    "Audi has a goal of 2033.",
+    "But there is a big problem.",
+    "Lithium batteries (they hold a light metal called lithium) are hard to recycle.",
+    "Only about 5% of them are recycled today.",
+    "So most old batteries just go to waste.",
+    "Mining the metal also uses a lot of water.",
+    "It takes 500,000 gallons to mine one tonne (about 2,200 pounds) of lithium.",
+    "Scientists are working on better ways to recycle them.",
+    "One team found a new way.",
+    "It can handle 100 times more material in the same time.",
+    "They hope to show it in a factory soon."
+  ],
+  "questions": [
+    {
+      "question": "What does General Motors want to stop selling by 2035?",
+      "options": [
+        "Gas-powered cars",
+        "Electric cars",
+        "Lithium batteries",
+        "Battery recycling machines"
+      ],
+      "answer": "Gas-powered cars"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20220105-lithium-batteries-big-unanswered-question"
+}

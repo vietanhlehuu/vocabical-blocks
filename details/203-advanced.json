@@ -1,0 +1,57 @@
+{
+  "title": "The upstart company that wants to build the world's largest aircraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Before a single part has been built, the WindRunner is already being called the largest aircraft in the world. Radia had never made a plane when serial entrepreneur and aerospace engineer Mark Lundstrom founded the Boulder, Colorado firm in 2016 after what he calls a 'eureka moment'. Offshore blades reach 100m (345ft) or more; onshore ones stay around 70m (230ft), because hauling them from factory to a remote plain or plateau is so hard, which limits how profitable onshore wind can be. Solve transport, Lundstrom reasoned, and longer blades would help onshore farms make more energy at lower cost. They could 'double or triple the economically viable land in the US for wind farms', he says, and help enable more than one million 'super' turbines globally by 2050 — his 'GigaWind' vision. Radia has raised upward of $150m (£110m) for its answer: a fixed-wing giant, unveiled at the 2024 Farnborough International Airshow, measuring 108m (356ft) long with an 80m (261ft) wingspan and a payload bay roughly six times bigger than the Antonov An-225's. It would carry three 80m (260ft) blades, two of 95m (310ft), or one 105m (345ft) blade, and land on a 1,800m (6,000ft) unpaved runway, though it lifts only 72,500kg (74 tonnes) over 2,000km (1,200 miles), likely confining it to North America, Europe, or South America. The design philosophy is deliberately cautious: 'don't do anything new'. Italy's Leonardo will build the fuselage and Spain's Aernnova the wing, though no engine partner is named yet; Radia says it has picked a certified engine and will announce one soon. Skeptics remain. Aviation commentator Chris Pocock doesn't see how the project works without more capital, finds its short range unattractive for outsized cargo work, and thinks Radia was too dismissive of hybrid airships. President Donald Trump has called wind power 'garbage' and issued an executive order against its expansion, though energy security may still make the business case. In May 2025, the Department of Defense agreed with Radia to study carrying military cargo, which Radia says doesn't change its core wind mission. So far, only a very small model has been tested in a wind tunnel. Skipping a traditional prototype, Radia plans several full-sized test aircraft, first flight by the end of the decade, then straight into production — but certification is daunting even for experienced makers, as analyst Bill Sweetman notes, and Boeing's early talks about reviving C-17 production add pressure.",
+  "sentences": [
+    "Before a single part has been built, the WindRunner is already being called the largest aircraft in the world.",
+    "Radia had never made a plane when serial entrepreneur and aerospace engineer Mark Lundstrom founded the Boulder, Colorado firm in 2016 after what he calls a 'eureka moment'.",
+    "Offshore blades reach 100m (345ft) or more; onshore ones stay around 70m (230ft), because hauling them from factory to a remote plain or plateau is so hard, which limits how profitable onshore wind can be.",
+    "Solve transport, Lundstrom reasoned, and longer blades would help onshore farms make more energy at lower cost.",
+    "They could 'double or triple the economically viable land in the US for wind farms', he says, and help enable more than one million 'super' turbines globally by 2050 — his 'GigaWind' vision.",
+    "Radia has raised upward of $150m (£110m) for its answer: a fixed-wing giant, unveiled at the 2024 Farnborough International Airshow, measuring 108m (356ft) long with an 80m (261ft) wingspan and a payload bay roughly six times bigger than the Antonov An-225's.",
+    "It would carry three 80m (260ft) blades, two of 95m (310ft), or one 105m (345ft) blade, and land on a 1,800m (6,000ft) unpaved runway, though it lifts only 72,500kg (74 tonnes) over 2,000km (1,200 miles), likely confining it to North America, Europe, or South America.",
+    "The design philosophy is deliberately cautious: 'don't do anything new'.",
+    "Italy's Leonardo will build the fuselage and Spain's Aernnova the wing, though no engine partner is named yet; Radia says it has picked a certified engine and will announce one soon.",
+    "Skeptics remain.",
+    "Aviation commentator Chris Pocock doesn't see how the project works without more capital, finds its short range unattractive for outsized cargo work, and thinks Radia was too dismissive of hybrid airships.",
+    "President Donald Trump has called wind power 'garbage' and issued an executive order against its expansion, though energy security may still make the business case.",
+    "In May 2025, the Department of Defense agreed with Radia to study carrying military cargo, which Radia says doesn't change its core wind mission.",
+    "So far, only a very small model has been tested in a wind tunnel.",
+    "Skipping a traditional prototype, Radia plans several full-sized test aircraft, first flight by the end of the decade, then straight into production — but certification is daunting even for experienced makers, as analyst Bill Sweetman notes, and Boeing's early talks about reviving C-17 production add pressure."
+  ],
+  "questions": [
+    {
+      "question": "What does Radia want the WindRunner to carry?",
+      "options": [
+        "Huge wind turbine blades",
+        "Passengers between major cities",
+        "Small cars and trucks",
+        "Fuel for offshore ships"
+      ],
+      "answer": "Huge wind turbine blades"
+    },
+    {
+      "question": "Why are onshore wind turbine blades usually shorter than offshore blades, according to the summary?",
+      "options": [
+        "They are too difficult to transport to remote land sites.",
+        "They produce less energy than offshore blades.",
+        "They must fit inside the WindRunner's payload bay.",
+        "They are made only by inexperienced suppliers."
+      ],
+      "answer": "They are too difficult to transport to remote land sites."
+    },
+    {
+      "question": "Which statement best captures the summary's overall view of the WindRunner's promise and uncertainty?",
+      "options": [
+        "Longer blades could make more onshore wind projects practical and profitable, but the unbuilt aircraft still faces major funding, certification, and technical risks.",
+        "The aircraft is already proven because Radia has completed a full-sized prototype and received final certification.",
+        "The project is unlikely to affect wind energy because longer blades would raise costs without expanding usable land.",
+        "The aircraft's global success is assured because its short range and unpaved runway make it suitable for every market."
+      ],
+      "answer": "Longer blades could make more onshore wind projects practical and profitable, but the unbuilt aircraft still faces major funding, certification, and technical risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250729-windrunner-the-company-that-wants-to-build-the-worlds-largest-aircraft"
+}

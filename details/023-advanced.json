@@ -1,0 +1,56 @@
+{
+  "title": "Dancing dots: The motion-sickness cure hidden in iPhone settings",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A hidden iPhone setting called Vehicle Motion Cues has quietly become popular among people who get motion sickness. The feature places animated dots around the edges of the screen that move in sync with the motion of the vehicle, thanks to the phone's accelerometer, giving the body a clearer sense of how it is moving through space. To turn it on, you go to Settings > Accessibility > Motion > Vehicle Motion Cues; you can leave the dots on permanently or let the phone switch them on automatically when it detects movement. You can even change their size and color. Experts still disagree about what causes motion sickness. The classic account, sensory conflict theory, holds that the inner ear senses movement while the eyes see objects that seem fixed, and that mismatch produces dizziness and nausea. Tom Stoffregen, a professor emeritus at the University of Minnesota who has studied the subject since the 1980s, rejects that theory; he argues the body constantly predicts where it is about to move in order to control posture, and sickness follows when those predictions fail — which might explain why passengers get sick but drivers usually don't. When he takes a cruise, he says, he spends 72 to 96 hours in his bunk, unable to eat. Kristen Steenerson, a clinical associate professor at Stanford University who studies the vestibular system, says either way the confusion triggers nausea, perhaps because evolution taught us to assume disorientation meant we had eaten something toxic. She notes research showing visual feedback can be very helpful, including goofy liquid-filled anti-nausea glasses, and says the dots ease her own symptoms a little. User reviews are mixed: some call the dots a miracle — curator Zandie Brockett calls them a game changer, and editor-in-chief Rory Carroll says they solved a lifelong problem — while others say they did nothing. Fans concede a catch: the dots only help people who get sick looking at their phones, meaning the reward is yet more screen time. Meanwhile, longer battery life, satellite Wi-Fi, and rumored camera-equipped AirPods keep pulling screens into moments we couldn't use them before. Or, as the writer suggests, you could just put the phone down and enjoy the ride.",
+  "sentences": [
+    "A hidden iPhone setting called Vehicle Motion Cues has quietly become popular among people who get motion sickness.",
+    "The feature places animated dots around the edges of the screen that move in sync with the motion of the vehicle, thanks to the phone's accelerometer, giving the body a clearer sense of how it is moving through space.",
+    "To turn it on, you go to Settings > Accessibility > Motion > Vehicle Motion Cues; you can leave the dots on permanently or let the phone switch them on automatically when it detects movement.",
+    "You can even change their size and color.",
+    "Experts still disagree about what causes motion sickness.",
+    "The classic account, sensory conflict theory, holds that the inner ear senses movement while the eyes see objects that seem fixed, and that mismatch produces dizziness and nausea.",
+    "Tom Stoffregen, a professor emeritus at the University of Minnesota who has studied the subject since the 1980s, rejects that theory; he argues the body constantly predicts where it is about to move in order to control posture, and sickness follows when those predictions fail — which might explain why passengers get sick but drivers usually don't.",
+    "When he takes a cruise, he says, he spends 72 to 96 hours in his bunk, unable to eat.",
+    "Kristen Steenerson, a clinical associate professor at Stanford University who studies the vestibular system, says either way the confusion triggers nausea, perhaps because evolution taught us to assume disorientation meant we had eaten something toxic.",
+    "She notes research showing visual feedback can be very helpful, including goofy liquid-filled anti-nausea glasses, and says the dots ease her own symptoms a little.",
+    "User reviews are mixed: some call the dots a miracle — curator Zandie Brockett calls them a game changer, and editor-in-chief Rory Carroll says they solved a lifelong problem — while others say they did nothing.",
+    "Fans concede a catch: the dots only help people who get sick looking at their phones, meaning the reward is yet more screen time.",
+    "Meanwhile, longer battery life, satellite Wi-Fi, and rumored camera-equipped AirPods keep pulling screens into moments we couldn't use them before.",
+    "Or, as the writer suggests, you could just put the phone down and enjoy the ride."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the iPhone setting that may help people who feel sick in a car or train?",
+      "options": [
+        "Vehicle Motion Cues",
+        "Sensory Conflict Control",
+        "Travel Comfort Mode",
+        "Motion Sickness Filter"
+      ],
+      "answer": "Vehicle Motion Cues"
+    },
+    {
+      "question": "According to the intermediate summary, how are the animated dots on the iPhone intended to help reduce motion sickness?",
+      "options": [
+        "They provide visual feedback that moves in sync with the vehicle’s motion.",
+        "They stop the inner ear from sensing any movement.",
+        "They encourage users to read more carefully during a journey.",
+        "They replace the vehicle’s accelerometer with the phone’s screen."
+      ],
+      "answer": "They provide visual feedback that moves in sync with the vehicle’s motion."
+    },
+    {
+      "question": "Which statement best synthesizes the advanced summary’s account of Vehicle Motion Cues, the debate about motion sickness, and the feature’s main limitation?",
+      "options": [
+        "The dots may ease symptoms despite disagreement about the cause, but they help only when sickness occurs while looking at the phone.",
+        "The dots prove that sensory conflict theory is correct and should prevent motion sickness for every user.",
+        "The dots work by removing the need for visual feedback, so users can avoid screens throughout a journey.",
+        "The dots mainly help drivers because failed posture predictions affect drivers more than passengers."
+      ],
+      "answer": "The dots may ease symptoms despite disagreement about the cause, but they help only when sickness occurs while looking at the phone."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260728-dancing-dots-the-motion-sickness-cure-hidden-in-your-iphone-settings"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "What we do and don’t know about gut health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The human gut hosts trillions of micro-organisms — bacteria, fungi, and viruses — concentrated mostly in the large intestine, in numbers roughly matching our own cell count. Yet only 10% to 20% of those bacteria are shared with anyone else, making each microbiome as individual as its owner. Diet exerts a strong influence: the Western diet, high in animal fat and protein and low in fiber, has been linked to cancer-causing compounds and inflammation, while the Mediterranean diet correlates with higher levels of short-chain fatty acids that fight inflammation. The American Gut Study has found plant-based eaters harbor markedly more diverse microbiomes, though researcher Daniel McDonald cautions it's too early to call either end healthy. Probiotics are murkier still: Eran Elinav's study of 25 healthy people found some microbiomes welcomed probiotics while others resisted them entirely — hinting at the need for personalized treatment, though the study was small. Early life matters too; C-section babies miss an initial inoculation of maternal microbes, which Lindsay Hall says may raise allergy risk long-term, though she stresses there's no robust evidence on what the difference means for immunity specifically. Researchers are also probing the gut–brain axis: microbes from depressed humans induce depression-like behavior in mice, and gut bacteria produce neurotransmitters like serotonin. Still, scientists haven't defined what a healthy microbiome looks like, and McDonald warns against overhyping early findings — much mouse research can't safely translate to humans. Van Schaik's identification of more than 6,000 new antibiotic-resistance genes stands as a warning not to mobilize them through antibiotic overuse. For now, the advice remains simple: eat more fiber.",
+  "sentences": [
+    "The human gut hosts trillions of micro-organisms — bacteria, fungi, and viruses — concentrated mostly in the large intestine, in numbers roughly matching our own cell count.",
+    "Yet only 10% to 20% of those bacteria are shared with anyone else, making each microbiome as individual as its owner.",
+    "Diet exerts a strong influence: the Western diet, high in animal fat and protein and low in fiber, has been linked to cancer-causing compounds and inflammation, while the Mediterranean diet correlates with higher levels of short-chain fatty acids that fight inflammation.",
+    "The American Gut Study has found plant-based eaters harbor markedly more diverse microbiomes, though researcher Daniel McDonald cautions it's too early to call either end healthy.",
+    "Probiotics are murkier still: Eran Elinav's study of 25 healthy people found some microbiomes welcomed probiotics while others resisted them entirely — hinting at the need for personalized treatment, though the study was small.",
+    "Early life matters too; C-section babies miss an initial inoculation of maternal microbes, which Lindsay Hall says may raise allergy risk long-term, though she stresses there's no robust evidence on what the difference means for immunity specifically.",
+    "Researchers are also probing the gut–brain axis: microbes from depressed humans induce depression-like behavior in mice, and gut bacteria produce neurotransmitters like serotonin.",
+    "Still, scientists haven't defined what a healthy microbiome looks like, and McDonald warns against overhyping early findings — much mouse research can't safely translate to humans.",
+    "Van Schaik's identification of more than 6,000 new antibiotic-resistance genes stands as a warning not to mobilize them through antibiotic overuse.",
+    "For now, the advice remains simple: eat more fiber."
+  ],
+  "questions": [
+    {
+      "question": "Where are most of the tiny living things in your gut found?",
+      "options": [
+        "In the large intestine",
+        "In the stomach",
+        "In the blood",
+        "In the small intestine"
+      ],
+      "answer": "In the large intestine"
+    },
+    {
+      "question": "How does the Western diet differ from the Mediterranean diet in its reported effects on the gut?",
+      "options": [
+        "The Western diet is linked to anti-inflammatory fatty acids, while the Mediterranean diet is linked to inflammation.",
+        "The Western diet is linked to cancer-causing compounds and inflammation, while the Mediterranean diet is tied to anti-inflammatory fatty acids.",
+        "Both diets are linked to exactly the same compounds and level of inflammation.",
+        "The Western diet increases fiber, while the Mediterranean diet is low in fiber."
+      ],
+      "answer": "The Western diet is linked to cancer-causing compounds and inflammation, while the Mediterranean diet is tied to anti-inflammatory fatty acids."
+    },
+    {
+      "question": "What conclusion is most consistent with Elinav’s small probiotic study?",
+      "options": [
+        "Probiotics work equally well for everyone, so personalized treatment is unnecessary.",
+        "Probiotics are harmful to every person who takes them.",
+        "Different microbiomes may respond differently to probiotics, suggesting personalized treatment, although the study was small.",
+        "The study proved exactly which probiotic strain should be given to every healthy person."
+      ],
+      "answer": "Different microbiomes may respond differently to probiotics, suggesting personalized treatment, although the study was small."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190121-what-we-do-and-dont-know-about-gut-health"
+}

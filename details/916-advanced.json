@@ -1,0 +1,51 @@
+{
+  "title": "Voyager: Inside the world's greatest space mission",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Forty years after their 1977 launches from Cape Canaveral (Voyager 2 on August 20, Voyager 1 on September 5), Nasa's twin Voyager spacecraft remain humanity's far-flung explorers. Between them they transformed our picture of the outer Solar System: at Jupiter in 1979 they found that the moon Io had ten times Earth's volcanic activity, while Europa showed a cracked surface — an ocean was later confirmed beneath it — and the probes went on to photograph Saturn's crater-scarred moon Mimas, nicknamed the 'Death Star' because a huge impact nearly shattered it. Voyager 2 captured the first close-ups of Uranus in 1986, discovering 10 new moons, then reached Neptune in 1989, where geysers of nitrogen were erupting from Triton. Voyager 1 is now some 20 billion kilometers from Earth, its signal taking 38 hours round-trip despite a transmitter of only about 12 watts — technology, as project scientist Ed Stone notes, straight from the 1970s. The mission also carried a cultural cargo: the golden records Carl Sagan's team assembled in just six weeks, mixing Bach, Beethoven, Azerbaijani bagpipes, and Zairean songs into a message meant for alien civilizations. The probes' legacy runs deeper still — their coding systems live on in cell phones, and their 1990 'pale blue dot' image of Earth as a single pixel still shapes how we see our place in the cosmos. Yet time is short. Powered by plutonium batteries losing four watts of heat each year, the twins are expected to fall silent within about a decade. Even then, Stone says, they'll orbit the galaxy for billions of years as our 'silent ambassadors.'",
+  "sentences": [
+    "Forty years after their 1977 launches from Cape Canaveral (Voyager 2 on August 20, Voyager 1 on September 5), Nasa's twin Voyager spacecraft remain humanity's far-flung explorers.",
+    "Between them they transformed our picture of the outer Solar System: at Jupiter in 1979 they found that the moon Io had ten times Earth's volcanic activity, while Europa showed a cracked surface — an ocean was later confirmed beneath it — and the probes went on to photograph Saturn's crater-scarred moon Mimas, nicknamed the 'Death Star' because a huge impact nearly shattered it.",
+    "Voyager 2 captured the first close-ups of Uranus in 1986, discovering 10 new moons, then reached Neptune in 1989, where geysers of nitrogen were erupting from Triton.",
+    "Voyager 1 is now some 20 billion kilometers from Earth, its signal taking 38 hours round-trip despite a transmitter of only about 12 watts — technology, as project scientist Ed Stone notes, straight from the 1970s.",
+    "The mission also carried a cultural cargo: the golden records Carl Sagan's team assembled in just six weeks, mixing Bach, Beethoven, Azerbaijani bagpipes, and Zairean songs into a message meant for alien civilizations.",
+    "The probes' legacy runs deeper still — their coding systems live on in cell phones, and their 1990 'pale blue dot' image of Earth as a single pixel still shapes how we see our place in the cosmos.",
+    "Yet time is short.",
+    "Powered by plutonium batteries losing four watts of heat each year, the twins are expected to fall silent within about a decade.",
+    "Even then, Stone says, they'll orbit the galaxy for billions of years as our 'silent ambassadors.'"
+  ],
+  "questions": [
+    {
+      "question": "What does each Voyager spacecraft carry?",
+      "options": [
+        "A golden record",
+        "A large telescope",
+        "A piece of the Moon",
+        "A group of astronauts"
+      ],
+      "answer": "A golden record"
+    },
+    {
+      "question": "What did scientists later confirm beneath Europa's cracked ice?",
+      "options": [
+        "A hidden ocean",
+        "Active volcanoes",
+        "Thick clouds of smog",
+        "A layer of liquid metal"
+      ],
+      "answer": "A hidden ocean"
+    },
+    {
+      "question": "Which statement best captures the Voyagers' lasting legacy, even after their plutonium batteries eventually fall silent?",
+      "options": [
+        "They transformed scientific and human perspectives, while their technology and golden records may outlast their active mission",
+        "They mainly proved that spacecraft can continue sending strong signals forever",
+        "They will soon return to Earth and share their discoveries with new astronauts",
+        "Their greatest achievement was carrying musical recordings, not exploring the Solar System"
+      ],
+      "answer": "They transformed scientific and human perspectives, while their technology and golden records may outlast their active mission"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170818-voyager-inside-the-worlds-greatest-space-mission"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "The toughest spaceship we’ve ever built",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Venus is a very dangerous planet. Its surface is about 460 C (860 F) hot. The air pushes 90 times harder than on Earth. Landing there is very hard. In 1982, the Soviet Venera 13 lasted 127 minutes. That is still the record. New missions want to land again and stay longer. But computers break in the heat. So Nasa tests new chips made of silicon carbide. It is a hard material. Other scientists want to use an old machine from 1816, the Stirling engine. It can make power and cool the probe. A 50kg setup with lithium (a light metal) fuel could run for two days.",
+  "sentences": [
+    "Venus is a very dangerous planet.",
+    "Its surface is about 460 C (860 F) hot.",
+    "The air pushes 90 times harder than on Earth.",
+    "Landing there is very hard.",
+    "In 1982, the Soviet Venera 13 lasted 127 minutes.",
+    "That is still the record.",
+    "New missions want to land again and stay longer.",
+    "But computers break in the heat.",
+    "So Nasa tests new chips made of silicon carbide.",
+    "It is a hard material.",
+    "Other scientists want to use an old machine from 1816, the Stirling engine.",
+    "It can make power and cool the probe.",
+    "A 50kg setup with lithium (a light metal) fuel could run for two days."
+  ],
+  "questions": [
+    {
+      "question": "How long did Venera 13 last on the surface of Venus?",
+      "options": [
+        "127 minutes",
+        "2 days",
+        "3 hours",
+        "117 days"
+      ],
+      "answer": "127 minutes"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20160705-the-toughest-spaceship-weve-ever-built"
+}

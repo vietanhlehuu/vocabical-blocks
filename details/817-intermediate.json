@@ -1,0 +1,47 @@
+{
+  "title": "How do we go palm oil free?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Palm oil is the world's most popular vegetable oil. It's in about 50% of consumer products — soap, toothpaste, bread, make-up — and even in fuel for cars and buses. In 2018, farmers produced 77 million tons of it, and that number was expected to reach 107.6 million tons by 2024. The problem is that growing oil palms has caused major deforestation in Indonesia and Malaysia, threatening animals such as the orangutan. Replacing palm oil is surprisingly hard. The supermarket chain Iceland promised in 2018 to stop using it, but a year later it removed its name from the products instead. General Mills says its unique performance characteristics are \"highly challenging to duplicate.\" Some companies use blends of rapeseed, coconut, or sunflower oil instead, but those cost more and are harder to find. Scientists are also testing unusual options. In Poland, researchers found chickens fed mealworm oil grew just as well. Others are making fuel from algae, though getting the price down is a big hurdle. Another problem: algae in vats must be fed lots of sugar, and only 4% of the world's sugar is sustainable, so the harm just moves elsewhere. Ironically, a ban could worsen deforestation, because oil palm makes four tons of oil per hectare yearly. Certification exists, but critics call it weak, and few buyers pay extra for sustainable oil. The most hopeful idea may come from Australian scientists who changed tobacco plants so their leaves hold up to 35% oil.",
+  "sentences": [
+    "Palm oil is the world's most popular vegetable oil.",
+    "It's in about 50% of consumer products — soap, toothpaste, bread, make-up — and even in fuel for cars and buses.",
+    "In 2018, farmers produced 77 million tons of it, and that number was expected to reach 107.6 million tons by 2024.",
+    "The problem is that growing oil palms has caused major deforestation in Indonesia and Malaysia, threatening animals such as the orangutan.",
+    "Replacing palm oil is surprisingly hard.",
+    "The supermarket chain Iceland promised in 2018 to stop using it, but a year later it removed its name from the products instead.",
+    "General Mills says its unique performance characteristics are \"highly challenging to duplicate.\"",
+    "Some companies use blends of rapeseed, coconut, or sunflower oil instead, but those cost more and are harder to find.",
+    "Scientists are also testing unusual options.",
+    "In Poland, researchers found chickens fed mealworm oil grew just as well.",
+    "Others are making fuel from algae, though getting the price down is a big hurdle.",
+    "Another problem: algae in vats must be fed lots of sugar, and only 4% of the world's sugar is sustainable, so the harm just moves elsewhere.",
+    "Ironically, a ban could worsen deforestation, because oil palm makes four tons of oil per hectare yearly.",
+    "Certification exists, but critics call it weak, and few buyers pay extra for sustainable oil.",
+    "The most hopeful idea may come from Australian scientists who changed tobacco plants so their leaves hold up to 35% oil."
+  ],
+  "questions": [
+    {
+      "question": "What is one problem caused by palm oil farms?",
+      "options": [
+        "Orangutans are losing their homes.",
+        "Palm oil farms cannot grow quickly.",
+        "Algae oil is already ready to replace it.",
+        "Other oils always need less land."
+      ],
+      "answer": "Orangutans are losing their homes."
+    },
+    {
+      "question": "Why could banning palm oil possibly make deforestation worse, according to the summary?",
+      "options": [
+        "Oil palms need more land than every other crop.",
+        "Oil palms produce four tons of oil per hectare each year.",
+        "Certified palm oil is always more expensive for buyers.",
+        "Algae can grow only in Indonesia and Malaysia."
+      ],
+      "answer": "Oil palms produce four tons of oil per hectare each year."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200109-what-are-the-alternatives-to-palm-oil"
+}

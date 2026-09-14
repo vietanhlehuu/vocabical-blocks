@@ -1,0 +1,41 @@
+{
+  "title": "Why the world's oceans are changing colour",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Parts of the ocean are slowly changing color, and scientists think human-caused climate change is behind it. A study led by B B Cael of the National Oceanography Centre in Southampton, UK, looked at 20 years of data from Nasa satellites. It found that 56% of the world's ocean area had changed color — an area bigger than all the land on Earth. Waters near the equator have turned greener because they hold more phytoplankton, tiny living things that contain a green pigment called chlorophyll. Other waters have grown bluer. Scientists can't see these shifts with their eyes; satellites measure them. In April 2023, chlorophyll was 200-500% higher than average in the Norwegian Sea and the Atlantic north of the UK, but 60-80% lower west of the Iberian Peninsula. Researchers believe the changes go beyond normal yearly patterns and point to warming waters. As the ocean keeps warming, phytoplankton may move north about 35km each decade, changing food webs that krill and whales depend on.",
+  "sentences": [
+    "Parts of the ocean are slowly changing color, and scientists think human-caused climate change is behind it.",
+    "A study led by B B Cael of the National Oceanography Centre in Southampton, UK, looked at 20 years of data from Nasa satellites.",
+    "It found that 56% of the world's ocean area had changed color — an area bigger than all the land on Earth.",
+    "Waters near the equator have turned greener because they hold more phytoplankton, tiny living things that contain a green pigment called chlorophyll.",
+    "Other waters have grown bluer.",
+    "Scientists can't see these shifts with their eyes; satellites measure them.",
+    "In April 2023, chlorophyll was 200-500% higher than average in the Norwegian Sea and the Atlantic north of the UK, but 60-80% lower west of the Iberian Peninsula.",
+    "Researchers believe the changes go beyond normal yearly patterns and point to warming waters.",
+    "As the ocean keeps warming, phytoplankton may move north about 35km each decade, changing food webs that krill and whales depend on."
+  ],
+  "questions": [
+    {
+      "question": "What did B B Cael use in his new study?",
+      "options": [
+        "20 years of data from a Nasa satellite",
+        "One year of data from ships",
+        "Photographs taken by whales",
+        "Temperature records from all the world's land"
+      ],
+      "answer": "20 years of data from a Nasa satellite"
+    },
+    {
+      "question": "Why have waters near the equator turned greener, according to the study?",
+      "options": [
+        "They contain more phytoplankton with the green pigment chlorophyll.",
+        "They contain fewer small living things in the sea.",
+        "Satellites have made the water look greener to human eyes.",
+        "The waters have become colder and contain more ice."
+      ],
+      "answer": "They contain more phytoplankton with the green pigment chlorophyll."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240517-are-the-oceans-changing-colour-because-of-climate-change"
+}

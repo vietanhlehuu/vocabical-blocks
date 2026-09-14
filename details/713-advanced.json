@@ -1,0 +1,58 @@
+{
+  "title": "Could humans have contaminated Mars with life?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Since the space age began, humanity has sent roughly 30 spacecraft to Mars, yet none has left Earth completely sterile. Geneticist Christopher Mason argues that even after Nasa's rigorous cleaning protocols — which meet or exceed internationally agreed standards — hardy microbes may ride along. In JPL's clean rooms, where only a few hundred particles per square foot are allowed, his team used shotgun sequencing to catalog DNA that older culturing methods missed. What they found was telling: organisms with extra genes for DNA repair, greater radiation resistance, biofilm formation, and tolerance of desiccation and cold. The clean room, in effect, acts as an evolutionary sieve for the bugs best suited to endure interplanetary travel. This raises the problem of \"forward contamination.\" Any life discovered on Mars would need careful vetting; mistaking an Earth stowaway for native Martian biology could send research down a false path. There's precedent for worry: ever since Soviet probes landed in 1971 and Viking 1 followed in 1976, fragments of microbial — perhaps human — DNA have likely reached the planet. Still, Mason sees grounds for confidence. Projects like Metasub, which has sequenced DNA across more than 100 cities, feed a \"planetary genetic index\" against which any Martian discovery can be compared. And whatever survives the journey will not stay the same: novel species already evolved aboard the International Space Station, showing similar adaptations, including radiation resistance. Planetary protection runs both ways. When Nasa and Esa launch their sample-return mission in 2028, Martian material could reach Earth by 2032. Past studies suggest hazardous active biology is very unlikely, but the agencies plan a multi-layered isolation system anyway. Mason's outlook is ultimately expansive: extremophile adaptations might yield new sunscreens, DNA repair enzymes against cancer-causing mutations, and novel drugs. As humans eventually settle Mars carrying their personal microbiomes, he contends that careful, responsible forward contamination is not a failure but a duty — the only way to preserve and spread life, beginning over the next 500 years.",
+  "sentences": [
+    "Since the space age began, humanity has sent roughly 30 spacecraft to Mars, yet none has left Earth completely sterile.",
+    "Geneticist Christopher Mason argues that even after Nasa's rigorous cleaning protocols — which meet or exceed internationally agreed standards — hardy microbes may ride along.",
+    "In JPL's clean rooms, where only a few hundred particles per square foot are allowed, his team used shotgun sequencing to catalog DNA that older culturing methods missed.",
+    "What they found was telling: organisms with extra genes for DNA repair, greater radiation resistance, biofilm formation, and tolerance of desiccation and cold.",
+    "The clean room, in effect, acts as an evolutionary sieve for the bugs best suited to endure interplanetary travel.",
+    "This raises the problem of \"forward contamination.\"",
+    "Any life discovered on Mars would need careful vetting; mistaking an Earth stowaway for native Martian biology could send research down a false path.",
+    "There's precedent for worry: ever since Soviet probes landed in 1971 and Viking 1 followed in 1976, fragments of microbial — perhaps human — DNA have likely reached the planet.",
+    "Still, Mason sees grounds for confidence.",
+    "Projects like Metasub, which has sequenced DNA across more than 100 cities, feed a \"planetary genetic index\" against which any Martian discovery can be compared.",
+    "And whatever survives the journey will not stay the same: novel species already evolved aboard the International Space Station, showing similar adaptations, including radiation resistance.",
+    "Planetary protection runs both ways.",
+    "When Nasa and Esa launch their sample-return mission in 2028, Martian material could reach Earth by 2032.",
+    "Past studies suggest hazardous active biology is very unlikely, but the agencies plan a multi-layered isolation system anyway.",
+    "Mason's outlook is ultimately expansive: extremophile adaptations might yield new sunscreens, DNA repair enzymes against cancer-causing mutations, and novel drugs.",
+    "As humans eventually settle Mars carrying their personal microbiomes, he contends that careful, responsible forward contamination is not a failure but a duty — the only way to preserve and spread life, beginning over the next 500 years."
+  ],
+  "questions": [
+    {
+      "question": "When will a mission bring pieces of Mars back to Earth?",
+      "options": [
+        "In 2021",
+        "In 2028",
+        "In 2032",
+        "In 500 years"
+      ],
+      "answer": "In 2032"
+    },
+    {
+      "question": "Why might the clean rooms at JPL select microbes that are more likely to survive a trip to Mars?",
+      "options": [
+        "They allow only the largest microbes to enter.",
+        "They favor microbes that can resist radiation and survive cold, dry conditions.",
+        "They add Martian soil to help all microbes grow.",
+        "They remove every microbe before spacecraft launch."
+      ],
+      "answer": "They favor microbes that can resist radiation and survive cold, dry conditions."
+    },
+    {
+      "question": "Why would comparing a possible Martian discovery with the planetary genetic index help scientists avoid a false research path?",
+      "options": [
+        "It can show whether the life is more likely an Earth stowaway than native Martian biology.",
+        "It can prove that every microbe on Mars evolved there naturally.",
+        "It can identify which spacecraft first landed on Mars.",
+        "It can guarantee that Mars has no hazardous active biology."
+      ],
+      "answer": "It can show whether the life is more likely an Earth stowaway than native Martian biology."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210510-could-the-perseverance-rover-have-carried-life-to-mars"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "How long space voyages could mess with our minds",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronauts on long voyages may face serious psychological challenges, and researchers are only beginning to understand what months of isolation, monotony, and darkness do to the human mind. One early warning came in 1973, when the crew of the US space station Skylab downed tools and refused to communicate with mission control, spending an entire day admiring the view after their request for a lighter schedule was denied. The episode came just over halfway through their 84-day mission; some called it a \"mutiny.\" It suggested that prolonged trips would bring challenges never seen during quicker visits. To study those challenges, researchers use Antarctica as an analogue: it's dark for months, temperatures reach -80C (-112F), evacuation over winter may be impossible, and small crews live in close quarters day after day. Gro Mjeldheim Sandal, a professor of psychosocial science at the University of Bergen, Norway, studied 27 people wintering at Concordia Station, where the mean outside temperature is -51C (-60F) and access is possible only from November to February. Expecting depression at the halfway point, she instead found \"psychological hibernation\" — emotional flatness that might help crews conserve resources but could slow reactions in an emergency. Sleep matters too: on the 17-month Mars-500 simulation that ended in 2011, four of six crew members developed sleep disorders, since astronauts lose the daylight cue that keeps sleep-wake cycles on track, as sleep researcher Joanne Bower of De Montfort University points out. Her team's 23-item mental health checklist, tested on Antarctic workers, found emotions growing more variable over time, while those who coped best savored positive experiences rather than dwelling on problems. With up to a 22-minute communication delay to Mars, self-awareness becomes essential, since ground support won't always be reachable. Sandal suggests selecting introverted, emotionally stable crews; former astronaut Jay Buckey, who flew on Nasa's STS-90 shuttle flight in 1998, is testing virtual reality scenes of beaches, mountains, and cities at polar stations — possibly even simulating a view of Earth when the real planet has shrunk to a speck of light.",
+  "sentences": [
+    "Astronauts on long voyages may face serious psychological challenges, and researchers are only beginning to understand what months of isolation, monotony, and darkness do to the human mind.",
+    "One early warning came in 1973, when the crew of the US space station Skylab downed tools and refused to communicate with mission control, spending an entire day admiring the view after their request for a lighter schedule was denied.",
+    "The episode came just over halfway through their 84-day mission; some called it a \"mutiny.\"",
+    "It suggested that prolonged trips would bring challenges never seen during quicker visits.",
+    "To study those challenges, researchers use Antarctica as an analogue: it's dark for months, temperatures reach -80C (-112F), evacuation over winter may be impossible, and small crews live in close quarters day after day.",
+    "Gro Mjeldheim Sandal, a professor of psychosocial science at the University of Bergen, Norway, studied 27 people wintering at Concordia Station, where the mean outside temperature is -51C (-60F) and access is possible only from November to February.",
+    "Expecting depression at the halfway point, she instead found \"psychological hibernation\" — emotional flatness that might help crews conserve resources but could slow reactions in an emergency.",
+    "Sleep matters too: on the 17-month Mars-500 simulation that ended in 2011, four of six crew members developed sleep disorders, since astronauts lose the daylight cue that keeps sleep-wake cycles on track, as sleep researcher Joanne Bower of De Montfort University points out.",
+    "Her team's 23-item mental health checklist, tested on Antarctic workers, found emotions growing more variable over time, while those who coped best savored positive experiences rather than dwelling on problems.",
+    "With up to a 22-minute communication delay to Mars, self-awareness becomes essential, since ground support won't always be reachable.",
+    "Sandal suggests selecting introverted, emotionally stable crews; former astronaut Jay Buckey, who flew on Nasa's STS-90 shuttle flight in 1998, is testing virtual reality scenes of beaches, mountains, and cities at polar stations — possibly even simulating a view of Earth when the real planet has shrunk to a speck of light."
+  ],
+  "questions": [
+    {
+      "question": "What did the Skylab astronauts do for one day when they stopped working?",
+      "options": [
+        "They looked out of the windows.",
+        "They repaired the space station.",
+        "They returned to Earth.",
+        "They tested new spacesuits."
+      ],
+      "answer": "They looked out of the windows."
+    },
+    {
+      "question": "Why might psychological hibernation be dangerous during an emergency?",
+      "options": [
+        "It could make crew members react more slowly.",
+        "It could make the outside temperature rise.",
+        "It could prevent crews from saving energy.",
+        "It could make communication with Earth faster."
+      ],
+      "answer": "It could make crew members react more slowly."
+    },
+    {
+      "question": "Why does the combination of changing emotions and delayed communication make astronauts' self-awareness especially important on a Mars mission?",
+      "options": [
+        "Astronauts may need to notice and manage their own mental changes before ground support can respond.",
+        "Astronauts can depend on mission control to make every psychological decision immediately.",
+        "Delayed communication prevents astronauts from experiencing emotional changes during the trip.",
+        "Changing emotions show that astronauts should avoid all positive experiences in space."
+      ],
+      "answer": "Astronauts may need to notice and manage their own mental changes before ground support can respond."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191029-how-long-space-voyages-could-mess-with-our-minds"
+}

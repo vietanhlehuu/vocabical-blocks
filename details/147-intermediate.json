@@ -1,0 +1,41 @@
+{
+  "title": "Mercury: The planet that shouldn't exist",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists still don't know how Mercury formed — some say the planet shouldn't even exist. It's tiny, about 20 times less massive than Earth and barely wider than Australia, yet it's the second densest planet in the Solar System because a giant metal core makes up about 85% of its radius. Even though daytime temperatures there can hit 430C (800F), Nasa's Messenger orbiter found volatile elements like potassium on its surface between 2011 and 2015. Those materials should have boiled away near the Sun long ago, which makes Mercury even stranger. One popular theory says Mercury was once much bigger, almost the size of Mars, and a huge collision tore off its outer layers. But that impact would have needed speeds of over 224,000mph (100km/s), which many scientists think is unlikely. Other ideas say Mercury crashed into another planet, or formed close to the Sun from iron-rich dust, or that the inner planets moved outward and left it behind. A European-Japanese spacecraft called BepiColombo launched in 2018 and will reach orbit around Mercury in November 2026. It will study what the planet is made of, and scientists hope that will finally explain where this odd little world came from.",
+  "sentences": [
+    "Scientists still don't know how Mercury formed — some say the planet shouldn't even exist.",
+    "It's tiny, about 20 times less massive than Earth and barely wider than Australia, yet it's the second densest planet in the Solar System because a giant metal core makes up about 85% of its radius.",
+    "Even though daytime temperatures there can hit 430C (800F), Nasa's Messenger orbiter found volatile elements like potassium on its surface between 2011 and 2015.",
+    "Those materials should have boiled away near the Sun long ago, which makes Mercury even stranger.",
+    "One popular theory says Mercury was once much bigger, almost the size of Mars, and a huge collision tore off its outer layers.",
+    "But that impact would have needed speeds of over 224,000mph (100km/s), which many scientists think is unlikely.",
+    "Other ideas say Mercury crashed into another planet, or formed close to the Sun from iron-rich dust, or that the inner planets moved outward and left it behind.",
+    "A European-Japanese spacecraft called BepiColombo launched in 2018 and will reach orbit around Mercury in November 2026.",
+    "It will study what the planet is made of, and scientists hope that will finally explain where this odd little world came from."
+  ],
+  "questions": [
+    {
+      "question": "When will BepiColombo arrive at Mercury?",
+      "options": [
+        "In 2011",
+        "In 2018",
+        "In November 2026",
+        "In 2028"
+      ],
+      "answer": "In November 2026"
+    },
+    {
+      "question": "Why did the discovery of potassium on Mercury's surface make the planet seem even stranger?",
+      "options": [
+        "Potassium is the heaviest material on Mercury.",
+        "It should have boiled away near the Sun long ago.",
+        "It makes Mercury much larger than Earth.",
+        "It keeps Mercury's nights very hot."
+      ],
+      "answer": "It should have boiled away near the Sun long ago."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251223-mercury-the-planet-that-shouldnt-exist"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "The devil worm is the deepest-living animal. It's redefining life at its limits",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Halicephalobus mephisto, the devil worm, lives 0.8 miles (1.3 kilometers) beneath South Africa's Beatrix gold mine, where groundwater runs around 37C (99F). Before the 1980s, most biologists doubted anything survived more than about 30 centimeters underground; reports of deep bacteria in the 1990s — including microbes 2.8 kilometers down a gas borehole in 1997 — and the worm's discovery in 2011 transformed that picture. Worm biologist Gaetan Borgonie, who founded Extreme Life Isyensya in Belgium, suspected nematodes might lurk in the depths, encouraged by the fact that roundworms aboard the space shuttle Columbia survived falling 64 kilometers when it broke apart in 2003. In 2008, at the mine, his team ran roughly 37C water through filters; after more than 6,000 liters (1,300 gallons) they caught one unknown female whose tail the filtering had broken. Because she was parthenogenetic — able to reproduce without mating — she laid eight viable eggs before dying, and her descendants still drive research today. Borgonie has never found another devil worm since. Genomics researcher John Bracht sequenced its DNA in 2019 and found unusually many heat-shock protein genes. In 2024, his team showed that the worm's cytochrome oxidase c, central to burning oxygen for energy, works only at high temperatures and shuts off at room temperature — possibly a tactic that steers reproduction toward warmer conditions. Bracht now studies whether asexual reproduction itself aids survival in lonely depths, though many scientists consider such species doomed to extinction, so males may simply remain undiscovered. How the animals got there is still a mystery; geobiologist Cara Magnabosco thinks some travel down through water, perhaps helped by earthquakes. Deep microbes are estimated at 12 to 20% of Earth's total microbial biomass, supplying food and possibly oxygen. Maggie Lau's research suggests one deep bacterium dates back to the breakup of Pangea, about 165 million years ago. \"If you can find a worm down there, what else are we missing?\" marvels Karen Lloyd.",
+  "sentences": [
+    "Halicephalobus mephisto, the devil worm, lives 0.8 miles (1.3 kilometers) beneath South Africa's Beatrix gold mine, where groundwater runs around 37C (99F).",
+    "Before the 1980s, most biologists doubted anything survived more than about 30 centimeters underground; reports of deep bacteria in the 1990s — including microbes 2.8 kilometers down a gas borehole in 1997 — and the worm's discovery in 2011 transformed that picture.",
+    "Worm biologist Gaetan Borgonie, who founded Extreme Life Isyensya in Belgium, suspected nematodes might lurk in the depths, encouraged by the fact that roundworms aboard the space shuttle Columbia survived falling 64 kilometers when it broke apart in 2003.",
+    "In 2008, at the mine, his team ran roughly 37C water through filters; after more than 6,000 liters (1,300 gallons) they caught one unknown female whose tail the filtering had broken.",
+    "Because she was parthenogenetic — able to reproduce without mating — she laid eight viable eggs before dying, and her descendants still drive research today.",
+    "Borgonie has never found another devil worm since.",
+    "Genomics researcher John Bracht sequenced its DNA in 2019 and found unusually many heat-shock protein genes.",
+    "In 2024, his team showed that the worm's cytochrome oxidase c, central to burning oxygen for energy, works only at high temperatures and shuts off at room temperature — possibly a tactic that steers reproduction toward warmer conditions.",
+    "Bracht now studies whether asexual reproduction itself aids survival in lonely depths, though many scientists consider such species doomed to extinction, so males may simply remain undiscovered.",
+    "How the animals got there is still a mystery; geobiologist Cara Magnabosco thinks some travel down through water, perhaps helped by earthquakes.",
+    "Deep microbes are estimated at 12 to 20% of Earth's total microbial biomass, supplying food and possibly oxygen.",
+    "Maggie Lau's research suggests one deep bacterium dates back to the breakup of Pangea, about 165 million years ago.",
+    "\"If you can find a worm down there, what else are we missing?\" marvels Karen Lloyd."
+  ],
+  "questions": [
+    {
+      "question": "Where did scientists find the devil worm?",
+      "options": [
+        "In a gold mine in South Africa",
+        "In a cool room in the United States",
+        "On the surface of Mars",
+        "In a warm lake near Belgium"
+      ],
+      "answer": "In a gold mine in South Africa"
+    },
+    {
+      "question": "Why does the devil worm become sluggish at room temperature?",
+      "options": [
+        "A key molecule in its body works only when it is hot",
+        "It cannot find enough food away from the mine",
+        "Its broken tail stops it from moving normally",
+        "Its heat-shock protein genes disappear in cooler air"
+      ],
+      "answer": "A key molecule in its body works only when it is hot"
+    },
+    {
+      "question": "Which conclusion is best supported by the evidence that the devil worm's energy-related molecule shuts off at room temperature, while its reproduction may be steered toward warmer conditions?",
+      "options": [
+        "Warm underground conditions may be important not only for the worm's activity, but also for its reproduction",
+        "The worm can survive at any temperature because its energy system changes immediately",
+        "Room-temperature conditions help the worm reproduce by making its energy molecule stop working",
+        "The worm's reproduction has been proven to depend entirely on finding a male"
+      ],
+      "answer": "Warm underground conditions may be important not only for the worm's activity, but also for its reproduction"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260729-devil-worm-the-worlds-deepest-living-animal"
+}

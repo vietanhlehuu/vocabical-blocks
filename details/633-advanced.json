@@ -1,0 +1,51 @@
+{
+  "title": "The medical power of hypnosis",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hypnosis has spent decades fighting off its reputation as a magician's trick, yet the clinical evidence keeps piling up. The field's origin story is almost accidental: in 1970, medical student David Spiegel faced a 16-year-old in the grip of an asthma attack at Boston Children's Hospital whom two adrenaline shots had failed to calm. Improvising on what he'd learned in a hypnosis class, he suggested each breath would come deeper and easier; within five minutes the wheezing stopped. Spiegel went on to found Stanford's Center for Integrative Medicine and, by his count, hypnotize more than 7,000 patients. Today researchers see hypnosis as genuinely useful for pain, anxiety, PTSD, stressful births, and irritable bowel syndrome, sometimes beating standard care on cost and side effects. A meta-analysis of 45 trials found hypnotized participants got better pain relief than roughly 73 percent of controls, and the stakes are large: chronic pain affects 13-50 percent of people in the UK and about a third of Americans, while nearly two billion people worldwide suffer recurrent tension headaches. In a 2000 randomized trial of 241 surgery patients, the hypnotized group used less than half the fentanyl and midazolam of standard care and their procedures averaged 61 minutes versus 78. Who responds depends on trait hypnotizability, which stays remarkably stable across life — about 10-15 percent of people are \"highs,\" the same share \"lows\" — and brain imaging points to differences in the salience network and default mode network, though researchers like Devin Terhune caution that causation isn't settled. Experiments suggest hypnosis rarely drives people to do what they wouldn't otherwise — though none settles whether true coercion is possible — but real abuse cases exist, so clinicians' golden rule stands: if someone can't treat you without hypnosis, they shouldn't treat you with it.",
+  "sentences": [
+    "Hypnosis has spent decades fighting off its reputation as a magician's trick, yet the clinical evidence keeps piling up.",
+    "The field's origin story is almost accidental: in 1970, medical student David Spiegel faced a 16-year-old in the grip of an asthma attack at Boston Children's Hospital whom two adrenaline shots had failed to calm.",
+    "Improvising on what he'd learned in a hypnosis class, he suggested each breath would come deeper and easier; within five minutes the wheezing stopped.",
+    "Spiegel went on to found Stanford's Center for Integrative Medicine and, by his count, hypnotize more than 7,000 patients.",
+    "Today researchers see hypnosis as genuinely useful for pain, anxiety, PTSD, stressful births, and irritable bowel syndrome, sometimes beating standard care on cost and side effects.",
+    "A meta-analysis of 45 trials found hypnotized participants got better pain relief than roughly 73 percent of controls, and the stakes are large: chronic pain affects 13-50 percent of people in the UK and about a third of Americans, while nearly two billion people worldwide suffer recurrent tension headaches.",
+    "In a 2000 randomized trial of 241 surgery patients, the hypnotized group used less than half the fentanyl and midazolam of standard care and their procedures averaged 61 minutes versus 78.",
+    "Who responds depends on trait hypnotizability, which stays remarkably stable across life — about 10-15 percent of people are \"highs,\" the same share \"lows\" — and brain imaging points to differences in the salience network and default mode network, though researchers like Devin Terhune caution that causation isn't settled.",
+    "Experiments suggest hypnosis rarely drives people to do what they wouldn't otherwise — though none settles whether true coercion is possible — but real abuse cases exist, so clinicians' golden rule stands: if someone can't treat you without hypnosis, they shouldn't treat you with it."
+  ],
+  "questions": [
+    {
+      "question": "What happened within five minutes after David Spiegel used hypnosis on the girl?",
+      "options": [
+        "Her breathing became easier.",
+        "She fell asleep for several hours.",
+        "She received two more shots of medicine.",
+        "She left the hospital immediately."
+      ],
+      "answer": "Her breathing became easier."
+    },
+    {
+      "question": "What did a review of 45 studies find about pain relief from hypnosis compared with control treatment?",
+      "options": [
+        "Hypnotized patients felt more pain relief than about 73 percent of control patients.",
+        "Hypnosis helped exactly 73 percent of all patients.",
+        "Control patients felt more pain relief than hypnotized patients.",
+        "Hypnosis completely removed pain in 45 patients."
+      ],
+      "answer": "Hypnotized patients felt more pain relief than about 73 percent of control patients."
+    },
+    {
+      "question": "Which statement best captures the advanced summary's view of hypnosis as a medical treatment?",
+      "options": [
+        "Evidence supports several medical uses, but some brain differences and the possibility of coercion remain unsettled; clinicians should use hypnosis only when they can treat the person without it.",
+        "Because hypnosis can reduce medication and procedure time, researchers have proved that it works through one known brain mechanism and can never be abusive.",
+        "Hypnosis is mainly a stage performance, and the clinical results are too limited to support its use for serious medical conditions.",
+        "People who are highly hypnotizable can be forced to do anything, so hypnosis should replace standard care whenever pain is involved."
+      ],
+      "answer": "Evidence supports several medical uses, but some brain differences and the possibility of coercion remain unsettled; clinicians should use hypnosis only when they can treat the person without it."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220519-does-hypnosis-work"
+}

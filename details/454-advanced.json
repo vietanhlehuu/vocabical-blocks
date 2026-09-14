@@ -1,0 +1,55 @@
+{
+  "title": "Alien aurora: The other-worldly light shows teaching us about the Earth's Northern Lights",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Auroras turn out to be remarkably common across the cosmos. The latest addition to the list came from researchers at the University of Leicester, who detected an infrared aurora on Uranus for the first time using the Keck Observatory in Hawaii. Lead author Emma Thomas described watching the planet for six hours and seeing peaks of intense brightness that pointed strongly to auroral emissions — light invisible to human eyes, since the ice giant's hydrogen-and-helium atmosphere shines in ultraviolet, radio, and infrared wavelengths rather than visible ones. Voyager 2 caught the ultraviolet and radio components back in 1986. All eight major planets orbiting our Sun exhibit some sort of aurora, whether powered by magnetic fields or surface activity. On Earth, charged particles funnel down the magnetic field lines to the poles, where nitrogen glows mostly blue and oxygen green, with altitude determining whether high-energy particles produce red (125-310 miles up) or green (60-155 miles). The Uranus finding matters scientifically: its upper atmosphere sits at roughly 220-420C (440-800F), far hotter than sunlight alone could explain, and the aurora may be injecting that heat. Thomas also hopes Uranus — which rolls along its side — will shed light on geomagnetic reversals, a phenomenon Earth has experienced 3-5 times per million years over the past 20 million years, though more than 780,000 years have passed since the last one. Elsewhere, Jupiter's aurora was first picked up by radio in the 1950s and later by Voyager 1 in 1979, with Hubble and now the James Webb Space Telescope still observing it. Saturn and Neptune have their own displays, while Mars and Venus manage auroras without magnetic fields as the solar wind drapes over them. Even Mercury glows in X-rays where solar electrons rain onto its surface, confirmed this year by the European-Japanese BepiColombo spacecraft. Beyond the Solar System, astronomers in 2015 spotted a powerful aurora on a brown dwarf 20 light-years away, and hints followed from the YZ Ceti system 12 light-years off in April. As MIT's Mary Knapp puts it, though, no watershed detection has yet blown the field wide open — leaving open whether most rocky planets are like hospitable Earth or like Venus.",
+  "sentences": [
+    "Auroras turn out to be remarkably common across the cosmos.",
+    "The latest addition to the list came from researchers at the University of Leicester, who detected an infrared aurora on Uranus for the first time using the Keck Observatory in Hawaii.",
+    "Lead author Emma Thomas described watching the planet for six hours and seeing peaks of intense brightness that pointed strongly to auroral emissions — light invisible to human eyes, since the ice giant's hydrogen-and-helium atmosphere shines in ultraviolet, radio, and infrared wavelengths rather than visible ones.",
+    "Voyager 2 caught the ultraviolet and radio components back in 1986.",
+    "All eight major planets orbiting our Sun exhibit some sort of aurora, whether powered by magnetic fields or surface activity.",
+    "On Earth, charged particles funnel down the magnetic field lines to the poles, where nitrogen glows mostly blue and oxygen green, with altitude determining whether high-energy particles produce red (125-310 miles up) or green (60-155 miles).",
+    "The Uranus finding matters scientifically: its upper atmosphere sits at roughly 220-420C (440-800F), far hotter than sunlight alone could explain, and the aurora may be injecting that heat.",
+    "Thomas also hopes Uranus — which rolls along its side — will shed light on geomagnetic reversals, a phenomenon Earth has experienced 3-5 times per million years over the past 20 million years, though more than 780,000 years have passed since the last one.",
+    "Elsewhere, Jupiter's aurora was first picked up by radio in the 1950s and later by Voyager 1 in 1979, with Hubble and now the James Webb Space Telescope still observing it.",
+    "Saturn and Neptune have their own displays, while Mars and Venus manage auroras without magnetic fields as the solar wind drapes over them.",
+    "Even Mercury glows in X-rays where solar electrons rain onto its surface, confirmed this year by the European-Japanese BepiColombo spacecraft.",
+    "Beyond the Solar System, astronomers in 2015 spotted a powerful aurora on a brown dwarf 20 light-years away, and hints followed from the YZ Ceti system 12 light-years off in April.",
+    "As MIT's Mary Knapp puts it, though, no watershed detection has yet blown the field wide open — leaving open whether most rocky planets are like hospitable Earth or like Venus."
+  ],
+  "questions": [
+    {
+      "question": "What did the scientists use to watch Uranus?",
+      "options": [
+        "A big telescope in Hawaii",
+        "A spacecraft sent to Uranus in 1986",
+        "Their eyes from Earth",
+        "A tool that measured Earth's magnetic field"
+      ],
+      "answer": "A big telescope in Hawaii"
+    },
+    {
+      "question": "Why can people not see the aurora on Uranus with their eyes?",
+      "options": [
+        "The planet has no atmosphere",
+        "Its hydrogen-and-helium atmosphere makes light outside the visible range",
+        "The aurora only appears during Uranus's winter",
+        "The Keck Observatory can detect only radio waves"
+      ],
+      "answer": "Its hydrogen-and-helium atmosphere makes light outside the visible range"
+    },
+    {
+      "question": "Which statement best explains why the infrared aurora finding matters scientifically, according to the advanced summary?",
+      "options": [
+        "It proves that sunlight is the only source of heat in Uranus's upper atmosphere",
+        "It shows that only planets with strong magnetic fields can produce auroras",
+        "It may help explain Uranus's unexpectedly hot upper atmosphere and provide clues about Earth's geomagnetic reversals",
+        "It confirms that most rocky planets beyond the Solar System are suitable for life"
+      ],
+      "answer": "It may help explain Uranus's unexpectedly hot upper atmosphere and provide clues about Earth's geomagnetic reversals"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231214-alien-aurora-the-other-worldly-lightshows-teaching-us-about-the-earths-northern-lights"
+}

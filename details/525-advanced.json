@@ -1,0 +1,56 @@
+{
+  "title": "Will Texas become too hot for humans?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In late June 2023, Texas sat under a relentless heat dome — a ridge of high pressure that traps hot ocean air like a lid — pushing temperatures to 119F (48C) and smashing records across the state. Texas State Climatologist John Nielsen-Gammon points to short-term causes as well: an unusually warm Gulf of Mexico and the timing of the summer solstice. But longer-term trends are at work too; Texas has warmed 0.5-1F over the past century, and the EPA predicts that within 70 years the state will see three or four times as many days above 100F as it does today. The human toll is real. Extreme heat is the deadliest natural hazard in the US, and the Texas Tribune counted more than 275 heat-related deaths in Texas in 2022, a two-decade high. Vulnerability is unevenly distributed: young children, adults over 65, the sick, and people who cannot afford air conditioning face the greatest risk. Research by Climate Central found Austin now endures 53 more risky heat days per year than in 1970, mostly because climate change stretches the heat season. Penn State researchers have shown our limits may be lower than once thought: their experiments put the upper limit at a wet-bulb temperature of 95F (31C), versus the 95F (35C) estimate from a 2010 study — and parts of this heatwave crossed into that danger zone. Outdoor workers, from roofers to welders, struggle to stay safe; Houston McDonald's workers went on strike after problems with their air conditioning. Hotter weather can also impair cognition and motor control and has been linked to higher rates of violent crime. James Doss-Gollin of Rice University sees infrastructure upgrades as part of the answer — plans worth an estimated US$66.5 billion (£52.7 billion) for wind and solar by 2030 — but he cautions against leaving poorer residents behind. Migration is part of the picture too: author Jake Bittle predicts millions of Americans will be displaced inland and northward over the next 50 years, and one study suggests rising seas could push 13 million Americans away from the coasts. Yet predicting human movement is notoriously difficult, and for now people are still moving to Texas. The state's all-time record stands at just one degree above this summer's peak, and Nielsen-Gammon warns temperatures could keep climbing as the global climate warms.",
+  "sentences": [
+    "In late June 2023, Texas sat under a relentless heat dome — a ridge of high pressure that traps hot ocean air like a lid — pushing temperatures to 119F (48C) and smashing records across the state.",
+    "Texas State Climatologist John Nielsen-Gammon points to short-term causes as well: an unusually warm Gulf of Mexico and the timing of the summer solstice.",
+    "But longer-term trends are at work too; Texas has warmed 0.5-1F over the past century, and the EPA predicts that within 70 years the state will see three or four times as many days above 100F as it does today.",
+    "The human toll is real.",
+    "Extreme heat is the deadliest natural hazard in the US, and the Texas Tribune counted more than 275 heat-related deaths in Texas in 2022, a two-decade high.",
+    "Vulnerability is unevenly distributed: young children, adults over 65, the sick, and people who cannot afford air conditioning face the greatest risk.",
+    "Research by Climate Central found Austin now endures 53 more risky heat days per year than in 1970, mostly because climate change stretches the heat season.",
+    "Penn State researchers have shown our limits may be lower than once thought: their experiments put the upper limit at a wet-bulb temperature of 95F (31C), versus the 95F (35C) estimate from a 2010 study — and parts of this heatwave crossed into that danger zone.",
+    "Outdoor workers, from roofers to welders, struggle to stay safe; Houston McDonald's workers went on strike after problems with their air conditioning.",
+    "Hotter weather can also impair cognition and motor control and has been linked to higher rates of violent crime.",
+    "James Doss-Gollin of Rice University sees infrastructure upgrades as part of the answer — plans worth an estimated US$66.5 billion (£52.7 billion) for wind and solar by 2030 — but he cautions against leaving poorer residents behind.",
+    "Migration is part of the picture too: author Jake Bittle predicts millions of Americans will be displaced inland and northward over the next 50 years, and one study suggests rising seas could push 13 million Americans away from the coasts.",
+    "Yet predicting human movement is notoriously difficult, and for now people are still moving to Texas.",
+    "The state's all-time record stands at just one degree above this summer's peak, and Nielsen-Gammon warns temperatures could keep climbing as the global climate warms."
+  ],
+  "questions": [
+    {
+      "question": "Why are poor people in Texas in greater danger during extreme heat?",
+      "options": [
+        "They cannot afford air conditioning.",
+        "They live near the Gulf of Mexico.",
+        "They work outdoors every day.",
+        "They receive more heat warnings."
+      ],
+      "answer": "They cannot afford air conditioning."
+    },
+    {
+      "question": "According to the summary, which combination of factors added to Texas's dangerous heatwave?",
+      "options": [
+        "A heat dome, warm Gulf water, and the summer solstice.",
+        "A cold front, dry soil, and a short winter.",
+        "Heavy rain, strong ocean winds, and an early spring.",
+        "Cloudy skies, cool Gulf water, and a late autumn."
+      ],
+      "answer": "A heat dome, warm Gulf water, and the summer solstice."
+    },
+    {
+      "question": "Which conclusion about migration is best supported by the advanced summary, given both predictions of future displacement and the difficulty of forecasting where people will move?",
+      "options": [
+        "Although large-scale displacement is predicted, human movement is hard to forecast, and people are still moving to Texas.",
+        "Because migration is easy to predict, nearly everyone is already leaving Texas for cooler places.",
+        "Rising seas are the only reason Americans may move, while extreme heat will not affect migration.",
+        "Experts agree that infrastructure projects will prevent all future migration away from the coasts."
+      ],
+      "answer": "Although large-scale displacement is predicted, human movement is hard to forecast, and people are still moving to Texas."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230630-will-texas-become-too-hot-for-humans"
+}

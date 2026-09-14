@@ -1,0 +1,50 @@
+{
+  "title": "Sunscreen: What science says about ingredient safety",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sunscreen remains an essential shield against skin cancer — melanoma rates have climbed in every UK age group since the early 1990s, and US non-melanoma cases have grown roughly 77% over two decades — yet researchers increasingly question whether its ingredients could be safer. Earlier this year the FDA pulled 14 of 16 common sunscreen chemicals from its GRASE category, noting that little is known about how much of these active ingredients the body absorbs. Oxybenzone, the world's most common filter, has shown up in breast milk and, in mice, affected mammary gland size; critics counter that rodent studies used extreme doses — a woman would need to apply sunscreen daily for 34 to 277 years to match what rats received. Human evidence is thinner, but it exists: a 2015 study of 500 couples found men with higher benzophenone-type filter concentrations had a 30% lower chance of conceiving each cycle, though its author, Germaine Louis, acknowledges limitations like relying on a single urine measurement. Fears that sunscreen blocks vitamin D appear overstated — a 2018 panel of 13 experts concluded it's unlikely to affect healthy adults. Richard Weller even argues, controversially, that sunlight's nitric oxide benefits for cardiovascular health matter more, since heart disease killed 17.9 million people in 2016 versus roughly 132,000 annual melanoma diagnoses. UV filters also threaten marine life: oxybenzone can sex-change fish, and some coral samples carried levels high enough to kill immature corals. Until the science settles, experts' advice stands: cover up, seek shade, avoid midday Sun — and wear sunscreen properly when you can't.",
+  "sentences": [
+    "Sunscreen remains an essential shield against skin cancer — melanoma rates have climbed in every UK age group since the early 1990s, and US non-melanoma cases have grown roughly 77% over two decades — yet researchers increasingly question whether its ingredients could be safer.",
+    "Earlier this year the FDA pulled 14 of 16 common sunscreen chemicals from its GRASE category, noting that little is known about how much of these active ingredients the body absorbs.",
+    "Oxybenzone, the world's most common filter, has shown up in breast milk and, in mice, affected mammary gland size; critics counter that rodent studies used extreme doses — a woman would need to apply sunscreen daily for 34 to 277 years to match what rats received.",
+    "Human evidence is thinner, but it exists: a 2015 study of 500 couples found men with higher benzophenone-type filter concentrations had a 30% lower chance of conceiving each cycle, though its author, Germaine Louis, acknowledges limitations like relying on a single urine measurement.",
+    "Fears that sunscreen blocks vitamin D appear overstated — a 2018 panel of 13 experts concluded it's unlikely to affect healthy adults.",
+    "Richard Weller even argues, controversially, that sunlight's nitric oxide benefits for cardiovascular health matter more, since heart disease killed 17.9 million people in 2016 versus roughly 132,000 annual melanoma diagnoses.",
+    "UV filters also threaten marine life: oxybenzone can sex-change fish, and some coral samples carried levels high enough to kill immature corals.",
+    "Until the science settles, experts' advice stands: cover up, seek shade, avoid midday Sun — and wear sunscreen properly when you can't."
+  ],
+  "questions": [
+    {
+      "question": "What did the FDA do with 14 of the 16 sunscreen chemicals?",
+      "options": [
+        "It removed them from its safe list.",
+        "It proved that all of them are safe.",
+        "It banned all sunscreen products in the US.",
+        "It added 14 new chemicals to the list."
+      ],
+      "answer": "It removed them from its safe list."
+    },
+    {
+      "question": "According to one study, what was linked to a 30% lower chance of conceiving each cycle?",
+      "options": [
+        "Higher levels of sunscreen filters in the man's body.",
+        "Using sunscreen less often than once a month.",
+        "Low vitamin D levels in every person who used sunscreen.",
+        "Higher levels of sunscreen filters in the woman's body."
+      ],
+      "answer": "Higher levels of sunscreen filters in the man's body."
+    },
+    {
+      "question": "Why might effects seen in rodent studies not directly show the risk from ordinary human sunscreen use?",
+      "options": [
+        "The rodents received extreme doses, much greater than ordinary human exposure.",
+        "The studies proved that sunscreen ingredients cannot enter the human body.",
+        "The rodents used sunscreen only once, so no effects could be measured.",
+        "The studies showed that sunscreen completely blocks sunlight's health benefits."
+      ],
+      "answer": "The rodents received extreme doses, much greater than ordinary human exposure."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190722-sunscreen-safe-or-toxic"
+}

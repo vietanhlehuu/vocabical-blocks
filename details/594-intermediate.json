@@ -1,0 +1,44 @@
+{
+  "title": "Could a buffer shield Californian homes from wildfire?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Four years after the Camp Fire destroyed Paradise, California, the town is trying something new. On November 8, 2018, the deadliest fire in California history killed 85 people and destroyed more than 19,000 buildings. Since 1999, 13 large fires have burned in the same area, and scientists say climate change is making autumns warmer and drier. Dan Efseaff of the Paradise Recreation and Park District had an idea: a ring of public parkland around the town, with trees spaced far apart and less dry brush. This buffer would not stop fires, but it could slow them down, giving people more time to escape. Researchers from three organizations studied the plan. They mapped more than 2,200 parcels covering over 32,000 acres and ran computer simulations. The results suggested that reducing ignition risk in one zone could cut the number of high-risk urban areas by nearly two-thirds during strong winds. A local survey found nearly 70% of residents support the plan. Still, there are problems. Most of the land is privately owned, so the district must buy it or negotiate easements, which could cost as much as $60 million—many times its yearly budget of around $3.5 million. A federal FEMA grant will help, and about 50 acres are already in the pipeline.",
+  "sentences": [
+    "Four years after the Camp Fire destroyed Paradise, California, the town is trying something new.",
+    "On November 8, 2018, the deadliest fire in California history killed 85 people and destroyed more than 19,000 buildings.",
+    "Since 1999, 13 large fires have burned in the same area, and scientists say climate change is making autumns warmer and drier.",
+    "Dan Efseaff of the Paradise Recreation and Park District had an idea: a ring of public parkland around the town, with trees spaced far apart and less dry brush.",
+    "This buffer would not stop fires, but it could slow them down, giving people more time to escape.",
+    "Researchers from three organizations studied the plan.",
+    "They mapped more than 2,200 parcels covering over 32,000 acres and ran computer simulations.",
+    "The results suggested that reducing ignition risk in one zone could cut the number of high-risk urban areas by nearly two-thirds during strong winds.",
+    "A local survey found nearly 70% of residents support the plan.",
+    "Still, there are problems.",
+    "Most of the land is privately owned, so the district must buy it or negotiate easements, which could cost as much as $60 million—many times its yearly budget of around $3.5 million.",
+    "A federal FEMA grant will help, and about 50 acres are already in the pipeline."
+  ],
+  "questions": [
+    {
+      "question": "What do some people want to build around Paradise?",
+      "options": [
+        "A ring of parks",
+        "A large airport",
+        "A wall of buildings",
+        "A new shopping center"
+      ],
+      "answer": "A ring of parks"
+    },
+    {
+      "question": "Why could the proposed ring of parkland give people more time to escape during a fire?",
+      "options": [
+        "It would stop fires before they reached the town.",
+        "It could slow fires down as they moved toward the town.",
+        "It would warn residents several days before a fire started.",
+        "It could move residents safely to another town."
+      ],
+      "answer": "It could slow fires down as they moved toward the town."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221019-could-a-buffer-help-paradise-california-stop-next-wildfire"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "The man who discovered umami",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For centuries, people knew four tastes: sweet, salty, bitter, and sour. A Japanese chemist, Kikunae Ikeda, studied a soup. It was made from seaweed and dried fish flakes. He found one taste molecule in the seaweed: glutamate, a substance in protein. In 1909, he said this savory taste should be a basic taste. He called it \"umami,\" a Japanese word meaning \"delicious.\" At first, many scientists did not agree with him. But today they know umami is real. It is not just in seaweed. We also taste it in tomatoes, meat, broths, and cheeses. Ikeda even started to make a seasoning from it. People still make it today, more than a hundred years later.",
+  "sentences": [
+    "For centuries, people knew four tastes: sweet, salty, bitter, and sour.",
+    "A Japanese chemist, Kikunae Ikeda, studied a soup.",
+    "It was made from seaweed and dried fish flakes.",
+    "He found one taste molecule in the seaweed: glutamate, a substance in protein.",
+    "In 1909, he said this savory taste should be a basic taste.",
+    "He called it \"umami,\" a Japanese word meaning \"delicious.\"",
+    "At first, many scientists did not agree with him.",
+    "But today they know umami is real.",
+    "It is not just in seaweed.",
+    "We also taste it in tomatoes, meat, broths, and cheeses.",
+    "Ikeda even started to make a seasoning from it.",
+    "People still make it today, more than a hundred years later."
+  ],
+  "questions": [
+    {
+      "question": "What did Ikeda call the new savory taste?",
+      "options": [
+        "umami",
+        "dashi",
+        "glutamate",
+        "Aji-No-Moto"
+      ],
+      "answer": "umami"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20190503-the-mystery-taste-that-always-eluded-us"
+}

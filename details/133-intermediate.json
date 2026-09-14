@@ -1,0 +1,40 @@
+{
+  "title": "What really causes migraine?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Migraine is one of the world's most common health problems, affecting more than 1.2 billion people. It is the second most common cause of disability worldwide. For years, doctors thought things like chocolate or perfume triggered attacks, but new research suggests those may actually be early symptoms — the attack may have already started before a person eats chocolate or notices a smell. Genes also matter: inherited genes appear to play a role in about 30-60% of cases. In 2022, one researcher compared 100,000 migraine patients with 770,000 people without migraine and found 123 genetic differences linked to the condition. In March 2025, scientists watched a migraine-related electrical wave spread through a patient's brain in real time. New drugs targeting molecules called CGRPs have helped many patients; in one study of more than 570 patients, 70% cut their attacks by at least 75%. Still, doctors say there is no single answer yet.",
+  "sentences": [
+    "Migraine is one of the world's most common health problems, affecting more than 1.2 billion people.",
+    "It is the second most common cause of disability worldwide.",
+    "For years, doctors thought things like chocolate or perfume triggered attacks, but new research suggests those may actually be early symptoms — the attack may have already started before a person eats chocolate or notices a smell.",
+    "Genes also matter: inherited genes appear to play a role in about 30-60% of cases.",
+    "In 2022, one researcher compared 100,000 migraine patients with 770,000 people without migraine and found 123 genetic differences linked to the condition.",
+    "In March 2025, scientists watched a migraine-related electrical wave spread through a patient's brain in real time.",
+    "New drugs targeting molecules called CGRPs have helped many patients; in one study of more than 570 patients, 70% cut their attacks by at least 75%.",
+    "Still, doctors say there is no single answer yet."
+  ],
+  "questions": [
+    {
+      "question": "What can happen during a migraine attack?",
+      "options": [
+        "People may feel sick or very tired.",
+        "Doctors always know why it happens.",
+        "Everyone sees the same bright lights.",
+        "The attack lasts only a few seconds."
+      ],
+      "answer": "People may feel sick or very tired."
+    },
+    {
+      "question": "What does newer research suggest about chocolate or perfume and migraine attacks?",
+      "options": [
+        "They reliably prevent an attack from happening.",
+        "They may be early signs that an attack has already started.",
+        "They cause every migraine in people with inherited genes.",
+        "They matter only after the painful part of an attack ends."
+      ],
+      "answer": "They may be early signs that an attack has already started."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260127-what-really-causes-migraines"
+}

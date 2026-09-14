@@ -1,0 +1,53 @@
+{
+  "title": "Have the benefits of intermittent fasting been overhyped?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Intermittent fasting — restricting food to certain hours or days — has picked up a reputation for easy weight loss and even protection against cancer and cognitive decline, but the evidence behind those claims is shakier than the hype suggests. The strongest results came from mice, flies, and worms, where restricted eating hours kept animals lean and healthy into old age. Human studies have been far less impressive: Krista Varady of the University of Illinois at Chicago says it yields roughly 5% weight loss, no better than any other diet, though it can improve cholesterol, blood pressure, and polycystic ovary syndrome symptoms. More intense versions may even strip away lean body mass. Courtney Peterson, at Harvard School of Public Health, points out that a rodent's much higher metabolic rate makes a 16-hour fast equal to several days for a person — so mouse data doesn't translate cleanly. The deepest problem is measurement. Researchers depend on self-reported food diaries; Varady says only about half her subjects return them, and one participant she caught was fabricating an entire week of meals. A 2025 equation suggested roughly 30% of people underreport intake, on average by 400 to over 800 calories; when Varady compared diaries with doubly labeled water data, participants claimed 1,600–2,000 calories a day but had actually consumed about 3,500. The fix may be technological: camera glasses and necklaces, chewing-sensing necklaces, smart forks, tooth-mounted sensors, plus regular blood and urine biomarker tests. Thomas Wilson of Aberystwyth University argues no single tool suffices, but combined approaches could deliver inpatient-quality data from free-living people. Until then, Varady warns, influencers keep conflating mouse and human results — which is why the public gets so frustrated with nutrition research.",
+  "sentences": [
+    "Intermittent fasting — restricting food to certain hours or days — has picked up a reputation for easy weight loss and even protection against cancer and cognitive decline, but the evidence behind those claims is shakier than the hype suggests.",
+    "The strongest results came from mice, flies, and worms, where restricted eating hours kept animals lean and healthy into old age.",
+    "Human studies have been far less impressive: Krista Varady of the University of Illinois at Chicago says it yields roughly 5% weight loss, no better than any other diet, though it can improve cholesterol, blood pressure, and polycystic ovary syndrome symptoms.",
+    "More intense versions may even strip away lean body mass.",
+    "Courtney Peterson, at Harvard School of Public Health, points out that a rodent's much higher metabolic rate makes a 16-hour fast equal to several days for a person — so mouse data doesn't translate cleanly.",
+    "The deepest problem is measurement.",
+    "Researchers depend on self-reported food diaries; Varady says only about half her subjects return them, and one participant she caught was fabricating an entire week of meals.",
+    "A 2025 equation suggested roughly 30% of people underreport intake, on average by 400 to over 800 calories; when Varady compared diaries with doubly labeled water data, participants claimed 1,600–2,000 calories a day but had actually consumed about 3,500.",
+    "The fix may be technological: camera glasses and necklaces, chewing-sensing necklaces, smart forks, tooth-mounted sensors, plus regular blood and urine biomarker tests.",
+    "Thomas Wilson of Aberystwyth University argues no single tool suffices, but combined approaches could deliver inpatient-quality data from free-living people.",
+    "Until then, Varady warns, influencers keep conflating mouse and human results — which is why the public gets so frustrated with nutrition research."
+  ],
+  "questions": [
+    {
+      "question": "What do many people say intermittent fasting helps with?",
+      "options": [
+        "Weight loss and health",
+        "Learning new languages",
+        "Growing taller",
+        "Sleeping fewer hours"
+      ],
+      "answer": "Weight loss and health"
+    },
+    {
+      "question": "According to Krista Varady, how does the weight loss from intermittent fasting compare with weight loss from other diets?",
+      "options": [
+        "It is about 5%, roughly the same as with other diets.",
+        "It is much greater than with every other diet.",
+        "It usually causes people to gain about 5%.",
+        "It has no measurable effect on body weight."
+      ],
+      "answer": "It is about 5%, roughly the same as with other diets."
+    },
+    {
+      "question": "Why does Courtney Peterson argue that strong results from fasting studies in mice do not translate cleanly to humans, and what broader problem makes human findings especially uncertain?",
+      "options": [
+        "Mice have a much higher metabolic rate, and human studies rely on unreliable self-reported food records.",
+        "Mice fast for fewer hours, and human studies use only blood tests.",
+        "Mice do not lose weight, and human participants always report their food accurately.",
+        "Mice and humans have identical metabolism, but researchers study too few animals."
+      ],
+      "answer": "Mice have a much higher metabolic rate, and human studies rely on unreliable self-reported food records."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260813-have-the-benefits-of-intermittent-fasting-been-overhyped"
+}

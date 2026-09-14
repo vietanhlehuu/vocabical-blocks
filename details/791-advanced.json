@@ -1,0 +1,51 @@
+{
+  "title": "The food that could last 2,000 years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Nazi forces encircled Leningrad on 8 September 1941, beginning history's deadliest siege, the botanists at the Institute of Plant Industry defended their gene bank even as they starved — it was then the world's largest seed collection. When the Red Army finally lifted the siege on 18 January 1943, the seeds were still intact. That story frames this exploration of which foods could outlast civilization itself. Food chemist Michael Sulu of University College London explains that most foods spoil because of microbial growth, and drying is the most effective defense, followed by salting; air-tight containers alone fail because anaerobic microbes already on the meat thrive without oxygen. Sugar preserves brilliantly — refined sugar supports no microbial growth whatsoever — yet the famously indestructible Twinkie actually keeps for only a few weeks, and fans' experiments stretching to 44 years produced rock-solid, inedible results. Honey is the real champion: samples up to 3,000 years old have been found in tombs in Georgia and in Tutankhamun's tomb in Egypt. Fat-rich foods preserve well too — Mark Thomas of UCL notes that fat excludes water — and 4,000-year-old bog butter from Ireland and Scotland is theoretically edible, though tasters describe it as rancid. The oldest known wine, sealed in a 1,700-year-old Roman bottle in Speyer, Germany, remains untested, but 200-year-old Clicquot champagne recovered from a Baltic shipwreck dated between 1825 and 1830 tasted sweet and bubbly when diver Christian Ekstrom drank it in 2010; one bottle sold at auction in 2011 for €30,000 (£26,248). Frozen mammoth meat, by contrast, looks appetizing while frozen — the 40,000-year-old Berezvoka mammoth, found in Siberia in 1900 — but turns putrid after thawing. Looking forward, Sulu suggests cellular agriculture, space food, and US military Meals, Ready to Eat (good for three years at 80F/27C, with five million in storage). Meanwhile, the Global Seed Vault beneath Svalbard's permafrost holds 986,243 seed samples — almost five billion seeds — stored at -18C (-0.4F) and designed to last forever, though would-be foragers should know apricot kernels contain amygdalin, which releases cyanide (a lethal dose would take about 75 kernels).",
+  "sentences": [
+    "When Nazi forces encircled Leningrad on 8 September 1941, beginning history's deadliest siege, the botanists at the Institute of Plant Industry defended their gene bank even as they starved — it was then the world's largest seed collection.",
+    "When the Red Army finally lifted the siege on 18 January 1943, the seeds were still intact.",
+    "That story frames this exploration of which foods could outlast civilization itself.",
+    "Food chemist Michael Sulu of University College London explains that most foods spoil because of microbial growth, and drying is the most effective defense, followed by salting; air-tight containers alone fail because anaerobic microbes already on the meat thrive without oxygen.",
+    "Sugar preserves brilliantly — refined sugar supports no microbial growth whatsoever — yet the famously indestructible Twinkie actually keeps for only a few weeks, and fans' experiments stretching to 44 years produced rock-solid, inedible results.",
+    "Honey is the real champion: samples up to 3,000 years old have been found in tombs in Georgia and in Tutankhamun's tomb in Egypt.",
+    "Fat-rich foods preserve well too — Mark Thomas of UCL notes that fat excludes water — and 4,000-year-old bog butter from Ireland and Scotland is theoretically edible, though tasters describe it as rancid.",
+    "The oldest known wine, sealed in a 1,700-year-old Roman bottle in Speyer, Germany, remains untested, but 200-year-old Clicquot champagne recovered from a Baltic shipwreck dated between 1825 and 1830 tasted sweet and bubbly when diver Christian Ekstrom drank it in 2010; one bottle sold at auction in 2011 for €30,000 (£26,248). Frozen mammoth meat, by contrast, looks appetizing while frozen — the 40,000-year-old Berezvoka mammoth, found in Siberia in 1900 — but turns putrid after thawing.",
+    "Looking forward, Sulu suggests cellular agriculture, space food, and US military Meals, Ready to Eat (good for three years at 80F/27C, with five million in storage). Meanwhile, the Global Seed Vault beneath Svalbard's permafrost holds 986,243 seed samples — almost five billion seeds — stored at -18C (-0.4F) and designed to last forever, though would-be foragers should know apricot kernels contain amygdalin, which releases cyanide (a lethal dose would take about 75 kernels)."
+  ],
+  "questions": [
+    {
+      "question": "Why did the seed bank in Leningrad stay safe?",
+      "options": [
+        "The city had plenty of food.",
+        "Scientists protected it instead of eating the seeds.",
+        "Enemy soldiers moved the seeds to Norway.",
+        "The seeds were stored in wet ground."
+      ],
+      "answer": "Scientists protected it instead of eating the seeds."
+    },
+    {
+      "question": "Why does drying preserve food better than salting or using an airtight container alone?",
+      "options": [
+        "Drying removes the water that microbes need, while some microbes can live without oxygen.",
+        "Drying adds sugar, which prevents every kind of microbial growth.",
+        "Drying freezes food at -18C and stops all chemical changes.",
+        "Drying keeps food safe mainly because it makes food taste salty."
+      ],
+      "answer": "Drying removes the water that microbes need, while some microbes can live without oxygen."
+    },
+    {
+      "question": "Which statement best captures the contrast between bog butter and frozen mammoth meat as examples of extremely old food?",
+      "options": [
+        "Bog butter may be theoretically edible because fat excludes water, whereas mammoth meat becomes putrid after thawing despite looking appetizing while frozen.",
+        "Bog butter stays fresh because it is frozen, whereas mammoth meat stays edible because it contains a great deal of fat.",
+        "Both foods remain safe to eat indefinitely because cold ground prevents all microbial growth.",
+        "Both foods look unappetizing when preserved, but they become pleasant to eat after they are warmed."
+      ],
+      "answer": "Bog butter may be theoretically edible because fat excludes water, whereas mammoth meat becomes putrid after thawing despite looking appetizing while frozen."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200330-which-foods-are-best-to-eat-after-the-apocalypse"
+}

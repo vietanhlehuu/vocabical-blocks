@@ -1,0 +1,53 @@
+{
+  "title": "Russia's secret 'language of thieves' was invented in Stalin's Gulags. Now it's being used by cybercriminals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Fenya is a cryptolect — a camouflaged language built to confuse outsiders — and it is the argot of Russia's criminal world. One intriguing though disputed theory traces its roots to the Ofeni, nomadic peddlers who adopted their own speech after a 17th-Century church schism branded their wares heretical. The vocabulary is thought to have expanded in the 19th Century, when street urchins began inserting \"fe\" and \"nye\" sounds into words, writes Mark Galeotti in his 2018 book The Vory. Altogether, Fenya is thought to comprise between 10,000 and 27,000 words, packed with double meanings: hierarchies come from card-game jargon, while a monkey means a mirror and a fox a folding-knife. What cemented its rise was the Gulag. After creating the USSR in 1922, the Bolsheviks expanded prison camps where everyone from peasants to intellectuals mingled with professional criminals; under Stalin, millions more were incarcerated, and Fenya hardened into the \"vorovskoy zakon,\" the thieves' code. When Stalin died in 1953, an amnesty of more than a million prisoners spread it nationwide, fueling bootlegged \"jazz on bones\" records cut onto X-ray sheets. By 1991 Fenya was folkloric, and at the turn of the millennium officials around Vladimir Putin began using it themselves — what sociologist Svetlana Stephenson calls \"Kremlovskaya Fenya,\" reflecting, she says, a culture of violence that has penetrated the top of Russian society. Online, deliberate misspellings evolved into \"padonki\" slang after a 1999 anti-literacy manifesto, and cyber-criminals now blend Fenya with Mat. When Conti's chat logs leaked in 2022, Check Point researchers found machine translation failing on talk of avoiding email blacklists. Roman Sannikov calls the mix \"convergent evolution,\" though Fyodor Yarochkin cautions that some crooks may simply be using Fenya as a status symbol rather than for evasion.",
+  "sentences": [
+    "Fenya is a cryptolect — a camouflaged language built to confuse outsiders — and it is the argot of Russia's criminal world.",
+    "One intriguing though disputed theory traces its roots to the Ofeni, nomadic peddlers who adopted their own speech after a 17th-Century church schism branded their wares heretical.",
+    "The vocabulary is thought to have expanded in the 19th Century, when street urchins began inserting \"fe\" and \"nye\" sounds into words, writes Mark Galeotti in his 2018 book The Vory.",
+    "Altogether, Fenya is thought to comprise between 10,000 and 27,000 words, packed with double meanings: hierarchies come from card-game jargon, while a monkey means a mirror and a fox a folding-knife.",
+    "What cemented its rise was the Gulag.",
+    "After creating the USSR in 1922, the Bolsheviks expanded prison camps where everyone from peasants to intellectuals mingled with professional criminals; under Stalin, millions more were incarcerated, and Fenya hardened into the \"vorovskoy zakon,\" the thieves' code.",
+    "When Stalin died in 1953, an amnesty of more than a million prisoners spread it nationwide, fueling bootlegged \"jazz on bones\" records cut onto X-ray sheets.",
+    "By 1991 Fenya was folkloric, and at the turn of the millennium officials around Vladimir Putin began using it themselves — what sociologist Svetlana Stephenson calls \"Kremlovskaya Fenya,\" reflecting, she says, a culture of violence that has penetrated the top of Russian society.",
+    "Online, deliberate misspellings evolved into \"padonki\" slang after a 1999 anti-literacy manifesto, and cyber-criminals now blend Fenya with Mat.",
+    "When Conti's chat logs leaked in 2022, Check Point researchers found machine translation failing on talk of avoiding email blacklists.",
+    "Roman Sannikov calls the mix \"convergent evolution,\" though Fyodor Yarochkin cautions that some crooks may simply be using Fenya as a status symbol rather than for evasion."
+  ],
+  "questions": [
+    {
+      "question": "What did the prisoners released in 1953 help do?",
+      "options": [
+        "They spread Fenya across the country.",
+        "They created the first Soviet prison camps.",
+        "They taught police officers to understand Fenya.",
+        "They stopped criminals from using secret language."
+      ],
+      "answer": "They spread Fenya across the country."
+    },
+    {
+      "question": "Why had Fenya become part of everyday culture by 1991?",
+      "options": [
+        "Released prisoners carried it home, and thieves' songs helped spread it.",
+        "The Soviet government made Fenya the country's official language.",
+        "Machine translation made Fenya easy for ordinary people to learn.",
+        "Police officers introduced it to the public to explain criminal cases."
+      ],
+      "answer": "Released prisoners carried it home, and thieves' songs helped spread it."
+    },
+    {
+      "question": "According to Svetlana Stephenson's interpretation, what did officials' use of Fenya suggest about Russian society?",
+      "options": [
+        "A culture of violence had reached the highest levels of society.",
+        "Criminals had completely lost control of the language's meaning.",
+        "Russian officials were secretly trying to end the prison system.",
+        "Fenya had become popular only because computers translated it well."
+      ],
+      "answer": "A culture of violence had reached the highest levels of society."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260611-fenya-how-cyber-criminals-adopted-russias-secret-language-of-thieves"
+}

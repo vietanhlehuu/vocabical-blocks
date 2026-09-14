@@ -1,0 +1,41 @@
+{
+  "title": "What can you absorb through your skin?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Skincare shoppers increasingly hunt for specific ingredients like retinol, vitamin C, and hyaluronic acid. Searches for ingredients on the luxury retailer Net-a-Porter grew by nearly 700% between 2020 and 2022, and a 2022 US survey found that 61% of millennial beauty shoppers look for specific ingredients. But skin is built to keep things out. It's the body's largest organ — up to 22 sq ft (2 sq m) and as much as 8lb (3.6kg) in adults. Most large molecules, like oils and waxes, stay on the surface and simply seal water in. To cross into the deeper dermis, an ingredient must be fat-loving, slightly acidic (pH between 4.6 and 5.5), and smaller than 500 Daltons. Reaching the dermis is risky, because anything there enters the bloodstream. Retinol may make users more open to sun damage, though dermatologists generally consider common ingredients safe. Experts say vitamins work far better from food, and simple routines win.",
+  "sentences": [
+    "Skincare shoppers increasingly hunt for specific ingredients like retinol, vitamin C, and hyaluronic acid.",
+    "Searches for ingredients on the luxury retailer Net-a-Porter grew by nearly 700% between 2020 and 2022, and a 2022 US survey found that 61% of millennial beauty shoppers look for specific ingredients.",
+    "But skin is built to keep things out.",
+    "It's the body's largest organ — up to 22 sq ft (2 sq m) and as much as 8lb (3.6kg) in adults.",
+    "Most large molecules, like oils and waxes, stay on the surface and simply seal water in.",
+    "To cross into the deeper dermis, an ingredient must be fat-loving, slightly acidic (pH between 4.6 and 5.5), and smaller than 500 Daltons.",
+    "Reaching the dermis is risky, because anything there enters the bloodstream.",
+    "Retinol may make users more open to sun damage, though dermatologists generally consider common ingredients safe.",
+    "Experts say vitamins work far better from food, and simple routines win."
+  ],
+  "questions": [
+    {
+      "question": "What do experts say healthy skin needs?",
+      "options": [
+        "Good food, water, sunscreen, and gentle care",
+        "Strong soap, less water, and daily vitamin patches",
+        "Only expensive creams with many ingredients",
+        "More sunlight and rough skin treatments"
+      ],
+      "answer": "Good food, water, sunscreen, and gentle care"
+    },
+    {
+      "question": "According to the summary, what conditions help an ingredient cross into the deeper dermis?",
+      "options": [
+        "It must be fat-loving, slightly acidic with a pH of 4.6–5.5, and smaller than 500 Daltons",
+        "It must be water-loving, strongly alkaline, and larger than 1,000 Daltons",
+        "It must be an oil or wax that stays on the skin's surface",
+        "It must contain many ingredients and have a neutral pH"
+      ],
+      "answer": "It must be fat-loving, slightly acidic with a pH of 4.6–5.5, and smaller than 500 Daltons"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240306-what-can-you-absorb-through-your-skin"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "A red pixel in the snow: How AI solved the mystery of a missing mountaineer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nicola Ivaldo, a 66-year-old Italian climber and surgeon, went missing in September 2024 after climbing alone in the Cottian Alps. He hadn't told anyone which mountain he planned to climb — probably Monviso (3,841m/12,602ft) or Visolotto (3,348m/10,984ft). More than fifty rescuers searched on foot for nearly a week, but early snow ended the search without finding him. In July 2025 the search resumed, this time with help from artificial intelligence. Two drone pilots flew over the north wall of Monviso, covering 183 hectares (452 acres) and taking more than 2,600 high-resolution photos in five hours. AI software scanned the images pixel by pixel and flagged dozens of possible anomalies within hours. Human experts narrowed the list down to three locations. The next morning, a red spot in one photo turned out to be Ivaldo's helmet, and rescuers soon found his body in a gully at about 3,150m (10,334ft). Similar AI systems have helped in earlier searches, including a rescue in Poland in 2021. But experts warn the technology has limits: it struggles with forests and complex terrain, and it can produce false results.",
+  "sentences": [
+    "Nicola Ivaldo, a 66-year-old Italian climber and surgeon, went missing in September 2024 after climbing alone in the Cottian Alps.",
+    "He hadn't told anyone which mountain he planned to climb — probably Monviso (3,841m/12,602ft) or Visolotto (3,348m/10,984ft).",
+    "More than fifty rescuers searched on foot for nearly a week, but early snow ended the search without finding him.",
+    "In July 2025 the search resumed, this time with help from artificial intelligence.",
+    "Two drone pilots flew over the north wall of Monviso, covering 183 hectares (452 acres) and taking more than 2,600 high-resolution photos in five hours.",
+    "AI software scanned the images pixel by pixel and flagged dozens of possible anomalies within hours.",
+    "Human experts narrowed the list down to three locations.",
+    "The next morning, a red spot in one photo turned out to be Ivaldo's helmet, and rescuers soon found his body in a gully at about 3,150m (10,334ft).",
+    "Similar AI systems have helped in earlier searches, including a rescue in Poland in 2021.",
+    "But experts warn the technology has limits: it struggles with forests and complex terrain, and it can produce false results."
+  ],
+  "questions": [
+    {
+      "question": "What did the AI find in one of the drone photos?",
+      "options": [
+        "A red helmet",
+        "A rescue tent",
+        "A mountain car",
+        "A group of climbers"
+      ],
+      "answer": "A red helmet"
+    },
+    {
+      "question": "Why did the first search end without finding Nicola Ivaldo?",
+      "options": [
+        "Early snow stopped the rescuers",
+        "The drones ran out of power",
+        "The rescuers searched the wrong country",
+        "AI software was not available yet"
+      ],
+      "answer": "Early snow stopped the rescuers"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260108-how-ai-solved-the-mystery-of-a-missing-mountaineer"
+}

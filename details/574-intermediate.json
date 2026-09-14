@@ -1,0 +1,44 @@
+{
+  "title": "How microplastics are infiltrating the food you eat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Microplastics – very small pieces of plastic – are turning up not just in the ocean but in the food we eat. Farmers in the US and Europe often spread sewage sludge, the waste left after city water is cleaned, on their fields to enrich the soil. The problem is that this sludge carries plastic with it. Researchers at Cardiff University estimate that between 31,000 and 42,000 metric tons of microplastics, or 86 trillion to 710 trillion particles, contaminate European farmland every year. The plastic does not stay near the surface: scientists at Philipps-University Marburg found it 90cm below ground on fields where sludge was last used 34 years ago. From the soil, rain can wash microplastics into rivers and groundwater. Crops can take up plastic too. In one study, apples were the most contaminated fruit, and carrots had the highest levels among vegetables. What this means for human health is still unclear. But researchers at the University of Hull reviewed 17 studies and found that people may be swallowing amounts close to those that damaged cells in lab tests. Some places have acted: the Netherlands banned sludge use in 1995, Switzerland in 2003, and Maine in April 2022 after finding high levels of PFAS. Still, expert Catherine Wilson warns that a full ban could push farmers toward fossil-fuel fertilizers, so she wants the plastic measured and managed first.",
+  "sentences": [
+    "Microplastics – very small pieces of plastic – are turning up not just in the ocean but in the food we eat.",
+    "Farmers in the US and Europe often spread sewage sludge, the waste left after city water is cleaned, on their fields to enrich the soil.",
+    "The problem is that this sludge carries plastic with it.",
+    "Researchers at Cardiff University estimate that between 31,000 and 42,000 metric tons of microplastics, or 86 trillion to 710 trillion particles, contaminate European farmland every year.",
+    "The plastic does not stay near the surface: scientists at Philipps-University Marburg found it 90cm below ground on fields where sludge was last used 34 years ago.",
+    "From the soil, rain can wash microplastics into rivers and groundwater.",
+    "Crops can take up plastic too.",
+    "In one study, apples were the most contaminated fruit, and carrots had the highest levels among vegetables.",
+    "What this means for human health is still unclear.",
+    "But researchers at the University of Hull reviewed 17 studies and found that people may be swallowing amounts close to those that damaged cells in lab tests.",
+    "Some places have acted: the Netherlands banned sludge use in 1995, Switzerland in 2003, and Maine in April 2022 after finding high levels of PFAS.",
+    "Still, expert Catherine Wilson warns that a full ban could push farmers toward fossil-fuel fertilizers, so she wants the plastic measured and managed first."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists call the tiny pieces of plastic found in food?",
+      "options": [
+        "Microplastics",
+        "Sewage sludge",
+        "PFAS",
+        "Earthworms"
+      ],
+      "answer": "Microplastics"
+    },
+    {
+      "question": "Why can microplastics move from farmland into rivers and groundwater?",
+      "options": [
+        "Plowing turns all of them into harmless fertilizer.",
+        "Rain can wash them out of the soil.",
+        "Earthworms carry them directly through the air.",
+        "Crops release them only during harvest."
+      ],
+      "answer": "Rain can wash them out of the soil."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230103-how-plastic-is-getting-into-our-food"
+}

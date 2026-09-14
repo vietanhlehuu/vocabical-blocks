@@ -1,0 +1,53 @@
+{
+  "title": "The race to build climate-resilient coral reefs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The ocean absorbs 90% of the heat caused by human-driven climate change, and corals pay the price: they need water between 79-84F to stay healthy, and current predictions estimate that 99% of coral could succumb to marine heatwaves by the 2030s if temperatures keep rising at the current rate. That matters far beyond the reefs themselves — they occupy just 0.1% of the seafloor yet host 25% of all named marine species, and an estimated one billion people benefit directly or indirectly from them. The response is becoming industrial. In Western Australia, Taryn Foster's Coral Maker partners with Autodesk to run an AI-guided robotic assembly line that attaches nursery-grown coral fragments to mass-produced skeletons made from recycled construction rubble. Current programs restore about 2.5 acres a year; fully operational, Foster says, hers could manage around 250 acres annually. In Florida, where staghorn and elkhorn corals have declined 97% since the 1970s, the Coral Restoration Foundation grows corals on suspended PVC trees — its Tavernier nursery produces 40,000 reef-ready corals a year — though the July 2023 heat wave, with some waters exceeding hot tub levels of 100F against a typical bleaching threshold near 87F, cost it roughly half its stock even after an emergency move to land-based aquariums. CRF reported that in some cases the heat was so extreme that coral tissue began to dissolve, ruling out any recovery. Australia's AIMS is selectively breeding heat-tolerant adults and inoculating juvenile corals with resilient microalgae — results its researchers call encouraging, though they say the work needs to happen at scale and out of the lab — while Mars's Sheba brand reports that Hope Reef off Sulawesi has lifted coral cover from 2% to 70% and increased fish populations by 260%, part of a drive to restore more than 221,000 sq yards of reef across six countries by 2029. Skeptics temper the optimism. Erika Woolsey of The Hydrous notes that restoration accounts for less than 1% of the Great Barrier Reef, which is recovering largely on its own from the 2022 mass bleaching, and argues that cutting emissions, ending overfishing, and controlling macroalgae remain the proven solutions. Foster herself floats a controversial idea — assisted migration, moving corals toward cooler waters farther from the equator — while admitting the risks, from invasive behavior to harmful microbes, are unknown.",
+  "sentences": [
+    "The ocean absorbs 90% of the heat caused by human-driven climate change, and corals pay the price: they need water between 79-84F to stay healthy, and current predictions estimate that 99% of coral could succumb to marine heatwaves by the 2030s if temperatures keep rising at the current rate.",
+    "That matters far beyond the reefs themselves — they occupy just 0.1% of the seafloor yet host 25% of all named marine species, and an estimated one billion people benefit directly or indirectly from them.",
+    "The response is becoming industrial.",
+    "In Western Australia, Taryn Foster's Coral Maker partners with Autodesk to run an AI-guided robotic assembly line that attaches nursery-grown coral fragments to mass-produced skeletons made from recycled construction rubble.",
+    "Current programs restore about 2.5 acres a year; fully operational, Foster says, hers could manage around 250 acres annually.",
+    "In Florida, where staghorn and elkhorn corals have declined 97% since the 1970s, the Coral Restoration Foundation grows corals on suspended PVC trees — its Tavernier nursery produces 40,000 reef-ready corals a year — though the July 2023 heat wave, with some waters exceeding hot tub levels of 100F against a typical bleaching threshold near 87F, cost it roughly half its stock even after an emergency move to land-based aquariums.",
+    "CRF reported that in some cases the heat was so extreme that coral tissue began to dissolve, ruling out any recovery.",
+    "Australia's AIMS is selectively breeding heat-tolerant adults and inoculating juvenile corals with resilient microalgae — results its researchers call encouraging, though they say the work needs to happen at scale and out of the lab — while Mars's Sheba brand reports that Hope Reef off Sulawesi has lifted coral cover from 2% to 70% and increased fish populations by 260%, part of a drive to restore more than 221,000 sq yards of reef across six countries by 2029.",
+    "Skeptics temper the optimism.",
+    "Erika Woolsey of The Hydrous notes that restoration accounts for less than 1% of the Great Barrier Reef, which is recovering largely on its own from the 2022 mass bleaching, and argues that cutting emissions, ending overfishing, and controlling macroalgae remain the proven solutions.",
+    "Foster herself floats a controversial idea — assisted migration, moving corals toward cooler waters farther from the equator — while admitting the risks, from invasive behavior to harmful microbes, are unknown."
+  ],
+  "questions": [
+    {
+      "question": "What do Coral Maker's robots do?",
+      "options": [
+        "Attach small coral pieces to human-made shapes.",
+        "Move coral from Florida to Australia.",
+        "Heat the ocean to help coral grow.",
+        "Build floating PVC trees for young coral."
+      ],
+      "answer": "Attach small coral pieces to human-made shapes."
+    },
+    {
+      "question": "Compared with current programs, how much area could Coral Maker's fully operational system restore each year?",
+      "options": [
+        "About 250 acres.",
+        "About 2.5 acres.",
+        "About 40,000 acres.",
+        "About half an acre."
+      ],
+      "answer": "About 250 acres."
+    },
+    {
+      "question": "Considering both the benefits and limits of current restoration projects, what conclusion about coral restoration and climate action is best supported by the advanced summary?",
+      "options": [
+        "Restoration is valuable but limited, so it must be combined with reducing emissions and other proven measures.",
+        "Industrial restoration alone can replace efforts to reduce greenhouse-gas emissions.",
+        "Because reefs can recover naturally, restoration projects are no longer necessary.",
+        "Assisted migration is already proven safe and should become the main solution."
+      ],
+      "answer": "Restoration is valuable but limited, so it must be combined with reducing emissions and other proven measures."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240123-the-race-to-build-climate-resilient-coral-reefs"
+}

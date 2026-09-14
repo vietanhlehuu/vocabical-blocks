@@ -1,0 +1,54 @@
+{
+  "title": "The truth about saturated fat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For decades, governments have advised people to cut back on saturated fat — the kind found in large amounts in meat products, full-fat dairy, butter, ghee, cakes, biscuits, and coconut and palm oils. Yet popular low-carb regimens like keto and paleo, along with the trend of stirring butter into morning coffee, push followers well past official limits. UK guidelines cap saturated fat at 20g a day for women — roughly 2.5 tablespoons of butter — and 30g a day for men, a quarter-pounder with cheese plus four tablespoons of double cream. Total fat should make up no more than 35% of dietary energy, and the American Heart Association goes further, suggesting just 5-6% from saturated fat. Mainstream science holds that too much saturated fat raises blood cholesterol, which can leave arteries furred up and raise the odds of a heart attack or stroke. A few scientists point to chronic inflammation instead, and LCHF proponents controversially claim the guidelines themselves are wrong — a position experts at the British Dietetic Association reject, arguing we simply aren't following them. Dietitians such as Lynne Garton of Heart UK find the trend alarming: UK adults already get 12.5% of their calories from saturated fat, Americans 11%, and Australians 12%, all above targets. Crucially, she notes, what replaces the fat matters. In one study, substituting 5% of calories with polyunsaturated fats lowered death from any cause by 19%; monounsaturated fats cut it by 11%, and both reduced heart attacks. Whole grains helped too, but sugar and refined starches raised heart attack risk — possibly making things worse than no change at all, as co-author Peter Clifton points out about the food industry's lower-fat products. There are nuances: stearic acid, about half the saturated fat in dark chocolate, doesn't raise cholesterol, and calcium may explain why cheese and yogurt seem gentler on LDL than bacon — though such studies show correlation, not causation. On balance, Garton recommends a Mediterranean-style diet heavy on fruits, vegetables, whole grains, nuts, and oily fish.",
+  "sentences": [
+    "For decades, governments have advised people to cut back on saturated fat — the kind found in large amounts in meat products, full-fat dairy, butter, ghee, cakes, biscuits, and coconut and palm oils.",
+    "Yet popular low-carb regimens like keto and paleo, along with the trend of stirring butter into morning coffee, push followers well past official limits.",
+    "UK guidelines cap saturated fat at 20g a day for women — roughly 2.5 tablespoons of butter — and 30g a day for men, a quarter-pounder with cheese plus four tablespoons of double cream.",
+    "Total fat should make up no more than 35% of dietary energy, and the American Heart Association goes further, suggesting just 5-6% from saturated fat.",
+    "Mainstream science holds that too much saturated fat raises blood cholesterol, which can leave arteries furred up and raise the odds of a heart attack or stroke.",
+    "A few scientists point to chronic inflammation instead, and LCHF proponents controversially claim the guidelines themselves are wrong — a position experts at the British Dietetic Association reject, arguing we simply aren't following them.",
+    "Dietitians such as Lynne Garton of Heart UK find the trend alarming: UK adults already get 12.5% of their calories from saturated fat, Americans 11%, and Australians 12%, all above targets.",
+    "Crucially, she notes, what replaces the fat matters.",
+    "In one study, substituting 5% of calories with polyunsaturated fats lowered death from any cause by 19%; monounsaturated fats cut it by 11%, and both reduced heart attacks.",
+    "Whole grains helped too, but sugar and refined starches raised heart attack risk — possibly making things worse than no change at all, as co-author Peter Clifton points out about the food industry's lower-fat products.",
+    "There are nuances: stearic acid, about half the saturated fat in dark chocolate, doesn't raise cholesterol, and calcium may explain why cheese and yogurt seem gentler on LDL than bacon — though such studies show correlation, not causation.",
+    "On balance, Garton recommends a Mediterranean-style diet heavy on fruits, vegetables, whole grains, nuts, and oily fish."
+  ],
+  "questions": [
+    {
+      "question": "What can eating too much saturated fat raise?",
+      "options": [
+        "Cholesterol",
+        "Blood sugar",
+        "Body temperature",
+        "Bone strength"
+      ],
+      "answer": "Cholesterol"
+    },
+    {
+      "question": "What was the result when researchers replaced 5% of calories from saturated fat with polyunsaturated fats?",
+      "options": [
+        "The risk of death fell by 19%.",
+        "The risk of death rose by 19%.",
+        "Cholesterol levels doubled.",
+        "Heart attack risk did not change at all."
+      ],
+      "answer": "The risk of death fell by 19%."
+    },
+    {
+      "question": "Which conclusion best reflects the summary's nuanced view of replacing saturated fat in the diet?",
+      "options": [
+        "The health effect depends on what replaces the saturated fat: unsaturated fats and whole grains can help, while sugar and refined starches can worsen risk.",
+        "Replacing saturated fat is always harmful, regardless of the replacement food.",
+        "Any food used instead of saturated fat lowers heart attack risk by the same amount.",
+        "The summary proves that saturated fat has no relationship with cholesterol or heart disease."
+      ],
+      "answer": "The health effect depends on what replaces the saturated fat: unsaturated fats and whole grains can help, while sugar and refined starches can worsen risk."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190712-saturated-fat-worse-than-unsaturated-fat"
+}

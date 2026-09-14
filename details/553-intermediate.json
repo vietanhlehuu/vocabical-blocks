@@ -1,0 +1,39 @@
+{
+  "title": "Climate change: Can we really take CO2 back out the air?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A major new report from the IPCC, the UN's climate science body, warns that limiting climate change could require removing carbon dioxide directly from the atmosphere, not just cutting emissions. UN chief Antonio Guterres called the report \"a survival guide for humanity\". Today humans remove around two billion tons of CO2 per year, almost all through land management such as forests — roughly 5% of the 36.6 billion tons emitted by fossil fuels and cement in 2022. All the newer removal technologies combined — such as direct air capture and bioenergy with carbon capture — remove just two million tons a year, or 0.005% of those emissions. Experts such as Rob Bellamy of the University of Manchester say carbon removal is now a necessity but carries risks, so society must decide how to govern it responsibly. Other scientists, like Lili Fuhr of the Center for International Environmental Law, worry that relying on these unproven methods could let governments delay real emissions cuts. The world is currently on track for 2.4C of warming by 2100 if all pledges are met.",
+  "sentences": [
+    "A major new report from the IPCC, the UN's climate science body, warns that limiting climate change could require removing carbon dioxide directly from the atmosphere, not just cutting emissions.",
+    "UN chief Antonio Guterres called the report \"a survival guide for humanity\".",
+    "Today humans remove around two billion tons of CO2 per year, almost all through land management such as forests — roughly 5% of the 36.6 billion tons emitted by fossil fuels and cement in 2022.",
+    "All the newer removal technologies combined — such as direct air capture and bioenergy with carbon capture — remove just two million tons a year, or 0.005% of those emissions.",
+    "Experts such as Rob Bellamy of the University of Manchester say carbon removal is now a necessity but carries risks, so society must decide how to govern it responsibly.",
+    "Other scientists, like Lili Fuhr of the Center for International Environmental Law, worry that relying on these unproven methods could let governments delay real emissions cuts.",
+    "The world is currently on track for 2.4C of warming by 2100 if all pledges are met."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists say must come first?",
+      "options": [
+        "Removing CO2 from air",
+        "Cutting emissions",
+        "Building more cement factories",
+        "Making removal methods cheaper"
+      ],
+      "answer": "Cutting emissions"
+    },
+    {
+      "question": "How much CO2 do all the newer removal technologies combined remove each year?",
+      "options": [
+        "Two million tons",
+        "Two billion tons",
+        "36.6 billion tons",
+        "Four to six million tons"
+      ],
+      "answer": "Two million tons"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230321-ipcc-the-rising-need-for-negative-emissions"
+}

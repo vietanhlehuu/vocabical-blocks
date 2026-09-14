@@ -1,0 +1,43 @@
+{
+  "title": "Your feet are home to billions of bacteria. How often should you wash them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "How often do you really wash your feet? Many people just let water run over them in the shower, but health organizations like the UK's National Health Service (NHS) and the US Centers for Disease Control say feet need soap and water every day. There's a good reason for this. The soles of the feet have 600 sweat glands per square centimeter of skin, which is more than anywhere else on the body. Sweat itself doesn't smell, but it feeds huge numbers of bacteria. Any square centimeter of human skin carries between 10,000 and one million bacteria, and warm, moist feet are their favorite home. In one study of 40 volunteers, people who washed their feet twice a day had around 8,800 bacteria per square centimeter, while those who washed every other day had over one million. A 2014 study found that 98.6% of the bacteria on the soles were Staphylococci, which make a cheese-like odor. Good foot hygiene also helps prevent athlete's foot and skin infections. However, some experts warn that washing too much, especially with hot water, strips away helpful microbes and dries out the skin. For healthy people, dermatologists usually say every couple of days is fine, though people with diabetes should wash daily and always dry their feet well.",
+  "sentences": [
+    "How often do you really wash your feet?",
+    "Many people just let water run over them in the shower, but health organizations like the UK's National Health Service (NHS) and the US Centers for Disease Control say feet need soap and water every day.",
+    "There's a good reason for this.",
+    "The soles of the feet have 600 sweat glands per square centimeter of skin, which is more than anywhere else on the body.",
+    "Sweat itself doesn't smell, but it feeds huge numbers of bacteria.",
+    "Any square centimeter of human skin carries between 10,000 and one million bacteria, and warm, moist feet are their favorite home.",
+    "In one study of 40 volunteers, people who washed their feet twice a day had around 8,800 bacteria per square centimeter, while those who washed every other day had over one million.",
+    "A 2014 study found that 98.6% of the bacteria on the soles were Staphylococci, which make a cheese-like odor.",
+    "Good foot hygiene also helps prevent athlete's foot and skin infections.",
+    "However, some experts warn that washing too much, especially with hot water, strips away helpful microbes and dries out the skin.",
+    "For healthy people, dermatologists usually say every couple of days is fine, though people with diabetes should wash daily and always dry their feet well."
+  ],
+  "questions": [
+    {
+      "question": "What can bacteria make sweat smell like?",
+      "options": [
+        "Fresh flowers",
+        "Old cheese",
+        "Sweet fruit",
+        "Wet grass"
+      ],
+      "answer": "Old cheese"
+    },
+    {
+      "question": "In the study, how did the number of bacteria on the feet differ between people who washed twice a day and those who washed every other day?",
+      "options": [
+        "Twice-a-day washing was linked to around 8,800 bacteria per square centimeter, while every-other-day washing was linked to over one million.",
+        "Twice-a-day washing was linked to over one million bacteria per square centimeter, while every-other-day washing was linked to around 8,800.",
+        "Both washing routines were linked to about 8,800 bacteria per square centimeter.",
+        "Neither washing routine changed the number of bacteria on the feet."
+      ],
+      "answer": "Twice-a-day washing was linked to around 8,800 bacteria per square centimeter, while every-other-day washing was linked to over one million."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250321-how-often-should-you-wash-your-feet"
+}

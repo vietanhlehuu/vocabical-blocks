@@ -1,0 +1,40 @@
+{
+  "title": "The monster shark of prehistoric Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Megalodon was a huge shark that ruled the oceans for up to 20 million years before dying out about 3.5 million years ago. Scientists have known it since the 1840s, mostly from its fossilized teeth, because shark skeletons are made of soft cartilage that does not fossilize well. Some teeth are 16.8cm long, while great white shark teeth top out around 7.5cm. Experts disagree about its size: one study suggested a maximum of 15.3m (50.2ft), but later research on tooth width supports lengths up to 20m (66ft). Chemical tests of its teeth show it was a top predator that ate very large prey, possibly whales. Young megalodons lived in shallow nursery areas like one found in Panama. A study of preserved vertebrae showed one shark died at 46 years old and was born about 2m long, suggesting babies grew by eating eggs inside their mother. Megalodon was also partly warm-blooded, which helped it swim far and fast, but this became too costly when prey grew scarce and sea level dropped.",
+  "sentences": [
+    "Megalodon was a huge shark that ruled the oceans for up to 20 million years before dying out about 3.5 million years ago.",
+    "Scientists have known it since the 1840s, mostly from its fossilized teeth, because shark skeletons are made of soft cartilage that does not fossilize well.",
+    "Some teeth are 16.8cm long, while great white shark teeth top out around 7.5cm.",
+    "Experts disagree about its size: one study suggested a maximum of 15.3m (50.2ft), but later research on tooth width supports lengths up to 20m (66ft).",
+    "Chemical tests of its teeth show it was a top predator that ate very large prey, possibly whales.",
+    "Young megalodons lived in shallow nursery areas like one found in Panama.",
+    "A study of preserved vertebrae showed one shark died at 46 years old and was born about 2m long, suggesting babies grew by eating eggs inside their mother.",
+    "Megalodon was also partly warm-blooded, which helped it swim far and fast, but this became too costly when prey grew scarce and sea level dropped."
+  ],
+  "questions": [
+    {
+      "question": "Why did megalodon die out?",
+      "options": [
+        "Sea levels dropped, leaving too little food.",
+        "Its teeth became too small to catch prey.",
+        "It could not live in warm water.",
+        "It stopped growing after it was born."
+      ],
+      "answer": "Sea levels dropped, leaving too little food."
+    },
+    {
+      "question": "Why do scientists know most about megalodon from its teeth rather than from its skeleton?",
+      "options": [
+        "Its skeleton was made of soft cartilage that fossilized poorly.",
+        "Its skeleton was too large to remove from the ocean.",
+        "Its teeth were the only part that could move.",
+        "Scientists found its skeleton only in shallow nurseries."
+      ],
+      "answer": "Its skeleton was made of soft cartilage that fossilized poorly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230801-megalodon-the-superpredator-that-ate-its-siblings-in-the-womb"
+}

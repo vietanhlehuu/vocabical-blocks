@@ -1,0 +1,43 @@
+{
+  "title": "The underground cathedral protecting Tokyo from floods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tokyo protects itself from flooding with an enormous system of tunnels and huge chambers hidden deep under the city. The Metropolitan Area Outer Underground Discharge Channel cost $2 billion and opened in 2006 after 13 years of work. When small rivers in northern Tokyo overflow, water falls into giant cylindrical tanks, each 70 meters tall and big enough to hold the Statue of Liberty. Powerful pumps then push up to 200 tons of water per second into the larger Edo River, which can handle the volume more easily. Japan started building serious flood defenses after terrible storms. Typhoon Kathleen hit in 1947, destroying about 31,000 homes and killing 1,100 people. Even while recovering from war, the government spent 6-7% of its national budget on disaster protection during the 1950s and 1960s. But climate change is making planning harder. Tokyo's defenses were designed for up to 50 millimeters of rain per hour, based on old records. Heavy rain days have increased over the past 30 years, so at least three areas are now built to handle 65 to 75 millimeters per hour. Some experts, like engineer Nobukuyi Tsuchiya, say Japan is still discussing what to do instead of acting fast.",
+  "sentences": [
+    "Tokyo protects itself from flooding with an enormous system of tunnels and huge chambers hidden deep under the city.",
+    "The Metropolitan Area Outer Underground Discharge Channel cost $2 billion and opened in 2006 after 13 years of work.",
+    "When small rivers in northern Tokyo overflow, water falls into giant cylindrical tanks, each 70 meters tall and big enough to hold the Statue of Liberty.",
+    "Powerful pumps then push up to 200 tons of water per second into the larger Edo River, which can handle the volume more easily.",
+    "Japan started building serious flood defenses after terrible storms.",
+    "Typhoon Kathleen hit in 1947, destroying about 31,000 homes and killing 1,100 people.",
+    "Even while recovering from war, the government spent 6-7% of its national budget on disaster protection during the 1950s and 1960s.",
+    "But climate change is making planning harder.",
+    "Tokyo's defenses were designed for up to 50 millimeters of rain per hour, based on old records.",
+    "Heavy rain days have increased over the past 30 years, so at least three areas are now built to handle 65 to 75 millimeters per hour.",
+    "Some experts, like engineer Nobukuyi Tsuchiya, say Japan is still discussing what to do instead of acting fast."
+  ],
+  "questions": [
+    {
+      "question": "Where does the system move the water after taking it from small rivers?",
+      "options": [
+        "The bigger Edo River",
+        "The Pacific Ocean",
+        "The city streets",
+        "The underground chambers"
+      ],
+      "answer": "The bigger Edo River"
+    },
+    {
+      "question": "Why do powerful pumps move the collected floodwater into the larger Edo River?",
+      "options": [
+        "Because the larger river can handle the volume more easily",
+        "Because the larger river is closer to the underground chambers",
+        "Because the pumps cannot move water into smaller rivers",
+        "Because the Edo River has no connection to Tokyo"
+      ],
+      "answer": "Because the larger river can handle the volume more easily"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181129-the-underground-cathedral-protecting-tokyo-from-floods"
+}

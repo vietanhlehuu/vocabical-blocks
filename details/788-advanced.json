@@ -1,0 +1,55 @@
+{
+  "title": "Does city life make animals smarter?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Toronto rolled out raccoon-proof trash bins with secure locks, the city hoped the bins would keep out a familiar pest. Suzanne MacDonald of York University had tested the design with \"dozens and dozens\" of raccoons before deployment and none broke in — so a video showing an animal tipping over a bin and turning the handle lock came as a genuine surprise. Two years on, she says only a few individuals have managed it, using leverage to overturn the bin onto its latch mechanism until it breaks, episodes she calls \"a fluke\". Notably, Toronto's raccoons don't depend on those bins for food, so there is no selection pressure favoring clever ones, and raccoons aren't social learners, so no one taught the trick. Still, intelligence plausibly helps animals thrive in human-altered places, argues Emilie Snell-Rood of the University of Minnesota, pointing to elephants that defeat electric fences and Japanese crows that drop nuts into traffic — near lights, so they can retrieve the cracked nuts when cars stop. Other species are simply pre-adapted: pigeons presumably nested on cliffs, and skyscrapers make acceptable substitutes. Sarah Benson-Amram of the University of Wyoming highlights boldness, behavioral flexibility, and attraction to novelty as traits that help city animals cope. Her colleague Lauren Stanton has found that Laramie raccoons solving button-press puzzle boxes for dog food rewards \"make rapid associations\" and improve over time, though full results await publication. Whether cities are genuinely breeding smarter pests remains, as Christopher Schell of the University of Washington puts it, \"the hundred million dollar question\". A paper tracking coyotes at 60 sites across the United States — half urban, half rural — found urban coyotes bolder and more exploratory. Cape Town baboons, meanwhile, exploit localities where rangers disagree about how to manage them. Snell-Rood's team found some rodents and small mammals evolved larger skulls over a 100-year span in human-disturbed environments, suggesting, though not proving, growing brain capacity; a few of the animals actually showed smaller skulls. And Snell-Rood raises a twist: since humans create predictable environments, animals might eventually specialize so thoroughly that cleverness stops mattering — in a million years, urban pressure to evolve may simply die down.",
+  "sentences": [
+    "When Toronto rolled out raccoon-proof trash bins with secure locks, the city hoped the bins would keep out a familiar pest.",
+    "Suzanne MacDonald of York University had tested the design with \"dozens and dozens\" of raccoons before deployment and none broke in — so a video showing an animal tipping over a bin and turning the handle lock came as a genuine surprise.",
+    "Two years on, she says only a few individuals have managed it, using leverage to overturn the bin onto its latch mechanism until it breaks, episodes she calls \"a fluke\".",
+    "Notably, Toronto's raccoons don't depend on those bins for food, so there is no selection pressure favoring clever ones, and raccoons aren't social learners, so no one taught the trick.",
+    "Still, intelligence plausibly helps animals thrive in human-altered places, argues Emilie Snell-Rood of the University of Minnesota, pointing to elephants that defeat electric fences and Japanese crows that drop nuts into traffic — near lights, so they can retrieve the cracked nuts when cars stop.",
+    "Other species are simply pre-adapted: pigeons presumably nested on cliffs, and skyscrapers make acceptable substitutes.",
+    "Sarah Benson-Amram of the University of Wyoming highlights boldness, behavioral flexibility, and attraction to novelty as traits that help city animals cope.",
+    "Her colleague Lauren Stanton has found that Laramie raccoons solving button-press puzzle boxes for dog food rewards \"make rapid associations\" and improve over time, though full results await publication.",
+    "Whether cities are genuinely breeding smarter pests remains, as Christopher Schell of the University of Washington puts it, \"the hundred million dollar question\".",
+    "A paper tracking coyotes at 60 sites across the United States — half urban, half rural — found urban coyotes bolder and more exploratory.",
+    "Cape Town baboons, meanwhile, exploit localities where rangers disagree about how to manage them.",
+    "Snell-Rood's team found some rodents and small mammals evolved larger skulls over a 100-year span in human-disturbed environments, suggesting, though not proving, growing brain capacity; a few of the animals actually showed smaller skulls.",
+    "And Snell-Rood raises a twist: since humans create predictable environments, animals might eventually specialize so thoroughly that cleverness stops mattering — in a million years, urban pressure to evolve may simply die down."
+  ],
+  "questions": [
+    {
+      "question": "Why was Suzanne MacDonald surprised by the video?",
+      "options": [
+        "A raccoon opened a bin after many raccoons had failed.",
+        "A raccoon taught dozens of other raccoons the trick.",
+        "The new bins had no locks on them.",
+        "The scientist had never tested the bins before."
+      ],
+      "answer": "A raccoon opened a bin after many raccoons had failed."
+    },
+    {
+      "question": "How did the few raccoons in Toronto manage to get food from the locked bins?",
+      "options": [
+        "They tipped the bins onto the latch and broke it.",
+        "They waited for people to unlock the bins.",
+        "They pressed the correct button on the bins.",
+        "They learned the trick from older raccoons."
+      ],
+      "answer": "They tipped the bins onto the latch and broke it."
+    },
+    {
+      "question": "Why does the Toronto raccoon example provide weak evidence that cities are breeding smarter raccoons?",
+      "options": [
+        "Only a few raccoons used the trick, and they did not depend on those bins for food.",
+        "Most raccoons quickly learned the trick from one another and relied on the bins.",
+        "The bins were tested only once, so no raccoon had a chance to encounter them.",
+        "The raccoons opened the bins by copying Japanese crows near traffic lights."
+      ],
+      "answer": "Only a few raccoons used the trick, and they did not depend on those bins for food."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200416-how-city-life-can-breed-smarter-pests"
+}

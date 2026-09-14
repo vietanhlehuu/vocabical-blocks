@@ -1,0 +1,53 @@
+{
+  "title": "The 420-year-search for Shakespeare's lost play",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1953, the eccentric book collector Solomon Pottesman - known in the trade as \"Inky\" - unwrapped a 1637 volume of sermons and watched two tattered parchment leaves fall out. They turned out to be a stationer's throwaway inventory of plays for sale in Elizabethan London, preserved by sheer accident as binding waste. Halfway down sat the line that has haunted scholars ever since: \"... Loves labor lost... Loves labor won [sic]\". The first is still performed in theaters around the globe; the second is otherwise unrecorded. The title had surfaced once before, in 1598, on a schoolmaster's list of recommended comedies, suggesting the play was written in the mid-1590s, probably staged at The Theatre before the Globe existed. Whether it ever truly existed remains fiercely contested: some academics argue it was simply an alternate title for Much Ado About Nothing, a phantom born of coincidence. Survival was never guaranteed - paper was dear enough that manuscripts got recycled (one 18th-century antiquarian's collection ended up lining baking dishes), cheap quarto editions were notoriously disposable, and an estimated 3,000 Elizabethan plays are gone. Only Heminge and Condell's 1623 First Folio, with its 36 plays including 18 never previously printed, rescued Macbeth and others from oblivion. A parallel mystery surrounds The History of Cardenio, listed among six plays performed at the royal court in May 1613 and staged again before a visiting duke two months later; \"Double Falsehood\", first staged in 1727, claims descent from it, though a fire destroyed the supporting evidence in 1808. Gary Taylor, who has spent 20 years reconstructing the play, believes much of it is unrecoverable. Still, there are grounds for hope: the only known copy of Titus Andronicus's 1594 first edition resurfaced in 1904 in a Swedish postal clerk's library, bound into old lottery ads - proof, Taylor argues, that lost Shakespeare can still be lurking somewhere, waiting to be found.",
+  "sentences": [
+    "In 1953, the eccentric book collector Solomon Pottesman - known in the trade as \"Inky\" - unwrapped a 1637 volume of sermons and watched two tattered parchment leaves fall out.",
+    "They turned out to be a stationer's throwaway inventory of plays for sale in Elizabethan London, preserved by sheer accident as binding waste.",
+    "Halfway down sat the line that has haunted scholars ever since: \"... Loves labor lost... Loves labor won [sic]\".",
+    "The first is still performed in theaters around the globe; the second is otherwise unrecorded.",
+    "The title had surfaced once before, in 1598, on a schoolmaster's list of recommended comedies, suggesting the play was written in the mid-1590s, probably staged at The Theatre before the Globe existed.",
+    "Whether it ever truly existed remains fiercely contested: some academics argue it was simply an alternate title for Much Ado About Nothing, a phantom born of coincidence.",
+    "Survival was never guaranteed - paper was dear enough that manuscripts got recycled (one 18th-century antiquarian's collection ended up lining baking dishes), cheap quarto editions were notoriously disposable, and an estimated 3,000 Elizabethan plays are gone.",
+    "Only Heminge and Condell's 1623 First Folio, with its 36 plays including 18 never previously printed, rescued Macbeth and others from oblivion.",
+    "A parallel mystery surrounds The History of Cardenio, listed among six plays performed at the royal court in May 1613 and staged again before a visiting duke two months later; \"Double Falsehood\", first staged in 1727, claims descent from it, though a fire destroyed the supporting evidence in 1808.",
+    "Gary Taylor, who has spent 20 years reconstructing the play, believes much of it is unrecoverable.",
+    "Still, there are grounds for hope: the only known copy of Titus Andronicus's 1594 first edition resurfaced in 1904 in a Swedish postal clerk's library, bound into old lottery ads - proof, Taylor argues, that lost Shakespeare can still be lurking somewhere, waiting to be found."
+  ],
+  "questions": [
+    {
+      "question": "What did Solomon Pottesman find inside a book from 1637?",
+      "options": [
+        "A shop list of plays for sale",
+        "A complete copy of Love's Labour's Won",
+        "A letter written by Shakespeare",
+        "A list of actors at the Globe"
+      ],
+      "answer": "A shop list of plays for sale"
+    },
+    {
+      "question": "Why might Love's Labour's Won have disappeared, according to the summary?",
+      "options": [
+        "Shakespeare's friends refused to print it",
+        "Expensive paper was often recycled, so manuscripts could be lost",
+        "The play was banned after one performance",
+        "The First Folio was printed before the play was written"
+      ],
+      "answer": "Expensive paper was often recycled, so manuscripts could be lost"
+    },
+    {
+      "question": "What does the 1904 discovery of a rare Titus Andronicus edition most strongly suggest about missing Shakespeare plays?",
+      "options": [
+        "Every missing play must still exist in a complete copy",
+        "The First Folio preserved all of Shakespeare's plays",
+        "A lost work may still survive unnoticed in an unlikely place",
+        "Titus Andronicus was written after the First Folio"
+      ],
+      "answer": "A lost work may still survive unnoticed in an unlikely place"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231107-the-420-year-search-for-shakespeares-lost-play"
+}

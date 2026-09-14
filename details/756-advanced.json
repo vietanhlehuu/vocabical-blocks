@@ -1,0 +1,53 @@
+{
+  "title": "The unlikely birthplace of the most destructive hurricanes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Atlantic's most devastating hurricanes often trace their origins not to warm tropical seas but to a desert thousands of miles away. Hurricane Irma — which devastated St Thomas on 6 September 2017 before becoming Florida's costliest hurricane and the fifth-costliest in US history — began as a low pressure system over Cape Verde, more than 3,700 miles from Florida's east coast. Roughly 83% of major hurricanes striking North America share that birthplace. The mechanism starts with the enormous temperature contrast between the Sahara, which covers more than 3.3 million square miles across 11 countries, and the cooler, wetter Sahel to its south. That gradient drives the African Easterly Jet, a river of air at 15-20,000ft in which mountain ranges in East Africa stir huge waves up to 2,500km wide. These waves spawn thunderstorm clusters that drift past Cape Verde into the Atlantic. Whether a wave intensifies is a Goldilocks problem, as Rosimar Rios-Berrios of the National Center for Atmospheric Research puts it: ocean temperatures must reach at least 26C (79F), vertical wind shear must stay low, and climate cycles matter too — La Niña conditions helped explain 2020's frenetic season, which exhausted the World Meteorological Organization's list of 21 names by mid-September, forcing the use of Greek letters for the first time since 2005's 31-storm season. Ironically, the Sahara can also suppress storms: research by Jason Dunion of NOAA suggests Saharan dust inhibits the convection that developing storms need, though other work indicates dust may sometimes energize the very waves that seed them. Researchers such as Colin Price of Tel Aviv University have found that lightning activity over East Africa can serve as an early warning of cyclone intensity, and Suzana Camargo of Columbia University stresses that destruction depends on major hurricanes rather than sheer numbers — Laura alone caused an estimated $25-30bn in damage. Why a few systems coming off Africa grow into powerful hurricanes while most die over water remains an open question. \"We still have a lot to learn,\" Camargo says.",
+  "sentences": [
+    "The Atlantic's most devastating hurricanes often trace their origins not to warm tropical seas but to a desert thousands of miles away.",
+    "Hurricane Irma — which devastated St Thomas on 6 September 2017 before becoming Florida's costliest hurricane and the fifth-costliest in US history — began as a low pressure system over Cape Verde, more than 3,700 miles from Florida's east coast.",
+    "Roughly 83% of major hurricanes striking North America share that birthplace.",
+    "The mechanism starts with the enormous temperature contrast between the Sahara, which covers more than 3.3 million square miles across 11 countries, and the cooler, wetter Sahel to its south.",
+    "That gradient drives the African Easterly Jet, a river of air at 15-20,000ft in which mountain ranges in East Africa stir huge waves up to 2,500km wide.",
+    "These waves spawn thunderstorm clusters that drift past Cape Verde into the Atlantic.",
+    "Whether a wave intensifies is a Goldilocks problem, as Rosimar Rios-Berrios of the National Center for Atmospheric Research puts it: ocean temperatures must reach at least 26C (79F), vertical wind shear must stay low, and climate cycles matter too — La Niña conditions helped explain 2020's frenetic season, which exhausted the World Meteorological Organization's list of 21 names by mid-September, forcing the use of Greek letters for the first time since 2005's 31-storm season.",
+    "Ironically, the Sahara can also suppress storms: research by Jason Dunion of NOAA suggests Saharan dust inhibits the convection that developing storms need, though other work indicates dust may sometimes energize the very waves that seed them.",
+    "Researchers such as Colin Price of Tel Aviv University have found that lightning activity over East Africa can serve as an early warning of cyclone intensity, and Suzana Camargo of Columbia University stresses that destruction depends on major hurricanes rather than sheer numbers — Laura alone caused an estimated $25-30bn in damage.",
+    "Why a few systems coming off Africa grow into powerful hurricanes while most die over water remains an open question.",
+    "\"We still have a lot to learn,\" Camargo says."
+  ],
+  "questions": [
+    {
+      "question": "Where do about 83% of the strongest hurricanes that hit North America begin?",
+      "options": [
+        "Near the Cape Verde islands off West Africa",
+        "Near Florida in the southeastern United States",
+        "Near the Caribbean islands",
+        "Near the coast of East Africa"
+      ],
+      "answer": "Near the Cape Verde islands off West Africa"
+    },
+    {
+      "question": "According to the intermediate summary, which combination of conditions helps a storm keep spinning after it begins near Cape Verde?",
+      "options": [
+        "Ocean water of at least 26C (79F) and little wind shear",
+        "Cool ocean water and strong winds at different heights",
+        "Heavy Saharan dust and a large amount of wind shear",
+        "Rainfall in the Sahel and very cold air over the Atlantic"
+      ],
+      "answer": "Ocean water of at least 26C (79F) and little wind shear"
+    },
+    {
+      "question": "What nuanced conclusion about Saharan dust is supported by the advanced summary?",
+      "options": [
+        "It can suppress developing storms, although it may sometimes energize the waves that seed them.",
+        "It always strengthens developing storms by supplying all the heat they need.",
+        "It has no effect on storms because it stays entirely over the Sahara.",
+        "It prevents African Easterly Jet waves from forming in every season."
+      ],
+      "answer": "It can suppress developing storms, although it may sometimes energize the waves that seed them."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201014-the-desert-that-gives-birth-to-the-most-powerful-hurricanes"
+}

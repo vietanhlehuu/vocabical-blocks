@@ -1,0 +1,50 @@
+{
+  "title": "The factory making spacecraft for new Moon missions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In a hangar in Bremen, Germany, Airbus is building the European Service Modules (ESMs) that power Nasa's Artemis Moon missions, supplying propulsion, electrical power, and life support. Three are taking shape in the cleanrooms at once, and ESM-3 — currently only about 70% complete, with many wires and tubes already visible — will carry the next humans to the lunar surface, among them the first woman and the first person of color to land there. The engineering burden is striking: each module packs roughly 22,000 parts into a structure 4m wide and high, takes 16 months to assemble, and weighs around 13 metric tons at launch. ESM-1 has already proved the design, launching on 16 November 2022 and propelling an uncrewed Orion capsule through a 25-day round trip into lunar orbit — a flight Sian Cleaver, Airbus' industrial manager for the program, says went \"phenomenally well.\" Airbus holds contracts for six ESMs; the second one is in testing at Kennedy Space Center, and ESM-3 ships to Nasa this October ahead of a launch targeted for 2025. The program marks a milestone in trust: William Hartwell, Nasa's Orion liaison to the European Space Agency, notes it's the first time Nasa has handed a core element of its flagship human-rated spacecraft to an international partner — confidence built on decades of cooperation, including Europe's Automated Transfer Vehicles that resupplied the International Space Station between 2008 and 2015. Still, Philippe Deloo, Esa's ESM program manager, cautions against comparisons with the older ATV: despite the resemblance, the ESM is an entirely new, human-rated design with a 26-kilo-Newton Shuttle-derived main engine. The work continues beyond the Moon — Airbus and Voyager Space announced in January they're designing Starlab, a new space station — though for line head Hagen Witte, it takes visitors' fresh eyes to remind him the job is \"something unique.\"",
+  "sentences": [
+    "In a hangar in Bremen, Germany, Airbus is building the European Service Modules (ESMs) that power Nasa's Artemis Moon missions, supplying propulsion, electrical power, and life support.",
+    "Three are taking shape in the cleanrooms at once, and ESM-3 — currently only about 70% complete, with many wires and tubes already visible — will carry the next humans to the lunar surface, among them the first woman and the first person of color to land there.",
+    "The engineering burden is striking: each module packs roughly 22,000 parts into a structure 4m wide and high, takes 16 months to assemble, and weighs around 13 metric tons at launch.",
+    "ESM-1 has already proved the design, launching on 16 November 2022 and propelling an uncrewed Orion capsule through a 25-day round trip into lunar orbit — a flight Sian Cleaver, Airbus' industrial manager for the program, says went \"phenomenally well.\"",
+    "Airbus holds contracts for six ESMs; the second one is in testing at Kennedy Space Center, and ESM-3 ships to Nasa this October ahead of a launch targeted for 2025.",
+    "The program marks a milestone in trust: William Hartwell, Nasa's Orion liaison to the European Space Agency, notes it's the first time Nasa has handed a core element of its flagship human-rated spacecraft to an international partner — confidence built on decades of cooperation, including Europe's Automated Transfer Vehicles that resupplied the International Space Station between 2008 and 2015.",
+    "Still, Philippe Deloo, Esa's ESM program manager, cautions against comparisons with the older ATV: despite the resemblance, the ESM is an entirely new, human-rated design with a 26-kilo-Newton Shuttle-derived main engine.",
+    "The work continues beyond the Moon — Airbus and Voyager Space announced in January they're designing Starlab, a new space station — though for line head Hagen Witte, it takes visitors' fresh eyes to remind him the job is \"something unique.\""
+  ],
+  "questions": [
+    {
+      "question": "What do the European Service Modules give the spacecraft?",
+      "options": [
+        "Power for the spacecraft",
+        "A place to build the spacecraft",
+        "A route to Mars",
+        "A way to measure the Moon"
+      ],
+      "answer": "Power for the spacecraft"
+    },
+    {
+      "question": "Why is ESM-3 especially important in the Artemis Moon program?",
+      "options": [
+        "It was the first module to fly around the Moon.",
+        "It will carry the next humans to the Moon's surface.",
+        "It is the only module being built by Airbus.",
+        "It will test an uncrewed capsule for 25 days."
+      ],
+      "answer": "It will carry the next humans to the Moon's surface."
+    },
+    {
+      "question": "What does NASA's decision to give Airbus a core element of its human-rated spacecraft most clearly suggest about the relationship between the two organizations?",
+      "options": [
+        "NASA has replaced its own engineers with Airbus engineers.",
+        "Airbus is responsible only for older spacecraft designs.",
+        "NASA's confidence in Airbus grew from long-term international cooperation.",
+        "The two organizations no longer need to test spacecraft designs."
+      ],
+      "answer": "NASA's confidence in Airbus grew from long-term international cooperation."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230314-the-factory-making-spacecraft-for-new-moon-missions"
+}

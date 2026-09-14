@@ -1,0 +1,53 @@
+{
+  "title": "'A bullet train for power': China's ultra-high-voltage electricity grid",
+  "introduction": null,
+  "language": "en",
+  "main_content": "China, home to the world's largest national power system, has bet big on ultra-high-voltage (UHV) transmission — lines its engineers dub the \"Shinkansen for power.\" Because higher voltage means lower current and less heat loss, electricity can travel vast distances efficiently, linking remote hydro, coal, wind, and solar bases to coastal cities hungry for energy. The Xiangjiaba-Shanghai link, in service since 2010, pushes Jinsha River hydropower some 1,900km (1,200 miles) at up to 6.4 gigawatts, meeting as much as 40% of Shanghai's demand. As of April 2024, China operated 38 UHV lines; by the end of 2020 their combined length hit 48,000km (30,000 miles) — enough to wrap around the Earth at the equator. What began in 2004 as a plan to connect coal country with booming cities, championed by State Grid's Liu Zhenya against fierce opposition, now underpins China's renewable buildout and even its proposed Global Energy Interconnection. Yet the economics are sobering: 1.6 trillion yuan (£173bn/$222bn) had been spent by August 2023, and to recover such investments the lines must run constantly — often carrying coal power when renewables fall short. Wind and solar averaged just 27.25% of transmitted electricity, while hydropower brought the 2022 renewable share to 56.2%. Sichuan's recent shortages also exposed \"rigid\" management: its own hydropower was exported even during local blackouts. Skeptics like Yu Aiqun of Global Energy Monitor note local generation may be more cost-effective, and coastal provinces are planning large-scale nuclear and offshore wind that could reduce their need to import electricity. Brazil and India have adopted similar lines, though at smaller scale, while regulatory hurdles have kept UHV from taking off in the US. Most researchers see the answer not in one technology but a mix — mega-grids alongside nimble microgrids.",
+  "sentences": [
+    "China, home to the world's largest national power system, has bet big on ultra-high-voltage (UHV) transmission — lines its engineers dub the \"Shinkansen for power.\"",
+    "Because higher voltage means lower current and less heat loss, electricity can travel vast distances efficiently, linking remote hydro, coal, wind, and solar bases to coastal cities hungry for energy.",
+    "The Xiangjiaba-Shanghai link, in service since 2010, pushes Jinsha River hydropower some 1,900km (1,200 miles) at up to 6.4 gigawatts, meeting as much as 40% of Shanghai's demand.",
+    "As of April 2024, China operated 38 UHV lines; by the end of 2020 their combined length hit 48,000km (30,000 miles) — enough to wrap around the Earth at the equator.",
+    "What began in 2004 as a plan to connect coal country with booming cities, championed by State Grid's Liu Zhenya against fierce opposition, now underpins China's renewable buildout and even its proposed Global Energy Interconnection.",
+    "Yet the economics are sobering: 1.6 trillion yuan (£173bn/$222bn) had been spent by August 2023, and to recover such investments the lines must run constantly — often carrying coal power when renewables fall short.",
+    "Wind and solar averaged just 27.25% of transmitted electricity, while hydropower brought the 2022 renewable share to 56.2%.",
+    "Sichuan's recent shortages also exposed \"rigid\" management: its own hydropower was exported even during local blackouts.",
+    "Skeptics like Yu Aiqun of Global Energy Monitor note local generation may be more cost-effective, and coastal provinces are planning large-scale nuclear and offshore wind that could reduce their need to import electricity.",
+    "Brazil and India have adopted similar lines, though at smaller scale, while regulatory hurdles have kept UHV from taking off in the US.",
+    "Most researchers see the answer not in one technology but a mix — mega-grids alongside nimble microgrids."
+  ],
+  "questions": [
+    {
+      "question": "What do China's ultra-high-voltage lines do?",
+      "options": [
+        "They move electricity fast over long distances.",
+        "They build wind and solar power stations near cities.",
+        "They make all electricity come from wind and solar power.",
+        "They send electricity only to small towns."
+      ],
+      "answer": "They move electricity fast over long distances."
+    },
+    {
+      "question": "Why are China's ultra-high-voltage lines called the \"bullet trains for power\"?",
+      "options": [
+        "Because they send electricity very far with little energy loss.",
+        "Because they travel on tracks beside China's railway lines.",
+        "Because they carry electricity only as fast as passenger trains.",
+        "Because they are mainly used to power electric trains."
+      ],
+      "answer": "Because they send electricity very far with little energy loss."
+    },
+    {
+      "question": "Which statement best reflects the article's overall conclusion about China's ultra-high-voltage network?",
+      "options": [
+        "UHV lines have solved China's energy problems, so other power systems are no longer needed.",
+        "UHV lines should carry only renewable electricity, even when renewable supply is low.",
+        "UHV lines are valuable but costly, so they should be combined with more flexible local power systems.",
+        "UHV lines are unlikely to work outside China because other countries have rejected them."
+      ],
+      "answer": "UHV lines are valuable but costly, so they should be combined with more flexible local power systems."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241113-will-chinas-ultra-high-voltage-grid-pay-off-for-renewable-power"
+}

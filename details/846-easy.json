@@ -1,0 +1,36 @@
+{
+  "title": "Apollo in 50 numbers: The technology",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo missions sent people to the Moon. Their computer technology looks very simple today. Astronauts used a small computer called the Apollo Guidance Computer. MIT built it. Its memory was only 74 KB. That is like an old home computer from the 1980s. But it was strong, and it could not crash. In Houston, Nasa used five big IBM computers to watch the spacecraft. During the Moon landing, alarms sounded in Neil Armstrong's headset. He did not know what they meant. But people in Houston had heard them before, in practice runs. They said to keep going. The computer was just too busy. It set aside some work it did not need.",
+  "sentences": [
+    "The Apollo missions sent people to the Moon.",
+    "Their computer technology looks very simple today.",
+    "Astronauts used a small computer called the Apollo Guidance Computer.",
+    "MIT built it.",
+    "Its memory was only 74 KB.",
+    "That is like an old home computer from the 1980s.",
+    "But it was strong, and it could not crash.",
+    "In Houston, Nasa used five big IBM computers to watch the spacecraft.",
+    "During the Moon landing, alarms sounded in Neil Armstrong's headset.",
+    "He did not know what they meant.",
+    "But people in Houston had heard them before, in practice runs.",
+    "They said to keep going.",
+    "The computer was just too busy.",
+    "It set aside some work it did not need."
+  ],
+  "questions": [
+    {
+      "question": "How much memory did the Apollo Guidance Computer have?",
+      "options": [
+        "74 KB",
+        "4 KB",
+        "120 KB",
+        "360 KB"
+      ],
+      "answer": "74 KB"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20190704-apollo-in-50-numbers-the-technology"
+}

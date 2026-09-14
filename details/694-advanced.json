@@ -1,0 +1,53 @@
+{
+  "title": "The subtle influence of the Moon on Earth's weather",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For generations, folklore has read the Moon for weather omens, and while much of that is myth, the Moon genuinely shapes Earth's climate in ways scientists are still working to disentangle. Its most visible effect is the tides, but its orbit also wobbles plus or minus 5 degrees relative to Earth's equator over an 18.6-year lunar nodal cycle, first documented in 1728. When the lunar plane aligns with the equator, tides are exaggerated. Nasa now warns that sea level rise from climate change, layered on top of this cycle, should drive a dramatic surge in high-tide floods during the 2030s — Benjamin Hamlington, who leads Nasa's sea level change science team, says we may see four times the amount of flooding from one decade to the next, damaging infrastructure and reshaping coastlines. For coastal ecosystems the stakes may be existential. Rutgers University researcher Ilia Rochlin has found fewer mosquitoes at the cycle's peak, because frequent tides deliver killifish that eat them before they can fly, while at the trough their populations rebound. Yet the same peak tides combined with rising seas create, in Rochlin's words, \"the real possibility of drowning salt marshes\" — wetlands that nurture more than 75% of all fishery species and store carbon faster than many land ecosystems. Freshwater wetlands, which hold nearly 10 times more carbon than tidal saltwater sites, face salinization as floods grow frequent. Beyond the nodal cycle, satellite data show the poles run 0.55C warmer during a full Moon, tidal forces break up ice sheets, and atmospheric tides nudge air pressure and rainfall — though University of Washington researchers found lunar forces change rainfall amounts by only around 1%. Some Ohio State scientists even suggest lunar-driven subsurface waves may influence the El Niño-La Niña switch. And on the longest timescale, tides may have helped kick-start life, yet they fling the Moon about 4cm farther away each year.",
+  "sentences": [
+    "For generations, folklore has read the Moon for weather omens, and while much of that is myth, the Moon genuinely shapes Earth's climate in ways scientists are still working to disentangle.",
+    "Its most visible effect is the tides, but its orbit also wobbles plus or minus 5 degrees relative to Earth's equator over an 18.6-year lunar nodal cycle, first documented in 1728.",
+    "When the lunar plane aligns with the equator, tides are exaggerated.",
+    "Nasa now warns that sea level rise from climate change, layered on top of this cycle, should drive a dramatic surge in high-tide floods during the 2030s — Benjamin Hamlington, who leads Nasa's sea level change science team, says we may see four times the amount of flooding from one decade to the next, damaging infrastructure and reshaping coastlines.",
+    "For coastal ecosystems the stakes may be existential.",
+    "Rutgers University researcher Ilia Rochlin has found fewer mosquitoes at the cycle's peak, because frequent tides deliver killifish that eat them before they can fly, while at the trough their populations rebound.",
+    "Yet the same peak tides combined with rising seas create, in Rochlin's words, \"the real possibility of drowning salt marshes\" — wetlands that nurture more than 75% of all fishery species and store carbon faster than many land ecosystems.",
+    "Freshwater wetlands, which hold nearly 10 times more carbon than tidal saltwater sites, face salinization as floods grow frequent.",
+    "Beyond the nodal cycle, satellite data show the poles run 0.55C warmer during a full Moon, tidal forces break up ice sheets, and atmospheric tides nudge air pressure and rainfall — though University of Washington researchers found lunar forces change rainfall amounts by only around 1%.",
+    "Some Ohio State scientists even suggest lunar-driven subsurface waves may influence the El Niño-La Niña switch.",
+    "And on the longest timescale, tides may have helped kick-start life, yet they fling the Moon about 4cm farther away each year."
+  ],
+  "questions": [
+    {
+      "question": "What happens when the Moon lines up with Earth's equator?",
+      "options": [
+        "The tides get bigger.",
+        "The tides stop for one day.",
+        "The ocean becomes colder.",
+        "The Moon moves closer to Earth."
+      ],
+      "answer": "The tides get bigger."
+    },
+    {
+      "question": "Why do mosquito numbers decrease when the lunar nodal cycle reaches its peak?",
+      "options": [
+        "Frequent tides carry killifish into mosquito habitat, and these predators reduce mosquito numbers.",
+        "Higher temperatures prevent mosquito eggs from hatching.",
+        "The Moon's light scares adult mosquitoes away from the coast.",
+        "Salt marshes produce more food for fish during every low tide."
+      ],
+      "answer": "Frequent tides carry killifish into mosquito habitat, and these predators reduce mosquito numbers."
+    },
+    {
+      "question": "What ecological trade-off is described for the peak of the lunar nodal cycle as sea levels rise?",
+      "options": [
+        "The tides may reduce mosquitoes, but rising seas may drown salt marshes that support fisheries and store carbon.",
+        "The tides may increase mosquitoes, while rising seas may protect salt marshes that support fisheries and store carbon.",
+        "The tides may reduce mosquitoes, while rising seas may create new salt marsh nurseries for fishery species.",
+        "The tides may weaken as seas rise, reducing both flooding and pressure on salt marshes."
+      ],
+      "answer": "The tides may reduce mosquitoes, but rising seas may drown salt marshes that support fisheries and store carbon."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210820-the-subtle-influence-of-the-moon-on-earths-weather"
+}

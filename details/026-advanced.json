@@ -1,0 +1,53 @@
+{
+  "title": "We all need to start thinking about our bone health. Here's what to eat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Bones reach their peak density in early adulthood, then begin to decline — which means the skeleton we carry into old age depends on reserves built decades earlier, explains Kate Ward, a professor at the University of Southampton. The stakes are real: roughly 500 million people worldwide have osteoporosis, and these conditions are often silent until a life-altering fracture occurs. More than 10 million hip fractures occur globally each year among those over 55, with complications like pneumonia or heart attacks, and about 30% of patients over 60 die within a year of a hip fracture — though age and pre-existing conditions may also play a role. Women are especially vulnerable during menopause, but men are affected too; as Bess Dawson-Hughes of Tufts University notes, they historically died of heart disease before osteoporosis could express itself. Diet-wise, calcium, vitamin D and protein lead the way, supported by vitamin K, magnesium, zinc and phosphorus. A trial of 7,195 care-home residents found a higher-dairy group had an 11% lower risk of falls and a 46% lower risk of hip fractures, possibly thanks to the calcium-plus-protein combination. Non-dairy options abound: soy foods such as tofu (200mg of calcium per 100g), tempeh, whose fermentation reduces mineral-blocking antinutrients, and soy isoflavones, which a meta-analysis of over 9,000 postmenopausal women linked to modest bone-density improvements — though more research on foods versus supplements is needed. Chia seeds deliver 95mg of calcium per tablespoon, dried figs about 100mg for two, and women who ate 50g of prunes daily for a year lost less bone. A 60g tin of sardines packs roughly 240mg of calcium, and canned salmon adds muscle-preserving protein — \"bone and muscle should really be thought of as a single system,\" says Dawson-Hughes. On supplements, researchers remain divided: vitamin D may not prevent fractures in healthy people, and exceeding 100 micrograms could backfire, suggesting \"more is not better.\" Vegans tend to consume less calcium than omnivores and might consider fortified foods, but the consensus from Amelia Moore of Guy's Hospital is simple: eat a healthy, balanced, varied diet, and add plenty of weight-bearing exercise.",
+  "sentences": [
+    "Bones reach their peak density in early adulthood, then begin to decline — which means the skeleton we carry into old age depends on reserves built decades earlier, explains Kate Ward, a professor at the University of Southampton.",
+    "The stakes are real: roughly 500 million people worldwide have osteoporosis, and these conditions are often silent until a life-altering fracture occurs.",
+    "More than 10 million hip fractures occur globally each year among those over 55, with complications like pneumonia or heart attacks, and about 30% of patients over 60 die within a year of a hip fracture — though age and pre-existing conditions may also play a role.",
+    "Women are especially vulnerable during menopause, but men are affected too; as Bess Dawson-Hughes of Tufts University notes, they historically died of heart disease before osteoporosis could express itself.",
+    "Diet-wise, calcium, vitamin D and protein lead the way, supported by vitamin K, magnesium, zinc and phosphorus.",
+    "A trial of 7,195 care-home residents found a higher-dairy group had an 11% lower risk of falls and a 46% lower risk of hip fractures, possibly thanks to the calcium-plus-protein combination.",
+    "Non-dairy options abound: soy foods such as tofu (200mg of calcium per 100g), tempeh, whose fermentation reduces mineral-blocking antinutrients, and soy isoflavones, which a meta-analysis of over 9,000 postmenopausal women linked to modest bone-density improvements — though more research on foods versus supplements is needed.",
+    "Chia seeds deliver 95mg of calcium per tablespoon, dried figs about 100mg for two, and women who ate 50g of prunes daily for a year lost less bone.",
+    "A 60g tin of sardines packs roughly 240mg of calcium, and canned salmon adds muscle-preserving protein — \"bone and muscle should really be thought of as a single system,\" says Dawson-Hughes.",
+    "On supplements, researchers remain divided: vitamin D may not prevent fractures in healthy people, and exceeding 100 micrograms could backfire, suggesting \"more is not better.\"",
+    "Vegans tend to consume less calcium than omnivores and might consider fortified foods, but the consensus from Amelia Moore of Guy's Hospital is simple: eat a healthy, balanced, varied diet, and add plenty of weight-bearing exercise."
+  ],
+  "questions": [
+    {
+      "question": "Which food can provide about 30% of the calcium you need each day?",
+      "options": [
+        "Tofu",
+        "Oranges",
+        "Dried figs",
+        "Sardines"
+      ],
+      "answer": "Sardines"
+    },
+    {
+      "question": "What did the trial of older adults in care homes find about the group that ate more dairy?",
+      "options": [
+        "They had an 11% lower risk of falls and a 46% lower risk of hip fractures.",
+        "They had a 46% lower risk of falls and an 11% lower risk of hip fractures.",
+        "They had an 11% higher risk of falls but a 46% lower risk of hip fractures.",
+        "They had a 30% lower risk of both falls and hip fractures."
+      ],
+      "answer": "They had an 11% lower risk of falls and a 46% lower risk of hip fractures."
+    },
+    {
+      "question": "Why does the advanced summary suggest that “more is not better” when discussing vitamin D supplements?",
+      "options": [
+        "Vitamin D supplements are never useful for bone health.",
+        "They may not prevent fractures in healthy people, and amounts above 100 micrograms could backfire.",
+        "Vitamin D is less important for bones than vitamin K, magnesium, zinc and phosphorus.",
+        "People should get all their vitamin D from dairy foods rather than supplements."
+      ],
+      "answer": "They may not prevent fractures in healthy people, and amounts above 100 micrograms could backfire."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260722-how-to-eat-for-better-bone-health-as-you-age"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "How much sunshine do we really need?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A century ago, Coco Chanel's bronzed look after a Mediterranean cruise turned tanning into a status symbol, and sunlight was even prescribed as therapy for rickets and tuberculosis. Since then, rising skin cancer rates have flipped medical advice toward avoidance and sunscreen — yet the science now points somewhere more nuanced. Moderate, time-limited sun exposure helps the body synthesize vitamin D, lowers blood pressure through the release of nitric oxide, lifts mood via serotonin, and improves sleep and cognition; one study of more than 360,000 participants linked roughly 1.5 hours of daytime light to a reduced risk of dementia. The trade-offs are real, though. In a landmark 20-year study of 29,518 Swedish women, sunshine avoiders had double the mortality rate of the highest-exposure group, yet sunbed use correlated with increased overall and cancer mortality — including a 90% rise in all-cause mortality among monthly users over a decade. Guidance is highly personal. Rebecca Mason of the University of Sydney recommends short midday bursts on most days for light-skinned people, while those with dark brown skin needed about 25 minutes at midday in UK spring and summer because melanin slows vitamin D production. Pale-skinned people, those with many moles or a history of melanoma, and people on immunosuppressants need extra precautions. Australia and New Zealand led the way in 2024 by splitting their populations into three risk-based groups. New melanoma diagnoses in the UK have topped 20,000 for the first time, and some 112,000 Americans are expected to be diagnosed with invasive melanoma this year — with an estimated nine in ten cases thought to be avoidable. The consensus from experts like JoAnn Manson of Harvard Medical School is that small to moderate amounts suffice and prolonged exposure between 10:00 and 16:00 should be avoided. More than 4,000 IU of vitamin D daily is widely considered harmful, but supplements can correct winter shortfalls where UVB is scarce — though experts still debate whether all adults need them.",
+  "sentences": [
+    "A century ago, Coco Chanel's bronzed look after a Mediterranean cruise turned tanning into a status symbol, and sunlight was even prescribed as therapy for rickets and tuberculosis.",
+    "Since then, rising skin cancer rates have flipped medical advice toward avoidance and sunscreen — yet the science now points somewhere more nuanced.",
+    "Moderate, time-limited sun exposure helps the body synthesize vitamin D, lowers blood pressure through the release of nitric oxide, lifts mood via serotonin, and improves sleep and cognition; one study of more than 360,000 participants linked roughly 1.5 hours of daytime light to a reduced risk of dementia.",
+    "The trade-offs are real, though.",
+    "In a landmark 20-year study of 29,518 Swedish women, sunshine avoiders had double the mortality rate of the highest-exposure group, yet sunbed use correlated with increased overall and cancer mortality — including a 90% rise in all-cause mortality among monthly users over a decade.",
+    "Guidance is highly personal.",
+    "Rebecca Mason of the University of Sydney recommends short midday bursts on most days for light-skinned people, while those with dark brown skin needed about 25 minutes at midday in UK spring and summer because melanin slows vitamin D production.",
+    "Pale-skinned people, those with many moles or a history of melanoma, and people on immunosuppressants need extra precautions.",
+    "Australia and New Zealand led the way in 2024 by splitting their populations into three risk-based groups.",
+    "New melanoma diagnoses in the UK have topped 20,000 for the first time, and some 112,000 Americans are expected to be diagnosed with invasive melanoma this year — with an estimated nine in ten cases thought to be avoidable.",
+    "The consensus from experts like JoAnn Manson of Harvard Medical School is that small to moderate amounts suffice and prolonged exposure between 10:00 and 16:00 should be avoided.",
+    "More than 4,000 IU of vitamin D daily is widely considered harmful, but supplements can correct winter shortfalls where UVB is scarce — though experts still debate whether all adults need them."
+  ],
+  "questions": [
+    {
+      "question": "What does sunshine help the body make?",
+      "options": [
+        "Vitamin D",
+        "Skin cancer",
+        "Blood pressure",
+        "Melatonin"
+      ],
+      "answer": "Vitamin D"
+    },
+    {
+      "question": "According to the summary, which people in the UK needed about 25 minutes of sunshine at midday to make enough vitamin D?",
+      "options": [
+        "People with dark brown skin",
+        "People with light skin",
+        "Swedish women who avoided the Sun",
+        "Women who used a sunbed monthly"
+      ],
+      "answer": "People with dark brown skin"
+    },
+    {
+      "question": "Which statement best captures the experts’ nuanced guidance about sunshine, based on the evidence in the summary?",
+      "options": [
+        "Small to moderate, time-limited exposure can provide benefits, but prolonged unprotected exposure and sunbed use carry important risks.",
+        "Because sunlight has some benefits, people should seek as much midday sun as possible without using sunscreen.",
+        "Since skin cancer rates have increased, all adults should avoid daylight and rely on vitamin D supplements.",
+        "Sunbeds are a safer way to obtain the benefits of sunlight because they provide controlled exposure."
+      ],
+      "answer": "Small to moderate, time-limited exposure can provide benefits, but prolonged unprotected exposure and sunbed use carry important risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260807-how-much-sunshine-do-we-really-need"
+}

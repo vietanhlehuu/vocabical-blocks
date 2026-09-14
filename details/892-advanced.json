@@ -1,0 +1,53 @@
+{
+  "title": "How to drink from the enormous lakes in the air",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Even the driest air carries water: an estimated 3,100 cubic miles of it hangs over the planet as humidity, more than Lake Superior holds. A technological race is underway to harvest that vapor as drinking water, and the numbers show why. By 2025, two-thirds of the world's growing population is projected to live under severe water stress, 2.1 billion people already lack clean drinking water, and contaminated supplies cause half a million deaths from diarrhea each year. The dominant technology is mechanical refrigeration — chilled coils on which vapor condenses before it is filtered, sterilized by UV light, and mineralized. Of the 71 active companies in one consultant's database, 64 use it, typically consuming about 0.4 kilowatt hours per liter. Its weakness is humidity: most units need humidity above 60%, which is a problem in places where it can drop to 17%. Alternatives are emerging. Requench's shipping-container-sized unit reportedly functions at just 15% humidity, making up to 2,000 liters a day. Cody Friesen's Zero Mass Water uses a secret desiccant — a chemical sponge including lithium chloride — inside rooftop solar panels that produce 3-5 liters daily off-grid for $4,000 and up. And Arturo Vittori's Warka Tower, a 10-meter bamboo frame with polyester mesh, harvests fog and dew with zero energy in Ethiopia, Togo, and soon Haiti. Still, caveats abound: Warka towers add no water on the driest nights and suit only limited sites — Wahlgren calls the approach \"extremely site specific\" — and a single smaller tower serves only about 50 people at $3,000 upfront, so none of these technologies alone can reach everyone who needs water.",
+  "sentences": [
+    "Even the driest air carries water: an estimated 3,100 cubic miles of it hangs over the planet as humidity, more than Lake Superior holds.",
+    "A technological race is underway to harvest that vapor as drinking water, and the numbers show why.",
+    "By 2025, two-thirds of the world's growing population is projected to live under severe water stress, 2.1 billion people already lack clean drinking water, and contaminated supplies cause half a million deaths from diarrhea each year.",
+    "The dominant technology is mechanical refrigeration — chilled coils on which vapor condenses before it is filtered, sterilized by UV light, and mineralized.",
+    "Of the 71 active companies in one consultant's database, 64 use it, typically consuming about 0.4 kilowatt hours per liter.",
+    "Its weakness is humidity: most units need humidity above 60%, which is a problem in places where it can drop to 17%.",
+    "Alternatives are emerging.",
+    "Requench's shipping-container-sized unit reportedly functions at just 15% humidity, making up to 2,000 liters a day.",
+    "Cody Friesen's Zero Mass Water uses a secret desiccant — a chemical sponge including lithium chloride — inside rooftop solar panels that produce 3-5 liters daily off-grid for $4,000 and up.",
+    "And Arturo Vittori's Warka Tower, a 10-meter bamboo frame with polyester mesh, harvests fog and dew with zero energy in Ethiopia, Togo, and soon Haiti.",
+    "Still, caveats abound: Warka towers add no water on the driest nights and suit only limited sites — Wahlgren calls the approach \"extremely site specific\" — and a single smaller tower serves only about 50 people at $3,000 upfront, so none of these technologies alone can reach everyone who needs water."
+  ],
+  "questions": [
+    {
+      "question": "How much water is held in the air around the world?",
+      "options": [
+        "About 3,100 cubic miles",
+        "About 310 cubic miles",
+        "About 31,000 cubic miles",
+        "About 3.1 cubic miles"
+      ],
+      "answer": "About 3,100 cubic miles"
+    },
+    {
+      "question": "Why do most air-to-water machines work best when the air humidity is above 60%?",
+      "options": [
+        "Because humid air contains more water vapor for the machines to collect",
+        "Because dry air makes the machines produce too much water",
+        "Because the machines need sunlight to freeze the air",
+        "Because humidity removes the need to filter the water"
+      ],
+      "answer": "Because humid air contains more water vapor for the machines to collect"
+    },
+    {
+      "question": "What conclusion is best supported by the summary's discussion of current and emerging air-to-water technologies?",
+      "options": [
+        "Different technologies may suit different conditions, but none alone can yet reach everyone who needs water",
+        "Mechanical refrigeration is the only technology that can work in places with low humidity",
+        "Warka Towers can provide unlimited water anywhere without any operating costs",
+        "Solar panels and bamboo towers have already replaced most mechanical systems worldwide"
+      ],
+      "answer": "Different technologies may suit different conditions, but none alone can yet reach everyone who needs water"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180821-climate-change-may-force-us-to-conjure-water-from-thin-air"
+}

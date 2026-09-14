@@ -1,0 +1,43 @@
+{
+  "title": "Where we might find aliens in the next decade",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists are running several real hunts for alien life right now, and Lord Martin Rees, the UK astronomer royal, expects evidence about anything organic on nearby planets within about 10 years. On Mars, Nasa's Perseverance rover is collecting samples from a dried-up lake in Jezero Crater. The goal is to bring dozens of samples back to Earth in the early 2030s through Mars Sample Return, although funding cuts under President Donald Trump put that part at risk. Susanne Schwenzer, a planetary scientist at The Open University, says past life could leave a fingerprint in how rocks and water interacted, and she is hopeful but can't predict success. Even so, Martian life might share an origin with Earth's, since the two planets shared material long ago. Proof of a second, separate start of life would need the icy moons Europa and Enceladus, which hide oceans under their ice. Nasa's Europa Clipper launched in October 2024 and Europe's Juice went up in April 2023. Both reach Europa in 2030 and 2031 but probably won't detect life themselves. Farther away, the James Webb Space Telescope studies some of the more than 5,500 known exoplanets, especially the seven Earth-sized worlds of TRAPPIST-1. Results published in September 2025 found faint hints of an atmosphere on TRAPPIST-1e, and clearer answers are expected in 2026. Whatever is found will probably arrive slowly, not as one dramatic moment.",
+  "sentences": [
+    "Scientists are running several real hunts for alien life right now, and Lord Martin Rees, the UK astronomer royal, expects evidence about anything organic on nearby planets within about 10 years.",
+    "On Mars, Nasa's Perseverance rover is collecting samples from a dried-up lake in Jezero Crater.",
+    "The goal is to bring dozens of samples back to Earth in the early 2030s through Mars Sample Return, although funding cuts under President Donald Trump put that part at risk.",
+    "Susanne Schwenzer, a planetary scientist at The Open University, says past life could leave a fingerprint in how rocks and water interacted, and she is hopeful but can't predict success.",
+    "Even so, Martian life might share an origin with Earth's, since the two planets shared material long ago.",
+    "Proof of a second, separate start of life would need the icy moons Europa and Enceladus, which hide oceans under their ice.",
+    "Nasa's Europa Clipper launched in October 2024 and Europe's Juice went up in April 2023.",
+    "Both reach Europa in 2030 and 2031 but probably won't detect life themselves.",
+    "Farther away, the James Webb Space Telescope studies some of the more than 5,500 known exoplanets, especially the seven Earth-sized worlds of TRAPPIST-1.",
+    "Results published in September 2025 found faint hints of an atmosphere on TRAPPIST-1e, and clearer answers are expected in 2026.",
+    "Whatever is found will probably arrive slowly, not as one dramatic moment."
+  ],
+  "questions": [
+    {
+      "question": "Where is the rover collecting rock samples?",
+      "options": [
+        "Jezero Crater",
+        "Europa",
+        "TRAPPIST-1",
+        "Enceladus"
+      ],
+      "answer": "Jezero Crater"
+    },
+    {
+      "question": "Why would finding life under the ice of Europa or Enceladus be especially important?",
+      "options": [
+        "It could show that life began independently in another place.",
+        "It would prove that Mars has a large ocean under its surface.",
+        "It would allow the spacecraft to detect life immediately.",
+        "It could explain why all known exoplanets have atmospheres."
+      ],
+      "answer": "It could show that life began independently in another place."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240308-how-the-hunt-for-alien-life-is-hotting-up"
+}

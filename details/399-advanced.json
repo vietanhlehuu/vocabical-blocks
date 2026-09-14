@@ -1,0 +1,54 @@
+{
+  "title": "What is the three-body problem? The chaotic, cosmic mathematics behind the Netflix TV show",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Netflix's 3 Body Problem borrows its title from a genuine puzzle in astronomy and mathematics, and mathematician Kit Yates — director of the Centre for Mathematical Biology at the University of Bath — unpacks the science behind the show. The series adapts Liu Cixin's epic trilogy Remembrance of Earth's Past, whose first book shares its name with the show. The story centers on the Oxford Five, who all studied under the same professor at the University of Oxford: a post-doctoral physics researcher, the founder and chief scientific officer of a nano-tech company, a theoretical physics academic, a school physics teacher, and a snack-food entrepreneur. The plot turns on an alien race, the Trisolarans or San-Ti Ren (three-body people in Mandarin), headed to Earth to colonize it; through intergalactic communication they try to intimidate human scientists into slowing down our rapid technological advancement. Their motivation comes straight from orbital mechanics. Bodies is scientific shorthand for planets, moons, suns, or any massive astronomical object, and the aliens' home planet sits in a system with three suns that can be highly unstable — they face being swallowed by one of them or flung out of the system altogether. Earth, by contrast, has a single Sun and a relatively predictable future for the next few million years. Sir Isaac Newton's Universal Law of Gravitation, published in 1687, describes the pull one body exerts on another, letting astronomers model two-body pairs like Earth's orbit of roughly 365.24 days or the Moon's circuit of about 27.3 days. But Newton's two-body solution was only ever an approximation; the Solar System is really an n-body problem, which traditional mathematics cannot solve exactly, and such systems allow for chaos — sensitive dependence on initial conditions, where nearly identical starting points eventually produce vastly different outcomes. This planetary chaos emerges on timescales of tens to hundreds of millions of years, not from randomness but from the nature of multi-body motion. To convey the idea, two of the Oxford Five play a hyper-realistic VR game set in historical civilizations, where even Newton and Alan Turing fail a prediction and doom their simulated civilization. Realizing the San-Ti can never control chaotic trajectories, the gamers see the aliens must abandon their home.",
+  "sentences": [
+    "Netflix's 3 Body Problem borrows its title from a genuine puzzle in astronomy and mathematics, and mathematician Kit Yates — director of the Centre for Mathematical Biology at the University of Bath — unpacks the science behind the show.",
+    "The series adapts Liu Cixin's epic trilogy Remembrance of Earth's Past, whose first book shares its name with the show.",
+    "The story centers on the Oxford Five, who all studied under the same professor at the University of Oxford: a post-doctoral physics researcher, the founder and chief scientific officer of a nano-tech company, a theoretical physics academic, a school physics teacher, and a snack-food entrepreneur.",
+    "The plot turns on an alien race, the Trisolarans or San-Ti Ren (three-body people in Mandarin), headed to Earth to colonize it; through intergalactic communication they try to intimidate human scientists into slowing down our rapid technological advancement.",
+    "Their motivation comes straight from orbital mechanics.",
+    "Bodies is scientific shorthand for planets, moons, suns, or any massive astronomical object, and the aliens' home planet sits in a system with three suns that can be highly unstable — they face being swallowed by one of them or flung out of the system altogether.",
+    "Earth, by contrast, has a single Sun and a relatively predictable future for the next few million years.",
+    "Sir Isaac Newton's Universal Law of Gravitation, published in 1687, describes the pull one body exerts on another, letting astronomers model two-body pairs like Earth's orbit of roughly 365.24 days or the Moon's circuit of about 27.3 days.",
+    "But Newton's two-body solution was only ever an approximation; the Solar System is really an n-body problem, which traditional mathematics cannot solve exactly, and such systems allow for chaos — sensitive dependence on initial conditions, where nearly identical starting points eventually produce vastly different outcomes.",
+    "This planetary chaos emerges on timescales of tens to hundreds of millions of years, not from randomness but from the nature of multi-body motion.",
+    "To convey the idea, two of the Oxford Five play a hyper-realistic VR game set in historical civilizations, where even Newton and Alan Turing fail a prediction and doom their simulated civilization.",
+    "Realizing the San-Ti can never control chaotic trajectories, the gamers see the aliens must abandon their home."
+  ],
+  "questions": [
+    {
+      "question": "What makes life difficult on the Trisolaran home planet?",
+      "options": [
+        "Its path around three suns",
+        "Its lack of any sun",
+        "Its path around one moon",
+        "Its distance from Earth"
+      ],
+      "answer": "Its path around three suns"
+    },
+    {
+      "question": "Why is Earth safer than the Trisolarans' home planet according to the summary?",
+      "options": [
+        "Earth circles one sun, giving it a regular year",
+        "Earth circles three suns in a stable pattern",
+        "Earth has no moon to affect its movement",
+        "Earth is much closer to the Trisolaran planet"
+      ],
+      "answer": "Earth circles one sun, giving it a regular year"
+    },
+    {
+      "question": "What does the San-Ti's realization about chaotic trajectories imply about their home planet?",
+      "options": [
+        "They cannot control the chaotic trajectories, so they must abandon their home",
+        "They can now control the chaotic trajectories and remain safe",
+        "They have proved that their home planet will soon orbit one sun",
+        "They have discovered that chaos comes only from random events"
+      ],
+      "answer": "They cannot control the chaotic trajectories, so they must abandon their home"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240328-the-science-astronomy-and-mathematics-of-netflixs-3-body-problem-tv-show"
+}

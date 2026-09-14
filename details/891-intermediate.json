@@ -1,0 +1,42 @@
+{
+  "title": "Is sugar really bad for you?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sugar is often called public health enemy number one. But scientists still find it hard to prove how it harms our health apart from a diet with too many calories. A review of research found that eating more than 150g of fructose a day reduces insulin sensitivity and raises the risk of problems like high blood pressure. However, the researchers concluded this happens most often when high sugar intake comes with excess calories. Sugary drinks have been central to this research: a meta-analysis of 88 studies found a link between sugary drinks and body weight, possibly because these drinks increase hunger. In the US, consumption of high fructose corn syrup increased tenfold between 1970 and 1990. This mirrors the rise in obesity, though some experts disagree that it is the driving factor. One 15-year study found that people who consumed 25% or more of their daily calories as added sugar were more than twice as likely to die from heart disease than those who consumed less than 10%. Still, clinical trials haven't established that sugar actually causes these diseases, and some experts argue that excess calorie intake is the main cause of diabetes, obesity and high blood pressure. Dietitians also warn against labeling foods as good or bad, since turning sugar into a taboo can make it more tempting.",
+  "sentences": [
+    "Sugar is often called public health enemy number one.",
+    "But scientists still find it hard to prove how it harms our health apart from a diet with too many calories.",
+    "A review of research found that eating more than 150g of fructose a day reduces insulin sensitivity and raises the risk of problems like high blood pressure.",
+    "However, the researchers concluded this happens most often when high sugar intake comes with excess calories.",
+    "Sugary drinks have been central to this research: a meta-analysis of 88 studies found a link between sugary drinks and body weight, possibly because these drinks increase hunger.",
+    "In the US, consumption of high fructose corn syrup increased tenfold between 1970 and 1990.",
+    "This mirrors the rise in obesity, though some experts disagree that it is the driving factor.",
+    "One 15-year study found that people who consumed 25% or more of their daily calories as added sugar were more than twice as likely to die from heart disease than those who consumed less than 10%.",
+    "Still, clinical trials haven't established that sugar actually causes these diseases, and some experts argue that excess calorie intake is the main cause of diabetes, obesity and high blood pressure.",
+    "Dietitians also warn against labeling foods as good or bad, since turning sugar into a taboo can make it more tempting."
+  ],
+  "questions": [
+    {
+      "question": "What happened to people who got 25% or more of their calories from added sugar?",
+      "options": [
+        "They were more than twice as likely to die from heart disease.",
+        "They had a lower risk of dying from heart disease.",
+        "They had no risk of heart disease.",
+        "They were less likely to eat too many calories."
+      ],
+      "answer": "They were more than twice as likely to die from heart disease."
+    },
+    {
+      "question": "Why did the researchers say that health problems were most common when people ate more than 150g of fructose a day together with excess calories?",
+      "options": [
+        "Excess calories may be an important part of the problem.",
+        "Fructose completely prevents the body from using insulin.",
+        "People usually consume fructose without eating any other food.",
+        "The researchers proved that sugar alone causes every health problem."
+      ],
+      "answer": "Excess calories may be an important part of the problem."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180918-is-sugar-really-bad-for-you"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "In the Atacama Desert, astronomers live and work in a James Bond villain lair",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Residencia is a hidden hotel in Chile's Atacama Desert, about two hours' drive from the city of Antofagasta. From outside, it almost disappears into the rocky landscape, but inside there is a green atrium with tropical plants and a bright blue swimming pool under a giant dome. In 2008, filmmakers used the building for the final scenes of the Bond movie Quantum of Solace. Normally, though, its 100-plus rooms are reserved for astronomers and engineers who work at the Very Large Telescope on Cerro Paranal, run by the European Southern Observatory. The building was designed with astronomy in mind. Rooms have few windows, shutters cover the glass at night, and cars must turn off their headlights after dark to protect the telescopes from light pollution. The site sits more than 2,000 meters above sea level, so alcohol is banned and outdoor exercise requires caution. Scientists cycle between day and night shifts, and some engineers are also building the even larger Extremely Large Telescope about 20 kilometers away.",
+  "sentences": [
+    "The Residencia is a hidden hotel in Chile's Atacama Desert, about two hours' drive from the city of Antofagasta.",
+    "From outside, it almost disappears into the rocky landscape, but inside there is a green atrium with tropical plants and a bright blue swimming pool under a giant dome.",
+    "In 2008, filmmakers used the building for the final scenes of the Bond movie Quantum of Solace.",
+    "Normally, though, its 100-plus rooms are reserved for astronomers and engineers who work at the Very Large Telescope on Cerro Paranal, run by the European Southern Observatory.",
+    "The building was designed with astronomy in mind.",
+    "Rooms have few windows, shutters cover the glass at night, and cars must turn off their headlights after dark to protect the telescopes from light pollution.",
+    "The site sits more than 2,000 meters above sea level, so alcohol is banned and outdoor exercise requires caution.",
+    "Scientists cycle between day and night shifts, and some engineers are also building the even larger Extremely Large Telescope about 20 kilometers away."
+  ],
+  "questions": [
+    {
+      "question": "What is the Residencia mainly used for?",
+      "options": [
+        "A place for astronomers and engineers to work and stay",
+        "A public hotel for tourists visiting the desert",
+        "A movie studio for making James Bond films",
+        "A research center for studying desert plants"
+      ],
+      "answer": "A place for astronomers and engineers to work and stay"
+    },
+    {
+      "question": "Why must cars turn off their headlights after dark at the Residencia?",
+      "options": [
+        "To prevent light pollution from disturbing the telescopes",
+        "To help guests see the stars more clearly from the pool",
+        "To save electricity because the hotel has limited power",
+        "To keep the cars from overheating in the dry desert air"
+      ],
+      "answer": "To prevent light pollution from disturbing the telescopes"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260609-inside-the-bond-set-where-astronomers-live"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "What happens to your brain in space?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Space changes the human body in well-known ways: muscles and bones weaken, and fluids pool in the upper body, giving astronauts puffy faces. To fight this, astronauts on the International Space Station exercise two hours a day. Even so, after six months in space they are carried out of their spacecraft on stretchers, and it can take up to four years for their bones to return to normal. What space does to the brain is less understood, and that could matter for future missions to the Moon and Mars. New research from Birkbeck, University of London, published in Frontiers in Psychology, combined 15 brain imaging studies with about 377 participants. The team found both structural and functional changes in the brain. Areas that control movement, balance, and body awareness adjust to life without gravity. The brain is, in a sense, built to detect gravity, so rewiring it takes time and energy. On a Mars mission, after roughly eight months in microgravity, even walking out of the spacecraft in Martian gravity — about one-third of Earth's — could be a challenge, and the crew must make quick decisions without real-time help from Earth. One fix, a spinning spacecraft to simulate gravity, would work but costs too much. A scientist is now testing small electrical currents to stimulate the brain's gravity-sensing areas.",
+  "sentences": [
+    "Space changes the human body in well-known ways: muscles and bones weaken, and fluids pool in the upper body, giving astronauts puffy faces.",
+    "To fight this, astronauts on the International Space Station exercise two hours a day.",
+    "Even so, after six months in space they are carried out of their spacecraft on stretchers, and it can take up to four years for their bones to return to normal.",
+    "What space does to the brain is less understood, and that could matter for future missions to the Moon and Mars.",
+    "New research from Birkbeck, University of London, published in Frontiers in Psychology, combined 15 brain imaging studies with about 377 participants.",
+    "The team found both structural and functional changes in the brain.",
+    "Areas that control movement, balance, and body awareness adjust to life without gravity.",
+    "The brain is, in a sense, built to detect gravity, so rewiring it takes time and energy.",
+    "On a Mars mission, after roughly eight months in microgravity, even walking out of the spacecraft in Martian gravity — about one-third of Earth's — could be a challenge, and the crew must make quick decisions without real-time help from Earth.",
+    "One fix, a spinning spacecraft to simulate gravity, would work but costs too much.",
+    "A scientist is now testing small electrical currents to stimulate the brain's gravity-sensing areas."
+  ],
+  "questions": [
+    {
+      "question": "What happens to astronauts after six months in space?",
+      "options": [
+        "They may leave their spacecraft on stretchers.",
+        "They become stronger without exercise.",
+        "They return to normal immediately.",
+        "They stop losing calcium after one day."
+      ],
+      "answer": "They may leave their spacecraft on stretchers."
+    },
+    {
+      "question": "Why could walking out of a spacecraft on Mars be difficult after about eight months in microgravity?",
+      "options": [
+        "The brain must adjust from microgravity to Martian gravity, which is about one-third of Earth's.",
+        "Mars has no gravity, so astronauts cannot stand there.",
+        "Exercise on the space station makes astronauts unable to move on Mars.",
+        "The spacecraft's spinning system makes Martian gravity much stronger than Earth's."
+      ],
+      "answer": "The brain must adjust from microgravity to Martian gravity, which is about one-third of Earth's."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260707-what-happens-to-your-brain-in-space"
+}

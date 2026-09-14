@@ -1,0 +1,56 @@
+{
+  "title": "The invisible dangers of travelling through time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Science fiction treats changing the past as catastrophic — in Doctor Who, River Song's refusal to shoot the Doctor fuses eras of London together and breaks the Universe. Physicists and philosophers see it differently. \"A paradox isn't really something you can create,\" says theoretical physicist Barak Shoshany of Brock University in St Catharines, Canada; a theory that predicts paradoxes is simply wrong. That raises a deeper question: why does time have an arrow at all, when space lets us move freely in every direction? Quantum mechanics complicates things, since Vlatko Vedral of Oxford notes that tiny-scale processes seem reversible in principle. Ludwig Boltzmann's answer still stands: breaking a coffee cup is easy to do and nearly impossible to undo, because shattered pieces have vastly more ways to stay broken than to reassemble — you would not see it happen even after trillions of years. Philosopher Emily Adlam of Chapman University offers a complementary view: processes connected in loops reliably produce logical contradictions, so internal consistency itself may generate an arrow of time. Two classic paradoxes test these ideas. The bootstrap paradox, where a time machine's plans cause themselves, is strange but consistent. The grandfather paradox looks worse, since even careful travelers would make small changes that ripple into major disruptions. Escapes include Stephen Hawking's 1992 chronology protection conjecture, Igor Novikov's 1990 self-consistency principle (which Shoshany finds \"kind of unjustified\"), and parallel universes. Hugh Everett's late-1950s many worlds interpretation and David Deutsch's 1991 study suggest changes to the past would spawn a second universe rather than a contradiction. Shoshany's team showed in 2020, and in papers this February and March, that such branching timelines avoid both paradoxes and problematic infinities. For now, though, no experiment can settle which scenario, if any, is real.",
+  "sentences": [
+    "Science fiction treats changing the past as catastrophic — in Doctor Who, River Song's refusal to shoot the Doctor fuses eras of London together and breaks the Universe.",
+    "Physicists and philosophers see it differently.",
+    "\"A paradox isn't really something you can create,\" says theoretical physicist Barak Shoshany of Brock University in St Catharines, Canada; a theory that predicts paradoxes is simply wrong.",
+    "That raises a deeper question: why does time have an arrow at all, when space lets us move freely in every direction?",
+    "Quantum mechanics complicates things, since Vlatko Vedral of Oxford notes that tiny-scale processes seem reversible in principle.",
+    "Ludwig Boltzmann's answer still stands: breaking a coffee cup is easy to do and nearly impossible to undo, because shattered pieces have vastly more ways to stay broken than to reassemble — you would not see it happen even after trillions of years.",
+    "Philosopher Emily Adlam of Chapman University offers a complementary view: processes connected in loops reliably produce logical contradictions, so internal consistency itself may generate an arrow of time.",
+    "Two classic paradoxes test these ideas.",
+    "The bootstrap paradox, where a time machine's plans cause themselves, is strange but consistent.",
+    "The grandfather paradox looks worse, since even careful travelers would make small changes that ripple into major disruptions.",
+    "Escapes include Stephen Hawking's 1992 chronology protection conjecture, Igor Novikov's 1990 self-consistency principle (which Shoshany finds \"kind of unjustified\"), and parallel universes.",
+    "Hugh Everett's late-1950s many worlds interpretation and David Deutsch's 1991 study suggest changes to the past would spawn a second universe rather than a contradiction.",
+    "Shoshany's team showed in 2020, and in papers this February and March, that such branching timelines avoid both paradoxes and problematic infinities.",
+    "For now, though, no experiment can settle which scenario, if any, is real."
+  ],
+  "questions": [
+    {
+      "question": "What did Stephen Hawking say in 1992?",
+      "options": [
+        "Trips to the past may be impossible",
+        "Trips to the future may be impossible",
+        "Time travelers can change the past without limits",
+        "Broken cups can fly back together by themselves"
+      ],
+      "answer": "Trips to the past may be impossible"
+    },
+    {
+      "question": "Why does philosopher Emily Adlam think the Universe may forbid events connected in time loops?",
+      "options": [
+        "They would create logical contradictions",
+        "They would make space unable to move freely",
+        "They would make tiny quantum processes impossible",
+        "They would cause every broken object to repair itself"
+      ],
+      "answer": "They would create logical contradictions"
+    },
+    {
+      "question": "According to Shoshany's team, how would branching timelines address the paradoxes of changing the past?",
+      "options": [
+        "They would create a second universe, avoiding both paradoxes and problematic infinities",
+        "They would allow travelers to change one timeline without any consequences",
+        "They would prove that travel to the past is impossible in every scenario",
+        "They would make the self-consistency principle fully justified"
+      ],
+      "answer": "They would create a second universe, avoiding both paradoxes and problematic infinities"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231113-the-invisible-dangers-of-travelling-through-time"
+}

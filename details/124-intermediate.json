@@ -1,0 +1,39 @@
+{
+  "title": "TikTok is tracking you, even if you don't use the app. Here's how to stop it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "TikTok gathers data about millions of people who have never opened its app. It does this through \"tracking pixels\" — invisible tools that companies place on their websites to see whether ads lead to sales. The writer watched a cancer support site send TikTok an email address along with details saying they were a patient or survivor, and other sites shared fertility and mental health information. According to DuckDuckGo, TikTok has trackers on 5% of the world's top websites — far fewer than Google at almost 72% and Meta at about 21%. On 22 January 2026, when TikTok's US operations changed hands, users agreed to new data collection rules, and TikTok updated its pixel so companies can now follow shoppers after they leave TikTok. Disconnect, a cybersecurity firm, found the pixel even intercepts data meant for Google; Patrick Jackson, its chief technology officer, called it extremely invasive. To limit tracking, use a browser like DuckDuckGo or Brave, or install blockers such as Privacy Badger or Ghostery.",
+  "sentences": [
+    "TikTok gathers data about millions of people who have never opened its app.",
+    "It does this through \"tracking pixels\" — invisible tools that companies place on their websites to see whether ads lead to sales.",
+    "The writer watched a cancer support site send TikTok an email address along with details saying they were a patient or survivor, and other sites shared fertility and mental health information.",
+    "According to DuckDuckGo, TikTok has trackers on 5% of the world's top websites — far fewer than Google at almost 72% and Meta at about 21%.",
+    "On 22 January 2026, when TikTok's US operations changed hands, users agreed to new data collection rules, and TikTok updated its pixel so companies can now follow shoppers after they leave TikTok.",
+    "Disconnect, a cybersecurity firm, found the pixel even intercepts data meant for Google; Patrick Jackson, its chief technology officer, called it extremely invasive.",
+    "To limit tracking, use a browser like DuckDuckGo or Brave, or install blockers such as Privacy Badger or Ghostery."
+  ],
+  "questions": [
+    {
+      "question": "What can a TikTok pixel send to TikTok?",
+      "options": [
+        "Email addresses and health information",
+        "Only public videos and comments",
+        "Passwords and bank account numbers",
+        "The names of every website visitor"
+      ],
+      "answer": "Email addresses and health information"
+    },
+    {
+      "question": "Why do companies place tracking pixels on their websites?",
+      "options": [
+        "To make their websites load faster",
+        "To see whether ads lead to sales",
+        "To prevent users from opening other apps",
+        "To replace all forms of website advertising"
+      ],
+      "answer": "To see whether ads lead to sales"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260210-tiktok-is-tracking-you-even-if-you-dont-use-the-app-heres-how-to-stop-it"
+}

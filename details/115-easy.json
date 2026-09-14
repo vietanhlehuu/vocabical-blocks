@@ -1,0 +1,34 @@
+{
+  "title": "People are selling your home address online. This privacy tool will help",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many companies sell your name, address, and phone number online. These companies are called data brokers. Anyone can buy this information for very little money. Google has a free tool that helps. It is called Results About You. You ask Google to remove your information from search results. Then people cannot find it there. Google sends you an email when it finds your name, address, or phone number online. More than 10 million people have used the tool since 2022. But it does not fix everything. The information stays on other websites. Only the Google links are removed.",
+  "sentences": [
+    "Many companies sell your name, address, and phone number online.",
+    "These companies are called data brokers.",
+    "Anyone can buy this information for very little money.",
+    "Google has a free tool that helps.",
+    "It is called Results About You.",
+    "You ask Google to remove your information from search results.",
+    "Then people cannot find it there.",
+    "Google sends you an email when it finds your name, address, or phone number online.",
+    "More than 10 million people have used the tool since 2022.",
+    "But it does not fix everything.",
+    "The information stays on other websites.",
+    "Only the Google links are removed."
+  ],
+  "questions": [
+    {
+      "question": "What does Google's Results About You tool remove?",
+      "options": [
+        "Information from the original websites",
+        "Links from Google Search",
+        "People's phone numbers from their phones",
+        "All data brokers' company records"
+      ],
+      "answer": "Links from Google Search"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260303-the-most-important-google-setting-you-arent-using"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "This is why lunar colonies will need to live underground",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People have dreamed about living on the Moon for decades. It is our closest neighbor, only 238,000 miles away, so sending supplies is relatively easy. Space agencies are interested too: China has talked about a base on the far side of the Moon, and in October 2015, Esa and Roscosmos announced plans for missions to study a permanent settlement. But there is a big problem. One rotation of the Moon takes about 28 Earth days, so each lunar night lasts 354 hours — more than two weeks of darkness. Temperatures fall from 116°C (240F) during the day to -173°C (-279F) at night. Any base must survive both freezing cold and extreme heat. One idea is to bury the buildings under the lunar regolith, the powdery material on the surface, which works as a strong insulator (a material that stops heat from escaping). Engineers could also pile regolith on top with machines, or cover the base with Multi-Layered Insulation. Power is another challenge: choices include thermoelectric generators, RTGs, nuclear reactors, batteries, or even a satellite that beams power down by laser. Despite all these difficulties, experts believe we could see a manned lunar colony within the next two decades.",
+  "sentences": [
+    "People have dreamed about living on the Moon for decades.",
+    "It is our closest neighbor, only 238,000 miles away, so sending supplies is relatively easy.",
+    "Space agencies are interested too: China has talked about a base on the far side of the Moon, and in October 2015, Esa and Roscosmos announced plans for missions to study a permanent settlement.",
+    "But there is a big problem.",
+    "One rotation of the Moon takes about 28 Earth days, so each lunar night lasts 354 hours — more than two weeks of darkness.",
+    "Temperatures fall from 116°C (240F) during the day to -173°C (-279F) at night.",
+    "Any base must survive both freezing cold and extreme heat.",
+    "One idea is to bury the buildings under the lunar regolith, the powdery material on the surface, which works as a strong insulator (a material that stops heat from escaping).",
+    "Engineers could also pile regolith on top with machines, or cover the base with Multi-Layered Insulation.",
+    "Power is another challenge: choices include thermoelectric generators, RTGs, nuclear reactors, batteries, or even a satellite that beams power down by laser.",
+    "Despite all these difficulties, experts believe we could see a manned lunar colony within the next two decades."
+  ],
+  "questions": [
+    {
+      "question": "How long does the lunar night last?",
+      "options": [
+        "About 14 hours",
+        "More than 14 days",
+        "About 28 days",
+        "Less than two days"
+      ],
+      "answer": "More than 14 days"
+    },
+    {
+      "question": "Why must a Moon base be designed to handle both extreme heat and freezing cold?",
+      "options": [
+        "Because the Moon's rotation creates large temperature changes between day and night",
+        "Because the Moon is close to Earth, so supplies can reach it relatively easily",
+        "Because a Moon base only needs to survive the extreme heat of daytime",
+        "Because the Moon's 28-day rotation keeps its temperatures nearly constant"
+      ],
+      "answer": "Because the Moon's rotation creates large temperature changes between day and night"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20151218-how-to-survive-the-freezing-lunar-night"
+}

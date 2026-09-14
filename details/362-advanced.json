@@ -1,0 +1,54 @@
+{
+  "title": "The search for the random numbers that run our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern life quietly depends on numbers no one can predict, and finding them is harder than it sounds. Computers, for all their power, are poor sources of randomness: their internal mechanisms are predictable at some level, so algorithmic outputs eventually become predictable too. That matters for encryption, where predictable keys can let an attacker read supposedly secret messages, and for gambling, where players could exploit patterns. Mads Haahr grasped this in 1997 while building online casino software with three friends. Their solution was surprisingly low-tech: a $10 radio from a Berkeley, California shop, its static a messy signal shaped by lightning and atmospheric electromagnetic activity, which a computer could convert into bits and then random numbers. The gambling venture fizzled, but the generator went public at random.org, which now runs on nine receivers in different geographic locations and serves the San Francisco Mayor's Office affordable-housing draws, community lotteries, drug screening, and one man's weekly CD selection from his 700-disc collection. Cloudflare famously films a wall of lava lamps at its San Francisco office, converting the unpredictable blob motion into numbers; others have tried raindrops, fish tank bubbles, a kitten on a webcam, DNA sequences, radioactive decay, and even a mildly radioactive banana. Yet verification remains the hard part. As Darren Hurley-Smith of Royal Holloway, University of London, notes, you can only demonstrate a generator is non-random, never prove it is truly random. The stakes are real: security researchers at the University of Cambridge found scammers could predict the supposedly random numbers in chip-and-pin cards to impersonate debit cards, a scam one researcher believes likely continues today. Quantum generators promise intrinsic unpredictability, though even some of these can become less reliable over time as their sensors warm. Ultimately, Haahr admits, some trust in the people running the system is unavoidable.",
+  "sentences": [
+    "Modern life quietly depends on numbers no one can predict, and finding them is harder than it sounds.",
+    "Computers, for all their power, are poor sources of randomness: their internal mechanisms are predictable at some level, so algorithmic outputs eventually become predictable too.",
+    "That matters for encryption, where predictable keys can let an attacker read supposedly secret messages, and for gambling, where players could exploit patterns.",
+    "Mads Haahr grasped this in 1997 while building online casino software with three friends.",
+    "Their solution was surprisingly low-tech: a $10 radio from a Berkeley, California shop, its static a messy signal shaped by lightning and atmospheric electromagnetic activity, which a computer could convert into bits and then random numbers.",
+    "The gambling venture fizzled, but the generator went public at random.org, which now runs on nine receivers in different geographic locations and serves the San Francisco Mayor's Office affordable-housing draws, community lotteries, drug screening, and one man's weekly CD selection from his 700-disc collection.",
+    "Cloudflare famously films a wall of lava lamps at its San Francisco office, converting the unpredictable blob motion into numbers; others have tried raindrops, fish tank bubbles, a kitten on a webcam, DNA sequences, radioactive decay, and even a mildly radioactive banana.",
+    "Yet verification remains the hard part.",
+    "As Darren Hurley-Smith of Royal Holloway, University of London, notes, you can only demonstrate a generator is non-random, never prove it is truly random.",
+    "The stakes are real: security researchers at the University of Cambridge found scammers could predict the supposedly random numbers in chip-and-pin cards to impersonate debit cards, a scam one researcher believes likely continues today.",
+    "Quantum generators promise intrinsic unpredictability, though even some of these can become less reliable over time as their sensors warm.",
+    "Ultimately, Haahr admits, some trust in the people running the system is unavoidable."
+  ],
+  "questions": [
+    {
+      "question": "What did Haahr's generator turn radio noise into?",
+      "options": [
+        "random numbers",
+        "lottery tickets",
+        "radio signals",
+        "encryption keys"
+      ],
+      "answer": "random numbers"
+    },
+    {
+      "question": "Why was the static from the cheap radio useful for the friends' generator?",
+      "options": [
+        "It was quiet enough to be copied exactly by the computer.",
+        "It was created by lightning and atmospheric electromagnetic activity, which the computer could convert into random numbers.",
+        "It came from a radio station that broadcast ready-made lottery numbers.",
+        "It made the computer's internal processes predictable and easier to control."
+      ],
+      "answer": "It was created by lightning and atmospheric electromagnetic activity, which the computer could convert into random numbers."
+    },
+    {
+      "question": "What important limitation remains even when a random-number generator uses an apparently unpredictable physical source?",
+      "options": [
+        "Physical sources always produce numbers that computers can predict immediately.",
+        "A generator can prove that its numbers are truly random if it uses enough receivers.",
+        "Testing can show that a generator is not random, but it cannot prove that the generator is truly random, so some trust in its operators is unavoidable.",
+        "Unpredictable sources are useful only for gambling and cannot protect secure messages."
+      ],
+      "answer": "Testing can show that a generator is not random, but it cannot prove that the generator is truly random, so some trust in its operators is unavoidable."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240704-the-search-for-the-random-numbers-that-run-our-lives"
+}

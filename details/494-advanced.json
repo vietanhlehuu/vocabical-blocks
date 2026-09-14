@@ -1,0 +1,56 @@
+{
+  "title": "Why cathedrals contain 'cosmic dust'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cosmic dust is just what it sounds like: microscopic debris from outer space, mostly shed by comets and asteroids, settling everywhere on Earth — in the dirt, on rooftops, perhaps on your clothes right now. Most of it probably originates in the Zodiacal cloud, an interplanetary dust cloud orbiting the Sun, which our planet sweeps up as it passes through. This ubiquitous dust holds clues to how Earth and the Solar System formed, yet picking it out of ordinary grime is far from straightforward. Antarctica is the classic hunting ground. Around a decade ago, Matthew Genge of Imperial College London spent seven weeks there with Ansmet, a US-led field project that recovers meteorite specimens. Because all of Antarctica's water exists as ice, cosmic material survives a long time and stays clean — try finding a meteorite in UK grass, Genge says; it's a cosmic needle in a haystack. From the 5kg (11lb) of dust he collected, he found thousands of micrometeorites, though he jokes he has spent his life studying something no one can see. Getting to Antarctica is costly and complicated, so Penny Wozniakiewicz of the University of Kent hunts closer to home, scouring the rooftops of old cathedrals in Canterbury and Rochester. Historic buildings are relatively undisturbed and keep well-maintained records, which helps researchers judge how long dust has accumulated and strip out terrestrial contamination. Back in the lab, samples are cleaned, sieved, and put under a microscope. An experienced eye can spot candidates by shape, but only elemental composition confirms them — real cosmic dust bears rapidly decaying radioactive isotopes from solar and galactic radiation. Wozniakiewicz and Matthias van Ginneken plan to visit more cathedrals and eventually display their finds in an artistic way: turning detailed scans into large 3D models shown at the cathedral where the particles were found, so people can hold something they could barely see. Each year, approximately 100 billion particles land on Earth, carrying water and organic molecules — potentially the building blocks for life, since both arrived after our planet formed and must have come from outer space, possibly icy asteroids. The dust acts as a bridge connecting us to the wider cosmos.",
+  "sentences": [
+    "Cosmic dust is just what it sounds like: microscopic debris from outer space, mostly shed by comets and asteroids, settling everywhere on Earth — in the dirt, on rooftops, perhaps on your clothes right now.",
+    "Most of it probably originates in the Zodiacal cloud, an interplanetary dust cloud orbiting the Sun, which our planet sweeps up as it passes through.",
+    "This ubiquitous dust holds clues to how Earth and the Solar System formed, yet picking it out of ordinary grime is far from straightforward.",
+    "Antarctica is the classic hunting ground.",
+    "Around a decade ago, Matthew Genge of Imperial College London spent seven weeks there with Ansmet, a US-led field project that recovers meteorite specimens.",
+    "Because all of Antarctica's water exists as ice, cosmic material survives a long time and stays clean — try finding a meteorite in UK grass, Genge says; it's a cosmic needle in a haystack.",
+    "From the 5kg (11lb) of dust he collected, he found thousands of micrometeorites, though he jokes he has spent his life studying something no one can see.",
+    "Getting to Antarctica is costly and complicated, so Penny Wozniakiewicz of the University of Kent hunts closer to home, scouring the rooftops of old cathedrals in Canterbury and Rochester.",
+    "Historic buildings are relatively undisturbed and keep well-maintained records, which helps researchers judge how long dust has accumulated and strip out terrestrial contamination.",
+    "Back in the lab, samples are cleaned, sieved, and put under a microscope.",
+    "An experienced eye can spot candidates by shape, but only elemental composition confirms them — real cosmic dust bears rapidly decaying radioactive isotopes from solar and galactic radiation.",
+    "Wozniakiewicz and Matthias van Ginneken plan to visit more cathedrals and eventually display their finds in an artistic way: turning detailed scans into large 3D models shown at the cathedral where the particles were found, so people can hold something they could barely see.",
+    "Each year, approximately 100 billion particles land on Earth, carrying water and organic molecules — potentially the building blocks for life, since both arrived after our planet formed and must have come from outer space, possibly icy asteroids.",
+    "The dust acts as a bridge connecting us to the wider cosmos."
+  ],
+  "questions": [
+    {
+      "question": "Why is Antarctica a good place to find micrometeorites?",
+      "options": [
+        "It is dry and clean, so the dust lasts a long time.",
+        "It receives more space dust than every other place on Earth.",
+        "Scientists can travel there very cheaply to collect dust.",
+        "There are no ordinary rocks or dirt there."
+      ],
+      "answer": "It is dry and clean, so the dust lasts a long time."
+    },
+    {
+      "question": "Why does Penny Wozniakiewicz collect dust from the rooftops of old cathedrals?",
+      "options": [
+        "The old roofs are relatively untouched, and cleaning records show how long dust has collected.",
+        "The roofs contain more micrometeorites than the ground in Antarctica.",
+        "Cathedrals produce the cosmic dust that falls on Earth.",
+        "The roofs are cleaned every day, keeping the dust especially fresh."
+      ],
+      "answer": "The old roofs are relatively untouched, and cleaning records show how long dust has collected."
+    },
+    {
+      "question": "How does the research distinguish a possible micrometeorite from a particle that is confirmed to have come from space?",
+      "options": [
+        "Shape can suggest a candidate, but elemental composition and radioactive isotopes confirm its cosmic origin.",
+        "Any particle found on an old cathedral roof is automatically confirmed as cosmic dust.",
+        "A microscope alone confirms a particle's origin when it is too small to see clearly.",
+        "Researchers confirm the origin mainly by comparing a particle's size with ordinary dirt."
+      ],
+      "answer": "Shape can suggest a candidate, but elemental composition and radioactive isotopes confirm its cosmic origin."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230915-the-cosmic-dust-sitting-on-your-roof"
+}

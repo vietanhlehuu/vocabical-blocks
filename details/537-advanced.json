@@ -1,0 +1,53 @@
+{
+  "title": "What will replace the International Space Station?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "After more than two decades in orbit, the International Space Station will be de-orbited in 2031 because its hardware is ageing. The project began in 1998 with Russia's Zarya module, and the station has been continuously occupied since its first crew arrived in November 2000. It spans a football field, weighs more than 400 tonnes, and circles Earth at 18,000mph (28,980km/h) — all at a cost of at least $150bn (£120bn). Its legacy is debated. Space policy expert Wendy Whitman Cobb calls it a defining story of post-Cold War cooperation between the US and Russia, and astronaut Frank de Winne insists humanity could not have skipped it. But Astronomer Royal Lord Martin Rees argues the price was too high for the scientific return alone, favoring robotic missions like the James Webb Space Telescope instead. The partnership has faced its sternest test in Russia's invasion of Ukraine; historian Cathy Lewis says the Russians will not be accepted back given the invasion. What comes next is already taking shape. Nasa has awarded contracts worth hundreds of millions of dollars for commercial stations, and Axiom Space hopes to attach modules to the ISS in 2025 that could later detach into a rentable station — though astronomer Jonathan McDowell is skeptical any space station can run at a profit. Freed from the $3bn (£2.4bn) the ISS costs each year, Nasa is pursuing Artemis: in 2024, four astronauts will fly around the Moon for the first time since Apollo 17 in 1972, with a landing planned in 2025, plus a new Lunar Gateway station near the Moon. And the station may not burn up entirely — companies including CisLunar Industries proposed reusing its modules and metal to the White House in late 2022 and found officials receptive, so Nasa could still change course as the deadline nears.",
+  "sentences": [
+    "After more than two decades in orbit, the International Space Station will be de-orbited in 2031 because its hardware is ageing.",
+    "The project began in 1998 with Russia's Zarya module, and the station has been continuously occupied since its first crew arrived in November 2000.",
+    "It spans a football field, weighs more than 400 tonnes, and circles Earth at 18,000mph (28,980km/h) — all at a cost of at least $150bn (£120bn).",
+    "Its legacy is debated.",
+    "Space policy expert Wendy Whitman Cobb calls it a defining story of post-Cold War cooperation between the US and Russia, and astronaut Frank de Winne insists humanity could not have skipped it.",
+    "But Astronomer Royal Lord Martin Rees argues the price was too high for the scientific return alone, favoring robotic missions like the James Webb Space Telescope instead.",
+    "The partnership has faced its sternest test in Russia's invasion of Ukraine; historian Cathy Lewis says the Russians will not be accepted back given the invasion.",
+    "What comes next is already taking shape.",
+    "Nasa has awarded contracts worth hundreds of millions of dollars for commercial stations, and Axiom Space hopes to attach modules to the ISS in 2025 that could later detach into a rentable station — though astronomer Jonathan McDowell is skeptical any space station can run at a profit.",
+    "Freed from the $3bn (£2.4bn) the ISS costs each year, Nasa is pursuing Artemis: in 2024, four astronauts will fly around the Moon for the first time since Apollo 17 in 1972, with a landing planned in 2025, plus a new Lunar Gateway station near the Moon.",
+    "And the station may not burn up entirely — companies including CisLunar Industries proposed reusing its modules and metal to the White House in late 2022 and found officials receptive, so Nasa could still change course as the deadline nears."
+  ],
+  "questions": [
+    {
+      "question": "When will the International Space Station end?",
+      "options": [
+        "In 2031",
+        "In 2025",
+        "In 1998",
+        "In November 2000"
+      ],
+      "answer": "In 2031"
+    },
+    {
+      "question": "Why will the International Space Station be taken out of orbit in 2031?",
+      "options": [
+        "Because its hardware is getting old",
+        "Because scientists have finished all experiments",
+        "Because Russia has stopped launching modules",
+        "Because it is too small for astronauts"
+      ],
+      "answer": "Because its hardware is getting old"
+    },
+    {
+      "question": "Which statement best captures both Axiom Space's plan for the ISS and the uncertainty about whether future commercial stations can succeed financially?",
+      "options": [
+        "Axiom Space wants to replace the ISS immediately, and experts agree that commercial stations will be profitable.",
+        "Axiom Space plans to send the ISS back to the Moon, although Nasa doubts the plan can work.",
+        "Axiom Space hopes to attach modules that could later become a rentable station, but some experts doubt that any space station can make a profit.",
+        "Axiom Space will reuse every part of the ISS, while scientists have rejected all commercial space stations."
+      ],
+      "answer": "Axiom Space hopes to attach modules that could later become a rentable station, but some experts doubt that any space station can make a profit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230512-what-will-replace-the-international-space-station"
+}

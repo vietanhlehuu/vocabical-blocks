@@ -1,0 +1,53 @@
+{
+  "title": "How often should you poo?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "How often we poo turns out to be a surprisingly revealing window into our health. Eating triggers the gastro-colic reflex, which produces hormones creating the urge to go, yet most of us suppress it — so once a day or less has become the norm, notes Martin Veysey, a gastroenterologist at Canberra Hospital in Australia. Ken Heaton's late-1980s survey of East Bristol residents showed enormous variety: although one poo per day was most common, only 40% of men and 33% of women managed it, with some going less than weekly and others three times daily. Heaton also co-created the Bristol Stool Form Scale. More recently, a 2023 study tracking 14,573 American adults for over five years found that people who passed four soft stools a week were 1.78 times more likely to die within that period than those who pooed seven times a week, with higher risks of death from cancer (2.42 times) and cardiovascular disease (2.27 times). In 2024, microbiologist Sean Gibbons split 1,400 healthy adults into four groups and found the 'Goldilocks zone' — one to three stools a day — came with more beneficial anaerobic microbes that produce short-chain fatty acids like butyrate, which lowers inflammation, improves insulin sensitivity, and boosts fullness hormones. When fiber runs out, gut bacteria ferment proteins instead, releasing toxins such as phenylacetylglutamine, a risk factor for atherosclerosis. Gibbons himself cautions that his data isn't causal — correlation isn't causation, though he tried to control for this by selecting only healthy adults. Meanwhile, King's College London researchers gave blue muffins to 863 people as part of the Predict1 study, finding gut transit times ranging from under 12 hours to many days; shorter times tracked with healthier microbiomes, less visceral fat, and better post-meal blood sugar and lipid responses. Emily Leeming, also of King's, notes constipation can precede Parkinson's motor symptoms by up to 20 years, while Veysey links slow transit to gallstones and pre-cancerous polyps. Her advice: watch for unexplained changes, aim for type 3 or 4 on the Bristol scale — a cracked or smooth sausage — and see a doctor promptly if stools look black or red, which may signal blood.",
+  "sentences": [
+    "How often we poo turns out to be a surprisingly revealing window into our health.",
+    "Eating triggers the gastro-colic reflex, which produces hormones creating the urge to go, yet most of us suppress it — so once a day or less has become the norm, notes Martin Veysey, a gastroenterologist at Canberra Hospital in Australia.",
+    "Ken Heaton's late-1980s survey of East Bristol residents showed enormous variety: although one poo per day was most common, only 40% of men and 33% of women managed it, with some going less than weekly and others three times daily.",
+    "Heaton also co-created the Bristol Stool Form Scale.",
+    "More recently, a 2023 study tracking 14,573 American adults for over five years found that people who passed four soft stools a week were 1.78 times more likely to die within that period than those who pooed seven times a week, with higher risks of death from cancer (2.42 times) and cardiovascular disease (2.27 times).",
+    "In 2024, microbiologist Sean Gibbons split 1,400 healthy adults into four groups and found the 'Goldilocks zone' — one to three stools a day — came with more beneficial anaerobic microbes that produce short-chain fatty acids like butyrate, which lowers inflammation, improves insulin sensitivity, and boosts fullness hormones.",
+    "When fiber runs out, gut bacteria ferment proteins instead, releasing toxins such as phenylacetylglutamine, a risk factor for atherosclerosis.",
+    "Gibbons himself cautions that his data isn't causal — correlation isn't causation, though he tried to control for this by selecting only healthy adults.",
+    "Meanwhile, King's College London researchers gave blue muffins to 863 people as part of the Predict1 study, finding gut transit times ranging from under 12 hours to many days; shorter times tracked with healthier microbiomes, less visceral fat, and better post-meal blood sugar and lipid responses.",
+    "Emily Leeming, also of King's, notes constipation can precede Parkinson's motor symptoms by up to 20 years, while Veysey links slow transit to gallstones and pre-cancerous polyps.",
+    "Her advice: watch for unexplained changes, aim for type 3 or 4 on the Bristol scale — a cracked or smooth sausage — and see a doctor promptly if stools look black or red, which may signal blood."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2023 study find about people who pooed four soft stools a week?",
+      "options": [
+        "They were 1.78 times more likely to die within five years than people who pooed seven times a week.",
+        "They were less likely to die within five years than people who pooed seven times a week.",
+        "They had more good gut bacteria than people who pooed one to three times a day.",
+        "They all had a serious digestive disease."
+      ],
+      "answer": "They were 1.78 times more likely to die within five years than people who pooed seven times a week."
+    },
+    {
+      "question": "According to Martin Veysey, why has pooing once a day or less become normal for many people?",
+      "options": [
+        "Most people suppress the urge to poo after eating.",
+        "The large intestine stops moving food after one meal.",
+        "Doctors advise everyone to poo only once a day.",
+        "People in Australia eat less food than people elsewhere."
+      ],
+      "answer": "Most people suppress the urge to poo after eating."
+    },
+    {
+      "question": "What qualification did Sean Gibbons give about the link between pooing one to three times a day and having more beneficial gut microbes?",
+      "options": [
+        "The data showed a correlation, but it did not prove that one caused the other.",
+        "The data proved that beneficial microbes directly caused people to poo more often.",
+        "The relationship was found only because the study included people with serious illnesses.",
+        "The study showed that pooing more often always prevents inflammation and heart disease."
+      ],
+      "answer": "The data showed a correlation, but it did not prove that one caused the other."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250225-what-your-poo-can-reveal-about-your-health"
+}

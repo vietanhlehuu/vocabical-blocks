@@ -1,0 +1,43 @@
+{
+  "title": "Can eating fish ever be sustainable?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Seafood is one of the most confusing foods for shoppers who care about the environment. The industry is enormous: people caught or farmed about 178 million tons of fish in 2020, and that number should reach 202 million tons by 2030, mostly because of fish farming. About three billion people count on seafood as their main source of protein. But overfishing, damaged seafloors, and pollution are real problems. The FAO estimates that only 65% of fish stocks were at sustainable levels in 2019. Writer Jocelyn Timperley tracked her own seafood for a month and found that information is often missing. Guides such as the Marine Conservation Society's Good Fish Guide and Seafood Watch rate fish on a five-point scale and use a traffic-light style system. Farmed bivalves, like mussels and oysters, scored best in a study led by Jessica Gephart — they even remove nitrogen and phosphorus from the water. Wild flounder, lobster, and shrimp had high carbon emissions. Labels like the Marine Stewardship Council help too; a DNA study found marked seafood was labeled correctly over 99% of the time, while global misdescription runs near 30%. Experts agree on one simple rule: if a seller cannot tell you where the fish came from, walk away.",
+  "sentences": [
+    "Seafood is one of the most confusing foods for shoppers who care about the environment.",
+    "The industry is enormous: people caught or farmed about 178 million tons of fish in 2020, and that number should reach 202 million tons by 2030, mostly because of fish farming.",
+    "About three billion people count on seafood as their main source of protein.",
+    "But overfishing, damaged seafloors, and pollution are real problems.",
+    "The FAO estimates that only 65% of fish stocks were at sustainable levels in 2019.",
+    "Writer Jocelyn Timperley tracked her own seafood for a month and found that information is often missing.",
+    "Guides such as the Marine Conservation Society's Good Fish Guide and Seafood Watch rate fish on a five-point scale and use a traffic-light style system.",
+    "Farmed bivalves, like mussels and oysters, scored best in a study led by Jessica Gephart — they even remove nitrogen and phosphorus from the water.",
+    "Wild flounder, lobster, and shrimp had high carbon emissions.",
+    "Labels like the Marine Stewardship Council help too; a DNA study found marked seafood was labeled correctly over 99% of the time, while global misdescription runs near 30%.",
+    "Experts agree on one simple rule: if a seller cannot tell you where the fish came from, walk away."
+  ],
+  "questions": [
+    {
+      "question": "What do farmed mussels do as they grow?",
+      "options": [
+        "They clean the water.",
+        "They break the ocean floor.",
+        "They produce more pollution.",
+        "They catch larger fish."
+      ],
+      "answer": "They clean the water."
+    },
+    {
+      "question": "According to the summary, what will mainly cause seafood production to rise from about 178 million tons in 2020 to 202 million tons by 2030?",
+      "options": [
+        "The expansion of fish farming.",
+        "A sharp fall in seafood consumption.",
+        "The complete recovery of damaged seafloors.",
+        "A worldwide ban on catching wild fish."
+      ],
+      "answer": "The expansion of fish farming."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220810-can-eating-fish-ever-be-sustainable"
+}

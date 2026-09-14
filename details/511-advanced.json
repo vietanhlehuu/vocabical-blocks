@@ -1,0 +1,52 @@
+{
+  "title": "The Scottish village reviving a loch",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ardfern, a village of around 500 people scattered along Loch Craignish on Scotland's west coast, remembers a richer loch. Sally MacLeod, who bought a house there in 1994, recalls her kids running down to the dinghy to catch cod and picking enough scallops for tea; today snorkelers see rake marks where dredgers tore the seabed apart, and an island that was once white with gulls sits empty. The decline fits a global pattern: UK wild native oyster populations have dwindled by 95%, seagrass meadows have shrunk by up to 92% — roughly half of that in the past 90 years — and an estimated 85% of oyster reefs have been lost worldwide. A turning point came in 1984, when Scotland lifted the inshore limits that had prohibited industrial fishing within three nautical miles of the shoreline; stocks fell fast, and some scallop dredgers now creep in at night with their AIS transponders switched off — perfectly legal, and bitterly resented. In response, former documentary maker Danny Renton founded the charity Seawilding in 2019, aiming to reintroduce one million native oysters and plant dozens of hectares of seagrass within five years. By 2022, some 300,000 oysters were out, with monitoring showing a 56% survival rate, plus 0.35 hectares of new meadow. Volunteers rear hatchery oysters from Cumbria in floating cages and hand-harvest rice-sized seagrass seeds in thick 7mm wetsuits. Scientists see real promise: a 2023 Heriot-Watt University study projected that a restored habitat in the Dornoch Firth could double one measure of biodiversity. Yet Bill Sanderson, who leads the Dornoch Environmental Enhancement Project, cautions restoration is not that easy — aquaculture must scale up, and the native oyster Ostrea edulis is prone to disease and needs careful biosecurity. Even so, he remains optimistic that these ecosystem-based solutions offer marine habitats hope.",
+  "sentences": [
+    "Ardfern, a village of around 500 people scattered along Loch Craignish on Scotland's west coast, remembers a richer loch.",
+    "Sally MacLeod, who bought a house there in 1994, recalls her kids running down to the dinghy to catch cod and picking enough scallops for tea; today snorkelers see rake marks where dredgers tore the seabed apart, and an island that was once white with gulls sits empty.",
+    "The decline fits a global pattern: UK wild native oyster populations have dwindled by 95%, seagrass meadows have shrunk by up to 92% — roughly half of that in the past 90 years — and an estimated 85% of oyster reefs have been lost worldwide.",
+    "A turning point came in 1984, when Scotland lifted the inshore limits that had prohibited industrial fishing within three nautical miles of the shoreline; stocks fell fast, and some scallop dredgers now creep in at night with their AIS transponders switched off — perfectly legal, and bitterly resented.",
+    "In response, former documentary maker Danny Renton founded the charity Seawilding in 2019, aiming to reintroduce one million native oysters and plant dozens of hectares of seagrass within five years.",
+    "By 2022, some 300,000 oysters were out, with monitoring showing a 56% survival rate, plus 0.35 hectares of new meadow.",
+    "Volunteers rear hatchery oysters from Cumbria in floating cages and hand-harvest rice-sized seagrass seeds in thick 7mm wetsuits.",
+    "Scientists see real promise: a 2023 Heriot-Watt University study projected that a restored habitat in the Dornoch Firth could double one measure of biodiversity.",
+    "Yet Bill Sanderson, who leads the Dornoch Environmental Enhancement Project, cautions restoration is not that easy — aquaculture must scale up, and the native oyster Ostrea edulis is prone to disease and needs careful biosecurity.",
+    "Even so, he remains optimistic that these ecosystem-based solutions offer marine habitats hope."
+  ],
+  "questions": [
+    {
+      "question": "What did Seawilding want to put into Loch Craignish?",
+      "options": [
+        "One million oysters",
+        "Five hundred new boats",
+        "Three hundred thousand seagulls",
+        "A new fishing village"
+      ],
+      "answer": "One million oysters"
+    },
+    {
+      "question": "Why can oysters help seagrass grow in the loch?",
+      "options": [
+        "They filter water, which helps create better conditions for seagrass.",
+        "They remove all the fishing boats from the loch.",
+        "They provide the seagrass with large amounts of sunlight.",
+        "They stop every disease from affecting marine life."
+      ],
+      "answer": "They filter water, which helps create better conditions for seagrass."
+    },
+    {
+      "question": "Which statement best captures both the promise and the limitation of Seawilding's ecosystem-based restoration approach?",
+      "options": [
+        "It offers real hope for marine habitats, but it must expand aquaculture and carefully control disease risks.",
+        "It has already restored the loch completely and requires no further scientific monitoring.",
+        "It can succeed only by returning to industrial fishing within three nautical miles of shore.",
+        "It is unlikely to work because oysters cannot survive outside their original reefs."
+      ],
+      "answer": "It offers real hope for marine habitats, but it must expand aquaculture and carefully control disease risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230725-seawilding-the-scottish-community-reviving-a-loch"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "The pollution caused by rocket launches",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rocket launches have become a normal part of modern life, but their exhaust may be harming the atmosphere. At the Baikonur Cosmodrome in Kazakhstan, an old rocket fuel called UDMH was so poisonous that scientists nicknamed it \"devil's venom,\" and spills are blamed for turning part of the grassland into an ecological disaster zone. For years, few people worried about rocket pollution because only around 70 commercial launches happened each year. Now that number has doubled, and scientists expect it to grow much more as companies offer satellite internet and space tourism. Researchers say black carbon, or soot, from rockets is almost 500 times better at holding heat in the atmosphere than all other sources of soot combined. One team calculated that RP-1 rockets release about 1 gigagram, or 1,000 metric tons, of black carbon into the stratosphere every year, which could reach 10 gigagrams within a couple of decades. Companies are testing cleaner options like bio-propane, but experts say weak regulation gives the industry little reason to change.",
+  "sentences": [
+    "Rocket launches have become a normal part of modern life, but their exhaust may be harming the atmosphere.",
+    "At the Baikonur Cosmodrome in Kazakhstan, an old rocket fuel called UDMH was so poisonous that scientists nicknamed it \"devil's venom,\" and spills are blamed for turning part of the grassland into an ecological disaster zone.",
+    "For years, few people worried about rocket pollution because only around 70 commercial launches happened each year.",
+    "Now that number has doubled, and scientists expect it to grow much more as companies offer satellite internet and space tourism.",
+    "Researchers say black carbon, or soot, from rockets is almost 500 times better at holding heat in the atmosphere than all other sources of soot combined.",
+    "One team calculated that RP-1 rockets release about 1 gigagram, or 1,000 metric tons, of black carbon into the stratosphere every year, which could reach 10 gigagrams within a couple of decades.",
+    "Companies are testing cleaner options like bio-propane, but experts say weak regulation gives the industry little reason to change."
+  ],
+  "questions": [
+    {
+      "question": "How has the number of rocket launches changed?",
+      "options": [
+        "It doubled.",
+        "It fell by half.",
+        "It stayed at about 70 a year.",
+        "It stopped completely."
+      ],
+      "answer": "It doubled."
+    },
+    {
+      "question": "Why did few people worry about rocket pollution for many years?",
+      "options": [
+        "Rocket fuel was known to be harmless.",
+        "There were only around 70 commercial launches each year.",
+        "Scientists had already solved the pollution problem.",
+        "Companies used cleaner fuels for every launch."
+      ],
+      "answer": "There were only around 70 commercial launches each year."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220713-how-to-make-rocket-launches-less-polluting"
+}

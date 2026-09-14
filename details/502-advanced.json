@@ -1,0 +1,56 @@
+{
+  "title": "Bad skin influences age, not just looks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For decades, looking old was read as a symptom of inner wear and tear; new research suggests it may also be a cause. The Baltimore Longitudinal Study, launched in 1958, found that by 1982 men assessed as looking particularly old for their age two decades earlier were more likely to be dead. More recent work echoes this: among patients judged to look at least 10 years older than they should, 99% had health problems, and skin condition predicts everything from bone density to the risk of dying from cardiovascular disease. The proposed mechanism is inflammaging — the low-grade inflammation that builds up with age. Chronologically aged and photoaged skin both express higher levels of inflammatory cytokines and chemokines, as Mao-Qiang Man of the University of California San Francisco notes. Because skin is the body's largest organ, these chemicals enter the bloodstream and can reach seemingly unrelated organs, including the heart and brain. Aged or diseased skin has been linked to cardiovascular disease, type 2 diabetes, cognitive impairment, Alzheimer's, and Parkinson's disease — though researchers frame this as association, and some claims, like whether drinking more water hydrates skin, remain murky. Ultraviolet A radiation makes up 95% of the UV reaching Earth's surface and drives over 80% of visible skin changes, so sun protection matters enormously: those who wore broad-spectrum SPF15 sunscreen daily for four and a half years showed no signs of further skin aging during that period. Dermatologists advise checking labels for UVA ratings such as UV-PF or PPD. Moisturizing is even simpler. Skin humidity peaks around the 40th year of life, then falls sharply as natural moisturizers dwindle. In one trial, volunteers who applied a topical moisturizer twice a day for one month showed lower levels of three classes of inflammatory chemicals. A follow-up treated adults over 65 with cream twice daily for three years: the control group's cognition declined significantly, but the moisturizer group did not deteriorate. Protecting your skin from the sun pays off — but don't skip the moisturizer either.",
+  "sentences": [
+    "For decades, looking old was read as a symptom of inner wear and tear; new research suggests it may also be a cause.",
+    "The Baltimore Longitudinal Study, launched in 1958, found that by 1982 men assessed as looking particularly old for their age two decades earlier were more likely to be dead.",
+    "More recent work echoes this: among patients judged to look at least 10 years older than they should, 99% had health problems, and skin condition predicts everything from bone density to the risk of dying from cardiovascular disease.",
+    "The proposed mechanism is inflammaging — the low-grade inflammation that builds up with age.",
+    "Chronologically aged and photoaged skin both express higher levels of inflammatory cytokines and chemokines, as Mao-Qiang Man of the University of California San Francisco notes.",
+    "Because skin is the body's largest organ, these chemicals enter the bloodstream and can reach seemingly unrelated organs, including the heart and brain.",
+    "Aged or diseased skin has been linked to cardiovascular disease, type 2 diabetes, cognitive impairment, Alzheimer's, and Parkinson's disease — though researchers frame this as association, and some claims, like whether drinking more water hydrates skin, remain murky.",
+    "Ultraviolet A radiation makes up 95% of the UV reaching Earth's surface and drives over 80% of visible skin changes, so sun protection matters enormously: those who wore broad-spectrum SPF15 sunscreen daily for four and a half years showed no signs of further skin aging during that period.",
+    "Dermatologists advise checking labels for UVA ratings such as UV-PF or PPD.",
+    "Moisturizing is even simpler.",
+    "Skin humidity peaks around the 40th year of life, then falls sharply as natural moisturizers dwindle.",
+    "In one trial, volunteers who applied a topical moisturizer twice a day for one month showed lower levels of three classes of inflammatory chemicals.",
+    "A follow-up treated adults over 65 with cream twice daily for three years: the control group's cognition declined significantly, but the moisturizer group did not deteriorate.",
+    "Protecting your skin from the sun pays off — but don't skip the moisturizer either."
+  ],
+  "questions": [
+    {
+      "question": "What can chemicals from damaged skin do?",
+      "options": [
+        "They can travel in the blood and hurt the heart and brain.",
+        "They can make the skin produce more sunscreen.",
+        "They can make old skin look young again.",
+        "They can stop all diseases caused by aging."
+      ],
+      "answer": "They can travel in the blood and hurt the heart and brain."
+    },
+    {
+      "question": "What happened to the thinking of adults over 65 who used moisturizing cream twice a day for three years, compared with the control group?",
+      "options": [
+        "Their thinking did not deteriorate, while the control group's thinking declined significantly.",
+        "Their thinking declined significantly, while the control group's thinking improved.",
+        "Both groups showed the same improvement in thinking.",
+        "Neither group was tested for changes in thinking."
+      ],
+      "answer": "Their thinking did not deteriorate, while the control group's thinking declined significantly."
+    },
+    {
+      "question": "Which conclusion best reflects the researchers' careful interpretation of the link between aged skin and diseases such as cardiovascular disease and Alzheimer's?",
+      "options": [
+        "The association is important, but it does not by itself prove that aged skin causes these diseases.",
+        "Aged skin has been proven to directly cause every disease linked to aging.",
+        "The association is too weak to support any concern about the body's health.",
+        "Only drinking more water can explain why aged skin is linked to these diseases."
+      ],
+      "answer": "The association is important, but it does not by itself prove that aged skin causes these diseases."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230823-the-curious-ways-your-skin-shapes-your-health"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Can technology save you from a shark attack?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Shark bites are rising in Australia, and sales of personal shark repellent devices are growing faster than ever. Yet very few of these products have been tested independently by scientists. Shark scientist Charlie Huveneers of Flinders University recently tested several devices at the Neptune Islands, watching sharks approach possible prey about 1,500 times during 300 trials. The most promising type uses electricity. Sharks have sense organs around their snouts, called ampullae of Lorenzini, that detect weak electric fields. The Shark Shield FREEDOM7 overwhelms these organs, and a 2016 study in South Africa showed it repelled white sharks 90% of the time — though only within about 1m. Western Australia's government even offers an AUS$200 rebate toward the AUS$750 device. Other ideas work less well. Magnetic wristbands create fields too weak beyond a few centimeters. Sound devices playing killer whale calls often fail, since sharks hear poorly at high frequencies, and camouflage patterns may not matter because surfers look like dark shapes from below. Chemical sprays fade quickly in the water. Researchers agree no device is perfect. Blake Chapman, a shark researcher, says education matters most: \"Just be smart about where you swim.\"",
+  "sentences": [
+    "Shark bites are rising in Australia, and sales of personal shark repellent devices are growing faster than ever.",
+    "Yet very few of these products have been tested independently by scientists.",
+    "Shark scientist Charlie Huveneers of Flinders University recently tested several devices at the Neptune Islands, watching sharks approach possible prey about 1,500 times during 300 trials.",
+    "The most promising type uses electricity.",
+    "Sharks have sense organs around their snouts, called ampullae of Lorenzini, that detect weak electric fields.",
+    "The Shark Shield FREEDOM7 overwhelms these organs, and a 2016 study in South Africa showed it repelled white sharks 90% of the time — though only within about 1m.",
+    "Western Australia's government even offers an AUS$200 rebate toward the AUS$750 device.",
+    "Other ideas work less well.",
+    "Magnetic wristbands create fields too weak beyond a few centimeters.",
+    "Sound devices playing killer whale calls often fail, since sharks hear poorly at high frequencies, and camouflage patterns may not matter because surfers look like dark shapes from below.",
+    "Chemical sprays fade quickly in the water.",
+    "Researchers agree no device is perfect.",
+    "Blake Chapman, a shark researcher, says education matters most: \"Just be smart about where you swim.\""
+  ],
+  "questions": [
+    {
+      "question": "What does the Shark Shield make?",
+      "options": [
+        "An electric field",
+        "A strong light",
+        "A chemical spray",
+        "A loud sound"
+      ],
+      "answer": "An electric field"
+    },
+    {
+      "question": "Why do sound devices that play killer whale calls often fail to keep sharks away?",
+      "options": [
+        "Sharks hear poorly at high frequencies",
+        "Sharks cannot hear any sounds underwater",
+        "The devices work only within one metre",
+        "The calls make sharks move closer to surfers"
+      ],
+      "answer": "Sharks hear poorly at high frequencies"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180228-can-technology-save-us-from-shark-attacks"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "The flu that transformed the 20th Century",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The 1918 Spanish flu struck a world still recovering from years of global war, and its effects rippled far beyond the deaths themselves. The picture scientists have today is far more detailed than two decades ago, yet pathologist Jeffery Taubenberger of the US National Institute of Allergy and Infectious Diseases, who published the virus's genetic sequence with Ann Reid in 2005, says major questions remain. The pandemic's cruelest paradox was that people aged 20 to 40 were acutely vulnerable — men more than women, unless the women were pregnant, in which case they died or miscarried in droves. A possible explanation is \"original antigenic sin\": immune systems respond best to the first flu strain encountered, so young adults primed on H3N8 faced an H1N1 virus, while the elderly were relatively protected by exposure to an H1 or N1 antigen circulating around 1830. Mortality was anything but democratic. People in parts of Asia were up to 30 times likelier to die than those in parts of Europe; Denmark lost roughly 0.4 percent of its population, Hungary about three times that. Statisticians eventually traced the disparities to socioeconomic differences — in Connecticut the newest immigrants, Italians, fared worst; in Rio de Janeiro it was shanty-town residents; in Paris, overworked maids sleeping under the eaves rather than their wealthy employers. Eugenicists' claims of constitutional inferiority were exposed as false, and the lesson that contagion must be tackled at the population level helped galvanize public health reform, culminating in Britain's NHS in 1948 — though Russia already had fully public healthcare by 1920. The disease wasn't purely respiratory either: survivors reported psychiatric after-effects like \"melancholia,\" and flu waves are followed by heart attacks and strokes. Author Laura Spinney argues in Pale Rider that the \"lost generation\" should really describe the flu's millions of victims, including South Africa's estimated 500,000 orphans and children infected in utero — research suggests those children earned less and went to prison more often.",
+  "sentences": [
+    "The 1918 Spanish flu struck a world still recovering from years of global war, and its effects rippled far beyond the deaths themselves.",
+    "The picture scientists have today is far more detailed than two decades ago, yet pathologist Jeffery Taubenberger of the US National Institute of Allergy and Infectious Diseases, who published the virus's genetic sequence with Ann Reid in 2005, says major questions remain.",
+    "The pandemic's cruelest paradox was that people aged 20 to 40 were acutely vulnerable — men more than women, unless the women were pregnant, in which case they died or miscarried in droves.",
+    "A possible explanation is \"original antigenic sin\": immune systems respond best to the first flu strain encountered, so young adults primed on H3N8 faced an H1N1 virus, while the elderly were relatively protected by exposure to an H1 or N1 antigen circulating around 1830.",
+    "Mortality was anything but democratic.",
+    "People in parts of Asia were up to 30 times likelier to die than those in parts of Europe; Denmark lost roughly 0.4 percent of its population, Hungary about three times that.",
+    "Statisticians eventually traced the disparities to socioeconomic differences — in Connecticut the newest immigrants, Italians, fared worst; in Rio de Janeiro it was shanty-town residents; in Paris, overworked maids sleeping under the eaves rather than their wealthy employers.",
+    "Eugenicists' claims of constitutional inferiority were exposed as false, and the lesson that contagion must be tackled at the population level helped galvanize public health reform, culminating in Britain's NHS in 1948 — though Russia already had fully public healthcare by 1920.",
+    "The disease wasn't purely respiratory either: survivors reported psychiatric after-effects like \"melancholia,\" and flu waves are followed by heart attacks and strokes.",
+    "Author Laura Spinney argues in Pale Rider that the \"lost generation\" should really describe the flu's millions of victims, including South Africa's estimated 500,000 orphans and children infected in utero — research suggests those children earned less and went to prison more often."
+  ],
+  "questions": [
+    {
+      "question": "Where did about 30 times more people die from the 1918 flu than in parts of Europe?",
+      "options": [
+        "Parts of Asia",
+        "Britain",
+        "Denmark",
+        "North America"
+      ],
+      "answer": "Parts of Asia"
+    },
+    {
+      "question": "According to the intermediate summary, which group was an important exception to the higher risk faced by men during the 1918 flu pandemic?",
+      "options": [
+        "Pregnant women",
+        "Women over 60",
+        "Children under five",
+        "Healthy immigrants"
+      ],
+      "answer": "Pregnant women"
+    },
+    {
+      "question": "What conclusion about inequality and public health reform is best supported by the advanced summary's examples of mortality differences?",
+      "options": [
+        "Mortality differences reflected socioeconomic conditions, helping drive population-level public health reform.",
+        "Mortality differences proved that some ethnic groups were biologically inferior and required separate healthcare.",
+        "Mortality differences were nearly identical everywhere because the virus affected all populations equally.",
+        "Mortality differences showed that individual lifestyle choices mattered, so governments reduced their role in healthcare."
+      ],
+      "answer": "Mortality differences reflected socioeconomic conditions, helping drive population-level public health reform."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181016-the-flu-that-transformed-the-20th-century"
+}

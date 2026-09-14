@@ -1,0 +1,42 @@
+{
+  "title": "The promise of batteries that come from trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A Finnish paper company, Stora Enso, wants to turn wood into battery parts. It plans to use lignin, the polymer that glues tree fibers together and makes trees stiff. About 30% of a tree is lignin. Because lignin contains carbon, it can be processed into a material for anodes, the negative part of a battery. Most phone and car batteries today use graphite anodes, but making synthetic graphite means heating carbon to up to 3,000C (5,432F) for weeks, often using coal power in China. Battery demand is also growing fast: McKinsey says the world needed a few hundred extra gigawatt hours (GWh) a year in 2015, but will need a few thousand extra GWh annually by 2030. Stora Enso extracts lignin from waste pulp at its facilities and partners with Swedish company Northvolt, hoping to manufacture batteries as early as 2025. It claims its irregular, \"amorphous\" carbon lets ions move easily, allowing charges in as little as eight minutes. Researchers in London and New York have also built lignin anodes, though expert Wyatt Tenhaeff doubts they can beat cheap, established graphite. On sustainability, the lignin used is a side stream of paper-making, so no extra trees are felled — though experts say the pulp industry itself must stay sustainable.",
+  "sentences": [
+    "A Finnish paper company, Stora Enso, wants to turn wood into battery parts.",
+    "It plans to use lignin, the polymer that glues tree fibers together and makes trees stiff.",
+    "About 30% of a tree is lignin.",
+    "Because lignin contains carbon, it can be processed into a material for anodes, the negative part of a battery.",
+    "Most phone and car batteries today use graphite anodes, but making synthetic graphite means heating carbon to up to 3,000C (5,432F) for weeks, often using coal power in China.",
+    "Battery demand is also growing fast: McKinsey says the world needed a few hundred extra gigawatt hours (GWh) a year in 2015, but will need a few thousand extra GWh annually by 2030.",
+    "Stora Enso extracts lignin from waste pulp at its facilities and partners with Swedish company Northvolt, hoping to manufacture batteries as early as 2025.",
+    "It claims its irregular, \"amorphous\" carbon lets ions move easily, allowing charges in as little as eight minutes.",
+    "Researchers in London and New York have also built lignin anodes, though expert Wyatt Tenhaeff doubts they can beat cheap, established graphite.",
+    "On sustainability, the lignin used is a side stream of paper-making, so no extra trees are felled — though experts say the pulp industry itself must stay sustainable."
+  ],
+  "questions": [
+    {
+      "question": "Where does Stora Enso get the lignin for its planned batteries?",
+      "options": [
+        "From waste paper pulp",
+        "From newly cut trees",
+        "From recycled graphite",
+        "From electric car batteries"
+      ],
+      "answer": "From waste paper pulp"
+    },
+    {
+      "question": "Why does Stora Enso say its amorphous carbon could allow batteries to charge quickly?",
+      "options": [
+        "Its structure lets ions move easily",
+        "It contains no carbon at all",
+        "It is heated for weeks at 3,000C",
+        "It replaces the battery's positive part"
+      ],
+      "answer": "Its structure lets ions move easily"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221215-the-batteries-made-from-wood"
+}

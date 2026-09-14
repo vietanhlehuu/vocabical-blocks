@@ -1,0 +1,35 @@
+{
+  "title": "From Mercury to Artemis: The evolution of mission control",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa's mission control is the room that talks to astronauts from Earth. The first one opened at Cape Canaveral in Florida. Chris Kraft created mission control. He joined Nasa in 1958. In 1962, astronaut Scott Carpenter made mistakes in space. Kraft said Carpenter would never fly again. For the Moon missions, Nasa built a new room in Houston. It used five IBM 360 computers. In 1969, controllers helped the first Moon landing. Poppy Northcutt was the first woman there. Then an oxygen tank exploded on Apollo 13. Controllers saved the three astronauts. Today, Houston has two main control rooms.",
+  "sentences": [
+    "Nasa's mission control is the room that talks to astronauts from Earth.",
+    "The first one opened at Cape Canaveral in Florida.",
+    "Chris Kraft created mission control.",
+    "He joined Nasa in 1958.",
+    "In 1962, astronaut Scott Carpenter made mistakes in space.",
+    "Kraft said Carpenter would never fly again.",
+    "For the Moon missions, Nasa built a new room in Houston.",
+    "It used five IBM 360 computers.",
+    "In 1969, controllers helped the first Moon landing.",
+    "Poppy Northcutt was the first woman there.",
+    "Then an oxygen tank exploded on Apollo 13.",
+    "Controllers saved the three astronauts.",
+    "Today, Houston has two main control rooms."
+  ],
+  "questions": [
+    {
+      "question": "What did mission controllers do during Apollo 13?",
+      "options": [
+        "They saved the three astronauts.",
+        "They sent the astronauts to the Moon.",
+        "They built a new spacecraft.",
+        "They closed the Houston control room."
+      ],
+      "answer": "They saved the three astronauts."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260327-from-mercury-to-artemis-the-evolution-of-mission-control"
+}

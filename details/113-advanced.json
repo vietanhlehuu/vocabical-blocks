@@ -1,0 +1,50 @@
+{
+  "title": "'It's a very unique biological specimen': What menstrual blood can reveal about your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Menstrual blood, long dismissed by medicine, is turning out to be a surprisingly rich diagnostic fluid — half ordinary blood, half proteins, hormones, bacteria, and tissue shed from the reproductive organs. The push is personal for patients like Emma Backlund, a 27-year-old Minnesotan whose debilitating periods began at age 11 but whose endometriosis went undiagnosed for 13 years; such delays are typical, since confirmation still requires laparoscopy and usually takes five to 12 years, while the disorder afflicts roughly 190 million people worldwide. Startups want to change that. NextGen Jane has analyzed over 2,000 samples from more than 330 women since 2014, sequencing mRNA to find biomarkers, with a handful that appear to distinguish endometriosis in infertile women; it received a $2.2 million (£1.62 million) grant in May 2025 for clinical validation. At Northwell Health, Christine Metz and Peter Gregersen have studied more than 3,700 women, finding fewer uterine \"natural killer\" cells and altered stromal fibroblast cells in patients; Metz hopes to seek FDA approval for an at-home kit sometime in 2027. The applications stretch further: Qvin's Q-Pad earned the only FDA-approved menstrual blood sugar test in 2024, outperformed Pap smears at detecting high-risk HPV in a 2022 Thai study, and may soon screen for chlamydia and gonorrhea. Berlin-based theblood is validating tests for endometriosis, early menopause, PCOS, and fertility issues, while Metz's small 2022 study even detected pollutants like phenols and phthalates. Obstacles persist — cultural stigma, thin funding (women's health drew just 5% of global R&D money in 2020, and 2.1% of UK public medical research goes to reproductive conditions) — yet momentum is building: MIT launched a $10 million initiative in July 2025, and Europe's first menstrual biobank could open to researchers by the end of 2026.",
+  "sentences": [
+    "Menstrual blood, long dismissed by medicine, is turning out to be a surprisingly rich diagnostic fluid — half ordinary blood, half proteins, hormones, bacteria, and tissue shed from the reproductive organs.",
+    "The push is personal for patients like Emma Backlund, a 27-year-old Minnesotan whose debilitating periods began at age 11 but whose endometriosis went undiagnosed for 13 years; such delays are typical, since confirmation still requires laparoscopy and usually takes five to 12 years, while the disorder afflicts roughly 190 million people worldwide.",
+    "Startups want to change that.",
+    "NextGen Jane has analyzed over 2,000 samples from more than 330 women since 2014, sequencing mRNA to find biomarkers, with a handful that appear to distinguish endometriosis in infertile women; it received a $2.2 million (£1.62 million) grant in May 2025 for clinical validation.",
+    "At Northwell Health, Christine Metz and Peter Gregersen have studied more than 3,700 women, finding fewer uterine \"natural killer\" cells and altered stromal fibroblast cells in patients; Metz hopes to seek FDA approval for an at-home kit sometime in 2027.",
+    "The applications stretch further: Qvin's Q-Pad earned the only FDA-approved menstrual blood sugar test in 2024, outperformed Pap smears at detecting high-risk HPV in a 2022 Thai study, and may soon screen for chlamydia and gonorrhea.",
+    "Berlin-based theblood is validating tests for endometriosis, early menopause, PCOS, and fertility issues, while Metz's small 2022 study even detected pollutants like phenols and phthalates.",
+    "Obstacles persist — cultural stigma, thin funding (women's health drew just 5% of global R&D money in 2020, and 2.1% of UK public medical research goes to reproductive conditions) — yet momentum is building: MIT launched a $10 million initiative in July 2025, and Europe's first menstrual biobank could open to researchers by the end of 2026."
+  ],
+  "questions": [
+    {
+      "question": "What can period blood tell doctors?",
+      "options": [
+        "Many things about a woman's health",
+        "The exact age of every woman",
+        "How to prevent all viruses",
+        "The number of children a woman will have"
+      ],
+      "answer": "Many things about a woman's health"
+    },
+    {
+      "question": "Why does getting an endometriosis diagnosis usually take between five and 12 years?",
+      "options": [
+        "Doctors usually confirm it with surgery",
+        "Scientists have tested too few blood samples",
+        "The condition affects only a small number of people",
+        "At-home tests have already replaced medical exams"
+      ],
+      "answer": "Doctors usually confirm it with surgery"
+    },
+    {
+      "question": "Why might menstrual blood become a useful tool for diagnosing several different health conditions?",
+      "options": [
+        "It contains proteins, hormones, bacteria, and tissue that may provide diagnostic clues",
+        "It is identical in every woman and therefore gives the same diagnosis",
+        "It can replace all medical research and laboratory testing",
+        "It proves that surgery is no longer needed for any condition"
+      ],
+      "answer": "It contains proteins, hormones, bacteria, and tissue that may provide diagnostic clues"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260306-what-menstrual-blood-can-reveal-about-your-health"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "The mysterious cause of stuttering in the brain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Stuttering affects more than 70 million people worldwide, including about three million Americans — roughly 5% of children and 1% of adults. It makes the start and timing of speech difficult, causing halting speech and repeated sounds. For a long time, doctors blamed wrong causes like tongue defects, anxiety, or poor parenting. Today, research points to the brain. After a key study in 1991 found altered blood flow in the brains of people who stutter, scientists kept finding differences. Connections between hearing and speech areas are often weaker, and the corpus callosum (the bundle linking the brain's two sides) can differ in structure. About 80% of children who stutter outgrow it, and in those kids the connections get stronger over time. Genes matter too. In 2001, a family in Cameroon wrote to geneticist Dennis Drayna, whose team later found mutations in four genes that may underlie as many as one in five cases. Those genes help run the lysosome, the cell's waste-recycling compartment. Meanwhile, psychiatrist Gerald Maguire studies dopamine, a chemical messenger in the brain; scans showed too much dopamine activity in people who stutter. His new drug, ecopipam, helped ten adults stutter less in a small study, and a bigger trial will compare 34 people on the drug with 34 on a placebo.",
+  "sentences": [
+    "Stuttering affects more than 70 million people worldwide, including about three million Americans — roughly 5% of children and 1% of adults.",
+    "It makes the start and timing of speech difficult, causing halting speech and repeated sounds.",
+    "For a long time, doctors blamed wrong causes like tongue defects, anxiety, or poor parenting.",
+    "Today, research points to the brain.",
+    "After a key study in 1991 found altered blood flow in the brains of people who stutter, scientists kept finding differences.",
+    "Connections between hearing and speech areas are often weaker, and the corpus callosum (the bundle linking the brain's two sides) can differ in structure.",
+    "About 80% of children who stutter outgrow it, and in those kids the connections get stronger over time.",
+    "Genes matter too.",
+    "In 2001, a family in Cameroon wrote to geneticist Dennis Drayna, whose team later found mutations in four genes that may underlie as many as one in five cases.",
+    "Those genes help run the lysosome, the cell's waste-recycling compartment.",
+    "Meanwhile, psychiatrist Gerald Maguire studies dopamine, a chemical messenger in the brain; scans showed too much dopamine activity in people who stutter.",
+    "His new drug, ecopipam, helped ten adults stutter less in a small study, and a bigger trial will compare 34 people on the drug with 34 on a placebo."
+  ],
+  "questions": [
+    {
+      "question": "How many people around the world stutter?",
+      "options": [
+        "More than 70 million",
+        "About three million",
+        "About five million",
+        "More than 100 million"
+      ],
+      "answer": "More than 70 million"
+    },
+    {
+      "question": "What relationship did scientists find between children who outgrow stuttering and the connections in their brains?",
+      "options": [
+        "Their brain connections become stronger over time.",
+        "Their brain connections disappear over time.",
+        "Their brain connections stay exactly the same.",
+        "Their brain connections become weaker over time."
+      ],
+      "answer": "Their brain connections become stronger over time."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200922-why-some-people-suffer-from-a-stutter"
+}

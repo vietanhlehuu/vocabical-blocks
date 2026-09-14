@@ -1,0 +1,45 @@
+{
+  "title": "The climate benefits of veganism and vegetarianism",
+  "introduction": null,
+  "language": "en",
+  "main_content": "BBC Future ran a two-week experiment in 2022 to track food emissions, working with Sarah Bridle of the University of York and researcher Rebecca Lait. A vegan (Zaria Gorvett), a vegetarian (Martha Henriques), and an omnivore recorded everything they ate. As expected, the vegan had the lowest total: less than two-thirds of the vegetarian's emissions and just one-fifth of the omnivore's. But it wasn't guaranteed — on some days the vegetarian diet came out ahead. The experiment revealed details people often miss. How you cook matters: a 2020 study found up to 61% of emissions from some foods, especially vegetables, come from home cooking. Microwaving beats frying, and frying beats heating a whole oven. Still, what you eat matters more — 100g of beef causes about 4,500g CO2e, while the same amount of lentils causes around 80g. Transport matters less than many think: only 0.16% of food miles come from air travel, so \"eating local\" saves little. Food waste was the biggest surprise. One fridge clean-out created more emissions than any single meal except one restaurant dinner, because food in a landfill makes methane, about 80 times more potent than CO2 at first. Composting releases just 14% as much. Vegetarians face a hidden cost too: each kilogram of cheese causes 23.9kg CO2e, more than pork or poultry.",
+  "sentences": [
+    "BBC Future ran a two-week experiment in 2022 to track food emissions, working with Sarah Bridle of the University of York and researcher Rebecca Lait.",
+    "A vegan (Zaria Gorvett), a vegetarian (Martha Henriques), and an omnivore recorded everything they ate.",
+    "As expected, the vegan had the lowest total: less than two-thirds of the vegetarian's emissions and just one-fifth of the omnivore's.",
+    "But it wasn't guaranteed — on some days the vegetarian diet came out ahead.",
+    "The experiment revealed details people often miss.",
+    "How you cook matters: a 2020 study found up to 61% of emissions from some foods, especially vegetables, come from home cooking.",
+    "Microwaving beats frying, and frying beats heating a whole oven.",
+    "Still, what you eat matters more — 100g of beef causes about 4,500g CO2e, while the same amount of lentils causes around 80g.",
+    "Transport matters less than many think: only 0.16% of food miles come from air travel, so \"eating local\" saves little.",
+    "Food waste was the biggest surprise.",
+    "One fridge clean-out created more emissions than any single meal except one restaurant dinner, because food in a landfill makes methane, about 80 times more potent than CO2 at first.",
+    "Composting releases just 14% as much.",
+    "Vegetarians face a hidden cost too: each kilogram of cheese causes 23.9kg CO2e, more than pork or poultry."
+  ],
+  "questions": [
+    {
+      "question": "Which diet produced the least food emissions in the test?",
+      "options": [
+        "The vegan diet",
+        "The vegetarian diet",
+        "The meat-eating diet",
+        "All three diets produced the same amount"
+      ],
+      "answer": "The vegan diet"
+    },
+    {
+      "question": "What did the experiment suggest about transporting food and the idea of eating local?",
+      "options": [
+        "Transport was the main source of food emissions.",
+        "Air travel made up only a very small share, so eating local saved little.",
+        "Eating local always produced more emissions than imported food.",
+        "Transport caused more emissions than cooking and food waste together."
+      ],
+      "answer": "Air travel made up only a very small share, so eating local saved little."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220429-the-climate-benefits-of-veganism-and-vegetarianism"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "The animals changed by proximity to humans",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sharing space with humans has changed animals in ways that go far beyond farmyards. About 8,000 years ago, nomads in Southeast Asia began keeping red junglefowl, and those birds became today's chickens. At Linköping University in Sweden, professor Per Jensen bred junglefowl chosen only for low fear of humans; within 11 generations, the tamed birds walked up to people and pecked their shoes instead of fleeing. They were also more sociable, better at exploring, bigger, laid larger eggs, and had smaller brains than wild birds. Similar patterns appeared elsewhere. In a famous 1959 experiment, Soviet biologists Dmitri Belyaev and Lyudmila Trut bred wild silver foxes for tameness, and within a few generations they produced friendly foxes with floppy ears and curly tails — a pattern scientists call 'domestication syndrome'. House mice may have moved into human settlements 15,000 years ago, according to zooarchaeologist Lior Weissbrod. Researcher Anja Guenther tested mice with seven food puzzles and found that the subspecies living longest with humans solved them best. Fruit flies show the opposite: after 50-100 years in laboratories, lab strains are much less active than wild flies.",
+  "sentences": [
+    "Sharing space with humans has changed animals in ways that go far beyond farmyards.",
+    "About 8,000 years ago, nomads in Southeast Asia began keeping red junglefowl, and those birds became today's chickens.",
+    "At Linköping University in Sweden, professor Per Jensen bred junglefowl chosen only for low fear of humans; within 11 generations, the tamed birds walked up to people and pecked their shoes instead of fleeing.",
+    "They were also more sociable, better at exploring, bigger, laid larger eggs, and had smaller brains than wild birds.",
+    "Similar patterns appeared elsewhere.",
+    "In a famous 1959 experiment, Soviet biologists Dmitri Belyaev and Lyudmila Trut bred wild silver foxes for tameness, and within a few generations they produced friendly foxes with floppy ears and curly tails — a pattern scientists call 'domestication syndrome'.",
+    "House mice may have moved into human settlements 15,000 years ago, according to zooarchaeologist Lior Weissbrod.",
+    "Researcher Anja Guenther tested mice with seven food puzzles and found that the subspecies living longest with humans solved them best.",
+    "Fruit flies show the opposite: after 50-100 years in laboratories, lab strains are much less active than wild flies."
+  ],
+  "questions": [
+    {
+      "question": "What did the tamer junglefowl do after 11 generations?",
+      "options": [
+        "They walked up to people and pecked their shoes.",
+        "They flew away whenever people came near.",
+        "They laid smaller eggs than wild birds.",
+        "They solved food puzzles better than mice."
+      ],
+      "answer": "They walked up to people and pecked their shoes."
+    },
+    {
+      "question": "Besides becoming less afraid of humans, what change did Jensen's breeding produce in the junglefowl?",
+      "options": [
+        "They became more sociable and better at exploring.",
+        "They developed bigger brains and laid smaller eggs.",
+        "They became less sociable and avoided exploring.",
+        "They became less active after living in laboratories."
+      ],
+      "answer": "They became more sociable and better at exploring."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210805-the-animals-changed-by-proximity-to-humans"
+}

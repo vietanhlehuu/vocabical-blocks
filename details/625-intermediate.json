@@ -1,0 +1,41 @@
+{
+  "title": "The Norwegian library with unreadable books",
+  "introduction": null,
+  "language": "en",
+  "main_content": "One Sunday in 2022, more than 200 people walked through a forest north of Oslo, Norway, to watch an unusual ceremony. It was part of the Future Library, a 100-year art project started by Scottish artist Katie Paterson in 2014. Each year until 2113, one well-known writer hands over a secret manuscript. Margaret Atwood wrote the first one, and other writers include David Mitchell, Elif Shafak, Han Kang, and Ocean Vuong. This year, Tsitsi Dangarembga and Karl Ove Knausgaard added their stories. In 2114, all the manuscripts will finally be published. Until then, they sit in locked glass drawers in a wooden room called the Silent Room, inside Oslo's main public library. The paper will come from spruce trees planted in the forest, which are now only about 1m (3ft) tall. Almost no one alive today will ever read these books, and that is the point: the project asks people to think about what we leave behind for future generations.",
+  "sentences": [
+    "One Sunday in 2022, more than 200 people walked through a forest north of Oslo, Norway, to watch an unusual ceremony.",
+    "It was part of the Future Library, a 100-year art project started by Scottish artist Katie Paterson in 2014.",
+    "Each year until 2113, one well-known writer hands over a secret manuscript.",
+    "Margaret Atwood wrote the first one, and other writers include David Mitchell, Elif Shafak, Han Kang, and Ocean Vuong.",
+    "This year, Tsitsi Dangarembga and Karl Ove Knausgaard added their stories.",
+    "In 2114, all the manuscripts will finally be published.",
+    "Until then, they sit in locked glass drawers in a wooden room called the Silent Room, inside Oslo's main public library.",
+    "The paper will come from spruce trees planted in the forest, which are now only about 1m (3ft) tall.",
+    "Almost no one alive today will ever read these books, and that is the point: the project asks people to think about what we leave behind for future generations."
+  ],
+  "questions": [
+    {
+      "question": "What will the spruce trees eventually become?",
+      "options": [
+        "Paper for the books",
+        "Locked glass drawers",
+        "Famous writers",
+        "Library rooms"
+      ],
+      "answer": "Paper for the books"
+    },
+    {
+      "question": "Why will almost no one alive today ever read the Future Library books?",
+      "options": [
+        "The books will be printed in a different country",
+        "The manuscripts will remain secret until 2114",
+        "The forest will be closed to all visitors",
+        "The writers will destroy their stories after one year"
+      ],
+      "answer": "The manuscripts will remain secret until 2114"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220630-the-norwegian-library-with-unreadable-books"
+}

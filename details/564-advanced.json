@@ -1,0 +1,53 @@
+{
+  "title": "Is air pollution causing us to lose our sense of smell?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Smell shapes how we taste, socialize, and recall the past, yet it may have been eroding for years because of something many of us barely notice: the air we breathe. Rhinologist Murugappan Ramanathan Jr of the Johns Hopkins School of Medicine wondered why so many patients arrived with anosmia, or total smell loss. With environmental epidemiologist Zhenyu Zhang, who mapped historic pollution in Baltimore, he ran a case-control study of 2,690 hospital patients over four years. Roughly 20% had anosmia, and most didn't smoke. Levels of PM2.5 — combustion particles from vehicles, power stations, and homes — were significantly higher where those patients lived, and the association survived adjustment for age, sex, race/ethnicity, body mass index, alcohol, and tobacco use. His data suggest a sustained-exposure risk increase of 1.6 to 1.7-fold, echoing a 2006 Mexican study and newer work in Brescia, Italy, and São Paulo, Brazil. Two mechanisms are plausible: nanoparticles slipping through the skull's tiny openings into the brain — Barbara Maher's Lancaster University team found road-like metal particles in human brain tissue in 2016 — or chronic inflammation wearing down exposed nasal nerves, like coastal erosion. Notably, none of the Hopkins patients lived in hotspots; many lived in leafy areas of Maryland, suggesting that even modest levels could do damage over enough time. In Stockholm, Ingrid Ekström of the Karolinska Institute tested 3,363 adults aged 60 and over with 16 scented sniffing sticks and found a strong correlation between pollution readings and poorer smell — striking, since Stockholm averages just 4.2 µg/m3, under the WHO guideline of 5 set in 2021, while Islamabad sits at 41.1 µg/m3 and Bloemfontein at 42.3 µg/m3. The stakes reach beyond dinner tasting bland: nearly 90% of diagnosed Alzheimer's patients have anosmia, metal nanoparticles have been tied to senile plaques, and one study of 3,005 US adults aged 57 to 85 found those with anosmia were four times more likely to die within five years. Ramanathan wants tight regulation of traffic pollution and waste incinerators; Ekström notes winter wood burning is rising in Stockholm as residents move off Russian gas, but insists both low-level pollution and olfactory impairment should be taken far more seriously.",
+  "sentences": [
+    "Smell shapes how we taste, socialize, and recall the past, yet it may have been eroding for years because of something many of us barely notice: the air we breathe.",
+    "Rhinologist Murugappan Ramanathan Jr of the Johns Hopkins School of Medicine wondered why so many patients arrived with anosmia, or total smell loss.",
+    "With environmental epidemiologist Zhenyu Zhang, who mapped historic pollution in Baltimore, he ran a case-control study of 2,690 hospital patients over four years.",
+    "Roughly 20% had anosmia, and most didn't smoke.",
+    "Levels of PM2.5 — combustion particles from vehicles, power stations, and homes — were significantly higher where those patients lived, and the association survived adjustment for age, sex, race/ethnicity, body mass index, alcohol, and tobacco use.",
+    "His data suggest a sustained-exposure risk increase of 1.6 to 1.7-fold, echoing a 2006 Mexican study and newer work in Brescia, Italy, and São Paulo, Brazil.",
+    "Two mechanisms are plausible: nanoparticles slipping through the skull's tiny openings into the brain — Barbara Maher's Lancaster University team found road-like metal particles in human brain tissue in 2016 — or chronic inflammation wearing down exposed nasal nerves, like coastal erosion.",
+    "Notably, none of the Hopkins patients lived in hotspots; many lived in leafy areas of Maryland, suggesting that even modest levels could do damage over enough time.",
+    "In Stockholm, Ingrid Ekström of the Karolinska Institute tested 3,363 adults aged 60 and over with 16 scented sniffing sticks and found a strong correlation between pollution readings and poorer smell — striking, since Stockholm averages just 4.2 µg/m3, under the WHO guideline of 5 set in 2021, while Islamabad sits at 41.1 µg/m3 and Bloemfontein at 42.3 µg/m3.",
+    "The stakes reach beyond dinner tasting bland: nearly 90% of diagnosed Alzheimer's patients have anosmia, metal nanoparticles have been tied to senile plaques, and one study of 3,005 US adults aged 57 to 85 found those with anosmia were four times more likely to die within five years.",
+    "Ramanathan wants tight regulation of traffic pollution and waste incinerators; Ekström notes winter wood burning is rising in Stockholm as residents move off Russian gas, but insists both low-level pollution and olfactory impairment should be taken far more seriously."
+  ],
+  "questions": [
+    {
+      "question": "What did doctors find about the patients' ability to smell?",
+      "options": [
+        "About 20% could not smell, and most of them did not smoke.",
+        "About 20% smoked, and all of them could smell normally.",
+        "Most patients could not smell because they smoked.",
+        "Only a few patients had problems with their sense of smell."
+      ],
+      "answer": "About 20% could not smell, and most of them did not smoke."
+    },
+    {
+      "question": "Why were the higher PM2.5 levels in the patients' neighborhoods concerning, even though the patients did not live in pollution hotspots?",
+      "options": [
+        "Because even low levels may cause harm over time.",
+        "Because all the patients lived next to power stations.",
+        "Because the study showed that only very high pollution causes smell loss.",
+        "Because the patients had all been exposed to pollution for exactly four years."
+      ],
+      "answer": "Because even low levels may cause harm over time."
+    },
+    {
+      "question": "What broader conclusion is best supported by the combined findings from Baltimore and Stockholm?",
+      "options": [
+        "Olfactory impairment may develop even with modest, long-term pollution exposure, so low pollution levels should not be dismissed.",
+        "Only people living in major pollution hotspots are likely to develop smell loss.",
+        "Stockholm's air is more dangerous than Islamabad's because it is below the WHO guideline.",
+        "Smell loss is caused only by smoking and cannot be related to dementia."
+      ],
+      "answer": "Olfactory impairment may develop even with modest, long-term pollution exposure, so low pollution levels should not be dismissed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230220-is-air-pollution-causing-us-to-lose-our-sense-of-smell"
+}

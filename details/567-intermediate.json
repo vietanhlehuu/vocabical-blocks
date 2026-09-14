@@ -1,0 +1,42 @@
+{
+  "title": "Will we ever be able to predict earthquakes?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 6 February 2023, a 7.8 magnitude earthquake struck south-eastern Turkey in the early hours, while most victims were asleep. A few hours later, a second quake of magnitude 7.5 hit the same region, and thousands of lives were lost. The quakes were relatively shallow, which made the shaking especially severe. Since the 1960s, geologists have tried to predict earthquakes with little success. Chris Marone, a professor at Sapienza University of Rome and Penn State, explains the problem: the Earth is constantly rumbling, and human noise like traffic and building work makes it hard to pick out clear signals. Instead of predictions, scientists make \"hazard maps\" that show the chance of a quake over several years — useful for planning better buildings, but not for warnings that let people evacuate. Researchers are now testing artificial intelligence, which can search huge amounts of past data for patterns. Marone's team has spent five years creating \"labquakes\" with granite blocks, and they can predict when these lab faults will fail. But moving that skill to real fault zones is much harder. He says there has not been a big breakthrough yet.",
+  "sentences": [
+    "On 6 February 2023, a 7.8 magnitude earthquake struck south-eastern Turkey in the early hours, while most victims were asleep.",
+    "A few hours later, a second quake of magnitude 7.5 hit the same region, and thousands of lives were lost.",
+    "The quakes were relatively shallow, which made the shaking especially severe.",
+    "Since the 1960s, geologists have tried to predict earthquakes with little success.",
+    "Chris Marone, a professor at Sapienza University of Rome and Penn State, explains the problem: the Earth is constantly rumbling, and human noise like traffic and building work makes it hard to pick out clear signals.",
+    "Instead of predictions, scientists make \"hazard maps\" that show the chance of a quake over several years — useful for planning better buildings, but not for warnings that let people evacuate.",
+    "Researchers are now testing artificial intelligence, which can search huge amounts of past data for patterns.",
+    "Marone's team has spent five years creating \"labquakes\" with granite blocks, and they can predict when these lab faults will fail.",
+    "But moving that skill to real fault zones is much harder.",
+    "He says there has not been a big breakthrough yet."
+  ],
+  "questions": [
+    {
+      "question": "What was the magnitude of the first earthquake in February 2023?",
+      "options": [
+        "7.8",
+        "7.5",
+        "6.0",
+        "8.5"
+      ],
+      "answer": "7.8"
+    },
+    {
+      "question": "Why was the shaking from the earthquakes especially severe in the affected region?",
+      "options": [
+        "The quakes were relatively shallow.",
+        "The quakes lasted for several weeks.",
+        "The region had no buildings or roads.",
+        "Scientists had predicted the exact time."
+      ],
+      "answer": "The quakes were relatively shallow."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230213-the-uncertain-science-of-predicting-earthquakes"
+}

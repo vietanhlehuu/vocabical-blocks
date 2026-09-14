@@ -1,0 +1,43 @@
+{
+  "title": "The long distance harm to health caused by wildfires",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wildfire smoke doesn't just harm the places that burn. It can travel thousands of miles and affect people far from any fire. Since the start of 2020, Russia has seen an estimated 19 million hectares consumed by wildfires. In early 2020, Australia suffered its worst wildfire season in its history: 33 people died, thousands of homes were destroyed, and about three billion animals were killed or displaced. Large fires push smoke as high as 14 miles into the atmosphere, where winds carry it across oceans and continents. Smoke from Siberia reached Alaska and Seattle, and smoke from Canada has crossed the Atlantic to Europe. The main danger is particulate matter, especially tiny particles called PM2.5, which are more than 30 times smaller than a human hair and can pass from the lungs into the blood. During Australia's bushfires, hospital admissions for breathing problems rose 34% in New South Wales. A study in the western US found a 7.2% increase in respiratory hospital admissions on smoky days. Worryingly, research in Greece suggests the particles become more toxic as they age in the air, possibly up to four times as toxic after a few days. Experts estimate wildfire smoke causes over 339,000 premature deaths worldwide each year.",
+  "sentences": [
+    "Wildfire smoke doesn't just harm the places that burn.",
+    "It can travel thousands of miles and affect people far from any fire.",
+    "Since the start of 2020, Russia has seen an estimated 19 million hectares consumed by wildfires.",
+    "In early 2020, Australia suffered its worst wildfire season in its history: 33 people died, thousands of homes were destroyed, and about three billion animals were killed or displaced.",
+    "Large fires push smoke as high as 14 miles into the atmosphere, where winds carry it across oceans and continents.",
+    "Smoke from Siberia reached Alaska and Seattle, and smoke from Canada has crossed the Atlantic to Europe.",
+    "The main danger is particulate matter, especially tiny particles called PM2.5, which are more than 30 times smaller than a human hair and can pass from the lungs into the blood.",
+    "During Australia's bushfires, hospital admissions for breathing problems rose 34% in New South Wales.",
+    "A study in the western US found a 7.2% increase in respiratory hospital admissions on smoky days.",
+    "Worryingly, research in Greece suggests the particles become more toxic as they age in the air, possibly up to four times as toxic after a few days.",
+    "Experts estimate wildfire smoke causes over 339,000 premature deaths worldwide each year."
+  ],
+  "questions": [
+    {
+      "question": "In 2020, how many hectares did wildfires burn in Russia?",
+      "options": [
+        "19 million hectares",
+        "3 billion hectares",
+        "14 miles",
+        "339,000 hectares"
+      ],
+      "answer": "19 million hectares"
+    },
+    {
+      "question": "Why can smoke from large wildfires affect people across oceans and continents?",
+      "options": [
+        "The smoke rises high into the atmosphere, and winds carry it across long distances.",
+        "People travel to burning forests and bring the smoke home with them.",
+        "Rain changes the smoke into a gas that moves under the oceans.",
+        "The fires burn only near major cities on every continent."
+      ],
+      "answer": "The smoke rises high into the atmosphere, and winds carry it across long distances."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200821-how-wildfire-pollution-may-be-harming-your-health"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "This 123-year-old air-con system has lessons for managing today's sweltering heat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1903, Belfast's Royal Victoria Hospital installed a brick-and-iron air conditioning system that made it one of the first mechanically air-conditioned public buildings anywhere. A six-blade fan drew air over coconut fiber ropes moistened with cool water, then along a 150m-long (490ft) corridor with a sloping floor and into the wards through hidden ducts, holding them at 18C while doctors reported 26C (80F) outside. Pollution from factories and mills was, as the article's history records, diabolical, so the wet ropes also filtered out coal dust and soot — part of a deliberate effort to create a hygienic environment. That history matters now that heatwaves are intensifying. One study estimates air conditioning averts about 195,000 deaths a year globally among people older than 65, and in hospitals it can cut the risk of patients dying by up to 40% during extreme heat. The 2003 European heatwave, which killed more than 20,000 people, offered a stark example: retired Paris intensive care doctor Benoît Misset co-authored a study of over 340 heatstroke patients across 80 French units, finding those managed without air conditioning had a 76% increased risk of death. Cities are responding — a khus-curtained cooling station in Jodhpur lowers indoor temperatures by up to 12C (22F), Spain announced a national climate shelter network, London published a map of reliably cool buildings, and France recently earmarked €100m (£86m/$114m) for 30,000 units for healthcare facilities. Yet the caveats are real. Air conditioning already consumes 7% of the world's electricity and produces 2.7% of global CO2 emissions from fossil fuels and industry; some research suggests its energy demand could emit more warming gases than the United States by 2050, and some refrigerants are thousands of times more potent than CO2. Environmental engineer Catherine Noakes argues passive measures alone no longer cut it in cities, though electric fans stop working above roughly 40C (104F) and can spread airborne pathogens. Even the Royal Victoria Hospital isn't fully air conditioned — it's simply too expensive — but the preserved original system stands as proof of why cooling matters.",
+  "sentences": [
+    "In 1903, Belfast's Royal Victoria Hospital installed a brick-and-iron air conditioning system that made it one of the first mechanically air-conditioned public buildings anywhere.",
+    "A six-blade fan drew air over coconut fiber ropes moistened with cool water, then along a 150m-long (490ft) corridor with a sloping floor and into the wards through hidden ducts, holding them at 18C while doctors reported 26C (80F) outside.",
+    "Pollution from factories and mills was, as the article's history records, diabolical, so the wet ropes also filtered out coal dust and soot — part of a deliberate effort to create a hygienic environment.",
+    "That history matters now that heatwaves are intensifying.",
+    "One study estimates air conditioning averts about 195,000 deaths a year globally among people older than 65, and in hospitals it can cut the risk of patients dying by up to 40% during extreme heat.",
+    "The 2003 European heatwave, which killed more than 20,000 people, offered a stark example: retired Paris intensive care doctor Benoît Misset co-authored a study of over 340 heatstroke patients across 80 French units, finding those managed without air conditioning had a 76% increased risk of death.",
+    "Cities are responding — a khus-curtained cooling station in Jodhpur lowers indoor temperatures by up to 12C (22F), Spain announced a national climate shelter network, London published a map of reliably cool buildings, and France recently earmarked €100m (£86m/$114m) for 30,000 units for healthcare facilities.",
+    "Yet the caveats are real.",
+    "Air conditioning already consumes 7% of the world's electricity and produces 2.7% of global CO2 emissions from fossil fuels and industry; some research suggests its energy demand could emit more warming gases than the United States by 2050, and some refrigerants are thousands of times more potent than CO2.",
+    "Environmental engineer Catherine Noakes argues passive measures alone no longer cut it in cities, though electric fans stop working above roughly 40C (104F) and can spread airborne pathogens.",
+    "Even the Royal Victoria Hospital isn't fully air conditioned — it's simply too expensive — but the preserved original system stands as proof of why cooling matters."
+  ],
+  "questions": [
+    {
+      "question": "What did the giant red fan pull air over?",
+      "options": [
+        "Ropes made from coconut fiber",
+        "A row of metal pipes",
+        "Wet cotton blankets",
+        "Large blocks of ice"
+      ],
+      "answer": "Ropes made from coconut fiber"
+    },
+    {
+      "question": "Why did the wet coconut-fiber ropes help make the air cleaner as it traveled to the wards?",
+      "options": [
+        "They trapped soot from the polluted city air.",
+        "They produced fresh oxygen inside the hospital.",
+        "They prevented all germs from entering the building.",
+        "They removed the heat by absorbing sunlight."
+      ],
+      "answer": "They trapped soot from the polluted city air."
+    },
+    {
+      "question": "Which statement best captures the article’s overall message about air conditioning and other cooling measures?",
+      "options": [
+        "Cooling can save lives and is increasingly necessary during heatwaves, but air conditioning brings serious energy, emissions and cost trade-offs, so cities need a range of solutions.",
+        "Air conditioning is the only reliable response to extreme heat, and its environmental and financial costs are too small to matter.",
+        "Passive cooling methods have completely replaced mechanical air conditioning because they work well at every temperature.",
+        "The main purpose of air conditioning is to remove urban pollution, while protecting people from heat is only a minor benefit."
+      ],
+      "answer": "Cooling can save lives and is increasingly necessary during heatwaves, but air conditioning brings serious energy, emissions and cost trade-offs, so cities need a range of solutions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260709-this-belfast-hospital-pioneered-air-con-for-the-public-in-1903"
+}

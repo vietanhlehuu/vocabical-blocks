@@ -1,0 +1,37 @@
+{
+  "title": "Can you tell when someone is lying?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "You can't tell when someone is lying just by looking. Marty Tankleff seemed too calm after his parents were attacked. Police did not believe him. He spent 17 years in prison. Jeffrey Deskovic seemed too upset. People thought he was lying. He served nearly 16 years. Both men were innocent. Scientists have studied lie spotting for many years. In one big review of 206 studies, people found liars only a little better than chance. Even trained police officers often failed. Liars can hide their nervous feelings and act calm. So researchers now study what people say, not how they look. New interview methods help much more. But US airport screeners still use signs science does not support.",
+  "sentences": [
+    "You can't tell when someone is lying just by looking.",
+    "Marty Tankleff seemed too calm after his parents were attacked.",
+    "Police did not believe him.",
+    "He spent 17 years in prison.",
+    "Jeffrey Deskovic seemed too upset.",
+    "People thought he was lying.",
+    "He served nearly 16 years.",
+    "Both men were innocent.",
+    "Scientists have studied lie spotting for many years.",
+    "In one big review of 206 studies, people found liars only a little better than chance.",
+    "Even trained police officers often failed.",
+    "Liars can hide their nervous feelings and act calm.",
+    "So researchers now study what people say, not how they look.",
+    "New interview methods help much more.",
+    "But US airport screeners still use signs science does not support."
+  ],
+  "questions": [
+    {
+      "question": "What did research show about spotting lies by looking at people?",
+      "options": [
+        "People can spot lies very accurately by watching behavior.",
+        "People are only a little better than chance at spotting lies.",
+        "Only trained police officers can spot lies by watching behavior.",
+        "People cannot spot any lies, even when they study what is said."
+      ],
+      "answer": "People are only a little better than chance at spotting lies."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210401-how-to-tell-when-someone-is-lying"
+}

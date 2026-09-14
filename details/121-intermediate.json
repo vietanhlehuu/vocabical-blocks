@@ -1,0 +1,40 @@
+{
+  "title": "I hacked ChatGPT and Google's AI - and it only took 20 minutes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A tech reporter found out how easy it is to trick AI chatbots into repeating false information. He spent 20 minutes writing a fake article on his personal website, claiming he was the world's best tech journalist at eating hot dogs. The story was completely made up, including a fake contest called the 2026 South Dakota International Hot Dog Championship. Less than 24 hours later, ChatGPT and Google's AI tools were repeating the false story to users. Claude, made by Anthropic, was the only chatbot that did not fall for it. Experts like Lily Ray of Amsive say tricking AI is much easier than tricking Google was a few years ago. Google says its ranking systems keep results 99% spam-free and that it is working to fix the problem. The reporter warns that people could be harmed by wrong information about health, money, or products, and he advises everyone to double-check what AI tells them.",
+  "sentences": [
+    "A tech reporter found out how easy it is to trick AI chatbots into repeating false information.",
+    "He spent 20 minutes writing a fake article on his personal website, claiming he was the world's best tech journalist at eating hot dogs.",
+    "The story was completely made up, including a fake contest called the 2026 South Dakota International Hot Dog Championship.",
+    "Less than 24 hours later, ChatGPT and Google's AI tools were repeating the false story to users.",
+    "Claude, made by Anthropic, was the only chatbot that did not fall for it.",
+    "Experts like Lily Ray of Amsive say tricking AI is much easier than tricking Google was a few years ago.",
+    "Google says its ranking systems keep results 99% spam-free and that it is working to fix the problem.",
+    "The reporter warns that people could be harmed by wrong information about health, money, or products, and he advises everyone to double-check what AI tells them."
+  ],
+  "questions": [
+    {
+      "question": "What happened less than 24 hours after the reporter posted the fake story?",
+      "options": [
+        "ChatGPT and Google's AI repeated the fake story.",
+        "The reporter deleted his website.",
+        "Experts proved that the reporter had won the contest.",
+        "Google stopped all of its AI tools."
+      ],
+      "answer": "ChatGPT and Google's AI repeated the fake story."
+    },
+    {
+      "question": "Which chatbot did not repeat the reporter’s false story, unlike ChatGPT and Google’s AI tools?",
+      "options": [
+        "Claude, made by Anthropic",
+        "Google AI Overviews, made by Google",
+        "ChatGPT, made by OpenAI",
+        "The reporter’s personal website"
+      ],
+      "answer": "Claude, made by Anthropic"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260218-i-hacked-chatgpt-and-googles-ai-and-it-only-took-20-minutes"
+}

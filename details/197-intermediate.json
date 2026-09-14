@@ -1,0 +1,44 @@
+{
+  "title": "Should we all be taking vitamin supplements?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Vitamin supplements are big business. The market is worth about $32.7bn (£24.2bn), and over 74% of Americans say they take them. Yet scientists disagree about whether the pills help. The best source of vitamins is a healthy diet with vegetables, fruits, grains, nuts, dairy, and fish. But many people don't eat that way. Bess Dawson-Hughes, a scientist at Tufts University, says the average American eats only half the recommended fruits and vegetables. Taking huge amounts of vitamins can be dangerous. Too much vitamin D can cause seizures, coma, and even death, and large doses of beta-carotene may raise the risk of lung cancer, especially in smokers. Still, some research is positive. In JoAnn Manson's Vital trial with more than 25,000 US adults, people who took vitamin D for two years or more had a 25% reduction in cancer deaths. A daily multivitamin was linked to 60% less cognitive decline over three years in her Cosmos trial. Experts say most people don't need pills, but pregnant women, older adults, and people who eat little fish may benefit.",
+  "sentences": [
+    "Vitamin supplements are big business.",
+    "The market is worth about $32.7bn (£24.2bn), and over 74% of Americans say they take them.",
+    "Yet scientists disagree about whether the pills help.",
+    "The best source of vitamins is a healthy diet with vegetables, fruits, grains, nuts, dairy, and fish.",
+    "But many people don't eat that way.",
+    "Bess Dawson-Hughes, a scientist at Tufts University, says the average American eats only half the recommended fruits and vegetables.",
+    "Taking huge amounts of vitamins can be dangerous.",
+    "Too much vitamin D can cause seizures, coma, and even death, and large doses of beta-carotene may raise the risk of lung cancer, especially in smokers.",
+    "Still, some research is positive.",
+    "In JoAnn Manson's Vital trial with more than 25,000 US adults, people who took vitamin D for two years or more had a 25% reduction in cancer deaths.",
+    "A daily multivitamin was linked to 60% less cognitive decline over three years in her Cosmos trial.",
+    "Experts say most people don't need pills, but pregnant women, older adults, and people who eat little fish may benefit."
+  ],
+  "questions": [
+    {
+      "question": "What does the easy summary say about most people and vitamin pills?",
+      "options": [
+        "Most people do not need vitamin pills.",
+        "Most people must take vitamin pills every day.",
+        "Most people should stop eating foods with vitamins.",
+        "Most people need vitamin pills instead of healthy food."
+      ],
+      "answer": "Most people do not need vitamin pills."
+    },
+    {
+      "question": "In JoAnn Manson's Vital trial, what happened to people who took vitamin D for two years or more?",
+      "options": [
+        "Their cancer deaths fell by 25%.",
+        "Their risk of fractures fell by 25%.",
+        "Their risk of lung cancer rose by 25%.",
+        "Their cognitive decline fell by 25%."
+      ],
+      "answer": "Their cancer deaths fell by 25%."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250811-should-we-all-be-taking-vitamin-supplements"
+}

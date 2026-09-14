@@ -1,0 +1,42 @@
+{
+  "title": "When rockets go wrong – protecting the environment from catastrophe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Space launches are happening more often, and the rockets keep getting bigger. But what happens when a launch fails? On 20 April 2023, SpaceX's huge Starship rocket exploded over Texas just under four minutes into a planned 90-minute flight. The blast destroyed the launchpad and threw sand, soil, metal, and concrete as far as 10km (6.2 miles) away. Luckily, no one was hurt, but local radio reported ash falling on nearby towns, and wreckage covered protected areas full of migratory birds. More questions came after Blue Origin's New Glenn rocket exploded during an engine test on 28 May 2026. Groups like the National Parks Conservation Association worry that new launchpads are getting closer to protected wilderness. They point to places like Cape Canaveral in Florida, home to manatees, sea turtles, and bald eagles. Nasa, which has monitored launches there for more than 40 years, says damage from 135 shuttle launches was mostly small and temporary. Still, conservationists want stronger testing before rockets lift off near sensitive habitats.",
+  "sentences": [
+    "Space launches are happening more often, and the rockets keep getting bigger.",
+    "But what happens when a launch fails?",
+    "On 20 April 2023, SpaceX's huge Starship rocket exploded over Texas just under four minutes into a planned 90-minute flight.",
+    "The blast destroyed the launchpad and threw sand, soil, metal, and concrete as far as 10km (6.2 miles) away.",
+    "Luckily, no one was hurt, but local radio reported ash falling on nearby towns, and wreckage covered protected areas full of migratory birds.",
+    "More questions came after Blue Origin's New Glenn rocket exploded during an engine test on 28 May 2026.",
+    "Groups like the National Parks Conservation Association worry that new launchpads are getting closer to protected wilderness.",
+    "They point to places like Cape Canaveral in Florida, home to manatees, sea turtles, and bald eagles.",
+    "Nasa, which has monitored launches there for more than 40 years, says damage from 135 shuttle launches was mostly small and temporary.",
+    "Still, conservationists want stronger testing before rockets lift off near sensitive habitats."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the launchpad when SpaceX's Starship rocket exploded in Texas in 2023?",
+      "options": [
+        "It was damaged.",
+        "It was moved to Florida.",
+        "It was protected by a new wall.",
+        "It was not affected."
+      ],
+      "answer": "It was damaged."
+    },
+    {
+      "question": "Why do conservationists want stronger testing before rockets launch near sensitive habitats?",
+      "options": [
+        "Because launch failures can scatter debris and damage protected habitats.",
+        "Because rockets cannot fly in Florida's weather.",
+        "Because every launch has already killed many people.",
+        "Because protected areas need more launchpads for tourism."
+      ],
+      "answer": "Because launch failures can scatter debris and damage protected habitats."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240627-the-environmental-cost-of-rocket-launches"
+}

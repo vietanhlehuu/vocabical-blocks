@@ -1,0 +1,53 @@
+{
+  "title": "Why sunscreen is not enough to prevent sunburns",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Australia's experience shows why sun protection has to start early: research indicates that sun exposure during the first 20 years of life largely shapes skin cancer risk, and a single blistering sunburn in childhood or adolescence doubles the odds of developing melanoma later. With prevalence roughly double that of the UK and US because of its intense sun, Australia records some of the world's highest skin cancer rates — melanoma rates are 10 times higher in Australian women than European women, and 20 times higher in men — and globally the disease was diagnosed in 6.7 million people in 2019, killing 118,000. The country's answer was the SunSmart campaign, launched in 1981 around the memorable \"slip on a shirt, slop on sunscreen and slap on a hat.\" Its crucial message is that sunscreen alone is not enough; clothing, shade, broad-brimmed hats, and sunglasses matter too. Melanoma rates have declined since the 1980s among Victorians under 60 and Australians under 50, though experts like Phil Barker warn the message must keep reaching new generations — recent data showed summer 2018-19 had the second-highest number of sunburn cases at Victorian emergency departments since 2004, with half involving children and teens. Radiation scientist Stuart Henderson calls sunscreen \"not a suit of armor,\" better treated as a last resort. Practical details count: SPF 30 or above, applied 20 minutes before going out, roughly seven teaspoons for an adult body, reapplied every two hours, and stored below 30C (86F). Aerosol sprays fare poorly — one study found 28% to 93% of aerosol sunscreen was lost in winds of 20 km/h (about 12 mph). Meanwhile, researchers at Queensland University of Technology tested UV-detecting stickers at the 2017 Ashes cricket match in Brisbane; 428 people took part, and 80% of sticker users reapplied sunscreen versus 68% in the control group, though 39 still got sunburned. Newer ideas include a free WHO SunSmart Global UV app and \"next generation\" sunscreens Barker expects by 2026. Complete avoidance isn't the goal, either: sunlight helps the body make vitamin D, and outdoor time may protect children from short-sightedness.",
+  "sentences": [
+    "Australia's experience shows why sun protection has to start early: research indicates that sun exposure during the first 20 years of life largely shapes skin cancer risk, and a single blistering sunburn in childhood or adolescence doubles the odds of developing melanoma later.",
+    "With prevalence roughly double that of the UK and US because of its intense sun, Australia records some of the world's highest skin cancer rates — melanoma rates are 10 times higher in Australian women than European women, and 20 times higher in men — and globally the disease was diagnosed in 6.7 million people in 2019, killing 118,000.",
+    "The country's answer was the SunSmart campaign, launched in 1981 around the memorable \"slip on a shirt, slop on sunscreen and slap on a hat.\"",
+    "Its crucial message is that sunscreen alone is not enough; clothing, shade, broad-brimmed hats, and sunglasses matter too.",
+    "Melanoma rates have declined since the 1980s among Victorians under 60 and Australians under 50, though experts like Phil Barker warn the message must keep reaching new generations — recent data showed summer 2018-19 had the second-highest number of sunburn cases at Victorian emergency departments since 2004, with half involving children and teens.",
+    "Radiation scientist Stuart Henderson calls sunscreen \"not a suit of armor,\" better treated as a last resort.",
+    "Practical details count: SPF 30 or above, applied 20 minutes before going out, roughly seven teaspoons for an adult body, reapplied every two hours, and stored below 30C (86F).",
+    "Aerosol sprays fare poorly — one study found 28% to 93% of aerosol sunscreen was lost in winds of 20 km/h (about 12 mph).",
+    "Meanwhile, researchers at Queensland University of Technology tested UV-detecting stickers at the 2017 Ashes cricket match in Brisbane; 428 people took part, and 80% of sticker users reapplied sunscreen versus 68% in the control group, though 39 still got sunburned.",
+    "Newer ideas include a free WHO SunSmart Global UV app and \"next generation\" sunscreens Barker expects by 2026.",
+    "Complete avoidance isn't the goal, either: sunlight helps the body make vitamin D, and outdoor time may protect children from short-sightedness."
+  ],
+  "questions": [
+    {
+      "question": "When should an adult put on sunscreen before going outside?",
+      "options": [
+        "20 minutes before going outside",
+        "Only after getting a sunburn",
+        "Once a week",
+        "Only when staying in the shade"
+      ],
+      "answer": "20 minutes before going outside"
+    },
+    {
+      "question": "Why does Australia have one of the highest skin cancer rates in the world?",
+      "options": [
+        "Because its sun is especially intense",
+        "Because people there never use sunscreen",
+        "Because its skin cancer campaign began in 1981",
+        "Because its rate is lower than the rates in the UK and US"
+      ],
+      "answer": "Because its sun is especially intense"
+    },
+    {
+      "question": "What conclusion about sun-protection education is best supported by melanoma rates declining while recent data still show a very high number of sunburn cases among children and teenagers?",
+      "options": [
+        "Sun protection is no longer important because melanoma rates have fallen",
+        "Sunscreen alone has solved the problem for most young people",
+        "The message is helping, but it must continue reaching new generations",
+        "Children and teenagers should completely avoid outdoor activities"
+      ],
+      "answer": "The message is helping, but it must continue reaching new generations"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220704-why-childhood-sunburns-are-so-dangerous"
+}

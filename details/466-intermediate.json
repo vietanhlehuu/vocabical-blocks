@@ -1,0 +1,42 @@
+{
+  "title": "Why you age slower on a plane (and other incredibly strange effects of relativity)",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1971, physicists Joseph Hafele and Richard Keating took atomic clocks on a commercial jet and flew twice around the world, first west and then east. Back in Washington DC, the traveling clocks disagreed with the ones that had stayed behind — travel itself had changed how time passed for them. This tested a core idea of Einstein's theory of relativity: time is not universal, and the faster you move, the slower it goes. The effect is small. After a flight from London to New York, your watch runs a ten-millionth of a second behind one left on the ground. Gravity plays a role too: farther from Earth's pull, time speeds up, which means your head is slightly older than your feet. GPS satellites 20,000km (12,400 miles) above Earth must account for this to work properly. Around black holes, these effects become dramatic. Someone falling toward a black hole would see events in the outside universe speed up, like a fast-forward movie, while watchers far away would see that person's clock run slower and slower near the event horizon (the point where nothing can escape). Inside, some people think, moving through time might become possible — but there would be no way out.",
+  "sentences": [
+    "In 1971, physicists Joseph Hafele and Richard Keating took atomic clocks on a commercial jet and flew twice around the world, first west and then east.",
+    "Back in Washington DC, the traveling clocks disagreed with the ones that had stayed behind — travel itself had changed how time passed for them.",
+    "This tested a core idea of Einstein's theory of relativity: time is not universal, and the faster you move, the slower it goes.",
+    "The effect is small.",
+    "After a flight from London to New York, your watch runs a ten-millionth of a second behind one left on the ground.",
+    "Gravity plays a role too: farther from Earth's pull, time speeds up, which means your head is slightly older than your feet.",
+    "GPS satellites 20,000km (12,400 miles) above Earth must account for this to work properly.",
+    "Around black holes, these effects become dramatic.",
+    "Someone falling toward a black hole would see events in the outside universe speed up, like a fast-forward movie, while watchers far away would see that person's clock run slower and slower near the event horizon (the point where nothing can escape).",
+    "Inside, some people think, moving through time might become possible — but there would be no way out."
+  ],
+  "questions": [
+    {
+      "question": "After a flight from London to New York, what happens to your watch?",
+      "options": [
+        "It falls behind by a ten-millionth of a second.",
+        "It gets ahead by one full second.",
+        "It stops working during the flight.",
+        "It shows exactly the same time as every clock on Earth."
+      ],
+      "answer": "It falls behind by a ten-millionth of a second."
+    },
+    {
+      "question": "Why must GPS satellites account for the effects of gravity?",
+      "options": [
+        "Gravity changes how quickly time passes at their height, so corrections are needed for GPS to work properly.",
+        "Gravity prevents satellites from flying more than 20,000km above Earth.",
+        "Gravity makes GPS satellites travel twice around the world before sending signals.",
+        "Gravity causes every clock on Earth to run at exactly the same speed."
+      ],
+      "answer": "Gravity changes how quickly time passes at their height, so corrections are needed for GPS to work properly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231117-time-dilation-planes-einstein-relativity-black-holes"
+}

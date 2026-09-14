@@ -1,0 +1,32 @@
+{
+  "title": "How decades-old PCs run space missions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Old spacecraft need old computers and hard work to stay alive. In 1996, Europe lost four Cluster satellites when a rocket blew up after just 39 seconds. New satellites went up later. They were built to last three years, but they have flown for 23 years. Their batteries stopped working, so teams turn them off and restart them twice a year. Other missions had problems too. Engineers fixed a telescope by slowing its spinning wheels. They also fixed a Mars spacecraft with software from an older mission. The two Voyager probes launched in 1977 and still send data. Someday the missions will end, but the Voyagers will fly for millions of years.",
+  "sentences": [
+    "Old spacecraft need old computers and hard work to stay alive.",
+    "In 1996, Europe lost four Cluster satellites when a rocket blew up after just 39 seconds.",
+    "New satellites went up later.",
+    "They were built to last three years, but they have flown for 23 years.",
+    "Their batteries stopped working, so teams turn them off and restart them twice a year.",
+    "Other missions had problems too.",
+    "Engineers fixed a telescope by slowing its spinning wheels.",
+    "They also fixed a Mars spacecraft with software from an older mission.",
+    "The two Voyager probes launched in 1977 and still send data.",
+    "Someday the missions will end, but the Voyagers will fly for millions of years."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the Cluster satellites' batteries?",
+      "options": [
+        "They stopped working.",
+        "They became stronger.",
+        "They were replaced every month.",
+        "They worked without problems."
+      ],
+      "answer": "They stopped working."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230815-the-ancient-tech-keeping-space-missions-alive"
+}

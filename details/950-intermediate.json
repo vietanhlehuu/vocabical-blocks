@@ -1,0 +1,43 @@
+{
+  "title": "The Cold War nuke that fried satellites",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1962, the UK mysteriously lost its first satellite, Ariel-1. The satellite was a joint project with the United States. It launched in April 1962 to study the upper atmosphere and X-rays from the Sun, and it worked perfectly until 13 July, when its signals suddenly stopped. Four days earlier, the US had exploded a 1.4 megaton nuclear warhead 400 kilometers (250 miles) above the Pacific Ocean in a test called Starfish Prime, the world's most powerful high-altitude nuclear test. The blast created an electromagnetic pulse (EMP) that disturbed radio communications around the world, blew out streetlights in Hawaii, and formed a new, temporary radiation belt around Earth. It was this radiation that damaged Ariel-1. A secret memo about the failure stayed locked away for 50 years. In it, science minister Lord Hailsham told Prime Minister Harold Macmillan that although the satellite was \"badly wounded,\" it was \"not quite dead,\" and it had already sent data for about a thousand hours. Hailsham also called for a test ban treaty. Today, defense expert Elizabeth Quintana says modern satellites are shielded against radiation, so a repeat of the test would have little extra effect. Cheaper tools, like $20 GPS jammers, are much easier ways to disrupt space systems.",
+  "sentences": [
+    "In 1962, the UK mysteriously lost its first satellite, Ariel-1.",
+    "The satellite was a joint project with the United States.",
+    "It launched in April 1962 to study the upper atmosphere and X-rays from the Sun, and it worked perfectly until 13 July, when its signals suddenly stopped.",
+    "Four days earlier, the US had exploded a 1.4 megaton nuclear warhead 400 kilometers (250 miles) above the Pacific Ocean in a test called Starfish Prime, the world's most powerful high-altitude nuclear test.",
+    "The blast created an electromagnetic pulse (EMP) that disturbed radio communications around the world, blew out streetlights in Hawaii, and formed a new, temporary radiation belt around Earth.",
+    "It was this radiation that damaged Ariel-1.",
+    "A secret memo about the failure stayed locked away for 50 years.",
+    "In it, science minister Lord Hailsham told Prime Minister Harold Macmillan that although the satellite was \"badly wounded,\" it was \"not quite dead,\" and it had already sent data for about a thousand hours.",
+    "Hailsham also called for a test ban treaty.",
+    "Today, defense expert Elizabeth Quintana says modern satellites are shielded against radiation, so a repeat of the test would have little extra effect.",
+    "Cheaper tools, like $20 GPS jammers, are much easier ways to disrupt space systems."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Ariel-1 on 13 July?",
+      "options": [
+        "It suddenly stopped sending signals.",
+        "It began sending signals from Mars.",
+        "It was moved to a higher orbit.",
+        "It started studying the oceans."
+      ],
+      "answer": "It suddenly stopped sending signals."
+    },
+    {
+      "question": "Why was Ariel-1 damaged shortly after the Starfish Prime test?",
+      "options": [
+        "The satellite ran out of fuel during its first flight.",
+        "The test created radiation that damaged the satellite.",
+        "The UK deliberately switched off the satellite.",
+        "The satellite was hit by a missile over the Pacific Ocean."
+      ],
+      "answer": "The test created radiation that damaged the satellite."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20150910-the-nuke-that-fried-satellites-with-terrifying-results"
+}

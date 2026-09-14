@@ -1,0 +1,40 @@
+{
+  "title": "Moon Race 2.0: Why so many nations and private companies are aiming for lunar landings",
+  "introduction": null,
+  "language": "en",
+  "main_content": "More than fifty years after the last Apollo mission, the Moon is a target again — and Nasa no longer has it to itself. So far, only five nations have landed there, and just 12 people, all American, have walked on its surface. China is one of the most ambitious players. After orbital missions in 2007 and 2010, it landed Chang'e 3 in 2013, reached the far side with Chang'e 4 six years later, and brought samples home with Chang'e 5 in 2020. Space journalist Andrew Jones says China openly aims to put two astronauts on the Moon before 2030, though changes to its Long March 9 rocket could push big missions into the early or mid-2030s. India became the fourth nation to land when Chandrayaan-3 touched down near the lunar south pole in August 2023, and Japan's Slim lander made it the fifth. Meanwhile, delays have pushed Nasa's Artemis landing to September 2026 at the earliest, which has revived talk of a \"Moon race\" between the US and China. Commercial companies are joining in as well: Astrobotic's Peregrine Mission 1 failed in January after losing propellant, leaving Intuitive Machines' IM-1, launched on February 15, potentially first in line.",
+  "sentences": [
+    "More than fifty years after the last Apollo mission, the Moon is a target again — and Nasa no longer has it to itself.",
+    "So far, only five nations have landed there, and just 12 people, all American, have walked on its surface.",
+    "China is one of the most ambitious players.",
+    "After orbital missions in 2007 and 2010, it landed Chang'e 3 in 2013, reached the far side with Chang'e 4 six years later, and brought samples home with Chang'e 5 in 2020.",
+    "Space journalist Andrew Jones says China openly aims to put two astronauts on the Moon before 2030, though changes to its Long March 9 rocket could push big missions into the early or mid-2030s.",
+    "India became the fourth nation to land when Chandrayaan-3 touched down near the lunar south pole in August 2023, and Japan's Slim lander made it the fifth.",
+    "Meanwhile, delays have pushed Nasa's Artemis landing to September 2026 at the earliest, which has revived talk of a \"Moon race\" between the US and China.",
+    "Commercial companies are joining in as well: Astrobotic's Peregrine Mission 1 failed in January after losing propellant, leaving Intuitive Machines' IM-1, launched on February 15, potentially first in line."
+  ],
+  "questions": [
+    {
+      "question": "How many people have walked on the Moon?",
+      "options": [
+        "12 people",
+        "5 people",
+        "50 people",
+        "203 people"
+      ],
+      "answer": "12 people"
+    },
+    {
+      "question": "Why might China's major infrastructure missions planned for 2030 move into the early or mid-2030s?",
+      "options": [
+        "Because China has stopped developing lunar spacecraft.",
+        "Because redesigns of the Long March 9 rocket could delay major missions.",
+        "Because no other country wants to land on the Moon.",
+        "Because China has already sent two astronauts to the Moon."
+      ],
+      "answer": "Because redesigns of the Long March 9 rocket could delay major missions."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240216-moon-race-20-why-so-many-nations-are-aiming-for-lunar-landings"
+}

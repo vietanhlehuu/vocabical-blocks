@@ -1,0 +1,52 @@
+{
+  "title": "The rocket tower being built in tropical jungle",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep in the tropical jungle of French Guiana, Europe is building what its engineers affectionately call a \"moveable Eiffel Tower\" — a 90-meter-high (297-foot) launch gantry for the continent's next rocket, Ariane 6. The spaceport at Kourou already serves three rockets, including Ariane 5, which has flown since 1996 and become the world's most consistently reliable satellite launcher despite a disastrous maiden flight. But riding an Ariane doesn't come cheap: launches cost roughly $100 million (£78 million), and competitors like Elon Musk's SpaceX undercut that by tens of millions. Ariane 6 — a 62-meter (204-foot) multi-stage rocket with 2.4 billion euros (£2.14 billion/$2.74 billion) in development funding from the European Space Agency — is designed to change that. Charlotte Beskow, head of Esa in Kourou, admits price isn't everything; Europe also wants independent access to space. Unlike its predecessor, Ariane 6 will be assembled horizontally, then hoisted into the tower, which rolls back on rails hours before launch — a proven approach borrowed from Ariane 4, Vega and Soyuz. Preparation time should drop from 35 days to just 12. The most impressive engineering, though, is underground: support structures reach some 30 meters deep, with twin 20-meter-wide tunnels channeling exhaust flames and the \"deluge\" of water that dampens vibrations and toxic fallout. With 600 workers across two shifts and the first launch targeted for 2020, schedule pressure is real, though engineer Frédéric Munos — this being his fifth launchpad — projects quiet confidence. Because French Guiana is remote, few will ever see an Ariane 6 lift off in person; Beskow hopes more visitors will one day make the trip — just remember one thing: watch out for the giant spiders.",
+  "sentences": [
+    "Deep in the tropical jungle of French Guiana, Europe is building what its engineers affectionately call a \"moveable Eiffel Tower\" — a 90-meter-high (297-foot) launch gantry for the continent's next rocket, Ariane 6.",
+    "The spaceport at Kourou already serves three rockets, including Ariane 5, which has flown since 1996 and become the world's most consistently reliable satellite launcher despite a disastrous maiden flight.",
+    "But riding an Ariane doesn't come cheap: launches cost roughly $100 million (£78 million), and competitors like Elon Musk's SpaceX undercut that by tens of millions.",
+    "Ariane 6 — a 62-meter (204-foot) multi-stage rocket with 2.4 billion euros (£2.14 billion/$2.74 billion) in development funding from the European Space Agency — is designed to change that.",
+    "Charlotte Beskow, head of Esa in Kourou, admits price isn't everything; Europe also wants independent access to space.",
+    "Unlike its predecessor, Ariane 6 will be assembled horizontally, then hoisted into the tower, which rolls back on rails hours before launch — a proven approach borrowed from Ariane 4, Vega and Soyuz.",
+    "Preparation time should drop from 35 days to just 12.",
+    "The most impressive engineering, though, is underground: support structures reach some 30 meters deep, with twin 20-meter-wide tunnels channeling exhaust flames and the \"deluge\" of water that dampens vibrations and toxic fallout.",
+    "With 600 workers across two shifts and the first launch targeted for 2020, schedule pressure is real, though engineer Frédéric Munos — this being his fifth launchpad — projects quiet confidence.",
+    "Because French Guiana is remote, few will ever see an Ariane 6 lift off in person; Beskow hopes more visitors will one day make the trip — just remember one thing: watch out for the giant spiders."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of Europe's new rocket?",
+      "options": [
+        "Ariane 6",
+        "Ariane 5",
+        "SpaceX",
+        "Soyuz"
+      ],
+      "answer": "Ariane 6"
+    },
+    {
+      "question": "Why is the spaceport near the equator helpful for launching rockets into orbit?",
+      "options": [
+        "Earth spins faster there and gives rockets an extra push",
+        "The jungle provides fuel for the rockets",
+        "The tower is shorter near the equator",
+        "Companies pay less for launches there"
+      ],
+      "answer": "Earth spins faster there and gives rockets an extra push"
+    },
+    {
+      "question": "According to the advanced summary, what does Europe want Ariane 6 to provide besides cheaper satellite launches?",
+      "options": [
+        "Independent access to space",
+        "A larger viewing deck for visitors",
+        "A way to eliminate all launch delays",
+        "A rocket that can be seen from every country"
+      ],
+      "answer": "Independent access to space"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181206-the-rocket-tower-being-built-in-tropical-jungle"
+}

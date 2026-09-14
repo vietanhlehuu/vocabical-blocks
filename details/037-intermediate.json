@@ -1,0 +1,41 @@
+{
+  "title": "'They were competing for supremacy': Which is the oldest English accent?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Two BBC journalists, Molly Gorman from Derbyshire and William Park from Suffolk, hold a friendly contest to find out whose regional accent is older. Northern speakers say \"bath\" and \"strut\" one way; southern speakers, like the King with his Received Pronunciation, say them another way. History shows the answer is complicated. About 1,500 years ago, the Angles and Saxons came to England in the 5th and 6th Centuries, and East Anglia may have been the source of early English. Later, Danes, Vikings, and others changed the language region by region, and the Norman invasion of 1066 brought French influence. After the printing press arrived in 1476, spelling helped people guess old pronunciation. During the Great Vowel Shift, between the 12th and 18th Centuries, the south started saying \"strut\" with an \"uh\" sound while the north kept the original short \"oo\". So the southern accent, often seen as posh, is actually newer in some ways. Experts conclude no accent wins outright; different regions preserved different ancient sounds.",
+  "sentences": [
+    "Two BBC journalists, Molly Gorman from Derbyshire and William Park from Suffolk, hold a friendly contest to find out whose regional accent is older.",
+    "Northern speakers say \"bath\" and \"strut\" one way; southern speakers, like the King with his Received Pronunciation, say them another way.",
+    "History shows the answer is complicated.",
+    "About 1,500 years ago, the Angles and Saxons came to England in the 5th and 6th Centuries, and East Anglia may have been the source of early English.",
+    "Later, Danes, Vikings, and others changed the language region by region, and the Norman invasion of 1066 brought French influence.",
+    "After the printing press arrived in 1476, spelling helped people guess old pronunciation.",
+    "During the Great Vowel Shift, between the 12th and 18th Centuries, the south started saying \"strut\" with an \"uh\" sound while the north kept the original short \"oo\".",
+    "So the southern accent, often seen as posh, is actually newer in some ways.",
+    "Experts conclude no accent wins outright; different regions preserved different ancient sounds."
+  ],
+  "questions": [
+    {
+      "question": "How do people in the north say “bath”?",
+      "options": [
+        "With a short “a” sound",
+        "With a long “ah” sound",
+        "With an “uh” sound",
+        "With a short “oo” sound"
+      ],
+      "answer": "With a short “a” sound"
+    },
+    {
+      "question": "Why is it difficult to decide which regional accent is older?",
+      "options": [
+        "Different regions preserved different ancient sounds",
+        "All regions adopted exactly the same pronunciation",
+        "The printing press removed every old pronunciation",
+        "French influence affected only the northern regions"
+      ],
+      "answer": "Different regions preserved different ancient sounds"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260708-which-is-the-oldest-english-accent"
+}

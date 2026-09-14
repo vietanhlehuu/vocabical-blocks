@@ -1,0 +1,54 @@
+{
+  "title": "How climate change is reshaping the Alps",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the Alps, permafrost — ground and rocky material frozen continuously for at least two years — runs deep into cracks above roughly 2,500m and effectively glues the mountainsides together. As heatwaves grow more frequent in the French Alps, that glue is failing. At the Aiguille du Midi station near Chamonix, perched on a 3,842m peak, geomorphologists like Matan Ben-Asher and Ludovic Ravanel of the Edytem lab rappel onto the east face to service a sensor network installed in boreholes, first drilled in 2005. Their data shows rock temperature rising about 1C (1.8F) per decade, and modeling of 209 rockfalls found air temperatures running higher than usual up to two months before failures — and again one to five days just before collapse. The mechanism is well illustrated by the west face of Aiguille du Dru: in 1997, two German climbers heard ominous sounds overnight, were flown out by helicopter, and a rockfall of roughly 27,000 cubic meters followed; a 2011 collapse exposed ancient ice, which scientists dated to between 800 and 4,500 years old. The stakes are human as well as scientific. Rockfalls from Pizo Cengalo killed eight people in 2017, and the Goûter route — climbed by an estimated 20,000 people a year — crosses the notorious \"death couloir,\" scene of over a hundred fatalities since the 1990s. Jacques Mourey's team measured ground there warming 2C (3.6F) per decade, and in July 2022 guides stopped taking clients up the route. Practical findings help: the safest crossing window is 9am to 10am, though conditions must still be checked. Ravanel counts 947 pieces of infrastructure in the French Alps' permafrost zones, from huts to cable cars, some already affected. On the Matterhorn, Swiss researchers have run 17 sensor types since 2006, gathering over 154 million data points, but models good enough to forecast large rockfalls could take another 20 years, Magnin cautions. Ravanel himself admits he \"probably can't imagine\" the rate of change ahead.",
+  "sentences": [
+    "In the Alps, permafrost — ground and rocky material frozen continuously for at least two years — runs deep into cracks above roughly 2,500m and effectively glues the mountainsides together.",
+    "As heatwaves grow more frequent in the French Alps, that glue is failing.",
+    "At the Aiguille du Midi station near Chamonix, perched on a 3,842m peak, geomorphologists like Matan Ben-Asher and Ludovic Ravanel of the Edytem lab rappel onto the east face to service a sensor network installed in boreholes, first drilled in 2005.",
+    "Their data shows rock temperature rising about 1C (1.8F) per decade, and modeling of 209 rockfalls found air temperatures running higher than usual up to two months before failures — and again one to five days just before collapse.",
+    "The mechanism is well illustrated by the west face of Aiguille du Dru: in 1997, two German climbers heard ominous sounds overnight, were flown out by helicopter, and a rockfall of roughly 27,000 cubic meters followed; a 2011 collapse exposed ancient ice, which scientists dated to between 800 and 4,500 years old.",
+    "The stakes are human as well as scientific.",
+    "Rockfalls from Pizo Cengalo killed eight people in 2017, and the Goûter route — climbed by an estimated 20,000 people a year — crosses the notorious \"death couloir,\" scene of over a hundred fatalities since the 1990s.",
+    "Jacques Mourey's team measured ground there warming 2C (3.6F) per decade, and in July 2022 guides stopped taking clients up the route.",
+    "Practical findings help: the safest crossing window is 9am to 10am, though conditions must still be checked.",
+    "Ravanel counts 947 pieces of infrastructure in the French Alps' permafrost zones, from huts to cable cars, some already affected.",
+    "On the Matterhorn, Swiss researchers have run 17 sensor types since 2006, gathering over 154 million data points, but models good enough to forecast large rockfalls could take another 20 years, Magnin cautions.",
+    "Ravanel himself admits he \"probably can't imagine\" the rate of change ahead."
+  ],
+  "questions": [
+    {
+      "question": "What does permafrost do in the Alps?",
+      "options": [
+        "It holds the mountains together like glue.",
+        "It makes the mountains grow higher.",
+        "It turns the rocks into water.",
+        "It helps climbers find their way."
+      ],
+      "answer": "It holds the mountains together like glue."
+    },
+    {
+      "question": "Why do researchers rappel down the rock face at Aiguille du Midi?",
+      "options": [
+        "To maintain the sensors installed in the rock.",
+        "To rescue climbers trapped in a tunnel.",
+        "To measure the height of the mountain peak.",
+        "To remove old ice from the mountain wall."
+      ],
+      "answer": "To maintain the sensors installed in the rock."
+    },
+    {
+      "question": "What do the Alpine studies suggest about predicting large rockfalls?",
+      "options": [
+        "There are warning temperature patterns, but reliable forecasting models may still take another 20 years.",
+        "Large rockfalls can already be predicted accurately several years in advance.",
+        "Temperature changes happen only after a rockfall, so they cannot provide warnings.",
+        "Scientists have stopped studying rockfalls because the warning patterns are too inconsistent."
+      ],
+      "answer": "There are warning temperature patterns, but reliable forecasting models may still take another 20 years."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230322-how-climate-change-is-melting-permafrost-in-the-alps"
+}

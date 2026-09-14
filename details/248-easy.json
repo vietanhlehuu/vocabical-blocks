@@ -1,0 +1,35 @@
+{
+  "title": "Are breakfast cereals really good for us?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people eat breakfast cereal. In the US, 53% of people eat it every week. Cereals have fiber, vitamins, and minerals added. This helps people who do not get enough nutrients from food. But some cereals have a lot of sugar. A 30g serving of sugar-frosted corn flakes has about 11g of sugar. Too much sugar may raise the risk of diabetes and heart disease. Oats are a better choice. One big study looked at more than 470,000 people. Oat eaters had a 22% lower chance of type 2 diabetes. Experts say to pick cereal with less than 5g of sugar. It should also have more than 3g of fiber. You can add nuts or yogurt too.",
+  "sentences": [
+    "Many people eat breakfast cereal.",
+    "In the US, 53% of people eat it every week.",
+    "Cereals have fiber, vitamins, and minerals added.",
+    "This helps people who do not get enough nutrients from food.",
+    "But some cereals have a lot of sugar.",
+    "A 30g serving of sugar-frosted corn flakes has about 11g of sugar.",
+    "Too much sugar may raise the risk of diabetes and heart disease.",
+    "Oats are a better choice.",
+    "One big study looked at more than 470,000 people.",
+    "Oat eaters had a 22% lower chance of type 2 diabetes.",
+    "Experts say to pick cereal with less than 5g of sugar.",
+    "It should also have more than 3g of fiber.",
+    "You can add nuts or yogurt too."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of people in the US eat breakfast cereal every week?",
+      "options": [
+        "53%",
+        "22%",
+        "30%",
+        "5%"
+      ],
+      "answer": "53%"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250422-are-breakfast-cereals-really-good-for-us"
+}

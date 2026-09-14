@@ -1,0 +1,40 @@
+{
+  "title": "'The sound completely changes': To electrify boats, make them fly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A hydrofoil is a boat with wing-like foils underneath that lift its hull above the water, cutting drag so the boat moves faster with less energy. The idea is old: Emmanuel Denis Farcot filed the first patent in 1869 in France, and Enrico Forlanini floated a working model on Lake Maggiore in 1906. Alexander Graham Bell's HD-4 set a water speed record above 70 mph (113 km/h) that stood for a decade. Now the technology is back, this time to help electric boats. Batteries hold far less energy than fossil fuels, but lifting the hull can cut energy use by up to 80%. Engineer Gustav Hasselskog founded Candela in 2014, and the company ran a trial of all-electric hydrofoil ferries in Stockholm this past summer. Candela has sold 11 ferries to a private operator in Mumbai, where a trip to the airport may drop from 1 hour 45 mins to 30 mins, starting in 2026. It also sold ferries to Saudi Arabia, the Maldives, Belize, and Tahoe City in California.",
+  "sentences": [
+    "A hydrofoil is a boat with wing-like foils underneath that lift its hull above the water, cutting drag so the boat moves faster with less energy.",
+    "The idea is old: Emmanuel Denis Farcot filed the first patent in 1869 in France, and Enrico Forlanini floated a working model on Lake Maggiore in 1906.",
+    "Alexander Graham Bell's HD-4 set a water speed record above 70 mph (113 km/h) that stood for a decade.",
+    "Now the technology is back, this time to help electric boats.",
+    "Batteries hold far less energy than fossil fuels, but lifting the hull can cut energy use by up to 80%.",
+    "Engineer Gustav Hasselskog founded Candela in 2014, and the company ran a trial of all-electric hydrofoil ferries in Stockholm this past summer.",
+    "Candela has sold 11 ferries to a private operator in Mumbai, where a trip to the airport may drop from 1 hour 45 mins to 30 mins, starting in 2026.",
+    "It also sold ferries to Saudi Arabia, the Maldives, Belize, and Tahoe City in California."
+  ],
+  "questions": [
+    {
+      "question": "What do the special wings under a hydrofoil do?",
+      "options": [
+        "They lift the boat out of the water.",
+        "They make the boat carry more gas.",
+        "They keep the boat from moving quickly.",
+        "They turn the boat into a submarine."
+      ],
+      "answer": "They lift the boat out of the water."
+    },
+    {
+      "question": "Why is hydrofoil technology especially helpful for electric boats?",
+      "options": [
+        "Electric boats need efficiency because their batteries store less energy than fossil fuels.",
+        "Electric boats can only move when their hulls stay deep in the water.",
+        "Hydrofoils give electric boats unlimited battery power and range.",
+        "Batteries are heavier than fossil fuels, so hydrofoils add more weight."
+      ],
+      "answer": "Electric boats need efficiency because their batteries store less energy than fossil fuels."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251023-how-hydrofoil-boats-could-cut-emissions-from-water-transport"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "We're getting mealtimes wrong - here's the best time to have dinner",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Chrononutrition, an emerging discipline, argues that healthy eating depends not only on what we eat but on when we eat it, because our circadian rhythm shapes hunger, digestion, and metabolism. The idea took root when Marta Garaulet of the University of Murcia observed two patients on the identical diet whose only difference was lunch timing; the earlier eater lost far more weight after six weeks. Her subsequent study of 420 Spanish adults over a 20-week weight-loss program confirmed that earlier-lunch eaters slimmed down faster, and a small randomized trial found 32 women who ate later lunches showed poorer glucose control and burned fewer carbohydrates. Frank Scheer, a neuroscientist at Brigham and Women's Hospital in Boston, puts it bluntly: \"we're not the same person in the morning and the evening from a biological point of view.\" A 2022 study of more than 800 adults found participants processed a glucose drink worse one hour before bedtime than four hours earlier, producing less insulin — an effect tied to rising melatonin and amplified in carriers of the MTNR1B gene variant, which raises type 2 diabetes risk. Later eating also disrupts appetite hormones like leptin, encourages fat storage rather than breakdown, and, in a French study of more than 100,000 people, correlated with higher cardiovascular disease risk among late-breakfast eaters. Chronotype complicates things: night owls naturally delay meals and handle them worse, while shift workers face circadian disruption and should confine eating to daytime where safely possible. Sleep quality feeds back into cravings, too. The practical takeaway is modest but clear: regular mealtimes, fiber-rich carbohydrates earlier in the day, a lighter protein-rich evening meal with sleep-supporting foods like nuts and tryptophan-rich fish, and dinner at least three hours before bed.",
+  "sentences": [
+    "Chrononutrition, an emerging discipline, argues that healthy eating depends not only on what we eat but on when we eat it, because our circadian rhythm shapes hunger, digestion, and metabolism.",
+    "The idea took root when Marta Garaulet of the University of Murcia observed two patients on the identical diet whose only difference was lunch timing; the earlier eater lost far more weight after six weeks.",
+    "Her subsequent study of 420 Spanish adults over a 20-week weight-loss program confirmed that earlier-lunch eaters slimmed down faster, and a small randomized trial found 32 women who ate later lunches showed poorer glucose control and burned fewer carbohydrates.",
+    "Frank Scheer, a neuroscientist at Brigham and Women's Hospital in Boston, puts it bluntly: \"we're not the same person in the morning and the evening from a biological point of view.\"",
+    "A 2022 study of more than 800 adults found participants processed a glucose drink worse one hour before bedtime than four hours earlier, producing less insulin — an effect tied to rising melatonin and amplified in carriers of the MTNR1B gene variant, which raises type 2 diabetes risk.",
+    "Later eating also disrupts appetite hormones like leptin, encourages fat storage rather than breakdown, and, in a French study of more than 100,000 people, correlated with higher cardiovascular disease risk among late-breakfast eaters.",
+    "Chronotype complicates things: night owls naturally delay meals and handle them worse, while shift workers face circadian disruption and should confine eating to daytime where safely possible.",
+    "Sleep quality feeds back into cravings, too.",
+    "The practical takeaway is modest but clear: regular mealtimes, fiber-rich carbohydrates earlier in the day, a lighter protein-rich evening meal with sleep-supporting foods like nuts and tryptophan-rich fish, and dinner at least three hours before bed."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the patient who ate lunch earlier?",
+      "options": [
+        "The patient lost more weight.",
+        "The patient lost less weight.",
+        "The patient ate more food.",
+        "The patient had better blood sugar control."
+      ],
+      "answer": "The patient lost more weight."
+    },
+    {
+      "question": "According to the studies described, what was generally associated with eating later?",
+      "options": [
+        "Better blood sugar control, less hunger, and less fat storage",
+        "Worse blood sugar control, more hunger, and more fat storage",
+        "Faster weight loss, less hunger, and less fat storage",
+        "No changes in blood sugar, hunger, or fat storage"
+      ],
+      "answer": "Worse blood sugar control, more hunger, and more fat storage"
+    },
+    {
+      "question": "According to the advanced summary, how does chronotype add an important qualification to the general advice about meal timing?",
+      "options": [
+        "It favors late meals for night owls and nighttime eating for shift workers, even when sleep is disrupted.",
+        "It says night owls and shift workers can ignore meal timing because their body clocks adapt completely.",
+        "It notes night owls may delay meals and handle them worse, while shift workers should eat during daytime when safely possible.",
+        "It advises both groups to skip meals whenever their schedules conflict with normal daytime eating."
+      ],
+      "answer": "It notes night owls may delay meals and handle them worse, while shift workers should eat during daytime when safely possible."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260807-whats-the-best-time-of-day-to-have-dinner"
+}

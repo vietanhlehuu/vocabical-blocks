@@ -1,0 +1,43 @@
+{
+  "title": "Earth has now passed peak farmland. What's next?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The world has passed \"peak farmland\". According to the UN's Food and Agriculture Organization (FAO), global agricultural land use peaked in the early 2000s and has been slowly falling ever since. About half the world's land is still farmed, so this does not mean deforestation is solved. In the last decade, the world lost an area of tropical forest twice the size of Spain, as growing demand for beef, soy, cocoa, and palm oil put pressure on land. Still, across the world more farmland is being abandoned than cleared. One reason is that farming has become much more efficient: since 1961, higher productivity has spared 1.8 billion hectares (about 35 Spains) of land from being turned into farms. Another reason is synthetic substitutes — lab-made fibers, nicotine, vanilla flavoring, caffeine, and sweeteners have replaced land-hungry crops, saving over 110 million hectares. Old grazing lands are returning to nature. Australia's former White Wells sheep farm is now the Charles Darwin Reserve, home to 700 plant species and 230 animals. The authors warn this trend isn't guaranteed to continue, and it isn't fast enough to meet global climate and biodiversity goals. They also note that plantation forests hold much less wildlife than natural forests.",
+  "sentences": [
+    "The world has passed \"peak farmland\".",
+    "According to the UN's Food and Agriculture Organization (FAO), global agricultural land use peaked in the early 2000s and has been slowly falling ever since.",
+    "About half the world's land is still farmed, so this does not mean deforestation is solved.",
+    "In the last decade, the world lost an area of tropical forest twice the size of Spain, as growing demand for beef, soy, cocoa, and palm oil put pressure on land.",
+    "Still, across the world more farmland is being abandoned than cleared.",
+    "One reason is that farming has become much more efficient: since 1961, higher productivity has spared 1.8 billion hectares (about 35 Spains) of land from being turned into farms.",
+    "Another reason is synthetic substitutes — lab-made fibers, nicotine, vanilla flavoring, caffeine, and sweeteners have replaced land-hungry crops, saving over 110 million hectares.",
+    "Old grazing lands are returning to nature.",
+    "Australia's former White Wells sheep farm is now the Charles Darwin Reserve, home to 700 plant species and 230 animals.",
+    "The authors warn this trend isn't guaranteed to continue, and it isn't fast enough to meet global climate and biodiversity goals.",
+    "They also note that plantation forests hold much less wildlife than natural forests."
+  ],
+  "questions": [
+    {
+      "question": "What is happening to the amount of land used for farms today?",
+      "options": [
+        "It is growing quickly every year.",
+        "It has stayed exactly the same since 1961.",
+        "It stopped growing and is now slowly falling.",
+        "It has almost completely disappeared."
+      ],
+      "answer": "It stopped growing and is now slowly falling."
+    },
+    {
+      "question": "What is one reason that more farmland is being abandoned than cleared?",
+      "options": [
+        "Farming has become much more efficient.",
+        "The world no longer needs food from farms.",
+        "Tropical forests have stopped growing.",
+        "Farmers have moved all crops into cities."
+      ],
+      "answer": "Farming has become much more efficient."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250909-the-rewilding-milestone-earth-has-already-passed"
+}

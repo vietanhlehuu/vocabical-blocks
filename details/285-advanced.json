@@ -1,0 +1,55 @@
+{
+  "title": "Which is worse for wildlife, wind farms or oil drilling?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Donald Trump's push to shift the United States from wind power back to oil and gas has revived a question that hangs over nearly every renewable-energy project: how much local environmental damage is acceptable in the fight against global warming? Trump argues wind farms harm birds and whales, and his executive order halting offshore wind development cited marine life as one reason. Scientists who study these impacts don't dispute that wind farms affect wildlife — birds can collide with blades, and pile-driving during construction sends seals and harbor porpoises fleeing — but they argue the comparison with fossil fuels isn't close. \"Fossil fuels, and their effect on climate change, outweigh everything,\" says Beth Scott, a marine ecology professor at the University of Aberdeen. She notes a 2GW offshore wind farm can be built in under two years, while nuclear plants take over a decade. The record on oil is sobering. A decade after the Deepwater Horizon spill in the Gulf of Mexico, Kaitlin Frasier and colleagues at Scripps Institution of Oceanography found seven of eight monitored whale and dolphin species groups had declined — sperm whales by up to 31%, beaked whales by up to 83%. Seismic airguns, which fire compressed air every 10 seconds in water 1,000 meters deep or more, produce noise audible across the Gulf. For animals whose lives center on sound, Frasier compares it to a light blasted in your face every few seconds; the industry maintains there's no evidence this noise harms marine life, an assertion environmental groups dispute. On land, Liba Pejchar's team at Colorado State University found wind energy causes less long-term habitat fragmentation than oil and gas, though preliminary work suggests oil and gas production has affected ferruginous hawks in Wyoming. There are ways to soften wind's footprint: Ellis co-led a 2022 study recommending sites away from seabird flight routes, alternative nesting sites, and conservation funding, while Germany requires bubble curtains to muffle construction noise. Double-hulled tankers have cut oiled birds in the North Sea. Yet the scientists' core point stands — climate change remains the larger threat, and methane leaking from Gulf extraction adds another warming burden on top of carbon dioxide.",
+  "sentences": [
+    "Donald Trump's push to shift the United States from wind power back to oil and gas has revived a question that hangs over nearly every renewable-energy project: how much local environmental damage is acceptable in the fight against global warming?",
+    "Trump argues wind farms harm birds and whales, and his executive order halting offshore wind development cited marine life as one reason.",
+    "Scientists who study these impacts don't dispute that wind farms affect wildlife — birds can collide with blades, and pile-driving during construction sends seals and harbor porpoises fleeing — but they argue the comparison with fossil fuels isn't close.",
+    "\"Fossil fuels, and their effect on climate change, outweigh everything,\" says Beth Scott, a marine ecology professor at the University of Aberdeen.",
+    "She notes a 2GW offshore wind farm can be built in under two years, while nuclear plants take over a decade.",
+    "The record on oil is sobering.",
+    "A decade after the Deepwater Horizon spill in the Gulf of Mexico, Kaitlin Frasier and colleagues at Scripps Institution of Oceanography found seven of eight monitored whale and dolphin species groups had declined — sperm whales by up to 31%, beaked whales by up to 83%.",
+    "Seismic airguns, which fire compressed air every 10 seconds in water 1,000 meters deep or more, produce noise audible across the Gulf.",
+    "For animals whose lives center on sound, Frasier compares it to a light blasted in your face every few seconds; the industry maintains there's no evidence this noise harms marine life, an assertion environmental groups dispute.",
+    "On land, Liba Pejchar's team at Colorado State University found wind energy causes less long-term habitat fragmentation than oil and gas, though preliminary work suggests oil and gas production has affected ferruginous hawks in Wyoming.",
+    "There are ways to soften wind's footprint: Ellis co-led a 2022 study recommending sites away from seabird flight routes, alternative nesting sites, and conservation funding, while Germany requires bubble curtains to muffle construction noise.",
+    "Double-hulled tankers have cut oiled birds in the North Sea.",
+    "Yet the scientists' core point stands — climate change remains the larger threat, and methane leaking from Gulf extraction adds another warming burden on top of carbon dioxide."
+  ],
+  "questions": [
+    {
+      "question": "What do many scientists say is the biggest danger to wildlife?",
+      "options": [
+        "Climate change",
+        "Noise from all wind farms",
+        "Fast construction of wind farms",
+        "A lack of oil and gas drilling"
+      ],
+      "answer": "Climate change"
+    },
+    {
+      "question": "What did researchers find about the whale and dolphin groups they tracked ten years after the 2010 Deepwater Horizon oil spill?",
+      "options": [
+        "All eight groups had grown.",
+        "Seven of the eight groups had become smaller.",
+        "Only the sperm whale group had changed.",
+        "The groups had moved away from the Gulf permanently."
+      ],
+      "answer": "Seven of the eight groups had become smaller."
+    },
+    {
+      "question": "Which statement best captures the scientists' central comparison between wind power and fossil fuels in the article?",
+      "options": [
+        "Wind power has no environmental effects, so it is always preferable.",
+        "Wind power can cause local wildlife damage, but these effects can be reduced, while fossil fuels create a much larger climate threat.",
+        "Fossil fuels mainly harm birds, whereas wind power mainly harms whales.",
+        "Wind power and fossil fuels have exactly the same effects on wildlife and climate."
+      ],
+      "answer": "Wind power can cause local wildlife damage, but these effects can be reduced, while fossil fuels create a much larger climate threat."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250129-oil-vs-wind-which-is-worse-for-birds-and-whales"
+}

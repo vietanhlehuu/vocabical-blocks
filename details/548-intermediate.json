@@ -1,0 +1,43 @@
+{
+  "title": "Why humans will never understand AI",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1956, mathematician Jack D Cowan watched Wilfred Taylor's strange \"learning machine\" in London. It seemed able to learn and find connections, but neither man could explain how it worked. That machine was an early neural network — the same basic technology behind today's ChatGPT. Neural networks are computing systems loosely modeled on the human brain, with layers of artificial \"neurons\" that pass data along until a pattern appears. They are now everywhere: AT&T Bell Laboratories trained one to read handwritten postal codes back in 1989, Google Translate runs on one, and game systems built this way have troubled chess grandmasters. A search for patents mentioning \"neural networks\" returned 135,828 results when this article was written. The problem is that these systems are hard to explain. Data passes through many \"hidden layers,\" and even the programmers who set them up often cannot trace why a system produced a particular answer. Some pioneers actually wanted this: scientists like Carver Mead and Teuvo Kohonen dreamed of machines that adapt on their own, without much human control. Today there is a strong push for \"explainable\" AI, and the European Union is advancing an AI Act for trustworthy systems. Yet the writer argues we are moving further away from that goal, not closer to it.",
+  "sentences": [
+    "In 1956, mathematician Jack D Cowan watched Wilfred Taylor's strange \"learning machine\" in London.",
+    "It seemed able to learn and find connections, but neither man could explain how it worked.",
+    "That machine was an early neural network — the same basic technology behind today's ChatGPT.",
+    "Neural networks are computing systems loosely modeled on the human brain, with layers of artificial \"neurons\" that pass data along until a pattern appears.",
+    "They are now everywhere: AT&T Bell Laboratories trained one to read handwritten postal codes back in 1989, Google Translate runs on one, and game systems built this way have troubled chess grandmasters.",
+    "A search for patents mentioning \"neural networks\" returned 135,828 results when this article was written.",
+    "The problem is that these systems are hard to explain.",
+    "Data passes through many \"hidden layers,\" and even the programmers who set them up often cannot trace why a system produced a particular answer.",
+    "Some pioneers actually wanted this: scientists like Carver Mead and Teuvo Kohonen dreamed of machines that adapt on their own, without much human control.",
+    "Today there is a strong push for \"explainable\" AI, and the European Union is advancing an AI Act for trustworthy systems.",
+    "Yet the writer argues we are moving further away from that goal, not closer to it."
+  ],
+  "questions": [
+    {
+      "question": "What did Jack D Cowan see when he visited Wilfred Taylor in London?",
+      "options": [
+        "A strange learning machine",
+        "A room full of books",
+        "A machine that recognized faces",
+        "A modern translation computer"
+      ],
+      "answer": "A strange learning machine"
+    },
+    {
+      "question": "Why are neural networks difficult to explain, according to the summary?",
+      "options": [
+        "They use many hidden layers, so programmers often cannot trace why a particular answer was produced.",
+        "They are designed to work only with handwritten postal codes.",
+        "They contain too few artificial neurons to find patterns reliably.",
+        "They require human control at every step before producing an answer."
+      ],
+      "answer": "They use many hidden layers, so programmers often cannot trace why a particular answer was produced."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230405-why-ai-is-becoming-impossible-for-humans-to-understand"
+}

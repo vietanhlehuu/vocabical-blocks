@@ -1,0 +1,42 @@
+{
+  "title": "Why your internet habits are not as clean as you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Going online feels free, but every click has a small cost in carbon dioxide. Devices, wireless networks, and huge data centers all burn energy. About 4.1 billion people, or 53.6% of the global population, now use the internet, and those small amounts add up. The carbon footprint of our gadgets and the internet is roughly 3.7% of global greenhouse gas emissions, about the same as the airline industry, and it could double by 2025. Email footprints vary: a spam email produces 0.3g of CO2e, a regular email 4g, and one with a photo or large attachment 50g. Online videos make up 60% of internet traffic and generate about 300m tonnes of CO2 a year, around 1% of global emissions. There are easy fixes. Sending fewer \"thank you\" emails, sharing links instead of attachments, unsubscribing from newsletters, and texting instead of emailing all help, since a text makes just 0.014g of CO2e. Keeping a computer for six years instead of four can avoid 190kg of emissions. Experts like Mike Hazas of Lancaster University also suggest streaming over wi-fi rather than mobile data, since using a phone over a mobile network takes at least twice as much energy as using wi-fi.",
+  "sentences": [
+    "Going online feels free, but every click has a small cost in carbon dioxide.",
+    "Devices, wireless networks, and huge data centers all burn energy.",
+    "About 4.1 billion people, or 53.6% of the global population, now use the internet, and those small amounts add up.",
+    "The carbon footprint of our gadgets and the internet is roughly 3.7% of global greenhouse gas emissions, about the same as the airline industry, and it could double by 2025.",
+    "Email footprints vary: a spam email produces 0.3g of CO2e, a regular email 4g, and one with a photo or large attachment 50g.",
+    "Online videos make up 60% of internet traffic and generate about 300m tonnes of CO2 a year, around 1% of global emissions.",
+    "There are easy fixes.",
+    "Sending fewer \"thank you\" emails, sharing links instead of attachments, unsubscribing from newsletters, and texting instead of emailing all help, since a text makes just 0.014g of CO2e.",
+    "Keeping a computer for six years instead of four can avoid 190kg of emissions.",
+    "Experts like Mike Hazas of Lancaster University also suggest streaming over wi-fi rather than mobile data, since using a phone over a mobile network takes at least twice as much energy as using wi-fi."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of people on Earth use the internet?",
+      "options": [
+        "53.6%",
+        "3.7%",
+        "4.1 billion",
+        "60%"
+      ],
+      "answer": "53.6%"
+    },
+    {
+      "question": "According to the summary, why do experts suggest streaming over wi-fi rather than mobile data?",
+      "options": [
+        "Because mobile networks require more energy than wi-fi to connect a phone.",
+        "Because a phone using a mobile network takes at least twice as much energy as one using wi-fi.",
+        "Because wi-fi sends videos through larger data centers.",
+        "Because mobile networks make online videos use 60% of internet traffic."
+      ],
+      "answer": "Because a phone using a mobile network takes at least twice as much energy as one using wi-fi."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200305-why-your-internet-habits-are-not-as-clean-as-you-think"
+}

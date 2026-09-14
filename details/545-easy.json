@@ -1,0 +1,36 @@
+{
+  "title": "How an objective measure of pain could counter bias in medicine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Pain is hard to measure. Doctors ask patients about their pain. They use a scale from 0 to 10. Or they use faces on a chart. But doctors may not believe every patient. Studies show this hurts some groups. In the US, black patients often get less pain care than white patients. Their pain is 40% less likely to be treated. Hispanic patients are 25% less likely. Women often wait longer for help too. Scientists want a fair way to measure pain. Some are building blood tests or machines that read brain waves. Others use computers to study X-rays. This could make care fairer.",
+  "sentences": [
+    "Pain is hard to measure.",
+    "Doctors ask patients about their pain.",
+    "They use a scale from 0 to 10.",
+    "Or they use faces on a chart.",
+    "But doctors may not believe every patient.",
+    "Studies show this hurts some groups.",
+    "In the US, black patients often get less pain care than white patients.",
+    "Their pain is 40% less likely to be treated.",
+    "Hispanic patients are 25% less likely.",
+    "Women often wait longer for help too.",
+    "Scientists want a fair way to measure pain.",
+    "Some are building blood tests or machines that read brain waves.",
+    "Others use computers to study X-rays.",
+    "This could make care fairer."
+  ],
+  "questions": [
+    {
+      "question": "In the US, which group is 40% less likely than white patients to have their pain treated?",
+      "options": [
+        "Black patients",
+        "Hispanic patients",
+        "Women",
+        "Children"
+      ],
+      "answer": "Black patients"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230414-the-search-for-an-objective-measure-of-pain"
+}

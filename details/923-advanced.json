@@ -1,0 +1,53 @@
+{
+  "title": "Why do we feel hot and cold as pain?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A hot waffle iron and a block of ice share one surprising trait: both can inflict pain, and the brain monitors those thermal extremes in much the same way. Skin does far more than register touch — biologists call the whole system \"somatosensation,\" which includes proprioception and nociception, the detection of noxious stimuli. Duke University neurobiologist Jorg Grandl describes the basic principle: sensory neurons running through the body carry channels activated directly by hot or cold. Thanks to roughly fifteen years of work on genetically modified mice, researchers have shown these proteins are genuinely involved in sensing temperature. TRPV1, the best understood, stays quiet until a stimulus reaches 42C (107.6F), which humans and mice alike consider painfully hot; past that threshold the whole nerve fires and an \"ouch\" heads for the brain. Cold runs on parallel machinery — TRPM8 responds to cool rather than painfully cold temperatures, while TRPA1, the least understood, activates under extreme cold even though its role in detection remains unclear. Notably, mice with defective TRPM8 receptors stop avoiding cool temperatures, suggesting we don't seek pleasant temperatures so much as actively avoid uncomfortable ones. The system is also modifiable: inflammation from a sunburn sensitizes TRPV1, which is why a lukewarm shower can feel scalding. And plants exploit these same receptors — capsaicin fires TRPV1, menthol fires TRPM8, and mustard compounds fire the \"wasabi receptor.\" Since capsaicin does nothing to TRPV1 in fish, birds, or rabbits, molecular biologist Ajay Dhaka suggests plants evolved these compounds to deter particular animals while staying palatable to others. The sweat you work up over jalapenos reflects millions of years of evolutionary maneuvering between plants and animals — a battle we seem, for now, to be winning.",
+  "sentences": [
+    "A hot waffle iron and a block of ice share one surprising trait: both can inflict pain, and the brain monitors those thermal extremes in much the same way.",
+    "Skin does far more than register touch — biologists call the whole system \"somatosensation,\" which includes proprioception and nociception, the detection of noxious stimuli.",
+    "Duke University neurobiologist Jorg Grandl describes the basic principle: sensory neurons running through the body carry channels activated directly by hot or cold.",
+    "Thanks to roughly fifteen years of work on genetically modified mice, researchers have shown these proteins are genuinely involved in sensing temperature.",
+    "TRPV1, the best understood, stays quiet until a stimulus reaches 42C (107.6F), which humans and mice alike consider painfully hot; past that threshold the whole nerve fires and an \"ouch\" heads for the brain.",
+    "Cold runs on parallel machinery — TRPM8 responds to cool rather than painfully cold temperatures, while TRPA1, the least understood, activates under extreme cold even though its role in detection remains unclear.",
+    "Notably, mice with defective TRPM8 receptors stop avoiding cool temperatures, suggesting we don't seek pleasant temperatures so much as actively avoid uncomfortable ones.",
+    "The system is also modifiable: inflammation from a sunburn sensitizes TRPV1, which is why a lukewarm shower can feel scalding.",
+    "And plants exploit these same receptors — capsaicin fires TRPV1, menthol fires TRPM8, and mustard compounds fire the \"wasabi receptor.\"",
+    "Since capsaicin does nothing to TRPV1 in fish, birds, or rabbits, molecular biologist Ajay Dhaka suggests plants evolved these compounds to deter particular animals while staying palatable to others.",
+    "The sweat you work up over jalapenos reflects millions of years of evolutionary maneuvering between plants and animals — a battle we seem, for now, to be winning."
+  ],
+  "questions": [
+    {
+      "question": "What happens when something reaches 42C (107.6F)?",
+      "options": [
+        "It sends a pain message to the brain.",
+        "It makes the skin stop feeling temperature.",
+        "It tells the brain that the temperature is safe.",
+        "It changes cold into heat."
+      ],
+      "answer": "It sends a pain message to the brain."
+    },
+    {
+      "question": "Why might plants produce capsaicin, according to the summary?",
+      "options": [
+        "To keep some animals away from them.",
+        "To help all animals digest their fruit.",
+        "To make their leaves colder in winter.",
+        "To help fish detect painful heat."
+      ],
+      "answer": "To keep some animals away from them."
+    },
+    {
+      "question": "What do mice with defective TRPM8 receptors suggest about how animals respond to temperature?",
+      "options": [
+        "Animals may actively avoid uncomfortable temperatures rather than mainly seek pleasant ones.",
+        "Animals can no longer feel any temperature after TRPM8 is damaged.",
+        "Animals prefer cool temperatures even when those temperatures are painful.",
+        "Animals respond to temperature only after the brain receives a touch signal."
+      ],
+      "answer": "Animals may actively avoid uncomfortable temperatures rather than mainly seek pleasant ones."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170206-why-do-we-feel-hot-and-cold-as-pain"
+}

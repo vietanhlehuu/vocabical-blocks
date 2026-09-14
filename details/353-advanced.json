@@ -1,0 +1,58 @@
+{
+  "title": "Why you are probably sitting down for too long",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sitting is woven into modern life — the commute, the desk job, the evening on the couch — and researchers warn that this quiet habit carries real risks. Back in 1953, epidemiologist Jeremy Morris noticed something odd about London's buses: drivers, though demographically similar to conductors in age, sex, and income, were more than twice as likely to develop coronary heart disease. The difference was movement. Conductors spent their shifts on their feet, climbing the steps of double-deckers to sell tickets, while drivers sat for long stretches. Morris's landmark study helped launch decades of research into sedentary behavior, which has only become more urgent now that the shift to working from home since Covid-19 is likely increasing our collective sitting time, cutting out even the small walks of office life. The leading explanation is vascular dysfunction, particularly in the legs. Sitting keeps leg muscles still, lowering metabolic demand and slowing peripheral blood flow, so blood can pool in the calves — in one study of 21 young healthy volunteers, calf circumference grew by nearly 1cm (0.4in) over two hours. Reduced flow lowers arterial shear stress on the endothelium, the cells lining blood vessels, prompting them to release vasoconstrictors like endothelin-1 that narrow vessels and push up blood pressure. Studies back the theory: three-hour sitting periods increased blood pooling, vascular resistance, and diastolic blood pressure in young men, and researchers generally put the threshold for uninterrupted sitting at 120-180 minutes. Still, physiologist David Dunstan of Deakin University cautions that the exact mechanisms remain hypothetical and likely multiple. Sedentary time is also linked to weaker muscles, lower bone density, higher depression, and bigger post-meal rises in glucose and insulin. Why do we sit so much? Social psychologist Benjamin Gardner argues society has simply engineered movement out of life — his team even found people felt standing in formal meetings was inappropriate. His advice: alternate sitting and standing often. Light walks, stairs, fidgeting, treadmill desks, and wearable devices that send reminders may all help, though some users grow frustrated with constant prompts. Even for wheelchair users, adapted exercises offer benefits.",
+  "sentences": [
+    "Sitting is woven into modern life — the commute, the desk job, the evening on the couch — and researchers warn that this quiet habit carries real risks.",
+    "Back in 1953, epidemiologist Jeremy Morris noticed something odd about London's buses: drivers, though demographically similar to conductors in age, sex, and income, were more than twice as likely to develop coronary heart disease.",
+    "The difference was movement.",
+    "Conductors spent their shifts on their feet, climbing the steps of double-deckers to sell tickets, while drivers sat for long stretches.",
+    "Morris's landmark study helped launch decades of research into sedentary behavior, which has only become more urgent now that the shift to working from home since Covid-19 is likely increasing our collective sitting time, cutting out even the small walks of office life.",
+    "The leading explanation is vascular dysfunction, particularly in the legs.",
+    "Sitting keeps leg muscles still, lowering metabolic demand and slowing peripheral blood flow, so blood can pool in the calves — in one study of 21 young healthy volunteers, calf circumference grew by nearly 1cm (0.4in) over two hours.",
+    "Reduced flow lowers arterial shear stress on the endothelium, the cells lining blood vessels, prompting them to release vasoconstrictors like endothelin-1 that narrow vessels and push up blood pressure.",
+    "Studies back the theory: three-hour sitting periods increased blood pooling, vascular resistance, and diastolic blood pressure in young men, and researchers generally put the threshold for uninterrupted sitting at 120-180 minutes.",
+    "Still, physiologist David Dunstan of Deakin University cautions that the exact mechanisms remain hypothetical and likely multiple.",
+    "Sedentary time is also linked to weaker muscles, lower bone density, higher depression, and bigger post-meal rises in glucose and insulin.",
+    "Why do we sit so much?",
+    "Social psychologist Benjamin Gardner argues society has simply engineered movement out of life — his team even found people felt standing in formal meetings was inappropriate.",
+    "His advice: alternate sitting and standing often.",
+    "Light walks, stairs, fidgeting, treadmill desks, and wearable devices that send reminders may all help, though some users grow frustrated with constant prompts.",
+    "Even for wheelchair users, adapted exercises offer benefits."
+  ],
+  "questions": [
+    {
+      "question": "What did Jeremy Morris find about London bus drivers?",
+      "options": [
+        "They were less likely to get heart disease than conductors.",
+        "They had healthier legs because they sat all day.",
+        "They were more than twice as likely to get heart disease as conductors.",
+        "They climbed more stairs than conductors during their workday."
+      ],
+      "answer": "They were more than twice as likely to get heart disease as conductors."
+    },
+    {
+      "question": "Why were London bus drivers more than twice as likely as conductors to develop coronary heart disease?",
+      "options": [
+        "The drivers were older and had lower incomes than the conductors.",
+        "The conductors stood and climbed stairs, while the drivers stayed seated.",
+        "The drivers exercised more often but ate less healthy food.",
+        "The conductors worked shorter hours and had fewer passengers."
+      ],
+      "answer": "The conductors stood and climbed stairs, while the drivers stayed seated."
+    },
+    {
+      "question": "What qualification did physiologist David Dunstan make about the leading explanation for the health risks of prolonged sitting?",
+      "options": [
+        "The explanation is certain, simple, and caused by only one mechanism.",
+        "The explanation applies only to older people who do not exercise.",
+        "The exact mechanisms are still hypothetical and are likely to involve multiple factors.",
+        "The explanation has been rejected because sitting does not affect blood flow."
+      ],
+      "answer": "The exact mechanisms are still hypothetical and are likely to involve multiple factors."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240722-why-you-are-probably-sitting-down-for-too-long"
+}

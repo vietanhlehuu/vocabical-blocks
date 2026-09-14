@@ -1,0 +1,42 @@
+{
+  "title": "The 'star-fiend' who unlocked the Universe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A century ago, most astronomers believed our Milky Way was the entire Universe. That changed in 1923, when Edwin Hubble pointed the Mount Wilson telescope in California at the Andromeda Nebula and realized it was too far away to belong to our galaxy — it was a separate galaxy with about a trillion stars, sitting 2.5 million light years from Earth. But he couldn't have done it without Henrietta Swan Leavitt, a woman who never even used a telescope. Starting in 1895, aged 27, Leavitt worked as one of Harvard College Observatory's \"human computers\". These women studied glass photographs of stars for low pay: 25 cents an hour, about $1,500 a year, while men made at least $2,500. Leavitt discovered over 2,000 variable stars, which change in brightness, and she noticed that the brighter ones took longer to complete a full cycle. That pattern became known as the period-luminosity relationship, or \"Leavitt's law\". Astronomer Wendy Freedman says our whole picture of the Universe changed because of Leavitt's discovery. It let astronomers measure huge distances in space. Using her law, Hubble proved Andromeda lay outside our galaxy and later showed the Universe is expanding.",
+  "sentences": [
+    "A century ago, most astronomers believed our Milky Way was the entire Universe.",
+    "That changed in 1923, when Edwin Hubble pointed the Mount Wilson telescope in California at the Andromeda Nebula and realized it was too far away to belong to our galaxy — it was a separate galaxy with about a trillion stars, sitting 2.5 million light years from Earth.",
+    "But he couldn't have done it without Henrietta Swan Leavitt, a woman who never even used a telescope.",
+    "Starting in 1895, aged 27, Leavitt worked as one of Harvard College Observatory's \"human computers\".",
+    "These women studied glass photographs of stars for low pay: 25 cents an hour, about $1,500 a year, while men made at least $2,500.",
+    "Leavitt discovered over 2,000 variable stars, which change in brightness, and she noticed that the brighter ones took longer to complete a full cycle.",
+    "That pattern became known as the period-luminosity relationship, or \"Leavitt's law\".",
+    "Astronomer Wendy Freedman says our whole picture of the Universe changed because of Leavitt's discovery.",
+    "It let astronomers measure huge distances in space.",
+    "Using her law, Hubble proved Andromeda lay outside our galaxy and later showed the Universe is expanding."
+  ],
+  "questions": [
+    {
+      "question": "What is our galaxy called?",
+      "options": [
+        "The Milky Way",
+        "Andromeda",
+        "Mount Wilson",
+        "The Small Magellanic Cloud"
+      ],
+      "answer": "The Milky Way"
+    },
+    {
+      "question": "Why did Edwin Hubble conclude that Andromeda was a separate galaxy rather than part of the Milky Way?",
+      "options": [
+        "It was too far away to belong to the Milky Way.",
+        "It contained no stars that changed in brightness.",
+        "It was closer to Earth than every Milky Way star.",
+        "It was the first object ever seen through a telescope."
+      ],
+      "answer": "It was too far away to belong to the Milky Way."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210310-the-star-fiend-who-unlocked-the-universe"
+}

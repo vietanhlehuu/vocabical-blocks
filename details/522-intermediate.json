@@ -1,0 +1,43 @@
+{
+  "title": "The maps revealing urban heat stress",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Satellite images show how green spaces, water, and white roads can keep cities cool during dangerous heatwaves. In 2022, more than 20,000 people died of heat-related causes in Europe, and temperatures in the UK passed 40C (104F) for the first time in history. Last summer, land surface temperatures in Prague reached 45C (113F). The images come from instruments on the International Space Station. They capture US cities once every four days, and European cities about once every three to five days. Glynn Hulley, a scientist at Nasa's Jet Propulsion Laboratory, leads the project. His team works with the Los Angeles city council, which used the data to find the hottest streets and paint them with a special cool pavement coating that reflects the sun instead of absorbing it. Follow-up images showed the coating cooled the streets by 1-2C, and it helped the city receive an extra $6m (£4.72m) in funding. Studies show parks help too: neighborhoods within a 10-minute walk of a park are as much as 3C cooler. Expert Marta Olazabal says these maps are very useful for finding the hottest areas, but she warns that small cities and Global South cities lack resources. Because of climate change, deadly heatwaves are set to become more frequent.",
+  "sentences": [
+    "Satellite images show how green spaces, water, and white roads can keep cities cool during dangerous heatwaves.",
+    "In 2022, more than 20,000 people died of heat-related causes in Europe, and temperatures in the UK passed 40C (104F) for the first time in history.",
+    "Last summer, land surface temperatures in Prague reached 45C (113F).",
+    "The images come from instruments on the International Space Station.",
+    "They capture US cities once every four days, and European cities about once every three to five days.",
+    "Glynn Hulley, a scientist at Nasa's Jet Propulsion Laboratory, leads the project.",
+    "His team works with the Los Angeles city council, which used the data to find the hottest streets and paint them with a special cool pavement coating that reflects the sun instead of absorbing it.",
+    "Follow-up images showed the coating cooled the streets by 1-2C, and it helped the city receive an extra $6m (£4.72m) in funding.",
+    "Studies show parks help too: neighborhoods within a 10-minute walk of a park are as much as 3C cooler.",
+    "Expert Marta Olazabal says these maps are very useful for finding the hottest areas, but she warns that small cities and Global South cities lack resources.",
+    "Because of climate change, deadly heatwaves are set to become more frequent."
+  ],
+  "questions": [
+    {
+      "question": "What do parks and rivers help do during heatwaves?",
+      "options": [
+        "Keep cities cool",
+        "Make cities hotter",
+        "Measure heat-related deaths",
+        "Paint all city roads white"
+      ],
+      "answer": "Keep cities cool"
+    },
+    {
+      "question": "Why did Los Angeles officials use a special cool pavement coating on the hottest streets?",
+      "options": [
+        "It absorbed more sunlight than normal pavement",
+        "It reflected sunlight instead of absorbing it",
+        "It allowed satellites to photograph the streets more often",
+        "It connected the streets to nearby parks"
+      ],
+      "answer": "It reflected sunlight instead of absorbing it"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230706-the-simple-ways-cities-can-adapt-to-heatwaves"
+}

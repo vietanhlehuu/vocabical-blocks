@@ -1,0 +1,53 @@
+{
+  "title": "Why wild venison is a climate-friendly swap for beef",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wild venison looks like an obvious climate win in Scotland, where deer numbers have swelled to perhaps one million, up from half a million in 1990, largely because humans eradicated wolves and lynx centuries ago. Culling keeps the population in check, and eating the resulting meat seems pragmatic. A 2020 US study found wild game equaled over 3% of national meat consumption, and swapping shop-bought beef for it would cut emissions equivalent to removing 400,000 cars a year. But the picture gets messier the deeper you look. Wild Scottish venison generates 11.9 kg of CO2e per 100 grams of protein—less than beef's 25 kg, yet higher than chicken or pork—and over 90% of that is deer methane, which Christopher Hirst of the University of Edinburgh argues shouldn't count, since wild deer would exist and emit regardless of culling. An Italian study even put venison above beef when methane was counted, at least in some circumstances. Roughly 90% of the remaining emissions come from fuel burned by hunters and others in the industry, so hunter behavior matters: if you drive a long way to hunt, Matthew Moran warns, any greenhouse gas savings are probably lost in the vehicle's exhaust. In Italy during the 2015 season, 71 of 168 hunters went home empty-handed, and without them the footprint per kilogram of venison would roughly halve. Hannah Ritchie of Our World in Data insists scale is the real problem—wild game accounted for just 3% of US meat calories, so it can't come anywhere close to meeting demand. Still, culling protects woodlands: a 2013 survey found deer damaged 15-20% of young trees in Scotland, and Forestry and Land Scotland spent £38.8m (around $55m) on deer management between 2014 and 2019. Hirst thinks increasing venison consumption could support deer management for both climate goals and landscape recovery, though price, availability, and cooking habits remain barriers.",
+  "sentences": [
+    "Wild venison looks like an obvious climate win in Scotland, where deer numbers have swelled to perhaps one million, up from half a million in 1990, largely because humans eradicated wolves and lynx centuries ago.",
+    "Culling keeps the population in check, and eating the resulting meat seems pragmatic.",
+    "A 2020 US study found wild game equaled over 3% of national meat consumption, and swapping shop-bought beef for it would cut emissions equivalent to removing 400,000 cars a year.",
+    "But the picture gets messier the deeper you look.",
+    "Wild Scottish venison generates 11.9 kg of CO2e per 100 grams of protein—less than beef's 25 kg, yet higher than chicken or pork—and over 90% of that is deer methane, which Christopher Hirst of the University of Edinburgh argues shouldn't count, since wild deer would exist and emit regardless of culling.",
+    "An Italian study even put venison above beef when methane was counted, at least in some circumstances.",
+    "Roughly 90% of the remaining emissions come from fuel burned by hunters and others in the industry, so hunter behavior matters: if you drive a long way to hunt, Matthew Moran warns, any greenhouse gas savings are probably lost in the vehicle's exhaust.",
+    "In Italy during the 2015 season, 71 of 168 hunters went home empty-handed, and without them the footprint per kilogram of venison would roughly halve.",
+    "Hannah Ritchie of Our World in Data insists scale is the real problem—wild game accounted for just 3% of US meat calories, so it can't come anywhere close to meeting demand.",
+    "Still, culling protects woodlands: a 2013 survey found deer damaged 15-20% of young trees in Scotland, and Forestry and Land Scotland spent £38.8m (around $55m) on deer management between 2014 and 2019.",
+    "Hirst thinks increasing venison consumption could support deer management for both climate goals and landscape recovery, though price, availability, and cooking habits remain barriers."
+  ],
+  "questions": [
+    {
+      "question": "What is venison?",
+      "options": [
+        "Meat from wild deer",
+        "Meat from farmed cows",
+        "A type of greenhouse gas",
+        "A way to protect young trees"
+      ],
+      "answer": "Meat from wild deer"
+    },
+    {
+      "question": "Why do some experts argue that the methane produced by wild deer should not be counted in venison's climate footprint?",
+      "options": [
+        "The deer would exist and produce methane even without culling",
+        "Wild deer produce less methane than farmed peas",
+        "The methane comes mainly from hunters' vehicles",
+        "The Scottish Government has stopped measuring deer emissions"
+      ],
+      "answer": "The deer would exist and produce methane even without culling"
+    },
+    {
+      "question": "Which combination best explains why replacing beef with wild venison may offer climate benefits in Scotland but cannot serve as a complete solution to meat demand?",
+      "options": [
+        "It can have lower emissions than beef, but methane accounting, hunting travel, and limited supply reduce or restrict its overall benefit",
+        "It always has lower emissions than every other meat, and Scotland has enough deer to replace all farmed meat",
+        "It protects forests only when hunters travel long distances, while its supply is unlimited because deer numbers are falling",
+        "It produces more emissions than beef in every situation, so eating it cannot support deer management or landscape recovery"
+      ],
+      "answer": "It can have lower emissions than beef, but methane accounting, hunting travel, and limited supply reduce or restrict its overall benefit"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250903-why-wild-venison-is-a-climate-friendly-swap-for-beef"
+}

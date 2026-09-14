@@ -1,0 +1,52 @@
+{
+  "title": "Chile's Atacama Desert is one of the darkest places on Earth. But now the light is intruding",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Chile's Atacama Desert holds one of the last truly dark night skies on Earth, which is why the European Southern Observatory built its Paranal base there, home to the Very Large Telescope and the Extremely Large Telescope — due to be fully constructed by 2029, with its dome and main structure completed by 2027. Sitting at 2,600m (8,500ft) and about 81 miles (130km) from Antofagasta, the site has stayed dark largely through human absence rather than legal protection, as astronomer Eduardo Unda-Sanzana points out. That luck is running out. Globally, around 80% of people now live under light-polluted skies, and one study found the sky brightened by almost 10% a year between 2011-2022 — someone who could once see 250 stars would spot only 100 by the end. By 2022, two-thirds of the world's major telescopes had crossed the 10% brightness threshold astronomers flagged back in the 1970s. The sharpest local threat was AES Andes' proposed Inna complex, which Eso's 2025 analysis warned could raise light pollution over some telescopes by as much as 50%. In early 2026 the company dropped the project, citing business priorities rather than scientific objections — and since Chile's legal frameworks haven't changed, astronomers fear a follow-up could arrive during 2026. They call the old 1970s rule too loose for Paranal, one of only six professional observatories left with under 1% light contamination; the International Astronomical Union tightened its guidelines in 2025, but enforcement stays toothless, and separately approved projects could together still ruin the sky. Satellites add pressure — thousands more, perhaps even a million if orbital AI data centers proceed — yet ground-based mirrors like the ELT's 39m (128ft) one can't simply move to space. Lose this darkness, researchers warn, and there's no replacement.",
+  "sentences": [
+    "Chile's Atacama Desert holds one of the last truly dark night skies on Earth, which is why the European Southern Observatory built its Paranal base there, home to the Very Large Telescope and the Extremely Large Telescope — due to be fully constructed by 2029, with its dome and main structure completed by 2027.",
+    "Sitting at 2,600m (8,500ft) and about 81 miles (130km) from Antofagasta, the site has stayed dark largely through human absence rather than legal protection, as astronomer Eduardo Unda-Sanzana points out.",
+    "That luck is running out.",
+    "Globally, around 80% of people now live under light-polluted skies, and one study found the sky brightened by almost 10% a year between 2011-2022 — someone who could once see 250 stars would spot only 100 by the end.",
+    "By 2022, two-thirds of the world's major telescopes had crossed the 10% brightness threshold astronomers flagged back in the 1970s.",
+    "The sharpest local threat was AES Andes' proposed Inna complex, which Eso's 2025 analysis warned could raise light pollution over some telescopes by as much as 50%.",
+    "In early 2026 the company dropped the project, citing business priorities rather than scientific objections — and since Chile's legal frameworks haven't changed, astronomers fear a follow-up could arrive during 2026.",
+    "They call the old 1970s rule too loose for Paranal, one of only six professional observatories left with under 1% light contamination; the International Astronomical Union tightened its guidelines in 2025, but enforcement stays toothless, and separately approved projects could together still ruin the sky.",
+    "Satellites add pressure — thousands more, perhaps even a million if orbital AI data centers proceed — yet ground-based mirrors like the ELT's 39m (128ft) one can't simply move to space.",
+    "Lose this darkness, researchers warn, and there's no replacement."
+  ],
+  "questions": [
+    {
+      "question": "What did the company do in early 2026?",
+      "options": [
+        "It stopped the project.",
+        "It built a new observatory.",
+        "It moved the project to space.",
+        "It passed a new law to protect the sky."
+      ],
+      "answer": "It stopped the project."
+    },
+    {
+      "question": "According to the intermediate summary, why did Paranal stay dark for so long?",
+      "options": [
+        "Because very few people lived nearby.",
+        "Because strong laws controlled all nearby lighting.",
+        "Because the observatory was far below sea level.",
+        "Because the company had already canceled Inna."
+      ],
+      "answer": "Because very few people lived nearby."
+    },
+    {
+      "question": "Why do astronomers say stronger legal protection is still urgently needed, even though AES Andes canceled the Inna project?",
+      "options": [
+        "Because Chile's legal framework has not changed, so another project could still threaten the sky.",
+        "Because the canceled project had already destroyed every telescope at Paranal.",
+        "Because the International Astronomical Union had banned all observatories from using the site.",
+        "Because satellites had made ground-based telescopes unnecessary."
+      ],
+      "answer": "Because Chile's legal framework has not changed, so another project could still threaten the sky."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260528-the-battle-for-darkness-in-chiles-atacama-desert"
+}

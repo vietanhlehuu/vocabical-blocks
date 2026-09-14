@@ -1,0 +1,43 @@
+{
+  "title": "Quick home health tests: Check your reaction times",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your reaction time—how fast you respond to something—can reveal a lot about your health. Scientists say that keeping an average reaction speed may be a sign your brain is still working well, even in old age. Slow reaction times have also been linked to a higher risk of death from all major causes, including coronary heart disease, stroke, and respiratory disease. You can test yourself at home with the \"ruler drop test\". A friend holds a ruler above your open hand and drops it without warning; where you catch it shows your reaction time. Catching it below 7.5cm counts as excellent, while anything over 20.4cm is below average. Computer games like the Human Benchmark Reaction Time Test work too. But one measurement doesn't say much, because reaction speed varies with genetics, fitness, and other factors. Experts like Simon Cox of the University of Edinburgh suggest testing yearly and watching for a clear decline. Researchers have found that in midlife, the body often slows before the brain does. To stay sharp, Matthew Pain recommends dual task training—like balancing on one leg while reciting the alphabet—and studies link activities such as sports and board games to slower cognitive aging.",
+  "sentences": [
+    "Your reaction time—how fast you respond to something—can reveal a lot about your health.",
+    "Scientists say that keeping an average reaction speed may be a sign your brain is still working well, even in old age.",
+    "Slow reaction times have also been linked to a higher risk of death from all major causes, including coronary heart disease, stroke, and respiratory disease.",
+    "You can test yourself at home with the \"ruler drop test\".",
+    "A friend holds a ruler above your open hand and drops it without warning; where you catch it shows your reaction time.",
+    "Catching it below 7.5cm counts as excellent, while anything over 20.4cm is below average.",
+    "Computer games like the Human Benchmark Reaction Time Test work too.",
+    "But one measurement doesn't say much, because reaction speed varies with genetics, fitness, and other factors.",
+    "Experts like Simon Cox of the University of Edinburgh suggest testing yearly and watching for a clear decline.",
+    "Researchers have found that in midlife, the body often slows before the brain does.",
+    "To stay sharp, Matthew Pain recommends dual task training—like balancing on one leg while reciting the alphabet—and studies link activities such as sports and board games to slower cognitive aging."
+  ],
+  "questions": [
+    {
+      "question": "What does catching the ruler in less than 7.5cm show?",
+      "options": [
+        "Excellent reaction time",
+        "Below-average reaction time",
+        "A high risk of respiratory disease",
+        "A decline in brain health"
+      ],
+      "answer": "Excellent reaction time"
+    },
+    {
+      "question": "Why do experts recommend testing reaction time every year instead of relying on one measurement?",
+      "options": [
+        "A single result can vary because of factors such as genetics and fitness, while yearly tests can reveal a clear decline.",
+        "Reaction time normally becomes faster every year, so repeated tests confirm the improvement.",
+        "Yearly testing proves that slow reactions are always caused by brain disease.",
+        "One measurement is enough only when a person uses a computer game instead of a ruler."
+      ],
+      "answer": "A single result can vary because of factors such as genetics and fitness, while yearly tests can reveal a clear decline."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250414-quick-home-health-tests-to-check-your-reaction-times"
+}

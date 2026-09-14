@@ -1,0 +1,42 @@
+{
+  "title": "How Africa's largest city is staying afloat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lagos, Nigeria, is Africa's most populous city, with more than 24 million people, and it is one of the most vulnerable to floods. Heavy rains regularly flood the streets, partly because the city produces 6,000-10,000 tonnes of garbage a day that clogs open gutters. Climate change may actually bring less rain overall to Lagos, but scientists expect the rain that does fall to be more intense. Rising seas are another threat: research led by marine physicist Svetlana Jevrejeva predicts 90cm of sea level rise by 2100 if global warming exceeds 2C. The city is responding in several ways. In the Makoko neighborhood, many homes stand on stilts, and architect Kunlé Adeyemi built a floating school there on recycled plastic barrels before storms damaged it in 2016. His firm NLÉ is now building a floating music hub in Cape Verde. On the water itself, there are now more than 42 ferry routes with 30 jetties across three districts, and Uber tested an Uber Boat pilot in 2019 carrying at least 35 people per ride. To defend the coast, workers have built the \"Great Wall of Lagos,\" an 18m-high barrier of 100,000 concrete blocks weighing five tonnes each, which will stretch 8.4km when finished. Nigeria has also launched a Flood Mobile App that gives real-time flood forecasts using data from the Nigeria Hydrological Service Agency.",
+  "sentences": [
+    "Lagos, Nigeria, is Africa's most populous city, with more than 24 million people, and it is one of the most vulnerable to floods.",
+    "Heavy rains regularly flood the streets, partly because the city produces 6,000-10,000 tonnes of garbage a day that clogs open gutters.",
+    "Climate change may actually bring less rain overall to Lagos, but scientists expect the rain that does fall to be more intense.",
+    "Rising seas are another threat: research led by marine physicist Svetlana Jevrejeva predicts 90cm of sea level rise by 2100 if global warming exceeds 2C.",
+    "The city is responding in several ways.",
+    "In the Makoko neighborhood, many homes stand on stilts, and architect Kunlé Adeyemi built a floating school there on recycled plastic barrels before storms damaged it in 2016.",
+    "His firm NLÉ is now building a floating music hub in Cape Verde.",
+    "On the water itself, there are now more than 42 ferry routes with 30 jetties across three districts, and Uber tested an Uber Boat pilot in 2019 carrying at least 35 people per ride.",
+    "To defend the coast, workers have built the \"Great Wall of Lagos,\" an 18m-high barrier of 100,000 concrete blocks weighing five tonnes each, which will stretch 8.4km when finished.",
+    "Nigeria has also launched a Flood Mobile App that gives real-time flood forecasts using data from the Nigeria Hydrological Service Agency."
+  ],
+  "questions": [
+    {
+      "question": "How many people live in Lagos?",
+      "options": [
+        "More than 24 million",
+        "About 2 million",
+        "About 600,000",
+        "Less than 100,000"
+      ],
+      "answer": "More than 24 million"
+    },
+    {
+      "question": "Why do Lagos streets often flood during heavy rain?",
+      "options": [
+        "Because the sea has already risen by 90cm",
+        "Because garbage clogs the city's open gutters",
+        "Because ferry routes block the streets",
+        "Because the city receives less rain overall"
+      ],
+      "answer": "Because garbage clogs the city's open gutters"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210121-lagos-nigeria-how-africas-largest-city-is-staying-afloat"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Could your swimwear attract sharks?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sharks were long thought to have poor eyesight, but research since the 1970s tells a different story. Scientist Sam Gruber, who later started the American Elasmobranch Society, studied shark vision for the US Navy after pilots in orange suits were attacked while crews in green suits were left alone. His team found sharks have good visual acuity, and some eyes contain both rods and cones. Yet Nathan Hart of Macquarie University in Australia concluded that many shark species have monochromatic vision, meaning they see mostly in black and white. That means \"yum-yum yellow\" swimwear is probably not attractive by itself. What sharks respond to is contrast: a black-and-white pattern stands out far more than camo greens and yellows. Great white attacks also happen more often in turbid water, where a swimmer's shape and motion can look like a seal's. In 2013, Shark Mitigation Systems sold two suits meant to reduce the risk of attack, but no design worked for every species, since banded suits would not deter tiger sharks, which eat sea snakes. The International Shark Attack File says the benefit of being rescued far outweighs the minimal risk of attracting a shark, though it prefers dark blue or black dive gear and suggests tucking a watch under a wetsuit cuff.",
+  "sentences": [
+    "Sharks were long thought to have poor eyesight, but research since the 1970s tells a different story.",
+    "Scientist Sam Gruber, who later started the American Elasmobranch Society, studied shark vision for the US Navy after pilots in orange suits were attacked while crews in green suits were left alone.",
+    "His team found sharks have good visual acuity, and some eyes contain both rods and cones.",
+    "Yet Nathan Hart of Macquarie University in Australia concluded that many shark species have monochromatic vision, meaning they see mostly in black and white.",
+    "That means \"yum-yum yellow\" swimwear is probably not attractive by itself.",
+    "What sharks respond to is contrast: a black-and-white pattern stands out far more than camo greens and yellows.",
+    "Great white attacks also happen more often in turbid water, where a swimmer's shape and motion can look like a seal's.",
+    "In 2013, Shark Mitigation Systems sold two suits meant to reduce the risk of attack, but no design worked for every species, since banded suits would not deter tiger sharks, which eat sea snakes.",
+    "The International Shark Attack File says the benefit of being rescued far outweighs the minimal risk of attracting a shark, though it prefers dark blue or black dive gear and suggests tucking a watch under a wetsuit cuff."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find about most sharks?",
+      "options": [
+        "Most sharks see colors very well.",
+        "Most sharks cannot see colors well.",
+        "Most sharks cannot see light and dark differences.",
+        "Most sharks have bad eyesight in clear water."
+      ],
+      "answer": "Most sharks cannot see colors well."
+    },
+    {
+      "question": "Why do great white attacks happen more often in turbid water?",
+      "options": [
+        "Swimmers move faster in turbid water.",
+        "Turbid water makes sharks see colors more clearly.",
+        "A swimmer's shape and motion may look like a seal's.",
+        "Seals are found only in turbid water."
+      ],
+      "answer": "A swimmer's shape and motion may look like a seal's."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230720-yum-yum-yellow-are-sharks-attracted-to-bright-colours"
+}

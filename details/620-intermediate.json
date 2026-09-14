@@ -1,0 +1,44 @@
+{
+  "title": "Can we fix our ocean noise problem?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The ocean is getting noisier, and most of that noise comes from ships. When propellers spin fast, they create bubbles and low-frequency sound, an effect called cavitation (bubbles from a propeller). This matters because sea animals depend on sound to communicate, travel, and find food. Bottlenose dolphins, for example, simplify their calls when the water gets loud, much like people shouting in a noisy bar. A 2018 study led by Helen Bailey recorded boat noise in the western North Atlantic reaching 130 decibels, about as loud as a busy highway. Young fish also struggle to find healthy reefs when human noise blocks the natural sounds they listen for. Endangered southern resident killer whales are hit especially hard. Researcher Rob Williams found they spend 18-25% less time feeding when boats are near, and their calls reach only about 62% of their normal distance. Their prey, chinook salmon and herring, sometimes flee boat noise as if it were a predator. The solutions are surprisingly simple. Slow-down programs in the US Pacific Northwest and Vancouver have lowered noise levels, and Williams says the whales feed more when ships slow down. Experts also want quieter ship designs, shipping lanes moved away from sensitive areas, and stronger rules than the International Maritime Organization's voluntary 2014 guidelines, which groups like WWF say have largely not worked.",
+  "sentences": [
+    "The ocean is getting noisier, and most of that noise comes from ships.",
+    "When propellers spin fast, they create bubbles and low-frequency sound, an effect called cavitation (bubbles from a propeller).",
+    "This matters because sea animals depend on sound to communicate, travel, and find food.",
+    "Bottlenose dolphins, for example, simplify their calls when the water gets loud, much like people shouting in a noisy bar.",
+    "A 2018 study led by Helen Bailey recorded boat noise in the western North Atlantic reaching 130 decibels, about as loud as a busy highway.",
+    "Young fish also struggle to find healthy reefs when human noise blocks the natural sounds they listen for.",
+    "Endangered southern resident killer whales are hit especially hard.",
+    "Researcher Rob Williams found they spend 18-25% less time feeding when boats are near, and their calls reach only about 62% of their normal distance.",
+    "Their prey, chinook salmon and herring, sometimes flee boat noise as if it were a predator.",
+    "The solutions are surprisingly simple.",
+    "Slow-down programs in the US Pacific Northwest and Vancouver have lowered noise levels, and Williams says the whales feed more when ships slow down.",
+    "Experts also want quieter ship designs, shipping lanes moved away from sensitive areas, and stronger rules than the International Maritime Organization's voluntary 2014 guidelines, which groups like WWF say have largely not worked."
+  ],
+  "questions": [
+    {
+      "question": "What happened to underwater noise in one Canadian bay after September 11, 2001?",
+      "options": [
+        "It dropped by six decibels.",
+        "It increased by six decibels.",
+        "It dropped by 18-25%.",
+        "It did not change."
+      ],
+      "answer": "It dropped by six decibels."
+    },
+    {
+      "question": "Why do bottlenose dolphins simplify their calls when the water becomes noisy?",
+      "options": [
+        "Because they are trying to attract more fish.",
+        "Because loud water makes communication more difficult.",
+        "Because their calls can travel farther in noisy water.",
+        "Because they stop using sound to find food."
+      ],
+      "answer": "Because loud water makes communication more difficult."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220712-how-to-fix-our-ocean-noise-pollution-problem"
+}

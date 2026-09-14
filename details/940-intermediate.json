@@ -1,0 +1,42 @@
+{
+  "title": "How airline pilots beat jet lag",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Jet lag comes from a disruption to the circadian rhythm, the internal clock that light controls. Because planes cross time zones so quickly, the body cannot keep up, leaving travelers tired, moody, and irritable. Pilots suffer just like everyone else, but most airlines run fatigue risk management programs, and pilots can call in 'fatigued' if they feel unsafe to fly. Erin E Flynn-Evans, a member of Nasa's fatigue countermeasures group, says the direction of travel matters. Most people adjust more easily flying west than east. For eastbound trips, she suggests getting up early for several days before the flight and using bright lights, then avoiding light on the travel day — sunglasses can help. For westbound trips, stay up late and seek evening light instead. Stephen Landells of Balpa (the British Airline Pilots Association) recommends drinking plenty of water, eating lightly at sensible times, and avoiding caffeine. British Airways pilot Mark Vanhoenacker follows an '11am rule': if he reaches his bed by 11am, he naps for an hour or two; otherwise he stays up until a normal bedtime, with 20-minute naps as backup. Nasa experts say travelers need about a day per time zone to adapt; Vanhoenacker has cut that to roughly two hours per time zone per day.",
+  "sentences": [
+    "Jet lag comes from a disruption to the circadian rhythm, the internal clock that light controls.",
+    "Because planes cross time zones so quickly, the body cannot keep up, leaving travelers tired, moody, and irritable.",
+    "Pilots suffer just like everyone else, but most airlines run fatigue risk management programs, and pilots can call in 'fatigued' if they feel unsafe to fly.",
+    "Erin E Flynn-Evans, a member of Nasa's fatigue countermeasures group, says the direction of travel matters.",
+    "Most people adjust more easily flying west than east.",
+    "For eastbound trips, she suggests getting up early for several days before the flight and using bright lights, then avoiding light on the travel day — sunglasses can help.",
+    "For westbound trips, stay up late and seek evening light instead.",
+    "Stephen Landells of Balpa (the British Airline Pilots Association) recommends drinking plenty of water, eating lightly at sensible times, and avoiding caffeine.",
+    "British Airways pilot Mark Vanhoenacker follows an '11am rule': if he reaches his bed by 11am, he naps for an hour or two; otherwise he stays up until a normal bedtime, with 20-minute naps as backup.",
+    "Nasa experts say travelers need about a day per time zone to adapt; Vanhoenacker has cut that to roughly two hours per time zone per day."
+  ],
+  "questions": [
+    {
+      "question": "About how long does it take to adjust to jet lag for each time zone crossed?",
+      "options": [
+        "About one hour",
+        "About one day",
+        "About one week",
+        "About one month"
+      ],
+      "answer": "About one day"
+    },
+    {
+      "question": "According to Erin E Flynn-Evans, how does the direction of a flight affect adjustment to jet lag?",
+      "options": [
+        "People usually adjust more easily when flying west than when flying east.",
+        "People usually adjust more easily when flying east than when flying west.",
+        "The direction of travel has no effect on adjustment.",
+        "People adjust equally well only when they fly north or south."
+      ],
+      "answer": "People usually adjust more easily when flying west than when flying east."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160314-how-airline-pilots-beat-jet-lag"
+}

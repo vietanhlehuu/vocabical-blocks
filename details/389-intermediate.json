@@ -1,0 +1,41 @@
+{
+  "title": "These tricks make wind farms more bird-friendly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind turbines kill migrating birds, but researchers are finding ways to cut the number of crashes. In Europe, conservationists have brought vultures back from near extinction after decades of hunting, poisoning and habitat loss. The birds now fly their old routes from Europe to Africa through the Strait of Gibraltar, spending the winter as far south as Mali. But wind farms keep growing, and they compete with the birds for the best windy spots, especially at narrow sea crossings and mountain passes where huge numbers of migrating birds funnel through. Vultures are obligate scavengers (animals that eat dead creatures) and limit diseases such as anthrax and tuberculosis, so losing them harms whole ecosystems. José Tavares of the Vulture Conservation Foundation points out that a vulture needs 10 years before it can breed, which makes captive breeding expensive. Solutions include high-visibility reflectors and spirals on power cables, which drones can even fit without stopping the current, and mapping tracked vultures' flight paths so new wind farms avoid them. In Norway's Smola wind farm, painting one blade on each turbine black cut bird deaths by 70 percent. In the US, an acoustic lighthouse that projects hissing white noise made small shorebirds angle their paths away from tall towers.",
+  "sentences": [
+    "Wind turbines kill migrating birds, but researchers are finding ways to cut the number of crashes.",
+    "In Europe, conservationists have brought vultures back from near extinction after decades of hunting, poisoning and habitat loss.",
+    "The birds now fly their old routes from Europe to Africa through the Strait of Gibraltar, spending the winter as far south as Mali.",
+    "But wind farms keep growing, and they compete with the birds for the best windy spots, especially at narrow sea crossings and mountain passes where huge numbers of migrating birds funnel through.",
+    "Vultures are obligate scavengers (animals that eat dead creatures) and limit diseases such as anthrax and tuberculosis, so losing them harms whole ecosystems.",
+    "José Tavares of the Vulture Conservation Foundation points out that a vulture needs 10 years before it can breed, which makes captive breeding expensive.",
+    "Solutions include high-visibility reflectors and spirals on power cables, which drones can even fit without stopping the current, and mapping tracked vultures' flight paths so new wind farms avoid them.",
+    "In Norway's Smola wind farm, painting one blade on each turbine black cut bird deaths by 70 percent.",
+    "In the US, an acoustic lighthouse that projects hissing white noise made small shorebirds angle their paths away from tall towers."
+  ],
+  "questions": [
+    {
+      "question": "What happened after workers painted one blade of each wind turbine black in Norway?",
+      "options": [
+        "Bird deaths dropped by 70 percent.",
+        "The turbines stopped working.",
+        "The birds flew to Asia instead.",
+        "The turbines became shorter."
+      ],
+      "answer": "Bird deaths dropped by 70 percent."
+    },
+    {
+      "question": "Why are wind farms especially dangerous for migrating birds at narrow sea crossings and mountain passes?",
+      "options": [
+        "Birds funnel through these places in huge numbers, while wind farms compete for the best windy spots.",
+        "Birds stop migrating when they reach these places.",
+        "Wind farms are built only where birds spend the winter.",
+        "These places have no wind, so birds must fly lower."
+      ],
+      "answer": "Birds funnel through these places in huge numbers, while wind farms compete for the best windy spots."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240425-these-tricks-made-wind-farms-more-bird-friendly"
+}

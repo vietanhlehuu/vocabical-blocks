@@ -1,0 +1,57 @@
+{
+  "title": "Can you cool a house without air conditioning?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As heatwaves sweep Australia, southern Asia, North America and Europe, the number of air conditioners worldwide is expected to more than triple by 2050 — a troubling trend, since AC guzzles electricity and its refrigerants are the fastest-growing source of greenhouse gas emissions in every country on Earth. Passive cooling offers another path. The California Academy of Sciences in San Francisco shows how far the approach can go. Its undulating green roof, dotted with grassy domes, diverts natural airflow so that negative pressure sucks air in through automatically controlled windows — one reason the bulk of the building needs next to no AC even at the height of summer. Yet Alisdair McGregor of Arup admits fully passive climate control is rare: noisy motorways, hot equipment or hospitals can make open windows unfeasible, and the academy was an almost half-billion-dollar project staffed by elite sustainable-design talent. Everyday techniques run far older. Evaporative cooling — the physics behind sweating and a dog's panting tongue — shaped everything from the porous clay botijo carried by Spanish farm laborers to the mashrabiya lattices of Arabic architecture, which shaded rooms while breezes passed over water-filled pots. In Jaipur, where daytime temperatures regularly exceed 40C, Manit Rastogi of Morphogenesis designed the Pearl Academy of Fashion around a stepwell pool fed by collected rainwater and treated wastewater; just a few meters down, the earth holds at 25C, keeping interiors near 29C. A perforated jaali stone skin four feet from the outer walls buffers the heat further. In Iran's Yazd, windcatcher towers have been shown to drop indoor temperatures from 40C to 29.3C. Cities matter too. London's \"walkie-talkie\" skyscraper focused sunlight so intensely that paint melted and a doormat caught fire before a brise soleil fixed the problem. Medellín's 30 green corridors along 18 roads and 12 waterways cooled streets by 2C; ecologist Monica Turner's research suggests broad tree cover can cut urban temperatures by up to 5C. Milan plans three million trees by 2030. Even so, experts agree conventional AC remains a last resort for demanding spaces like hospitals.",
+  "sentences": [
+    "As heatwaves sweep Australia, southern Asia, North America and Europe, the number of air conditioners worldwide is expected to more than triple by 2050 — a troubling trend, since AC guzzles electricity and its refrigerants are the fastest-growing source of greenhouse gas emissions in every country on Earth.",
+    "Passive cooling offers another path.",
+    "The California Academy of Sciences in San Francisco shows how far the approach can go.",
+    "Its undulating green roof, dotted with grassy domes, diverts natural airflow so that negative pressure sucks air in through automatically controlled windows — one reason the bulk of the building needs next to no AC even at the height of summer.",
+    "Yet Alisdair McGregor of Arup admits fully passive climate control is rare: noisy motorways, hot equipment or hospitals can make open windows unfeasible, and the academy was an almost half-billion-dollar project staffed by elite sustainable-design talent.",
+    "Everyday techniques run far older.",
+    "Evaporative cooling — the physics behind sweating and a dog's panting tongue — shaped everything from the porous clay botijo carried by Spanish farm laborers to the mashrabiya lattices of Arabic architecture, which shaded rooms while breezes passed over water-filled pots.",
+    "In Jaipur, where daytime temperatures regularly exceed 40C, Manit Rastogi of Morphogenesis designed the Pearl Academy of Fashion around a stepwell pool fed by collected rainwater and treated wastewater; just a few meters down, the earth holds at 25C, keeping interiors near 29C.",
+    "A perforated jaali stone skin four feet from the outer walls buffers the heat further.",
+    "In Iran's Yazd, windcatcher towers have been shown to drop indoor temperatures from 40C to 29.3C.",
+    "Cities matter too.",
+    "London's \"walkie-talkie\" skyscraper focused sunlight so intensely that paint melted and a doormat caught fire before a brise soleil fixed the problem.",
+    "Medellín's 30 green corridors along 18 roads and 12 waterways cooled streets by 2C; ecologist Monica Turner's research suggests broad tree cover can cut urban temperatures by up to 5C.",
+    "Milan plans three million trees by 2030.",
+    "Even so, experts agree conventional AC remains a last resort for demanding spaces like hospitals."
+  ],
+  "questions": [
+    {
+      "question": "What helped make Medellín 2C cooler?",
+      "options": [
+        "Green corridors (planted strips)",
+        "More air-conditioning units",
+        "A deep pool inside a school",
+        "Iranian windcatcher towers"
+      ],
+      "answer": "Green corridors (planted strips)"
+    },
+    {
+      "question": "Why did the Pearl Academy of Fashion in Jaipur keep its interiors at about 29C?",
+      "options": [
+        "A rainwater-filled stepwell and cool ground helped cool the building",
+        "Air conditioners worked continuously throughout the summer",
+        "Windcatcher towers brought cold air from the mountains",
+        "Trees around the city lowered the building's temperature by 5C"
+      ],
+      "answer": "A rainwater-filled stepwell and cool ground helped cool the building"
+    },
+    {
+      "question": "Why is the California Academy of Sciences an impressive example of passive cooling but not proof that fully passive climate control works everywhere?",
+      "options": [
+        "Its airflow design greatly reduces AC use, but unusual conditions, high cost, and expert design make this approach uncommon",
+        "Its green roof requires more AC than ordinary buildings, so it is not truly passively cooled",
+        "Its automatic windows work only because the building is located in a city with no summer heat",
+        "Its design proves passive cooling is suitable for every building, including hospitals and spaces beside motorways"
+      ],
+      "answer": "Its airflow design greatly reduces AC use, but unusual conditions, high cost, and expert design make this approach uncommon"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190822-are-there-alternatives-to-air-conditioning"
+}

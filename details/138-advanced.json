@@ -1,0 +1,56 @@
+{
+  "title": "'The past is an underused tool': An Elizabethan mansion's secrets for staying warm",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Between the 14th and 19th centuries, Europe shivered through the Little Ice Age, a stretch of cold so severe that the River Thames froze solid on New Year's Eve in 1564 — people danced on the ice, roasted oxen, and some accounts say Queen Elizabeth I practiced archery there. The cold killed soldiers in the middle of summer and brought famine, but it also pushed builders to get clever. Hardwick Hall in Derbyshire, raised in the 1590s by Elizabeth (Bess), Countess of Shrewsbury, may be one of the best-studied examples of that adaptation. Unlike the nearby old hall, the new one sits almost exactly north-south, soaking up far more sunshine. Bess moved with the Sun through her day: mornings in the bright 63m (200ft) Long Gallery, afternoons and evenings on the warm south-west side, while the kitchens occupied the coldest north-west corner. Fireplaces cluster along a central spine 1.37m (4.5ft) thick — thermal mass that stores heat from the fires and releases it roughly 12 hours later. Several north-facing windows are fake, lined with lead and blocked up inside, since they offer little thermal benefit. Ranald Lawrence, an architecture lecturer at the University of Liverpool, has found the hall can feel around 10C (18F) warmer inside than out on a winter day; ordinary Elizabethan houses managed just 2-3C. Yet he admits there's no written evidence the design was deliberate, though he thinks it \"can't be coincidence.\" Historian Dagomar Degroot points out that average temperatures fell at most 0.5C over five centuries, so most people never realized their climate was shifting. The lessons still apply. Brutalist architects Peter and Alison Smithson admired Hardwick, and some academics link their Solar Pavillion to it; a London council estate on Alexandria Road in Camden likewise uses south-facing terraces and concrete to store the Sun's heat. Glass box skyscrapers, by contrast, leak heat in winter and trap it in summer. And without rebuilding anything, small moves help — the writer lowered his thermostat by 2C after moving his desk to a sunny window, and hopes a tree he plants will one day shade his home from heatwaves.",
+  "sentences": [
+    "Between the 14th and 19th centuries, Europe shivered through the Little Ice Age, a stretch of cold so severe that the River Thames froze solid on New Year's Eve in 1564 — people danced on the ice, roasted oxen, and some accounts say Queen Elizabeth I practiced archery there.",
+    "The cold killed soldiers in the middle of summer and brought famine, but it also pushed builders to get clever.",
+    "Hardwick Hall in Derbyshire, raised in the 1590s by Elizabeth (Bess), Countess of Shrewsbury, may be one of the best-studied examples of that adaptation.",
+    "Unlike the nearby old hall, the new one sits almost exactly north-south, soaking up far more sunshine.",
+    "Bess moved with the Sun through her day: mornings in the bright 63m (200ft) Long Gallery, afternoons and evenings on the warm south-west side, while the kitchens occupied the coldest north-west corner.",
+    "Fireplaces cluster along a central spine 1.37m (4.5ft) thick — thermal mass that stores heat from the fires and releases it roughly 12 hours later.",
+    "Several north-facing windows are fake, lined with lead and blocked up inside, since they offer little thermal benefit.",
+    "Ranald Lawrence, an architecture lecturer at the University of Liverpool, has found the hall can feel around 10C (18F) warmer inside than out on a winter day; ordinary Elizabethan houses managed just 2-3C.",
+    "Yet he admits there's no written evidence the design was deliberate, though he thinks it \"can't be coincidence.\"",
+    "Historian Dagomar Degroot points out that average temperatures fell at most 0.5C over five centuries, so most people never realized their climate was shifting.",
+    "The lessons still apply.",
+    "Brutalist architects Peter and Alison Smithson admired Hardwick, and some academics link their Solar Pavillion to it; a London council estate on Alexandria Road in Camden likewise uses south-facing terraces and concrete to store the Sun's heat.",
+    "Glass box skyscrapers, by contrast, leak heat in winter and trap it in summer.",
+    "And without rebuilding anything, small moves help — the writer lowered his thermostat by 2C after moving his desk to a sunny window, and hopes a tree he plants will one day shade his home from heatwaves."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the River Thames in 1564?",
+      "options": [
+        "It froze from side to side.",
+        "It became much warmer than usual.",
+        "It disappeared under a new bridge.",
+        "It flooded the rooms of Hardwick Hall."
+      ],
+      "answer": "It froze from side to side."
+    },
+    {
+      "question": "Why were the kitchens placed in the coldest corner of Hardwick Hall?",
+      "options": [
+        "It helped keep the food fresh in the hall.",
+        "It gave the kitchens more sunlight during winter.",
+        "It let the fireplaces heat every room at once.",
+        "It protected the rooms from strong afternoon winds."
+      ],
+      "answer": "It helped keep the food fresh in the hall."
+    },
+    {
+      "question": "What conclusion does Lawrence's research most strongly support about Hardwick Hall's design, despite the lack of written proof that it was deliberate?",
+      "options": [
+        "The hall's warmth suggests its energy-saving design was probably not a coincidence, although deliberate planning cannot be proved.",
+        "The hall was designed mainly to keep its rooms colder than those in ordinary Elizabethan houses.",
+        "The hall's warmth proves that every feature answered a known global temperature change.",
+        "The lack of written proof shows that the hall's position and heating features had no useful effect."
+      ],
+      "answer": "The hall's warmth suggests its energy-saving design was probably not a coincidence, although deliberate planning cannot be proved."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260116-an-elizabethan-mansions-secrets-for-staying-warm"
+}

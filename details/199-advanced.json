@@ -1,0 +1,59 @@
+{
+  "title": "The mysterious 'dark comets' prowling our Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronomers are puzzling over 'dark comets', a newly recognized class of Solar System objects that behave like comets without ever showing a tail. Asteroids are rocky and inert, mostly between Mars and Jupiter; comets are rock and ice from the outer system whose tails stretch for millions of miles. The first hint came in 2016, when an object thought to be an asteroid showed 'non-gravitational acceleration' — small, sudden pushes, fractions of a meter per second — with no visible dust or ice. A year later came 'Oumuamua, a cigar-shaped interstellar visitor 115-400m long that behaved similarly. Then, in 2023, a team led by Darryl Seligman of Michigan State University identified six dark comets, 4m to 32m wide, drifting hundreds of kilometers off their orbits every few years; after a December 2024 paper, 14 were known. What drives them remains open. \"We still have no clue,\" Seligman admits. Michele Bannister of the University of Canterbury argues the old binary picture has \"completely gone\", with asteroids and comets forming a continuum — a shift begun by active asteroids found in 1996. Dark comets differ even from those: nothing visibly leaves their surfaces, and their drift outpaces the Yarkovsky effect. Help is coming from luck. Japan's Hayabusa2, having delivered samples from asteroid Ryugu in 2020, still had fuel, so Jaxa sent it to 1998 KY26 — which turned out to be one of the six dark comets. Project manager Yuichi Tsuda calls it \"really exciting\". Arriving in 2031, the probe will hover several kilometers up, watching for outgassing, and might later fire a projectile to expose the interior. Aster Taylor's team suspects these were icy asteroids nudged sunward, perhaps by Jupiter, then split apart — spinning as fast as once every six minutes versus once an hour for similar asteroids. Inner ones (10-20m) may be shattered asteroids; outer ones (100m-1km) perhaps dying comets. If they hold ice, they might explain how water reached Earth. But Taylor warns: \"If we can't detect these objects correctly, we will not be able to know if they're going to hit us.\"",
+  "sentences": [
+    "Astronomers are puzzling over 'dark comets', a newly recognized class of Solar System objects that behave like comets without ever showing a tail.",
+    "Asteroids are rocky and inert, mostly between Mars and Jupiter; comets are rock and ice from the outer system whose tails stretch for millions of miles.",
+    "The first hint came in 2016, when an object thought to be an asteroid showed 'non-gravitational acceleration' — small, sudden pushes, fractions of a meter per second — with no visible dust or ice.",
+    "A year later came 'Oumuamua, a cigar-shaped interstellar visitor 115-400m long that behaved similarly.",
+    "Then, in 2023, a team led by Darryl Seligman of Michigan State University identified six dark comets, 4m to 32m wide, drifting hundreds of kilometers off their orbits every few years; after a December 2024 paper, 14 were known.",
+    "What drives them remains open.",
+    "\"We still have no clue,\" Seligman admits.",
+    "Michele Bannister of the University of Canterbury argues the old binary picture has \"completely gone\", with asteroids and comets forming a continuum — a shift begun by active asteroids found in 1996.",
+    "Dark comets differ even from those: nothing visibly leaves their surfaces, and their drift outpaces the Yarkovsky effect.",
+    "Help is coming from luck.",
+    "Japan's Hayabusa2, having delivered samples from asteroid Ryugu in 2020, still had fuel, so Jaxa sent it to 1998 KY26 — which turned out to be one of the six dark comets.",
+    "Project manager Yuichi Tsuda calls it \"really exciting\".",
+    "Arriving in 2031, the probe will hover several kilometers up, watching for outgassing, and might later fire a projectile to expose the interior.",
+    "Aster Taylor's team suspects these were icy asteroids nudged sunward, perhaps by Jupiter, then split apart — spinning as fast as once every six minutes versus once an hour for similar asteroids.",
+    "Inner ones (10-20m) may be shattered asteroids; outer ones (100m-1km) perhaps dying comets.",
+    "If they hold ice, they might explain how water reached Earth.",
+    "But Taylor warns: \"If we can't detect these objects correctly, we will not be able to know if they're going to hit us.\""
+  ],
+  "questions": [
+    {
+      "question": "What do dark comets look like?",
+      "options": [
+        "Asteroids",
+        "Stars",
+        "Planets",
+        "Moons"
+      ],
+      "answer": "Asteroids"
+    },
+    {
+      "question": "Why might dark comets receive small pushes that change their movement?",
+      "options": [
+        "Because sunlight makes their tails longer",
+        "Because gas may be released from inside them",
+        "Because they are pulled only by nearby planets",
+        "Because scientists deliberately move them"
+      ],
+      "answer": "Because gas may be released from inside them"
+    },
+    {
+      "question": "What does the discovery of dark comets suggest about the traditional distinction between asteroids and comets?",
+      "options": [
+        "The distinction is becoming less clear because some objects share features of both groups",
+        "The distinction is fully correct because asteroids and comets never behave alike",
+        "The distinction is no longer useful because all asteroids are actually comets",
+        "The distinction is clear because dark comets are ordinary comets with visible tails"
+      ],
+      "answer": "The distinction is becoming less clear because some objects share features of both groups"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250807-a-japanese-spacecraft-is-racing-toward-a-mysterious-dark-comet-to-discover-the-secrets-it-holds"
+}

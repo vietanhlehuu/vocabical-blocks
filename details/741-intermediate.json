@@ -1,0 +1,41 @@
+{
+  "title": "The 'megascale' structures that humans could one day build",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People have imagined giant engineering projects for centuries, and some of those ideas are less impossible than they sound. In 1603, the Jesuit priest Christoph Grienberger designed a machine with 24 gears that could lift the entire planet — though it would move extremely slowly. The idea goes back to Archimedes, who claimed a long enough lever could move the Earth. Isaac Newton later realized his law of gravity applied everywhere, which suggested a powerful cannon could launch a satellite into orbit; a 1920 New York Times article mocked rocket pioneers, but retracted its criticism in 1969 after Apollo 11 lifted off. Bigger dreams followed: space elevators, terraforming Mars, or building a \"Dyson sphere\" of solar collectors around the Sun. On Earth, Herman Sörgel's Atlantropa project wanted dams at Gibraltar and the Dardanelles, lowering the Mediterranean by 200m (656ft) to create new land. The US Project Plowshare (1957-1977) even explored using nuclear explosions for construction. Today, geoengineering is studied seriously, though controlling sunlight is considered risky. We already live among megascale structures, like the internet and the 27km (17 miles) Large Hadron Collider.",
+  "sentences": [
+    "People have imagined giant engineering projects for centuries, and some of those ideas are less impossible than they sound.",
+    "In 1603, the Jesuit priest Christoph Grienberger designed a machine with 24 gears that could lift the entire planet — though it would move extremely slowly.",
+    "The idea goes back to Archimedes, who claimed a long enough lever could move the Earth.",
+    "Isaac Newton later realized his law of gravity applied everywhere, which suggested a powerful cannon could launch a satellite into orbit; a 1920 New York Times article mocked rocket pioneers, but retracted its criticism in 1969 after Apollo 11 lifted off.",
+    "Bigger dreams followed: space elevators, terraforming Mars, or building a \"Dyson sphere\" of solar collectors around the Sun.",
+    "On Earth, Herman Sörgel's Atlantropa project wanted dams at Gibraltar and the Dardanelles, lowering the Mediterranean by 200m (656ft) to create new land.",
+    "The US Project Plowshare (1957-1977) even explored using nuclear explosions for construction.",
+    "Today, geoengineering is studied seriously, though controlling sunlight is considered risky.",
+    "We already live among megascale structures, like the internet and the 27km (17 miles) Large Hadron Collider."
+  ],
+  "questions": [
+    {
+      "question": "What did Christoph Grienberger's machine use to lift the Earth?",
+      "options": [
+        "Ropes and gears",
+        "A powerful cannon",
+        "A dam near Gibraltar",
+        "Solar collectors around the Sun"
+      ],
+      "answer": "Ropes and gears"
+    },
+    {
+      "question": "Why did The New York Times retract its criticism of rocket pioneers in 1969?",
+      "options": [
+        "A satellite failed to reach orbit.",
+        "Apollo 11 lifted off.",
+        "Newton published a new law of gravity.",
+        "The Mediterranean was lowered by 200m."
+      ],
+      "answer": "Apollo 11 lifted off."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210113-the-megascale-structures-that-humans-could-one-day-build"
+}

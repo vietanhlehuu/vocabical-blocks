@@ -1,0 +1,54 @@
+{
+  "title": "The giant coal plant converting to green energy",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As the UK prepares to end coal-fired electricity by 2025, Drax — the largest power plant in Western Europe, named after a local village — offers one answer to what becomes of these aging giants. Its owners aim to stop burning coal entirely by 2023, switching to natural gas and biomass: wood pellets crushed into powder before combustion. The transition has been anything but trivial. Biomass is a far less forgiving material than coal — it disintegrates into dust on conveyors, swells into a useless porridge-like mix if damp, and can ignite as it slowly oxidizes. Drax spent £700m reworking the site and erected four bulbous domes, each 50 meters high, for storage, while 16 covered trains arrive daily to top up supplies. Chief executive Andy Koss calls it the largest biomass operation in the world. Britain's retreat from coal has outpaced expectations: in April the country went more than three full days without coal power, and since the start of 2018 it has logged 1,000 hours coal-free, already beating last year's total. \"In 2012, coal-fired generation was 45% of the power mix,\" notes Matthew Gray of Carbon Tracker; today it's a very low amount. Similar conversions are spreading — US plants shifting to gas, Hydrostor's compressed-air schemes in Canada, even Google turning an Alabama facility into a data center. Yet the article strikes a careful note about how green this really is. Drax's own annual report shows biomass emits more CO2 per unit of electricity than coal; the company argues replenished forests offset this, claiming an 80% net reduction, but new trees take decades to grow while global forest capacity keeps shrinking. Drax is piloting bioenergy carbon capture storage (BECCS) to mitigate emissions further, though skeptics remain unconvinced.",
+  "sentences": [
+    "As the UK prepares to end coal-fired electricity by 2025, Drax — the largest power plant in Western Europe, named after a local village — offers one answer to what becomes of these aging giants.",
+    "Its owners aim to stop burning coal entirely by 2023, switching to natural gas and biomass: wood pellets crushed into powder before combustion.",
+    "The transition has been anything but trivial.",
+    "Biomass is a far less forgiving material than coal — it disintegrates into dust on conveyors, swells into a useless porridge-like mix if damp, and can ignite as it slowly oxidizes.",
+    "Drax spent £700m reworking the site and erected four bulbous domes, each 50 meters high, for storage, while 16 covered trains arrive daily to top up supplies.",
+    "Chief executive Andy Koss calls it the largest biomass operation in the world.",
+    "Britain's retreat from coal has outpaced expectations: in April the country went more than three full days without coal power, and since the start of 2018 it has logged 1,000 hours coal-free, already beating last year's total.",
+    "\"In 2012, coal-fired generation was 45% of the power mix,\" notes Matthew Gray of Carbon Tracker; today it's a very low amount.",
+    "Similar conversions are spreading — US plants shifting to gas, Hydrostor's compressed-air schemes in Canada, even Google turning an Alabama facility into a data center.",
+    "Yet the article strikes a careful note about how green this really is.",
+    "Drax's own annual report shows biomass emits more CO2 per unit of electricity than coal; the company argues replenished forests offset this, claiming an 80% net reduction, but new trees take decades to grow while global forest capacity keeps shrinking.",
+    "Drax is piloting bioenergy carbon capture storage (BECCS) to mitigate emissions further, though skeptics remain unconvinced."
+  ],
+  "questions": [
+    {
+      "question": "By what year does the UK want to stop using coal to make electricity?",
+      "options": [
+        "2025",
+        "2023",
+        "2018",
+        "2012"
+      ],
+      "answer": "2025"
+    },
+    {
+      "question": "Why must Drax keep its biomass fuel dry at all times?",
+      "options": [
+        "Because dry pellets produce more CO2.",
+        "Because damp pellets can swell into a useless porridge-like mix.",
+        "Because wet pellets are too light for covered trains.",
+        "Because dry pellets cannot catch fire."
+      ],
+      "answer": "Because damp pellets can swell into a useless porridge-like mix."
+    },
+    {
+      "question": "Which statement best captures the article's careful qualification of Drax's claim that biomass is green?",
+      "options": [
+        "Biomass is unquestionably green because replenished forests always replace the trees used.",
+        "Biomass may reduce net emissions according to Drax, but its higher emissions per unit and the slow growth of new trees leave the claim disputed.",
+        "Biomass is not green mainly because Drax still burns coal alongside it every day.",
+        "Biomass has been rejected worldwide because carbon capture cannot reduce its emissions."
+      ],
+      "answer": "Biomass may reduce net emissions according to Drax, but its higher emissions per unit and the slow growth of new trees leave the claim disputed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180821-the-giant-coal-plant-converting-to-green-energy"
+}

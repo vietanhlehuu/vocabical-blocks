@@ -1,0 +1,50 @@
+{
+  "title": "Exploding craters and overflowing landfills are unexpected sources of methane",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Methane has long lived in the shadow of CO2, yet it fuels 20-30% of the heating the planet has experienced so far and packs more than 80 times CO2's warming power over a 20-year period. While 60% of global emissions come from human activity — agriculture first, with oil and gas leaks close behind — the remaining 40% comes from natural sources that climate change itself is stirring up. In Russia's Yamal and Gyda peninsulas, enormous craters have erupted explosively, hurling ice and earth hundreds of meters; one theory traces them to gas building up beneath thawing permafrost, whether from deep pockets, methane-producing bacteria, or the ice itself, though scientists do not fully understand why they appear. The picture keeps shifting: a 2023 University of Copenhagen study measured methane concentrations up to 250 times atmospheric levels in meltwater from three Yukon glaciers, overturning the assumption that such emissions require oxygen-free settings — though the authors caution the global effect is unknown. Hydropower, often billed as clean, releases nearly a billion tonnes of CO2-equivalent annually as reservoir matter decomposes, which the UK start-up Bluemethane hopes to capture as biogas. Freshwater ecosystems account for almost half of emissions, with pollution making rivers worse. Agriculture poses thornier problems still: one Californian feedlot out-emits the state's biggest oil and gas fields, but patchy livestock data and political reluctance to dictate diets frustrate satellite tracking. Meanwhile Boreal-Arctic wetlands have increased emissions 9% over two decades, a Mumbai landfill leaks roughly 9.8 tonnes per hour, and Nasa researchers found methane hotspots 29% more likely on scorched Alaskan tundra long after fires end.",
+  "sentences": [
+    "Methane has long lived in the shadow of CO2, yet it fuels 20-30% of the heating the planet has experienced so far and packs more than 80 times CO2's warming power over a 20-year period.",
+    "While 60% of global emissions come from human activity — agriculture first, with oil and gas leaks close behind — the remaining 40% comes from natural sources that climate change itself is stirring up.",
+    "In Russia's Yamal and Gyda peninsulas, enormous craters have erupted explosively, hurling ice and earth hundreds of meters; one theory traces them to gas building up beneath thawing permafrost, whether from deep pockets, methane-producing bacteria, or the ice itself, though scientists do not fully understand why they appear.",
+    "The picture keeps shifting: a 2023 University of Copenhagen study measured methane concentrations up to 250 times atmospheric levels in meltwater from three Yukon glaciers, overturning the assumption that such emissions require oxygen-free settings — though the authors caution the global effect is unknown.",
+    "Hydropower, often billed as clean, releases nearly a billion tonnes of CO2-equivalent annually as reservoir matter decomposes, which the UK start-up Bluemethane hopes to capture as biogas.",
+    "Freshwater ecosystems account for almost half of emissions, with pollution making rivers worse.",
+    "Agriculture poses thornier problems still: one Californian feedlot out-emits the state's biggest oil and gas fields, but patchy livestock data and political reluctance to dictate diets frustrate satellite tracking.",
+    "Meanwhile Boreal-Arctic wetlands have increased emissions 9% over two decades, a Mumbai landfill leaks roughly 9.8 tonnes per hour, and Nasa researchers found methane hotspots 29% more likely on scorched Alaskan tundra long after fires end."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of the planet's warming so far is caused by methane?",
+      "options": [
+        "20-30%",
+        "5-10%",
+        "40-50%",
+        "60-70%"
+      ],
+      "answer": "20-30%"
+    },
+    {
+      "question": "Why is it difficult to reduce methane emissions from farming?",
+      "options": [
+        "Farming produces methane only during winter.",
+        "Governments avoid telling people what to eat, and livestock records are scarce.",
+        "Satellites can measure methane only over oceans.",
+        "Cattle produce less methane than most other human activities."
+      ],
+      "answer": "Governments avoid telling people what to eat, and livestock records are scarce."
+    },
+    {
+      "question": "What qualification did the Yukon glacier study add to the finding that meltwater can contain very high methane levels?",
+      "options": [
+        "The methane was found only in places where oxygen was abundant.",
+        "The study proved that all glaciers are now the world's largest methane source.",
+        "The global effect of these emissions is still unknown, even though they can occur in a setting not previously expected.",
+        "The methane levels were lower than those in the surrounding air."
+      ],
+      "answer": "The global effect of these emissions is still unknown, even though they can occur in a setting not previously expected."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240402-the-surprising-sources-of-methane"
+}

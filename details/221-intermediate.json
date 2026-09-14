@@ -1,0 +1,41 @@
+{
+  "title": "Parasites and Staphylococcus: How hygienic are public swimming pools really?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Swimming pools are great exercise, but they can also spread illness if nobody takes care of them. Over the last 25 years, pools have been the most common place to catch waterborne intestinal disease in England and Wales, and the main cause is Cryptosporidium, a parasite that causes diarrhea and vomiting lasting up to two weeks. Around 40% of people who catch it get their symptoms back after they seem better. It spreads when an infected person has an accident in the water, and it survives normal chlorine treatment for more than a week. A 2017 study in Ohio tested 549 swimmers and found adults swallow about 21 mL of pool water per hour, while children swallow about 49 mL. Other risks include skin infections like Staphylococcus, swimmer's ear, and rare eye infections from parasites. Chlorine usually protects us well, but the strong \"pool smell\" actually comes from chlorine mixing with urine and sweat. Experts say showering before swimming, good ventilation, and not swallowing water lower the risk. Overall, scientists agree that swimming's benefits are worth more than the small risk.",
+  "sentences": [
+    "Swimming pools are great exercise, but they can also spread illness if nobody takes care of them.",
+    "Over the last 25 years, pools have been the most common place to catch waterborne intestinal disease in England and Wales, and the main cause is Cryptosporidium, a parasite that causes diarrhea and vomiting lasting up to two weeks.",
+    "Around 40% of people who catch it get their symptoms back after they seem better.",
+    "It spreads when an infected person has an accident in the water, and it survives normal chlorine treatment for more than a week.",
+    "A 2017 study in Ohio tested 549 swimmers and found adults swallow about 21 mL of pool water per hour, while children swallow about 49 mL.",
+    "Other risks include skin infections like Staphylococcus, swimmer's ear, and rare eye infections from parasites.",
+    "Chlorine usually protects us well, but the strong \"pool smell\" actually comes from chlorine mixing with urine and sweat.",
+    "Experts say showering before swimming, good ventilation, and not swallowing water lower the risk.",
+    "Overall, scientists agree that swimming's benefits are worth more than the small risk."
+  ],
+  "questions": [
+    {
+      "question": "What is the biggest problem in pool water?",
+      "options": [
+        "A parasite called Cryptosporidium",
+        "Skin infections",
+        "Swimmer's ear",
+        "Chlorine"
+      ],
+      "answer": "A parasite called Cryptosporidium"
+    },
+    {
+      "question": "Why can Cryptosporidium spread in swimming pools even when normal chlorine treatment is used?",
+      "options": [
+        "It survives normal chlorine treatment for more than a week.",
+        "It grows faster when swimmers shower before entering the pool.",
+        "It is spread mainly by breathing in pool water.",
+        "It can live only in pools that have no ventilation."
+      ],
+      "answer": "It survives normal chlorine treatment for more than a week."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250630-how-hygienic-are-public-swimming-pools-really"
+}

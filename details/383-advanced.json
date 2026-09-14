@@ -1,0 +1,54 @@
+{
+  "title": "The 'Sift' strategy: A four-step method for spotting misinformation",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Misinformation is rampant on social media, and its consequences can be serious. Around two-thirds of the most popular YouTube videos on vaccines contain misinformation, and an uptick in inaccurate anti-vaccination content online correlates with a decline in vaccination coverage, especially among children — a pattern tied to larger outbreaks of diseases like measles. Marcia McNutt, president of the US National Academy of Sciences, called misinformation \"worse than an epidemic\" in 2021. Part of the problem is human: people are far more likely to share claims that confirm their existing beliefs, which may explain why individuals — not bots — appear to spread more of it. One study found that just 15% of news sharers spread up to 40% of fake news. That also points to the upside: if people are the main spreaders, they can be the ones to slow it down. Journalist Amanda Ruggeri highlights the \"Sift\" method, pioneered by digital literacy expert Mike Caulfield. First, Stop: resist the urgency of the feed, since gut reactions are more likely to lead you astray than a moment of reflection. Second, Investigate the source: search off-platform, using reputable sites — Wikipedia, though imperfect, is a common first stop for fact-checkers. Third, Find better coverage: check whether a reputable outlet or fact-checking service has verified the claim, keeping in mind that Google doesn't vet the sites in its Fact Check engine, and using reverse image search tools like TinEye and Yandex for photos. Fourth, Trace the claim to its original context: confirm where it came from and whether anything — an image's caption, a speaker's words — was edited or stripped of context. It takes only a few minutes, and it helps ensure you're not amplifying something that, at worst, can contribute to illness and death.",
+  "sentences": [
+    "Misinformation is rampant on social media, and its consequences can be serious.",
+    "Around two-thirds of the most popular YouTube videos on vaccines contain misinformation, and an uptick in inaccurate anti-vaccination content online correlates with a decline in vaccination coverage, especially among children — a pattern tied to larger outbreaks of diseases like measles.",
+    "Marcia McNutt, president of the US National Academy of Sciences, called misinformation \"worse than an epidemic\" in 2021.",
+    "Part of the problem is human: people are far more likely to share claims that confirm their existing beliefs, which may explain why individuals — not bots — appear to spread more of it.",
+    "One study found that just 15% of news sharers spread up to 40% of fake news.",
+    "That also points to the upside: if people are the main spreaders, they can be the ones to slow it down.",
+    "Journalist Amanda Ruggeri highlights the \"Sift\" method, pioneered by digital literacy expert Mike Caulfield.",
+    "First, Stop: resist the urgency of the feed, since gut reactions are more likely to lead you astray than a moment of reflection.",
+    "Second, Investigate the source: search off-platform, using reputable sites — Wikipedia, though imperfect, is a common first stop for fact-checkers.",
+    "Third, Find better coverage: check whether a reputable outlet or fact-checking service has verified the claim, keeping in mind that Google doesn't vet the sites in its Fact Check engine, and using reverse image search tools like TinEye and Yandex for photos.",
+    "Fourth, Trace the claim to its original context: confirm where it came from and whether anything — an image's caption, a speaker's words — was edited or stripped of context.",
+    "It takes only a few minutes, and it helps ensure you're not amplifying something that, at worst, can contribute to illness and death."
+  ],
+  "questions": [
+    {
+      "question": "What should you do first when using the Sift method?",
+      "options": [
+        "Search for the original post",
+        "Stop and do not share the post",
+        "Ask a friend to check the post",
+        "Read comments from other users"
+      ],
+      "answer": "Stop and do not share the post"
+    },
+    {
+      "question": "Why does the Sift method suggest that each person can help stop misinformation from spreading?",
+      "options": [
+        "People usually read every claim before sharing it",
+        "Bots spread much more misinformation than people do",
+        "People appear to share more misinformation than bots do",
+        "Only digital experts are able to check online claims"
+      ],
+      "answer": "People appear to share more misinformation than bots do"
+    },
+    {
+      "question": "What broader conclusion is supported by the finding that just 15% of news sharers spread up to 40% of fake news?",
+      "options": [
+        "Human users are both a major source of the problem and a possible way to reduce it",
+        "Most fake news is spread equally by people and automated systems",
+        "Checking claims is useful only when a post comes from a trusted news outlet",
+        "The small group that spreads fake news cannot be influenced by other users"
+      ],
+      "answer": "Human users are both a major source of the problem and a possible way to reduce it"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240509-the-sift-strategy-a-four-step-method-for-spotting-misinformation"
+}

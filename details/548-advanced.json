@@ -1,0 +1,52 @@
+{
+  "title": "Why humans will never understand AI",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1956, the mathematician Jack D Cowan visited Wilfred Taylor's laboratory in London and stood baffled before a \"huge bank of apparatus\" — a learning machine performing what looked like associative memory. It was an early analog neural network, a precursor to ChatGPT, and neither Cowan nor Taylor could say how it did its work. That puzzle has never really been solved. Neural networks, loosely modeled on the brain, pass data through layers of artificial neurons until a pattern emerges; unlike traditional logic circuits, there is no way to track exactly why a computer lands on a particular answer, as journalist Richard Waters noted in the Financial Times in 2018. The technology's spread has been enormous. AT&T Bell Laboratories trained a network to recognize handwritten postal codes as far back as 1989; Google Translate is built on one; game-playing systems trouble Go players and chess grandmasters; and a patent search for the exact phrase \"neural networks\" returned 135,828 results at the time of writing. Crucially, the author David Beer argues that unexplainability is not an accident of complexity but something embedded in the field's aims. Early pioneers like Carver Mead (\"adaptation is the whole game\") and Teuvo Kohonen, who dreamed in a 1993 interview of self-organizing systems running everything from jet planes to nuclear power stations, wanted machines that adapt autonomously, like the nervous system. As GPUs enabled networks to grow from the one-layer networks of the 1960s and the two to three-layer networks of the 1980s into the 10-, 15-, or even 50-layer systems of today, the \"hidden layers\" multiplied, becoming opaque even to their creators. There is now a strong push for explainable AI — the European Union's AI Act demands transparency and human oversight for high-risk systems — but Beer's conclusion is sobering: the greater AI's impact on our lives becomes, the less we are likely to understand how or why it works.",
+  "sentences": [
+    "In 1956, the mathematician Jack D Cowan visited Wilfred Taylor's laboratory in London and stood baffled before a \"huge bank of apparatus\" — a learning machine performing what looked like associative memory.",
+    "It was an early analog neural network, a precursor to ChatGPT, and neither Cowan nor Taylor could say how it did its work.",
+    "That puzzle has never really been solved.",
+    "Neural networks, loosely modeled on the brain, pass data through layers of artificial neurons until a pattern emerges; unlike traditional logic circuits, there is no way to track exactly why a computer lands on a particular answer, as journalist Richard Waters noted in the Financial Times in 2018.",
+    "The technology's spread has been enormous.",
+    "AT&T Bell Laboratories trained a network to recognize handwritten postal codes as far back as 1989; Google Translate is built on one; game-playing systems trouble Go players and chess grandmasters; and a patent search for the exact phrase \"neural networks\" returned 135,828 results at the time of writing.",
+    "Crucially, the author David Beer argues that unexplainability is not an accident of complexity but something embedded in the field's aims.",
+    "Early pioneers like Carver Mead (\"adaptation is the whole game\") and Teuvo Kohonen, who dreamed in a 1993 interview of self-organizing systems running everything from jet planes to nuclear power stations, wanted machines that adapt autonomously, like the nervous system.",
+    "As GPUs enabled networks to grow from the one-layer networks of the 1960s and the two to three-layer networks of the 1980s into the 10-, 15-, or even 50-layer systems of today, the \"hidden layers\" multiplied, becoming opaque even to their creators.",
+    "There is now a strong push for explainable AI — the European Union's AI Act demands transparency and human oversight for high-risk systems — but Beer's conclusion is sobering: the greater AI's impact on our lives becomes, the less we are likely to understand how or why it works."
+  ],
+  "questions": [
+    {
+      "question": "What did Jack D Cowan see when he visited Wilfred Taylor in London?",
+      "options": [
+        "A strange learning machine",
+        "A room full of books",
+        "A machine that recognized faces",
+        "A modern translation computer"
+      ],
+      "answer": "A strange learning machine"
+    },
+    {
+      "question": "Why are neural networks difficult to explain, according to the summary?",
+      "options": [
+        "They use many hidden layers, so programmers often cannot trace why a particular answer was produced.",
+        "They are designed to work only with handwritten postal codes.",
+        "They contain too few artificial neurons to find patterns reliably.",
+        "They require human control at every step before producing an answer."
+      ],
+      "answer": "They use many hidden layers, so programmers often cannot trace why a particular answer was produced."
+    },
+    {
+      "question": "Which explanation best captures David Beer's argument about why AI may become harder to understand as its influence grows?",
+      "options": [
+        "Its opacity is connected to the field's goal of autonomous adaptation, and larger networks add more hidden layers that even their creators cannot fully trace.",
+        "Its influence grows because explainable AI rules have already made every system transparent to human overseers.",
+        "Its growing number of applications means that neural networks are gradually being replaced by traditional logic circuits.",
+        "Its pioneers rejected self-organizing machines, so modern developers must manually control every layer."
+      ],
+      "answer": "Its opacity is connected to the field's goal of autonomous adaptation, and larger networks add more hidden layers that even their creators cannot fully trace."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230405-why-ai-is-becoming-impossible-for-humans-to-understand"
+}

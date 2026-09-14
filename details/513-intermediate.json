@@ -1,0 +1,41 @@
+{
+  "title": "What if we stopped all fishing?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2016, Stanford marine scientist Stephen Palumbi dove at Bikini Atoll, where the US carried out 67 nuclear tests over 12 years in the 1940s and 50s. Because no one has fished there for almost 70 years, he found a reef full of giant fish and sharks — even though some sharks are missing their second dorsal fins, possibly because of radiation. His trip raises an interesting question: what would the oceans look like if fishing stopped everywhere? Today, wild seafood feeds three billion people, but humans have cut the total weight of ocean fish by about 100 million tons since prehistoric times, and it's thought that 90% of the planet's fish stocks have been used up. Recovery can happen quickly. In 2006, President George W Bush created the Papahānaumokuākea Marine National Monument with a total fishing ban, and scientists noticed more marine life after about one and a half years. Even yellowfin and bigeye tuna were among the first to respond. Sharks might return too — for shark species with available data, Mediterranean numbers have dropped by 96 to 99.99% since records began. But a world without fishing would hurt hundreds of millions of people who depend on small-scale fishing for income and protein — one reason the idea stays unlikely and contentious.",
+  "sentences": [
+    "In 2016, Stanford marine scientist Stephen Palumbi dove at Bikini Atoll, where the US carried out 67 nuclear tests over 12 years in the 1940s and 50s.",
+    "Because no one has fished there for almost 70 years, he found a reef full of giant fish and sharks — even though some sharks are missing their second dorsal fins, possibly because of radiation.",
+    "His trip raises an interesting question: what would the oceans look like if fishing stopped everywhere?",
+    "Today, wild seafood feeds three billion people, but humans have cut the total weight of ocean fish by about 100 million tons since prehistoric times, and it's thought that 90% of the planet's fish stocks have been used up.",
+    "Recovery can happen quickly.",
+    "In 2006, President George W Bush created the Papahānaumokuākea Marine National Monument with a total fishing ban, and scientists noticed more marine life after about one and a half years.",
+    "Even yellowfin and bigeye tuna were among the first to respond.",
+    "Sharks might return too — for shark species with available data, Mediterranean numbers have dropped by 96 to 99.99% since records began.",
+    "But a world without fishing would hurt hundreds of millions of people who depend on small-scale fishing for income and protein — one reason the idea stays unlikely and contentious."
+  ],
+  "questions": [
+    {
+      "question": "What did Stephen Palumbi see at Bikini Atoll?",
+      "options": [
+        "Many big fish and many sharks",
+        "A reef with no fish or coral",
+        "A fishing boat full of seafood",
+        "Only small fish near the shore"
+      ],
+      "answer": "Many big fish and many sharks"
+    },
+    {
+      "question": "Why did Palumbi find giant fish and sharks at Bikini Atoll?",
+      "options": [
+        "The reef had been protected from nuclear tests.",
+        "No one had fished there for almost 70 years.",
+        "Scientists had added new fish to the reef.",
+        "The area had received more fishing boats than usual."
+      ],
+      "answer": "No one had fished there for almost 70 years."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230721-what-would-happen-if-we-stopped-fishing"
+}

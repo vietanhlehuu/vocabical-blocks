@@ -1,0 +1,57 @@
+{
+  "title": "What makes a good net zero carbon emissions pledge?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Not every net zero pledge deserves the same trust. Since the 2015 Paris Agreement committed nations to trying to limit global warming to 1.5C, targets set by governments and companies have skyrocketed, and pledges now cover almost 80% of the global economy. Yet the quality varies enormously. The Climate Action Tracker methodology, built by Climate Analytics and the New Climate Institute, scores national targets across ten elements of good practice in three broad categories: scope, transparency, and accountability. Scope gets hardest at the edges: aviation and agriculture may never get all the way to zero, so removals must balance residual emissions, and mixing reductions with removals can hide what is really happening. Country and company targets differ in crucial ways. Businesses enjoy voluntary carbon markets and renewable energy certificates, which means more scrutiny may be needed, though they can also transform faster. Shell illustrates the gap between ambition and spending: it targets net zero by 2050 while spending $8bn (£5.8bn) a year on oil and gas against $2-3bn on renewables and low-carbon products. Its carbon intensity targets could shrink even if absolute emissions do not, and its pledge to halve absolute emissions by 2030 covers only scopes 1 and 2, leaving out sold fuel that makes up 90% of its total. New Zealand shows how coverage choices matter: it excluded biogenic methane, which makes up three-quarters of the agricultural emissions that account for roughly half the country's total, drawing a \"poor\" rating. Costa Rica earns \"acceptable\" with transparent, sector-based, science-backed goals and no international offsets. Microsoft stands out for pairing cuts with genuine removals, having purchased 1.3 million metric tons of carbon removal. The caveats pile up. Nature-based sinks are vulnerable to fires, storms, and flooding, so no government can guarantee its forest carbon in 2050. And timing matters: the IPCC said emissions must halve by 2030, and Rogelj warns that net zero itself may prove only a milestone toward net negative, with some climate impacts irreversible no matter what.",
+  "sentences": [
+    "Not every net zero pledge deserves the same trust.",
+    "Since the 2015 Paris Agreement committed nations to trying to limit global warming to 1.5C, targets set by governments and companies have skyrocketed, and pledges now cover almost 80% of the global economy.",
+    "Yet the quality varies enormously.",
+    "The Climate Action Tracker methodology, built by Climate Analytics and the New Climate Institute, scores national targets across ten elements of good practice in three broad categories: scope, transparency, and accountability.",
+    "Scope gets hardest at the edges: aviation and agriculture may never get all the way to zero, so removals must balance residual emissions, and mixing reductions with removals can hide what is really happening.",
+    "Country and company targets differ in crucial ways.",
+    "Businesses enjoy voluntary carbon markets and renewable energy certificates, which means more scrutiny may be needed, though they can also transform faster.",
+    "Shell illustrates the gap between ambition and spending: it targets net zero by 2050 while spending $8bn (£5.8bn) a year on oil and gas against $2-3bn on renewables and low-carbon products.",
+    "Its carbon intensity targets could shrink even if absolute emissions do not, and its pledge to halve absolute emissions by 2030 covers only scopes 1 and 2, leaving out sold fuel that makes up 90% of its total.",
+    "New Zealand shows how coverage choices matter: it excluded biogenic methane, which makes up three-quarters of the agricultural emissions that account for roughly half the country's total, drawing a \"poor\" rating.",
+    "Costa Rica earns \"acceptable\" with transparent, sector-based, science-backed goals and no international offsets.",
+    "Microsoft stands out for pairing cuts with genuine removals, having purchased 1.3 million metric tons of carbon removal.",
+    "The caveats pile up.",
+    "Nature-based sinks are vulnerable to fires, storms, and flooding, so no government can guarantee its forest carbon in 2050.",
+    "And timing matters: the IPCC said emissions must halve by 2030, and Rogelj warns that net zero itself may prove only a milestone toward net negative, with some climate impacts irreversible no matter what."
+  ],
+  "questions": [
+    {
+      "question": "What is the net zero goal?",
+      "options": [
+        "Stopping the addition of carbon gases to the air by 2050",
+        "Using more oil and gas until 2050",
+        "Checking every climate plan once a year",
+        "Removing all carbon gases from the air immediately"
+      ],
+      "answer": "Stopping the addition of carbon gases to the air by 2050"
+    },
+    {
+      "question": "Why do experts say Shell’s plan needs closer review?",
+      "options": [
+        "Its 2030 pledge leaves out the fuel it sells to customers, which makes up 90% of its total emissions",
+        "It spends more on renewables than on oil and gas",
+        "It refuses to set any target for 2050",
+        "Its plan covers only emissions from New Zealand"
+      ],
+      "answer": "Its 2030 pledge leaves out the fuel it sells to customers, which makes up 90% of its total emissions"
+    },
+    {
+      "question": "What does the Shell example most clearly show about evaluating net-zero claims?",
+      "options": [
+        "A distant net-zero target can look ambitious while spending and coverage choices leave major emissions unaddressed",
+        "Any company that sets a 2050 target will automatically achieve it",
+        "Carbon intensity targets always prove that absolute emissions are falling",
+        "Company targets are more trustworthy when they exclude sold fuel"
+      ],
+      "answer": "A distant net-zero target can look ambitious while spending and coverage choices leave major emissions unaddressed"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211028-why-not-all-net-zero-emissions-targets-are-equal"
+}

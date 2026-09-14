@@ -1,0 +1,33 @@
+{
+  "title": "The mysterious maths at work in the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Tour de France is the most famous bike race in the world. One writer saw a strange pattern in the winners. France has won 36 times. Belgium has won 18 times, exactly half as many. Spain won 12 races, and Italy won 10. This pattern follows a math rule called Zipf's law. The same rule works for words in books. In one book, the word \"the\" appeared 6,691 times. The word \"of\" appeared 3,330 times, almost half as many. Zipf's law shows up in many places, like city sizes and moon craters. But it does not tell us who will win next.",
+  "sentences": [
+    "The Tour de France is the most famous bike race in the world.",
+    "One writer saw a strange pattern in the winners.",
+    "France has won 36 times.",
+    "Belgium has won 18 times, exactly half as many.",
+    "Spain won 12 races, and Italy won 10.",
+    "This pattern follows a math rule called Zipf's law.",
+    "The same rule works for words in books.",
+    "In one book, the word \"the\" appeared 6,691 times.",
+    "The word \"of\" appeared 3,330 times, almost half as many.",
+    "Zipf's law shows up in many places, like city sizes and moon craters.",
+    "But it does not tell us who will win next."
+  ],
+  "questions": [
+    {
+      "question": "Which country has won the Tour de France the most times?",
+      "options": [
+        "France",
+        "Belgium",
+        "Spain",
+        "Italy"
+      ],
+      "answer": "France"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240716-the-mysterious-mathematical-law-behind-tour-de-france-winners"
+}

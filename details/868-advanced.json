@@ -1,0 +1,58 @@
+{
+  "title": "How meal timings affect your waistline",
+  "introduction": null,
+  "language": "en",
+  "main_content": "What you eat matters for your waistline, but so does when you eat it. Scientists increasingly blame circadian disruption — the scrambling of the body's internal clocks — for part of the weight gain seen in American college students, called the \"freshman 15\" for the 15 pounds often added during the first year away from home. The evidence is suggestive rather than definitive. In one three-month study, overweight and obese women who ate most of their calories at breakfast lost two and a half times more weight than those who ate them at dinner, despite consuming identical amounts. Researchers aren't sure why; morning meals may burn slightly more energy to digest, but how much that matters is still unclear. Late eating may also stretch the daily eating window, denying the body time to burn fat, which only happens once it's clear no more food is coming. Satchin Panda of the Salk Institute found most North Americans eat over 15 hours a day, with more than a third of calories after 6pm. Poor sleep compounds the problem: it weakens self-control and disrupts the hunger hormones leptin and ghrelin. In one study, five hours of nightly sleep for eight days lowered insulin sensitivity and raised inflammation in everyone — but in men sleeping at irregular times, those effects doubled. That's a worry for the 15 to 30% of workers doing shift work, which has been linked to heart disease, type 2 diabetes, obesity and depression, though Panda notes 87% of us keep different weekday and weekend schedules — \"social jet lag.\" Nutrition researcher Gerda Pot, drawing on a UK survey tracking more than 5,000 people for over 70 years, found that irregular meal routines raised the risk of metabolic syndrome even among people eating fewer calories overall. Pot suspects her grandmother's rigid routine helped keep her healthy until she was almost 95. Practical steps are simple. Eat breakfast soon after morning light, keep your schedule consistent, dim the lights at night, and aim for seven to eight hours of sleep. A 12-hour or longer overnight fast may also help. Early human trials look promising — eight men with prediabetes eating between 8am and 3pm saw insulin sensitivity improve and blood pressure drop by 10-11 points on average — but this research is just beginning.",
+  "sentences": [
+    "What you eat matters for your waistline, but so does when you eat it.",
+    "Scientists increasingly blame circadian disruption — the scrambling of the body's internal clocks — for part of the weight gain seen in American college students, called the \"freshman 15\" for the 15 pounds often added during the first year away from home.",
+    "The evidence is suggestive rather than definitive.",
+    "In one three-month study, overweight and obese women who ate most of their calories at breakfast lost two and a half times more weight than those who ate them at dinner, despite consuming identical amounts.",
+    "Researchers aren't sure why; morning meals may burn slightly more energy to digest, but how much that matters is still unclear.",
+    "Late eating may also stretch the daily eating window, denying the body time to burn fat, which only happens once it's clear no more food is coming.",
+    "Satchin Panda of the Salk Institute found most North Americans eat over 15 hours a day, with more than a third of calories after 6pm.",
+    "Poor sleep compounds the problem: it weakens self-control and disrupts the hunger hormones leptin and ghrelin.",
+    "In one study, five hours of nightly sleep for eight days lowered insulin sensitivity and raised inflammation in everyone — but in men sleeping at irregular times, those effects doubled.",
+    "That's a worry for the 15 to 30% of workers doing shift work, which has been linked to heart disease, type 2 diabetes, obesity and depression, though Panda notes 87% of us keep different weekday and weekend schedules — \"social jet lag.\"",
+    "Nutrition researcher Gerda Pot, drawing on a UK survey tracking more than 5,000 people for over 70 years, found that irregular meal routines raised the risk of metabolic syndrome even among people eating fewer calories overall.",
+    "Pot suspects her grandmother's rigid routine helped keep her healthy until she was almost 95.",
+    "Practical steps are simple.",
+    "Eat breakfast soon after morning light, keep your schedule consistent, dim the lights at night, and aim for seven to eight hours of sleep.",
+    "A 12-hour or longer overnight fast may also help.",
+    "Early human trials look promising — eight men with prediabetes eating between 8am and 3pm saw insulin sensitivity improve and blood pressure drop by 10-11 points on average — but this research is just beginning."
+  ],
+  "questions": [
+    {
+      "question": "According to the study, what happened to the women who ate a big breakfast?",
+      "options": [
+        "They lost two and a half times more weight.",
+        "They gained 15 pounds.",
+        "They ate most of their food at dinner.",
+        "They slept for 12 hours every night."
+      ],
+      "answer": "They lost two and a half times more weight."
+    },
+    {
+      "question": "Why can eating late over time raise the risk of type 2 diabetes?",
+      "options": [
+        "It keeps glucose in the blood longer.",
+        "It makes people sleep for fewer than seven hours.",
+        "It causes people to eat less than 12 hours a day.",
+        "It makes the body digest all food before dinner."
+      ],
+      "answer": "It keeps glucose in the blood longer."
+    },
+    {
+      "question": "Which conclusion about eating a large share of calories at breakfast is best supported by the evidence described?",
+      "options": [
+        "It may support greater weight loss than eating the same amount at dinner, but the evidence is not yet definitive and the reason is unclear.",
+        "It definitely causes weight loss because breakfast calories are always burned immediately.",
+        "It has no relationship with weight loss when people eat identical amounts of food.",
+        "It prevents all health problems caused by late eating and poor sleep."
+      ],
+      "answer": "It may support greater weight loss than eating the same amount at dinner, but the evidence is not yet definitive and the reason is unclear."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190304-how-meal-timings-affect-your-waistline"
+}

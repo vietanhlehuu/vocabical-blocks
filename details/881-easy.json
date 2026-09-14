@@ -1,0 +1,35 @@
+{
+  "title": "The 'weird events' that make machines hallucinate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Computers can make strange mistakes. Scientists can trick them. The machines see or hear things that are not there. In one story, a self-driving car does not see a stop sign. A train hits it at 125mph. A printed turtle looked like a rifle to a computer. A baseball looked like an espresso (a small strong coffee). Stickers on stop signs made a car computer read them wrong. A computer also heard music as someone talking. These mistakes are called 'weird events'. Scientists say they do not fully understand why this happens. Self-driving cars use these systems, so the problem could be dangerous. One scientist hopes to give a machine rat-like intelligence within 20 years.",
+  "sentences": [
+    "Computers can make strange mistakes.",
+    "Scientists can trick them.",
+    "The machines see or hear things that are not there.",
+    "In one story, a self-driving car does not see a stop sign.",
+    "A train hits it at 125mph.",
+    "A printed turtle looked like a rifle to a computer.",
+    "A baseball looked like an espresso (a small strong coffee).",
+    "Stickers on stop signs made a car computer read them wrong.",
+    "A computer also heard music as someone talking.",
+    "These mistakes are called 'weird events'.",
+    "Scientists say they do not fully understand why this happens.",
+    "Self-driving cars use these systems, so the problem could be dangerous.",
+    "One scientist hopes to give a machine rat-like intelligence within 20 years."
+  ],
+  "questions": [
+    {
+      "question": "What did the computer mistake a baseball for?",
+      "options": [
+        "an espresso",
+        "a rifle",
+        "a stop sign",
+        "a person talking"
+      ],
+      "answer": "an espresso"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20181204-why-we-should-worry-when-machines-hallucinate"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "The mathematical muddle created by leap years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Leap years follow a rule most of us never think twice about: every four years we add a February 29, except at the turn of a century, unless the year is divisible by 400 — which is why the year 2000 kept its leap day. The mess exists because the numbers refuse to cooperate. Earth takes 365.24219 days to orbit the sun, so any calendar fixed at 365 days slowly drifts out of sync with the seasons. Julius Caesar tackled the problem in 46 BCE, going so far as to introduce a 445-day year to correct a months-long lag. His simpler fix — an extra day every four years — averaged 365.25 days, a little bit too long. The Gregorian reform tightened things up. Striking out leap days in years divisible by 100 adds 24 extra days per century instead of 25, which lands slightly too short, so one leap day gets added back every 400 years. Over a full 400-year cycle that means 97 extra days, giving an average year of 365.2425 days — near enough that nobody could be bothered going further. The next level of accuracy would mean skipping leap years divisible by 3200, which would work out to 365.2421875 days. And we can't simply redefine the year as exactly 365 days: Earth's axial tilt, which the \"Big Whack\" theory suggests came from a collision about 4.5 billion years ago that created the Moon, is what gives higher latitudes their seasons. Without the adjustments, after about 750 years the northern hemisphere would be celebrating Christmas in the middle of summer and Valentine's Day in autumn. Leap seconds, meanwhile, handle small variations in Earth's rotation so our clocks don't drift out of kilter with daylight. The day has its traditions, too. People born on February 29 gather at the Leap Year Festival in Anthony, New Mexico. In Taiwan, people serve pig's trotter noodles to their elderly on leap day, viewing the dish as a sign of good luck and long life. France puts out La Bougie du Sapeur, the world's least frequently published newspaper, every leap day — it has come out since 1980. And there's always the \"Leap Year\" cocktail, made with gin, Grand Marnier, vermouth, and lemon juice.",
+  "sentences": [
+    "Leap years follow a rule most of us never think twice about: every four years we add a February 29, except at the turn of a century, unless the year is divisible by 400 — which is why the year 2000 kept its leap day.",
+    "The mess exists because the numbers refuse to cooperate.",
+    "Earth takes 365.24219 days to orbit the sun, so any calendar fixed at 365 days slowly drifts out of sync with the seasons.",
+    "Julius Caesar tackled the problem in 46 BCE, going so far as to introduce a 445-day year to correct a months-long lag.",
+    "His simpler fix — an extra day every four years — averaged 365.25 days, a little bit too long.",
+    "The Gregorian reform tightened things up.",
+    "Striking out leap days in years divisible by 100 adds 24 extra days per century instead of 25, which lands slightly too short, so one leap day gets added back every 400 years.",
+    "Over a full 400-year cycle that means 97 extra days, giving an average year of 365.2425 days — near enough that nobody could be bothered going further.",
+    "The next level of accuracy would mean skipping leap years divisible by 3200, which would work out to 365.2421875 days.",
+    "And we can't simply redefine the year as exactly 365 days: Earth's axial tilt, which the \"Big Whack\" theory suggests came from a collision about 4.5 billion years ago that created the Moon, is what gives higher latitudes their seasons.",
+    "Without the adjustments, after about 750 years the northern hemisphere would be celebrating Christmas in the middle of summer and Valentine's Day in autumn.",
+    "Leap seconds, meanwhile, handle small variations in Earth's rotation so our clocks don't drift out of kilter with daylight.",
+    "The day has its traditions, too.",
+    "People born on February 29 gather at the Leap Year Festival in Anthony, New Mexico.",
+    "In Taiwan, people serve pig's trotter noodles to their elderly on leap day, viewing the dish as a sign of good luck and long life.",
+    "France puts out La Bougie du Sapeur, the world's least frequently published newspaper, every leap day — it has come out since 1980.",
+    "And there's always the \"Leap Year\" cocktail, made with gin, Grand Marnier, vermouth, and lemon juice."
+  ],
+  "questions": [
+    {
+      "question": "What happens in a year that can be divided by 400?",
+      "options": [
+        "It has a leap day.",
+        "It always has 365 days.",
+        "It skips February.",
+        "It starts a new season."
+      ],
+      "answer": "It has a leap day."
+    },
+    {
+      "question": "Why did the year 2000 have a February 29 even though it ended in 00?",
+      "options": [
+        "Because 2000 is a multiple of 400.",
+        "Because every year ending in 00 gets a leap day.",
+        "Because a solar year is exactly 365 days.",
+        "Because Julius Caesar created the Gregorian calendar in 2000."
+      ],
+      "answer": "Because 2000 is a multiple of 400."
+    },
+    {
+      "question": "Why does the Gregorian calendar add one leap day back every 400 years after removing leap days from years divisible by 100?",
+      "options": [
+        "Because removing all of them would make the average year slightly too short, while adding one back gives an average close to the solar year.",
+        "Because Earth's orbit becomes exactly 365 days long every 400 years.",
+        "Because the Gregorian reform was designed to move Christmas into summer in the northern hemisphere.",
+        "Because leap seconds cannot be used to keep the calendar aligned with the seasons."
+      ],
+      "answer": "Because removing all of them would make the average year slightly too short, while adding one back gives an average close to the solar year."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240228-leap-year-the-imperfect-solution-to-fix-the-calendar"
+}

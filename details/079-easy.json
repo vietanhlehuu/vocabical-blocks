@@ -1,0 +1,33 @@
+{
+  "title": "Your heart rate is more uneven than you think. This is what it says about your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your heart does not beat like a clock. The time between beats changes a little, by milliseconds (a thousandth of a second). Doctors call this heart rate variability. A higher variability is usually better. It shows your body can calm down after stress. Many people track it with a smartwatch. One brand says the average score is 65 milliseconds for men and 62 for women. For 25-year-olds it is 78, but only 44 at age 55. People with anxiety or depression often have lower scores. Slow breathing may help raise the score. But doctors say other numbers, like blood pressure and weight, may matter more.",
+  "sentences": [
+    "Your heart does not beat like a clock.",
+    "The time between beats changes a little, by milliseconds (a thousandth of a second).",
+    "Doctors call this heart rate variability.",
+    "A higher variability is usually better.",
+    "It shows your body can calm down after stress.",
+    "Many people track it with a smartwatch.",
+    "One brand says the average score is 65 milliseconds for men and 62 for women.",
+    "For 25-year-olds it is 78, but only 44 at age 55.",
+    "People with anxiety or depression often have lower scores.",
+    "Slow breathing may help raise the score.",
+    "But doctors say other numbers, like blood pressure and weight, may matter more."
+  ],
+  "questions": [
+    {
+      "question": "What does higher heart rate variability usually show?",
+      "options": [
+        "The body can calm down after stress.",
+        "The heart beats exactly like a clock.",
+        "The person never feels stressed.",
+        "The person has low blood pressure."
+      ],
+      "answer": "The body can calm down after stress."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260506-heart-rate-variability-can-say-a-lot-about-your-health-and-heres-how-to-track-it"
+}

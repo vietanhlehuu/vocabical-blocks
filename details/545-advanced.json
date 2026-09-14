@@ -1,0 +1,55 @@
+{
+  "title": "How an objective measure of pain could counter bias in medicine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Pain is universal, yet medicine has no reliable way to measure it. The gold standard remains self-report: a numerical scale from 0 to 10 or a chart of smiley faces, which Carl Saab of Cleveland Clinic says riddles ER rooms and confuses patients, especially children and non-communicative adults. Because there is no objective readout, clinicians' judgments leave room for prejudice — and the record here is troubling. A 2016 study found that half of white medical students and residents in the US held false beliefs about black people and pain; today black patients are 40% less likely than white patients to have their pain treated, and Hispanic patients 25% less likely. Gender bias shows up as well. Across a review of 77 studies, terms like \"sensitive\" and \"complaining\" were applied more often to women's reports, and in one study of 981 people, women in emergency care with pain waited 33% longer than men and received weaker medication for similar pain levels. Anke Samulowitz of the University of Gothenburg traces these patterns to social expectations about \"normal behavior\", though she notes biology can sometimes justify different treatment. Researchers are pursuing biomarkers — measurable biological variables correlated with pain. Indiana researchers developed a blood test detecting genes activated by pain, potentially gauging severity. Saab's team found theta brain waves elevated during pain and normalized by analgesics, work other labs have independently replicated, though he frames it as an adjunct diagnostic, insisting the patient's verbal report stays the \"ground truth\". At Stanford, Emma Pierson's deep learning algorithm flags pain-relevant features in knee X-rays that standard severity scoring misses, which could keep underserved groups from being under-referred for surgery. Both caution against overpromising: Pierson admits her algorithm isn't magical, only better than weak baselines, and Samulowitz warns that who gets scanned or tested could itself be biased. Saab, however, sees real appetite for change — clinicians, he says, no longer accept smiley faces where a thermometer should be.",
+  "sentences": [
+    "Pain is universal, yet medicine has no reliable way to measure it.",
+    "The gold standard remains self-report: a numerical scale from 0 to 10 or a chart of smiley faces, which Carl Saab of Cleveland Clinic says riddles ER rooms and confuses patients, especially children and non-communicative adults.",
+    "Because there is no objective readout, clinicians' judgments leave room for prejudice — and the record here is troubling.",
+    "A 2016 study found that half of white medical students and residents in the US held false beliefs about black people and pain; today black patients are 40% less likely than white patients to have their pain treated, and Hispanic patients 25% less likely.",
+    "Gender bias shows up as well.",
+    "Across a review of 77 studies, terms like \"sensitive\" and \"complaining\" were applied more often to women's reports, and in one study of 981 people, women in emergency care with pain waited 33% longer than men and received weaker medication for similar pain levels.",
+    "Anke Samulowitz of the University of Gothenburg traces these patterns to social expectations about \"normal behavior\", though she notes biology can sometimes justify different treatment.",
+    "Researchers are pursuing biomarkers — measurable biological variables correlated with pain.",
+    "Indiana researchers developed a blood test detecting genes activated by pain, potentially gauging severity.",
+    "Saab's team found theta brain waves elevated during pain and normalized by analgesics, work other labs have independently replicated, though he frames it as an adjunct diagnostic, insisting the patient's verbal report stays the \"ground truth\".",
+    "At Stanford, Emma Pierson's deep learning algorithm flags pain-relevant features in knee X-rays that standard severity scoring misses, which could keep underserved groups from being under-referred for surgery.",
+    "Both caution against overpromising: Pierson admits her algorithm isn't magical, only better than weak baselines, and Samulowitz warns that who gets scanned or tested could itself be biased.",
+    "Saab, however, sees real appetite for change — clinicians, he says, no longer accept smiley faces where a thermometer should be."
+  ],
+  "questions": [
+    {
+      "question": "In the US, which group is 40% less likely than white patients to have their pain treated?",
+      "options": [
+        "Black patients",
+        "Hispanic patients",
+        "Women",
+        "Children"
+      ],
+      "answer": "Black patients"
+    },
+    {
+      "question": "Why do researchers want to develop biomarkers and other objective tools for measuring pain?",
+      "options": [
+        "Because doctors' decisions can be affected by bias when there is no objective test",
+        "Because patients are not allowed to describe their own pain in clinics",
+        "Because blood tests can already measure pain perfectly in every patient",
+        "Because pain medicine is only needed for people with knee injuries"
+      ],
+      "answer": "Because doctors' decisions can be affected by bias when there is no objective test"
+    },
+    {
+      "question": "Which statement best captures the article's view of new pain-measurement technologies and the continued importance of patients' reports?",
+      "options": [
+        "They may reduce unfairness, but they should support rather than replace the patient's verbal report and must still be checked for bias",
+        "They are already reliable enough to replace patients' reports and eliminate all unfair treatment",
+        "They are useful only for studying brain waves because blood tests and X-rays cannot show anything about pain",
+        "They should be avoided because any measurement beyond a 0-to-10 scale makes treatment less fair"
+      ],
+      "answer": "They may reduce unfairness, but they should support rather than replace the patient's verbal report and must still be checked for bias"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230414-the-search-for-an-objective-measure-of-pain"
+}

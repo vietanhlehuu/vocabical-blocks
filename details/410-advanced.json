@@ -1,0 +1,52 @@
+{
+  "title": "Talking on the Moon: The quest to establish a lunar mobile phone network",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo 11 moonwalk in July 1969 drew an estimated 600 million viewers, but the footage was out of focus and grainy. Standards have changed: \"No one is going to accept the Apollo video quality,\" says Matt Cosby, chief technology officer at the UK's Goonhilly Earth Station, which expects 4K streams at up to 500 megabits—images ten times better—from future landings. Making that happen requires investment, and it's underway. Between 2021 and 2023, Nasa's LunarLites project at the Glenn Research Center in Ohio studied how terrestrial 4G and 5G might translate to the lunar environment. The follow-on Lunar Surface Propagation project, led by principal investigator Michael Zemba, is modeling wireless performance at the Moon's poles, where Artemis aims to land—drawn by sustained sunlight and water ice in shadowed craters. The terrain complicates things: Shackleton Crater runs two miles deep and 12 miles wide, regolith's transparency to radio waves exposes hidden boulders, and from the South Pole Earth sits below 10 degrees above the horizon for roughly two weeks a month, inviting multipath interference. Raymond Wagner's Lunar 3GPP team adds that temperature extremes and radiation make hardening commercial-grade electronics no small task. The first real demonstration arrives with Intuitive Machines' IM-2 mission, when Nokia Bell Labs—funded by Nasa—will establish the first cellular link between a lander and a rover. Meanwhile, China's Queqiao relay satellites, Esa's Moonlight program, and SSTL's Lunar Pathfinder (launching in 2025 as part of the Blue Ghost 2 mission) are laying groundwork for a lunar equivalent of GPS, with LunaNet aiming to replicate the internet around the Moon. Astronauts will likely test surface communications in person during Artemis III in 2026.",
+  "sentences": [
+    "The Apollo 11 moonwalk in July 1969 drew an estimated 600 million viewers, but the footage was out of focus and grainy.",
+    "Standards have changed: \"No one is going to accept the Apollo video quality,\" says Matt Cosby, chief technology officer at the UK's Goonhilly Earth Station, which expects 4K streams at up to 500 megabits—images ten times better—from future landings.",
+    "Making that happen requires investment, and it's underway.",
+    "Between 2021 and 2023, Nasa's LunarLites project at the Glenn Research Center in Ohio studied how terrestrial 4G and 5G might translate to the lunar environment.",
+    "The follow-on Lunar Surface Propagation project, led by principal investigator Michael Zemba, is modeling wireless performance at the Moon's poles, where Artemis aims to land—drawn by sustained sunlight and water ice in shadowed craters.",
+    "The terrain complicates things: Shackleton Crater runs two miles deep and 12 miles wide, regolith's transparency to radio waves exposes hidden boulders, and from the South Pole Earth sits below 10 degrees above the horizon for roughly two weeks a month, inviting multipath interference.",
+    "Raymond Wagner's Lunar 3GPP team adds that temperature extremes and radiation make hardening commercial-grade electronics no small task.",
+    "The first real demonstration arrives with Intuitive Machines' IM-2 mission, when Nokia Bell Labs—funded by Nasa—will establish the first cellular link between a lander and a rover.",
+    "Meanwhile, China's Queqiao relay satellites, Esa's Moonlight program, and SSTL's Lunar Pathfinder (launching in 2025 as part of the Blue Ghost 2 mission) are laying groundwork for a lunar equivalent of GPS, with LunaNet aiming to replicate the internet around the Moon.",
+    "Astronauts will likely test surface communications in person during Artemis III in 2026."
+  ],
+  "questions": [
+    {
+      "question": "What is Nasa testing on the Moon?",
+      "options": [
+        "A new kind of spacesuit",
+        "4G and 5G phone networks",
+        "A way to grow food",
+        "A new method for landing rockets"
+      ],
+      "answer": "4G and 5G phone networks"
+    },
+    {
+      "question": "Why is bringing wireless networks to the Moon's South Pole difficult?",
+      "options": [
+        "The area has difficult terrain and conditions that can disrupt radio signals.",
+        "The area is always hidden from Earth by the Moon's shadow.",
+        "The area has no sunlight or water ice anywhere nearby.",
+        "The area is too close to Earth's existing phone networks."
+      ],
+      "answer": "The area has difficult terrain and conditions that can disrupt radio signals."
+    },
+    {
+      "question": "How are the planned cellular link and relay projects expected to work together in future lunar missions?",
+      "options": [
+        "A cellular link would connect a lander and rover, while relay projects would help build a broader communications system around the Moon.",
+        "A surface network would replace all spacecraft, while relay projects would mainly provide sunlight.",
+        "A cellular link would work only at the South Pole, while relay projects would work only on the far side.",
+        "A cellular link would provide water ice, while relay projects would mainly study lunar dust."
+      ],
+      "answer": "A cellular link would connect a lander and rover, while relay projects would help build a broader communications system around the Moon."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240308-talking-on-the-moon-the-quest-to-establish-lunar-wifi"
+}

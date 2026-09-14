@@ -1,0 +1,53 @@
+{
+  "title": "The hacks that can help to keep your home warmer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Last winter, as energy prices stayed high following Russia's invasion of Ukraine, Patsy Pope's London council flat was so cold she could feel drafts on her legs and back. Her local authority fitted draft blockers and reflective foil backing behind her six radiators, and the difference was immediate. Her case illustrates what researchers at Nesta, a UK innovation agency, tried to quantify after finding little solid data behind the heating hacks circulating on social media. Based on a typical British household, lowering a gas combi boiler's flow temperature to 60C (140F) would save an estimated £43 ($55) a year; secondary glazing film around £40 ($51); and dropping the thermostat from 20C to 19C (68F to 66F) more than £100 ($127). Combined, free and cheap measures could save several hundred pounds annually. The stakes are high: the End Fuel Poverty Coalition estimates nearly 5,000 excess deaths from cold homes in the UK last winter, up almost 50% on the previous winter, while in the US some 27% of households — about 34 million homes — reported energy insecurity. Advisors also recommend bleeding radiators, radiator valves set between 2 and 3 (roughly 18C/64F), reduced-flow shower heads worth about £70 ($89) a year where water is metered, and shorter showers, since a ten-minute electric shower can cost around 50p (64 cents) — nearly £550 ($700) a year for a family of three. But caveats abound. Foil backing only works on externally insulated walls with gas or oil heating, ventilation bricks must never be blocked, and \"heat the person not the room\" carries risks: breathing cold air can worsen respiratory symptoms, while cold walls attract condensation and life-threatening black mold. Aimee Ambrose of Sheffield Hallam University insists there should be no substitute for heating, warning that candle-and-terracotta-pot tricks pose fire hazards. Renters like Antoine Rassasse, living on benefits and a £500 ($640) overdraft, often can't afford changes at all — which is why Energy Systems Catapult and the NHS ran Warm Home Prescription, helping more than 800 households last winter.",
+  "sentences": [
+    "Last winter, as energy prices stayed high following Russia's invasion of Ukraine, Patsy Pope's London council flat was so cold she could feel drafts on her legs and back.",
+    "Her local authority fitted draft blockers and reflective foil backing behind her six radiators, and the difference was immediate.",
+    "Her case illustrates what researchers at Nesta, a UK innovation agency, tried to quantify after finding little solid data behind the heating hacks circulating on social media.",
+    "Based on a typical British household, lowering a gas combi boiler's flow temperature to 60C (140F) would save an estimated £43 ($55) a year; secondary glazing film around £40 ($51); and dropping the thermostat from 20C to 19C (68F to 66F) more than £100 ($127).",
+    "Combined, free and cheap measures could save several hundred pounds annually.",
+    "The stakes are high: the End Fuel Poverty Coalition estimates nearly 5,000 excess deaths from cold homes in the UK last winter, up almost 50% on the previous winter, while in the US some 27% of households — about 34 million homes — reported energy insecurity.",
+    "Advisors also recommend bleeding radiators, radiator valves set between 2 and 3 (roughly 18C/64F), reduced-flow shower heads worth about £70 ($89) a year where water is metered, and shorter showers, since a ten-minute electric shower can cost around 50p (64 cents) — nearly £550 ($700) a year for a family of three.",
+    "But caveats abound.",
+    "Foil backing only works on externally insulated walls with gas or oil heating, ventilation bricks must never be blocked, and \"heat the person not the room\" carries risks: breathing cold air can worsen respiratory symptoms, while cold walls attract condensation and life-threatening black mold.",
+    "Aimee Ambrose of Sheffield Hallam University insists there should be no substitute for heating, warning that candle-and-terracotta-pot tricks pose fire hazards.",
+    "Renters like Antoine Rassasse, living on benefits and a £500 ($640) overdraft, often can't afford changes at all — which is why Energy Systems Catapult and the NHS ran Warm Home Prescription, helping more than 800 households last winter."
+  ],
+  "questions": [
+    {
+      "question": "What did the workers put behind the radiators in Patsy Pope's flat?",
+      "options": [
+        "Wooden panels",
+        "Reflective foil",
+        "Thick curtains",
+        "Electric heaters"
+      ],
+      "answer": "Reflective foil"
+    },
+    {
+      "question": "According to Nesta's estimates, which change could save more than £100 ($127) a year in a typical British home?",
+      "options": [
+        "Lowering the boiler's flow temperature to 60C",
+        "Adding secondary glazing film to the windows",
+        "Turning the thermostat down from 20C to 19C",
+        "Installing reduced-flow shower heads"
+      ],
+      "answer": "Turning the thermostat down from 20C to 19C"
+    },
+    {
+      "question": "Why does the article say that “heat the person, not the room” is not a safe substitute for proper heating?",
+      "options": [
+        "It can increase energy bills while leaving every room cold",
+        "Cold air may worsen breathing problems, and cold walls can lead to condensation and dangerous black mold",
+        "It works only in homes with externally insulated walls and gas or oil heating",
+        "It prevents councils and health services from helping households with heating costs"
+      ],
+      "answer": "Cold air may worsen breathing problems, and cold walls can lead to condensation and dangerous black mold"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240115-low-cost-heating-hacks-how-to-make-your-home-stay-warmer-for-longer"
+}

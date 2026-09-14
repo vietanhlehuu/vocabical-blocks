@@ -1,0 +1,40 @@
+{
+  "title": "What is the best age to learn a language?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We often think children are the best language learners, but science tells a more complicated story. At the Spanish Nursery in north London, kids pick up Spanish and English without effort, and some already speak three or four languages. Yet different ages bring different strengths. Babies hear every sound, toddlers copy accents fast, and adults have longer attention spans plus reading skills. Antonella Sorace of the University of Edinburgh says young children are bad at explicit learning, like studying grammar rules in class, while adults do it well. An Israeli study found adults beat both 8-year-olds and 12-year-olds at applying an artificial language rule, and a long-term study of almost 2,000 Catalan-Spanish learners showed late starters learned English faster. Children excel at implicit learning, imitating native speakers, but that requires lots of contact time: one hour a week of Mandarin didn't help five-year-olds, though an extra half-hour with a native speaker did. Psycholinguist Danijela Trenkic says emotional bonds matter most — adults who made friends in a 2013 Italian course kept going, and years of social motivation are what make learning last.",
+  "sentences": [
+    "We often think children are the best language learners, but science tells a more complicated story.",
+    "At the Spanish Nursery in north London, kids pick up Spanish and English without effort, and some already speak three or four languages.",
+    "Yet different ages bring different strengths.",
+    "Babies hear every sound, toddlers copy accents fast, and adults have longer attention spans plus reading skills.",
+    "Antonella Sorace of the University of Edinburgh says young children are bad at explicit learning, like studying grammar rules in class, while adults do it well.",
+    "An Israeli study found adults beat both 8-year-olds and 12-year-olds at applying an artificial language rule, and a long-term study of almost 2,000 Catalan-Spanish learners showed late starters learned English faster.",
+    "Children excel at implicit learning, imitating native speakers, but that requires lots of contact time: one hour a week of Mandarin didn't help five-year-olds, though an extra half-hour with a native speaker did.",
+    "Psycholinguist Danijela Trenkic says emotional bonds matter most — adults who made friends in a 2013 Italian course kept going, and years of social motivation are what make learning last."
+  ],
+  "questions": [
+    {
+      "question": "What did the study in Israel find?",
+      "options": [
+        "Adults did better than both 8-year-olds and 12-year-olds.",
+        "Eight-year-olds did better than all the adults.",
+        "Twelve-year-olds did better than the adults and younger children.",
+        "All three age groups performed equally well."
+      ],
+      "answer": "Adults did better than both 8-year-olds and 12-year-olds."
+    },
+    {
+      "question": "Why did the extra half-hour of Mandarin practice help the five-year-olds when one hour a week did not?",
+      "options": [
+        "It included extra time with a native speaker.",
+        "It replaced speaking practice with grammar lessons.",
+        "It was given only to children who already spoke Mandarin.",
+        "It reduced the amount of time the children spent hearing Mandarin."
+      ],
+      "answer": "It included extra time with a native speaker."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181024-the-best-age-to-learn-a-foreign-language"
+}

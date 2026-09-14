@@ -1,0 +1,53 @@
+{
+  "title": "The new 'gold rush' for green lithium",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1864, miners at Wheal Clifford near Redruth in Cornwall found hot spring water containing eight to ten times more lithium than any hot spring previously analyzed — a curiosity that sat unused for more than 150 years, since 19th-century England had little need for the element. Today the picture has flipped. Lithium is essential to batteries for electric vehicles and renewable energy storage, and the World Bank estimates that five times more lithium than is currently mined will be needed to meet global climate targets by 2050. Conventional supply carries real costs: hard rock mining releases 15 tonnes of CO2 per tonne of lithium, while brine extraction in Chile and Argentina consumes scarce water in regions where indigenous communities have questioned its sustainability. Geothermal brine offers a far smaller footprint, since the heat that drives extraction comes free from the earth. Cornish Lithium, founded in 2016 by former investment banker Jeremy Wrathall, is developing two sites near Redruth where brine carries up to 260 milligrams of lithium per liter; its partner project at United Downs, which aims to produce zero-carbon heat and power from 5.2km underground, won £4 million ($5.3 million) from the UK government in August. Senior geologist Lucy Crane credits modern data techniques — digitally stitching together hand-painted historical maps on vellum and overlaying them with satellite and drone surveys — for making exploration precise and less damaging. Extraction will rely on Direct Lithium Extraction, one of as many as 60 variants tracked by advisory firm Jade Cove, which filters lithium chloride through nanofiltration or ion-exchange resins. William Stringfellow of Lawrence Berkeley National Laboratory notes the main hurdle: other minerals like sodium and magnesium interfere with the process. Elsewhere, California's Salton Sea — dubbed 'lithium valley' — could supply 40% of global demand, by the California Energy Commission's estimate, while Germany's Vulcan Energy Resources reported reserves of 181 milligrams per liter in November and targets commercial production by 2023-24. Both firms plan to market their output as zero carbon, though widespread use in batteries remains years away.",
+  "sentences": [
+    "In 1864, miners at Wheal Clifford near Redruth in Cornwall found hot spring water containing eight to ten times more lithium than any hot spring previously analyzed — a curiosity that sat unused for more than 150 years, since 19th-century England had little need for the element.",
+    "Today the picture has flipped.",
+    "Lithium is essential to batteries for electric vehicles and renewable energy storage, and the World Bank estimates that five times more lithium than is currently mined will be needed to meet global climate targets by 2050.",
+    "Conventional supply carries real costs: hard rock mining releases 15 tonnes of CO2 per tonne of lithium, while brine extraction in Chile and Argentina consumes scarce water in regions where indigenous communities have questioned its sustainability.",
+    "Geothermal brine offers a far smaller footprint, since the heat that drives extraction comes free from the earth.",
+    "Cornish Lithium, founded in 2016 by former investment banker Jeremy Wrathall, is developing two sites near Redruth where brine carries up to 260 milligrams of lithium per liter; its partner project at United Downs, which aims to produce zero-carbon heat and power from 5.2km underground, won £4 million ($5.3 million) from the UK government in August.",
+    "Senior geologist Lucy Crane credits modern data techniques — digitally stitching together hand-painted historical maps on vellum and overlaying them with satellite and drone surveys — for making exploration precise and less damaging.",
+    "Extraction will rely on Direct Lithium Extraction, one of as many as 60 variants tracked by advisory firm Jade Cove, which filters lithium chloride through nanofiltration or ion-exchange resins.",
+    "William Stringfellow of Lawrence Berkeley National Laboratory notes the main hurdle: other minerals like sodium and magnesium interfere with the process.",
+    "Elsewhere, California's Salton Sea — dubbed 'lithium valley' — could supply 40% of global demand, by the California Energy Commission's estimate, while Germany's Vulcan Energy Resources reported reserves of 181 milligrams per liter in November and targets commercial production by 2023-24.",
+    "Both firms plan to market their output as zero carbon, though widespread use in batteries remains years away."
+  ],
+  "questions": [
+    {
+      "question": "What is one problem with normal lithium mining?",
+      "options": [
+        "It uses lots of water.",
+        "It can only happen in Cornwall.",
+        "It produces no carbon dioxide.",
+        "It makes electric cars less popular."
+      ],
+      "answer": "It uses lots of water."
+    },
+    {
+      "question": "Why has demand for lithium grown quickly in recent years, according to the summary?",
+      "options": [
+        "Countries are planning to phase out combustion-engine cars.",
+        "People no longer use wind and solar power.",
+        "The World Bank has stopped setting climate targets.",
+        "Brine reservoirs have made lithium unnecessary."
+      ],
+      "answer": "Countries are planning to phase out combustion-engine cars."
+    },
+    {
+      "question": "Which statement best explains why geothermal lithium is promising but is not yet widely used in batteries?",
+      "options": [
+        "It may have a smaller environmental footprint, but mineral interference remains a technical hurdle and widespread battery use is still years away.",
+        "It produces more carbon dioxide than hard-rock mining, so companies have stopped developing it.",
+        "It is already supplying most global lithium demand, but countries are waiting for combustion-engine cars to return.",
+        "It avoids all environmental costs because its water contains only lithium and no other minerals."
+      ],
+      "answer": "It may have a smaller environmental footprint, but mineral interference remains a technical hurdle and widespread battery use is still years away."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201124-how-geothermal-lithium-could-revolutionise-green-energy"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "The climate benefits of veganism and vegetarianism",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In April 2022, BBC Future teamed up with Sarah Bridle, professor of food, climate and society at the University of York, and freelance sustainability researcher Rebecca Lait to track the emissions of three diets over two weeks: vegan journalist Zaria Gorvett, vegetarian editor Martha Henriques, and an omnivore volunteer serving as a baseline. The hypothesis looked predictable — vegan lowest, omnivore highest — but the experiment turned up surprises about how food gets cooked, shipped, and thrown away. Cooking mattered far more than anyone guessed. A 2020 study led by Angelina Frankowska of the University of Manchester found up to 61% of emissions from some foods, particularly vegetables, come from home preparation; toasting bread adds 13%, and finishing pre-cooked items like tofu contributes around 42%. Ovens are wasteful, stovetops better, microwaves best — for vegetables roasted in the oven, Bridle says cooking can account for up to 80% of the climate impact. Yet ingredients still dominate: 100g of lentils on the stovetop yields roughly 80g CO2e plus 60g from cooking, while 100g of beef produces about 4,500g CO2e. Transport barely registered. Just 0.16% of food miles travel by air on average, and in the US only 11% of food emissions are linked to transport, so \"eating local\" has very little effect. Waste was Henriques' biggest shock: clearing out her fridge generated more emissions than any single meal that week except a Greek restaurant dinner at 2,001g CO2e, because landfill turns food's carbon into methane, roughly 80 times more potent than CO2 in its first 20 years. Composting releases just 14% as much greenhouse gas. Cheese proved her quiet budget-killer at 23.9kg CO2e per kilogram — more carbon-intensive than pork, poultry, or farmed fish. In the final tally, the vegan came in below two-thirds of the vegetarian and one-fifth of the omnivore, though on some days vegetarianism won — the label doesn't guarantee anything, since what you actually eat matters most. And the stakes are sobering: a 2020 review found food emissions alone could push humanity past the Paris Agreement's 1.5C limit even if fossil fuel burning stopped immediately.",
+  "sentences": [
+    "In April 2022, BBC Future teamed up with Sarah Bridle, professor of food, climate and society at the University of York, and freelance sustainability researcher Rebecca Lait to track the emissions of three diets over two weeks: vegan journalist Zaria Gorvett, vegetarian editor Martha Henriques, and an omnivore volunteer serving as a baseline.",
+    "The hypothesis looked predictable — vegan lowest, omnivore highest — but the experiment turned up surprises about how food gets cooked, shipped, and thrown away.",
+    "Cooking mattered far more than anyone guessed.",
+    "A 2020 study led by Angelina Frankowska of the University of Manchester found up to 61% of emissions from some foods, particularly vegetables, come from home preparation; toasting bread adds 13%, and finishing pre-cooked items like tofu contributes around 42%.",
+    "Ovens are wasteful, stovetops better, microwaves best — for vegetables roasted in the oven, Bridle says cooking can account for up to 80% of the climate impact.",
+    "Yet ingredients still dominate: 100g of lentils on the stovetop yields roughly 80g CO2e plus 60g from cooking, while 100g of beef produces about 4,500g CO2e.",
+    "Transport barely registered.",
+    "Just 0.16% of food miles travel by air on average, and in the US only 11% of food emissions are linked to transport, so \"eating local\" has very little effect.",
+    "Waste was Henriques' biggest shock: clearing out her fridge generated more emissions than any single meal that week except a Greek restaurant dinner at 2,001g CO2e, because landfill turns food's carbon into methane, roughly 80 times more potent than CO2 in its first 20 years.",
+    "Composting releases just 14% as much greenhouse gas.",
+    "Cheese proved her quiet budget-killer at 23.9kg CO2e per kilogram — more carbon-intensive than pork, poultry, or farmed fish.",
+    "In the final tally, the vegan came in below two-thirds of the vegetarian and one-fifth of the omnivore, though on some days vegetarianism won — the label doesn't guarantee anything, since what you actually eat matters most.",
+    "And the stakes are sobering: a 2020 review found food emissions alone could push humanity past the Paris Agreement's 1.5C limit even if fossil fuel burning stopped immediately."
+  ],
+  "questions": [
+    {
+      "question": "Which diet produced the least food emissions in the test?",
+      "options": [
+        "The vegan diet",
+        "The vegetarian diet",
+        "The meat-eating diet",
+        "All three diets produced the same amount"
+      ],
+      "answer": "The vegan diet"
+    },
+    {
+      "question": "What did the experiment suggest about transporting food and the idea of eating local?",
+      "options": [
+        "Transport was the main source of food emissions.",
+        "Air travel made up only a very small share, so eating local saved little.",
+        "Eating local always produced more emissions than imported food.",
+        "Transport caused more emissions than cooking and food waste together."
+      ],
+      "answer": "Air travel made up only a very small share, so eating local saved little."
+    },
+    {
+      "question": "Which conclusion best explains the relationship between diet labels and actual food emissions in the experiment?",
+      "options": [
+        "A vegan label guarantees the lowest emissions on every single day.",
+        "Diet labels are irrelevant because all three diets have identical emissions.",
+        "The vegan diet had the lowest total, but the label alone did not guarantee the lowest emissions each day; the actual foods mattered most.",
+        "The omnivore diet had the lowest total because it allowed the widest choice of foods."
+      ],
+      "answer": "The vegan diet had the lowest total, but the label alone did not guarantee the lowest emissions each day; the actual foods mattered most."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220429-the-climate-benefits-of-veganism-and-vegetarianism"
+}

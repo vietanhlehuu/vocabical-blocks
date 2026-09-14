@@ -1,0 +1,51 @@
+{
+  "title": "Why the world's oceans are changing colour",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Swathes of the ocean are quietly shifting from blue to green — and researchers believe human-induced climate change may be the leading culprit. A study published in Nature and led by B B Cael of the National Oceanography Centre in Southampton drew on two decades of measurements from Nasa's Modis instrument on the Aqua satellite, which reads seven visible wavelengths of light reflected off the sea's surface. It found that 56% of the world's ocean area has changed color — an expanse larger than all the world's landmass — with tropical waters near the equator growing steadily greener as phytoplankton, and the green pigment chlorophyll they carry, increase. The shift isn't visible to the naked eye; Cael says it might take a mantis shrimp or a butterfly to spot it. The European State of the Climate report, published by the Copernicus Climate Service in April 2024, showed chlorophyll running 200-500% above average in the Norwegian Sea and Atlantic north of the UK in April 2023, yet 60-80% below average west of the Iberian Peninsula, with averages drawn from 1998-2020. Because natural variability is large — El Niño and La Niña among them — earlier attempts, including Stephanie Dutkiewicz's 2019 computer modeling at MIT, couldn't pin the trend on climate change. Cael ran simulations of two virtual Earths, one with climate change and one without; over time the two diverge much like the real ocean, and Dutkiewicz says the satellite data match her predictions, making the changes \"very likely\" due to human-induced climate change. Phytoplankton anchor the marine food web and help move carbon dioxide into the ocean, so the stakes reach well beyond aesthetics: some researchers predict phytoplankton will shift northward roughly 35km per decade, with zooplankton species richness expected to decline in the tropics and rise sharply in temperate and subpolar waters, sending knock-on effects through food webs and the fish that rely on them. Cael cautions nothing will change overnight, but the trend may strengthen as temperatures rise.",
+  "sentences": [
+    "Swathes of the ocean are quietly shifting from blue to green — and researchers believe human-induced climate change may be the leading culprit.",
+    "A study published in Nature and led by B B Cael of the National Oceanography Centre in Southampton drew on two decades of measurements from Nasa's Modis instrument on the Aqua satellite, which reads seven visible wavelengths of light reflected off the sea's surface.",
+    "It found that 56% of the world's ocean area has changed color — an expanse larger than all the world's landmass — with tropical waters near the equator growing steadily greener as phytoplankton, and the green pigment chlorophyll they carry, increase.",
+    "The shift isn't visible to the naked eye; Cael says it might take a mantis shrimp or a butterfly to spot it.",
+    "The European State of the Climate report, published by the Copernicus Climate Service in April 2024, showed chlorophyll running 200-500% above average in the Norwegian Sea and Atlantic north of the UK in April 2023, yet 60-80% below average west of the Iberian Peninsula, with averages drawn from 1998-2020.",
+    "Because natural variability is large — El Niño and La Niña among them — earlier attempts, including Stephanie Dutkiewicz's 2019 computer modeling at MIT, couldn't pin the trend on climate change.",
+    "Cael ran simulations of two virtual Earths, one with climate change and one without; over time the two diverge much like the real ocean, and Dutkiewicz says the satellite data match her predictions, making the changes \"very likely\" due to human-induced climate change.",
+    "Phytoplankton anchor the marine food web and help move carbon dioxide into the ocean, so the stakes reach well beyond aesthetics: some researchers predict phytoplankton will shift northward roughly 35km per decade, with zooplankton species richness expected to decline in the tropics and rise sharply in temperate and subpolar waters, sending knock-on effects through food webs and the fish that rely on them.",
+    "Cael cautions nothing will change overnight, but the trend may strengthen as temperatures rise."
+  ],
+  "questions": [
+    {
+      "question": "What did B B Cael use in his new study?",
+      "options": [
+        "20 years of data from a Nasa satellite",
+        "One year of data from ships",
+        "Photographs taken by whales",
+        "Temperature records from all the world's land"
+      ],
+      "answer": "20 years of data from a Nasa satellite"
+    },
+    {
+      "question": "Why have waters near the equator turned greener, according to the study?",
+      "options": [
+        "They contain more phytoplankton with the green pigment chlorophyll.",
+        "They contain fewer small living things in the sea.",
+        "Satellites have made the water look greener to human eyes.",
+        "The waters have become colder and contain more ice."
+      ],
+      "answer": "They contain more phytoplankton with the green pigment chlorophyll."
+    },
+    {
+      "question": "Why did the combination of Cael’s simulations and the satellite evidence make human-induced climate change a very likely cause of the ocean’s color shifts, despite large natural variability?",
+      "options": [
+        "The climate-change simulation diverged from the no-change simulation in a way that matched the real ocean, and the satellite data also fit earlier predictions.",
+        "Natural variability disappeared, so the satellite measurements no longer needed to be compared with simulations.",
+        "The simulations proved that every part of the ocean changed color at the same speed and for the same reason.",
+        "The satellite instrument directly measured human activity in the ocean and ruled out all other causes."
+      ],
+      "answer": "The climate-change simulation diverged from the no-change simulation in a way that matched the real ocean, and the satellite data also fit earlier predictions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240517-are-the-oceans-changing-colour-because-of-climate-change"
+}

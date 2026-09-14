@@ -1,0 +1,51 @@
+{
+  "title": "Why world records seem to be getting harder to beat - according to maths",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Armand \"Mondo\" Duplantis cleared 6.3m at the World Championships in Tokyo — his third consecutive world title and astonishingly his 14th world record — he demonstrated why some sports keep producing records while others barely budge. Technical disciplines like pole vault reward small gains in diet, technique, or equipment, so records tumble in bursts. The long jump is another story: Mike Powell's leap of 8.95m in 1991 remains unbroken, hinting the sport has hit what mathematicians call a stationary state, where further improvement stalls and results come down to luck. In any stationary system, records still fall but with dwindling frequency — the mathematics follows the harmonic series, predicting roughly two records in the first four years, then gaps of seven, twenty, and fifty-two years, about five per century and just seven over a millennium. Flipped around, record frequency diagnoses whether a system is changing. Climate data show it emphatically is: by 2020 the hot record ratio had climbed above four, hitting 6.2 in 2024 — the warmest year on record, per the World Meteorological Organization — while cold records fell half as often as expected, below a ratio of 0.5. Athletics lacks enough data to settle the debate; some studies argue humans are near peak performance, others disagree. Duplantis suggests pole vault hasn't plateaued, and swimming rebounded after the 2010 ban on polyurethane super-suits. But with three quarters of athletes saying heat harms their health and performance, World Athletics president Seb Coe acknowledged climate change may force summer events to be rethought.",
+  "sentences": [
+    "When Armand \"Mondo\" Duplantis cleared 6.3m at the World Championships in Tokyo — his third consecutive world title and astonishingly his 14th world record — he demonstrated why some sports keep producing records while others barely budge.",
+    "Technical disciplines like pole vault reward small gains in diet, technique, or equipment, so records tumble in bursts.",
+    "The long jump is another story: Mike Powell's leap of 8.95m in 1991 remains unbroken, hinting the sport has hit what mathematicians call a stationary state, where further improvement stalls and results come down to luck.",
+    "In any stationary system, records still fall but with dwindling frequency — the mathematics follows the harmonic series, predicting roughly two records in the first four years, then gaps of seven, twenty, and fifty-two years, about five per century and just seven over a millennium.",
+    "Flipped around, record frequency diagnoses whether a system is changing.",
+    "Climate data show it emphatically is: by 2020 the hot record ratio had climbed above four, hitting 6.2 in 2024 — the warmest year on record, per the World Meteorological Organization — while cold records fell half as often as expected, below a ratio of 0.5.",
+    "Athletics lacks enough data to settle the debate; some studies argue humans are near peak performance, others disagree.",
+    "Duplantis suggests pole vault hasn't plateaued, and swimming rebounded after the 2010 ban on polyurethane super-suits.",
+    "But with three quarters of athletes saying heat harms their health and performance, World Athletics president Seb Coe acknowledged climate change may force summer events to be rethought."
+  ],
+  "questions": [
+    {
+      "question": "What record did Mike Powell set in 1991 that no one has beaten since then?",
+      "options": [
+        "The men's long jump record of 8.95m",
+        "The pole vault record of 6.3m",
+        "The women's long jump record of 7.52m",
+        "The record of 14 world titles"
+      ],
+      "answer": "The men's long jump record of 8.95m"
+    },
+    {
+      "question": "Why do records often fall in technical sports such as pole vault?",
+      "options": [
+        "Better equipment and technique help athletes improve quickly.",
+        "The records in these sports are usually very old.",
+        "Mathematicians change the rules after every competition.",
+        "Athletes in these sports do not need to train very much."
+      ],
+      "answer": "Better equipment and technique help athletes improve quickly."
+    },
+    {
+      "question": "What does the contrast between record patterns in stationary systems and climate data suggest?",
+      "options": [
+        "Record frequency can reveal change, and the climate data point to a warming Earth rather than a stationary system.",
+        "Climate records fall at the slow rate expected in a stationary system, so Earth is not warming.",
+        "Athletic records prove that all natural systems will keep improving at the same speed.",
+        "The climate data show that cold records are increasing much faster than hot records."
+      ],
+      "answer": "Record frequency can reveal change, and the climate data point to a warming Earth rather than a stationary system."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251003-the-maths-behind-world-records"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "The quest to map the mysteries of the ocean floor",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most of the ocean floor is still a mystery. Only 15% of it has been mapped. The floor is not flat. It has deep valleys and huge mountains, like the land. Gebco is a group from many countries. It wants to map the whole ocean floor by 2030. Ships use sound to measure how deep the water is. Robots called AUVs also help map the deep sea. But a good map could be used in two ways. It could help people take care of ocean life. Or companies could use it to find oil and diamonds under the sea.",
+  "sentences": [
+    "Most of the ocean floor is still a mystery.",
+    "Only 15% of it has been mapped.",
+    "The floor is not flat.",
+    "It has deep valleys and huge mountains, like the land.",
+    "Gebco is a group from many countries.",
+    "It wants to map the whole ocean floor by 2030.",
+    "Ships use sound to measure how deep the water is.",
+    "Robots called AUVs also help map the deep sea.",
+    "But a good map could be used in two ways.",
+    "It could help people take care of ocean life.",
+    "Or companies could use it to find oil and diamonds under the sea."
+  ],
+  "questions": [
+    {
+      "question": "How much of the ocean floor has been mapped?",
+      "options": [
+        "15%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": "15%"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20180404-the-quest-to-map-the-mysteries-of-the-ocean-floor"
+}

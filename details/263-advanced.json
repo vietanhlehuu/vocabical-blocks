@@ -1,0 +1,50 @@
+{
+  "title": "The global challenge of iron deficiency – and why scientists can't agree if supplements are the answer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Megan Ryan's fatigue didn't register as anything unusual — she was a single parent working full-time — until a routine check-up in June 2023 turned up iron deficiency anemia, her second bout after pregnancy. Hers is a common story: iron deficiency affects roughly one in three people worldwide and ranks among the leading causes of disability. The stakes are highest early in life, where it has been linked to poorer cognitive performance and behavioral issues in children, though researchers caution it's hard to rule out socioeconomic factors, and it may be anemia generally rather than low iron itself that drags down energy. Where scientists diverge is over supplementation. Pasricha's review for the World Health Organization found iron helped only women who already felt fatigued; those without symptoms saw no energy boost, making treatment hard to justify. And a trial of 3,300 Bangladeshi infants found supplementation raised hemoglobin but delivered no measurable developmental benefit — possibly because even brief early deficits leave lasting marks, possibly because low iron signals broader dietary gaps. There are potential downsides, too: trials have tied high-iron formula to worse visual memory and math scores at ages 10 and 16, and Zimmermann warns that iron-laced powders can shift an infant's microbiome toward pathogens like E. coli. The American Academy of Pediatrics still recommends iron drops for breastfed babies from four months, and 11 mg daily for infants six to twelve months, but most clinicians concur that symptomatic patients respond fast to supplements, and that diet — liver, red meat, pulses, nuts — remains the ideal source.",
+  "sentences": [
+    "Megan Ryan's fatigue didn't register as anything unusual — she was a single parent working full-time — until a routine check-up in June 2023 turned up iron deficiency anemia, her second bout after pregnancy.",
+    "Hers is a common story: iron deficiency affects roughly one in three people worldwide and ranks among the leading causes of disability.",
+    "The stakes are highest early in life, where it has been linked to poorer cognitive performance and behavioral issues in children, though researchers caution it's hard to rule out socioeconomic factors, and it may be anemia generally rather than low iron itself that drags down energy.",
+    "Where scientists diverge is over supplementation.",
+    "Pasricha's review for the World Health Organization found iron helped only women who already felt fatigued; those without symptoms saw no energy boost, making treatment hard to justify.",
+    "And a trial of 3,300 Bangladeshi infants found supplementation raised hemoglobin but delivered no measurable developmental benefit — possibly because even brief early deficits leave lasting marks, possibly because low iron signals broader dietary gaps.",
+    "There are potential downsides, too: trials have tied high-iron formula to worse visual memory and math scores at ages 10 and 16, and Zimmermann warns that iron-laced powders can shift an infant's microbiome toward pathogens like E. coli.",
+    "The American Academy of Pediatrics still recommends iron drops for breastfed babies from four months, and 11 mg daily for infants six to twelve months, but most clinicians concur that symptomatic patients respond fast to supplements, and that diet — liver, red meat, pulses, nuts — remains the ideal source."
+  ],
+  "questions": [
+    {
+      "question": "What did Megan Ryan have?",
+      "options": [
+        "Iron deficiency anemia",
+        "A stomach infection",
+        "A blood-clotting disorder",
+        "A vitamin C deficiency"
+      ],
+      "answer": "Iron deficiency anemia"
+    },
+    {
+      "question": "What did the Bangladesh trial of 3,300 eight-month-old babies show about daily iron supplements?",
+      "options": [
+        "They improved iron levels but showed no clear developmental benefit.",
+        "They improved development but did not change iron levels.",
+        "They caused serious illness in nearly all the babies.",
+        "They improved both iron levels and brain development clearly."
+      ],
+      "answer": "They improved iron levels but showed no clear developmental benefit."
+    },
+    {
+      "question": "Why does the article present iron supplementation as a debated treatment even though iron deficiency can be serious and symptomatic patients often improve quickly?",
+      "options": [
+        "Benefits are clearest for symptomatic patients, while benefits for others are uncertain and supplementation may have risks.",
+        "Iron supplements are debated mainly because iron deficiency is too rare to justify treating it.",
+        "Scientists agree that supplements always harm babies, so they reject treatment for all patients.",
+        "The evidence is consistent: supplements improve development in every group but do not relieve fatigue."
+      ],
+      "answer": "Benefits are clearest for symptomatic patients, while benefits for others are uncertain and supplementation may have risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250312-the-debate-over-when-to-take-iron-supplements"
+}

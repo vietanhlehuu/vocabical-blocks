@@ -1,0 +1,34 @@
+{
+  "title": "The invasive weed that travelled the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A water weed called Salvinia is covering Lake Ossa in Cameroon. Five years ago, the lake was full of life. It had turtles, crocodiles, and more than 18 families of fish. Today it is quiet and almost empty. The weed covers more than 40% of the lake's 4,000-hectare surface. Many fishermen have lost about 80% of their income. One mother has 12 children. Seven had to leave school because she has so little money. The plant can double in size every 10 days. A tiny beetle from Brazil eats almost only this weed. In Australia, these beetles killed 50,000 tons of it on one lake. Cameroon now waits for permission to put the beetles into Lake Ossa.",
+  "sentences": [
+    "A water weed called Salvinia is covering Lake Ossa in Cameroon.",
+    "Five years ago, the lake was full of life.",
+    "It had turtles, crocodiles, and more than 18 families of fish.",
+    "Today it is quiet and almost empty.",
+    "The weed covers more than 40% of the lake's 4,000-hectare surface.",
+    "Many fishermen have lost about 80% of their income.",
+    "One mother has 12 children.",
+    "Seven had to leave school because she has so little money.",
+    "The plant can double in size every 10 days.",
+    "A tiny beetle from Brazil eats almost only this weed.",
+    "In Australia, these beetles killed 50,000 tons of it on one lake.",
+    "Cameroon now waits for permission to put the beetles into Lake Ossa."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of Lake Ossa's surface is covered by Salvinia?",
+      "options": [
+        "More than 40%",
+        "About 4%",
+        "About 18%",
+        "About 80%"
+      ],
+      "answer": "More than 40%"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210329-the-humble-beetle-that-could-rescue-a-town"
+}

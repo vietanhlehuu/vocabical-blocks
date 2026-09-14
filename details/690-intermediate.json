@@ -1,0 +1,41 @@
+{
+  "title": "How the way you count reveals more than you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Counting on your fingers seems simple, but it's done differently around the world. Most number systems have ten digits, probably because we have ten fingers — the word \"digit\" even comes from the Latin word for finger. Still, the methods vary a lot. People in the UK and much of Europe start counting with the thumb; Americans start with the index finger; in parts of the Middle East like Iran they begin with the pinky; in Japan they start with an open palm and close it into a fist. Andrea Bender, a professor at the University of Bergen in Norway, says researchers used to assume there was just one way of finger counting. In India, people use the lines between finger segments, so one hand can represent 20. Some Bantu speakers in Tanzania show six with three fingers on both hands. In China, six through ten are shown symbolically, like a thumb and pinky for six. Bender's group is starting a bigger survey to document these differences worldwide.",
+  "sentences": [
+    "Counting on your fingers seems simple, but it's done differently around the world.",
+    "Most number systems have ten digits, probably because we have ten fingers — the word \"digit\" even comes from the Latin word for finger.",
+    "Still, the methods vary a lot.",
+    "People in the UK and much of Europe start counting with the thumb; Americans start with the index finger; in parts of the Middle East like Iran they begin with the pinky; in Japan they start with an open palm and close it into a fist.",
+    "Andrea Bender, a professor at the University of Bergen in Norway, says researchers used to assume there was just one way of finger counting.",
+    "In India, people use the lines between finger segments, so one hand can represent 20.",
+    "Some Bantu speakers in Tanzania show six with three fingers on both hands.",
+    "In China, six through ten are shown symbolically, like a thumb and pinky for six.",
+    "Bender's group is starting a bigger survey to document these differences worldwide."
+  ],
+  "questions": [
+    {
+      "question": "How do people in Japan start counting on their fingers?",
+      "options": [
+        "They start with an open hand.",
+        "They start with the thumb.",
+        "They start with the index finger.",
+        "They start with the pinky."
+      ],
+      "answer": "They start with an open hand."
+    },
+    {
+      "question": "Why do most number systems have ten digits, according to the summary?",
+      "options": [
+        "Because people have ten fingers.",
+        "Because people usually count in groups of five.",
+        "Because the Romans created ten symbols first.",
+        "Because every culture counts in exactly the same way."
+      ],
+      "answer": "Because people have ten fingers."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210902-how-finger-counting-gives-away-your-nationality"
+}

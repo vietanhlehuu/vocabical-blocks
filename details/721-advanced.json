@@ -1,0 +1,54 @@
+{
+  "title": "The hydrogen revolution in the skies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In late summer 2020, ZeroAvia's six-seater Piper M-Class, converted to run on hydrogen at Cranfield airport in the UK, completed a smooth maiden flight — a milestone for zero-carbon aviation. The timing matters: aviation is perhaps the hardest sector to electrify, responsible for roughly 2.5% of global CO2 emissions (more than Germany's 2.2%), with contrails pushing its total climate impact far higher. Efficiency has improved more than 50% per passenger since 1990, yet traffic growth — up at least a fifth in five years, and projected to hit 10 billion passengers a year by 2050 — has swamped those gains. Hydrogen's appeal is obvious: burning it or running it through a fuel cell yields only water, and it packs three times more energy per unit of mass than jet fuel. ZeroAvia's founder Val Miftakhov expects commercial 20-passenger flights around 350 nautical miles (648km) as early as 2023, 80-seat aircraft within 500 nautical miles (926km) by 2026, and 100-seat single-aisle jets by 2030; Airbus's ZeroE project envisions three hydrogen-hybrid concepts deployable by 2035. But skeptics abound. Hydrogen's energy density by volume is only about a quarter of jet fuel's, forcing aircraft to either carry fewer passengers or use bigger airframes that create more drag; storage requires cooling to -253C; airports need entirely new infrastructure; and only about 1% of hydrogen is currently produced cleanly via electrolysis. Liquid hydrogen already costs more than four times conventional jet fuel and, per the Royal Society and McKinsey, will likely stay at least twice as expensive for decades. Boeing's Sean Newsum says it will take a while before hydrogen propulsion reaches commercial use, and the UK's Climate Change Committee warns that direct hydrogen \"adds decades into the transition.\" Many in the industry instead back sustainable aviation fuels (SAFs), which can drop into existing systems — though aviation needs 500 million tonnes a year by 2050, per Rolls-Royce's Paul Stein. Ironically, hydrogen may still win through e-fuels: Norsk e-Fuel aims to open what may be the world's first industrial e-fuel plant in Herøya, Norway, in 2023, producing 10 million liters a year, scaling to 100 million liters by 2026. Either way, campaigners like Leo Murray of Possible argue aviation must be priced to reflect its climate damage — higher ticket prices, perhaps, but aviation that does not cost the Earth.",
+  "sentences": [
+    "In late summer 2020, ZeroAvia's six-seater Piper M-Class, converted to run on hydrogen at Cranfield airport in the UK, completed a smooth maiden flight — a milestone for zero-carbon aviation.",
+    "The timing matters: aviation is perhaps the hardest sector to electrify, responsible for roughly 2.5% of global CO2 emissions (more than Germany's 2.2%), with contrails pushing its total climate impact far higher.",
+    "Efficiency has improved more than 50% per passenger since 1990, yet traffic growth — up at least a fifth in five years, and projected to hit 10 billion passengers a year by 2050 — has swamped those gains.",
+    "Hydrogen's appeal is obvious: burning it or running it through a fuel cell yields only water, and it packs three times more energy per unit of mass than jet fuel.",
+    "ZeroAvia's founder Val Miftakhov expects commercial 20-passenger flights around 350 nautical miles (648km) as early as 2023, 80-seat aircraft within 500 nautical miles (926km) by 2026, and 100-seat single-aisle jets by 2030; Airbus's ZeroE project envisions three hydrogen-hybrid concepts deployable by 2035.",
+    "But skeptics abound.",
+    "Hydrogen's energy density by volume is only about a quarter of jet fuel's, forcing aircraft to either carry fewer passengers or use bigger airframes that create more drag; storage requires cooling to -253C; airports need entirely new infrastructure; and only about 1% of hydrogen is currently produced cleanly via electrolysis.",
+    "Liquid hydrogen already costs more than four times conventional jet fuel and, per the Royal Society and McKinsey, will likely stay at least twice as expensive for decades.",
+    "Boeing's Sean Newsum says it will take a while before hydrogen propulsion reaches commercial use, and the UK's Climate Change Committee warns that direct hydrogen \"adds decades into the transition.\"",
+    "Many in the industry instead back sustainable aviation fuels (SAFs), which can drop into existing systems — though aviation needs 500 million tonnes a year by 2050, per Rolls-Royce's Paul Stein.",
+    "Ironically, hydrogen may still win through e-fuels: Norsk e-Fuel aims to open what may be the world's first industrial e-fuel plant in Herøya, Norway, in 2023, producing 10 million liters a year, scaling to 100 million liters by 2026.",
+    "Either way, campaigners like Leo Murray of Possible argue aviation must be priced to reflect its climate damage — higher ticket prices, perhaps, but aviation that does not cost the Earth."
+  ],
+  "questions": [
+    {
+      "question": "Which company built the small hydrogen-powered plane?",
+      "options": [
+        "ZeroAvia",
+        "Airbus",
+        "Boeing",
+        "Rolls-Royce"
+      ],
+      "answer": "ZeroAvia"
+    },
+    {
+      "question": "Why have improvements in emissions per passenger not reduced aviation's overall emissions?",
+      "options": [
+        "Growing passenger traffic canceled out the efficiency gains.",
+        "Planes began using more carbon-intensive jet fuel.",
+        "Hydrogen-powered planes produced more waste than expected.",
+        "Airports stopped measuring emissions per passenger."
+      ],
+      "answer": "Growing passenger traffic canceled out the efficiency gains."
+    },
+    {
+      "question": "What is one important reason hydrogen-powered aircraft may need fewer passengers or larger airframes, despite hydrogen carrying more energy by mass than jet fuel?",
+      "options": [
+        "Hydrogen's energy density by volume is only about a quarter of jet fuel's, so it needs more storage space.",
+        "Hydrogen produces more carbon dioxide when it is used in a fuel cell.",
+        "Hydrogen can only be carried in small tanks because it loses all its energy when cooled.",
+        "Hydrogen aircraft must use heavier engines because hydrogen has less energy by mass."
+      ],
+      "answer": "Hydrogen's energy density by volume is only about a quarter of jet fuel's, so it needs more storage space."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210401-the-worlds-first-commercial-hydrogen-plane"
+}

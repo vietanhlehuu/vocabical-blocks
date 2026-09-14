@@ -1,0 +1,53 @@
+{
+  "title": "The A-Z of AI: 30 terms you need to understand artificial intelligence",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The BBC's A-Z of AI opens with a simple observation: every major technological revolution brings a wave of new language we all have to learn, and artificial intelligence is no exception. Understanding its vocabulary matters because everyone, from governments to individual citizens, must grapple with both the risks and benefits. Today's leading systems are 'foundation models' capable of writing essays, drafting code, drawing art, and composing music — a sharp break from task-specific machines like IBM's chess-playing Deep Blue. Companies such as OpenAI and DeepMind aim at artificial general intelligence, while some fear what could come after it: superintelligence. Whether such systems would share our values — the alignment problem — worries many researchers, and OpenAI itself conceded in early July that 'we don't have a solution' for steering or controlling a potentially superintelligent AI. Nearer-term concerns compete for attention: bias absorbed from skewed datasets, hallucinations delivered with confidence, jailbreaks that bypass safeguards, and voice cloning that needs only a minute of audio — a development the BBC examined for its possible impact on scams and the 2024 US election. The compute behind AI has doubled every 3.4 months since 2012; GPT-3 required 600,000 times more computing power than a cutting-edge 2012 system and was trained on 45TB of text. Oxford researcher Ilia Shumailov warns of 'model collapse' as AI-generated content feeds back into future training data — a degenerative process where, over time, models forget. Regulation is stirring: after an open letter urged a six-month pause on training powerful AI, the European Parliament adopted an AI Act in June 2023, which would become the world's first detailed AI law if member states approve it. Yet disagreement runs deep. Some ethicists dismiss existential-risk claims as too uncertain and possibly exaggerated, serving technology companies' interests, while others argue that even a small chance of catastrophe justifies spending far more on prevention.",
+  "sentences": [
+    "The BBC's A-Z of AI opens with a simple observation: every major technological revolution brings a wave of new language we all have to learn, and artificial intelligence is no exception.",
+    "Understanding its vocabulary matters because everyone, from governments to individual citizens, must grapple with both the risks and benefits.",
+    "Today's leading systems are 'foundation models' capable of writing essays, drafting code, drawing art, and composing music — a sharp break from task-specific machines like IBM's chess-playing Deep Blue.",
+    "Companies such as OpenAI and DeepMind aim at artificial general intelligence, while some fear what could come after it: superintelligence.",
+    "Whether such systems would share our values — the alignment problem — worries many researchers, and OpenAI itself conceded in early July that 'we don't have a solution' for steering or controlling a potentially superintelligent AI.",
+    "Nearer-term concerns compete for attention: bias absorbed from skewed datasets, hallucinations delivered with confidence, jailbreaks that bypass safeguards, and voice cloning that needs only a minute of audio — a development the BBC examined for its possible impact on scams and the 2024 US election.",
+    "The compute behind AI has doubled every 3.4 months since 2012; GPT-3 required 600,000 times more computing power than a cutting-edge 2012 system and was trained on 45TB of text.",
+    "Oxford researcher Ilia Shumailov warns of 'model collapse' as AI-generated content feeds back into future training data — a degenerative process where, over time, models forget.",
+    "Regulation is stirring: after an open letter urged a six-month pause on training powerful AI, the European Parliament adopted an AI Act in June 2023, which would become the world's first detailed AI law if member states approve it.",
+    "Yet disagreement runs deep.",
+    "Some ethicists dismiss existential-risk claims as too uncertain and possibly exaggerated, serving technology companies' interests, while others argue that even a small chance of catastrophe justifies spending far more on prevention."
+  ],
+  "questions": [
+    {
+      "question": "What does an AI hallucination mean?",
+      "options": [
+        "An AI gives a wrong answer but sounds very sure",
+        "An AI learns only from fair data",
+        "An AI follows every human value",
+        "An AI uses less power to train"
+      ],
+      "answer": "An AI gives a wrong answer but sounds very sure"
+    },
+    {
+      "question": "How did GPT-3's training power compare with that of a top 2012 AI system?",
+      "options": [
+        "It was 600,000 times greater",
+        "It was about half as great",
+        "It was exactly the same",
+        "It was less than 100 times greater"
+      ],
+      "answer": "It was 600,000 times greater"
+    },
+    {
+      "question": "What qualification did the European Parliament's June 2023 AI Act carry regarding its status as the world's first detailed AI law?",
+      "options": [
+        "Member states must approve it",
+        "OpenAI must solve superalignment first",
+        "Researchers must pause powerful AI for six months",
+        "Voice-cloning tools must stop using audio"
+      ],
+      "answer": "Member states must approve it"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230717-what-you-should-know-about-artificial-intelligence-from-a-z"
+}

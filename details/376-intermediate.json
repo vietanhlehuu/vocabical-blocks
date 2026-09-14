@@ -1,0 +1,40 @@
+{
+  "title": "Some Parisians save 'le pipi' to help the Seine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Paris hopes to make the Seine safe for swimming again, starting with this summer's Olympic triathlon and three public bathing sites planned for 2025. One major problem is that heavy rain can overwhelm the city's 19th-Century sewage system, which carries both sewage and rainwater, and spill wastewater into the river. Last year a test event was canceled after record rainfall caused poor water quality. From early June, daily tests of E. coli bacteria will decide if the water is safe, though deputy mayor Pierre Rabadan expects bacterial levels to start \"a bit over\" the safe limit before improving. A €1.4bn ($1.5bn) package of cleanup measures, including a giant new basin to collect wastewater during storms, should help. Researcher Fabien Esculier argues urine should be seen as a resource, not waste. Around 1900, about 50% of nutrients from human waste were recycled; today only around 5% are. His Ocapi project runs pilots where volunteers bring their urine to farmers as fertilizer, and a new neighborhood with around 600 households will test urine-separating toilets.",
+  "sentences": [
+    "Paris hopes to make the Seine safe for swimming again, starting with this summer's Olympic triathlon and three public bathing sites planned for 2025.",
+    "One major problem is that heavy rain can overwhelm the city's 19th-Century sewage system, which carries both sewage and rainwater, and spill wastewater into the river.",
+    "Last year a test event was canceled after record rainfall caused poor water quality.",
+    "From early June, daily tests of E. coli bacteria will decide if the water is safe, though deputy mayor Pierre Rabadan expects bacterial levels to start \"a bit over\" the safe limit before improving.",
+    "A €1.4bn ($1.5bn) package of cleanup measures, including a giant new basin to collect wastewater during storms, should help.",
+    "Researcher Fabien Esculier argues urine should be seen as a resource, not waste.",
+    "Around 1900, about 50% of nutrients from human waste were recycled; today only around 5% are.",
+    "His Ocapi project runs pilots where volunteers bring their urine to farmers as fertilizer, and a new neighborhood with around 600 households will test urine-separating toilets."
+  ],
+  "questions": [
+    {
+      "question": "Why will workers test the Seine's water every day?",
+      "options": [
+        "Because heavy rain can push dirty water into the river.",
+        "Because the river is too cold for Olympic athletes.",
+        "Because farmers need more water for their fields.",
+        "Because three swimming places are already open."
+      ],
+      "answer": "Because heavy rain can push dirty water into the river."
+    },
+    {
+      "question": "What caused last year's test event in the Seine to be canceled?",
+      "options": [
+        "Record rainfall caused poor water quality.",
+        "The Olympic triathlon was moved to another city.",
+        "Workers found that the river had no fish.",
+        "The new public bathing sites opened too early."
+      ],
+      "answer": "Record rainfall caused poor water quality."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240523-bringing-paris-romantic-river-seine-back-to-life"
+}

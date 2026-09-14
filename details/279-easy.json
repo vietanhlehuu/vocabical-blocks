@@ -1,0 +1,33 @@
+{
+  "title": "How a computer that 'drunk dials' videos is exposing YouTube's secrets",
+  "introduction": null,
+  "language": "en",
+  "main_content": "YouTube is almost 20 years old. Google owns YouTube, but it does not share many facts about the site. So a researcher named Ethan Zuckerman built a computer program. It picks random YouTube videos. To find one video, it had to try almost 1.87 billion wrong addresses. His team learned that YouTube has about 14.8 billion videos. Most videos are not from famous makers. The middle video has only 41 views. About 89% of videos have no likes. One researcher says YouTube is like a public service, not just TV. He wants Google to share more facts.",
+  "sentences": [
+    "YouTube is almost 20 years old.",
+    "Google owns YouTube, but it does not share many facts about the site.",
+    "So a researcher named Ethan Zuckerman built a computer program.",
+    "It picks random YouTube videos.",
+    "To find one video, it had to try almost 1.87 billion wrong addresses.",
+    "His team learned that YouTube has about 14.8 billion videos.",
+    "Most videos are not from famous makers.",
+    "The middle video has only 41 views.",
+    "About 89% of videos have no likes.",
+    "One researcher says YouTube is like a public service, not just TV.",
+    "He wants Google to share more facts."
+  ],
+  "questions": [
+    {
+      "question": "How many views does the middle YouTube video have?",
+      "options": [
+        "41 views",
+        "410 views",
+        "14.8 billion views",
+        "No views"
+      ],
+      "answer": "41 views"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250213-youtube-at-20-a-computer-that-drunk-dials-online-videos-reveals-statistics-that-google-doesnt-want-you-to-know"
+}

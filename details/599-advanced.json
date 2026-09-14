@@ -1,0 +1,58 @@
+{
+  "title": "How our eyes can change colour throughout our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We tend to treat eye color as fixed, as personal as the shape of our nose. Yet it can shift through life, sometimes for no clear reason, sometimes because of injury, infection, or sun damage. The best data comes from childhood. Ophthalmologist Cassie Ludwig of the Byers Eye Institute at Stanford University tracked 148 babies born at Lucile Packard Children's Hospital in California, recording iris color at birth. Nearly two-thirds were born with brown eyes and one-fifth with blue. By age two, 11 of the 40 blue-eyed babies had turned brown, three hazel, and two green, while 73 of the 77 brown-eyed newborns still had brown eyes. Blue eyes, then, are far likelier to change, and the drift is toward darker — only five of the 148 children (3.4%) got lighter, possibly because protective pigment accumulates in the iris. A larger US study following more than 1,300 twins found color usually settles by six, though for 10-20% it keeps shifting through adolescence and beyond, and non-identical twins diverge more than identical ones, hinting at a genetic component. David Mackey of the Lions Eye Institute at the University of Western Australia points out these are small studies from just one country, and what drives the change remains a mystery — genetics and environment likely interact, but no environmental factors have been identified for the general population. He compares it to hair that darkens as pigment-making cells multiply and migrate. Melanin also shields against intense sunlight, while blue irises owe their hue to collagen fibers scattering light, much as the sky does. Not every change is benign. Infection is a common culprit: Mila Kunis's heterochromia followed an infection that destroyed pigment in her left eye, and Fuch's heterochromic cyclitis, often tied to rubella, can do the same. An Ebola survivor's eyes went from blue to green after the virus persisted in his eye fluid. Flecks matter too — Brushfield spots in Down syndrome, Lisch nodules in neurofibromatosis type 1 — and freckles in the iris can occasionally grow into serious tumors. Mackey cautions it's always worth keeping a careful lookout.",
+  "sentences": [
+    "We tend to treat eye color as fixed, as personal as the shape of our nose.",
+    "Yet it can shift through life, sometimes for no clear reason, sometimes because of injury, infection, or sun damage.",
+    "The best data comes from childhood.",
+    "Ophthalmologist Cassie Ludwig of the Byers Eye Institute at Stanford University tracked 148 babies born at Lucile Packard Children's Hospital in California, recording iris color at birth.",
+    "Nearly two-thirds were born with brown eyes and one-fifth with blue.",
+    "By age two, 11 of the 40 blue-eyed babies had turned brown, three hazel, and two green, while 73 of the 77 brown-eyed newborns still had brown eyes.",
+    "Blue eyes, then, are far likelier to change, and the drift is toward darker — only five of the 148 children (3.4%) got lighter, possibly because protective pigment accumulates in the iris.",
+    "A larger US study following more than 1,300 twins found color usually settles by six, though for 10-20% it keeps shifting through adolescence and beyond, and non-identical twins diverge more than identical ones, hinting at a genetic component.",
+    "David Mackey of the Lions Eye Institute at the University of Western Australia points out these are small studies from just one country, and what drives the change remains a mystery — genetics and environment likely interact, but no environmental factors have been identified for the general population.",
+    "He compares it to hair that darkens as pigment-making cells multiply and migrate.",
+    "Melanin also shields against intense sunlight, while blue irises owe their hue to collagen fibers scattering light, much as the sky does.",
+    "Not every change is benign.",
+    "Infection is a common culprit: Mila Kunis's heterochromia followed an infection that destroyed pigment in her left eye, and Fuch's heterochromic cyclitis, often tied to rubella, can do the same.",
+    "An Ebola survivor's eyes went from blue to green after the virus persisted in his eye fluid.",
+    "Flecks matter too — Brushfield spots in Down syndrome, Lisch nodules in neurofibromatosis type 1 — and freckles in the iris can occasionally grow into serious tumors.",
+    "Mackey cautions it's always worth keeping a careful lookout."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the baby's eyes by age two?",
+      "options": [
+        "They became dark brown like his father's.",
+        "They stayed gray like they were at birth.",
+        "They became bright green like his mother's.",
+        "They changed from brown to blue."
+      ],
+      "answer": "They became dark brown like his father's."
+    },
+    {
+      "question": "Why do scientists think babies' eyes often become darker over time?",
+      "options": [
+        "Because the eyes receive more sunlight after birth.",
+        "Because melanin builds up and gives the eyes more color.",
+        "Because babies usually get eye infections in their first two years.",
+        "Because the eye doctor changes the color during an examination."
+      ],
+      "answer": "Because melanin builds up and gives the eyes more color."
+    },
+    {
+      "question": "Which conclusion is best supported by the evidence about changes in eye color?",
+      "options": [
+        "Eye color changes are equally common in all children and are fully explained by sunlight.",
+        "Brown eyes change more often than blue eyes, usually becoming lighter for genetic reasons.",
+        "Blue eyes are more likely than brown eyes to change, usually toward darker shades, but the general causes remain uncertain.",
+        "Eye color normally keeps changing throughout adulthood because identical twins have different genes."
+      ],
+      "answer": "Blue eyes are more likely than brown eyes to change, usually toward darker shades, but the general causes remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220929-how-our-eyes-change-colour-throughout-our-lives"
+}

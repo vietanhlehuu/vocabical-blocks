@@ -1,0 +1,55 @@
+{
+  "title": "Why earthquakes make Los Angeles shake like a bowl of jelly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Southern California rattles constantly — on average, an earthquake strikes every three minutes, and in the week before the magnitude 3.9 North Hollywood quake that jolted post-Oscars parties in March 2025, the LA area logged 36 earthquakes. Yet how badly a quake is felt depends on more than its size: the distance to the epicenter, the direction the fault ruptured, and the geological layers underfoot all shape it. Los Angeles rests on a bowl-shaped basin of sediment — gravel, sand, and clay — that reaches down as much as five miles (8km), ringed by hard bedrock. Seismologist Lucy Jones of Caltech compares it to a bowl of jelly: when seismic waves hit the soft fill, they slow down but carry the same energy, so their amplitude swells. A study of the 1992 Landers earthquake found waves inside the basin were three to four times larger than at sites outside it. The basin can also trap wave energy, so shaking may outlast the fault rupture itself, and nearby San Bernardino and San Gabriel basins can funnel waves toward the city. The effects vary block by block: loose sediment in old stream channels can hammer one house while a neighbor a quarter mile away feels almost nothing — Jones felt the August 2024 magnitude 5.2 quake near Bakersfield in her Pasadena home; her husband did not. The problem isn't unique to LA. Mexico City, built on the drained bottom of Lake Texcoco, suffered significant damage in 1985 and 2017, and Tehran sits on river sediments with growing concern about a major quake. After the 1933 Long Beach earthquake destroyed 70 California schools, the state passed its first building codes — though they merely barred unreinforced masonry. Today a national seismic hazard map suggests nearly 75% of the US could face damaging shaking within 100 years. Jones argues 'just not killing you' is an insufficient standard: designing buildings for repair rather than demolition, she estimates, would add only 1% to construction costs. For now, LA's buildings have ridden out the latest quakes well — but the city won't always be so lucky.",
+  "sentences": [
+    "Southern California rattles constantly — on average, an earthquake strikes every three minutes, and in the week before the magnitude 3.9 North Hollywood quake that jolted post-Oscars parties in March 2025, the LA area logged 36 earthquakes.",
+    "Yet how badly a quake is felt depends on more than its size: the distance to the epicenter, the direction the fault ruptured, and the geological layers underfoot all shape it.",
+    "Los Angeles rests on a bowl-shaped basin of sediment — gravel, sand, and clay — that reaches down as much as five miles (8km), ringed by hard bedrock.",
+    "Seismologist Lucy Jones of Caltech compares it to a bowl of jelly: when seismic waves hit the soft fill, they slow down but carry the same energy, so their amplitude swells.",
+    "A study of the 1992 Landers earthquake found waves inside the basin were three to four times larger than at sites outside it.",
+    "The basin can also trap wave energy, so shaking may outlast the fault rupture itself, and nearby San Bernardino and San Gabriel basins can funnel waves toward the city.",
+    "The effects vary block by block: loose sediment in old stream channels can hammer one house while a neighbor a quarter mile away feels almost nothing — Jones felt the August 2024 magnitude 5.2 quake near Bakersfield in her Pasadena home; her husband did not.",
+    "The problem isn't unique to LA.",
+    "Mexico City, built on the drained bottom of Lake Texcoco, suffered significant damage in 1985 and 2017, and Tehran sits on river sediments with growing concern about a major quake.",
+    "After the 1933 Long Beach earthquake destroyed 70 California schools, the state passed its first building codes — though they merely barred unreinforced masonry.",
+    "Today a national seismic hazard map suggests nearly 75% of the US could face damaging shaking within 100 years.",
+    "Jones argues 'just not killing you' is an insufficient standard: designing buildings for repair rather than demolition, she estimates, would add only 1% to construction costs.",
+    "For now, LA's buildings have ridden out the latest quakes well — but the city won't always be so lucky."
+  ],
+  "questions": [
+    {
+      "question": "What was reported after the magnitude 3.9 earthquake hit North Hollywood in March 2025?",
+      "options": [
+        "No damage was reported.",
+        "Many buildings were destroyed.",
+        "People felt shaking 90 miles away.",
+        "The earthquake lasted three minutes."
+      ],
+      "answer": "No damage was reported."
+    },
+    {
+      "question": "Why can an earthquake cause stronger and longer-lasting shaking in Los Angeles's basin than outside the basin?",
+      "options": [
+        "Soft sediment slows seismic waves, increasing their amplitude and allowing them to bounce around.",
+        "Hard bedrock absorbs all the wave energy and sends it back into the city.",
+        "The basin is shallow, so seismic waves reach the surface almost immediately.",
+        "Earthquakes in Los Angeles always release more energy than earthquakes elsewhere."
+      ],
+      "answer": "Soft sediment slows seismic waves, increasing their amplitude and allowing them to bounce around."
+    },
+    {
+      "question": "What does the difference between Lucy Jones feeling the August 2024 quake in Pasadena and her husband not feeling it best demonstrate about earthquake effects in Los Angeles?",
+      "options": [
+        "Earthquake effects can vary sharply from one block to the next because local geological layers shape the shaking.",
+        "People in Pasadena are generally safer because earthquakes cannot reach homes there.",
+        "The earthquake's magnitude was too small to be felt by anyone outside the city center.",
+        "Personal sensitivity matters more than distance, fault direction, or the ground beneath a neighborhood."
+      ],
+      "answer": "Earthquake effects can vary sharply from one block to the next because local geological layers shape the shaking."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240816-california-earthquakes-why-the-los-angeles-basin-is-like-a-bowl-of-jelly"
+}

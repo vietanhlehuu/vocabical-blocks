@@ -1,0 +1,53 @@
+{
+  "title": "Why you can 'hear' words inside your head",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Why do we hear an inner voice when we think in words? Andrea Moro, a professor of general linguistics at IUSS in Pavia, argues that this sensation is no illusion. Language, he notes, physically exists in two spaces: outside the brain as acoustic waves of compressed air, and inside it as electric waves carried by neurons. Sound travels through the tympanic membrane, the ossicles (the three tiniest bones in the body), and the cochlea's Corti organ before being mapped onto the primary auditory cortex. Since Lord Edgar Adrian's pioneering work, we've known that signals reaching the brain are never completely lost — and electric waves preserve their sound-wave shape even in Broca's area, which handles speech production rather than hearing. In 2014, Moro's team tested what happens with no acoustic input at all. Using awake surgery — in which patients, their skullcap partially removed, perform tasks for roughly 10 to 20 minutes while electrodes map critical tissue — 16 participants read expressions aloud, then read them silently. Even in silence, the electric waves in Broca's area matched the structure of the sound waves those words would have produced if spoken. The correlation holds whether or not language is uttered, meaning acoustic information is built into the code from the beginning, not added afterward from memory. Moro compares this to a Rosetta stone linking two known codes to a third: the silent electric one. Open questions include how deaf-from-birth people process language, whether aphasic patients might speak again through devices, and whether such findings could be misused to extract thoughts people don't wish to share.",
+  "sentences": [
+    "Why do we hear an inner voice when we think in words?",
+    "Andrea Moro, a professor of general linguistics at IUSS in Pavia, argues that this sensation is no illusion.",
+    "Language, he notes, physically exists in two spaces: outside the brain as acoustic waves of compressed air, and inside it as electric waves carried by neurons.",
+    "Sound travels through the tympanic membrane, the ossicles (the three tiniest bones in the body), and the cochlea's Corti organ before being mapped onto the primary auditory cortex.",
+    "Since Lord Edgar Adrian's pioneering work, we've known that signals reaching the brain are never completely lost — and electric waves preserve their sound-wave shape even in Broca's area, which handles speech production rather than hearing.",
+    "In 2014, Moro's team tested what happens with no acoustic input at all.",
+    "Using awake surgery — in which patients, their skullcap partially removed, perform tasks for roughly 10 to 20 minutes while electrodes map critical tissue — 16 participants read expressions aloud, then read them silently.",
+    "Even in silence, the electric waves in Broca's area matched the structure of the sound waves those words would have produced if spoken.",
+    "The correlation holds whether or not language is uttered, meaning acoustic information is built into the code from the beginning, not added afterward from memory.",
+    "Moro compares this to a Rosetta stone linking two known codes to a third: the silent electric one.",
+    "Open questions include how deaf-from-birth people process language, whether aphasic patients might speak again through devices, and whether such findings could be misused to extract thoughts people don't wish to share."
+  ],
+  "questions": [
+    {
+      "question": "What happened when the patients read words only in their minds?",
+      "options": [
+        "The electric waves kept the same shape as the sound waves.",
+        "The electric waves stopped completely.",
+        "The patients heard a new sound outside the brain.",
+        "The sound waves became twice as strong."
+      ],
+      "answer": "The electric waves kept the same shape as the sound waves."
+    },
+    {
+      "question": "Why did the 2014 study suggest that sound representation is part of the language code from the beginning?",
+      "options": [
+        "The electric waves in Broca's area matched the shape of sound waves even when the patients heard no sound.",
+        "The patients remembered every sound they had heard during surgery.",
+        "Sound waves were found only in the parts of the brain used for hearing.",
+        "The surgeons made the patients speak continuously while they read silently."
+      ],
+      "answer": "The electric waves in Broca's area matched the shape of sound waves even when the patients heard no sound."
+    },
+    {
+      "question": "Which conclusion best synthesizes Moro’s findings about silent thinking with their possible future significance?",
+      "options": [
+        "Because acoustic information remains encoded even without speech, silent electric signals might eventually help restore speech, although questions about deaf-from-birth language processing and thought privacy remain.",
+        "Because Broca's area hears spoken words directly, devices can already read and reproduce anyone's private thoughts without limits.",
+        "Because silent reading removes sound information from the brain, the findings show that speech-restoring devices will not be possible.",
+        "Because all people build language in exactly the same way, the study has answered how deaf-from-birth people process language."
+      ],
+      "answer": "Because acoustic information remains encoded even without speech, silent electric signals might eventually help restore speech, although questions about deaf-from-birth language processing and thought privacy remain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200929-what-your-thoughts-sound-like"
+}

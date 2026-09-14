@@ -1,0 +1,42 @@
+{
+  "title": "People are selling your home address online. This privacy tool will help",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Companies called data brokers sell your name, home address, phone number, and other details online. They hand this information to almost anyone who wants it, cheaply — telemarketers, angry ex-partners, even identity thieves. Google has a free service called Results About You that makes these details much harder to find. After you set it up, Google emails you when its search engine finds your name, email, phone number, or address, and you can review the websites with one click. In the US, it can also flag Social Security Numbers and passport or driver's license details. Thorin Klosowski of the Electronic Frontier Foundation calls it a \"no-brainer\" and probably the number one easy privacy tool available. But there are limits. The service doesn't erase anything from other webpages; it only removes links from Google Search. And if truly dedicated people want to find you, they still can. More than 10 million people have used the tool since it launched in 2022, a tiny fraction of Google's reported 1.8 billion accounts.",
+  "sentences": [
+    "Companies called data brokers sell your name, home address, phone number, and other details online.",
+    "They hand this information to almost anyone who wants it, cheaply — telemarketers, angry ex-partners, even identity thieves.",
+    "Google has a free service called Results About You that makes these details much harder to find.",
+    "After you set it up, Google emails you when its search engine finds your name, email, phone number, or address, and you can review the websites with one click.",
+    "In the US, it can also flag Social Security Numbers and passport or driver's license details.",
+    "Thorin Klosowski of the Electronic Frontier Foundation calls it a \"no-brainer\" and probably the number one easy privacy tool available.",
+    "But there are limits.",
+    "The service doesn't erase anything from other webpages; it only removes links from Google Search.",
+    "And if truly dedicated people want to find you, they still can.",
+    "More than 10 million people have used the tool since it launched in 2022, a tiny fraction of Google's reported 1.8 billion accounts."
+  ],
+  "questions": [
+    {
+      "question": "What does Google's Results About You tool remove?",
+      "options": [
+        "Information from the original websites",
+        "Links from Google Search",
+        "People's phone numbers from their phones",
+        "All data brokers' company records"
+      ],
+      "answer": "Links from Google Search"
+    },
+    {
+      "question": "What important limitation should users remember after Google removes a result?",
+      "options": [
+        "It is available only to telemarketers.",
+        "It deletes personal information from the original webpages.",
+        "It removes links from Google Search but does not erase other webpages.",
+        "It prevents dedicated people from finding anyone online."
+      ],
+      "answer": "It removes links from Google Search but does not erase other webpages."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260303-the-most-important-google-setting-you-arent-using"
+}

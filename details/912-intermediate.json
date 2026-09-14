@@ -1,0 +1,45 @@
+{
+  "title": "‘Plyscrapers’: The rise of the wooden skyscraper",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wooden skyscrapers are rising around the world, from Vancouver to Vienna. They may sound strange, but builders say wood has big advantages. It is faster to work with than concrete, whose floors can take weeks to dry. Wood panels are cut in factories and put into place within hours. Wood buildings are also much lighter. When architects built Murray Grove, a nine-story housing block in London, they needed only 100 delivery trucks instead of the 900 that a concrete design would have required. And while concrete and steel are thought to be responsible for about 8% and 5% of global emissions, trees absorb carbon dioxide and lock it inside their wood. New projects include the 18-story T3 building in Minneapolis, the €60m HoHo tower in Vienna, and a proposed 133m tower in Stockholm. People worry about fire and rot, but these towers use engineered wood, such as cross-laminated timber, made of thin layers glued together. In a fire test at a laboratory in Virginia, two wooden apartments burned out inside, yet the structure itself stayed intact. Thick panels char on the outside, which protects the wood below, while steel can melt in the same fire. Rot is not a problem if the wood stays dry. Even so, no wooden building has come close to 100m, the height official standards set for a true skyscraper.",
+  "sentences": [
+    "Wooden skyscrapers are rising around the world, from Vancouver to Vienna.",
+    "They may sound strange, but builders say wood has big advantages.",
+    "It is faster to work with than concrete, whose floors can take weeks to dry.",
+    "Wood panels are cut in factories and put into place within hours.",
+    "Wood buildings are also much lighter.",
+    "When architects built Murray Grove, a nine-story housing block in London, they needed only 100 delivery trucks instead of the 900 that a concrete design would have required.",
+    "And while concrete and steel are thought to be responsible for about 8% and 5% of global emissions, trees absorb carbon dioxide and lock it inside their wood.",
+    "New projects include the 18-story T3 building in Minneapolis, the €60m HoHo tower in Vienna, and a proposed 133m tower in Stockholm.",
+    "People worry about fire and rot, but these towers use engineered wood, such as cross-laminated timber, made of thin layers glued together.",
+    "In a fire test at a laboratory in Virginia, two wooden apartments burned out inside, yet the structure itself stayed intact.",
+    "Thick panels char on the outside, which protects the wood below, while steel can melt in the same fire.",
+    "Rot is not a problem if the wood stays dry.",
+    "Even so, no wooden building has come close to 100m, the height official standards set for a true skyscraper."
+  ],
+  "questions": [
+    {
+      "question": "Why are wood buildings good for the planet?",
+      "options": [
+        "Trees take in carbon dioxide.",
+        "Wood buildings never need repairs.",
+        "Wood is heavier than concrete.",
+        "Concrete creates no carbon emissions."
+      ],
+      "answer": "Trees take in carbon dioxide."
+    },
+    {
+      "question": "How did using wood instead of concrete change the number of delivery trucks needed for Murray Grove in London?",
+      "options": [
+        "It reduced the number from 900 to 100.",
+        "It increased the number from 100 to 900.",
+        "It reduced the number from 900 to 500.",
+        "It made no difference to the number of trucks."
+      ],
+      "answer": "It reduced the number from 900 to 100."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20171026-the-rise-of-skyscrapers-made-of-wood"
+}

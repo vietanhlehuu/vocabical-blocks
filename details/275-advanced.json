@@ -1,0 +1,54 @@
+{
+  "title": "Collagen supplements: The secret to perfect skin, or marketing hype?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Collagen, the most abundant protein in the body, has been marketed as a near-miracle fix for everything from wrinkles to poor sleep, yet the scientific evidence lags well behind the hype. The European Food Safety Authority has approved no health claims for collagen supplements, concluding that submissions were not sufficiently defined, lacked supporting human studies, or leaned on animal and laboratory research that cannot predict effects in people. Industry bias compounds the problem: many studies are funded by supplement makers or written by their employees, and even meta-analyses inherit the weaknesses of the underlying trials. Biology adds another caveat. As dermatologist Anjali Mahto told the BBC, there's little solid proof that ingested collagen survives digestion, enters the bloodstream, and reaches the skin; stomach acids typically break proteins down into amino acids that the body reassembles as it sees fit. That said, the picture isn't uniformly negative. One systematic review found hydrolyzed collagen may modestly improve skin hydration and elasticity, though its authors called for further confirmation. Robert Erskine of Liverpool John Moores University has found that young, healthy men who drank vitamin C with 30g (1 ounce) of hydrolyzed collagen before resistance exercise produced significantly more new collagen, an effect smaller in middle-aged men. For osteoarthritis, David Hunter's review found short-term pain reduction, but he stresses the evidence base is limited and excluded collagen from a more promising trial of pine bark extract, Boswellia serrata, and curcumin. Broader risks exist too: cattle-derived collagen has been linked to deforestation in Brazil. Hunter advises talking to a health professional first, and Erskine cautions that extra protein could be a concern for people with kidney or liver conditions. Ultimately, the hundreds of pounds per year these products cost might do more good spent on varied food, exercise, sleep, and sunscreen.",
+  "sentences": [
+    "Collagen, the most abundant protein in the body, has been marketed as a near-miracle fix for everything from wrinkles to poor sleep, yet the scientific evidence lags well behind the hype.",
+    "The European Food Safety Authority has approved no health claims for collagen supplements, concluding that submissions were not sufficiently defined, lacked supporting human studies, or leaned on animal and laboratory research that cannot predict effects in people.",
+    "Industry bias compounds the problem: many studies are funded by supplement makers or written by their employees, and even meta-analyses inherit the weaknesses of the underlying trials.",
+    "Biology adds another caveat.",
+    "As dermatologist Anjali Mahto told the BBC, there's little solid proof that ingested collagen survives digestion, enters the bloodstream, and reaches the skin; stomach acids typically break proteins down into amino acids that the body reassembles as it sees fit.",
+    "That said, the picture isn't uniformly negative.",
+    "One systematic review found hydrolyzed collagen may modestly improve skin hydration and elasticity, though its authors called for further confirmation.",
+    "Robert Erskine of Liverpool John Moores University has found that young, healthy men who drank vitamin C with 30g (1 ounce) of hydrolyzed collagen before resistance exercise produced significantly more new collagen, an effect smaller in middle-aged men.",
+    "For osteoarthritis, David Hunter's review found short-term pain reduction, but he stresses the evidence base is limited and excluded collagen from a more promising trial of pine bark extract, Boswellia serrata, and curcumin.",
+    "Broader risks exist too: cattle-derived collagen has been linked to deforestation in Brazil.",
+    "Hunter advises talking to a health professional first, and Erskine cautions that extra protein could be a concern for people with kidney or liver conditions.",
+    "Ultimately, the hundreds of pounds per year these products cost might do more good spent on varied food, exercise, sleep, and sunscreen."
+  ],
+  "questions": [
+    {
+      "question": "What happens to collagen production as people get older?",
+      "options": [
+        "It increases quickly.",
+        "It slows down.",
+        "It stays exactly the same.",
+        "It stops after one year."
+      ],
+      "answer": "It slows down."
+    },
+    {
+      "question": "Why does the article say that the evidence for collagen supplements is difficult to trust fully?",
+      "options": [
+        "Many studies are funded by supplement companies, which may create bias.",
+        "All studies were carried out only on professional athletes.",
+        "The European Union has approved many strong health claims for them.",
+        "Collagen supplements are too new for anyone to study."
+      ],
+      "answer": "Many studies are funded by supplement companies, which may create bias."
+    },
+    {
+      "question": "Which conclusion best reflects the article's overall assessment of collagen supplements, including the limited positive findings and the remaining concerns?",
+      "options": [
+        "They may offer modest, situation-specific benefits, but the evidence and safety are too limited to justify treating them as a miracle solution.",
+        "They reliably solve most skin and joint problems, so diet and exercise are unnecessary.",
+        "They have no possible benefits because every collagen study has been proven false.",
+        "They work equally well for everyone, although the European Union has not reviewed them."
+      ],
+      "answer": "They may offer modest, situation-specific benefits, but the evidence and safety are too limited to justify treating them as a miracle solution."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250214-do-collagen-supplements-work"
+}

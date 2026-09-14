@@ -1,0 +1,55 @@
+{
+  "title": "The sounds revealing the secrets of world's most elusive whales",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Beaked whales are the ocean's most elusive large mammals. They dive deeper and longer than any other mammal — some plunge nearly 2 miles (3km) — and even at the surface their small, light gray bodies can pass for a wave. Of the 24 known species, making up roughly 25% of all whale and dolphin species, some have never been seen alive; they're known only from bodies that washed ashore. Ramari's beaked whale turned up as recently as 2021, which Oliver Boisseau of the UK non-profit Marine Conservation Research calls mind-boggling: new mammals the size of family cars are still being discovered in the 21st Century. The breakthrough has come through sound rather than sight. Hydrophones placed from 10 to nearly 5,000m (33-16,400ft) down capture each species' distinctive echolocation pulse, an audio signature that tells scientists which species is which. Henderson's June 2024 sighting off Baja California proved the point: her team heard the BW43 pulse (peak frequency 43kHz), presumed to signal the endangered Perrin's beaked whale, but a biopsy revealed a gingko-toothed beaked whale — a species never before seen alive, and one believed to live only on the far side of the Pacific, toward Japan and New Zealand. Yet sound cuts both ways. Mass strandings are thought to be caused by navy sonar, possibly driving whales up too quickly and producing decompression-like bubbles in their blood. The Canary Islands banned sonar after repeated strandings in 2004 and none have occurred there since, though Boisseau admits it's \"a dicey conversation\" given national security; waters near Hawaii and California have had some restrictions since 2016. Fishing nets are catching more whales, and plastic debris mimics the acoustics of squid, so whales eat bags, ropes and bottles even at depth. Protecting them pays off broadly: through the \"whale pump\", nutrients carried up from the depths feed phytoplankton, and a single whale captures an average of 33 tonnes of carbon dioxide over its lifetime. With population data so thin that no one can say which species risk extinction, Boisseau argues scientists must \"err on the side of caution\".",
+  "sentences": [
+    "Beaked whales are the ocean's most elusive large mammals.",
+    "They dive deeper and longer than any other mammal — some plunge nearly 2 miles (3km) — and even at the surface their small, light gray bodies can pass for a wave.",
+    "Of the 24 known species, making up roughly 25% of all whale and dolphin species, some have never been seen alive; they're known only from bodies that washed ashore.",
+    "Ramari's beaked whale turned up as recently as 2021, which Oliver Boisseau of the UK non-profit Marine Conservation Research calls mind-boggling: new mammals the size of family cars are still being discovered in the 21st Century.",
+    "The breakthrough has come through sound rather than sight.",
+    "Hydrophones placed from 10 to nearly 5,000m (33-16,400ft) down capture each species' distinctive echolocation pulse, an audio signature that tells scientists which species is which.",
+    "Henderson's June 2024 sighting off Baja California proved the point: her team heard the BW43 pulse (peak frequency 43kHz), presumed to signal the endangered Perrin's beaked whale, but a biopsy revealed a gingko-toothed beaked whale — a species never before seen alive, and one believed to live only on the far side of the Pacific, toward Japan and New Zealand.",
+    "Yet sound cuts both ways.",
+    "Mass strandings are thought to be caused by navy sonar, possibly driving whales up too quickly and producing decompression-like bubbles in their blood.",
+    "The Canary Islands banned sonar after repeated strandings in 2004 and none have occurred there since, though Boisseau admits it's \"a dicey conversation\" given national security; waters near Hawaii and California have had some restrictions since 2016.",
+    "Fishing nets are catching more whales, and plastic debris mimics the acoustics of squid, so whales eat bags, ropes and bottles even at depth.",
+    "Protecting them pays off broadly: through the \"whale pump\", nutrients carried up from the depths feed phytoplankton, and a single whale captures an average of 33 tonnes of carbon dioxide over its lifetime.",
+    "With population data so thin that no one can say which species risk extinction, Boisseau argues scientists must \"err on the side of caution\"."
+  ],
+  "questions": [
+    {
+      "question": "How can scientists tell different kinds of beaked whales apart?",
+      "options": [
+        "By their special sounds",
+        "By the color of their skin",
+        "By the size of their boats",
+        "By the places where they eat"
+      ],
+      "answer": "By their special sounds"
+    },
+    {
+      "question": "What did the later skin sample reveal about the whale whose BW43 pulse was first thought to belong to Perrin's beaked whale?",
+      "options": [
+        "It was a Perrin's beaked whale that had become ill.",
+        "It was a gingko-toothed beaked whale, a species never seen alive before.",
+        "It was a new species that lived only near the Canary Islands.",
+        "It was not a beaked whale but a different kind of mammal."
+      ],
+      "answer": "It was a gingko-toothed beaked whale, a species never seen alive before."
+    },
+    {
+      "question": "Which statement best explains why Oliver Boisseau says scientists should err on the side of caution when protecting beaked whales?",
+      "options": [
+        "Because scientists have enough population data to identify every species at risk.",
+        "Because population data are too limited to show which species may face extinction, so protection should remain cautious despite the uncertainty.",
+        "Because sonar restrictions have removed every danger facing beaked whales.",
+        "Because the whale pump makes protecting beaked whales useful only for phytoplankton."
+      ],
+      "answer": "Because population data are too limited to show which species may face extinction, so protection should remain cautious despite the uncertainty."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251230-the-sounds-revealing-the-secrets-of-worlds-most-elusive-whales"
+}

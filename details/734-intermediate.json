@@ -1,0 +1,43 @@
+{
+  "title": "If Planet Nine exists, why has no one seen it?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1930, astronomers found Pluto while searching for a mysterious \"Planet X\" that Percival Lowell, a wealthy astronomer, believed was hiding in our solar system. Pluto turned out to be far too small, and in 2006 the International Astronomical Union made it a dwarf planet. But the story did not end there. Scientists noticed that Sedna and other small objects beyond Neptune move in strange, stretched-out orbits, as if something is pulling them in the same direction. In 2016, Mike Brown and Konstantin Batygin of Caltech proposed that a large planet, five to ten times the size of Earth, could explain it. They calculated the chance of the objects lining up by accident at just 0.007%. Today Batygin counts around 19 such objects. Nobody has seen the planet because it would be extremely far away and dim. His team gets only about three nights a year on the Subaru Telescope on Maunakea in Hawaii. A new observatory, the Vera Rubin telescope in Chile, may finally settle the question. Some physicists, though, suggest the hidden pull might come from something much stranger — a tiny black hole left over from the early universe.",
+  "sentences": [
+    "In 1930, astronomers found Pluto while searching for a mysterious \"Planet X\" that Percival Lowell, a wealthy astronomer, believed was hiding in our solar system.",
+    "Pluto turned out to be far too small, and in 2006 the International Astronomical Union made it a dwarf planet.",
+    "But the story did not end there.",
+    "Scientists noticed that Sedna and other small objects beyond Neptune move in strange, stretched-out orbits, as if something is pulling them in the same direction.",
+    "In 2016, Mike Brown and Konstantin Batygin of Caltech proposed that a large planet, five to ten times the size of Earth, could explain it.",
+    "They calculated the chance of the objects lining up by accident at just 0.007%.",
+    "Today Batygin counts around 19 such objects.",
+    "Nobody has seen the planet because it would be extremely far away and dim.",
+    "His team gets only about three nights a year on the Subaru Telescope on Maunakea in Hawaii.",
+    "A new observatory, the Vera Rubin telescope in Chile, may finally settle the question.",
+    "Some physicists, though, suggest the hidden pull might come from something much stranger — a tiny black hole left over from the early universe."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in 1930?",
+      "options": [
+        "Pluto",
+        "Planet Nine",
+        "Sedna",
+        "The Vera Rubin telescope"
+      ],
+      "answer": "Pluto"
+    },
+    {
+      "question": "Why has nobody seen Planet Nine yet?",
+      "options": [
+        "It is extremely far away and dim.",
+        "It is hidden behind Pluto.",
+        "It moves inside Earth's orbit.",
+        "Scientists have stopped searching for it."
+      ],
+      "answer": "It is extremely far away and dim."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210216-the-massive-planet-scientists-cant-find"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "The greatest long-term threats facing humanity",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Can anyone predict what will happen billions of years from now? Anders Sandberg, a researcher at the Future of Humanity Institute at the University of Oxford, believes astrophysics makes it possible. For example, scientists know there will be a total solar eclipse in the UK on 23 September 2090 because orbits are stable and well understood. He calls this approach \"physical eschatology,\" a term from astronomer Martin Rees. Sandberg lists six long-term threats. The first is timing: most mammal species survive only about one million years, and natural mass extinctions happen about once every 100 million years. Next, in about a billion years, a brighter Sun will damage Earth's biosphere by removing carbon dioxide and overheating the planet; giant engineering projects or space habitats could help. Much later, in around 5 billion years, the Sun will become a red giant and likely swallow or fry Earth. After that, survivors might travel to other stars, possibly with tiny nanorobot spacecraft carrying the elements of life.",
+  "sentences": [
+    "Can anyone predict what will happen billions of years from now?",
+    "Anders Sandberg, a researcher at the Future of Humanity Institute at the University of Oxford, believes astrophysics makes it possible.",
+    "For example, scientists know there will be a total solar eclipse in the UK on 23 September 2090 because orbits are stable and well understood.",
+    "He calls this approach \"physical eschatology,\" a term from astronomer Martin Rees.",
+    "Sandberg lists six long-term threats.",
+    "The first is timing: most mammal species survive only about one million years, and natural mass extinctions happen about once every 100 million years.",
+    "Next, in about a billion years, a brighter Sun will damage Earth's biosphere by removing carbon dioxide and overheating the planet; giant engineering projects or space habitats could help.",
+    "Much later, in around 5 billion years, the Sun will become a red giant and likely swallow or fry Earth.",
+    "After that, survivors might travel to other stars, possibly with tiny nanorobot spacecraft carrying the elements of life."
+  ],
+  "questions": [
+    {
+      "question": "What does the summary say will probably happen to Earth in around 5 billion years?",
+      "options": [
+        "The Sun will grow huge and probably swallow it.",
+        "Earth will become a new star.",
+        "Galaxies will break apart immediately.",
+        "A total solar eclipse will destroy it in 2090."
+      ],
+      "answer": "The Sun will grow huge and probably swallow it."
+    },
+    {
+      "question": "Why does Sandberg think scientists can predict a total solar eclipse in the UK on 23 September 2090?",
+      "options": [
+        "Because the orbits of the objects involved are stable and well understood.",
+        "Because weather patterns remain unchanged for billions of years.",
+        "Because most mammal species live for about one million years.",
+        "Because the Sun will become a red giant before that date."
+      ],
+      "answer": "Because the orbits of the objects involved are stable and well understood."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190719-the-greatest-long-term-threats-facing-humanity"
+}

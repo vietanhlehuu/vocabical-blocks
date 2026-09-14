@@ -1,0 +1,52 @@
+{
+  "title": "The pollution causing harmful algal blooms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Harmful algal blooms (HABs) occur when algae explode in number after artificial nitrogen and phosphorus from farmland washes into waterways alongside a tide of human sewage — a meal the algae would never get naturally. Warming waters amplify it, and the scale is extraordinary. A coastwide Pseudo-nitzschia bloom in spring 2015 spread domoic acid along the entire US west coast across four states; over 1,950kg (4,300lb) of clams were lost in one day and more than 200 sea lions were stranded with neurotoxin poisoning. In 2017, a Gulf of Mexico bloom covered 8,776 sq miles (22,720 sq km). The trend line is stark: the US and Canada recorded just 12 published algal outbreaks in the 1980s and 19 in the 1990s, but by 2021 nearly 1,700 HAB-related warnings had been issued in the US alone, touching all 50 states. Lake Erie's blooms are arguably the world's worst — in 2014 a \"do not drink\" order left nearly 500,000 residents of Toledo, Ohio without tap water for three days, and over 100 fell sick in the country's first recorded drinking-water outbreak tied to HABs. NOAA's Richard Stumpf has watched the season stretch from its old July-August peak to a run that now starts in early May and lasts into November, as water tops 20C (68F) earlier; commercial fertilizer use jumped from 46.2lb per acre per year in 1960 to 146lb by 2004 — up 215%. The UK shows another driver: United Utilities' Staveley sewage works spilled untreated sewage 80 times for 1,172 hours in 2021, and Windermere's lake temperature has risen 1.7C (3F) in 50 years. Campaigner Matt Staniek calls the blooms \"the sign of a dying lake\"; his petition for protected status now exceeds 150,000 signatures. Fixes exist — re-naturalized rivers with nutrient traps, rewarding farmers who plant cover crops, ditching lawn chemicals, even floating solar panels that shade reservoirs — but as Stumpf says, blooms may last longer as the world warms, and it comes down to how we use the land.",
+  "sentences": [
+    "Harmful algal blooms (HABs) occur when algae explode in number after artificial nitrogen and phosphorus from farmland washes into waterways alongside a tide of human sewage — a meal the algae would never get naturally.",
+    "Warming waters amplify it, and the scale is extraordinary.",
+    "A coastwide Pseudo-nitzschia bloom in spring 2015 spread domoic acid along the entire US west coast across four states; over 1,950kg (4,300lb) of clams were lost in one day and more than 200 sea lions were stranded with neurotoxin poisoning.",
+    "In 2017, a Gulf of Mexico bloom covered 8,776 sq miles (22,720 sq km).",
+    "The trend line is stark: the US and Canada recorded just 12 published algal outbreaks in the 1980s and 19 in the 1990s, but by 2021 nearly 1,700 HAB-related warnings had been issued in the US alone, touching all 50 states.",
+    "Lake Erie's blooms are arguably the world's worst — in 2014 a \"do not drink\" order left nearly 500,000 residents of Toledo, Ohio without tap water for three days, and over 100 fell sick in the country's first recorded drinking-water outbreak tied to HABs.",
+    "NOAA's Richard Stumpf has watched the season stretch from its old July-August peak to a run that now starts in early May and lasts into November, as water tops 20C (68F) earlier; commercial fertilizer use jumped from 46.2lb per acre per year in 1960 to 146lb by 2004 — up 215%.",
+    "The UK shows another driver: United Utilities' Staveley sewage works spilled untreated sewage 80 times for 1,172 hours in 2021, and Windermere's lake temperature has risen 1.7C (3F) in 50 years.",
+    "Campaigner Matt Staniek calls the blooms \"the sign of a dying lake\"; his petition for protected status now exceeds 150,000 signatures.",
+    "Fixes exist — re-naturalized rivers with nutrient traps, rewarding farmers who plant cover crops, ditching lawn chemicals, even floating solar panels that shade reservoirs — but as Stumpf says, blooms may last longer as the world warms, and it comes down to how we use the land."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Toledo's tap water in 2014?",
+      "options": [
+        "Almost 500,000 people could not drink it for three days.",
+        "The city had no water for three weeks.",
+        "Scientists found that the water was safe to drink.",
+        "Millions of salmon died in the city."
+      ],
+      "answer": "Almost 500,000 people could not drink it for three days."
+    },
+    {
+      "question": "Why do harmful algal blooms grow so quickly, according to the summary?",
+      "options": [
+        "Extra nutrients from farm fertilizer and human sewage wash into the water.",
+        "Less sunlight reaches the water because floating solar panels block it.",
+        "Farmers stop using nitrogen and phosphorus near rivers and lakes.",
+        "Cooler temperatures make every type of algae grow more quickly."
+      ],
+      "answer": "Extra nutrients from farm fertilizer and human sewage wash into the water."
+    },
+    {
+      "question": "Which statement best synthesizes the summary's explanation of why harmful algal blooms are becoming more severe and lasting longer?",
+      "options": [
+        "Artificial nutrients intensify algae growth, while warming waters amplify the problem and extend the season.",
+        "Only natural changes in algae, not human activity or warming, explain the longer blooms.",
+        "Warming waters reduce algae growth, so blooms last longer only because fertilizer use has stopped.",
+        "The problem is becoming less severe because improved farming practices have removed most nutrients."
+      ],
+      "answer": "Artificial nutrients intensify algae growth, while warming waters amplify the problem and extend the season."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230110-the-pollution-causing-harmful-algal-blooms"
+}

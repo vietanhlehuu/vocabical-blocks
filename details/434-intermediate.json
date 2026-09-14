@@ -1,0 +1,42 @@
+{
+  "title": "Wireless charging: The roads where electric vehicles never need to plug in",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A street in Detroit is now the first public wireless charging road in the US. On a quarter-mile (400m) stretch of 14th Street, coils under the asphalt create an electromagnetic field that transfers energy to a receiver on an electric vehicle while it drives — similar to how a phone charges on a pad. The idea is to fight \"range anxiety,\" one of the main reasons people avoid switching to electric cars. The project got $1.9m (£1.5m) from the Michigan Department of Transit, and Electreon, the company behind it, paid the rest. It hopes to extend the road to a mile. Michigan's goal includes 100,000 chargers supporting two million electric vehicles by 2030, and carbon neutrality by 2050. Still, at nearly $2m (£1.6m) per mile, some experts question whether the technology can scale. Ashley Nunes of Harvard Law School calls it \"quite impractical.\" Electreon's Stefan Tongur says the answer is strategic placement: bus and truck routes with fixed schedules, where dynamic charging reaches up to 100kW for vehicles with three receivers. France plans 5,500 miles (8,850km) of electrified roads by 2035.",
+  "sentences": [
+    "A street in Detroit is now the first public wireless charging road in the US.",
+    "On a quarter-mile (400m) stretch of 14th Street, coils under the asphalt create an electromagnetic field that transfers energy to a receiver on an electric vehicle while it drives — similar to how a phone charges on a pad.",
+    "The idea is to fight \"range anxiety,\" one of the main reasons people avoid switching to electric cars.",
+    "The project got $1.9m (£1.5m) from the Michigan Department of Transit, and Electreon, the company behind it, paid the rest.",
+    "It hopes to extend the road to a mile.",
+    "Michigan's goal includes 100,000 chargers supporting two million electric vehicles by 2030, and carbon neutrality by 2050.",
+    "Still, at nearly $2m (£1.6m) per mile, some experts question whether the technology can scale.",
+    "Ashley Nunes of Harvard Law School calls it \"quite impractical.\"",
+    "Electreon's Stefan Tongur says the answer is strategic placement: bus and truck routes with fixed schedules, where dynamic charging reaches up to 100kW for vehicles with three receivers.",
+    "France plans 5,500 miles (8,850km) of electrified roads by 2035."
+  ],
+  "questions": [
+    {
+      "question": "Where is the first wireless charging road in the US?",
+      "options": [
+        "Detroit",
+        "Chicago",
+        "New York",
+        "Los Angeles"
+      ],
+      "answer": "Detroit"
+    },
+    {
+      "question": "What problem is Detroit's wireless charging road mainly designed to address for people considering electric cars?",
+      "options": [
+        "Range anxiety about how far an electric car can travel",
+        "The high noise level of electric cars",
+        "The lack of electric buses in Michigan",
+        "The difficulty of building roads in Detroit"
+      ],
+      "answer": "Range anxiety about how far an electric car can travel"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240130-wireless-charging-the-roads-where-electric-vehicles-never-need-to-plug-in"
+}

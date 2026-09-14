@@ -1,0 +1,35 @@
+{
+  "title": "Chess on wheels: The psychology of the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Tour de France is one of the world's hardest bike races. It lasts three weeks. The fastest rider over the whole race wins a yellow jersey. Every day, a few riders try to ride ahead of the big group. They usually fail. Why do they try? The answer is game theory, a way of studying choices. Teams need money from companies called sponsors. Sponsors want their names on TV. When riders go in front, TV cameras show them. So teams send riders out front, even if they probably will not win. On flat days, only 2% of these small groups stay away and win. On mountain days, about 40% or more succeed.",
+  "sentences": [
+    "The Tour de France is one of the world's hardest bike races.",
+    "It lasts three weeks.",
+    "The fastest rider over the whole race wins a yellow jersey.",
+    "Every day, a few riders try to ride ahead of the big group.",
+    "They usually fail.",
+    "Why do they try?",
+    "The answer is game theory, a way of studying choices.",
+    "Teams need money from companies called sponsors.",
+    "Sponsors want their names on TV.",
+    "When riders go in front, TV cameras show them.",
+    "So teams send riders out front, even if they probably will not win.",
+    "On flat days, only 2% of these small groups stay away and win.",
+    "On mountain days, about 40% or more succeed."
+  ],
+  "questions": [
+    {
+      "question": "Why do teams send riders ahead even when the riders probably will not win?",
+      "options": [
+        "To get their sponsors' names on TV",
+        "To make the race last longer",
+        "To avoid riding on mountain roads",
+        "To guarantee the fastest total time"
+      ],
+      "answer": "To get their sponsors' names on TV"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260723-chess-on-wheels-the-psychology-of-the-tour-de-france"
+}

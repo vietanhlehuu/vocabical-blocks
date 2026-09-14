@@ -1,0 +1,56 @@
+{
+  "title": "The secret codewords that scammers hate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In September 2025, Elizabeth Benz, a mother from Buffalo, New York, answered a phone call and heard what she took for her 16-year-old son John, sobbing that his friend was dead. Then a stranger came on the line and, over 20 minutes, claimed he had murdered the friend and would kill John unless Benz delivered $7,500 (£5,570) to a Walmart parking lot. She was already driving there when John's brother got hold of him. John had been at a football game the whole time; the voice was an AI deepfake. \"I couldn't believe it,\" she says. Her story shows how far the technology has come — you can no longer trust your senses, and criminals are running these scams at scale. Americans lost an estimated $148.2bn (£110.1bn) to online scams and crimes in 2025, up nearly 26% from the prior year, with AI-enabled scams accounting for $6.3bn (£4.7bn) of that. Hany Farid, co-founder of GetReal Security, calls the threat anything but hypothetical and says the average consumer isn't ready. The fix, experts agree, is low-tech: a family codeword, used only for unusual calls, easy to remember and hard to guess — inside jokes work well. Yet Benz's family already had a password and she never asked for it, because \"these scams get you to an active place of panic where you can't think straight.\" Gary Schildhorn, a Philadelphia lawyer who dodged a deepfake scam in 2023 and now works as a scam-safety advocate in his spare time, flags three warning signs: artificial urgency, untraceable payment demands like Bitcoin, gift cards, or cash, and attempts to control whom you speak to — all designed to isolate you before you can think. Brian Long of Adaptive Security adds that reaction matters as much as awareness, so rehearse a protocol: stay calm, ask for the password, and consult someone you trust before acting. The author sets a phone alert every three months to keep his own family's codeword fresh. Benz shares her story for one reason: \"Awareness is the greatest tool.\"",
+  "sentences": [
+    "In September 2025, Elizabeth Benz, a mother from Buffalo, New York, answered a phone call and heard what she took for her 16-year-old son John, sobbing that his friend was dead.",
+    "Then a stranger came on the line and, over 20 minutes, claimed he had murdered the friend and would kill John unless Benz delivered $7,500 (£5,570) to a Walmart parking lot.",
+    "She was already driving there when John's brother got hold of him.",
+    "John had been at a football game the whole time; the voice was an AI deepfake.",
+    "\"I couldn't believe it,\" she says.",
+    "Her story shows how far the technology has come — you can no longer trust your senses, and criminals are running these scams at scale.",
+    "Americans lost an estimated $148.2bn (£110.1bn) to online scams and crimes in 2025, up nearly 26% from the prior year, with AI-enabled scams accounting for $6.3bn (£4.7bn) of that.",
+    "Hany Farid, co-founder of GetReal Security, calls the threat anything but hypothetical and says the average consumer isn't ready.",
+    "The fix, experts agree, is low-tech: a family codeword, used only for unusual calls, easy to remember and hard to guess — inside jokes work well.",
+    "Yet Benz's family already had a password and she never asked for it, because \"these scams get you to an active place of panic where you can't think straight.\"",
+    "Gary Schildhorn, a Philadelphia lawyer who dodged a deepfake scam in 2023 and now works as a scam-safety advocate in his spare time, flags three warning signs: artificial urgency, untraceable payment demands like Bitcoin, gift cards, or cash, and attempts to control whom you speak to — all designed to isolate you before you can think.",
+    "Brian Long of Adaptive Security adds that reaction matters as much as awareness, so rehearse a protocol: stay calm, ask for the password, and consult someone you trust before acting.",
+    "The author sets a phone alert every three months to keep his own family's codeword fresh.",
+    "Benz shares her story for one reason: \"Awareness is the greatest tool.\""
+  ],
+  "questions": [
+    {
+      "question": "Where was John when Benz received the fake call?",
+      "options": [
+        "At a football game",
+        "In a Walmart parking lot",
+        "At home with his mother",
+        "At his friend's house"
+      ],
+      "answer": "At a football game"
+    },
+    {
+      "question": "Why was Benz's family's codeword not enough to protect her from the scam?",
+      "options": [
+        "She forgot to ask for it because panic made it hard to think",
+        "The caller correctly guessed it before she could ask",
+        "Her family had stopped using it after John went to the game",
+        "The codeword worked, but the police told her to ignore it"
+      ],
+      "answer": "She forgot to ask for it because panic made it hard to think"
+    },
+    {
+      "question": "What broader lesson does Benz's experience support about protecting families from AI deepfake scams?",
+      "options": [
+        "Because panic can block clear thinking, families should rehearse a simple low-tech protocol and consult someone they trust before acting",
+        "Because AI voices are easy to recognize, families mainly need better hearing and faster reactions",
+        "Because codewords can never work, families should rely only on police confirmation during every unusual call",
+        "Because criminals act alone, families can stay safe by keeping suspicious calls private and avoiding outside advice"
+      ],
+      "answer": "Because panic can block clear thinking, families should rehearse a simple low-tech protocol and consult someone they trust before acting"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260804-why-your-family-needs-a-secret-codeword"
+}

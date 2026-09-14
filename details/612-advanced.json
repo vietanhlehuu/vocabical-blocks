@@ -1,0 +1,51 @@
+{
+  "title": "The super-clocks that define what time it is",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Inside the National Physical Laboratory in southwest London sits a tall black box on wheels behind a sign reading \"Do not touch the maser.\" The hydrogen masers inside are among roughly 400 atomic clocks scattered across the globe that together define what time it is, right now, down to the nanosecond — the \"hidden utility\" behind satellite navigation, mobile phones, energy grids, financial trading, 5G networks, and the systems guiding autonomous vehicles. This shared sense of time is surprisingly fragile, and it was built the hard way: as recently as the 1800s, the US operated on hundreds of local time standards; in New England, two trains collided head-on because one conductor ran on a \"poor borrowed watch,\" killing 14 people. Greenwich Mean Time eventually won out — its observatory ball began dropping at 13:00 daily in 1833 — but GMT rested on an unreliable pendulum: Earth's rotation, which drifts under gravitational and geological influences. In 1900 the planet spun almost 4 milliseconds slower, on average, than at the turn of the 21st Century. Atomic timekeeping solved that problem. Labs steer their clocks against drift, feed measurements to the International Bureau of Weights and Measures in Paris, and receive Circular-T monthly to distribute precise time nationally. Yet even the second is a construct — fixed in 1967 by the cesium atom's microwave transition — and with optical clocks oscillating at hundreds of terahertz, a redefinition may arrive in the 2030s. As writer Richard Fisher concludes, clock time is what humanity agrees on, not some true time; without that agreement, trains would crash and markets would collapse.",
+  "sentences": [
+    "Inside the National Physical Laboratory in southwest London sits a tall black box on wheels behind a sign reading \"Do not touch the maser.\"",
+    "The hydrogen masers inside are among roughly 400 atomic clocks scattered across the globe that together define what time it is, right now, down to the nanosecond — the \"hidden utility\" behind satellite navigation, mobile phones, energy grids, financial trading, 5G networks, and the systems guiding autonomous vehicles.",
+    "This shared sense of time is surprisingly fragile, and it was built the hard way: as recently as the 1800s, the US operated on hundreds of local time standards; in New England, two trains collided head-on because one conductor ran on a \"poor borrowed watch,\" killing 14 people.",
+    "Greenwich Mean Time eventually won out — its observatory ball began dropping at 13:00 daily in 1833 — but GMT rested on an unreliable pendulum: Earth's rotation, which drifts under gravitational and geological influences.",
+    "In 1900 the planet spun almost 4 milliseconds slower, on average, than at the turn of the 21st Century.",
+    "Atomic timekeeping solved that problem.",
+    "Labs steer their clocks against drift, feed measurements to the International Bureau of Weights and Measures in Paris, and receive Circular-T monthly to distribute precise time nationally.",
+    "Yet even the second is a construct — fixed in 1967 by the cesium atom's microwave transition — and with optical clocks oscillating at hundreds of terahertz, a redefinition may arrive in the 2030s.",
+    "As writer Richard Fisher concludes, clock time is what humanity agrees on, not some true time; without that agreement, trains would crash and markets would collapse."
+  ],
+  "questions": [
+    {
+      "question": "What do hydrogen masers help people agree on?",
+      "options": [
+        "The same time",
+        "The number of trains",
+        "The speed of Earth's rotation",
+        "The location of every laboratory"
+      ],
+      "answer": "The same time"
+    },
+    {
+      "question": "Why did Greenwich Mean Time have a flaw as a global standard?",
+      "options": [
+        "It was based on Earth's rotation, which changes speed.",
+        "It could only be measured in Paris.",
+        "It used watches that belonged to train conductors.",
+        "It was changed every month by local towns."
+      ],
+      "answer": "It was based on Earth's rotation, which changes speed."
+    },
+    {
+      "question": "What broader idea about clock time is supported by the advanced summary's discussion of atomic clocks and the dangers of losing a shared standard?",
+      "options": [
+        "Clock time depends on human agreement, even when measurement becomes extremely precise.",
+        "Clock time is a completely natural truth that never needs a shared standard.",
+        "Atomic clocks make human agreements unnecessary in transport and finance.",
+        "A single local time is safer than an internationally coordinated timescale."
+      ],
+      "answer": "Clock time depends on human agreement, even when measurement becomes extremely precise."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220721-the-super-clocks-that-define-what-time-it-is"
+}

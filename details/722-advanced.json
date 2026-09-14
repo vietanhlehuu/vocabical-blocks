@@ -1,0 +1,53 @@
+{
+  "title": "The seed bank that's inadvertently storing fungi",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In what its authors believe is the first such study in a major seed bank, researchers at the Millennium Seed Bank at Wakehurst, coordinated by London's Royal Botanic Gardens, Kew, found hundreds of fungi concealed inside stored seeds — some likely new to science, and possibly crucial to future plant health. PhD candidate Rowena Hill and banana-seed researcher Simon Kallow sterilized 1,710 seeds, cultured them in towers of petri dishes, and sequenced their DNA. From just six plant species they recovered nearly 200 fungal species; even allowing for some overlap between plant species, extrapolating across the bank's almost 40,000 species suggests the collections could harbor over a million species of fungi. Our ignorance about fungi makes this plausible: current estimates run from 2.2 million to 165 million species, against only about 150,000 described so far — and one estimate suggests Earth hosts 15 times more fungi than plants. Most of these seed-dwellers are endophytes, which live inside plants without visible symptoms, though the lifestyle is really a spectrum: some are latent decomposers or pathogens, others improve germination and seedling growth. That ambiguity cuts against official practice — FAO banking standards treat fungi purely as contamination and recommend fungicides — yet Hill contends that in preserving plants, seed banks have unknowingly preserved fungal diversity too. Stakes are concrete: bananas are worth $31bn (£23bn) annually and are threatened by the pathogen Foc TR4, making wild relatives and their microbiomes valuable insurance. Notably, most seeds that carried fungi held just one species each, suggesting a deliberately chosen endophyte might outcompete pathogens — an untested idea for natural disease control. The team also found that both the abundance of fungi and seed survival after storage shifted with collection habitat, so field choices carry unforeseen microbiome consequences. At least some common endophytes survive drying and freezing; whether rarer ones do remains open. As Hill concedes, the study raised more questions than it answered.",
+  "sentences": [
+    "In what its authors believe is the first such study in a major seed bank, researchers at the Millennium Seed Bank at Wakehurst, coordinated by London's Royal Botanic Gardens, Kew, found hundreds of fungi concealed inside stored seeds — some likely new to science, and possibly crucial to future plant health.",
+    "PhD candidate Rowena Hill and banana-seed researcher Simon Kallow sterilized 1,710 seeds, cultured them in towers of petri dishes, and sequenced their DNA.",
+    "From just six plant species they recovered nearly 200 fungal species; even allowing for some overlap between plant species, extrapolating across the bank's almost 40,000 species suggests the collections could harbor over a million species of fungi.",
+    "Our ignorance about fungi makes this plausible: current estimates run from 2.2 million to 165 million species, against only about 150,000 described so far — and one estimate suggests Earth hosts 15 times more fungi than plants.",
+    "Most of these seed-dwellers are endophytes, which live inside plants without visible symptoms, though the lifestyle is really a spectrum: some are latent decomposers or pathogens, others improve germination and seedling growth.",
+    "That ambiguity cuts against official practice — FAO banking standards treat fungi purely as contamination and recommend fungicides — yet Hill contends that in preserving plants, seed banks have unknowingly preserved fungal diversity too.",
+    "Stakes are concrete: bananas are worth $31bn (£23bn) annually and are threatened by the pathogen Foc TR4, making wild relatives and their microbiomes valuable insurance.",
+    "Notably, most seeds that carried fungi held just one species each, suggesting a deliberately chosen endophyte might outcompete pathogens — an untested idea for natural disease control.",
+    "The team also found that both the abundance of fungi and seed survival after storage shifted with collection habitat, so field choices carry unforeseen microbiome consequences.",
+    "At least some common endophytes survive drying and freezing; whether rarer ones do remains open.",
+    "As Hill concedes, the study raised more questions than it answered."
+  ],
+  "questions": [
+    {
+      "question": "What surprising thing did scientists find inside many stored seeds?",
+      "options": [
+        "Tiny fungi",
+        "Small insects",
+        "New plant roots",
+        "Pieces of antibiotics"
+      ],
+      "answer": "Tiny fungi"
+    },
+    {
+      "question": "What relationship between seed habitat and the stored fungi did Hill’s team observe?",
+      "options": [
+        "The number and mix of fungi, as well as seed survival after storage, changed with the habitat.",
+        "Only seeds from one habitat contained fungi, and all of them survived storage.",
+        "Seeds from every habitat contained exactly the same fungi and survived equally well.",
+        "The habitat removed fungi from the seeds but made the seeds grow faster."
+      ],
+      "answer": "The number and mix of fungi, as well as seed survival after storage, changed with the habitat."
+    },
+    {
+      "question": "What cautious possibility follows from the finding that most fungus-carrying seeds held only one fungal species?",
+      "options": [
+        "A deliberately chosen endophyte might outcompete pathogens, but this idea has not yet been tested.",
+        "Every endophyte in a seed definitely protects the plant from all pathogens.",
+        "Seeds with one fungal species cannot survive drying or freezing in storage.",
+        "The finding proves that seed banks should remove all fungi before storage."
+      ],
+      "answer": "A deliberately chosen endophyte might outcompete pathogens, but this idea has not yet been tested."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210330-the-seed-bank-thats-inadvertently-storing-fungi"
+}

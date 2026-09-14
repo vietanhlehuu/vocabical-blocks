@@ -1,0 +1,33 @@
+{
+  "title": "The promise of batteries that come from trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Trees may help make better batteries. A company in Finland called Stora Enso makes paper. It wants to use lignin to build batteries for electric cars. Lignin is the part of a tree that makes it hard and woody. About 30% of a tree is lignin. The company takes lignin from waste paper pulp, so no extra trees are cut down. It says its batteries could charge in as little as eight minutes. Today, most batteries use graphite (a soft carbon). Making graphite takes a lot of energy and can hurt the environment. Stora Enso works with a company called Northvolt and hopes to make batteries by 2025. At least one scientist is not sure these new batteries can beat graphite.",
+  "sentences": [
+    "Trees may help make better batteries.",
+    "A company in Finland called Stora Enso makes paper.",
+    "It wants to use lignin to build batteries for electric cars.",
+    "Lignin is the part of a tree that makes it hard and woody.",
+    "About 30% of a tree is lignin.",
+    "The company takes lignin from waste paper pulp, so no extra trees are cut down.",
+    "It says its batteries could charge in as little as eight minutes.",
+    "Today, most batteries use graphite (a soft carbon).",
+    "Making graphite takes a lot of energy and can hurt the environment.",
+    "Stora Enso works with a company called Northvolt and hopes to make batteries by 2025.",
+    "At least one scientist is not sure these new batteries can beat graphite."
+  ],
+  "questions": [
+    {
+      "question": "Where does Stora Enso get the lignin for its planned batteries?",
+      "options": [
+        "From waste paper pulp",
+        "From newly cut trees",
+        "From recycled graphite",
+        "From electric car batteries"
+      ],
+      "answer": "From waste paper pulp"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20221215-the-batteries-made-from-wood"
+}

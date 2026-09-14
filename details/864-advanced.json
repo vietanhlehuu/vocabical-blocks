@@ -1,0 +1,54 @@
+{
+  "title": "The unexpected magic of mushrooms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Beneath a patch of woodland in Crystal Falls, Michigan, lives what may be one of the strangest organisms ever studied: Armillaria gallica, a honey mushroom that turns out to be a single individual rather than a whole community of fungi. When Jim Anderson and colleagues first described it in the late 1980s, they estimated it covered some 91 acres, weighed 100 tonnes, and was at least 1,500 years old. Their paper came out on April Fool's Day, so many people assumed it was a joke. Returning between 2015 and 2017 with modern sequencing, they found reality exceeded their prediction on every count: the fungus was four times larger, 1,000 years older, and would weigh around 400 tonnes if gathered together. The genuinely startling finding, though, lay in its genome. Across 15 samples taken from distant points in the forest, just 163 letters of the 100 million in its genetic code had changed, giving it one of the most stable genomes known. Since mutations accumulating as cells divide are considered a key driver of aging, and cancers are marked by runaway genetic instability, Anderson suggests Armillaria gallica \"may provide a potential counterpoint\" that could reveal new ways of treating cancer, although his team is leaving that work to others. The broader story is that fungi remain a wildly underexplored resource. More than 90% of the estimated 3.8 million fungal species are unknown to science, yet around 15% of vaccines and biologically produced drugs already come from them, including penicillin. Researchers like Riikka Linnakoski believe fungi could yield antiviral drugs against flu, HIV, and Zika, though none has been approved so far. Meanwhile, Aspergillus tubingensis, found at a landfill outside Islamabad, Pakistan, digests polyurethane plastic within weeks, and companies such as Ecovative Design grow mycelium into packaging used by Dell and leather-like fabrics that designers such as Stella McCartney are exploring; California-based MycoWorks has even grown bricks tougher than conventional concrete. In Australia, Tien Huynh's fungal bricks even resist termites, which cause billions of dollars in damage every year.",
+  "sentences": [
+    "Beneath a patch of woodland in Crystal Falls, Michigan, lives what may be one of the strangest organisms ever studied: Armillaria gallica, a honey mushroom that turns out to be a single individual rather than a whole community of fungi.",
+    "When Jim Anderson and colleagues first described it in the late 1980s, they estimated it covered some 91 acres, weighed 100 tonnes, and was at least 1,500 years old.",
+    "Their paper came out on April Fool's Day, so many people assumed it was a joke.",
+    "Returning between 2015 and 2017 with modern sequencing, they found reality exceeded their prediction on every count: the fungus was four times larger, 1,000 years older, and would weigh around 400 tonnes if gathered together.",
+    "The genuinely startling finding, though, lay in its genome.",
+    "Across 15 samples taken from distant points in the forest, just 163 letters of the 100 million in its genetic code had changed, giving it one of the most stable genomes known.",
+    "Since mutations accumulating as cells divide are considered a key driver of aging, and cancers are marked by runaway genetic instability, Anderson suggests Armillaria gallica \"may provide a potential counterpoint\" that could reveal new ways of treating cancer, although his team is leaving that work to others.",
+    "The broader story is that fungi remain a wildly underexplored resource.",
+    "More than 90% of the estimated 3.8 million fungal species are unknown to science, yet around 15% of vaccines and biologically produced drugs already come from them, including penicillin.",
+    "Researchers like Riikka Linnakoski believe fungi could yield antiviral drugs against flu, HIV, and Zika, though none has been approved so far.",
+    "Meanwhile, Aspergillus tubingensis, found at a landfill outside Islamabad, Pakistan, digests polyurethane plastic within weeks, and companies such as Ecovative Design grow mycelium into packaging used by Dell and leather-like fabrics that designers such as Stella McCartney are exploring; California-based MycoWorks has even grown bricks tougher than conventional concrete.",
+    "In Australia, Tien Huynh's fungal bricks even resist termites, which cause billions of dollars in damage every year."
+  ],
+  "questions": [
+    {
+      "question": "What did new DNA tests show about the giant fungus?",
+      "options": [
+        "It was four times larger than scientists had thought.",
+        "It was only a few years old.",
+        "It had completely disappeared from the forest.",
+        "It weighed less than one tonne."
+      ],
+      "answer": "It was four times larger than scientists had thought."
+    },
+    {
+      "question": "Why might the fungus's extremely low mutation rate give scientists clues about cancer?",
+      "options": [
+        "It contrasts with the runaway genetic changes that can occur when cancer cells lose DNA-repair control.",
+        "It proves that cancer cells never change their genetic code.",
+        "It shows that the fungus can directly cure every type of cancer.",
+        "It explains why the scientists decided to stop studying the fungus."
+      ],
+      "answer": "It contrasts with the runaway genetic changes that can occur when cancer cells lose DNA-repair control."
+    },
+    {
+      "question": "What broader conclusion is best supported by the article about fungi, despite the fact that many species remain unknown and some proposed medical uses are still unapproved?",
+      "options": [
+        "Fungi are a largely untapped resource with proven uses and promising possibilities, but some applications still need research and approval.",
+        "Fungi are already fully understood, so further research is unlikely to be useful.",
+        "Fungi are useful only for breaking down plastic, not for medicine or new materials.",
+        "Fungi have many possible medical uses, and all of them have already been approved."
+      ],
+      "answer": "Fungi are a largely untapped resource with proven uses and promising possibilities, but some applications still need research and approval."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190314-the-unexpected-magic-of-mushrooms"
+}

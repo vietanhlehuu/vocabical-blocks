@@ -1,0 +1,35 @@
+{
+  "title": "A map of the ocean may be in reach",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many maps of the ocean floor are old. Seabed 2030 is a group. It wants to map the whole seafloor by 2030. In 2023, its map was about 25% complete. The map's data is kept in Boulder, Colorado. It holds over 40 terabytes (very large amounts of computer information). Research ships send in new maps. Now the group has a new idea: crowdsourcing (many people adding small pieces). Small boats can carry a tool that measures the water depth. Tion Uriam works in Kiribati, an island nation in the Pacific. He got two of these tools for local ferries. Kiribati has about 130,000 people on 33 coral islands. Better maps could help ships and keep people safe from big waves.",
+  "sentences": [
+    "Many maps of the ocean floor are old.",
+    "Seabed 2030 is a group.",
+    "It wants to map the whole seafloor by 2030.",
+    "In 2023, its map was about 25% complete.",
+    "The map's data is kept in Boulder, Colorado.",
+    "It holds over 40 terabytes (very large amounts of computer information).",
+    "Research ships send in new maps.",
+    "Now the group has a new idea: crowdsourcing (many people adding small pieces).",
+    "Small boats can carry a tool that measures the water depth.",
+    "Tion Uriam works in Kiribati, an island nation in the Pacific.",
+    "He got two of these tools for local ferries.",
+    "Kiribati has about 130,000 people on 33 coral islands.",
+    "Better maps could help ships and keep people safe from big waves."
+  ],
+  "questions": [
+    {
+      "question": "What does Seabed 2030 want to do by 2030?",
+      "options": [
+        "Map the whole seafloor",
+        "Build more research ships",
+        "Move the data centre to Kiribati",
+        "Measure the population of every island"
+      ],
+      "answer": "Map the whole seafloor"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230929-can-a-map-of-the-ocean-floor-be-crowdsourced"
+}

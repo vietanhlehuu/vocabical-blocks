@@ -1,0 +1,36 @@
+{
+  "title": "What is the lowest-carbon protein?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some food comes from animals. These foods make a lot of the gases that warm the planet. Food production makes 35% of all greenhouse gases from people. Beef is the worst protein food. It makes 49.9kg of CO2e per 100g of protein. Lamb and cheese are bad too. Chicken is much better, at only 5.7kg. Plant foods are best of all. Peas make just 0.4kg. That is almost 90 times less than beef. Yogurt is good too, at 2.7kg. Experts say eating less meat and dairy helps a lot. One study looked at a world with no animal foods. It found food could make up to 70% less of these gases by 2050.",
+  "sentences": [
+    "Some food comes from animals.",
+    "These foods make a lot of the gases that warm the planet.",
+    "Food production makes 35% of all greenhouse gases from people.",
+    "Beef is the worst protein food.",
+    "It makes 49.9kg of CO2e per 100g of protein.",
+    "Lamb and cheese are bad too.",
+    "Chicken is much better, at only 5.7kg.",
+    "Plant foods are best of all.",
+    "Peas make just 0.4kg.",
+    "That is almost 90 times less than beef.",
+    "Yogurt is good too, at 2.7kg.",
+    "Experts say eating less meat and dairy helps a lot.",
+    "One study looked at a world with no animal foods.",
+    "It found food could make up to 70% less of these gases by 2050."
+  ],
+  "questions": [
+    {
+      "question": "Which food makes 49.9kg of CO2e per 100g of protein?",
+      "options": [
+        "Beef",
+        "Chicken",
+        "Peas",
+        "Yogurt"
+      ],
+      "answer": "Beef"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20221214-what-is-the-lowest-carbon-protein"
+}

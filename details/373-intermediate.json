@@ -1,0 +1,42 @@
+{
+  "title": "I tried buying in bulk to see if it was more sustainable – as well as cheaper",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Shopping for groceries in Los Angeles, the writer felt the prices were too high: a bag of organic oats cost $11.99 and would probably last the family only a week. So they decided to buy dried goods directly from producers and cut out the middleman. The math worked out clearly in favor of buying in bulk. A 25lb bag of organic oats cost $48, or $1.92 per pound, while the supermarket's smaller 2.6lb bag came out to $3.46 per pound – the same amount would have cost $86.50 at the store. Coconut oil and mung beans were cheaper too. Still, judging the environmental benefits was harder. Valérie Patreau, a doctorate student at Polytechnique Montreal, says consumers lack detailed information, such as life-cycle assessments of a product's carbon footprint. She notes that many life-cycle assessments show bulk buying is environmentally advantageous compared with single-use containers, though the impact varies between products. In her 2023 study, most consumers wouldn't pay extra for reusable packaging, and the main barriers were hygiene worries, the extra effort involved, and limited access. Bulk buying also requires money up front, which doesn't suit every budget or diet.",
+  "sentences": [
+    "Shopping for groceries in Los Angeles, the writer felt the prices were too high: a bag of organic oats cost $11.99 and would probably last the family only a week.",
+    "So they decided to buy dried goods directly from producers and cut out the middleman.",
+    "The math worked out clearly in favor of buying in bulk.",
+    "A 25lb bag of organic oats cost $48, or $1.92 per pound, while the supermarket's smaller 2.6lb bag came out to $3.46 per pound – the same amount would have cost $86.50 at the store.",
+    "Coconut oil and mung beans were cheaper too.",
+    "Still, judging the environmental benefits was harder.",
+    "Valérie Patreau, a doctorate student at Polytechnique Montreal, says consumers lack detailed information, such as life-cycle assessments of a product's carbon footprint.",
+    "She notes that many life-cycle assessments show bulk buying is environmentally advantageous compared with single-use containers, though the impact varies between products.",
+    "In her 2023 study, most consumers wouldn't pay extra for reusable packaging, and the main barriers were hygiene worries, the extra effort involved, and limited access.",
+    "Bulk buying also requires money up front, which doesn't suit every budget or diet."
+  ],
+  "questions": [
+    {
+      "question": "How much did the 25lb bag of organic oats cost when bought in bulk?",
+      "options": [
+        "$11.99",
+        "$48",
+        "$86.50",
+        "$1.92"
+      ],
+      "answer": "$48"
+    },
+    {
+      "question": "Why was it harder for the writer to judge whether buying in bulk was better for the environment?",
+      "options": [
+        "Bulk food was always more expensive than supermarket food.",
+        "Consumers lacked detailed information about products’ environmental impacts.",
+        "The writer could not find any producers selling food in bulk.",
+        "Reusable packaging was required for every bulk purchase."
+      ],
+      "answer": "Consumers lacked detailed information about products’ environmental impacts."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240528-buying-groceries-in-bulk-is-better-for-the-planet"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "The stray dogs that led the space race",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Long before astronauts flew, the Soviet Union used stray dogs to test spaceflight. Laika was launched into orbit on Sputnik 2 on 3 November 1957. The engineers knew it was a one-way mission; no one had worked out how to return her safely. The world was told she would live comfortably for a week before dying painlessly, but it emerged in 2002 that she survived only seven hours, dying of panic and heat exhaustion. Her heavy 113kg (249lb) capsule also made it look as if the Soviets could deliver a nuclear warhead by rocket. In 1960, Belka and Strelka completed 17 orbits and landed safely, then appeared on stamps, postcards, and TV shows worldwide. In June 1961, Khrushchev gave President Kennedy's family one of Strelka's puppies, Pushinka, who arrived at the White House with a small Russian passport. Historian Andrew Hager believes such gift exchanges helped Kennedy and Khrushchev stay calm during the Cuban Missile Crisis a year later.",
+  "sentences": [
+    "Long before astronauts flew, the Soviet Union used stray dogs to test spaceflight.",
+    "Laika was launched into orbit on Sputnik 2 on 3 November 1957.",
+    "The engineers knew it was a one-way mission; no one had worked out how to return her safely.",
+    "The world was told she would live comfortably for a week before dying painlessly, but it emerged in 2002 that she survived only seven hours, dying of panic and heat exhaustion.",
+    "Her heavy 113kg (249lb) capsule also made it look as if the Soviets could deliver a nuclear warhead by rocket.",
+    "In 1960, Belka and Strelka completed 17 orbits and landed safely, then appeared on stamps, postcards, and TV shows worldwide.",
+    "In June 1961, Khrushchev gave President Kennedy's family one of Strelka's puppies, Pushinka, who arrived at the White House with a small Russian passport.",
+    "Historian Andrew Hager believes such gift exchanges helped Kennedy and Khrushchev stay calm during the Cuban Missile Crisis a year later."
+  ],
+  "questions": [
+    {
+      "question": "How long did Laika live after she was sent into space?",
+      "options": [
+        "Seven hours",
+        "One week",
+        "Seventeen hours",
+        "One year"
+      ],
+      "answer": "Seven hours"
+    },
+    {
+      "question": "Why did Laika’s heavy capsule make the Soviet space program look like it could deliver a nuclear warhead by rocket?",
+      "options": [
+        "Its weight suggested the rocket could carry a large weapon.",
+        "It was designed to release a nuclear warhead in orbit.",
+        "It carried a nuclear reactor that powered the rocket.",
+        "Its size proved that the capsule was actually a military missile."
+      ],
+      "answer": "Its weight suggested the rocket could carry a large weapon."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20171027-the-stray-dogs-that-paved-the-way-to-the-stars"
+}

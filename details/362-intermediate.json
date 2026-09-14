@@ -1,0 +1,43 @@
+{
+  "title": "The search for the random numbers that run our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Computers are surprisingly bad at making truly random numbers. Their internal processes are predictable at some level, so the numbers they produce can eventually be guessed too. That is a problem for casinos, and also for security, because encryption depends on random keys that no one can figure out. In 1997, Mads Haahr and three friends were building online gambling software, so they went shopping in Berkeley, California, for a cheap radio with no noise filter. The $10 radio picked up static created by lightning and electromagnetic activity in the atmosphere, which a computer could turn into random numbers. The casino business never took off for them, but Haahr made his generator public at random.org. The site now relies on nine receivers in different locations and is used for housing lotteries in San Francisco, drug screening, passwords, and even gambling. Other odd sources of randomness have included raindrops on glass, fish tank bubbles, a kitten on a webcam, and a Minecraft player who used the random wandering of virtual cows to trigger traps. But randomness is hard to verify: as Darren Hurley-Smith of Royal Holloway, University of London, points out, you can only catch a generator being non-random, never prove it is truly random. When generators fail, the results can be costly. Scammers have predicted the numbers inside chip-and-pin cards to steal money, and a Russian hacker allegedly predicted when slot machines would pay out.",
+  "sentences": [
+    "Computers are surprisingly bad at making truly random numbers.",
+    "Their internal processes are predictable at some level, so the numbers they produce can eventually be guessed too.",
+    "That is a problem for casinos, and also for security, because encryption depends on random keys that no one can figure out.",
+    "In 1997, Mads Haahr and three friends were building online gambling software, so they went shopping in Berkeley, California, for a cheap radio with no noise filter.",
+    "The $10 radio picked up static created by lightning and electromagnetic activity in the atmosphere, which a computer could turn into random numbers.",
+    "The casino business never took off for them, but Haahr made his generator public at random.org.",
+    "The site now relies on nine receivers in different locations and is used for housing lotteries in San Francisco, drug screening, passwords, and even gambling.",
+    "Other odd sources of randomness have included raindrops on glass, fish tank bubbles, a kitten on a webcam, and a Minecraft player who used the random wandering of virtual cows to trigger traps.",
+    "But randomness is hard to verify: as Darren Hurley-Smith of Royal Holloway, University of London, points out, you can only catch a generator being non-random, never prove it is truly random.",
+    "When generators fail, the results can be costly.",
+    "Scammers have predicted the numbers inside chip-and-pin cards to steal money, and a Russian hacker allegedly predicted when slot machines would pay out."
+  ],
+  "questions": [
+    {
+      "question": "What did Haahr's generator turn radio noise into?",
+      "options": [
+        "random numbers",
+        "lottery tickets",
+        "radio signals",
+        "encryption keys"
+      ],
+      "answer": "random numbers"
+    },
+    {
+      "question": "Why was the static from the cheap radio useful for the friends' generator?",
+      "options": [
+        "It was quiet enough to be copied exactly by the computer.",
+        "It was created by lightning and atmospheric electromagnetic activity, which the computer could convert into random numbers.",
+        "It came from a radio station that broadcast ready-made lottery numbers.",
+        "It made the computer's internal processes predictable and easier to control."
+      ],
+      "answer": "It was created by lightning and atmospheric electromagnetic activity, which the computer could convert into random numbers."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240704-the-search-for-the-random-numbers-that-run-our-lives"
+}

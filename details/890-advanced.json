@@ -1,0 +1,56 @@
+{
+  "title": "Do we really live longer than our ancestors?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern medicine and nutrition make it easy to assume we live longer than anyone in history, but human life span itself may not have changed much. Life expectancy has soared, from 52.5 years globally in 1960 to 72 today, and in Britain from 42 for girls and 40 for boys in 1841 to 83 and 79 in 2016. But as Stanford historian Walter Scheidel explains, life expectancy is a statistical average, while life span itself \"hasn't really changed much at all.\" The average was dragged down by staggering child mortality: in comparable societies, up to one-third of infants died before age one and half of children before 10, though anyone reaching 60 would probably make it to 70. A 1994 study of 397 notable men from Greece and Rome found 99 died violently; of the rest, those born before 100 BC had a median age of death of 72, versus 66 after that date (possibly because of lead plumbing) and 71 for men who died between 1850 and 1949. Yet privilege mattered: medical historian Valentina Gazzaniga studied more than 2,000 working-class Roman skeletons and found an average age at death of 30, with signs of hard labor and arthritis. Women faced particular risks from childbirth, malnutrition, and diseases like tuberculosis, which is why historian Jane Humphries calls past women's lives \"pretty nasty and brutish.\" Later records show high attrition rather than longer life spans: from 1200 to 1745, 21-year-old men could expect to reach 62 to 70, except in the plague-ravaged 14th Century, when expectancy fell to 45. Money didn't always help, either. One analysis of some 115,000 European nobles found kings lived about six years less than lesser nobles like knights. And researchers Judith Rowbotham and Paul Clayton found that mid-Victorian five-year-olds could expect to live to 73 (girls) or 75 (boys), better than today's working-class figures of 72 and 76. Even prehistoric foragers fit the pattern: among the Ache of Paraguay and Hadza of Tanzania, boys' odds of surviving to 15 ranged from 55% to 71%, but survivors could expect to live until they were between 51 and 58. Women reaching 45 could expect another 20 to 22 years. Our maximum life span likely hasn't budged much; what's changed is that modern medicine and public health help far more people reach it, which is why even Humphries would still choose to live today.",
+  "sentences": [
+    "Modern medicine and nutrition make it easy to assume we live longer than anyone in history, but human life span itself may not have changed much.",
+    "Life expectancy has soared, from 52.5 years globally in 1960 to 72 today, and in Britain from 42 for girls and 40 for boys in 1841 to 83 and 79 in 2016.",
+    "But as Stanford historian Walter Scheidel explains, life expectancy is a statistical average, while life span itself \"hasn't really changed much at all.\"",
+    "The average was dragged down by staggering child mortality: in comparable societies, up to one-third of infants died before age one and half of children before 10, though anyone reaching 60 would probably make it to 70.",
+    "A 1994 study of 397 notable men from Greece and Rome found 99 died violently; of the rest, those born before 100 BC had a median age of death of 72, versus 66 after that date (possibly because of lead plumbing) and 71 for men who died between 1850 and 1949.",
+    "Yet privilege mattered: medical historian Valentina Gazzaniga studied more than 2,000 working-class Roman skeletons and found an average age at death of 30, with signs of hard labor and arthritis.",
+    "Women faced particular risks from childbirth, malnutrition, and diseases like tuberculosis, which is why historian Jane Humphries calls past women's lives \"pretty nasty and brutish.\"",
+    "Later records show high attrition rather than longer life spans: from 1200 to 1745, 21-year-old men could expect to reach 62 to 70, except in the plague-ravaged 14th Century, when expectancy fell to 45.",
+    "Money didn't always help, either.",
+    "One analysis of some 115,000 European nobles found kings lived about six years less than lesser nobles like knights.",
+    "And researchers Judith Rowbotham and Paul Clayton found that mid-Victorian five-year-olds could expect to live to 73 (girls) or 75 (boys), better than today's working-class figures of 72 and 76.",
+    "Even prehistoric foragers fit the pattern: among the Ache of Paraguay and Hadza of Tanzania, boys' odds of surviving to 15 ranged from 55% to 71%, but survivors could expect to live until they were between 51 and 58.",
+    "Women reaching 45 could expect another 20 to 22 years.",
+    "Our maximum life span likely hasn't budged much; what's changed is that modern medicine and public health help far more people reach it, which is why even Humphries would still choose to live today."
+  ],
+  "questions": [
+    {
+      "question": "What made the average life expectancy low in the past?",
+      "options": [
+        "Many children died very young.",
+        "Adults could not live past 40.",
+        "People did not want to live longer.",
+        "Most people moved to colder countries."
+      ],
+      "answer": "Many children died very young."
+    },
+    {
+      "question": "How did the expected lifespans of babies in the UK change between 1841 and 2016?",
+      "options": [
+        "It rose from 42 for girls and 40 for boys to 83 and 79.",
+        "It fell from 83 for girls and 79 for boys to 42 and 40.",
+        "It rose from 40 for girls and 42 for boys to 79 and 83.",
+        "It stayed at about 42 for girls and 40 for boys."
+      ],
+      "answer": "It rose from 42 for girls and 40 for boys to 83 and 79."
+    },
+    {
+      "question": "According to the summary, what best explains why modern people have a higher life expectancy even though the maximum human life span may not have changed much?",
+      "options": [
+        "Modern medicine and public health help far more people reach old age.",
+        "Modern people have developed a much higher biological maximum age.",
+        "Ancient adults almost never survived beyond childhood.",
+        "Greater wealth has made every social group live equally long."
+      ],
+      "answer": "Modern medicine and public health help far more people reach old age."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181002-how-long-did-ancient-people-live-life-span-versus-longevity"
+}

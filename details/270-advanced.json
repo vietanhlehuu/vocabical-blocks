@@ -1,0 +1,57 @@
+{
+  "title": "Why Vermont farmers are using urine on their crops",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For Betsy Williams in rural Vermont, going to the bathroom comes with a sense of purpose: for the last 12 years, she and her neighbors have been collecting their urine and donating it to local farms. They are part of the Urine Nutrient Reclamation Program run by the Rich Earth Institute, a Vermont nonprofit. Around 250 donors in Windham County contribute roughly 12,000 gallons (45,400 liters) a year, which a truck hauls to a tank where it is pasteurized at 80C (176F) for 90 seconds before being sprayed on fields. The appeal is straightforward. Urine is rich in nitrogen and phosphorus, the same nutrients in conventional synthetic fertilizers, whose production depends on the fossil-fuel-intensive Haber-Bosch process and phosphorus mining that generates toxic waste. Scientists have found urine can more than double yields of kale and spinach versus no fertilizer, even in poor soils. Nancy Love, an engineering professor at the University of Michigan who has worked with the institute for a decade, found it reduces greenhouse gas emissions and uses about half the water. The program estimates it has conserved over 2.7 million gallons (10.2 million liters) since 2012 by averting flushes. Diverting nutrients away from waterways also helps prevent algal blooms, though runoff is not eliminated entirely. Scaling up is harder than it sounds. Farmers want more urine than they can get; regulators have no \"box\" for urine, so the institute pieced together permits through partners like septic haulers. Transport is heavy work, so its spinoff built a freeze concentration system that shrinks urine sixfold. Plumbing codes complicate urine-separating toilets, and researchers are still measuring pharmaceutical traces in fertilized vegetables. Preliminary results suggest \"extremely small\" amounts, but final data is not out yet. Similar work is underway in Paris, while entrepreneurs in Sweden have built a product that turns collected urine into fertilizer, and pilots have run in South Africa, Nepal, and Niger Republic.",
+  "sentences": [
+    "For Betsy Williams in rural Vermont, going to the bathroom comes with a sense of purpose: for the last 12 years, she and her neighbors have been collecting their urine and donating it to local farms.",
+    "They are part of the Urine Nutrient Reclamation Program run by the Rich Earth Institute, a Vermont nonprofit.",
+    "Around 250 donors in Windham County contribute roughly 12,000 gallons (45,400 liters) a year, which a truck hauls to a tank where it is pasteurized at 80C (176F) for 90 seconds before being sprayed on fields.",
+    "The appeal is straightforward.",
+    "Urine is rich in nitrogen and phosphorus, the same nutrients in conventional synthetic fertilizers, whose production depends on the fossil-fuel-intensive Haber-Bosch process and phosphorus mining that generates toxic waste.",
+    "Scientists have found urine can more than double yields of kale and spinach versus no fertilizer, even in poor soils.",
+    "Nancy Love, an engineering professor at the University of Michigan who has worked with the institute for a decade, found it reduces greenhouse gas emissions and uses about half the water.",
+    "The program estimates it has conserved over 2.7 million gallons (10.2 million liters) since 2012 by averting flushes.",
+    "Diverting nutrients away from waterways also helps prevent algal blooms, though runoff is not eliminated entirely.",
+    "Scaling up is harder than it sounds.",
+    "Farmers want more urine than they can get; regulators have no \"box\" for urine, so the institute pieced together permits through partners like septic haulers.",
+    "Transport is heavy work, so its spinoff built a freeze concentration system that shrinks urine sixfold.",
+    "Plumbing codes complicate urine-separating toilets, and researchers are still measuring pharmaceutical traces in fertilized vegetables.",
+    "Preliminary results suggest \"extremely small\" amounts, but final data is not out yet.",
+    "Similar work is underway in Paris, while entrepreneurs in Sweden have built a product that turns collected urine into fertilizer, and pilots have run in South Africa, Nepal, and Niger Republic."
+  ],
+  "questions": [
+    {
+      "question": "How is the collected urine made safe before it is used on farms?",
+      "options": [
+        "A truck heats it to 80C for 90 seconds.",
+        "Farmers mix it with synthetic fertilizer for one year.",
+        "Neighbors freeze it until all nutrients disappear.",
+        "A laboratory changes it into clean drinking water."
+      ],
+      "answer": "A truck heats it to 80C for 90 seconds."
+    },
+    {
+      "question": "Why can using human urine as fertilizer have environmental benefits compared with synthetic fertilizers?",
+      "options": [
+        "It avoids some fossil-fuel use and mining waste, while also using less water.",
+        "It removes nitrogen and phosphorus from crops, so plants need no water.",
+        "It requires more fossil fuels but prevents all pollution from farms.",
+        "It replaces every kind of farm fertilizer and eliminates transport emissions."
+      ],
+      "answer": "It avoids some fossil-fuel use and mining waste, while also using less water."
+    },
+    {
+      "question": "Which combination best explains why expanding Vermont’s urine-recycling program is difficult, even though farmers want more urine and it can benefit crops and the environment?",
+      "options": [
+        "Supply is limited, regulations have no category for urine, and transporting it is heavy work.",
+        "Farmers have stopped using it because it cannot provide nutrients to crops.",
+        "The program has enough urine, but laws require every farm to use synthetic fertilizer.",
+        "Expansion is blocked mainly because final research proves pharmaceutical traces are dangerous."
+      ],
+      "answer": "Supply is limited, regulations have no category for urine, and transporting it is heavy work."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250227-the-vermont-farmers-using-urine-to-grow-their-crops"
+}

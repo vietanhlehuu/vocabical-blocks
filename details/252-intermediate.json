@@ -1,0 +1,44 @@
+{
+  "title": "Is it finally safe to ditch your phone case? I put it to the test",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A BBC journalist spent a month using his iPhone without a case to find out if phones really need protection anymore. His phone cost $1,199 (£919), and he was nervous about breaking it. Experts say modern phones are much tougher than older ones. Corning, which makes Gorilla Glass for Apple, Google, Huawei and Samsung, has improved its product over time. In 2016, Gorilla Glass 5 survived drops of 0.8m (2.6ft) in the lab. That grew to 2m (6.6ft) with Gorilla Glass Victus in 2020. Outside evidence agrees: Allstate found 78 million Americans reported damaging their phones in 2024, down from 87 million in 2020. Still, Corning's Lori Hamilton says nothing is unbreakable. Consumer Reports tester Rich Fisco says a phone dropped on the street probably won't break, but he still uses a case himself. During the experiment, the writer dropped his phone down a staircase and got only a small gash in the aluminum siding. But his friend's older iPhone cracked badly in a fall. In the end, the writer went back to using his case.",
+  "sentences": [
+    "A BBC journalist spent a month using his iPhone without a case to find out if phones really need protection anymore.",
+    "His phone cost $1,199 (£919), and he was nervous about breaking it.",
+    "Experts say modern phones are much tougher than older ones.",
+    "Corning, which makes Gorilla Glass for Apple, Google, Huawei and Samsung, has improved its product over time.",
+    "In 2016, Gorilla Glass 5 survived drops of 0.8m (2.6ft) in the lab.",
+    "That grew to 2m (6.6ft) with Gorilla Glass Victus in 2020.",
+    "Outside evidence agrees: Allstate found 78 million Americans reported damaging their phones in 2024, down from 87 million in 2020.",
+    "Still, Corning's Lori Hamilton says nothing is unbreakable.",
+    "Consumer Reports tester Rich Fisco says a phone dropped on the street probably won't break, but he still uses a case himself.",
+    "During the experiment, the writer dropped his phone down a staircase and got only a small gash in the aluminum siding.",
+    "But his friend's older iPhone cracked badly in a fall.",
+    "In the end, the writer went back to using his case."
+  ],
+  "questions": [
+    {
+      "question": "What happened when the writer dropped his phone down the stairs?",
+      "options": [
+        "The side got a small cut, but the glass did not break.",
+        "The screen broke, but the side was not damaged.",
+        "The phone was completely destroyed.",
+        "Nothing happened to the phone at all."
+      ],
+      "answer": "The side got a small cut, but the glass did not break."
+    },
+    {
+      "question": "What does the change from Gorilla Glass 5 to Gorilla Glass Victus suggest about phone glass?",
+      "options": [
+        "Phone glass became able to survive much higher drops.",
+        "Phone glass became more likely to break in small falls.",
+        "Phone glass stopped being used by major phone makers.",
+        "Phone glass became completely impossible to break."
+      ],
+      "answer": "Phone glass became able to survive much higher drops."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250410-why-your-phone-doesnt-need-a-case-anymore"
+}

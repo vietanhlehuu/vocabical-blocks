@@ -1,0 +1,42 @@
+{
+  "title": "Inside Nasa’s giant rocket factory",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa has not had a rocket powerful enough to reach the Moon since 1972, but that is changing. The Space Launch System, or SLS, will be taller than the Statue of Liberty and have more power than 13,400 locomotive engines. To illustrate its power, Nasa says it could carry 12 fully grown elephants into orbit — though this is only a hypothetical example. Engineer Dawn Stanley says the rocket is designed for many missions, from the Moon to asteroids and Mars. It will carry the new Orion crew capsule, which was first tested without a crew in December. Instead of starting from zero, Nasa is reusing technology: the first four SLS rockets will use spare Space Shuttle engines, and the upper stage engine comes from a 1960s Saturn 5 design. The rocket is being assembled at the Michoud facility near New Orleans, a factory almost a kilometer long where workers travel by bicycle or small electric buggies. The metal parts are joined with friction stir welding, a method that stirs the metal together without melting it, making stronger welds than usual. The first launch is planned for 2018, and the first mission will fly without a crew — about 30,000 miles farther than the Apollo missions went. If all goes well, the first astronauts could fly by the end of the decade.",
+  "sentences": [
+    "Nasa has not had a rocket powerful enough to reach the Moon since 1972, but that is changing.",
+    "The Space Launch System, or SLS, will be taller than the Statue of Liberty and have more power than 13,400 locomotive engines.",
+    "To illustrate its power, Nasa says it could carry 12 fully grown elephants into orbit — though this is only a hypothetical example.",
+    "Engineer Dawn Stanley says the rocket is designed for many missions, from the Moon to asteroids and Mars.",
+    "It will carry the new Orion crew capsule, which was first tested without a crew in December.",
+    "Instead of starting from zero, Nasa is reusing technology: the first four SLS rockets will use spare Space Shuttle engines, and the upper stage engine comes from a 1960s Saturn 5 design.",
+    "The rocket is being assembled at the Michoud facility near New Orleans, a factory almost a kilometer long where workers travel by bicycle or small electric buggies.",
+    "The metal parts are joined with friction stir welding, a method that stirs the metal together without melting it, making stronger welds than usual.",
+    "The first launch is planned for 2018, and the first mission will fly without a crew — about 30,000 miles farther than the Apollo missions went.",
+    "If all goes well, the first astronauts could fly by the end of the decade."
+  ],
+  "questions": [
+    {
+      "question": "What does NASA want the new rocket to carry?",
+      "options": [
+        "People to the Moon and possibly Mars",
+        "Twelve real elephants into space",
+        "Bicycles to the factory near New Orleans",
+        "The Statue of Liberty to orbit"
+      ],
+      "answer": "People to the Moon and possibly Mars"
+    },
+    {
+      "question": "Why does NASA say that the SLS could carry 12 fully grown elephants into orbit?",
+      "options": [
+        "To give a vivid example of the rocket's power",
+        "To announce that elephants will join the first mission",
+        "To explain why the rocket must be built near New Orleans",
+        "To compare the rocket with the Apollo missions' distance"
+      ],
+      "answer": "To give a vivid example of the rocket's power"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20150310-inside-nasas-giant-rocket-lab"
+}

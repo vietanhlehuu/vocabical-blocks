@@ -1,0 +1,42 @@
+{
+  "title": "The toughest spaceship we’ve ever built",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Venus may look like Earth's twin, but its surface is one of the worst places in the Solar System. The temperature reaches about 460 C (860 F), the air pressure is 90 times that of Earth, and clouds of sulfuric acid cover the sky. The record for surviving on the surface belongs to the Soviet Union's Venera 13, which touched down in 1982 and lasted just 127 minutes. New missions from Japan, Nasa, Esa, and Russia are planned or recently arrived, but most are orbiters. A real lander could test rocks and air, yet today's electronics fail in that heat. Silicon, a normal chip material, starts acting like a conductor at around 300 C (572 F). So Nasa researcher Gary Hunter is studying silicon carbide chips, though they would be about as powerful as 1960s computers. For power, scientists at Pennsylvania State University and Nasa propose a Stirling engine, invented in 1816 by Robert Stirling. Burning lithium as fuel, a 50kg (110lb) setup could power a lander for two days while also cooling the electronics. The team has done small tests and wants more funding to try it at 90 atmospheres.",
+  "sentences": [
+    "Venus may look like Earth's twin, but its surface is one of the worst places in the Solar System.",
+    "The temperature reaches about 460 C (860 F), the air pressure is 90 times that of Earth, and clouds of sulfuric acid cover the sky.",
+    "The record for surviving on the surface belongs to the Soviet Union's Venera 13, which touched down in 1982 and lasted just 127 minutes.",
+    "New missions from Japan, Nasa, Esa, and Russia are planned or recently arrived, but most are orbiters.",
+    "A real lander could test rocks and air, yet today's electronics fail in that heat.",
+    "Silicon, a normal chip material, starts acting like a conductor at around 300 C (572 F).",
+    "So Nasa researcher Gary Hunter is studying silicon carbide chips, though they would be about as powerful as 1960s computers.",
+    "For power, scientists at Pennsylvania State University and Nasa propose a Stirling engine, invented in 1816 by Robert Stirling.",
+    "Burning lithium as fuel, a 50kg (110lb) setup could power a lander for two days while also cooling the electronics.",
+    "The team has done small tests and wants more funding to try it at 90 atmospheres."
+  ],
+  "questions": [
+    {
+      "question": "How long did Venera 13 last on the surface of Venus?",
+      "options": [
+        "127 minutes",
+        "2 days",
+        "3 hours",
+        "117 days"
+      ],
+      "answer": "127 minutes"
+    },
+    {
+      "question": "Why is NASA studying silicon carbide chips for future Venus landers?",
+      "options": [
+        "Because ordinary electronics fail in Venus's extreme heat",
+        "Because silicon carbide makes the lander much lighter",
+        "Because ordinary electronics cannot work under sulfuric acid clouds",
+        "Because silicon carbide chips are more powerful than modern computers"
+      ],
+      "answer": "Because ordinary electronics fail in Venus's extreme heat"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160705-the-toughest-spaceship-weve-ever-built"
+}

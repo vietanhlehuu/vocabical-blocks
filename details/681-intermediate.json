@@ -1,0 +1,42 @@
+{
+  "title": "The coffee with zero air miles",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Will Little, a second-generation coffee roaster in Devon, England, has an unusual plant in his office: a coffee tree from Ethiopia that his parents got as a gift decades ago. It did nothing for years, but after moving to a warmer spot, it flowered and produced a small crop. In 2020 it gave almost 400g of cherries, which made about 50g of green beans. Little roasted 25g of them, and his team was surprised that the office-grown coffee actually tasted good. Growing coffee at home matters less than you might think for the climate. Transporting coffee adds very little CO2; farming makes up about 50% of its emissions. A daily cup produces 116kg of CO2e per year. As the climate changes, good coffee regions are shifting uphill. Researchers project Kenya and Ethiopia will improve, but suitable land could shrink by up to 60% in Brazil and 90% in Nicaragua. Scientists suggest looking now for hardier wild varieties, such as stenophylla, which grows in temperatures 6-7C higher than arabica needs.",
+  "sentences": [
+    "Will Little, a second-generation coffee roaster in Devon, England, has an unusual plant in his office: a coffee tree from Ethiopia that his parents got as a gift decades ago.",
+    "It did nothing for years, but after moving to a warmer spot, it flowered and produced a small crop.",
+    "In 2020 it gave almost 400g of cherries, which made about 50g of green beans.",
+    "Little roasted 25g of them, and his team was surprised that the office-grown coffee actually tasted good.",
+    "Growing coffee at home matters less than you might think for the climate.",
+    "Transporting coffee adds very little CO2; farming makes up about 50% of its emissions.",
+    "A daily cup produces 116kg of CO2e per year.",
+    "As the climate changes, good coffee regions are shifting uphill.",
+    "Researchers project Kenya and Ethiopia will improve, but suitable land could shrink by up to 60% in Brazil and 90% in Nicaragua.",
+    "Scientists suggest looking now for hardier wild varieties, such as stenophylla, which grows in temperatures 6-7C higher than arabica needs."
+  ],
+  "questions": [
+    {
+      "question": "What did the coffee plant produce in 2020?",
+      "options": [
+        "Almost 400g of cherries",
+        "About 50g of coffee cherries",
+        "One large bag of roasted beans",
+        "Nothing at all"
+      ],
+      "answer": "Almost 400g of cherries"
+    },
+    {
+      "question": "Why does growing coffee at home matter less for the climate than many people might think?",
+      "options": [
+        "Transporting coffee adds very little CO2, while farming causes about half of its emissions.",
+        "Home-grown coffee always uses more water than coffee from farms.",
+        "Coffee farming produces no greenhouse-gas emissions in warm countries.",
+        "Most coffee emissions come from roasting and serving the drink at home."
+      ],
+      "answer": "Transporting coffee adds very little CO2, while farming causes about half of its emissions."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211021-the-coffee-with-zero-air-miles"
+}

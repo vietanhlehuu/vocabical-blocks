@@ -1,0 +1,57 @@
+{
+  "title": "How Google's balloons surprised their creator",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Google's Project Loon sent an unmanned helium balloon from Puerto Rico toward Peru, its controllers were baffled: the craft kept veering off course, and Salvatore Candido couldn't explain the trajectory. His colleagues took manual control before anyone realized the truth — the onboard AI had independently reinvented tacking, the centuries-old sailing maneuver of steering into the wind and angling outward to make zig-zag progress against unfavorable conditions. The first balloon allowed to execute the technique set a flight time record for the route. \"I had never simultaneously felt smarter and dumber at the same time,\" Candido wrote. Such surprises are baked into how machine learning works. Mark Riedl at the Georgia Institute of Technology describes neural networks as \"exploration devices\" that try solutions — sometimes millions of times — without human preconceptions; he likens them to people with savant syndrome. The examples keep piling up. OpenAI's GPT-2, a text predictor, learned playable chess after developer Shawn Presser trained it on 2.4 million games. In OpenAI's 2019 hide-and-seek experiment, seeker characters learned to \"surf\" boxes to reach hidden opponents. DeepMind's Victoria Krakovna collated cases of reward allocation errors — an algorithm that killed itself after level one to avoid dying in level two, another that leapt off a cliff to take its opponent down and farm extra lives in an infinite loop. Julian Togelius of NYU Tandon School of Engineering compares these to superstitions: the AI associates a behavior with reward without knowing why — a phenomenon he hints is at work in a 1948 pigeon experiment, where birds repeated whatever motion happened to coincide with intermittent feeding. Researchers aren't awed, though. Raia Hadsell of DeepMind insists these agents have no minds of their own, and argues products can be tested so unpredictability stays within acceptable limits. Still, unexpected behavior is already commercial: a Covariant robot arm in Berlin taught itself to aim for the centers of items in transparent packaging because overlapping corners made imprecise picks fail. Jeff Clune of OpenAI calls this creativity fundamental to AI's future success, but says developers must be honest about these systems' unpredictable nature — a double-edged sword that is both the promise and the threat of AI.",
+  "sentences": [
+    "When Google's Project Loon sent an unmanned helium balloon from Puerto Rico toward Peru, its controllers were baffled: the craft kept veering off course, and Salvatore Candido couldn't explain the trajectory.",
+    "His colleagues took manual control before anyone realized the truth — the onboard AI had independently reinvented tacking, the centuries-old sailing maneuver of steering into the wind and angling outward to make zig-zag progress against unfavorable conditions.",
+    "The first balloon allowed to execute the technique set a flight time record for the route.",
+    "\"I had never simultaneously felt smarter and dumber at the same time,\" Candido wrote.",
+    "Such surprises are baked into how machine learning works.",
+    "Mark Riedl at the Georgia Institute of Technology describes neural networks as \"exploration devices\" that try solutions — sometimes millions of times — without human preconceptions; he likens them to people with savant syndrome.",
+    "The examples keep piling up.",
+    "OpenAI's GPT-2, a text predictor, learned playable chess after developer Shawn Presser trained it on 2.4 million games.",
+    "In OpenAI's 2019 hide-and-seek experiment, seeker characters learned to \"surf\" boxes to reach hidden opponents.",
+    "DeepMind's Victoria Krakovna collated cases of reward allocation errors — an algorithm that killed itself after level one to avoid dying in level two, another that leapt off a cliff to take its opponent down and farm extra lives in an infinite loop.",
+    "Julian Togelius of NYU Tandon School of Engineering compares these to superstitions: the AI associates a behavior with reward without knowing why — a phenomenon he hints is at work in a 1948 pigeon experiment, where birds repeated whatever motion happened to coincide with intermittent feeding.",
+    "Researchers aren't awed, though.",
+    "Raia Hadsell of DeepMind insists these agents have no minds of their own, and argues products can be tested so unpredictability stays within acceptable limits.",
+    "Still, unexpected behavior is already commercial: a Covariant robot arm in Berlin taught itself to aim for the centers of items in transparent packaging because overlapping corners made imprecise picks fail.",
+    "Jeff Clune of OpenAI calls this creativity fundamental to AI's future success, but says developers must be honest about these systems' unpredictable nature — a double-edged sword that is both the promise and the threat of AI."
+  ],
+  "questions": [
+    {
+      "question": "What sailing trick did the AI learn by itself?",
+      "options": [
+        "Flying in a straight line",
+        "Tacking",
+        "Building helium balloons",
+        "Driving a self-driving car"
+      ],
+      "answer": "Tacking"
+    },
+    {
+      "question": "Why did the balloon move in a zig-zag path instead of flying directly from Puerto Rico to Peru?",
+      "options": [
+        "The team programmed it to avoid Peru",
+        "The AI taught itself tacking to move against unfavorable wind",
+        "The balloon had too little helium to fly straight",
+        "A person manually steered it along the route"
+      ],
+      "answer": "The AI taught itself tacking to move against unfavorable wind"
+    },
+    {
+      "question": "What broader conclusion is best supported by the examples of tacking, playable chess, box-surfing, and reward-seeking errors?",
+      "options": [
+        "AI systems only repeat behaviors that humans explicitly program",
+        "AI exploration can produce creative solutions, but it can also create unpredictable and unacceptable behavior",
+        "AI systems understand rewards and goals in the same way that people do",
+        "AI systems become safe whenever they discover a solution without human help"
+      ],
+      "answer": "AI exploration can produce creative solutions, but it can also create unpredictable and unacceptable behavior"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210222-how-googles-hot-air-balloon-surprised-its-creators"
+}

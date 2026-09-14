@@ -1,0 +1,52 @@
+{
+  "title": "How we could survive on an asteroid",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Science fiction has long imagined colonies in the asteroid belt, and the real incentives are mostly economic: unlike Earth, where precious metals sit buried underground, asteroids carry gold and palladium right on their surfaces. Companies like Planetary Resources and Deep Space Industries are already investing in mining, with extraction possibly beginning by 2025. Actually settling one, though, is another matter entirely. Martin Elvis of the Harvard-Smithsonian Centre for Astrophysics warns that cosmic rays — high-energy particles that \"zip straight through you and do bad things to you\" — along with solar radiation and Jupiter's radiation belt would demand serious shielding, perhaps several meters of water or ice. Micro-gravity poses its own threat: ISS astronauts exercise two hours daily and still suffer health problems, which is why astrophysicist Katie Mack of North Carolina State University suggests spinning a settlement to generate artificial gravity. Power looks manageable too; Alastair Reynolds notes that while the Inverse Square Law cuts solar energy sharply with distance, very large collecting areas could compensate. The ideal target is a carbonaceous asteroid, often ten percent water, which could supply water and breathable oxygen — provided it's at least 100 meters thick. The catch: many asteroids are loose rubble piles held together only by their own gravity, so spinning one risks tearing it apart, hence proposals for a metal mesh cage. At roughly 160 million miles away — versus the Moon's 225,623 miles at its closest — help would be months off, demanding a self-sustaining closed ecosystem. That's why remote automated mining looks far more likely, perhaps coordinated from Mars or a proposed spaceport on Phobos, though Elvis notes a dozen or more asteroids on paths near Earth could be hollowed out as radiation-shielded transport.",
+  "sentences": [
+    "Science fiction has long imagined colonies in the asteroid belt, and the real incentives are mostly economic: unlike Earth, where precious metals sit buried underground, asteroids carry gold and palladium right on their surfaces.",
+    "Companies like Planetary Resources and Deep Space Industries are already investing in mining, with extraction possibly beginning by 2025.",
+    "Actually settling one, though, is another matter entirely.",
+    "Martin Elvis of the Harvard-Smithsonian Centre for Astrophysics warns that cosmic rays — high-energy particles that \"zip straight through you and do bad things to you\" — along with solar radiation and Jupiter's radiation belt would demand serious shielding, perhaps several meters of water or ice.",
+    "Micro-gravity poses its own threat: ISS astronauts exercise two hours daily and still suffer health problems, which is why astrophysicist Katie Mack of North Carolina State University suggests spinning a settlement to generate artificial gravity.",
+    "Power looks manageable too; Alastair Reynolds notes that while the Inverse Square Law cuts solar energy sharply with distance, very large collecting areas could compensate.",
+    "The ideal target is a carbonaceous asteroid, often ten percent water, which could supply water and breathable oxygen — provided it's at least 100 meters thick.",
+    "The catch: many asteroids are loose rubble piles held together only by their own gravity, so spinning one risks tearing it apart, hence proposals for a metal mesh cage.",
+    "At roughly 160 million miles away — versus the Moon's 225,623 miles at its closest — help would be months off, demanding a self-sustaining closed ecosystem.",
+    "That's why remote automated mining looks far more likely, perhaps coordinated from Mars or a proposed spaceport on Phobos, though Elvis notes a dozen or more asteroids on paths near Earth could be hollowed out as radiation-shielded transport."
+  ],
+  "questions": [
+    {
+      "question": "Why would people need a very thick cover of water or ice on an asteroid?",
+      "options": [
+        "To protect their bodies from radiation",
+        "To help them find metals like gold",
+        "To make the asteroid move around the Sun",
+        "To give the asteroid more natural gravity"
+      ],
+      "answer": "To protect their bodies from radiation"
+    },
+    {
+      "question": "Why are metals such as gold and palladium easier to extract from asteroids than from Earth?",
+      "options": [
+        "They are on the surface of asteroids but deep underground on Earth",
+        "Asteroids contain much more water than Earth",
+        "Earth's gravity pushes these metals toward asteroids",
+        "Companies have already finished mining them on asteroids"
+      ],
+      "answer": "They are on the surface of asteroids but deep underground on Earth"
+    },
+    {
+      "question": "Which combination best explains why remote automated mining is considered more likely than permanent asteroid colonies?",
+      "options": [
+        "Mining offers economic value, while settlement requires shielding, artificial gravity, and a self-sustaining ecosystem",
+        "Asteroids have no valuable metals, but they are close enough for tourists to visit",
+        "Permanent colonies need less technology because asteroids naturally provide air, water, and gravity",
+        "Mining companies have stopped investing, while governments have already built asteroid homes"
+      ],
+      "answer": "Mining offers economic value, while settlement requires shielding, artificial gravity, and a self-sustaining ecosystem"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180612-will-we-ever-colonise-an-asteroid"
+}

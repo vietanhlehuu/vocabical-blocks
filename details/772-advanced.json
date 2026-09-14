@@ -1,0 +1,56 @@
+{
+  "title": "The long distance harm to health caused by wildfires",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wildfires devastate the forests and towns in their path, but their smoke may be an even wider problem. Plumes from large fires rise as high as 14 miles (23km) into the stratosphere, where jetstream winds can hold particles aloft for weeks and carry them across continents and oceans. Russia has seen an estimated 19 million hectares burned since the start of 2020, and Australia's recent season — its worst on record — claimed 33 lives, destroyed thousands of homes, and killed or displaced some three billion animals. The chief health threat is particulate matter, especially PM2.5 and finer nanoparticles, which are more than 30 times smaller than the width of a human hair and can penetrate lung membranes and enter the bloodstream. Short-term effects include coughing, shortness of breath, and worsened asthma; during Australia's bushfires, hospital admissions for breathing problems rose 34% in New South Wales, while a study of the western US tied high-smoke days to a 7.2% increase in respiratory admissions. Over the long term, particulate matter has been linked to inflammation and greater risk of heart disease and stroke. Wildfire smoke also carries reactive chemical compounds that can be carcinogenic and may contribute to premature births. Counterintuitively, the farther smoke travels, the more dangerous it may get: oxidation 'ages' the particles, and a Greek study led by Athanasios Nenes found toxicity can double within hours and potentially reach four times its original level over the following days. Even highly diluted smoke far from a fire, Nenes notes, may still harm health. Globally, wildfire smoke has been estimated to cause over 339,000 premature deaths a year — far more than die in the blazes themselves. There is a climate dimension too. Burning peat releases what Mike Flannigan calls 'legacy carbon,' built up over thousands of years, and NASA researchers found old smoke makes up roughly one-fifth of the aerosols from global fires — cooling Earth slightly overall but warming climate-sensitive regions like the Arctic, which could make fires more likely. As Flannigan puts it: 'The warmer we get, the more fire we get.' For individuals, N95 masks and HEPA air purifiers offer practical protection.",
+  "sentences": [
+    "Wildfires devastate the forests and towns in their path, but their smoke may be an even wider problem.",
+    "Plumes from large fires rise as high as 14 miles (23km) into the stratosphere, where jetstream winds can hold particles aloft for weeks and carry them across continents and oceans.",
+    "Russia has seen an estimated 19 million hectares burned since the start of 2020, and Australia's recent season — its worst on record — claimed 33 lives, destroyed thousands of homes, and killed or displaced some three billion animals.",
+    "The chief health threat is particulate matter, especially PM2.5 and finer nanoparticles, which are more than 30 times smaller than the width of a human hair and can penetrate lung membranes and enter the bloodstream.",
+    "Short-term effects include coughing, shortness of breath, and worsened asthma; during Australia's bushfires, hospital admissions for breathing problems rose 34% in New South Wales, while a study of the western US tied high-smoke days to a 7.2% increase in respiratory admissions.",
+    "Over the long term, particulate matter has been linked to inflammation and greater risk of heart disease and stroke.",
+    "Wildfire smoke also carries reactive chemical compounds that can be carcinogenic and may contribute to premature births.",
+    "Counterintuitively, the farther smoke travels, the more dangerous it may get: oxidation 'ages' the particles, and a Greek study led by Athanasios Nenes found toxicity can double within hours and potentially reach four times its original level over the following days.",
+    "Even highly diluted smoke far from a fire, Nenes notes, may still harm health.",
+    "Globally, wildfire smoke has been estimated to cause over 339,000 premature deaths a year — far more than die in the blazes themselves.",
+    "There is a climate dimension too.",
+    "Burning peat releases what Mike Flannigan calls 'legacy carbon,' built up over thousands of years, and NASA researchers found old smoke makes up roughly one-fifth of the aerosols from global fires — cooling Earth slightly overall but warming climate-sensitive regions like the Arctic, which could make fires more likely.",
+    "As Flannigan puts it: 'The warmer we get, the more fire we get.'",
+    "For individuals, N95 masks and HEPA air purifiers offer practical protection."
+  ],
+  "questions": [
+    {
+      "question": "In 2020, how many hectares did wildfires burn in Russia?",
+      "options": [
+        "19 million hectares",
+        "3 billion hectares",
+        "14 miles",
+        "339,000 hectares"
+      ],
+      "answer": "19 million hectares"
+    },
+    {
+      "question": "Why can smoke from large wildfires affect people across oceans and continents?",
+      "options": [
+        "The smoke rises high into the atmosphere, and winds carry it across long distances.",
+        "People travel to burning forests and bring the smoke home with them.",
+        "Rain changes the smoke into a gas that moves under the oceans.",
+        "The fires burn only near major cities on every continent."
+      ],
+      "answer": "The smoke rises high into the atmosphere, and winds carry it across long distances."
+    },
+    {
+      "question": "Why may wildfire smoke become more dangerous the farther it travels from the fire?",
+      "options": [
+        "Oxidation can age the particles, increasing their toxicity even when the smoke is highly diluted.",
+        "Distant smoke contains larger particles because wind makes them grow.",
+        "Smoke becomes dangerous only after it mixes with smoke from another fire.",
+        "People far from fires breathe more smoke because there are fewer air currents."
+      ],
+      "answer": "Oxidation can age the particles, increasing their toxicity even when the smoke is highly diluted."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200821-how-wildfire-pollution-may-be-harming-your-health"
+}

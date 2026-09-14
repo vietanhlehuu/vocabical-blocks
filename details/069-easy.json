@@ -1,0 +1,34 @@
+{
+  "title": "Google's AI is being manipulated. The search giant is quietly fighting back",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI chatbots sometimes search the internet for answers. A BBC reporter found a problem. People can trick these chatbots with one fake article online. In just 20 minutes, he made ChatGPT and Google say he was a champion hot-dog eater. Some companies use this trick to spread lies about health and money. More than a billion people use AI chatbots. Also, 2.5 billion people see Google's AI answers every month. Google has now updated its rules. If a company cheats, it can lose its place in Google's search results. But experts say the trick still works today. So be careful. Check if an AI answer is really true.",
+  "sentences": [
+    "AI chatbots sometimes search the internet for answers.",
+    "A BBC reporter found a problem.",
+    "People can trick these chatbots with one fake article online.",
+    "In just 20 minutes, he made ChatGPT and Google say he was a champion hot-dog eater.",
+    "Some companies use this trick to spread lies about health and money.",
+    "More than a billion people use AI chatbots.",
+    "Also, 2.5 billion people see Google's AI answers every month.",
+    "Google has now updated its rules.",
+    "If a company cheats, it can lose its place in Google's search results.",
+    "But experts say the trick still works today.",
+    "So be careful.",
+    "Check if an AI answer is really true."
+  ],
+  "questions": [
+    {
+      "question": "What did the reporter make ChatGPT and Google say about him?",
+      "options": [
+        "He was a world-champion competitive hot-dog eater.",
+        "He was a famous medical expert.",
+        "He was the owner of a large technology company.",
+        "He was a professional financial adviser."
+      ],
+      "answer": "He was a world-champion competitive hot-dog eater."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260519-google-tackles-attempts-to-hack-its-ai-results"
+}

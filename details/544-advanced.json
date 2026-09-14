@@ -1,0 +1,51 @@
+{
+  "title": "What it takes to make a suit fit for the Moon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Nasa's Artemis III mission returns astronauts to the lunar surface in 2025, the suits they wear will come not from Nasa itself but from Axiom Space, a company founded in 2016 that has already flown the first private astronaut mission and plans to build the first commercial space station. Axiom EVA program manager Mark Greeley admits it felt like being \"the new kid on the block,\" yet roughly 90% of the team has spent entire careers on spacewalks, and the prototype reveal even borrowed costume designer Esther Marquis of For All Mankind to create its black cover layer — though flight suits will be white, like Apollo's, to reflect heat. The heritage materials remain familiar: spandex for cooling, Mylar insulation, Kevlar, Nomex, and urethane-coated nylon, some dating to the 1950s and 60s. Sizing matters too; in 2019 Nasa delayed its first all-female spacewalk for lack of a suitable suit. Greeley says Axiom completely redesigned the pressure garment system, removed 20lbs (9kg), improved mobility, and tilted the helmet downward since lunar astronauts look at the ground. With the Moon holding one-sixth of Earth's gravity and swinging between roughly 14-day stretches of light and darkness — from -253C (-424F) up to 120C (250F) — the suit must be light yet tough. Apollo-era moondust interfered with instruments and damaged spacesuits, so Bill Ayrey warns it will be \"critical\" to keep regolith out of bearings and inner layers. Astronaut input shaped the gloves, which Greeley calls the best he's seen; Peggy Whitson, holder of the cumulative spaceflight record at 665 days, expects a far more flexible suit. The finished AxEMU still faces underwater or thermal vacuum testing before its real trial on the Moon.",
+  "sentences": [
+    "When Nasa's Artemis III mission returns astronauts to the lunar surface in 2025, the suits they wear will come not from Nasa itself but from Axiom Space, a company founded in 2016 that has already flown the first private astronaut mission and plans to build the first commercial space station.",
+    "Axiom EVA program manager Mark Greeley admits it felt like being \"the new kid on the block,\" yet roughly 90% of the team has spent entire careers on spacewalks, and the prototype reveal even borrowed costume designer Esther Marquis of For All Mankind to create its black cover layer — though flight suits will be white, like Apollo's, to reflect heat.",
+    "The heritage materials remain familiar: spandex for cooling, Mylar insulation, Kevlar, Nomex, and urethane-coated nylon, some dating to the 1950s and 60s.",
+    "Sizing matters too; in 2019 Nasa delayed its first all-female spacewalk for lack of a suitable suit.",
+    "Greeley says Axiom completely redesigned the pressure garment system, removed 20lbs (9kg), improved mobility, and tilted the helmet downward since lunar astronauts look at the ground.",
+    "With the Moon holding one-sixth of Earth's gravity and swinging between roughly 14-day stretches of light and darkness — from -253C (-424F) up to 120C (250F) — the suit must be light yet tough.",
+    "Apollo-era moondust interfered with instruments and damaged spacesuits, so Bill Ayrey warns it will be \"critical\" to keep regolith out of bearings and inner layers.",
+    "Astronaut input shaped the gloves, which Greeley calls the best he's seen; Peggy Whitson, holder of the cumulative spaceflight record at 665 days, expects a far more flexible suit.",
+    "The finished AxEMU still faces underwater or thermal vacuum testing before its real trial on the Moon."
+  ],
+  "questions": [
+    {
+      "question": "What colour will the real Moon suits be, and why?",
+      "options": [
+        "White, so they reflect heat",
+        "Black, so they absorb heat",
+        "Red, so astronauts can see one another",
+        "Blue, so they match the night sky"
+      ],
+      "answer": "White, so they reflect heat"
+    },
+    {
+      "question": "Why is it important for the new Moon suit to be light?",
+      "options": [
+        "Because the Moon has no daylight",
+        "Because the Moon has only one-sixth of Earth's gravity",
+        "Because astronauts will wear it only underwater",
+        "Because the suit must absorb as much heat as possible"
+      ],
+      "answer": "Because the Moon has only one-sixth of Earth's gravity"
+    },
+    {
+      "question": "Which combination best explains why the AxEMU must be light yet tough for work on the Moon?",
+      "options": [
+        "The Moon's low gravity calls for less weight, while Apollo-era moondust and extreme temperatures demand durability",
+        "The Moon's strong gravity calls for extra weight, while its clean surface makes durability unnecessary",
+        "The Moon's short days call for a flexible suit, while its mild temperatures allow a thin material",
+        "The Moon's darkness calls for a black suit, while its dust makes movement easier"
+      ],
+      "answer": "The Moon's low gravity calls for less weight, while Apollo-era moondust and extreme temperatures demand durability"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230418-what-it-takes-to-make-a-suit-fit-for-the-moon"
+}

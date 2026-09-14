@@ -1,0 +1,33 @@
+{
+  "title": "The switch that saved a Moon mission from disaster",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In November 1969, Nasa sent Apollo 12 to the Moon. Pete Conrad and Al Bean wanted to land near a robot probe called Surveyor 3. On 14 November, their big rocket lifted off in Florida. Then, 36 seconds into the flight, lightning hit the rocket two times. Almost all the power in the spacecraft went off. John Aaron was a young man in Houston. He told the crew to flip one switch: \"SCE to Aux\". Al Bean knew the switch. The spacecraft worked again. Four days later, the astronauts landed very close to their target. But their live color TV pictures from the Moon did not last.",
+  "sentences": [
+    "In November 1969, Nasa sent Apollo 12 to the Moon.",
+    "Pete Conrad and Al Bean wanted to land near a robot probe called Surveyor 3.",
+    "On 14 November, their big rocket lifted off in Florida.",
+    "Then, 36 seconds into the flight, lightning hit the rocket two times.",
+    "Almost all the power in the spacecraft went off.",
+    "John Aaron was a young man in Houston.",
+    "He told the crew to flip one switch: \"SCE to Aux\".",
+    "Al Bean knew the switch.",
+    "The spacecraft worked again.",
+    "Four days later, the astronauts landed very close to their target.",
+    "But their live color TV pictures from the Moon did not last."
+  ],
+  "questions": [
+    {
+      "question": "What did John Aaron tell the crew to do after lightning hit the rocket?",
+      "options": [
+        "Flip one switch: SCE to Aux",
+        "Land immediately on the Moon",
+        "Turn off the guidance computer",
+        "Point the TV camera at the Sun"
+      ],
+      "answer": "Flip one switch: SCE to Aux"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20191108-the-switch-that-saved-a-moon-mission-from-disaster"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "These are the neighbourhoods in most urgent need of trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Soundview Park, along the last mile of the Bronx River in New York City, volunteers spend their Saturdays planting up to 50 trees at a time. Yet just across the water, Hunts Point and Longwood — where 94% of the roughly 160,000 residents are people of color — have some of the city's worst air pollution, with up to 13,000 diesel trucks a day serving Hunts Point Terminal Market, and far less vegetation to cool the streets. That gap is the heart of a new study by The Nature Conservancy: planting trees where they're most needed, in historically underserved communities of color, would pay for itself. Nationwide, minority neighborhoods have 11% less tree canopy and 14% more paved surface than majority-white ones. Strategic planting could avert an additional 460 heat-related deaths and 81,000 heat-related illnesses a year, while saving 4.3 terawatt hours of electricity. The disparities are stark in New York, where only 17% of seven million trees stand in areas populated largely by people of color. Those neighborhoods run about 0.95C hotter than majority-white ones on summer days, which lead author Rob McDonald says means roughly a 4.3% greater heat wave mortality risk. There's been some momentum: the 2022 Inflation Reduction Act earmarked $1.5 billion for urban forestry, and 2023 was a record planting year, with more than 13,000 saplings, over a third in high heat-vulnerability areas. But money remains the sticking point. NYC Parks received roughly 0.6% of the city's operating budget in 2023 — most major US cities spend 1-2% — while deferred maintenance has piled up to $590 million. Meanwhile, Cornell University's Tree Folio tool uses lidar to map shade tree by tree; its lead designer, Alex Kobald, hopes today's data can produce a thousand unique solutions to one big problem.",
+  "sentences": [
+    "In Soundview Park, along the last mile of the Bronx River in New York City, volunteers spend their Saturdays planting up to 50 trees at a time.",
+    "Yet just across the water, Hunts Point and Longwood — where 94% of the roughly 160,000 residents are people of color — have some of the city's worst air pollution, with up to 13,000 diesel trucks a day serving Hunts Point Terminal Market, and far less vegetation to cool the streets.",
+    "That gap is the heart of a new study by The Nature Conservancy: planting trees where they're most needed, in historically underserved communities of color, would pay for itself.",
+    "Nationwide, minority neighborhoods have 11% less tree canopy and 14% more paved surface than majority-white ones.",
+    "Strategic planting could avert an additional 460 heat-related deaths and 81,000 heat-related illnesses a year, while saving 4.3 terawatt hours of electricity.",
+    "The disparities are stark in New York, where only 17% of seven million trees stand in areas populated largely by people of color.",
+    "Those neighborhoods run about 0.95C hotter than majority-white ones on summer days, which lead author Rob McDonald says means roughly a 4.3% greater heat wave mortality risk.",
+    "There's been some momentum: the 2022 Inflation Reduction Act earmarked $1.5 billion for urban forestry, and 2023 was a record planting year, with more than 13,000 saplings, over a third in high heat-vulnerability areas.",
+    "But money remains the sticking point.",
+    "NYC Parks received roughly 0.6% of the city's operating budget in 2023 — most major US cities spend 1-2% — while deferred maintenance has piled up to $590 million.",
+    "Meanwhile, Cornell University's Tree Folio tool uses lidar to map shade tree by tree; its lead designer, Alex Kobald, hopes today's data can produce a thousand unique solutions to one big problem."
+  ],
+  "questions": [
+    {
+      "question": "Where do volunteers plant trees every weekend?",
+      "options": [
+        "Soundview Park",
+        "Hunts Point Terminal Market",
+        "Longwood",
+        "The Bronx River"
+      ],
+      "answer": "Soundview Park"
+    },
+    {
+      "question": "Why does the area across the Bronx River get extremely hot?",
+      "options": [
+        "Because it has little vegetation to cool the area.",
+        "Because volunteers plant too many trees there.",
+        "Because the Bronx River is unusually warm.",
+        "Because most residents leave the area in summer."
+      ],
+      "answer": "Because it has little vegetation to cool the area."
+    },
+    {
+      "question": "Why does the study present strategic tree planting in historically underserved neighborhoods as both an equity measure and a practical climate solution?",
+      "options": [
+        "It targets places with less tree canopy and more heat, reducing health risks and electricity use while addressing unequal tree coverage.",
+        "It mainly moves diesel traffic away from Hunts Point Terminal Market and into other neighborhoods.",
+        "It gives every neighborhood the same number of trees, regardless of its existing tree coverage or heat risk.",
+        "It replaces the need for public parks funding by paying for all deferred maintenance."
+      ],
+      "answer": "It targets places with less tree canopy and more heat, reducing health risks and electricity use while addressing unequal tree coverage."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240415-why-cities-should-plant-trees-with-racial-equity-in-mind"
+}

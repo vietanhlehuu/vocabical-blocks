@@ -1,0 +1,53 @@
+{
+  "title": "Do children change our behaviour?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The familiar story of parenting assumes adults mold their children, but Melissa Hogenboom argues the traffic runs both ways — often with the child doing most of the steering. Her own evidence is domestic: a four-year-old who still interrupts the household's sleep and, she suspects, drives her rising coffee habit. The science backs up the anecdote. One study of more than 1,000 children and their parents, interviewing them at age eight and again across the following five years, found that parental control didn't change children's behavior, but children's behavioral problems reduced parental warmth and increased control. Child psychologist Anne Shaffer reads this as showing that harsh parenting may be a response to defiance rather than its cause — a vicious cycle worth interrupting. Genetics complicates the picture further. Nancy Segal points to a 2015 meta-analysis covering some 14 million twin pairs, which found identical twins raised apart were more alike than fraternal twins raised together, suggesting shared environments matter less than we assume. Danielle Dick argues that advice focused only on parents ignores these genetic dispositions, and that different strategies suit different temperaments — one child thriving on play dates, another preferring quiet routine. Recognizing children's sense of agency helps too; psychologist Leon Kuczynski notes we demand compliance from kids that we'd never expect from adults. And as his 2016 study of 30 families showed, children actively change their parents — even converting them to recycling — partly because parents want closeness. Accepting all this, Hogenboom concludes, could make family life flow more smoothly, even if it means another cup of coffee after a broken night.",
+  "sentences": [
+    "The familiar story of parenting assumes adults mold their children, but Melissa Hogenboom argues the traffic runs both ways — often with the child doing most of the steering.",
+    "Her own evidence is domestic: a four-year-old who still interrupts the household's sleep and, she suspects, drives her rising coffee habit.",
+    "The science backs up the anecdote.",
+    "One study of more than 1,000 children and their parents, interviewing them at age eight and again across the following five years, found that parental control didn't change children's behavior, but children's behavioral problems reduced parental warmth and increased control.",
+    "Child psychologist Anne Shaffer reads this as showing that harsh parenting may be a response to defiance rather than its cause — a vicious cycle worth interrupting.",
+    "Genetics complicates the picture further.",
+    "Nancy Segal points to a 2015 meta-analysis covering some 14 million twin pairs, which found identical twins raised apart were more alike than fraternal twins raised together, suggesting shared environments matter less than we assume.",
+    "Danielle Dick argues that advice focused only on parents ignores these genetic dispositions, and that different strategies suit different temperaments — one child thriving on play dates, another preferring quiet routine.",
+    "Recognizing children's sense of agency helps too; psychologist Leon Kuczynski notes we demand compliance from kids that we'd never expect from adults.",
+    "And as his 2016 study of 30 families showed, children actively change their parents — even converting them to recycling — partly because parents want closeness.",
+    "Accepting all this, Hogenboom concludes, could make family life flow more smoothly, even if it means another cup of coffee after a broken night."
+  ],
+  "questions": [
+    {
+      "question": "What did the large study find about children's behavior?",
+      "options": [
+        "Children's behavior changed their parents more than parents changed them.",
+        "Parents changed their children's behavior much more than children changed them.",
+        "Children and parents changed each other in exactly the same way.",
+        "Children's behavior did not affect their parents."
+      ],
+      "answer": "Children's behavior changed their parents more than parents changed them."
+    },
+    {
+      "question": "What did the five-year study of more than 1,000 children and their parents find about the direction of influence?",
+      "options": [
+        "Children's behavior affected parents more strongly than parents' behavior affected children.",
+        "Parents' behavior affected children more strongly than children's behavior affected parents.",
+        "Parents and children influenced each other equally in every situation.",
+        "Only children's genetic traits affected the relationship between parents and children."
+      ],
+      "answer": "Children's behavior affected parents more strongly than parents' behavior affected children."
+    },
+    {
+      "question": "What interpretation of the study helps explain how harsh parenting and children's behavioral problems may reinforce each other?",
+      "options": [
+        "Harsh parenting may be a response to defiance, while that response can then worsen the child's behavior.",
+        "Harsh parenting always causes behavioral problems before children begin to resist.",
+        "Children's behavioral problems disappear when parents use more control and less warmth.",
+        "Parents' reactions have no meaningful connection with children's behavioral problems."
+      ],
+      "answer": "Harsh parenting may be a response to defiance, while that response can then worsen the child's behavior."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220104-how-parenting-changes-you"
+}

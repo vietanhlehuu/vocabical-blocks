@@ -1,0 +1,41 @@
+{
+  "title": "The mathematics of the perfect penalty shootout",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the Euro 2025 quarter final, England and Sweden stayed even through normal time and extra time, so the game was decided by penalties. England missed three of their first four kicks, and Sweden's goalkeeper Jennifer Falk had written down the English takers' habits on her water bottle. But Sweden also struggled: Hannah Hampton saved two shots and two others went wide, so after six kicks each, both teams had scored two. Lucy Bronze then scored down the middle, and Sweden's Smilla Holmberg missed the last one, so England won. Bronze explained that Falk dived early every time, so she chose the center. This fits with game theory: penalty taking is a zero-sum game, where only one player can win. No fixed strategy like \"always aim right\" works, because it makes you predictable. The best plan is a \"mixed strategy\": pick your spot randomly each time. A 2002 study found that top penalty takers in two of Europe's best leagues already do this.",
+  "sentences": [
+    "In the Euro 2025 quarter final, England and Sweden stayed even through normal time and extra time, so the game was decided by penalties.",
+    "England missed three of their first four kicks, and Sweden's goalkeeper Jennifer Falk had written down the English takers' habits on her water bottle.",
+    "But Sweden also struggled: Hannah Hampton saved two shots and two others went wide, so after six kicks each, both teams had scored two.",
+    "Lucy Bronze then scored down the middle, and Sweden's Smilla Holmberg missed the last one, so England won.",
+    "Bronze explained that Falk dived early every time, so she chose the center.",
+    "This fits with game theory: penalty taking is a zero-sum game, where only one player can win.",
+    "No fixed strategy like \"always aim right\" works, because it makes you predictable.",
+    "The best plan is a \"mixed strategy\": pick your spot randomly each time.",
+    "A 2002 study found that top penalty takers in two of Europe's best leagues already do this."
+  ],
+  "questions": [
+    {
+      "question": "What happened after the score was tied at two goals each?",
+      "options": [
+        "England won.",
+        "Sweden won.",
+        "The game ended without a winner.",
+        "The teams played the game again."
+      ],
+      "answer": "England won."
+    },
+    {
+      "question": "Why did Lucy Bronze choose to kick down the middle instead of to a side?",
+      "options": [
+        "She thought Falk dived early every time.",
+        "She wanted to follow Falk’s written notes.",
+        "She had already kicked to the middle six times.",
+        "She believed Sweden’s players could not see the center."
+      ],
+      "answer": "She thought Falk dived early every time."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250718-the-mathematics-of-the-perfect-penalty-shootout"
+}

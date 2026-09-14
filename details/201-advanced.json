@@ -1,0 +1,54 @@
+{
+  "title": "The quest to make an ice cream that doesn't melt",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Few things ruin a summer day faster than ice cream sliding off its cone, which is why reports of a no-melt ice cream from the Japanese manufacturer Kanazawa Ice went viral several years ago. Its ice pops and soft serve withstood heat assaults because scientists had loaded them with polyphenols, a class of antioxidant molecules common in fruits. Cameron Wicks, then a food science student at the University of Wisconsin and now at General Mills, wondered how these molecules — better known for potential health benefits than engineering feats — stabilized the dessert. Ice cream manufacturers already lean on stabilizers like carrageenan (from seaweed) and guar gum to help ice cream survive trips between freezers, where slight melting and refreezing create chunky ice crystals. In her lab, Wicks tested cream mixtures with 0.75%, 1.5%, and 3% tannic acid, one particular polyphenol. The higher concentrations thickened almost immediately; after 24 hours of chilling, they had gelled firmly enough that the 3% mixture could be cut with a knife or turned upside down without falling out of a cup. Under the microscope, she saw more distinct fat globules at higher doses, suggesting tannic acid binds with milk proteins to build a supportive network that blocks fat globs from merging — so liberated fat can't run down once crystals melt. There are caveats, though. This isn't freezing time; over hours the ice cream turns pudding-like while roughly holding its shape, and polyphenols don't keep anything cold. An ice cream that warms into a rubbery monolith defies expectations, and expectation matters enormously in food. Whether high-dose polyphenol desserts reach an ice cream stand near you? Only time will tell.",
+  "sentences": [
+    "Few things ruin a summer day faster than ice cream sliding off its cone, which is why reports of a no-melt ice cream from the Japanese manufacturer Kanazawa Ice went viral several years ago.",
+    "Its ice pops and soft serve withstood heat assaults because scientists had loaded them with polyphenols, a class of antioxidant molecules common in fruits.",
+    "Cameron Wicks, then a food science student at the University of Wisconsin and now at General Mills, wondered how these molecules — better known for potential health benefits than engineering feats — stabilized the dessert.",
+    "Ice cream manufacturers already lean on stabilizers like carrageenan (from seaweed) and guar gum to help ice cream survive trips between freezers, where slight melting and refreezing create chunky ice crystals.",
+    "In her lab, Wicks tested cream mixtures with 0.75%, 1.5%, and 3% tannic acid, one particular polyphenol.",
+    "The higher concentrations thickened almost immediately; after 24 hours of chilling, they had gelled firmly enough that the 3% mixture could be cut with a knife or turned upside down without falling out of a cup.",
+    "Under the microscope, she saw more distinct fat globules at higher doses, suggesting tannic acid binds with milk proteins to build a supportive network that blocks fat globs from merging — so liberated fat can't run down once crystals melt.",
+    "There are caveats, though.",
+    "This isn't freezing time; over hours the ice cream turns pudding-like while roughly holding its shape, and polyphenols don't keep anything cold.",
+    "An ice cream that warms into a rubbery monolith defies expectations, and expectation matters enormously in food.",
+    "Whether high-dose polyphenol desserts reach an ice cream stand near you?",
+    "Only time will tell."
+  ],
+  "questions": [
+    {
+      "question": "What did polyphenols help the ice cream do?",
+      "options": [
+        "Keep its shape in heat",
+        "Become colder immediately",
+        "Melt faster on hot days",
+        "Turn into a fruit drink"
+      ],
+      "answer": "Keep its shape in heat"
+    },
+    {
+      "question": "Why do Wicks and her colleagues think tannic acid helps ice cream keep its shape after it melts?",
+      "options": [
+        "It binds with proteins to form a network that stops melted fat from running out.",
+        "It lowers the temperature of the ice cream and keeps it frozen.",
+        "It replaces the cream with fruit molecules that do not melt.",
+        "It makes the ice cream melt completely before it can lose its shape."
+      ],
+      "answer": "It binds with proteins to form a network that stops melted fat from running out."
+    },
+    {
+      "question": "Which statement best captures the main qualification about polyphenol-stabilized ice cream described in the summary?",
+      "options": [
+        "It can keep its shape as it warms, but it does not stay cold and gradually becomes pudding-like.",
+        "It stays completely frozen for hours because polyphenols prevent its temperature from rising.",
+        "It keeps its original creamy texture because polyphenols stop all melting from taking place.",
+        "It can be sold everywhere immediately because its unusual texture creates no practical concerns."
+      ],
+      "answer": "It can keep its shape as it warms, but it does not stay cold and gradually becomes pudding-like."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250801-the-quest-to-make-an-ice-cream-that-doesnt-melt"
+}

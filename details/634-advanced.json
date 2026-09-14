@@ -1,0 +1,53 @@
+{
+  "title": "The chemicals that linger for decades in your blood",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When environmental journalist Anna Turns had her blood analyzed for synthetic chemicals, she uncovered a toxic legacy most of us carry without knowing it. The timing was pointed: in March 2022, scientists confirmed microplastics in human blood for the first time, finding them in 80% of the 22 ordinary volunteers tested — though the sample was small and no direct harm to health has been proven. Turns' concern was older pollutants: persistent organic pollutants (POPs), which lodge in blood and fatty tissue for decades and have helped push chemical pollution past what scientists call a planetary boundary. Working with Norwegian environmental chemist Bert van Bavel, whose body-burden test has screened more than 100,000 people worldwide since 2010, she shipped her blood to his lab, where it sat under analysis for six weeks against roughly 100 POPs. The results read like a history of industrial chemistry: traces of DDE, a metabolite of the pesticide DDT used until the 1970s; low levels of PCBs, cooling fluids used until 1981; and surprisingly high oxychlordane — just 5% of typical 1980s population levels, but with a half-life near 30 years, meaning she probably received it in the womb and passed it to both her children. Van Bavel wasn't alarmed by those concentrations, but he worried more about newer \"forever chemicals\": PFAS, thousands of variants used in waterproof clothing, stain-resistant textiles and non-stick cookware. Hers were at \"a reasonable level,\" though regulation lags behind, and swapping banned chemicals for similar replacements — \"regrettable substitution\" — worries him enough that he favors a precautionary approach. ChemSec toxicologist Anna Lennquist points out that 62% of the total volume of chemicals used in the EU are hazardous, and that hormone-disrupting effects may surface decades after exposure. Proposed EU restrictions would ban around 12,000 substances — billed as the world's largest-ever ban — though change moves slowly. Even the one bright spot comes with caveats: an Australian trial of 285 firefighters over one year suggested donating blood lowered PFAS levels, yet Lennquist doesn't see it scaling to the general public. The real fix, everyone agrees, is turning off the tap at the source.",
+  "sentences": [
+    "When environmental journalist Anna Turns had her blood analyzed for synthetic chemicals, she uncovered a toxic legacy most of us carry without knowing it.",
+    "The timing was pointed: in March 2022, scientists confirmed microplastics in human blood for the first time, finding them in 80% of the 22 ordinary volunteers tested — though the sample was small and no direct harm to health has been proven.",
+    "Turns' concern was older pollutants: persistent organic pollutants (POPs), which lodge in blood and fatty tissue for decades and have helped push chemical pollution past what scientists call a planetary boundary.",
+    "Working with Norwegian environmental chemist Bert van Bavel, whose body-burden test has screened more than 100,000 people worldwide since 2010, she shipped her blood to his lab, where it sat under analysis for six weeks against roughly 100 POPs.",
+    "The results read like a history of industrial chemistry: traces of DDE, a metabolite of the pesticide DDT used until the 1970s; low levels of PCBs, cooling fluids used until 1981; and surprisingly high oxychlordane — just 5% of typical 1980s population levels, but with a half-life near 30 years, meaning she probably received it in the womb and passed it to both her children.",
+    "Van Bavel wasn't alarmed by those concentrations, but he worried more about newer \"forever chemicals\": PFAS, thousands of variants used in waterproof clothing, stain-resistant textiles and non-stick cookware.",
+    "Hers were at \"a reasonable level,\" though regulation lags behind, and swapping banned chemicals for similar replacements — \"regrettable substitution\" — worries him enough that he favors a precautionary approach.",
+    "ChemSec toxicologist Anna Lennquist points out that 62% of the total volume of chemicals used in the EU are hazardous, and that hormone-disrupting effects may surface decades after exposure.",
+    "Proposed EU restrictions would ban around 12,000 substances — billed as the world's largest-ever ban — though change moves slowly.",
+    "Even the one bright spot comes with caveats: an Australian trial of 285 firefighters over one year suggested donating blood lowered PFAS levels, yet Lennquist doesn't see it scaling to the general public.",
+    "The real fix, everyone agrees, is turning off the tap at the source."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in human blood for the first time in March 2022?",
+      "options": [
+        "Microplastics",
+        "Pesticides",
+        "PFAS",
+        "PCBs"
+      ],
+      "answer": "Microplastics"
+    },
+    {
+      "question": "Why did Anna Turns have her blood tested after scientists found microplastics in human blood?",
+      "options": [
+        "To find out whether microplastics had harmed her health",
+        "To learn about older pollutants that can remain in the body even longer",
+        "To measure how quickly pesticides leave the blood",
+        "To compare her blood with that of 100,000 people"
+      ],
+      "answer": "To learn about older pollutants that can remain in the body even longer"
+    },
+    {
+      "question": "Which statement best explains why Bert van Bavel favors a precautionary approach to newer forever chemicals such as PFAS?",
+      "options": [
+        "PFAS are already proven to harm every person who has them in their blood",
+        "PFAS disappear quickly, so replacing banned chemicals with them is safe",
+        "PFAS have many variants, regulation is lagging, and replacement chemicals may create similar risks before their long-term effects are known",
+        "PFAS were found at high levels in Anna's blood, so she needed immediate medical treatment"
+      ],
+      "answer": "PFAS have many variants, regulation is lagging, and replacement chemicals may create similar risks before their long-term effects are known"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220512-the-chemicals-that-linger-for-decades-in-your-blood"
+}

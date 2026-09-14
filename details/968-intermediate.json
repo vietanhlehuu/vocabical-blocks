@@ -1,0 +1,42 @@
+{
+  "title": "Thirteen space music firsts",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Music has traveled with astronauts since the very first spaceflights. On April 12, 1961, Yuri Gagarin got bored while waiting for launch, so mission control piped Russian love songs into his Vostok capsule. The tradition of wake-up songs began on the two-day Gemini 6 mission in 1965, and it ended with the final Shuttle flight in July 2011, which included music by Coldplay, ELO, Elton John, Paul McCartney, and Beyonce. Instruments have flown too. In 1965, Wally Schirra and Tom Stafford used a harmonica and a bell to play Jingle Bells. Ellen Ochoa played her flute on the Shuttle in 1993, and in 2011 Cady Coleman brought three flutes and a penny whistle to the International Space Station. Apollo 9 astronaut Rusty Schweickart carried classical music on tape but didn't find his cassette until day nine of the ten-day mission. On the Moon, Apollo 17 astronauts Gene Cernan and Harrison Schmitt started an unplanned duet but stopped when they ran out of words. In August 2012, will.i.am's song Reach for the Stars was beamed from Mars across 1,100 million kilometers (700 million miles), supported by a $10 million schools initiative. Today, astronauts like Chris Hadfield even perform live from orbit.",
+  "sentences": [
+    "Music has traveled with astronauts since the very first spaceflights.",
+    "On April 12, 1961, Yuri Gagarin got bored while waiting for launch, so mission control piped Russian love songs into his Vostok capsule.",
+    "The tradition of wake-up songs began on the two-day Gemini 6 mission in 1965, and it ended with the final Shuttle flight in July 2011, which included music by Coldplay, ELO, Elton John, Paul McCartney, and Beyonce.",
+    "Instruments have flown too.",
+    "In 1965, Wally Schirra and Tom Stafford used a harmonica and a bell to play Jingle Bells.",
+    "Ellen Ochoa played her flute on the Shuttle in 1993, and in 2011 Cady Coleman brought three flutes and a penny whistle to the International Space Station.",
+    "Apollo 9 astronaut Rusty Schweickart carried classical music on tape but didn't find his cassette until day nine of the ten-day mission.",
+    "On the Moon, Apollo 17 astronauts Gene Cernan and Harrison Schmitt started an unplanned duet but stopped when they ran out of words.",
+    "In August 2012, will.i.am's song Reach for the Stars was beamed from Mars across 1,100 million kilometers (700 million miles), supported by a $10 million schools initiative.",
+    "Today, astronauts like Chris Hadfield even perform live from orbit."
+  ],
+  "questions": [
+    {
+      "question": "Who played the flute in space in 1993?",
+      "options": [
+        "Ellen Ochoa",
+        "Cady Coleman",
+        "Wally Schirra",
+        "Rusty Schweickart"
+      ],
+      "answer": "Ellen Ochoa"
+    },
+    {
+      "question": "Why did Rusty Schweickart wait until the ninth day of the mission to listen to his classical music?",
+      "options": [
+        "He could not find his cassette.",
+        "His crewmates had taken the cassette.",
+        "Mission control stopped the music until then.",
+        "The cassette player worked only near the Moon."
+      ],
+      "answer": "He could not find his cassette."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20130429-thirteen-space-music-firsts"
+}

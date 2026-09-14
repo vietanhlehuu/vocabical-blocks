@@ -1,0 +1,57 @@
+{
+  "title": "In the Atacama Desert, astronomers live and work in a James Bond villain lair",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Residencia looks like almost nothing from the outside — a heavy, unlabeled door at the base of a shallow ramp, set into the rocky plains of Chile's Atacama Desert. Step through it, though, and you find a verdant oasis: tropical trees filling a central atrium with moist air, and a bright blue swimming pool beneath a giant dome. That otherworldly look is no accident. In 2008, a crew filmed the finale of the Bond film Quantum of Solace here, explosions and all. The rest of the time, the building belongs not to movie stars but to star gazers — its 100-plus rooms house the astronomers and engineers who work at the Very Large Telescope atop Cerro Paranal, a few kilometers away. The European Southern Observatory, which owns and operates the Residencia, designed it with astronomy in mind from the start. The Guardian named it one of the 10 best buildings of the decade back in 2009, and it sits two hours' drive from the nearest city, Antofagasta. Darkness is treated as precious: cars switch off their main headlights at night, visitors carry flashlights that must point only at the ground, guest rooms have minimal windows, and solid shutters cover any remaining glass. Comfort has limits, too — alcohol is banned because of the altitude (the site sits more than 2,000 meters above sea level) and the risk of dehydration, and punishing UV light makes outdoor exercise something you don't do without telling anyone first. Life follows a rhythm tied to the sky. By day, scientists drive up to perform maintenance and calibrations, while others head to the Extremely Large Telescope under construction on Cerro Amazones, about 20 kilometers away. At dusk, staff traditionally watch the sunset over the Pacific as shifts cross over. Wake at 02:00 and step onto the desert floor and you might catch a train of 20 or more linked satellites crossing the stars — or the VLT firing its four lasers upward to guide observations. The telescope has helped produce many landmark discoveries of the 21st Century, from the first image of a planet beyond the Solar System to better understanding of the supermassive black hole at the Milky Way's center. Leave, and it feels like stepping out of a bubble — one that leaves you with a humbling sense of how little of the Universe we'll ever control.",
+  "sentences": [
+    "The Residencia looks like almost nothing from the outside — a heavy, unlabeled door at the base of a shallow ramp, set into the rocky plains of Chile's Atacama Desert.",
+    "Step through it, though, and you find a verdant oasis: tropical trees filling a central atrium with moist air, and a bright blue swimming pool beneath a giant dome.",
+    "That otherworldly look is no accident.",
+    "In 2008, a crew filmed the finale of the Bond film Quantum of Solace here, explosions and all.",
+    "The rest of the time, the building belongs not to movie stars but to star gazers — its 100-plus rooms house the astronomers and engineers who work at the Very Large Telescope atop Cerro Paranal, a few kilometers away.",
+    "The European Southern Observatory, which owns and operates the Residencia, designed it with astronomy in mind from the start.",
+    "The Guardian named it one of the 10 best buildings of the decade back in 2009, and it sits two hours' drive from the nearest city, Antofagasta.",
+    "Darkness is treated as precious: cars switch off their main headlights at night, visitors carry flashlights that must point only at the ground, guest rooms have minimal windows, and solid shutters cover any remaining glass.",
+    "Comfort has limits, too — alcohol is banned because of the altitude (the site sits more than 2,000 meters above sea level) and the risk of dehydration, and punishing UV light makes outdoor exercise something you don't do without telling anyone first.",
+    "Life follows a rhythm tied to the sky.",
+    "By day, scientists drive up to perform maintenance and calibrations, while others head to the Extremely Large Telescope under construction on Cerro Amazones, about 20 kilometers away.",
+    "At dusk, staff traditionally watch the sunset over the Pacific as shifts cross over.",
+    "Wake at 02:00 and step onto the desert floor and you might catch a train of 20 or more linked satellites crossing the stars — or the VLT firing its four lasers upward to guide observations.",
+    "The telescope has helped produce many landmark discoveries of the 21st Century, from the first image of a planet beyond the Solar System to better understanding of the supermassive black hole at the Milky Way's center.",
+    "Leave, and it feels like stepping out of a bubble — one that leaves you with a humbling sense of how little of the Universe we'll ever control."
+  ],
+  "questions": [
+    {
+      "question": "What is the Residencia mainly used for?",
+      "options": [
+        "A place for astronomers and engineers to work and stay",
+        "A public hotel for tourists visiting the desert",
+        "A movie studio for making James Bond films",
+        "A research center for studying desert plants"
+      ],
+      "answer": "A place for astronomers and engineers to work and stay"
+    },
+    {
+      "question": "Why must cars turn off their headlights after dark at the Residencia?",
+      "options": [
+        "To prevent light pollution from disturbing the telescopes",
+        "To help guests see the stars more clearly from the pool",
+        "To save electricity because the hotel has limited power",
+        "To keep the cars from overheating in the dry desert air"
+      ],
+      "answer": "To prevent light pollution from disturbing the telescopes"
+    },
+    {
+      "question": "Which statement best explains how the Residencia's design and rules support both human comfort and its scientific purpose?",
+      "options": [
+        "It provides an oasis-like refuge while controlling light and other risks that could affect astronomy and guests",
+        "It gives visitors complete freedom so they can enjoy the desert without restrictions",
+        "It hides the scientific work so the building can operate mainly as a luxury movie location",
+        "It places comfort first, even when that means making the telescopes harder to use"
+      ],
+      "answer": "It provides an oasis-like refuge while controlling light and other risks that could affect astronomy and guests"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260609-inside-the-bond-set-where-astronomers-live"
+}

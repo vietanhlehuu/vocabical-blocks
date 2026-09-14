@@ -1,0 +1,41 @@
+{
+  "title": "Microplastics are everywhere: Is it possible to reduce our exposure?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Plastic fragments have been found almost everywhere on Earth, from Antarctic sea ice to the deepest parts of the ocean and in drinking water around the world. A new study by researchers at Columbia and Rutgers universities found that bottled water contains far more plastic than earlier estimates suggested. The average liter of bottled water held around 240,000 nanoplastic fragments, with samples ranging from 110,000 to 400,000 per liter. Much of this plastic seems to come from the bottle itself. However, scientists still don't know whether swallowing or breathing in these particles harms human health. A major World Health Organization review in 2019 and 2020 concluded there was too little research to say for sure, though it warned that particles smaller than 10 micrometers are likely taken up by the body. Plastic also reaches farmland through sewage sludge used as fertilizer, which has contaminated nearly 20 million acres of US farmland, so we may be eating small amounts with our food. Tap water generally has lower levels than bottled water, but studies have found microplastics there too, along with sea salt and even beer. Researchers are exploring solutions such as fungi and bacteria that break down plastic, beetle larvae that eat polystyrene, and better filtration methods.",
+  "sentences": [
+    "Plastic fragments have been found almost everywhere on Earth, from Antarctic sea ice to the deepest parts of the ocean and in drinking water around the world.",
+    "A new study by researchers at Columbia and Rutgers universities found that bottled water contains far more plastic than earlier estimates suggested.",
+    "The average liter of bottled water held around 240,000 nanoplastic fragments, with samples ranging from 110,000 to 400,000 per liter.",
+    "Much of this plastic seems to come from the bottle itself.",
+    "However, scientists still don't know whether swallowing or breathing in these particles harms human health.",
+    "A major World Health Organization review in 2019 and 2020 concluded there was too little research to say for sure, though it warned that particles smaller than 10 micrometers are likely taken up by the body.",
+    "Plastic also reaches farmland through sewage sludge used as fertilizer, which has contaminated nearly 20 million acres of US farmland, so we may be eating small amounts with our food.",
+    "Tap water generally has lower levels than bottled water, but studies have found microplastics there too, along with sea salt and even beer.",
+    "Researchers are exploring solutions such as fungi and bacteria that break down plastic, beetle larvae that eat polystyrene, and better filtration methods."
+  ],
+  "questions": [
+    {
+      "question": "About how many tiny plastic pieces can one liter of bottled water contain?",
+      "options": [
+        "About 2,400",
+        "About 24,000",
+        "About 240,000",
+        "About 2,400,000"
+      ],
+      "answer": "About 240,000"
+    },
+    {
+      "question": "What does the study suggest is a major source of the plastic found in bottled water?",
+      "options": [
+        "The bottle itself",
+        "The ocean air",
+        "The farms where water is collected",
+        "The glass used for storage"
+      ],
+      "answer": "The bottle itself"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240110-microplastics-are-everywhere-is-it-possible-to-reduce-our-exposure"
+}

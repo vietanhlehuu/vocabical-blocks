@@ -1,0 +1,39 @@
+{
+  "title": "We all need to start thinking about our bone health. Here's what to eat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Bone density starts to decline earlier than most people expect, so what we eat when we are young matters for the skeleton we have later in life. Around 500 million people worldwide have osteoporosis, a disease that makes bones thinner and more brittle, and it often shows no symptoms until a fracture happens. More than 10 million hip fractures occur globally each year among people over 55, and about 30% of patients over 60 die within one year of one. Calcium, vitamin D and protein are the main nutrients for strong bones. A trial of 7,195 older adults in care homes found that a higher-dairy group had an 11% lower risk of falls and a 46% lower risk of hip fractures. Dairy is not the only option: tofu contains calcium, chia seeds offer 95mg per tablespoon, two dried figs have about 100mg, and sardines are rich in both calcium and vitamin D. Experts also caution that vitamin D supplements may not prevent fractures in healthy people, so more is not always better; a balanced diet plus weight-bearing exercise remains the best advice.",
+  "sentences": [
+    "Bone density starts to decline earlier than most people expect, so what we eat when we are young matters for the skeleton we have later in life.",
+    "Around 500 million people worldwide have osteoporosis, a disease that makes bones thinner and more brittle, and it often shows no symptoms until a fracture happens.",
+    "More than 10 million hip fractures occur globally each year among people over 55, and about 30% of patients over 60 die within one year of one.",
+    "Calcium, vitamin D and protein are the main nutrients for strong bones.",
+    "A trial of 7,195 older adults in care homes found that a higher-dairy group had an 11% lower risk of falls and a 46% lower risk of hip fractures.",
+    "Dairy is not the only option: tofu contains calcium, chia seeds offer 95mg per tablespoon, two dried figs have about 100mg, and sardines are rich in both calcium and vitamin D.",
+    "Experts also caution that vitamin D supplements may not prevent fractures in healthy people, so more is not always better; a balanced diet plus weight-bearing exercise remains the best advice."
+  ],
+  "questions": [
+    {
+      "question": "Which food can provide about 30% of the calcium you need each day?",
+      "options": [
+        "Tofu",
+        "Oranges",
+        "Dried figs",
+        "Sardines"
+      ],
+      "answer": "Sardines"
+    },
+    {
+      "question": "What did the trial of older adults in care homes find about the group that ate more dairy?",
+      "options": [
+        "They had an 11% lower risk of falls and a 46% lower risk of hip fractures.",
+        "They had a 46% lower risk of falls and an 11% lower risk of hip fractures.",
+        "They had an 11% higher risk of falls but a 46% lower risk of hip fractures.",
+        "They had a 30% lower risk of both falls and hip fractures."
+      ],
+      "answer": "They had an 11% lower risk of falls and a 46% lower risk of hip fractures."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260722-how-to-eat-for-better-bone-health-as-you-age"
+}

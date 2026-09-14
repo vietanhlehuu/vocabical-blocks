@@ -1,0 +1,54 @@
+{
+  "title": "The life-changing effects of hallucinations",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hallucinations usually bring drugs or illness to mind, but they can also be switched on with nothing more than light — and comparing drug-, stimulus-, and disease-induced visions is teaching scientists how the brain builds what we see. BBC Future journalist William Park tested this firsthand inside the Dreamachine, an art-and-science project led by Anil Seth, a professor of neuroscience at the University of Sussex. Based on a little-known 1959 invention and touring the UK during 2022, it seats about 20 participants under a ring of theater-style lights that strobe through closed eyelids. Park watched stripes and criss-cross patterns give way to waves, star fields, and a desert skyline. The most effective strobe frequencies sit around 10-15 Hz, close to the alpha rhythm prominent over the primary visual cortex; at 20-30 Hz people report spirals and concentric circles, while 10 Hz brings zigzags, honeycombs, and rectangles. Nobody knows exactly how the machine works, Seth admits — the brain simply can't make much sense of the unexpected input. The article sets this against a long history: the Huichol people of Mexico chew peyote, which contains mescaline; ayahuasca has possibly been used in South American rituals for as long as 1,000 years; and Sir Ernest Shackleton wrote in his 1919 diary that during a 36-hour march across South Georgia \"it seemed to me often that we were four, not three\" — possibly the Ganzfeld effect, where a uniform stimulus pushes the brain to invent missing information. Chemically, DMT, psilocybin, and LSD activate serotonin receptors. Katrin Preller of the University of Zurich found that ketanserin, which blocks those receptors, prevented LSD from making previously meaningless music feel profound. Disease-related examples include Charles Bonnet syndrome, or \"phantom vision,\" where failing eyesight leads the brain to conjure images, and palinopsia, where a slowed retinal refresh rate freezes images in place — one reason movies shot at 30 frames per second normally look seamless. Ophthalmologist Prem Subramanian urges patients with glaucoma or macular degeneration who hallucinate not to hide it for fear of seeming crazy, but to seek medical advice. Seth's next step is a perception census meant to capture our \"unique inner universes\" — because, as the viral #thedress photo from 2015 showed, no two of us see colors quite the same way.",
+  "sentences": [
+    "Hallucinations usually bring drugs or illness to mind, but they can also be switched on with nothing more than light — and comparing drug-, stimulus-, and disease-induced visions is teaching scientists how the brain builds what we see.",
+    "BBC Future journalist William Park tested this firsthand inside the Dreamachine, an art-and-science project led by Anil Seth, a professor of neuroscience at the University of Sussex.",
+    "Based on a little-known 1959 invention and touring the UK during 2022, it seats about 20 participants under a ring of theater-style lights that strobe through closed eyelids.",
+    "Park watched stripes and criss-cross patterns give way to waves, star fields, and a desert skyline.",
+    "The most effective strobe frequencies sit around 10-15 Hz, close to the alpha rhythm prominent over the primary visual cortex; at 20-30 Hz people report spirals and concentric circles, while 10 Hz brings zigzags, honeycombs, and rectangles.",
+    "Nobody knows exactly how the machine works, Seth admits — the brain simply can't make much sense of the unexpected input.",
+    "The article sets this against a long history: the Huichol people of Mexico chew peyote, which contains mescaline; ayahuasca has possibly been used in South American rituals for as long as 1,000 years; and Sir Ernest Shackleton wrote in his 1919 diary that during a 36-hour march across South Georgia \"it seemed to me often that we were four, not three\" — possibly the Ganzfeld effect, where a uniform stimulus pushes the brain to invent missing information.",
+    "Chemically, DMT, psilocybin, and LSD activate serotonin receptors.",
+    "Katrin Preller of the University of Zurich found that ketanserin, which blocks those receptors, prevented LSD from making previously meaningless music feel profound.",
+    "Disease-related examples include Charles Bonnet syndrome, or \"phantom vision,\" where failing eyesight leads the brain to conjure images, and palinopsia, where a slowed retinal refresh rate freezes images in place — one reason movies shot at 30 frames per second normally look seamless.",
+    "Ophthalmologist Prem Subramanian urges patients with glaucoma or macular degeneration who hallucinate not to hide it for fear of seeming crazy, but to seek medical advice.",
+    "Seth's next step is a perception census meant to capture our \"unique inner universes\" — because, as the viral #thedress photo from 2015 showed, no two of us see colors quite the same way."
+  ],
+  "questions": [
+    {
+      "question": "What did William Park see after he closed his eyes in the Dreamachine?",
+      "options": [
+        "Colors and shapes",
+        "Real people and animals",
+        "Words and numbers",
+        "A dark, empty room"
+      ],
+      "answer": "Colors and shapes"
+    },
+    {
+      "question": "Why are strobe frequencies of about 10-15 Hz especially effective at producing visual patterns in the Dreamachine?",
+      "options": [
+        "They are close to the brain's alpha rhythm over the visual cortex",
+        "They are the only frequencies that can pass through closed eyelids",
+        "They match the frequency used by LSD in the brain",
+        "They prevent the brain from creating any visual images"
+      ],
+      "answer": "They are close to the brain's alpha rhythm over the visual cortex"
+    },
+    {
+      "question": "What did the ketanserin experiment suggest about why LSD can make ordinary music feel profound?",
+      "options": [
+        "LSD's effects on meaning are linked to serotonin receptor activation",
+        "LSD works mainly by slowing the retina's refresh rate",
+        "Ordinary music naturally contains a psychedelic chemical",
+        "Ketanserin makes all sounds seem more meaningful"
+      ],
+      "answer": "LSD's effects on meaning are linked to serotonin receptor activation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221005-how-to-hallucinate-without-drugs-and-learn-about-your-brain"
+}

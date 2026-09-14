@@ -1,0 +1,42 @@
+{
+  "title": "What does spending a long time in space do to the human body?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Spending months in space changes the human body in surprising ways. The record for a single spaceflight is 437 days, set by Russian cosmonaut Valeri Polyakov. American astronaut Frank Rubio spent 371 days on the International Space Station, and Scott Kelly stayed 340 days while his twin brother remained on Earth — the most extensive study of spaceflight's effects. Without gravity, posture muscles in the back, neck and legs begin to waste away. Muscle mass can drop 20% after just two weeks and 30% after three to six months. Bones weaken too: astronauts lose 1-2% of bone mass monthly, and it can take up to four years to recover. To fight this, they exercise 2.5 hours a day on the ISS, though a recent study found even this isn't enough to prevent all losses. Other effects include weight loss (Kelly lost 7% of his body mass), vision changes caused by fluid pooling around the eyes, shifts in gut bacteria, and longer telomeres during flight that shrink quickly back on Earth. Many of these effects reverse over time, but some vision changes can be permanent. Scientists are still studying Rubio's data, since missions to Mars — expected to take around 1,100 days — will depend on what they learn.",
+  "sentences": [
+    "Spending months in space changes the human body in surprising ways.",
+    "The record for a single spaceflight is 437 days, set by Russian cosmonaut Valeri Polyakov.",
+    "American astronaut Frank Rubio spent 371 days on the International Space Station, and Scott Kelly stayed 340 days while his twin brother remained on Earth — the most extensive study of spaceflight's effects.",
+    "Without gravity, posture muscles in the back, neck and legs begin to waste away.",
+    "Muscle mass can drop 20% after just two weeks and 30% after three to six months.",
+    "Bones weaken too: astronauts lose 1-2% of bone mass monthly, and it can take up to four years to recover.",
+    "To fight this, they exercise 2.5 hours a day on the ISS, though a recent study found even this isn't enough to prevent all losses.",
+    "Other effects include weight loss (Kelly lost 7% of his body mass), vision changes caused by fluid pooling around the eyes, shifts in gut bacteria, and longer telomeres during flight that shrink quickly back on Earth.",
+    "Many of these effects reverse over time, but some vision changes can be permanent.",
+    "Scientists are still studying Rubio's data, since missions to Mars — expected to take around 1,100 days — will depend on what they learn."
+  ],
+  "questions": [
+    {
+      "question": "What happens to astronauts' muscles without gravity?",
+      "options": [
+        "They get weak fast.",
+        "They become much stronger.",
+        "They stay exactly the same.",
+        "They disappear completely in one day."
+      ],
+      "answer": "They get weak fast."
+    },
+    {
+      "question": "According to the intermediate summary, why does daily exercise on the ISS not completely solve astronauts' muscle and bone problems?",
+      "options": [
+        "A recent study found that it cannot prevent all losses.",
+        "Astronauts exercise for less than 30 minutes a day.",
+        "Exercise makes astronauts' bones recover too quickly.",
+        "The ISS has no equipment for resistance training."
+      ],
+      "answer": "A recent study found that it cannot prevent all losses."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230927-what-a-long-term-mission-in-space-does-to-the-human-body"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "How air pollution is doing more than killing us",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nine out of 10 people worldwide frequently breathe dangerous levels of polluted air, according to the World Health Organization, which estimates pollution kills seven million people per year. Emerging research suggests the damage goes beyond physical health: dirty air has been linked to impaired judgment, worse school performance, mental health problems, and higher crime. It started with Sefi Roth of the London School of Economics. Students taking important exams scored significantly worse on the most polluted days, and only on those days. Eight to ten years later, those who tested worst were more likely to land at lower-ranked universities and earn less. In 2018, Roth's team analyzed two years of crime data from over 600 London electoral wards: petty crime rose on the most polluted days, in rich and poor areas alike. Since wind moves pollution clouds around the city at random, the researchers could follow them day by day, and wherever a cloud arrived, crime increased, even at levels the EPA classifies as \"good.\" Roth warns against reading correlation as proof of cause, though he sees some evidence of a causal link. A separate 2018 MIT study led by Jackson Lu, spanning nine years and more than 9,000 US cities, found pollution predicted six major categories of crime even after accounting for population, employment, age, and gender. Diana Younan of the University of Southern California followed 682 adolescents for 12 years, tracking PM2.5 particles 30 times smaller than a human hair while controlling for parental education, poverty, and neighborhood quality. Bad behavior was still significantly likelier where pollution was heavier, which worries her because adolescent conduct predicts adult outcomes. Candidate mechanisms include less oxygen reaching the brain, inflammation, and damage to the pre-frontal lobe, the region governing impulse control. A March 2019 study from King's College London tied teenage exposure to toxic air to a higher risk of psychotic episodes, though lead researcher Joanne Newbury says she cannot yet claim the results are causal. Lu's experiments add a psychological layer: participants who merely imagined living in a polluted city grew more anxious and self-focused, and cheated more often. There are reasons for hope. California cut pollution through regulation and saw less crime, though Younan won't rule out coincidence, and London launched its ultra low emission zone on 8 April 2019, adding a £12.50 ($16.30) daily charge to the existing £11.50 congestion charge.",
+  "sentences": [
+    "Nine out of 10 people worldwide frequently breathe dangerous levels of polluted air, according to the World Health Organization, which estimates pollution kills seven million people per year.",
+    "Emerging research suggests the damage goes beyond physical health: dirty air has been linked to impaired judgment, worse school performance, mental health problems, and higher crime.",
+    "It started with Sefi Roth of the London School of Economics.",
+    "Students taking important exams scored significantly worse on the most polluted days, and only on those days.",
+    "Eight to ten years later, those who tested worst were more likely to land at lower-ranked universities and earn less.",
+    "In 2018, Roth's team analyzed two years of crime data from over 600 London electoral wards: petty crime rose on the most polluted days, in rich and poor areas alike.",
+    "Since wind moves pollution clouds around the city at random, the researchers could follow them day by day, and wherever a cloud arrived, crime increased, even at levels the EPA classifies as \"good.\"",
+    "Roth warns against reading correlation as proof of cause, though he sees some evidence of a causal link.",
+    "A separate 2018 MIT study led by Jackson Lu, spanning nine years and more than 9,000 US cities, found pollution predicted six major categories of crime even after accounting for population, employment, age, and gender.",
+    "Diana Younan of the University of Southern California followed 682 adolescents for 12 years, tracking PM2.5 particles 30 times smaller than a human hair while controlling for parental education, poverty, and neighborhood quality.",
+    "Bad behavior was still significantly likelier where pollution was heavier, which worries her because adolescent conduct predicts adult outcomes.",
+    "Candidate mechanisms include less oxygen reaching the brain, inflammation, and damage to the pre-frontal lobe, the region governing impulse control.",
+    "A March 2019 study from King's College London tied teenage exposure to toxic air to a higher risk of psychotic episodes, though lead researcher Joanne Newbury says she cannot yet claim the results are causal.",
+    "Lu's experiments add a psychological layer: participants who merely imagined living in a polluted city grew more anxious and self-focused, and cheated more often.",
+    "There are reasons for hope.",
+    "California cut pollution through regulation and saw less crime, though Younan won't rule out coincidence, and London launched its ultra low emission zone on 8 April 2019, adding a £12.50 ($16.30) daily charge to the existing £11.50 congestion charge."
+  ],
+  "questions": [
+    {
+      "question": "What happened to students who took tests on days with dirty air?",
+      "options": [
+        "They got higher scores than usual.",
+        "They got lower scores than usual.",
+        "They did not take the tests.",
+        "They immediately entered higher-ranked universities."
+      ],
+      "answer": "They got lower scores than usual."
+    },
+    {
+      "question": "What important limitation did researchers note about studies linking air pollution with crime?",
+      "options": [
+        "They proved that pollution always causes crime.",
+        "They found a link only in wealthy areas.",
+        "They showed links, but not proof that pollution causes crime.",
+        "They showed that pollution levels called good prevent crime."
+      ],
+      "answer": "They showed links, but not proof that pollution causes crime."
+    },
+    {
+      "question": "Why did Roth's team regard the London crime findings as some evidence of a causal link, while still warning that correlation is not proof?",
+      "options": [
+        "Pollution clouds moved randomly, and crime increased wherever a cloud arrived.",
+        "Crime increased only in wealthy wards with the highest pollution.",
+        "The EPA classified every polluted day as dangerous.",
+        "The team proved that pollution was the only cause of every crime."
+      ],
+      "answer": "Pollution clouds moved randomly, and crime increased wherever a cloud arrived."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190415-how-air-pollution-is-doing-more-than-killing-us"
+}

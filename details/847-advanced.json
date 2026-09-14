@@ -1,0 +1,55 @@
+{
+  "title": "Apollo in 50 numbers: Food",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Feeding Apollo astronauts was a genuine puzzle: missions lasted days, yet the spacecraft had no stove or even hot water. Every Nasa astronaut since Alan Shepard in 1961 got a hearty pre-flight breakfast — with steaks weighing 170 grams — designed to be what doctors call \"low residue\": low-fiber meals that wouldn't send anyone looking for a toilet soon after lift-off. The planning didn't always hold. Countdown delays left Shepard, whose Mercury flight lasted only 15 minutes, without any way to relieve himself until mission control finally let him wet his suit. Early space food was barely food at all. John Glenn proved humans could swallow and digest in weightlessness with a tube of apple puree, and Gemini crews lived on freeze-dried meals from the Whirlpool Corporation, rehydrated with cold water at 2,500 calories a day — often less than appetizing. Apollo changed that: nutritionists upped intake to 2,800 calories, the fuel-cell water gun ran hot, and some meals could be eaten with a spoon instead of sucked through a straw. The pantry bulged with six packs of pineapple fruit cake, brownies, chocolate cake, cheese crackers, BBQ beef bites and 15 packs of chewing gum. Apollo 17 dinners featured chicken and rice, butterscotch pudding and Graham Cracker cubes. From Apollo 15 onward, \"nutrient defined food sticks\" sat inside helmets so moonwalkers could eat and drink mid-expedition. Yet despite it all, nearly every astronaut lost weight: Neil Armstrong shed 4kg (8.8lb) on Apollo 11, and Jim Lovell dropped 6kg (13.2lb) on Apollo 13, partly from dehydration caused by water rationing. Some rations went untouched — Deke Slayton smuggled three shots of brandy aboard Apollo 8 for Christmas 1968, and the crew brought them home unopened, fearing blame if anything went wrong. Apollo even left a kitchen legacy: Litton Industries shrank its giant industrial microwaves into the first countertop model for the Apollo 11 crew's Mobile Quarantine Facility aboard USS Hornet, where they reheated 15 frozen ready meals — after a first attempt exploded some eggs.",
+  "sentences": [
+    "Feeding Apollo astronauts was a genuine puzzle: missions lasted days, yet the spacecraft had no stove or even hot water.",
+    "Every Nasa astronaut since Alan Shepard in 1961 got a hearty pre-flight breakfast — with steaks weighing 170 grams — designed to be what doctors call \"low residue\": low-fiber meals that wouldn't send anyone looking for a toilet soon after lift-off.",
+    "The planning didn't always hold.",
+    "Countdown delays left Shepard, whose Mercury flight lasted only 15 minutes, without any way to relieve himself until mission control finally let him wet his suit.",
+    "Early space food was barely food at all.",
+    "John Glenn proved humans could swallow and digest in weightlessness with a tube of apple puree, and Gemini crews lived on freeze-dried meals from the Whirlpool Corporation, rehydrated with cold water at 2,500 calories a day — often less than appetizing.",
+    "Apollo changed that: nutritionists upped intake to 2,800 calories, the fuel-cell water gun ran hot, and some meals could be eaten with a spoon instead of sucked through a straw.",
+    "The pantry bulged with six packs of pineapple fruit cake, brownies, chocolate cake, cheese crackers, BBQ beef bites and 15 packs of chewing gum.",
+    "Apollo 17 dinners featured chicken and rice, butterscotch pudding and Graham Cracker cubes.",
+    "From Apollo 15 onward, \"nutrient defined food sticks\" sat inside helmets so moonwalkers could eat and drink mid-expedition.",
+    "Yet despite it all, nearly every astronaut lost weight: Neil Armstrong shed 4kg (8.8lb) on Apollo 11, and Jim Lovell dropped 6kg (13.2lb) on Apollo 13, partly from dehydration caused by water rationing.",
+    "Some rations went untouched — Deke Slayton smuggled three shots of brandy aboard Apollo 8 for Christmas 1968, and the crew brought them home unopened, fearing blame if anything went wrong.",
+    "Apollo even left a kitchen legacy: Litton Industries shrank its giant industrial microwaves into the first countertop model for the Apollo 11 crew's Mobile Quarantine Facility aboard USS Hornet, where they reheated 15 frozen ready meals — after a first attempt exploded some eggs."
+  ],
+  "questions": [
+    {
+      "question": "What did John Glenn eat in space?",
+      "options": [
+        "Apple puree",
+        "Dried beef",
+        "Chicken and rice",
+        "Brownies"
+      ],
+      "answer": "Apple puree"
+    },
+    {
+      "question": "Why did Gemini astronauts add cold water through a nozzle and knead their freeze-dried food?",
+      "options": [
+        "To turn the food into a paste they could eat",
+        "To heat the food before serving it",
+        "To remove extra calories from the food",
+        "To keep the food dry during the flight"
+      ],
+      "answer": "To turn the food into a paste they could eat"
+    },
+    {
+      "question": "What relationship does the advanced summary suggest between Apollo’s improvements to space food and astronauts’ weight loss?",
+      "options": [
+        "Food became better, but nearly every astronaut still lost weight, sometimes partly because of dehydration from water rationing",
+        "Food became better, and astronauts stopped losing weight once they could eat meals with a spoon",
+        "Food became less nutritious, so astronauts lost weight mainly because they refused to eat it",
+        "Food improved only after astronauts returned home, so it did not affect their weight in space"
+      ],
+      "answer": "Food became better, but nearly every astronaut still lost weight, sometimes partly because of dehydration from water rationing"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190627-apollo-in-50-numbers-food"
+}

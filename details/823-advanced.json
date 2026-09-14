@@ -1,0 +1,54 @@
+{
+  "title": "Why the world is running out of sand",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sand may seem limitless, yet it is the world's second most consumed natural resource after water, and the supply of usable grains is genuinely under strain. Humanity extracts roughly 50 billion tonnes of aggregate annually, enough to blanket the entire United Kingdom, and almost none of it can come from deserts, whose wind-eroded grains are too smooth and rounded to bind into stable concrete. The sharp, angular sand that concrete, glass, and even computer chips require comes from rivers, lakes, and shorelines, and demand is stripping those sources bare. The chief driver is breakneck urbanization: the number of city dwellers has more than quadrupled since 1950 to about 4.2 billion, and the UN projects another 2.5 billion within thirty years, equivalent to adding eight New York-sized cities every year. China alone has likely used more sand this decade than the United States did in the entire 20th Century. The consequences reach well beyond construction sites. Land reclamation built from dredged seabed has damaged coral reefs in Kenya, the Persian Gulf, and Florida. In Singapore, a world leader in reclaiming land, the environmental toll has been so extreme that Indonesia, Malaysia, Vietnam, and Cambodia have all restricted sand exports to the city-state. River mining threatens Vietnam's Mekong Delta, where researchers at WWF believe that, at this rate, nearly half the delta, home to 20 million people, will be wiped out by the end of this century. Poorly regulated extraction has also proved lethal: a bridge weakened by sand mining collapsed in Portugal in 2001 as a bus passed over it, killing 70 people, while criminal \"sand mafias\" in India have killed dozens. Scientists are experimenting with fly ash, shredded plastic, and recycled concrete, and academics like Mette Bendixen of the University of Colorado want the UN and WTO to establish monitoring programs. For now, no one even knows exactly how much sand is being pulled from the earth, nor where, nor under what conditions.",
+  "sentences": [
+    "Sand may seem limitless, yet it is the world's second most consumed natural resource after water, and the supply of usable grains is genuinely under strain.",
+    "Humanity extracts roughly 50 billion tonnes of aggregate annually, enough to blanket the entire United Kingdom, and almost none of it can come from deserts, whose wind-eroded grains are too smooth and rounded to bind into stable concrete.",
+    "The sharp, angular sand that concrete, glass, and even computer chips require comes from rivers, lakes, and shorelines, and demand is stripping those sources bare.",
+    "The chief driver is breakneck urbanization: the number of city dwellers has more than quadrupled since 1950 to about 4.2 billion, and the UN projects another 2.5 billion within thirty years, equivalent to adding eight New York-sized cities every year.",
+    "China alone has likely used more sand this decade than the United States did in the entire 20th Century.",
+    "The consequences reach well beyond construction sites.",
+    "Land reclamation built from dredged seabed has damaged coral reefs in Kenya, the Persian Gulf, and Florida.",
+    "In Singapore, a world leader in reclaiming land, the environmental toll has been so extreme that Indonesia, Malaysia, Vietnam, and Cambodia have all restricted sand exports to the city-state.",
+    "River mining threatens Vietnam's Mekong Delta, where researchers at WWF believe that, at this rate, nearly half the delta, home to 20 million people, will be wiped out by the end of this century.",
+    "Poorly regulated extraction has also proved lethal: a bridge weakened by sand mining collapsed in Portugal in 2001 as a bus passed over it, killing 70 people, while criminal \"sand mafias\" in India have killed dozens.",
+    "Scientists are experimenting with fly ash, shredded plastic, and recycled concrete, and academics like Mette Bendixen of the University of Colorado want the UN and WTO to establish monitoring programs.",
+    "For now, no one even knows exactly how much sand is being pulled from the earth, nor where, nor under what conditions."
+  ],
+  "questions": [
+    {
+      "question": "Which natural resource is used more than sand?",
+      "options": [
+        "Water",
+        "Wood",
+        "Oil",
+        "Coal"
+      ],
+      "answer": "Water"
+    },
+    {
+      "question": "Why is desert sand generally unsuitable for making concrete?",
+      "options": [
+        "Its grains are too smooth and round to lock together",
+        "It contains too much water to mix with cement",
+        "Its grains are too sharp and angular for concrete",
+        "It is too heavy for builders to transport"
+      ],
+      "answer": "Its grains are too smooth and round to lock together"
+    },
+    {
+      "question": "What does the article imply about global sand extraction despite efforts to develop replacements and monitoring programs?",
+      "options": [
+        "It remains difficult to manage because the amount, locations, and conditions of extraction are still unknown",
+        "It is now fully controlled because monitoring programs are already operating everywhere",
+        "It has become unnecessary because recycled concrete has replaced natural sand worldwide",
+        "It is no longer harmful because environmental restrictions have stopped river and seabed mining"
+      ],
+      "answer": "It remains difficult to manage because the amount, locations, and conditions of extraction are still unknown"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191108-why-the-world-is-running-out-of-sand"
+}

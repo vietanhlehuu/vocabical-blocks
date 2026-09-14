@@ -1,0 +1,57 @@
+{
+  "title": "Counting calories doesn't work. Try eating smarter instead",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Calorie counting rests on a tidy idea — energy in versus energy out — but it overlooks how differently our bodies process food. Sarah Berry, professor of nutrition at King's College London, calls this a \"huge expanding area of research,\" noting people metabolize the same food very differently. What we eat still matters, but so does when. Overweight and obese women lost more weight eating most of their calories at breakfast rather than in the evening, despite identical totals. In a small UK study, healthy but slightly overweight adults who delayed their first meal by 1.5 hours and moved their last meal up by 90 minutes took in less energy and lost body fat, even with the same access to food. Researchers connect this to circadian rhythms, an emerging field known as chrononutrition; researchers in Spain found that people who ate lunch earlier maintained a lower weight more easily than those who ate after 15:00, while snacking after 21:00 has been linked to high blood sugar and higher levels of bad cholesterol. How fast we eat counts too. In one study, participants ate ice cream in five minutes or savored it over 30 minutes; slower eating increased appetite-regulating gut hormones such as GLP-1, which weight-loss drugs like semaglutide mimic. The hormone cholecystokinin takes 15 minutes to rise, while GLP-1 and PYY peak after 30-60 minutes and stay elevated for three to five hours — which is why a post-meal sweet craving fades if you wait. Faster eaters also showed higher blood sugar, which over time can raise the risk of type 2 diabetes. Food structure matters as well: a handful of almonds carries about 160-170 calories, but partial chewing means absorbing fewer, ground almonds yield more energy than whole ones, and Berry says this helps explain why ultra-processed foods lead us to consume more calories. Still, there's considerable individual variation. In 2015, researchers found that blood glucose responses to identical meals differ widely between people, possibly because of different gut microbiota. In a recent study of more than 1,000 twins and unrelated adults, even identical twins showed varied blood fat, glucose, and insulin responses to the same food. That variation could pave the way for personalized nutrition, but Berry's general advice holds for everyone: eat more fiber, limit sugar, salt, and fat, and keep your diet varied with plenty of fruits and vegetables that nourish your microbes.",
+  "sentences": [
+    "Calorie counting rests on a tidy idea — energy in versus energy out — but it overlooks how differently our bodies process food.",
+    "Sarah Berry, professor of nutrition at King's College London, calls this a \"huge expanding area of research,\" noting people metabolize the same food very differently.",
+    "What we eat still matters, but so does when.",
+    "Overweight and obese women lost more weight eating most of their calories at breakfast rather than in the evening, despite identical totals.",
+    "In a small UK study, healthy but slightly overweight adults who delayed their first meal by 1.5 hours and moved their last meal up by 90 minutes took in less energy and lost body fat, even with the same access to food.",
+    "Researchers connect this to circadian rhythms, an emerging field known as chrononutrition; researchers in Spain found that people who ate lunch earlier maintained a lower weight more easily than those who ate after 15:00, while snacking after 21:00 has been linked to high blood sugar and higher levels of bad cholesterol.",
+    "How fast we eat counts too.",
+    "In one study, participants ate ice cream in five minutes or savored it over 30 minutes; slower eating increased appetite-regulating gut hormones such as GLP-1, which weight-loss drugs like semaglutide mimic.",
+    "The hormone cholecystokinin takes 15 minutes to rise, while GLP-1 and PYY peak after 30-60 minutes and stay elevated for three to five hours — which is why a post-meal sweet craving fades if you wait.",
+    "Faster eaters also showed higher blood sugar, which over time can raise the risk of type 2 diabetes.",
+    "Food structure matters as well: a handful of almonds carries about 160-170 calories, but partial chewing means absorbing fewer, ground almonds yield more energy than whole ones, and Berry says this helps explain why ultra-processed foods lead us to consume more calories.",
+    "Still, there's considerable individual variation.",
+    "In 2015, researchers found that blood glucose responses to identical meals differ widely between people, possibly because of different gut microbiota.",
+    "In a recent study of more than 1,000 twins and unrelated adults, even identical twins showed varied blood fat, glucose, and insulin responses to the same food.",
+    "That variation could pave the way for personalized nutrition, but Berry's general advice holds for everyone: eat more fiber, limit sugar, salt, and fat, and keep your diet varied with plenty of fruits and vegetables that nourish your microbes."
+  ],
+  "questions": [
+    {
+      "question": "What did the study show about women who ate most of their food at breakfast?",
+      "options": [
+        "They lost more weight than women who ate most of their food at night.",
+        "They gained more weight than women who ate most of their food at night.",
+        "They ate fewer total calories than women who ate most of their food at night.",
+        "They had the same weight loss as women who ate most of their food at night."
+      ],
+      "answer": "They lost more weight than women who ate most of their food at night."
+    },
+    {
+      "question": "What happened when adults delayed their first meal by 1.5 hours and ate their last meal 90 minutes earlier?",
+      "options": [
+        "They experienced a drop in body fat.",
+        "They gained body fat despite eating less often.",
+        "They developed higher blood sugar and bad cholesterol.",
+        "They consumed more total food because they had longer eating hours."
+      ],
+      "answer": "They experienced a drop in body fat."
+    },
+    {
+      "question": "What do the findings about identical meals and twins most strongly suggest about using calorie counting to guide nutrition?",
+      "options": [
+        "Calorie counting alone may not predict each person's response, so personalized nutrition could become useful.",
+        "Calorie counting can predict people's responses when they eat identical meals.",
+        "Identical twins always respond to the same food in exactly the same way.",
+        "Individual differences mean that general advice about fruits and vegetables is no longer useful."
+      ],
+      "answer": "Calorie counting alone may not predict each person's response, so personalized nutrition could become useful."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260320-counting-calories-doesnt-work-try-eating-smarter-instead"
+}

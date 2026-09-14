@@ -1,0 +1,31 @@
+{
+  "title": "The maps revealing urban heat stress",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Satellites (cameras in space) take pictures of cities. The pictures show which parts of a city are hot and which are cool. Parks, rivers, and white roads help keep cities cool during heatwaves (very hot days). In 2022, more than 20,000 people died of heat-related causes (because of very hot weather) in Europe. Last summer, land in Prague measured up to 45C (113F). One study found that places near a park are as much as 3C cooler. In Los Angeles, city officials painted hot streets with a special cool paint. This made the streets cooler by 1-2C. Scientists say cities need these maps to plan for more heatwaves.",
+  "sentences": [
+    "Satellites (cameras in space) take pictures of cities.",
+    "The pictures show which parts of a city are hot and which are cool.",
+    "Parks, rivers, and white roads help keep cities cool during heatwaves (very hot days).",
+    "In 2022, more than 20,000 people died of heat-related causes (because of very hot weather) in Europe.",
+    "Last summer, land in Prague measured up to 45C (113F).",
+    "One study found that places near a park are as much as 3C cooler.",
+    "In Los Angeles, city officials painted hot streets with a special cool paint.",
+    "This made the streets cooler by 1-2C.",
+    "Scientists say cities need these maps to plan for more heatwaves."
+  ],
+  "questions": [
+    {
+      "question": "What do parks and rivers help do during heatwaves?",
+      "options": [
+        "Keep cities cool",
+        "Make cities hotter",
+        "Measure heat-related deaths",
+        "Paint all city roads white"
+      ],
+      "answer": "Keep cities cool"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230706-the-simple-ways-cities-can-adapt-to-heatwaves"
+}

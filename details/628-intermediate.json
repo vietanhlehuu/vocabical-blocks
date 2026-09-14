@@ -1,0 +1,42 @@
+{
+  "title": "Why the US military is listening to shrimp",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Military sonar is thought to be one factor in whale strandings, confusing the animals until they beach themselves. So researchers at the US military research agency Darpa are trying something different through a project called Persistent Aquatic Living Sensors (Pals): listening to natural ocean sounds instead of blasting artificial pings. Several teams are involved. At Florida Atlantic University, Laurent Cherubin's team studies goliath groupers, fish that can weigh up to 300kg (660lb). A grouper booms at any intruder on its territory, and the call can be detected from 800m (2,640ft) away. But not every boom means danger, so machine-learning algorithms separate alert calls from courtship sounds. Raytheon's approach works more like regular sonar, but it uses the snaps of pistol shrimp instead of artificial signals. A shrimp colony is never quiet, and thousands of snaps can happen per minute, which makes picking out echoes hard. An expert at the thinktank RUSI, Sidharth Kaushal, is doubtful, since earlier efforts to use bioluminescent plankton came to nothing during the Cold War. Still, Pals completed its first phase, and Adornato hopes to carry out field testing in 2023.",
+  "sentences": [
+    "Military sonar is thought to be one factor in whale strandings, confusing the animals until they beach themselves.",
+    "So researchers at the US military research agency Darpa are trying something different through a project called Persistent Aquatic Living Sensors (Pals): listening to natural ocean sounds instead of blasting artificial pings.",
+    "Several teams are involved.",
+    "At Florida Atlantic University, Laurent Cherubin's team studies goliath groupers, fish that can weigh up to 300kg (660lb).",
+    "A grouper booms at any intruder on its territory, and the call can be detected from 800m (2,640ft) away.",
+    "But not every boom means danger, so machine-learning algorithms separate alert calls from courtship sounds.",
+    "Raytheon's approach works more like regular sonar, but it uses the snaps of pistol shrimp instead of artificial signals.",
+    "A shrimp colony is never quiet, and thousands of snaps can happen per minute, which makes picking out echoes hard.",
+    "An expert at the thinktank RUSI, Sidharth Kaushal, is doubtful, since earlier efforts to use bioluminescent plankton came to nothing during the Cold War.",
+    "Still, Pals completed its first phase, and Adornato hopes to carry out field testing in 2023."
+  ],
+  "questions": [
+    {
+      "question": "What does the Pals project listen to instead of using sonar?",
+      "options": [
+        "Sea animals",
+        "Underwater radio signals",
+        "Sounds from ships",
+        "Weather reports"
+      ],
+      "answer": "Sea animals"
+    },
+    {
+      "question": "Why does the grouper research team use machine-learning algorithms to study the fish's calls?",
+      "options": [
+        "To separate alert calls from courtship sounds",
+        "To make the fish produce louder calls",
+        "To measure the weight of each fish",
+        "To teach the fish to avoid ships"
+      ],
+      "answer": "To separate alert calls from courtship sounds"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220616-the-new-sonar-built-from-sealife-noises"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "The number glitch that can lead to catastrophe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A simple software bug has destroyed rockets, lost space probes, and killed people: when a computer tries to store a number bigger than its memory slot allows, the value \"rolls over\" — a phenomenon known as integer overflow. The most famous case is the first flight of the European Space Agency's Ariane 5 rocket on 4 June 1996, which ended after 39 seconds in an explosion costing an estimated $370m (£240m). Software left over from the older Ariane 4 captured an unexpectedly high sideways velocity that the newer rocket's 16-bit system, capped at 32,767, couldn't handle, triggering self-destruct. The pattern repeats. Nasa suspects an integer limit ended contact with the Deep Impact probe in 2013, and the FAA warned that Boeing 787 control units could enter a failsafe mode — shutting down engines, even mid-flight — after 248 days, because that span in hundredths of a second equals 2,147,483,647, the maximum of a 32-bit signed register. In 1991, a similar error made a Patriot battery scan airspace over 500 meters from an incoming Scud traveling at 1.7km/s during the Gulf War; the missile hit a US Army barracks, killing 28 soldiers and injuring 98 people. Lighter cases abound: Gandhi turned strangely hostile in Civilization, and Gangnam Style maxed out YouTube's counter at the same 2,147,483,647 figure before YouTube raised its ceiling past nine quintillion. Such limits reflect old assumptions about cheap storage and efficiency — \"we are always approximating reality,\" as Bill Scherlis of Carnegie Mellon puts it. Y2K itself was largely considered a damp squib, but similar glitches followed: twelve years later, Sweden's 105-year-old Anna Eriksson received a pre-school invitation meant for babies born in 2007, and millions of German cards became unusable on New Year's Day 2010. Now fears loom again on 19 January 2038, when many computers' date registers will overflow. Cambridge's Markus Kuhn thinks industry preparedness makes 2038 less worrying than Y2K, though William Porquet frets about neglected legacy systems failing unpredictably. For Scherlis, the trade-off between precision and efficiency is \"with us forever.\"",
+  "sentences": [
+    "A simple software bug has destroyed rockets, lost space probes, and killed people: when a computer tries to store a number bigger than its memory slot allows, the value \"rolls over\" — a phenomenon known as integer overflow.",
+    "The most famous case is the first flight of the European Space Agency's Ariane 5 rocket on 4 June 1996, which ended after 39 seconds in an explosion costing an estimated $370m (£240m).",
+    "Software left over from the older Ariane 4 captured an unexpectedly high sideways velocity that the newer rocket's 16-bit system, capped at 32,767, couldn't handle, triggering self-destruct.",
+    "The pattern repeats.",
+    "Nasa suspects an integer limit ended contact with the Deep Impact probe in 2013, and the FAA warned that Boeing 787 control units could enter a failsafe mode — shutting down engines, even mid-flight — after 248 days, because that span in hundredths of a second equals 2,147,483,647, the maximum of a 32-bit signed register.",
+    "In 1991, a similar error made a Patriot battery scan airspace over 500 meters from an incoming Scud traveling at 1.7km/s during the Gulf War; the missile hit a US Army barracks, killing 28 soldiers and injuring 98 people.",
+    "Lighter cases abound: Gandhi turned strangely hostile in Civilization, and Gangnam Style maxed out YouTube's counter at the same 2,147,483,647 figure before YouTube raised its ceiling past nine quintillion.",
+    "Such limits reflect old assumptions about cheap storage and efficiency — \"we are always approximating reality,\" as Bill Scherlis of Carnegie Mellon puts it.",
+    "Y2K itself was largely considered a damp squib, but similar glitches followed: twelve years later, Sweden's 105-year-old Anna Eriksson received a pre-school invitation meant for babies born in 2007, and millions of German cards became unusable on New Year's Day 2010.",
+    "Now fears loom again on 19 January 2038, when many computers' date registers will overflow.",
+    "Cambridge's Markus Kuhn thinks industry preparedness makes 2038 less worrying than Y2K, though William Porquet frets about neglected legacy systems failing unpredictably.",
+    "For Scherlis, the trade-off between precision and efficiency is \"with us forever.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened to Europe's Ariane 5 rocket in 1996?",
+      "options": [
+        "It blew up 39 seconds after launch.",
+        "It landed safely after 248 days.",
+        "It lost contact with a space probe.",
+        "It threatened nuclear war in a game."
+      ],
+      "answer": "It blew up 39 seconds after launch."
+    },
+    {
+      "question": "Why did the Ariane 5 rocket's self-destruct program start during its first flight?",
+      "options": [
+        "Its reused software received a sideways speed value that was too high to handle.",
+        "Four scientific satellites made the rocket too heavy to launch.",
+        "Its engines shut down after a counter reached 248 days.",
+        "A missile traveling at 1.7km/s struck the rocket."
+      ],
+      "answer": "Its reused software received a sideways speed value that was too high to handle."
+    },
+    {
+      "question": "Which statement best captures the article's qualified comparison between the 2038 date problem and Y2K?",
+      "options": [
+        "Industry preparedness may make 2038 less worrying than Y2K, but neglected legacy systems could still fail unpredictably.",
+        "The 2038 problem is certain to be more destructive than Y2K because all computers use the same date register.",
+        "Y2K was completely harmless, so future date-register overflows are no longer a serious concern.",
+        "Experts agree that replacing every old computer is the only way to prevent the 2038 problem."
+      ],
+      "answer": "Industry preparedness may make 2038 less worrying than Y2K, but neglected legacy systems could still fail unpredictably."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150505-the-numbers-that-lead-to-disaster"
+}

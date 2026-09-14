@@ -1,0 +1,53 @@
+{
+  "title": "Parasites and Staphylococcus: How hygienic are public swimming pools really?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Public pools can harbor far more than swimmers realize. Over the past 25 years, they've been the most common setting for waterborne intestinal disease outbreaks in England and Wales, with Cryptosporidium as the leading culprit — a parasite causing stomach illness that can linger up to two weeks, with roughly 40% of sufferers relapsing after recovery. Jackie Knee of the London School of Hygiene and Tropical Medicine notes such illnesses usually clear up on their own, though young children, the elderly, and immunocompromised people face greater danger. How much water we swallow matters: a 2017 Ohio study testing 549 swimmers found adults ingest around 21 mL per hour, children about 49 mL. Researchers who sampled six pools weekly over 10 weeks in summer 2017 detected Cryptosporidium in 20% of samples, mostly during busy school-holiday periods. The parasite is exceptionally chlorine-tolerant — surviving over a week at normal levels because it wraps itself into a protective spore — though operators can respond to accidents with filtration or super chlorination. Other threats include Staphylococcus skin infections, swimmer's ear, fungal infections in changing rooms, rare blindness-causing acanthamoeba eye infections, and legionella, which causes Legionnaires disease when inhaled. Most outbreaks, however, are rare thanks to chlorine disinfection — first used in a US pool at Brown University in Rhode Island in 1903. That unmistakable \"chlorine smell\" is actually chloramine, formed when chlorine reacts with ammonia from urine and sweat; inhaling it irritates throats and eyes, and limited research hints lifeguards and swim teachers could face raised asthma risk. Regulations vary — the UK relies on the Health and Safety at Work Act, while CDC guidance in the US is voluntary. Still, Knee and Stuart Khan of the University of Sydney both conclude that swimming's health and social benefits outweigh infection risk — provided everyone showers first.",
+  "sentences": [
+    "Public pools can harbor far more than swimmers realize.",
+    "Over the past 25 years, they've been the most common setting for waterborne intestinal disease outbreaks in England and Wales, with Cryptosporidium as the leading culprit — a parasite causing stomach illness that can linger up to two weeks, with roughly 40% of sufferers relapsing after recovery.",
+    "Jackie Knee of the London School of Hygiene and Tropical Medicine notes such illnesses usually clear up on their own, though young children, the elderly, and immunocompromised people face greater danger.",
+    "How much water we swallow matters: a 2017 Ohio study testing 549 swimmers found adults ingest around 21 mL per hour, children about 49 mL.",
+    "Researchers who sampled six pools weekly over 10 weeks in summer 2017 detected Cryptosporidium in 20% of samples, mostly during busy school-holiday periods.",
+    "The parasite is exceptionally chlorine-tolerant — surviving over a week at normal levels because it wraps itself into a protective spore — though operators can respond to accidents with filtration or super chlorination.",
+    "Other threats include Staphylococcus skin infections, swimmer's ear, fungal infections in changing rooms, rare blindness-causing acanthamoeba eye infections, and legionella, which causes Legionnaires disease when inhaled.",
+    "Most outbreaks, however, are rare thanks to chlorine disinfection — first used in a US pool at Brown University in Rhode Island in 1903.",
+    "That unmistakable \"chlorine smell\" is actually chloramine, formed when chlorine reacts with ammonia from urine and sweat; inhaling it irritates throats and eyes, and limited research hints lifeguards and swim teachers could face raised asthma risk.",
+    "Regulations vary — the UK relies on the Health and Safety at Work Act, while CDC guidance in the US is voluntary.",
+    "Still, Knee and Stuart Khan of the University of Sydney both conclude that swimming's health and social benefits outweigh infection risk — provided everyone showers first."
+  ],
+  "questions": [
+    {
+      "question": "What is the biggest problem in pool water?",
+      "options": [
+        "A parasite called Cryptosporidium",
+        "Skin infections",
+        "Swimmer's ear",
+        "Chlorine"
+      ],
+      "answer": "A parasite called Cryptosporidium"
+    },
+    {
+      "question": "Why can Cryptosporidium spread in swimming pools even when normal chlorine treatment is used?",
+      "options": [
+        "It survives normal chlorine treatment for more than a week.",
+        "It grows faster when swimmers shower before entering the pool.",
+        "It is spread mainly by breathing in pool water.",
+        "It can live only in pools that have no ventilation."
+      ],
+      "answer": "It survives normal chlorine treatment for more than a week."
+    },
+    {
+      "question": "Which statement best reflects the article’s overall conclusion about swimming, despite the risks described?",
+      "options": [
+        "Swimming's health and social benefits outweigh the infection risk when people shower before swimming.",
+        "Swimming should be avoided because chlorine cannot eliminate every infection risk.",
+        "Swimming is safe for everyone because pool-related outbreaks are impossible after disinfection.",
+        "The infection risks of swimming are greater than its benefits, especially for healthy adults."
+      ],
+      "answer": "Swimming's health and social benefits outweigh the infection risk when people shower before swimming."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250630-how-hygienic-are-public-swimming-pools-really"
+}

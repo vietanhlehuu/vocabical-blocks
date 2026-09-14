@@ -1,0 +1,43 @@
+{
+  "title": "It's so hot, heatwaves are underwater",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The ocean is having its own heatwave. According to the World Meteorological Organization, June and the first few days of July were hotter than any others in recorded history. Records fell on land and in the water. Global sea surface temperatures were higher than in any previous June on record, and in the first week of August the daily global average reached 20.96C (69.73F), beating a 2016 record. Water near Florida was especially warm, and scientists have been tracking a large marine heatwave off the west coast of the US and Canada since it formed in May. Along the coasts of southern Spain and North Africa, temperatures were 2-4C above normal for this time of year, with some spots 5C higher. Carlo Buontempo, director of the Copernicus Climate Change Service, called the North Atlantic situation \"truly unprecedented\", though scientists are still working out its full causes. Long-term warming from greenhouse gases is a key factor; about 90% of the extra heat from human-caused climate change is stored in the ocean. The growing El Nino pattern may add more heat worldwide. Experts worry because marine heatwaves can kill fish and coral, help invasive species spread, and hurt fisheries and weather patterns. Oceanographer Karina von Schuckmann warned that even if humans stopped putting CO2 into the air tomorrow, the oceans would keep warming for many years.",
+  "sentences": [
+    "The ocean is having its own heatwave.",
+    "According to the World Meteorological Organization, June and the first few days of July were hotter than any others in recorded history.",
+    "Records fell on land and in the water.",
+    "Global sea surface temperatures were higher than in any previous June on record, and in the first week of August the daily global average reached 20.96C (69.73F), beating a 2016 record.",
+    "Water near Florida was especially warm, and scientists have been tracking a large marine heatwave off the west coast of the US and Canada since it formed in May.",
+    "Along the coasts of southern Spain and North Africa, temperatures were 2-4C above normal for this time of year, with some spots 5C higher.",
+    "Carlo Buontempo, director of the Copernicus Climate Change Service, called the North Atlantic situation \"truly unprecedented\", though scientists are still working out its full causes.",
+    "Long-term warming from greenhouse gases is a key factor; about 90% of the extra heat from human-caused climate change is stored in the ocean.",
+    "The growing El Nino pattern may add more heat worldwide.",
+    "Experts worry because marine heatwaves can kill fish and coral, help invasive species spread, and hurt fisheries and weather patterns.",
+    "Oceanographer Karina von Schuckmann warned that even if humans stopped putting CO2 into the air tomorrow, the oceans would keep warming for many years."
+  ],
+  "questions": [
+    {
+      "question": "What was the average global sea surface temperature in early August?",
+      "options": [
+        "20.16C (68.29F)",
+        "20.96C (69.73F)",
+        "21.96C (71.53F)",
+        "19.96C (67.93F)"
+      ],
+      "answer": "20.96C (69.73F)"
+    },
+    {
+      "question": "What did Karina von Schuckmann warn would happen even if humans stopped putting CO2 into the air tomorrow?",
+      "options": [
+        "The oceans would immediately become cooler.",
+        "The oceans would keep warming for many years.",
+        "All marine heatwaves would end within one week.",
+        "The oceans would stop storing extra heat."
+      ],
+      "answer": "The oceans would keep warming for many years."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230720-theres-a-heatwave-in-the-sea-and-scientists-are-worried"
+}

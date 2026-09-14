@@ -1,0 +1,58 @@
+{
+  "title": "The remarkable ways animals understand numbers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Human beings are unusually good with numbers, but we didn't invent the skill. As Andreas Nieder, professor at the University of Tübingen, argues, our capacity to process quantity is rooted in biological ancestry rather than language, and it appears across a surprising range of creatures because it aids survival. Representing numbers helps animals exploit food sources, hunt, avoid predators, navigate, and manage social life. Single-celled bacteria were doing quantitative work long before animals evolved. The marine bacterium Vibrio fischeri secretes signaling molecules whose concentration rises with cell number; once a threshold called a \"quorum\" is reached, every cell glows simultaneously — quorum sensing, which all bacteria use. Japanese ants relocate their colony only once a defined number of ants are present at the new site. Honeybees, as Marie Dacke and Mandyam Srinivasan showed in 2008, count landmarks to gauge distance to food, even when the spatial layout changes. A field mouse facing ant groups of different sizes surprisingly goes for less — preferring five ants over 15 or 30, apparently to avoid getting bitten. Wolf packs show an optimal hunting size: capture success for elk levels off at two to six wolves, while bison demand nine to 13. Black-capped chickadees encode threat level in the number of \"dee\" notes in their alarm calls — two for a rather harmless great gray owl, four for the agile pygmy owl. Group comparisons also decide conflicts: Karen McComb's playback study at Serengeti National Park found lionesses approach intruders only when they outnumber them, with five or more defenders willing to take on three outsiders. Chimpanzees observed by Michael Wilson's team at Harvard behave like military strategists, following Lanchester's \"square law\" and entering contests only when they outnumber opponents by a factor of at least 1.5. Numbers shape reproduction too. Male mealworm beetles guard females longer the more rivals they previously met, and males of several species adjust their sperm based on how many competitors they smell. American coots appear able to count their own eggs and reject parasitic ones, while female cowbirds monitor host nests day by day, timing their laying so their chicks hatch within the host's incubation window — cowbird eggs need exactly 12 days — and even retaliating mafia-style against hosts that destroy their eggs. Whether numerical competence arose in a shared ancestor or evolved separately on different branches, Nieder concludes, it is clearly an adaptive trait.",
+  "sentences": [
+    "Human beings are unusually good with numbers, but we didn't invent the skill.",
+    "As Andreas Nieder, professor at the University of Tübingen, argues, our capacity to process quantity is rooted in biological ancestry rather than language, and it appears across a surprising range of creatures because it aids survival.",
+    "Representing numbers helps animals exploit food sources, hunt, avoid predators, navigate, and manage social life.",
+    "Single-celled bacteria were doing quantitative work long before animals evolved.",
+    "The marine bacterium Vibrio fischeri secretes signaling molecules whose concentration rises with cell number; once a threshold called a \"quorum\" is reached, every cell glows simultaneously — quorum sensing, which all bacteria use.",
+    "Japanese ants relocate their colony only once a defined number of ants are present at the new site.",
+    "Honeybees, as Marie Dacke and Mandyam Srinivasan showed in 2008, count landmarks to gauge distance to food, even when the spatial layout changes.",
+    "A field mouse facing ant groups of different sizes surprisingly goes for less — preferring five ants over 15 or 30, apparently to avoid getting bitten.",
+    "Wolf packs show an optimal hunting size: capture success for elk levels off at two to six wolves, while bison demand nine to 13.",
+    "Black-capped chickadees encode threat level in the number of \"dee\" notes in their alarm calls — two for a rather harmless great gray owl, four for the agile pygmy owl.",
+    "Group comparisons also decide conflicts: Karen McComb's playback study at Serengeti National Park found lionesses approach intruders only when they outnumber them, with five or more defenders willing to take on three outsiders.",
+    "Chimpanzees observed by Michael Wilson's team at Harvard behave like military strategists, following Lanchester's \"square law\" and entering contests only when they outnumber opponents by a factor of at least 1.5.",
+    "Numbers shape reproduction too.",
+    "Male mealworm beetles guard females longer the more rivals they previously met, and males of several species adjust their sperm based on how many competitors they smell.",
+    "American coots appear able to count their own eggs and reject parasitic ones, while female cowbirds monitor host nests day by day, timing their laying so their chicks hatch within the host's incubation window — cowbird eggs need exactly 12 days — and even retaliating mafia-style against hosts that destroy their eggs.",
+    "Whether numerical competence arose in a shared ancestor or evolved separately on different branches, Nieder concludes, it is clearly an adaptive trait."
+  ],
+  "questions": [
+    {
+      "question": "What do bees count to find food?",
+      "options": [
+        "Landmarks",
+        "Neighbors",
+        "Ants",
+        "Wolves"
+      ],
+      "answer": "Landmarks"
+    },
+    {
+      "question": "Why do field mice choose groups of five ants instead of groups of 15 or 30?",
+      "options": [
+        "Because larger groups are more likely to bite them",
+        "Because larger groups would provide too little food",
+        "Because they cannot distinguish groups larger than five",
+        "Because larger groups would be harder for them to carry"
+      ],
+      "answer": "Because larger groups are more likely to bite them"
+    },
+    {
+      "question": "What does Nieder's conclusion imply about numerical competence in animals, given that it may have arisen either from a shared ancestor or independently on different evolutionary branches?",
+      "options": [
+        "It is clearly an adaptive trait, whether it evolved once or several times",
+        "It is useful only in animals that descended directly from humans",
+        "It must have evolved independently because bacteria cannot use numbers",
+        "It is mainly a language skill that animals learned from one another"
+      ],
+      "answer": "It is clearly an adaptive trait, whether it evolved once or several times"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200907-the-remarkable-ways-animals-understand-numbers"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "What really causes migraine?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Migraine affects more than 1.2 billion people and is the second most prevalent cause of disability worldwide, yet researchers say it remains among the most poorly understood neurological disorders. Its research history is tangled in stigma: from the 18th-19th centuries it was dismissed as a \"feminine whim,\" and while three-quarters of patients are female, funding has lagged far behind other conditions. In the UK, a 44-year-old with migraine costs the government £19,823 ($27,300) extra per year, adding up to £12bn ($17bn) annually for the public economy. One conceptual shift now underway involves triggers. Growing evidence suggests many supposed triggers — chocolate cravings, sensitivity to perfume or light — may be early symptoms rather than causes; brain scans show patients who blame light were biologically primed to notice it before their pain began. Genetics point the same direction: twin studies suggest heritability, with inherited genes involved in an estimated 30-60% of cases. Dale Nyholt's 2022 comparison of 100,000 migraine patients against 770,000 controls identified 123 associated DNA variants, though he suspects there are thousands, and none are yet useful for designing medication. The old theory that dilated blood vessels cause attacks has weakened — they're involved, but possibly as symptom rather than cause. The leading idea is cortical spreading depression: a slow electrical wave moving across the cortex, which scientists caught in real time in March 2025 through 95 electrodes in a 32-year-old surgical patient, spreading for 80 minutes. Other work implicates the meninges' immune cells and the hypothalamus. Meanwhile, CGRP-targeting drugs have delivered real relief: in an October 2025 study of over 570 patients treated for a year, 70% achieved a 75% reduction in attack frequency and about 23% became attack-free. Still, as Amynah Pradhan puts it, \"We're just scraping the surface.\"",
+  "sentences": [
+    "Migraine affects more than 1.2 billion people and is the second most prevalent cause of disability worldwide, yet researchers say it remains among the most poorly understood neurological disorders.",
+    "Its research history is tangled in stigma: from the 18th-19th centuries it was dismissed as a \"feminine whim,\" and while three-quarters of patients are female, funding has lagged far behind other conditions.",
+    "In the UK, a 44-year-old with migraine costs the government £19,823 ($27,300) extra per year, adding up to £12bn ($17bn) annually for the public economy.",
+    "One conceptual shift now underway involves triggers.",
+    "Growing evidence suggests many supposed triggers — chocolate cravings, sensitivity to perfume or light — may be early symptoms rather than causes; brain scans show patients who blame light were biologically primed to notice it before their pain began.",
+    "Genetics point the same direction: twin studies suggest heritability, with inherited genes involved in an estimated 30-60% of cases.",
+    "Dale Nyholt's 2022 comparison of 100,000 migraine patients against 770,000 controls identified 123 associated DNA variants, though he suspects there are thousands, and none are yet useful for designing medication.",
+    "The old theory that dilated blood vessels cause attacks has weakened — they're involved, but possibly as symptom rather than cause.",
+    "The leading idea is cortical spreading depression: a slow electrical wave moving across the cortex, which scientists caught in real time in March 2025 through 95 electrodes in a 32-year-old surgical patient, spreading for 80 minutes.",
+    "Other work implicates the meninges' immune cells and the hypothalamus.",
+    "Meanwhile, CGRP-targeting drugs have delivered real relief: in an October 2025 study of over 570 patients treated for a year, 70% achieved a 75% reduction in attack frequency and about 23% became attack-free.",
+    "Still, as Amynah Pradhan puts it, \"We're just scraping the surface.\""
+  ],
+  "questions": [
+    {
+      "question": "What can happen during a migraine attack?",
+      "options": [
+        "People may feel sick or very tired.",
+        "Doctors always know why it happens.",
+        "Everyone sees the same bright lights.",
+        "The attack lasts only a few seconds."
+      ],
+      "answer": "People may feel sick or very tired."
+    },
+    {
+      "question": "What does newer research suggest about chocolate or perfume and migraine attacks?",
+      "options": [
+        "They reliably prevent an attack from happening.",
+        "They may be early signs that an attack has already started.",
+        "They cause every migraine in people with inherited genes.",
+        "They matter only after the painful part of an attack ends."
+      ],
+      "answer": "They may be early signs that an attack has already started."
+    },
+    {
+      "question": "Which statement best explains the changing view of migraine triggers described in the advanced summary?",
+      "options": [
+        "Most supposed triggers are harmless preferences that have no connection to brain activity.",
+        "Light sensitivity and chocolate cravings are causes only when blood vessels are dilated.",
+        "Some things people call triggers, such as light sensitivity or chocolate cravings, may be early symptoms of brain changes rather than causes of the attack.",
+        "Researchers now agree that every migraine attack begins with a single food or smell."
+      ],
+      "answer": "Some things people call triggers, such as light sensitivity or chocolate cravings, may be early symptoms of brain changes rather than causes of the attack."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260127-what-really-causes-migraines"
+}

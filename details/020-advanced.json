@@ -1,0 +1,51 @@
+{
+  "title": "Satellite killers: What a war in space might look like",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The first strike of the Russia-Ukraine war wasn't tanks rolling across a border — it was a cyberattack. Around 03:00 on 24 February 2022, thousands of satellite modems across Ukraine and Central Europe went offline hours before the invasion, an attack attributed to the Russian state and intended, per Kari Bingen of CSIS, to degrade Ukrainian military and government communications. Space has remained largely untouched in modern conflict, but it is now openly contested, with a $626bn (£479bn) space economy at stake. In early February it emerged that two Russian satellites, Luch-1 and Luch-2, have likely intercepted communications from at least a dozen European satellites since 2022, making close approaches to elderly geostationary assets like Intelsat 39 — behavior Juliana Suess of RUSI reads as a decade-long pattern of testing boundaries within Russia's hybrid warfare. The toolkit of counterspace weapons runs from cyberattacks and prolific jamming and spoofing (Bingen notes you can buy a low-powered GPS jammer off eBay) to lasers, EMPs, and kinetic missiles. China's 2007 test against a dead weather satellite seeded debris predicted to persist for seven decades; the US responded publicly with Operation Burnt Frost in 2008, India has demonstrated similar capability, and Russia destroyed a satellite as recently as November 2021. The gravest scenario is Cosmos 2553, launched weeks before the invasion, which the US announced could be part of a program for a space-based nuclear weapon — one that might wipe out networks like Starlink and trigger the Kessler Syndrome, though Suess argues no nuclear-armed satellite currently orbits and use would be a \"last straw.\" Looking ahead, China is advancing fast, while Japan, France, India, and Germany are building small \"bodyguard\" satellites; Chinese research even suggests 935 synchronized jammers could block Starlink over an area roughly the size of Taiwan. For Suess, the danger of miscalculation will only increase: after any satellite break-up, the question will inevitably be whether it was deliberate, malicious interference or an accident.",
+  "sentences": [
+    "The first strike of the Russia-Ukraine war wasn't tanks rolling across a border — it was a cyberattack.",
+    "Around 03:00 on 24 February 2022, thousands of satellite modems across Ukraine and Central Europe went offline hours before the invasion, an attack attributed to the Russian state and intended, per Kari Bingen of CSIS, to degrade Ukrainian military and government communications.",
+    "Space has remained largely untouched in modern conflict, but it is now openly contested, with a $626bn (£479bn) space economy at stake.",
+    "In early February it emerged that two Russian satellites, Luch-1 and Luch-2, have likely intercepted communications from at least a dozen European satellites since 2022, making close approaches to elderly geostationary assets like Intelsat 39 — behavior Juliana Suess of RUSI reads as a decade-long pattern of testing boundaries within Russia's hybrid warfare.",
+    "The toolkit of counterspace weapons runs from cyberattacks and prolific jamming and spoofing (Bingen notes you can buy a low-powered GPS jammer off eBay) to lasers, EMPs, and kinetic missiles.",
+    "China's 2007 test against a dead weather satellite seeded debris predicted to persist for seven decades; the US responded publicly with Operation Burnt Frost in 2008, India has demonstrated similar capability, and Russia destroyed a satellite as recently as November 2021.",
+    "The gravest scenario is Cosmos 2553, launched weeks before the invasion, which the US announced could be part of a program for a space-based nuclear weapon — one that might wipe out networks like Starlink and trigger the Kessler Syndrome, though Suess argues no nuclear-armed satellite currently orbits and use would be a \"last straw.\"",
+    "Looking ahead, China is advancing fast, while Japan, France, India, and Germany are building small \"bodyguard\" satellites; Chinese research even suggests 935 synchronized jammers could block Starlink over an area roughly the size of Taiwan.",
+    "For Suess, the danger of miscalculation will only increase: after any satellite break-up, the question will inevitably be whether it was deliberate, malicious interference or an accident."
+  ],
+  "questions": [
+    {
+      "question": "What happened to many satellite modems on 24 February 2022?",
+      "options": [
+        "They went offline.",
+        "They were moved to a new orbit.",
+        "They began sending stronger signals.",
+        "They were repaired by European countries."
+      ],
+      "answer": "They went offline."
+    },
+    {
+      "question": "According to Kari Bingen, what was the main purpose of the cyberattack on the commercial satellite system?",
+      "options": [
+        "To improve Ukrainian communications.",
+        "To weaken Ukrainian communications.",
+        "To repair damaged European satellites.",
+        "To test a new weather satellite."
+      ],
+      "answer": "To weaken Ukrainian communications."
+    },
+    {
+      "question": "What uncertainty does Juliana Suess say will become more serious after a satellite breaks apart?",
+      "options": [
+        "Whether the debris will remain in orbit for seven decades.",
+        "Whether China or the US will launch the next satellite.",
+        "Whether the breakup was deliberate interference or an accident.",
+        "Whether small guardian satellites can protect every network."
+      ],
+      "answer": "Whether the breakup was deliberate interference or an accident."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260730-satellite-killers-what-a-war-in-space-might-look-like"
+}

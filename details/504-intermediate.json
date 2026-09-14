@@ -1,0 +1,40 @@
+{
+  "title": "How decades-old PCs run space missions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some of the most famous space missions have lasted far longer than anyone planned, and keeping them alive takes surprising work with old technology. Europe's four Cluster satellites were destroyed in 1996 when their Ariane 5 rocket exploded just 39 seconds after launch, but replacement satellites named Rumba, Salsa, Samba, and Tango have now spent 23 years in orbit — even though they were designed for only three. Their batteries began to fail after about six years, so controllers shut the satellites down and reboot them twice a year when they pass into Earth's shadow. Other missions faced similar trouble. Engineers at Airbus slowed the reaction wheels on the XMM-Newton telescope in 2013, and it is still healthy. When a wheel failure sent the Integral observatory spinning out of control in 2021, a team with only three hours of power left managed to save it. At Mars, engineers reused old Rosetta software so Mars Express could fly without failing gyroscopes, winning an extension until 2028. Nasa's Odyssey has finished 95,000 orbits, and the Voyager probes, launched in 1977, still send data from beyond the Solar System.",
+  "sentences": [
+    "Some of the most famous space missions have lasted far longer than anyone planned, and keeping them alive takes surprising work with old technology.",
+    "Europe's four Cluster satellites were destroyed in 1996 when their Ariane 5 rocket exploded just 39 seconds after launch, but replacement satellites named Rumba, Salsa, Samba, and Tango have now spent 23 years in orbit — even though they were designed for only three.",
+    "Their batteries began to fail after about six years, so controllers shut the satellites down and reboot them twice a year when they pass into Earth's shadow.",
+    "Other missions faced similar trouble.",
+    "Engineers at Airbus slowed the reaction wheels on the XMM-Newton telescope in 2013, and it is still healthy.",
+    "When a wheel failure sent the Integral observatory spinning out of control in 2021, a team with only three hours of power left managed to save it.",
+    "At Mars, engineers reused old Rosetta software so Mars Express could fly without failing gyroscopes, winning an extension until 2028.",
+    "Nasa's Odyssey has finished 95,000 orbits, and the Voyager probes, launched in 1977, still send data from beyond the Solar System."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the Cluster satellites' batteries?",
+      "options": [
+        "They stopped working.",
+        "They became stronger.",
+        "They were replaced every month.",
+        "They worked without problems."
+      ],
+      "answer": "They stopped working."
+    },
+    {
+      "question": "Why do controllers shut the Cluster satellites down and reboot them twice a year?",
+      "options": [
+        "Their batteries began to fail, and the satellites pass into Earth's shadow.",
+        "The satellites need new names whenever they enter sunlight.",
+        "Their rocket engines must be tested before every orbit.",
+        "The satellites can only communicate with Earth during winter."
+      ],
+      "answer": "Their batteries began to fail, and the satellites pass into Earth's shadow."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230815-the-ancient-tech-keeping-space-missions-alive"
+}

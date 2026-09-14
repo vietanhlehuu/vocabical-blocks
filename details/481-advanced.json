@@ -1,0 +1,53 @@
+{
+  "title": "Bornholm: The Danish island aiming for zero waste",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Bornholm, a diamond-shaped island of 40,000 people in the Baltic Sea, has pledged to go zero waste: by 2032, nothing it throws away will be burned or landfilled. The idea came from Jens Hjul-Nielsen, head of the island's waste authority BOFA, who was tired of asking Copenhagen for help and wanted Bornholm to offer a solution instead. The timing works because the island's incinerator, which burns nearly everything that can't be recycled, reaches the end of its life in 2032. The challenge is steep: Danes are among the world's biggest waste producers, and Denmark's 23 incinerators feed a \"waste-to-energy\" system that once looked green but still emits greenhouse gases — a problem for the country's goal of cutting emissions 70% by 2030, which is why the government wants to reduce incineration by a third by 2030. On Bornholm, about 70% of the 80,000 tonnes BOFA receives annually is recycled, roughly 25% is burned, and 5%, mostly toxic material, goes to landfill. The island is betting on organic waste: project manager David Christensen is piloting compostable diapers made from cellulose, shredded with garden waste and brewery grains and heated to 70C (158F) to sanitize them; after just 10 days they become potentially farm-safe compost, versus the usual 10 to 12 months. A 20-meter biogas plant turns some of the island's pig waste — 500,000 pigs are slaughtered yearly — into gas for heating and electricity, processing 120,000 tonnes of organic waste and powering nearly a fifth of homes; it wants to quadruple in size, though some residents worry that locks in animal farming. Culture matters too: Lene Green Olssen's second-hand shop is nearly fully booked, and her giveaway Facebook group has grown to 12,800 members in five years — about half the island's adults. There are real limits: the island lacks scale to recycle locally beyond metal, ships categories to Denmark, Germany and Sweden, and depends on producers redesigning multi-material products like shampoo bottles made of four or five plastics. Expert Paul Connett, who has campaigned in over 69 countries, thinks Bornholm can confidently reach an 80% recycling rate with standard techniques, but says \"a community cannot get to zero waste alone\" — the last 20% requires industrial redesign. For mayor Jacob Trøst, ambition itself is the point: aim for the stars to hit the treetops.",
+  "sentences": [
+    "Bornholm, a diamond-shaped island of 40,000 people in the Baltic Sea, has pledged to go zero waste: by 2032, nothing it throws away will be burned or landfilled.",
+    "The idea came from Jens Hjul-Nielsen, head of the island's waste authority BOFA, who was tired of asking Copenhagen for help and wanted Bornholm to offer a solution instead.",
+    "The timing works because the island's incinerator, which burns nearly everything that can't be recycled, reaches the end of its life in 2032.",
+    "The challenge is steep: Danes are among the world's biggest waste producers, and Denmark's 23 incinerators feed a \"waste-to-energy\" system that once looked green but still emits greenhouse gases — a problem for the country's goal of cutting emissions 70% by 2030, which is why the government wants to reduce incineration by a third by 2030.",
+    "On Bornholm, about 70% of the 80,000 tonnes BOFA receives annually is recycled, roughly 25% is burned, and 5%, mostly toxic material, goes to landfill.",
+    "The island is betting on organic waste: project manager David Christensen is piloting compostable diapers made from cellulose, shredded with garden waste and brewery grains and heated to 70C (158F) to sanitize them; after just 10 days they become potentially farm-safe compost, versus the usual 10 to 12 months.",
+    "A 20-meter biogas plant turns some of the island's pig waste — 500,000 pigs are slaughtered yearly — into gas for heating and electricity, processing 120,000 tonnes of organic waste and powering nearly a fifth of homes; it wants to quadruple in size, though some residents worry that locks in animal farming.",
+    "Culture matters too: Lene Green Olssen's second-hand shop is nearly fully booked, and her giveaway Facebook group has grown to 12,800 members in five years — about half the island's adults.",
+    "There are real limits: the island lacks scale to recycle locally beyond metal, ships categories to Denmark, Germany and Sweden, and depends on producers redesigning multi-material products like shampoo bottles made of four or five plastics.",
+    "Expert Paul Connett, who has campaigned in over 69 countries, thinks Bornholm can confidently reach an 80% recycling rate with standard techniques, but says \"a community cannot get to zero waste alone\" — the last 20% requires industrial redesign.",
+    "For mayor Jacob Trøst, ambition itself is the point: aim for the stars to hit the treetops."
+  ],
+  "questions": [
+    {
+      "question": "What does Bornholm want to stop doing by 2032?",
+      "options": [
+        "Burning its trash and putting it in the ground",
+        "Recycling all of its waste",
+        "Making compost from natural waste",
+        "Giving old things to other people"
+      ],
+      "answer": "Burning its trash and putting it in the ground"
+    },
+    {
+      "question": "Why can Bornholm end waste burning in 2032 without replacing its incinerator?",
+      "options": [
+        "Because all waste will be recycled by then",
+        "Because its incinerator will reach the end of its life, and BOFA plans not to replace it",
+        "Because Denmark will close all 23 incinerators",
+        "Because the island will send all waste to other countries"
+      ],
+      "answer": "Because its incinerator will reach the end of its life, and BOFA plans not to replace it"
+    },
+    {
+      "question": "According to the advanced summary, what does Bornholm still need, beyond its own efforts, to move from the 80% recycling rate an expert says it can confidently reach to zero waste?",
+      "options": [
+        "More incinerators to burn the remaining waste",
+        "A larger landfill for toxic materials",
+        "Industrial redesign of products to make the last 20% recyclable",
+        "More pig waste to produce biogas"
+      ],
+      "answer": "Industrial redesign of products to make the last 20% recyclable"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231025-bornholm-the-danish-island-aiming-for-zero-waste"
+}

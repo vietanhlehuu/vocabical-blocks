@@ -1,0 +1,41 @@
+{
+  "title": "A map of the ocean may be in reach",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Only about a quarter of the seafloor has been charted so far, and many existing charts are decades old. In 2023, the project Seabed 2030 announced its public map of the entire ocean floor was nearly 25% complete. The data is stored at the International Hydrographic Organization's Data Centre for Digital Bathymetry in Boulder, Colorado, which holds over 40 compressed terabytes. Progress was fast at first: between 2016 and 2021 the map grew from 6% to 20%, but it slowed after that, reaching just 23.3% in 2022 and 24.9% in 2023. So mappers turned to crowdsourcing: any boat with a data logger attached to its echosounder can record simple depth measurements. This matters greatly for island nations like Kiribati, a Pacific country of about 130,000 people spread across 33 coral atolls, only 20 of them inhabited. Its best charts date from the 1950s and 1960s. Better maps could improve trade and tourism and help communities plan for tsunamis and rising seas. But there are obstacles: only about a third of the IHO's 98 member states allow crowdsourcing in their waters, and military and commercial interests still keep some charts secret.",
+  "sentences": [
+    "Only about a quarter of the seafloor has been charted so far, and many existing charts are decades old.",
+    "In 2023, the project Seabed 2030 announced its public map of the entire ocean floor was nearly 25% complete.",
+    "The data is stored at the International Hydrographic Organization's Data Centre for Digital Bathymetry in Boulder, Colorado, which holds over 40 compressed terabytes.",
+    "Progress was fast at first: between 2016 and 2021 the map grew from 6% to 20%, but it slowed after that, reaching just 23.3% in 2022 and 24.9% in 2023.",
+    "So mappers turned to crowdsourcing: any boat with a data logger attached to its echosounder can record simple depth measurements.",
+    "This matters greatly for island nations like Kiribati, a Pacific country of about 130,000 people spread across 33 coral atolls, only 20 of them inhabited.",
+    "Its best charts date from the 1950s and 1960s.",
+    "Better maps could improve trade and tourism and help communities plan for tsunamis and rising seas.",
+    "But there are obstacles: only about a third of the IHO's 98 member states allow crowdsourcing in their waters, and military and commercial interests still keep some charts secret."
+  ],
+  "questions": [
+    {
+      "question": "What does Seabed 2030 want to do by 2030?",
+      "options": [
+        "Map the whole seafloor",
+        "Build more research ships",
+        "Move the data centre to Kiribati",
+        "Measure the population of every island"
+      ],
+      "answer": "Map the whole seafloor"
+    },
+    {
+      "question": "Why could crowdsourcing be especially useful for Kiribati?",
+      "options": [
+        "Its best charts are old, and local boats can collect new depth data",
+        "It has the world's largest fleet of research vessels",
+        "Its waters are already fully mapped by military ships",
+        "It does not have any inhabited coral atolls"
+      ],
+      "answer": "Its best charts are old, and local boats can collect new depth data"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230929-can-a-map-of-the-ocean-floor-be-crowdsourced"
+}

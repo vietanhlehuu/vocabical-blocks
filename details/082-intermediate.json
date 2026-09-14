@@ -1,0 +1,42 @@
+{
+  "title": "Why AI companies want you to be afraid of them",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some of the world's biggest AI companies keep warning that their own products might destroy humanity, while selling those products anyway. The latest example is Claude Mythos, a new model from Anthropic that the company says finds cybersecurity bugs far better than human experts. Anthropic warns the fallout for economies and national security could be severe if the technology reached the wrong hands, so it is holding the model back. Critics call this fear mongering. They say stories about the end of the world distract from real harm happening now, such as pollution from data centers and labor exploitation, and they make regulators look powerless. The playbook isn't new. In 2019, OpenAI said GPT-2 was too dangerous to release, then put it out months later. Sam Altman once said AI would \"probably most likely lead to the end of the world,\" yet he has criticized Anthropic's \"fear-based marketing.\" Anthropic also announced a partnership with more than 40 companies to patch vulnerabilities before hackers find them, though some security experts doubt its claims. Researchers like Shannon Vallor argue these are ordinary corporate products, not supernatural forces, and governments can regulate them like anything else.",
+  "sentences": [
+    "Some of the world's biggest AI companies keep warning that their own products might destroy humanity, while selling those products anyway.",
+    "The latest example is Claude Mythos, a new model from Anthropic that the company says finds cybersecurity bugs far better than human experts.",
+    "Anthropic warns the fallout for economies and national security could be severe if the technology reached the wrong hands, so it is holding the model back.",
+    "Critics call this fear mongering.",
+    "They say stories about the end of the world distract from real harm happening now, such as pollution from data centers and labor exploitation, and they make regulators look powerless.",
+    "The playbook isn't new.",
+    "In 2019, OpenAI said GPT-2 was too dangerous to release, then put it out months later.",
+    "Sam Altman once said AI would \"probably most likely lead to the end of the world,\" yet he has criticized Anthropic's \"fear-based marketing.\"",
+    "Anthropic also announced a partnership with more than 40 companies to patch vulnerabilities before hackers find them, though some security experts doubt its claims.",
+    "Researchers like Shannon Vallor argue these are ordinary corporate products, not supernatural forces, and governments can regulate them like anything else."
+  ],
+  "questions": [
+    {
+      "question": "Why will Anthropic hold back Claude Mythos?",
+      "options": [
+        "Because the model may cause severe harm",
+        "Because the model is less useful than older programs",
+        "Because more than 40 groups asked the company to stop",
+        "Because OpenAI bought the model"
+      ],
+      "answer": "Because the model may cause severe harm"
+    },
+    {
+      "question": "According to critics, how do dramatic warnings about AI's possible destruction of humanity help companies?",
+      "options": [
+        "They distract attention from present harms and make regulators seem powerless",
+        "They prove that AI products are impossible for governments to control",
+        "They persuade workers to accept lower pay at data centers",
+        "They prevent companies from selling their AI products"
+      ],
+      "answer": "They distract attention from present harms and make regulators seem powerless"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260428-ai-companies-want-you-to-be-afraid-of-them"
+}

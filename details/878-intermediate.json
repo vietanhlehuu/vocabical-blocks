@@ -1,0 +1,44 @@
+{
+  "title": "The cyber-attack that sent an Alaskan community back in time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In July 2018, malware attacked Matanuska-Susitna, a rural borough in Alaska about the size of West Virginia with only 100,000 people. The bad software spread quickly through the borough's networks, locking hundreds of employees out of their workstations. On 23 July 2018, antivirus software flagged unusual activity, and when IT staff ran a cleanup program, the attack seemed to answer back by spreading further. Some files got locked down with demands for ransom payments — this kind of malware is called 'ransomware' (a program that locks your files and asks for money). The effects reached everyday life. Libraries had to unplug every computer and printer and shut off the public wi-fi. The animal shelter, which takes in 200 to 300 animals a month, lost its medication records. Even swimming lesson sign-ups moved to paper lines, and workers in one office dug out old electronic typewriters. IT staff worked up to 20 hours a day scrubbing 150 servers and checking more than 700 devices. IT director Eric Wyatt had some hints the attack started with a phishing email sent after an organization working with the borough was hacked. The FBI told the borough not to pay. Over 10 weeks, most services came back, but the damage cost more than $2 million.",
+  "sentences": [
+    "In July 2018, malware attacked Matanuska-Susitna, a rural borough in Alaska about the size of West Virginia with only 100,000 people.",
+    "The bad software spread quickly through the borough's networks, locking hundreds of employees out of their workstations.",
+    "On 23 July 2018, antivirus software flagged unusual activity, and when IT staff ran a cleanup program, the attack seemed to answer back by spreading further.",
+    "Some files got locked down with demands for ransom payments — this kind of malware is called 'ransomware' (a program that locks your files and asks for money).",
+    "The effects reached everyday life.",
+    "Libraries had to unplug every computer and printer and shut off the public wi-fi.",
+    "The animal shelter, which takes in 200 to 300 animals a month, lost its medication records.",
+    "Even swimming lesson sign-ups moved to paper lines, and workers in one office dug out old electronic typewriters.",
+    "IT staff worked up to 20 hours a day scrubbing 150 servers and checking more than 700 devices.",
+    "IT director Eric Wyatt had some hints the attack started with a phishing email sent after an organization working with the borough was hacked.",
+    "The FBI told the borough not to pay.",
+    "Over 10 weeks, most services came back, but the damage cost more than $2 million."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the public computers in the libraries?",
+      "options": [
+        "They were unplugged and turned off.",
+        "They were replaced with new computers.",
+        "They were moved to the animal shelter.",
+        "They continued working normally."
+      ],
+      "answer": "They were unplugged and turned off."
+    },
+    {
+      "question": "Why did swimming lesson sign-ups require people to use paper and wait in line?",
+      "options": [
+        "The swimming pool was closed for repairs.",
+        "The borough's computer systems were unavailable after the malware attack.",
+        "The lessons became too popular for online registration.",
+        "The library computers were reserved for swimming instructors."
+      ],
+      "answer": "The borough's computer systems were unavailable after the malware attack."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190108-the-cyber-attack-that-sent-an-alaskan-community-back-in-time"
+}

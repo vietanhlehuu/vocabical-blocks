@@ -1,0 +1,53 @@
+{
+  "title": "The underground cathedral protecting Tokyo from floods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep beneath northern Tokyo lies what visitors describe as a shrine-like space: the Metropolitan Area Outer Underground Discharge Channel, a $2 billion network of tunnels and vast cylindrical chambers completed in 2006 after 13 years of construction. At 6.3 kilometers long and reaching 22 meters underground, it is the world's largest diversion floodwater facility. When smaller rivers overflow, water drains into five enormous 70-meter-tall tanks — each large enough to accommodate a space shuttle or the Statue of Liberty — before pumps capable of moving 200 tons per second push it into the Edo River. Emptying a standard 25-meter pool would take those 13,000-horsepower pumps just two to three seconds. The system grew out of catastrophe. After Typhoon Kathleen killed 1,100 people and destroyed roughly 31,000 homes in 1947, and another typhoon dumped around 400mm of rain on the city in a week a decade later, Japan committed heavily: even in the 1950s and 1960s, disaster reduction claimed 6-7% of the national budget. Yet experts warn the future is uncertain. Defenses were designed around historical records allowing for up to 50mm of rain per hour, but heavy precipitation days have risen over the past 30 years, and rainfall in Japan could climb by 10% this century — up to 19% in summer. Authorities have raised standards in at least three areas to withstand 65 to 75mm per hour, but Nobukuyi Tsuchiya, a former chief civil engineer, argues Japan has been slow to act. He warns that 2.5 million people in low-lying Tokyo could be affected by record-high tides, and points to the hundreds killed by Western Japan's 2018 rains as proof of the stakes. Other cities from London to Miami face similar threats, which is why experts worldwide watch how Tokyo weathers each new storm.",
+  "sentences": [
+    "Deep beneath northern Tokyo lies what visitors describe as a shrine-like space: the Metropolitan Area Outer Underground Discharge Channel, a $2 billion network of tunnels and vast cylindrical chambers completed in 2006 after 13 years of construction.",
+    "At 6.3 kilometers long and reaching 22 meters underground, it is the world's largest diversion floodwater facility.",
+    "When smaller rivers overflow, water drains into five enormous 70-meter-tall tanks — each large enough to accommodate a space shuttle or the Statue of Liberty — before pumps capable of moving 200 tons per second push it into the Edo River.",
+    "Emptying a standard 25-meter pool would take those 13,000-horsepower pumps just two to three seconds.",
+    "The system grew out of catastrophe.",
+    "After Typhoon Kathleen killed 1,100 people and destroyed roughly 31,000 homes in 1947, and another typhoon dumped around 400mm of rain on the city in a week a decade later, Japan committed heavily: even in the 1950s and 1960s, disaster reduction claimed 6-7% of the national budget.",
+    "Yet experts warn the future is uncertain.",
+    "Defenses were designed around historical records allowing for up to 50mm of rain per hour, but heavy precipitation days have risen over the past 30 years, and rainfall in Japan could climb by 10% this century — up to 19% in summer.",
+    "Authorities have raised standards in at least three areas to withstand 65 to 75mm per hour, but Nobukuyi Tsuchiya, a former chief civil engineer, argues Japan has been slow to act.",
+    "He warns that 2.5 million people in low-lying Tokyo could be affected by record-high tides, and points to the hundreds killed by Western Japan's 2018 rains as proof of the stakes.",
+    "Other cities from London to Miami face similar threats, which is why experts worldwide watch how Tokyo weathers each new storm."
+  ],
+  "questions": [
+    {
+      "question": "Where does the system move the water after taking it from small rivers?",
+      "options": [
+        "The bigger Edo River",
+        "The Pacific Ocean",
+        "The city streets",
+        "The underground chambers"
+      ],
+      "answer": "The bigger Edo River"
+    },
+    {
+      "question": "Why do powerful pumps move the collected floodwater into the larger Edo River?",
+      "options": [
+        "Because the larger river can handle the volume more easily",
+        "Because the larger river is closer to the underground chambers",
+        "Because the pumps cannot move water into smaller rivers",
+        "Because the Edo River has no connection to Tokyo"
+      ],
+      "answer": "Because the larger river can handle the volume more easily"
+    },
+    {
+      "question": "What does the article imply about Tokyo’s flood defenses: although some standards have been raised, why do experts still regard the city’s future safety as uncertain?",
+      "options": [
+        "Because changing rainfall patterns and possible future increases may exceed defenses based on older records, while action has been slow",
+        "Because Tokyo has stopped maintaining its underground flood system and plans to remove the pumps",
+        "Because experts have concluded that underground tunnels make flooding more likely in every storm",
+        "Because the city's defenses were designed only for high tides and cannot respond to rainfall"
+      ],
+      "answer": "Because changing rainfall patterns and possible future increases may exceed defenses based on older records, while action has been slow"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181129-the-underground-cathedral-protecting-tokyo-from-floods"
+}

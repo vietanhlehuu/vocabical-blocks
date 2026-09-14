@@ -1,0 +1,40 @@
+{
+  "title": "The grid is weak. The bikes are electric. Rwanda is betting it'll work anyway",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rwanda wants to convert all of its more than 100,000 motorbikes to electric ones. Gas-powered taxi motorcycles were responsible for 32% of road traffic emissions in 2021, equal to 427.45 gigagrams of CO2, so the switch matters for the climate. Startups such as Ampersand, Spiro, eWaka and Rwanda Electric Motors have already sold or rented thousands of e-bikes. Ampersand says its 2,750 bikes cut about 7,000 tonnes of emissions a year, and a government official confirmed that Rwanda had about 4,800 electric motorcycles by March 2024. Riders save roughly $400 to $750 yearly because charging costs less than half of buying fuel. The biggest challenge is electricity: the national grid reached only 53% of households in 2024, up from 43% in 2018, and outages remain common. Experts warn that thousands of bikes charging three to five times a day could worsen planned power cuts. So companies are turning to solar energy and battery swap stations, where riders exchange a run-down battery for a charged one in about two minutes.",
+  "sentences": [
+    "Rwanda wants to convert all of its more than 100,000 motorbikes to electric ones.",
+    "Gas-powered taxi motorcycles were responsible for 32% of road traffic emissions in 2021, equal to 427.45 gigagrams of CO2, so the switch matters for the climate.",
+    "Startups such as Ampersand, Spiro, eWaka and Rwanda Electric Motors have already sold or rented thousands of e-bikes.",
+    "Ampersand says its 2,750 bikes cut about 7,000 tonnes of emissions a year, and a government official confirmed that Rwanda had about 4,800 electric motorcycles by March 2024.",
+    "Riders save roughly $400 to $750 yearly because charging costs less than half of buying fuel.",
+    "The biggest challenge is electricity: the national grid reached only 53% of households in 2024, up from 43% in 2018, and outages remain common.",
+    "Experts warn that thousands of bikes charging three to five times a day could worsen planned power cuts.",
+    "So companies are turning to solar energy and battery swap stations, where riders exchange a run-down battery for a charged one in about two minutes."
+  ],
+  "questions": [
+    {
+      "question": "What does Rwanda want to change into electric bikes?",
+      "options": [
+        "Gas motorcycles",
+        "Solar stations",
+        "Village lights",
+        "Old batteries"
+      ],
+      "answer": "Gas motorcycles"
+    },
+    {
+      "question": "Why could charging thousands of electric motorcycles three to five times a day make Rwanda's planned power cuts worse?",
+      "options": [
+        "The national grid is still limited, and outages are already common.",
+        "Electric motorcycles require more fuel than gas-powered motorcycles.",
+        "Most riders can charge their batteries only at rural homes.",
+        "Solar swap stations stop working whenever a motorcycle is rented."
+      ],
+      "answer": "The national grid is still limited, and outages are already common."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250508-rwanda-is-sparking-africas-e-bike-revolution"
+}

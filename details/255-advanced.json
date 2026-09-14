@@ -1,0 +1,52 @@
+{
+  "title": "Meet Siku, the itchy polar bear: How allergies are affecting animals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Siku, a male polar bear at Chicago's Lincoln Park Zoo, began losing hair and rubbing himself raw against his enclosure in 2018, veterinary director Kathryn Gamble guessed allergies — and a skin test proved her right. Siku reacted to house mites, elm, mulberry, and red cedar pollen, and, oddly, showed a strong response to human hair dander. Far from being a human-only affliction, allergies crop up across the animal kingdom: in dogs and cats (where experts say cases are climbing), rhinoceroses, bats, dolphins, chimpanzees, and zoo residents from black leopards to fennec foxes. The Bronx Zoo once treated a female rhino and her calf for severe rashes and weeping infections. Why captive animals itch remains unproven, but several immunologists suspect a familiar story: animals in homes, farms, and zoos are dewormed, vaccinated, and fed parasite-free food, so their immune systems — missing the microbes and parasites that once trained them — may go into overdrive. Andrea Graham of Princeton University points to evidence like the 2016 comparison of Amish children in Indiana and genetically similar Hutterite children in South Dakota, where allergy rates were about four times higher among the Hutterites with industrialized farming. Andrew Rosenberg adds that climate change may be raising pollen counts and lengthening allergy seasons in the northeastern US, though he frames that as his impression rather than settled fact. Whether wild animals get allergies is equally murky; Gamble cautions they might simply go unnoticed, and Flies speculates severe reactions could hurt survival without anyone proving it. What's clear is treatment works: allergic rhinos received injections resembling human allergy shots, while Siku got his allergens in organic honey — licked down so they absorbed through his mouth — and 36 months later tested far less reactive. Graham hopes researchers will borrow human lessons, perhaps probiotics, for animals at risk, admitting we're still fighting the notion that 'clean' is always healthier.",
+  "sentences": [
+    "When Siku, a male polar bear at Chicago's Lincoln Park Zoo, began losing hair and rubbing himself raw against his enclosure in 2018, veterinary director Kathryn Gamble guessed allergies — and a skin test proved her right.",
+    "Siku reacted to house mites, elm, mulberry, and red cedar pollen, and, oddly, showed a strong response to human hair dander.",
+    "Far from being a human-only affliction, allergies crop up across the animal kingdom: in dogs and cats (where experts say cases are climbing), rhinoceroses, bats, dolphins, chimpanzees, and zoo residents from black leopards to fennec foxes.",
+    "The Bronx Zoo once treated a female rhino and her calf for severe rashes and weeping infections.",
+    "Why captive animals itch remains unproven, but several immunologists suspect a familiar story: animals in homes, farms, and zoos are dewormed, vaccinated, and fed parasite-free food, so their immune systems — missing the microbes and parasites that once trained them — may go into overdrive.",
+    "Andrea Graham of Princeton University points to evidence like the 2016 comparison of Amish children in Indiana and genetically similar Hutterite children in South Dakota, where allergy rates were about four times higher among the Hutterites with industrialized farming.",
+    "Andrew Rosenberg adds that climate change may be raising pollen counts and lengthening allergy seasons in the northeastern US, though he frames that as his impression rather than settled fact.",
+    "Whether wild animals get allergies is equally murky; Gamble cautions they might simply go unnoticed, and Flies speculates severe reactions could hurt survival without anyone proving it.",
+    "What's clear is treatment works: allergic rhinos received injections resembling human allergy shots, while Siku got his allergens in organic honey — licked down so they absorbed through his mouth — and 36 months later tested far less reactive.",
+    "Graham hopes researchers will borrow human lessons, perhaps probiotics, for animals at risk, admitting we're still fighting the notion that 'clean' is always healthier."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Siku three years after his treatment?",
+      "options": [
+        "He itched much less.",
+        "He lost all of his hair.",
+        "He became allergic to honey.",
+        "He moved to another zoo."
+      ],
+      "answer": "He itched much less."
+    },
+    {
+      "question": "Why might very clean, manmade environments make animals’ immune defenses overreact?",
+      "options": [
+        "They expose animals to more pollen than natural habitats do.",
+        "They prevent animals from developing any immune defenses.",
+        "They give animals fewer microbes and parasites to train their immune systems.",
+        "They make animals eat more food without enough exercise."
+      ],
+      "answer": "They give animals fewer microbes and parasites to train their immune systems."
+    },
+    {
+      "question": "Which statement best reflects the article’s explanation of why allergies may occur more often in captive animals?",
+      "options": [
+        "Captive animals definitely develop allergies because they receive allergy treatments.",
+        "Their unusually clean, parasite-free conditions may leave immune systems less trained, but this explanation is not yet proven.",
+        "All captive animals have the same allergies because they eat the same food.",
+        "Wild animals cannot have allergies because they encounter microbes and parasites."
+      ],
+      "answer": "Their unusually clean, parasite-free conditions may leave immune systems less trained, but this explanation is not yet proven."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250401-the-polar-bear-with-itchy-skin-do-wild-animals-get-allergies"
+}

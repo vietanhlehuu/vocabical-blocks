@@ -1,0 +1,40 @@
+{
+  "title": "Is a low-salt diet as unhealthy as having too much?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Salt is something we love to eat, but almost everyone around the world eats nearly twice as much as they should. UK guidelines say adults should have no more than 6g of salt per day, yet people in the UK average 8.4g, Americans 8.5g, and the global average is close to 10.8g. Most of this salt is already hidden in foods like bread, sauces, and pizza, so we don't even notice it. Too much salt raises blood pressure. The WHO links hypertension to 62% of strokes and 49% of coronary heart disease events, and estimates that excessive sodium intake causes 1.89 million deaths each year. Cutting salt does seem to help: an English study found that a 1.4g drop in daily intake likely contributed to a 42% fall in fatal strokes. However, some scientists argue that eating too little salt can also raise health risks, pointing to studies that suggest a moderate amount of 3-6g of sodium per day may be best. Most researchers strongly criticize these findings, saying the studies are flawed and some authors have ties to the food industry.",
+  "sentences": [
+    "Salt is something we love to eat, but almost everyone around the world eats nearly twice as much as they should.",
+    "UK guidelines say adults should have no more than 6g of salt per day, yet people in the UK average 8.4g, Americans 8.5g, and the global average is close to 10.8g.",
+    "Most of this salt is already hidden in foods like bread, sauces, and pizza, so we don't even notice it.",
+    "Too much salt raises blood pressure.",
+    "The WHO links hypertension to 62% of strokes and 49% of coronary heart disease events, and estimates that excessive sodium intake causes 1.89 million deaths each year.",
+    "Cutting salt does seem to help: an English study found that a 1.4g drop in daily intake likely contributed to a 42% fall in fatal strokes.",
+    "However, some scientists argue that eating too little salt can also raise health risks, pointing to studies that suggest a moderate amount of 3-6g of sodium per day may be best.",
+    "Most researchers strongly criticize these findings, saying the studies are flawed and some authors have ties to the food industry."
+  ],
+  "questions": [
+    {
+      "question": "What is the best advice about eating salt?",
+      "options": [
+        "Eat much more salt every day.",
+        "Cut down on salt, but do not remove all of it.",
+        "Remove all salt from every meal.",
+        "Eat exactly 10.8g of salt each day."
+      ],
+      "answer": "Cut down on salt, but do not remove all of it."
+    },
+    {
+      "question": "What did an English study suggest about a 1.4g daily reduction in salt intake?",
+      "options": [
+        "It likely contributed to a 42% fall in fatal strokes.",
+        "It caused a 42% rise in fatal strokes.",
+        "It had no connection with strokes or heart disease.",
+        "It increased daily salt intake by 1.4g."
+      ],
+      "answer": "It likely contributed to a 42% fall in fatal strokes."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181029-eating-less-salt-benefits"
+}

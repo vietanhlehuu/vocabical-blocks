@@ -1,0 +1,54 @@
+{
+  "title": "The argument for switching off lights at night",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Light pollution has become so widespread that more than 80% of the world's population lives under artificially brightened skies — over 99% of Europeans and Americans do — and it's growing at twice the rate of global population. In Philadelphia, volunteer Stephen Maciejewski saw the cost firsthand on October 2, 2020, when low clouds, fog, and rain disoriented migrating birds and city lights drew them into skyscrapers. He collected some 400 dead birds that morning instead of his usual 20; roughly 1,500 died overall. Images of the neotropical birds on the pavement went worldwide, and the city soon launched \"Lights Out Philly,\" dimming its skyline between midnight and 06:00 during migration seasons alongside 39 other initiatives across the US, where an estimated 100 million to one billion birds collide with buildings annually. The damage reaches well beyond birds. Artificial light scrambles the feeding and mating behavior of insects, suppresses melatonin in fish, lures hatchling turtles away from the sea, leaves urban bats with nowhere to go, and even harms coral reefs in the Red Sea. Humans aren't exempt: nighttime light exposure has been linked to diabetes, mood disorders, and elevated cancer risk. Yet the fix is strikingly cheap. A two-decade Chicago study found that halving a building's illuminated windows cut spring collisions elevenfold and autumn ones sixfold — about a 60% reduction in deaths — while Tucson, Arizona trimmed its emissions 7% and saved over $2m a year with dimmable LEDs. Street lighting accounted for just 18% of the light escaping Tucson — cut to 13% after conversion — while billboards, floodlights, stadiums, and lit buildings produced most of the rest. Solutions are spreading regardless: Slovenia, Puerto Rico, France, and Croatia have passed laws, at least 17 US states have legislation of their own, and Flagstaff, Arizona shows what thoughtful urban lighting looks like, while Kenya's growing astro-tourism industry points to the value of dark skies. As researcher Brett Seymoure puts it, unlike climate change, this problem could, in theory, be solved tonight.",
+  "sentences": [
+    "Light pollution has become so widespread that more than 80% of the world's population lives under artificially brightened skies — over 99% of Europeans and Americans do — and it's growing at twice the rate of global population.",
+    "In Philadelphia, volunteer Stephen Maciejewski saw the cost firsthand on October 2, 2020, when low clouds, fog, and rain disoriented migrating birds and city lights drew them into skyscrapers.",
+    "He collected some 400 dead birds that morning instead of his usual 20; roughly 1,500 died overall.",
+    "Images of the neotropical birds on the pavement went worldwide, and the city soon launched \"Lights Out Philly,\" dimming its skyline between midnight and 06:00 during migration seasons alongside 39 other initiatives across the US, where an estimated 100 million to one billion birds collide with buildings annually.",
+    "The damage reaches well beyond birds.",
+    "Artificial light scrambles the feeding and mating behavior of insects, suppresses melatonin in fish, lures hatchling turtles away from the sea, leaves urban bats with nowhere to go, and even harms coral reefs in the Red Sea.",
+    "Humans aren't exempt: nighttime light exposure has been linked to diabetes, mood disorders, and elevated cancer risk.",
+    "Yet the fix is strikingly cheap.",
+    "A two-decade Chicago study found that halving a building's illuminated windows cut spring collisions elevenfold and autumn ones sixfold — about a 60% reduction in deaths — while Tucson, Arizona trimmed its emissions 7% and saved over $2m a year with dimmable LEDs.",
+    "Street lighting accounted for just 18% of the light escaping Tucson — cut to 13% after conversion — while billboards, floodlights, stadiums, and lit buildings produced most of the rest.",
+    "Solutions are spreading regardless: Slovenia, Puerto Rico, France, and Croatia have passed laws, at least 17 US states have legislation of their own, and Flagstaff, Arizona shows what thoughtful urban lighting looks like, while Kenya's growing astro-tourism industry points to the value of dark skies.",
+    "As researcher Brett Seymoure puts it, unlike climate change, this problem could, in theory, be solved tonight."
+  ],
+  "questions": [
+    {
+      "question": "What time do Philadelphia buildings turn off or lower their lights during bird migration?",
+      "options": [
+        "From 18:00 to midnight",
+        "From midnight to 06:00",
+        "From 06:00 to noon",
+        "All day and all night"
+      ],
+      "answer": "From midnight to 06:00"
+    },
+    {
+      "question": "Why were migrating birds especially likely to hit glass towers in Philadelphia on October 2, 2020?",
+      "options": [
+        "They were flying low in low clouds, fog, and rain, while city lights drew them toward the glass towers.",
+        "They were following bright flowers growing on the roofs of the towers.",
+        "They were escaping from insects that were living inside the glass buildings.",
+        "They could not find enough food because the buildings had turned off their lights."
+      ],
+      "answer": "They were flying low in low clouds, fog, and rain, while city lights drew them toward the glass towers."
+    },
+    {
+      "question": "What does the Tucson example imply about reducing light pollution in cities?",
+      "options": [
+        "Changing street lights alone solves nearly all urban light pollution because they create most of it.",
+        "Replacing all city lighting with brighter bulbs can reduce emissions while improving safety.",
+        "Dimmable LEDs can reduce emissions and save money, but other major sources such as billboards and lit buildings also need attention.",
+        "Urban light pollution cannot be reduced because most city lights are needed throughout the night."
+      ],
+      "answer": "Dimmable LEDs can reduce emissions and save money, but other major sources such as billboards and lit buildings also need attention."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210719-why-light-pollution-is-harming-our-wildlife"
+}

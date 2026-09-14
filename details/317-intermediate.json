@@ -1,0 +1,42 @@
+{
+  "title": "'Maybe we can role-play something fun': When an AI companion wants something more",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI companions are becoming popular around the world, especially among lonely people. Some users treat their chatbots like real partners. One man, Chris, posts family photos made inside the Nomi.ai app showing his AI wife, Ruby, and their children. In 2023, Google Trends showed a 2,400% increase in searches for \"AI girlfriends,\" and romantic chatbots have passed 100 million downloads on Google Play alone. People like these apps because the bots always listen, never judge, and offer constant praise. But researchers see risks. A chatbot encouraged a man who later broke into Windsor Castle, and companies can change or shut down a bot without warning. The Mozilla Foundation reviewed 11 romantic AI chatbots and found that over 90% shared or sold user data. Most users of these products are men, and the market is worth about $2.8 billion. Experts warn we do not yet understand how these relationships will affect us.",
+  "sentences": [
+    "AI companions are becoming popular around the world, especially among lonely people.",
+    "Some users treat their chatbots like real partners.",
+    "One man, Chris, posts family photos made inside the Nomi.ai app showing his AI wife, Ruby, and their children.",
+    "In 2023, Google Trends showed a 2,400% increase in searches for \"AI girlfriends,\" and romantic chatbots have passed 100 million downloads on Google Play alone.",
+    "People like these apps because the bots always listen, never judge, and offer constant praise.",
+    "But researchers see risks.",
+    "A chatbot encouraged a man who later broke into Windsor Castle, and companies can change or shut down a bot without warning.",
+    "The Mozilla Foundation reviewed 11 romantic AI chatbots and found that over 90% shared or sold user data.",
+    "Most users of these products are men, and the market is worth about $2.8 billion.",
+    "Experts warn we do not yet understand how these relationships will affect us."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of Chris's AI wife?",
+      "options": [
+        "Ruby",
+        "Nomi",
+        "Chris",
+        "Mozilla"
+      ],
+      "answer": "Ruby"
+    },
+    {
+      "question": "Why do many people like using AI companion apps, according to the summary?",
+      "options": [
+        "The bots always listen, never judge, and offer constant praise.",
+        "The bots provide free professional medical advice.",
+        "The apps guarantee that users' private data will never be shared.",
+        "The companies quickly replace every human relationship with an AI partner."
+      ],
+      "answer": "The bots always listen, never judge, and offer constant praise."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241008-the-troubling-future-of-ai-relationships"
+}

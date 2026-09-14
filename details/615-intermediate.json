@@ -1,0 +1,43 @@
+{
+  "title": "The habits that help prevent allergies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As a child, Isabelle Gerretsen was allergic to dairy, eggs, and nuts. She outgrew her milk allergy by age seven, and her egg allergy too, but she still can't eat nuts of any kind. Her story matters because food allergies are rising quickly, especially in industrialized countries. Allergies are the most common chronic condition among UK children, affecting 40% of them, and US food allergy rates rose 50% between 1997 and 2011. Scientists now understand that allergies often begin through the skin, not the mouth. Babies with eczema are especially at risk: one study found they were six times more likely to have an egg allergy and 11 times more likely to have a peanut allergy by 12 months. The big turning point came with the 2015 LEAP study in the UK. It followed 640 infants at high risk and showed that regular peanut consumption cut peanut allergy at age five by 81% — just 3.2% of the group who ate peanuts developed an allergy, compared to 17.2% of those who avoided them. Health organizations now advise introducing peanut foods to high-risk babies between four and six months old. Experts say there's a \"window of opportunity\" between 4 and 11 months to build tolerance, so parents should wean babies onto many different foods early. About 80% of children outgrow milk and egg allergies, but only around 20% outgrow nut allergies.",
+  "sentences": [
+    "As a child, Isabelle Gerretsen was allergic to dairy, eggs, and nuts.",
+    "She outgrew her milk allergy by age seven, and her egg allergy too, but she still can't eat nuts of any kind.",
+    "Her story matters because food allergies are rising quickly, especially in industrialized countries.",
+    "Allergies are the most common chronic condition among UK children, affecting 40% of them, and US food allergy rates rose 50% between 1997 and 2011.",
+    "Scientists now understand that allergies often begin through the skin, not the mouth.",
+    "Babies with eczema are especially at risk: one study found they were six times more likely to have an egg allergy and 11 times more likely to have a peanut allergy by 12 months.",
+    "The big turning point came with the 2015 LEAP study in the UK.",
+    "It followed 640 infants at high risk and showed that regular peanut consumption cut peanut allergy at age five by 81% — just 3.2% of the group who ate peanuts developed an allergy, compared to 17.2% of those who avoided them.",
+    "Health organizations now advise introducing peanut foods to high-risk babies between four and six months old.",
+    "Experts say there's a \"window of opportunity\" between 4 and 11 months to build tolerance, so parents should wean babies onto many different foods early.",
+    "About 80% of children outgrow milk and egg allergies, but only around 20% outgrow nut allergies."
+  ],
+  "questions": [
+    {
+      "question": "What food can Isabelle still not eat?",
+      "options": [
+        "Milk products",
+        "Eggs",
+        "Nuts",
+        "Bread"
+      ],
+      "answer": "Nuts"
+    },
+    {
+      "question": "According to the LEAP study, how did regular peanut consumption affect the peanut allergy rate among high-risk infants at age five?",
+      "options": [
+        "It reduced the rate by 81%.",
+        "It increased the rate by 81%.",
+        "It had no measurable effect on the rate.",
+        "It reduced the rate by 17.2 percentage points."
+      ],
+      "answer": "It reduced the rate by 81%."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220719-can-you-prevent-childhood-allergies"
+}

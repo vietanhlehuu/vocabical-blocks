@@ -1,0 +1,43 @@
+{
+  "title": "The bizarre history of internet outages",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The internet is more fragile than most of us realize. On Monday, October 20, 2025, millions of users woke up to find their apps, gaming sites, online banking, and work tools down. The problem was thought to be an error at Amazon Web Services (AWS), the cloud computing arm of Amazon. Roblox, Fortnite, Pokémon Go, Snapchat, Slack, and dozens of banks all stopped working. It wasn't the first big outage, and it won't be the last. In July 2024, a botched software update from CrowdStrike crashed about 8.5 million computers, and airlines canceled more than 46,000 flights in a single day. Back in 1997, a database mistake at Network Solutions crashed every website ending in .com or .net — around one million sites. In 2011, a 75-year-old woman scavenging for copper cut through Armenia's only fiber-optic cable, leaving all 2.9 million Armenians offline. A 2022 failure at Rogers Communications knocked out phone and internet service for 11 million Canadians. Governments also pull the plug on purpose; the digital rights group Access Now counts more than 1,500 internet shutdowns since 2016. Security analysts say the next major outage is only a matter of time.",
+  "sentences": [
+    "The internet is more fragile than most of us realize.",
+    "On Monday, October 20, 2025, millions of users woke up to find their apps, gaming sites, online banking, and work tools down.",
+    "The problem was thought to be an error at Amazon Web Services (AWS), the cloud computing arm of Amazon.",
+    "Roblox, Fortnite, Pokémon Go, Snapchat, Slack, and dozens of banks all stopped working.",
+    "It wasn't the first big outage, and it won't be the last.",
+    "In July 2024, a botched software update from CrowdStrike crashed about 8.5 million computers, and airlines canceled more than 46,000 flights in a single day.",
+    "Back in 1997, a database mistake at Network Solutions crashed every website ending in .com or .net — around one million sites.",
+    "In 2011, a 75-year-old woman scavenging for copper cut through Armenia's only fiber-optic cable, leaving all 2.9 million Armenians offline.",
+    "A 2022 failure at Rogers Communications knocked out phone and internet service for 11 million Canadians.",
+    "Governments also pull the plug on purpose; the digital rights group Access Now counts more than 1,500 internet shutdowns since 2016.",
+    "Security analysts say the next major outage is only a matter of time."
+  ],
+  "questions": [
+    {
+      "question": "What caused the internet problems on October 20, 2025?",
+      "options": [
+        "A service run by Amazon Web Services",
+        "A shark biting an undersea cable",
+        "A bad software update from CrowdStrike",
+        "A woman cutting a cable in Armenia"
+      ],
+      "answer": "A service run by Amazon Web Services"
+    },
+    {
+      "question": "What happened after CrowdStrike's faulty software update in July 2024?",
+      "options": [
+        "About 8.5 million computers crashed, and airlines canceled over 46,000 flights.",
+        "Around one million .com and .net websites crashed.",
+        "All 2.9 million Armenians lost internet access.",
+        "Eleven million Canadians lost phone and internet service."
+      ],
+      "answer": "About 8.5 million computers crashed, and airlines canceled over 46,000 flights."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240724-the-day-the-internet-turned-off"
+}

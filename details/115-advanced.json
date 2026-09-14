@@ -1,0 +1,52 @@
+{
+  "title": "People are selling your home address online. This privacy tool will help",
+  "introduction": null,
+  "language": "en",
+  "main_content": "An untold number of data brokers are selling your name, home address, phone number, and more online — handing it over dirt cheap to telemarketers, jealous exes, and identity thieves alike. Google's free Results About You service offers a partial answer: once set up, it monitors search results and emails you when it turns up your name, email, phone number, or address, letting you request removal with a click. In the US, it can also flag Social Security Numbers and passport or driver's license details. Thorin Klosowski, security and privacy activist at the Electronic Frontier Foundation, calls the tool \"kind of a no-brainer\" — in his view, the most important effortless privacy tool on the market. The caveats matter, though. The service doesn't scrub information from the web itself; it only strips links from Google Search, and it does nothing about data circulating after hacks and breaches. \"If very dedicated people want to find you, they will,\" Klosowski says — but removing the most obvious layer creates real roadblocks. Users must also hand their sensitive details to Google, a company with its own privacy controversies, though a spokesperson says submissions aren't used elsewhere. For deeper erasure, California residents can use the free state-run Delete Request and Opt-out Platform (Drop), which contacts thousands of brokers at once — the only government tool of its kind. More than 10 million people have used Results About You since its 2022 launch, a sliver of the reported 1.8 billion Google accounts.",
+  "sentences": [
+    "An untold number of data brokers are selling your name, home address, phone number, and more online — handing it over dirt cheap to telemarketers, jealous exes, and identity thieves alike.",
+    "Google's free Results About You service offers a partial answer: once set up, it monitors search results and emails you when it turns up your name, email, phone number, or address, letting you request removal with a click.",
+    "In the US, it can also flag Social Security Numbers and passport or driver's license details.",
+    "Thorin Klosowski, security and privacy activist at the Electronic Frontier Foundation, calls the tool \"kind of a no-brainer\" — in his view, the most important effortless privacy tool on the market.",
+    "The caveats matter, though.",
+    "The service doesn't scrub information from the web itself; it only strips links from Google Search, and it does nothing about data circulating after hacks and breaches.",
+    "\"If very dedicated people want to find you, they will,\" Klosowski says — but removing the most obvious layer creates real roadblocks.",
+    "Users must also hand their sensitive details to Google, a company with its own privacy controversies, though a spokesperson says submissions aren't used elsewhere.",
+    "For deeper erasure, California residents can use the free state-run Delete Request and Opt-out Platform (Drop), which contacts thousands of brokers at once — the only government tool of its kind.",
+    "More than 10 million people have used Results About You since its 2022 launch, a sliver of the reported 1.8 billion Google accounts."
+  ],
+  "questions": [
+    {
+      "question": "What does Google's Results About You tool remove?",
+      "options": [
+        "Information from the original websites",
+        "Links from Google Search",
+        "People's phone numbers from their phones",
+        "All data brokers' company records"
+      ],
+      "answer": "Links from Google Search"
+    },
+    {
+      "question": "What important limitation should users remember after Google removes a result?",
+      "options": [
+        "It is available only to telemarketers.",
+        "It deletes personal information from the original webpages.",
+        "It removes links from Google Search but does not erase other webpages.",
+        "It prevents dedicated people from finding anyone online."
+      ],
+      "answer": "It removes links from Google Search but does not erase other webpages."
+    },
+    {
+      "question": "Which statement best captures both the value and the limits of Results About You as a privacy tool?",
+      "options": [
+        "It hides obvious links in Google Search, creating a useful barrier, but it does not erase web data or stop post-breach sharing.",
+        "It erases personal information across the internet, so even determined people can no longer find the user.",
+        "It offers little privacy protection because Google uses the submitted details for other purposes.",
+        "It permanently deletes broker records through a government system that contacts thousands of brokers."
+      ],
+      "answer": "It hides obvious links in Google Search, creating a useful barrier, but it does not erase web data or stop post-breach sharing."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260303-the-most-important-google-setting-you-arent-using"
+}

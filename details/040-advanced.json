@@ -1,0 +1,55 @@
+{
+  "title": "Losing to win: The strangest game in football history",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1994, Barbados and Grenada met in a qualifier for the Caribbean Cup, and the result was arguably the strangest game of football ever played. The math of the group stage set the trap: Puerto Rico had beaten Barbados 1-0 but lost to Grenada 2-0, so only Barbados could still pass Grenada, and only by winning by two clear goals. Barbados led 2-0 until the 83rd minute, when Grenada pulled one back. Suddenly a 2-1 win was worthless. Rather than chase a goal in the remaining seven minutes, defender Terry Sealey and goalkeeper Horace Stout knocked the ball around before Sealey deliberately scored an own goal, making it 2-2. The organizers had decreed no draws: tied games went to extra time, where a \"golden goal\" would end the match and count as two goals. Grenada grasped the logic and tried to score an own goal of their own, since a narrow loss would have kept them top of the group. That forced Barbados to defend both nets until full time. In extra time, normal play resumed, Barbados scored the golden goal, and the 4-2 final gave them a plus-one goal difference to Grenada's zero. It was a textbook example of a \"perverse incentive\", also called the \"cobra effect\", after a British bounty on cobras in Delhi that led entrepreneurs to breed the snakes instead. The pattern keeps recurring: badminton players from China, South Korea and Indonesia tried to lose at the 2012 Olympics; England made eight changes and lost to Belgium at the 2018 World Cup, which put them in the easier side of the knockout draw, though there's no suggestion they played poorly on purpose; Austria and Algeria drew 3-3 at the 2026 World Cup under a cloud of \"scripted\" conspiracy theories, which both teams denied; and American teams \"tank\" because worse records bring earlier draft picks. Game theory offers a partial fix: Major League Baseball, the NBA and the NHL use draft lotteries instead of giving the worst team the first pick. Still, rules that aren't thought through can push even rational people toward absurd behavior.",
+  "sentences": [
+    "In 1994, Barbados and Grenada met in a qualifier for the Caribbean Cup, and the result was arguably the strangest game of football ever played.",
+    "The math of the group stage set the trap: Puerto Rico had beaten Barbados 1-0 but lost to Grenada 2-0, so only Barbados could still pass Grenada, and only by winning by two clear goals.",
+    "Barbados led 2-0 until the 83rd minute, when Grenada pulled one back.",
+    "Suddenly a 2-1 win was worthless.",
+    "Rather than chase a goal in the remaining seven minutes, defender Terry Sealey and goalkeeper Horace Stout knocked the ball around before Sealey deliberately scored an own goal, making it 2-2.",
+    "The organizers had decreed no draws: tied games went to extra time, where a \"golden goal\" would end the match and count as two goals.",
+    "Grenada grasped the logic and tried to score an own goal of their own, since a narrow loss would have kept them top of the group.",
+    "That forced Barbados to defend both nets until full time.",
+    "In extra time, normal play resumed, Barbados scored the golden goal, and the 4-2 final gave them a plus-one goal difference to Grenada's zero.",
+    "It was a textbook example of a \"perverse incentive\", also called the \"cobra effect\", after a British bounty on cobras in Delhi that led entrepreneurs to breed the snakes instead.",
+    "The pattern keeps recurring: badminton players from China, South Korea and Indonesia tried to lose at the 2012 Olympics; England made eight changes and lost to Belgium at the 2018 World Cup, which put them in the easier side of the knockout draw, though there's no suggestion they played poorly on purpose; Austria and Algeria drew 3-3 at the 2026 World Cup under a cloud of \"scripted\" conspiracy theories, which both teams denied; and American teams \"tank\" because worse records bring earlier draft picks.",
+    "Game theory offers a partial fix: Major League Baseball, the NBA and the NHL use draft lotteries instead of giving the worst team the first pick.",
+    "Still, rules that aren't thought through can push even rational people toward absurd behavior."
+  ],
+  "questions": [
+    {
+      "question": "Why did Barbados deliberately score an own goal?",
+      "options": [
+        "To reach extra time and use the golden goal",
+        "To help Grenada win by two clear goals",
+        "To end the game before extra time began",
+        "To practise defending both goals at once"
+      ],
+      "answer": "To reach extra time and use the golden goal"
+    },
+    {
+      "question": "Why did Grenada also try to score an own goal after Barbados made the score 2-2?",
+      "options": [
+        "Because a narrow loss would keep Grenada on top",
+        "Because an own goal would give Grenada two points",
+        "Because Barbados had already left the tournament",
+        "Because the rules rewarded Grenada for scoring first"
+      ],
+      "answer": "Because a narrow loss would keep Grenada on top"
+    },
+    {
+      "question": "Which conclusion best captures the article's broader lesson about the Barbados–Grenada match and rules designed to prevent unwanted outcomes?",
+      "options": [
+        "Poorly designed rules can reward absurd choices, and reforms may only partly help",
+        "Unusual play always proves teams secretly agreed to follow a script",
+        "Draft lotteries completely remove the need to examine competition rules",
+        "Teams act irrationally only when scoring rules are difficult to understand"
+      ],
+      "answer": "Poorly designed rules can reward absurd choices, and reforms may only partly help"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260703-losing-to-win-the-strangest-game-in-football-history"
+}

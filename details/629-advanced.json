@@ -1,0 +1,55 @@
+{
+  "title": "The race to reclaim the dark",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On a clear night in West Penwith, on Cornwall's Atlantic coast, Kevin Hughes sees hundreds of stars from his garden — thousands, once his eyes adjust. It is a sharp contrast with the orange sodium-vapor glare of his London childhood. In December 2021, after seven years of work, the region earned Dark Sky Park status from the International Dark-Sky Association (IDA), a body two astronomers founded in Arizona in 1988 to fight skyglow. Since naming Flagstaff, Arizona the first International Dark Sky Place in 2001, the IDA has accredited sites in 49 countries — more than 190 in all, covering over 110,000 square kilometers. The push matters because light pollution has grown by at least 49% over 25 years. Earning the title wasn't simple: Hughes's group submitted light meter readings across the 135-square-kilometer region and convinced residents and councils to install shielded, downward-facing fixtures with a color temperature no higher than 3,000K, since blue-heavy LED light creates harsh glare. The stakes reach beyond stargazing. Artificial light at night may disturb the circadian rhythm and melatonin production; a 2018 study tied brighter outdoor lighting to older adults' increased use of hypnotic drugs, and new evidence has linked it to coronary heart disease, diabetes, and several cancers. Wildlife suffers too: light pollution reduces loggerhead turtles' nesting success by 20%, disorients migrating birds — up to a billion die from building collisions each year in the US — and prompts robins to sing earlier, which risks skewing mate selection. Yet experts hedge: Stephanie Holt calls lighting a possible \"tipping point\" rather than the whole story, and much about its impact on invertebrates remains unknown. There are signs of progress. The CPRE's 2021 Star Count found severe light pollution in the UK down about 10%, likely a \"lockdown effect\". France passed some of the most progressive lighting rules in 2018, and dark skies can pay off: astro-tourism brings Northumberland National Park £25 million ($32 million) a year, stretching its once-seasonal visitor economy year-round.",
+  "sentences": [
+    "On a clear night in West Penwith, on Cornwall's Atlantic coast, Kevin Hughes sees hundreds of stars from his garden — thousands, once his eyes adjust.",
+    "It is a sharp contrast with the orange sodium-vapor glare of his London childhood.",
+    "In December 2021, after seven years of work, the region earned Dark Sky Park status from the International Dark-Sky Association (IDA), a body two astronomers founded in Arizona in 1988 to fight skyglow.",
+    "Since naming Flagstaff, Arizona the first International Dark Sky Place in 2001, the IDA has accredited sites in 49 countries — more than 190 in all, covering over 110,000 square kilometers.",
+    "The push matters because light pollution has grown by at least 49% over 25 years.",
+    "Earning the title wasn't simple: Hughes's group submitted light meter readings across the 135-square-kilometer region and convinced residents and councils to install shielded, downward-facing fixtures with a color temperature no higher than 3,000K, since blue-heavy LED light creates harsh glare.",
+    "The stakes reach beyond stargazing.",
+    "Artificial light at night may disturb the circadian rhythm and melatonin production; a 2018 study tied brighter outdoor lighting to older adults' increased use of hypnotic drugs, and new evidence has linked it to coronary heart disease, diabetes, and several cancers.",
+    "Wildlife suffers too: light pollution reduces loggerhead turtles' nesting success by 20%, disorients migrating birds — up to a billion die from building collisions each year in the US — and prompts robins to sing earlier, which risks skewing mate selection.",
+    "Yet experts hedge: Stephanie Holt calls lighting a possible \"tipping point\" rather than the whole story, and much about its impact on invertebrates remains unknown.",
+    "There are signs of progress.",
+    "The CPRE's 2021 Star Count found severe light pollution in the UK down about 10%, likely a \"lockdown effect\".",
+    "France passed some of the most progressive lighting rules in 2018, and dark skies can pay off: astro-tourism brings Northumberland National Park £25 million ($32 million) a year, stretching its once-seasonal visitor economy year-round."
+  ],
+  "questions": [
+    {
+      "question": "Why can people see fewer stars when there is too much light at night?",
+      "options": [
+        "Street and house lights make the sky bright.",
+        "The stars move closer to the Earth.",
+        "People stop looking at the sky.",
+        "The night becomes shorter."
+      ],
+      "answer": "Street and house lights make the sky bright."
+    },
+    {
+      "question": "What did Kevin Hughes's group do to help West Penwith receive Dark Sky status?",
+      "options": [
+        "They measured the area's darkness and persuaded residents to use shielded lights.",
+        "They built a large observatory and invited astronomers from Arizona.",
+        "They closed the area to all visitors for seven years.",
+        "They replaced every light with a blue-colored LED."
+      ],
+      "answer": "They measured the area's darkness and persuaded residents to use shielded lights."
+    },
+    {
+      "question": "Which statement best explains the broader significance of West Penwith's Dark Sky effort?",
+      "options": [
+        "It could reduce risks to health and wildlife and support tourism, although lighting is not the only cause of these problems.",
+        "It proved that changing outdoor lights completely eliminates all health and wildlife problems.",
+        "It showed that protecting dark skies is useful only for professional astronomers and not for local communities.",
+        "It mainly encouraged brighter blue-heavy LEDs because they make the night sky easier to study."
+      ],
+      "answer": "It could reduce risks to health and wildlife and support tourism, although lighting is not the only cause of these problems."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220614-the-crusade-for-darker-night-skies"
+}

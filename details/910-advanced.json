@@ -1,0 +1,55 @@
+{
+  "title": "Will we ever have satellites that can control the weather?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Controlling the weather from orbit has been a science fiction staple ever since Star Trek, and films like Geostorm have imagined satellite networks built to prevent catastrophic storms. Reality, as a BBC Future investigation makes clear, is considerably less cooperative. Humanity's first serious attempt came not from space but from the air: Project Stormfury, an American effort running from 1962 to 1983, flew aircraft into tropical storms and seeded them with silver iodide, hoping the compound would freeze supercooled water and scramble a hurricane's internal structure. The theory collapsed twice over — storms turned out not to contain enough supercooled water for seeding to work, and as Chris Bell, a meteorology lecturer at the University of East Anglia, puts it, the mismatch between small planes and macro-scale storms made any effect negligible. A newer approach, laser inversion, uses ultra-fast, low-energy pulses to spark the atmosphere and shock water droplets aside, forming clouds and even triggering lightning. Jean-Pierre Wolf of the University of Geneva admits the technique still cannot operate at meaningful scale: producing a cumulus cloud a kilometer long and stretching over tens of kilometers raises awkward questions about whether the energy input makes sense. Satellites face their own burdens. Weather-control hardware would balloon their payload, making launch and reliability difficult, according to Andreas Lindenthal of OHB Systems AG; cloud-seeding satellites would demand economically unviable resupply missions, and ejecting canisters would nudge them out of orbit. Laser-equipped satellites are likelier, since lasers need no consumables and solar panels meet their power needs. Then there's fragility: a Carrington-Type Event — named for the biggest recorded solar storm, in 1859 — would likely knock out all satellites and communications, with unfortunate meteorological consequences. Weather control also carries geopolitical shadows: Operation Popeye saw the Americans secretly seed clouds over Laos during the Vietnam War, prompting the international ban under the Environmental Modification Convention. Any effective system would need global agreement, and defusing storms in one region could spawn them elsewhere. For now it remains too costly and resource-hungry — though Lindenthal insists it's only a matter of time, while Bell reckons the technology lies thousands, not hundreds, of years ahead.",
+  "sentences": [
+    "Controlling the weather from orbit has been a science fiction staple ever since Star Trek, and films like Geostorm have imagined satellite networks built to prevent catastrophic storms.",
+    "Reality, as a BBC Future investigation makes clear, is considerably less cooperative.",
+    "Humanity's first serious attempt came not from space but from the air: Project Stormfury, an American effort running from 1962 to 1983, flew aircraft into tropical storms and seeded them with silver iodide, hoping the compound would freeze supercooled water and scramble a hurricane's internal structure.",
+    "The theory collapsed twice over — storms turned out not to contain enough supercooled water for seeding to work, and as Chris Bell, a meteorology lecturer at the University of East Anglia, puts it, the mismatch between small planes and macro-scale storms made any effect negligible.",
+    "A newer approach, laser inversion, uses ultra-fast, low-energy pulses to spark the atmosphere and shock water droplets aside, forming clouds and even triggering lightning.",
+    "Jean-Pierre Wolf of the University of Geneva admits the technique still cannot operate at meaningful scale: producing a cumulus cloud a kilometer long and stretching over tens of kilometers raises awkward questions about whether the energy input makes sense.",
+    "Satellites face their own burdens.",
+    "Weather-control hardware would balloon their payload, making launch and reliability difficult, according to Andreas Lindenthal of OHB Systems AG; cloud-seeding satellites would demand economically unviable resupply missions, and ejecting canisters would nudge them out of orbit.",
+    "Laser-equipped satellites are likelier, since lasers need no consumables and solar panels meet their power needs.",
+    "Then there's fragility: a Carrington-Type Event — named for the biggest recorded solar storm, in 1859 — would likely knock out all satellites and communications, with unfortunate meteorological consequences.",
+    "Weather control also carries geopolitical shadows: Operation Popeye saw the Americans secretly seed clouds over Laos during the Vietnam War, prompting the international ban under the Environmental Modification Convention.",
+    "Any effective system would need global agreement, and defusing storms in one region could spawn them elsewhere.",
+    "For now it remains too costly and resource-hungry — though Lindenthal insists it's only a matter of time, while Bell reckons the technology lies thousands, not hundreds, of years ahead."
+  ],
+  "questions": [
+    {
+      "question": "Why did Project Stormfury not work well?",
+      "options": [
+        "The planes could not reach the storms.",
+        "The storms did not have enough supercooled water.",
+        "The chemical was too expensive to make.",
+        "The project only lasted for one year."
+      ],
+      "answer": "The storms did not have enough supercooled water."
+    },
+    {
+      "question": "Why do laser-equipped satellites seem more possible than cloud-seeding satellites?",
+      "options": [
+        "Lasers need no supplies, and solar panels can power them.",
+        "Cloud-seeding satellites are too small to carry lasers.",
+        "Lasers can immediately control storms across the whole planet.",
+        "Cloud-seeding satellites cannot be launched into orbit."
+      ],
+      "answer": "Lasers need no supplies, and solar panels can power them."
+    },
+    {
+      "question": "Why would any effective system for controlling weather require global agreement, according to the advanced summary?",
+      "options": [
+        "Changing weather in one region could create storms elsewhere, and weather control has geopolitical risks.",
+        "Every country already owns an identical weather-control satellite network.",
+        "Global agreement would make solar storms less powerful and easier to predict.",
+        "Weather control can only work when all countries use the same type of aircraft."
+      ],
+      "answer": "Changing weather in one region could create storms elsewhere, and weather control has geopolitical risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180122-will-we-ever-have-satellites-that-can-control-the-weather"
+}

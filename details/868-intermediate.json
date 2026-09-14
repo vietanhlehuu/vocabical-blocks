@@ -1,0 +1,41 @@
+{
+  "title": "How meal timings affect your waistline",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It's not just what you eat, but when you eat it. In the US, many students gain about 15 pounds in their first year at university — the so-called \"freshman 15.\" Late-night eating and poor sleep can disturb the body clock, which helps control digestion and metabolism (how the body uses food). Studies back this up. When overweight and obese women went on a diet for three months, those who ate most of their calories at breakfast lost two and a half times more weight than those who ate them at dinner, even though both groups ate the same amount. Satchin Panda, a scientist at the Salk Institute, found that most North Americans eat over 15 hours a day, with more than a third of daily calories consumed after 6pm. Eating late keeps glucose (a sugar) in the blood longer, which over time can raise the risk of type 2 diabetes. Shift work, done by 15 to 30% of workers in surveys, has been linked to heart disease, diabetes, obesity and depression. The advice: eat at regular times, don't skip breakfast, and try not to eat for at least 12 hours overnight.",
+  "sentences": [
+    "It's not just what you eat, but when you eat it.",
+    "In the US, many students gain about 15 pounds in their first year at university — the so-called \"freshman 15.\"",
+    "Late-night eating and poor sleep can disturb the body clock, which helps control digestion and metabolism (how the body uses food).",
+    "Studies back this up.",
+    "When overweight and obese women went on a diet for three months, those who ate most of their calories at breakfast lost two and a half times more weight than those who ate them at dinner, even though both groups ate the same amount.",
+    "Satchin Panda, a scientist at the Salk Institute, found that most North Americans eat over 15 hours a day, with more than a third of daily calories consumed after 6pm.",
+    "Eating late keeps glucose (a sugar) in the blood longer, which over time can raise the risk of type 2 diabetes.",
+    "Shift work, done by 15 to 30% of workers in surveys, has been linked to heart disease, diabetes, obesity and depression.",
+    "The advice: eat at regular times, don't skip breakfast, and try not to eat for at least 12 hours overnight."
+  ],
+  "questions": [
+    {
+      "question": "According to the study, what happened to the women who ate a big breakfast?",
+      "options": [
+        "They lost two and a half times more weight.",
+        "They gained 15 pounds.",
+        "They ate most of their food at dinner.",
+        "They slept for 12 hours every night."
+      ],
+      "answer": "They lost two and a half times more weight."
+    },
+    {
+      "question": "Why can eating late over time raise the risk of type 2 diabetes?",
+      "options": [
+        "It keeps glucose in the blood longer.",
+        "It makes people sleep for fewer than seven hours.",
+        "It causes people to eat less than 12 hours a day.",
+        "It makes the body digest all food before dinner."
+      ],
+      "answer": "It keeps glucose in the blood longer."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190304-how-meal-timings-affect-your-waistline"
+}

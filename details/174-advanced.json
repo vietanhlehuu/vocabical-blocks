@@ -1,0 +1,54 @@
+{
+  "title": "Is it possible to lose weight on an 'Ozempic' diet?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Drugs like Ozempic and Wegovy have transformed weight-loss treatment by mimicking GLP-1, a hormone our gut releases every time we eat. GLP-1 raises insulin, reduces the liver's sugar production, slows digestion, and dampens appetite — which is why Chris Damman, a gastroenterologist at the University of Washington, calls these hormones 'master regulators' of metabolism. The internet, meanwhile, has floated shortcuts like 'oatzempic,' a blend of oats, water, and lime juice, but the science points somewhere more ordinary. Fiber and polyphenols — plentiful in fruit, vegetables, nuts, and legumes — feed the trillions of bacteria in our gut, which convert them into short-chain fatty acids that stimulate GLP-1 production. Monounsaturated fat from olive oil, avocado, and nuts appears to help too, and the process even starts in the mouth, where bitter polyphenol-rich foods trigger taste receptors that signal the gut. Timing and order matter as well, though the evidence is tentative. A 2020 review noted research suggesting that eating protein and vegetables before carbohydrates raises GLP-1 levels, while admitting the mechanisms are largely unknown; a 2023 paper found the body produces more of the hormone with an early morning meal than a late evening one, in line with our circadian rhythm. Damman argues that ultra-processed foods have short-circuited this satiety mechanism, which is why lifestyle changes alone often fail people with morbid obesity and why the drugs have been so helpful for them. Yet Mary Sco, a resident physician and nutrition writer in Virginia, insists a whole-food diet benefits everyone, since 'we all get the stop-eating signal.' The irony isn't lost on researchers: chasing a drug mimic led straight back to whole foods. Gary Schwartz of Albert Einstein College of Medicine sees a new research frontier in how these drugs quiet the brain's reward system, and predicts that within a decade scientists will identify brain 'hotspots' that diet or behavior can target. Damman, for his part, notes that while prescribed GLP-1 drugs are generally considered safe, there's a lot we still don't know about them.",
+  "sentences": [
+    "Drugs like Ozempic and Wegovy have transformed weight-loss treatment by mimicking GLP-1, a hormone our gut releases every time we eat.",
+    "GLP-1 raises insulin, reduces the liver's sugar production, slows digestion, and dampens appetite — which is why Chris Damman, a gastroenterologist at the University of Washington, calls these hormones 'master regulators' of metabolism.",
+    "The internet, meanwhile, has floated shortcuts like 'oatzempic,' a blend of oats, water, and lime juice, but the science points somewhere more ordinary.",
+    "Fiber and polyphenols — plentiful in fruit, vegetables, nuts, and legumes — feed the trillions of bacteria in our gut, which convert them into short-chain fatty acids that stimulate GLP-1 production.",
+    "Monounsaturated fat from olive oil, avocado, and nuts appears to help too, and the process even starts in the mouth, where bitter polyphenol-rich foods trigger taste receptors that signal the gut.",
+    "Timing and order matter as well, though the evidence is tentative.",
+    "A 2020 review noted research suggesting that eating protein and vegetables before carbohydrates raises GLP-1 levels, while admitting the mechanisms are largely unknown; a 2023 paper found the body produces more of the hormone with an early morning meal than a late evening one, in line with our circadian rhythm.",
+    "Damman argues that ultra-processed foods have short-circuited this satiety mechanism, which is why lifestyle changes alone often fail people with morbid obesity and why the drugs have been so helpful for them.",
+    "Yet Mary Sco, a resident physician and nutrition writer in Virginia, insists a whole-food diet benefits everyone, since 'we all get the stop-eating signal.'",
+    "The irony isn't lost on researchers: chasing a drug mimic led straight back to whole foods.",
+    "Gary Schwartz of Albert Einstein College of Medicine sees a new research frontier in how these drugs quiet the brain's reward system, and predicts that within a decade scientists will identify brain 'hotspots' that diet or behavior can target.",
+    "Damman, for his part, notes that while prescribed GLP-1 drugs are generally considered safe, there's a lot we still don't know about them."
+  ],
+  "questions": [
+    {
+      "question": "What do some foods help the body make?",
+      "options": [
+        "Insulin",
+        "GLP-1",
+        "Short-chain fatty acids",
+        "Digestive enzymes"
+      ],
+      "answer": "GLP-1"
+    },
+    {
+      "question": "According to the intermediate summary, how can fiber and polyphenols in foods such as fruit, vegetables, nuts, and legumes help stimulate GLP-1 production?",
+      "options": [
+        "They are absorbed directly into the bloodstream and become GLP-1.",
+        "They slow digestion before reaching the gut bacteria.",
+        "Gut bacteria convert them into short-chain fatty acids that stimulate GLP-1 production.",
+        "They copy the action of Ozempic by raising insulin without involving the gut."
+      ],
+      "answer": "Gut bacteria convert them into short-chain fatty acids that stimulate GLP-1 production."
+    },
+    {
+      "question": "Which statement best captures the advanced summary's conclusion about the relationship between GLP-1 drugs and whole foods?",
+      "options": [
+        "The drugs have made whole foods unnecessary because they reproduce every benefit of a healthy diet.",
+        "Whole foods may support the body's satiety signals for everyone, while the drugs can be especially helpful when lifestyle changes alone fail.",
+        "Whole foods and the drugs work in completely separate systems, so researchers no longer need to study their relationship.",
+        "Because whole foods trigger GLP-1 in the mouth, prescribed drugs are unsafe for people with obesity."
+      ],
+      "answer": "Whole foods may support the body's satiety signals for everyone, while the drugs can be especially helpful when lifestyle changes alone fail."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251003-is-it-possible-to-lose-weight-on-an-ozempic-diet"
+}

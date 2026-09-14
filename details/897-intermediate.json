@@ -1,0 +1,40 @@
+{
+  "title": "Driving one of the world's largest vehicles",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Nasa's new SLS rocket makes its first uncrewed flight around the Moon, one of the largest land vehicles ever built will carry it to the launch pad. The two crawler-transporters at Kennedy Space Center in Florida were finished in 1965 for the Saturn 5 rocket, and one has now been refurbished and strengthened for the new launcher. The machine is 40 meters long and 35 meters wide, weighs 2,700 tons, and runs on two diesel engines that feed electricity to 16 traction motors. The trip is only seven kilometers, but it takes at least seven hours because the crawler moves at less than a mile an hour. Bob Myers, who has driven the crawlers for more than 35 years, says there is real pressure: \"We have one rocket, we have one shot.\" The driver uses a tiny six-inch steering wheel while observers walk alongside with radios. The platform can be positioned within half an inch. With some 3,000 km already on the clock, Nasa expects the crawlers to keep working for at least another three decades.",
+  "sentences": [
+    "When Nasa's new SLS rocket makes its first uncrewed flight around the Moon, one of the largest land vehicles ever built will carry it to the launch pad.",
+    "The two crawler-transporters at Kennedy Space Center in Florida were finished in 1965 for the Saturn 5 rocket, and one has now been refurbished and strengthened for the new launcher.",
+    "The machine is 40 meters long and 35 meters wide, weighs 2,700 tons, and runs on two diesel engines that feed electricity to 16 traction motors.",
+    "The trip is only seven kilometers, but it takes at least seven hours because the crawler moves at less than a mile an hour.",
+    "Bob Myers, who has driven the crawlers for more than 35 years, says there is real pressure: \"We have one rocket, we have one shot.\"",
+    "The driver uses a tiny six-inch steering wheel while observers walk alongside with radios.",
+    "The platform can be positioned within half an inch.",
+    "With some 3,000 km already on the clock, Nasa expects the crawlers to keep working for at least another three decades."
+  ],
+  "questions": [
+    {
+      "question": "What machine carries the SLS rocket to the launch pad?",
+      "options": [
+        "A crawler",
+        "An airplane",
+        "A train",
+        "A ship"
+      ],
+      "answer": "A crawler"
+    },
+    {
+      "question": "Why does the crawler need at least seven hours to travel only seven kilometers to the launch pad?",
+      "options": [
+        "Because the launch pad is difficult to find",
+        "Because the crawler moves at less than one mile an hour",
+        "Because the rocket must stop for repairs every kilometer",
+        "Because the trip is longer than seven kilometers"
+      ],
+      "answer": "Because the crawler moves at less than one mile an hour"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180719-what-its-like-to-drive-nasas-giant-rocket-mover"
+}

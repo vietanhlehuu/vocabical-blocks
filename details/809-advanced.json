@@ -1,0 +1,52 @@
+{
+  "title": "The ethereal art of fog-catching",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Fog catching turns one of nature's least reliable-looking resources into a steady water supply. Abel Cruz, who as a boy near Cusco once walked more than an hour daily to fetch water, champions the modern version: sheets of mesh strung on hillsides where tiny droplets condense out of drifting mist and trickle into pipes. Each net yields between 200 and 400 liters a day, and Cruz's organization, Movimiento Peruanos Sin Agua, has installed more than 2,000 nets across eight rural communities in Peru plus Bolivia, Colombia, and Mexico. The results have been striking — in Tacna, one man raises 1,000 chickens on fog water, and families grow figs, grapevines, and olives where no crops seemed possible. Lima, home to more than 10 million people and getting less than an inch of rain annually, depends on variable Andean glacier melt; its outskirts sit under La Garúa, a dense coastal fog prevalent from April to September. Yet pollution limits urban use: fog water around Lima goes to crops and animals only, while in Cusco, Tacna, and Arequipa it is fit for drinking. The practice is ancient — 16th- and 17th-century engravings from El Hierro in the Canaries record villagers harvesting water from bushes — and its social reach is real. In Morocco, women of Amazigh communities who once spent up to 3.5 hours a day hauling water now tend nets themselves, keeping both the water and their status as its guardians. Researchers like María Victoria Marzol, who has studied fog for nearly 25 years, temper expectations: consumption rose from four to 12 liters per person per day in served areas, but she cannot say it will be enough for places where people consume more than 140 liters a day. New designs — Chilean spiral fog towers, the wind-agnostic Proyecto Niebla — aim higher, yet Marzol warns climate change may shrink droplets and shift fog to different heights in the Atacama, putting existing harvests at risk.",
+  "sentences": [
+    "Fog catching turns one of nature's least reliable-looking resources into a steady water supply.",
+    "Abel Cruz, who as a boy near Cusco once walked more than an hour daily to fetch water, champions the modern version: sheets of mesh strung on hillsides where tiny droplets condense out of drifting mist and trickle into pipes.",
+    "Each net yields between 200 and 400 liters a day, and Cruz's organization, Movimiento Peruanos Sin Agua, has installed more than 2,000 nets across eight rural communities in Peru plus Bolivia, Colombia, and Mexico.",
+    "The results have been striking — in Tacna, one man raises 1,000 chickens on fog water, and families grow figs, grapevines, and olives where no crops seemed possible.",
+    "Lima, home to more than 10 million people and getting less than an inch of rain annually, depends on variable Andean glacier melt; its outskirts sit under La Garúa, a dense coastal fog prevalent from April to September.",
+    "Yet pollution limits urban use: fog water around Lima goes to crops and animals only, while in Cusco, Tacna, and Arequipa it is fit for drinking.",
+    "The practice is ancient — 16th- and 17th-century engravings from El Hierro in the Canaries record villagers harvesting water from bushes — and its social reach is real.",
+    "In Morocco, women of Amazigh communities who once spent up to 3.5 hours a day hauling water now tend nets themselves, keeping both the water and their status as its guardians.",
+    "Researchers like María Victoria Marzol, who has studied fog for nearly 25 years, temper expectations: consumption rose from four to 12 liters per person per day in served areas, but she cannot say it will be enough for places where people consume more than 140 liters a day.",
+    "New designs — Chilean spiral fog towers, the wind-agnostic Proyecto Niebla — aim higher, yet Marzol warns climate change may shrink droplets and shift fog to different heights in the Atacama, putting existing harvests at risk."
+  ],
+  "questions": [
+    {
+      "question": "How much water can one fog-catching net collect each day?",
+      "options": [
+        "Between 20 and 40 liters",
+        "Between 200 and 400 liters",
+        "Between 2,000 and 4,000 liters",
+        "More than 10,000 liters"
+      ],
+      "answer": "Between 200 and 400 liters"
+    },
+    {
+      "question": "Why is fog water around Lima used for crops and animals instead of for drinking?",
+      "options": [
+        "The water is too cold to drink.",
+        "The fog appears only during the night.",
+        "The fog is heavily polluted.",
+        "The nets cannot collect enough water."
+      ],
+      "answer": "The fog is heavily polluted."
+    },
+    {
+      "question": "What does the increase from four to 12 liters of water consumed per person per day suggest about fog catching, according to María Victoria Marzol’s warning?",
+      "options": [
+        "It can meet every community’s water needs, including places where people use more than 140 liters a day.",
+        "It can improve access in served areas, but its supply may still be far below the needs of places with much higher consumption.",
+        "It has reduced daily water consumption because people now use fog water mainly for crops.",
+        "It proves that climate change has already made fog harvesting impossible in rural areas."
+      ],
+      "answer": "It can improve access in served areas, but its supply may still be far below the needs of places with much higher consumption."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200221-how-fog-can-solve-water-shortage-from-climate-change-in-peru"
+}

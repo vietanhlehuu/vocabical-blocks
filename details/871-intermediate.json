@@ -1,0 +1,41 @@
+{
+  "title": "Could gut bacteria microbes make you fat?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The human gut contains around 100 trillion microbes, and scientists are finding that these bacteria could affect our weight. Purna Kashyap of the Mayo Clinic ran a pilot study in which 26 participants ate a lower-calorie diet rich in fruit and vegetables. Some lost less weight than others, and their gut bacteria showed different levels of two types, including one called Dialister, which seemed to hinder weight loss by breaking down carbohydrates. However, Kashyap notes these microbes can only play a small role. Other research supports the link. Louise Brunkwall's team studied blood and stool samples from 600 obese and non-obese people and found 19 metabolites connected to weight gain, some possibly tied to meat consumption. Oluf Pedersen analyzed the gut bacteria of 123 non-obese and 169 obese adults and found that the 23% with low bacterial diversity were more likely to be obese and have insulin resistance. Fiber may help, since guts turn it into butyrate, an anti-inflammatory substance linked to leanness. In Israel, researchers at the Weizmann Institute built an algorithm from data on 1,000 participants that predicts how a person's blood sugar reacts to foods, and personalized diets helped balance those levels.",
+  "sentences": [
+    "The human gut contains around 100 trillion microbes, and scientists are finding that these bacteria could affect our weight.",
+    "Purna Kashyap of the Mayo Clinic ran a pilot study in which 26 participants ate a lower-calorie diet rich in fruit and vegetables.",
+    "Some lost less weight than others, and their gut bacteria showed different levels of two types, including one called Dialister, which seemed to hinder weight loss by breaking down carbohydrates.",
+    "However, Kashyap notes these microbes can only play a small role.",
+    "Other research supports the link.",
+    "Louise Brunkwall's team studied blood and stool samples from 600 obese and non-obese people and found 19 metabolites connected to weight gain, some possibly tied to meat consumption.",
+    "Oluf Pedersen analyzed the gut bacteria of 123 non-obese and 169 obese adults and found that the 23% with low bacterial diversity were more likely to be obese and have insulin resistance.",
+    "Fiber may help, since guts turn it into butyrate, an anti-inflammatory substance linked to leanness.",
+    "In Israel, researchers at the Weizmann Institute built an algorithm from data on 1,000 participants that predicts how a person's blood sugar reacts to foods, and personalized diets helped balance those levels."
+  ],
+  "questions": [
+    {
+      "question": "What may Dialister have done to people trying to lose weight?",
+      "options": [
+        "It may have slowed their weight loss.",
+        "It may have helped them digest less food.",
+        "It may have made them lose weight immediately.",
+        "It may have removed all the bacteria in their guts."
+      ],
+      "answer": "It may have slowed their weight loss."
+    },
+    {
+      "question": "What did Oluf Pedersen's study suggest about the 23% of adults with low bacterial diversity?",
+      "options": [
+        "They were more likely to be obese and have insulin resistance.",
+        "They were less likely to be obese but more likely to have strong immunity.",
+        "They all lost weight after eating more meat.",
+        "They had more kinds of bacteria than the other adults."
+      ],
+      "answer": "They were more likely to be obese and have insulin resistance."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190212-could-gut-bacteria-microbes-make-you-fat"
+}

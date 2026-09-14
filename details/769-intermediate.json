@@ -1,0 +1,45 @@
+{
+  "title": "The remarkable ways animals understand numbers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Understanding numbers is not just a human skill. According to Andreas Nieder, a professor at the University of Tübingen, our number sense comes from our biological ancestors, not from language. Animals use numbers to find food, hunt, avoid predators, travel, and live in groups. Even single-celled bacteria do it. Vibrio fischeri bacteria glow together when enough of them are near each other — a behavior called quorum sensing. Japanese ants move their colony only after a certain number of ants gather at a new site. In 2008, biologists showed that honeybees count landmarks to measure distance to food. Field mice prefer smaller groups of ants — choosing five over 15 or 30 — because ants bite. Wolves hunting elk succeed with two to six wolves, while bison require nine to 13. Black-capped chickadees add more \"dee\" notes to their alarm calls when a predator is more dangerous. Female lions approach intruders only when they outnumber them. Three defenders will face one outsider, but five or more are needed to take on three. Chimpanzees even seem to follow Lanchester's \"square law,\" entering fights only when they outnumber rivals by at least a factor of 1.5.",
+  "sentences": [
+    "Understanding numbers is not just a human skill.",
+    "According to Andreas Nieder, a professor at the University of Tübingen, our number sense comes from our biological ancestors, not from language.",
+    "Animals use numbers to find food, hunt, avoid predators, travel, and live in groups.",
+    "Even single-celled bacteria do it.",
+    "Vibrio fischeri bacteria glow together when enough of them are near each other — a behavior called quorum sensing.",
+    "Japanese ants move their colony only after a certain number of ants gather at a new site.",
+    "In 2008, biologists showed that honeybees count landmarks to measure distance to food.",
+    "Field mice prefer smaller groups of ants — choosing five over 15 or 30 — because ants bite.",
+    "Wolves hunting elk succeed with two to six wolves, while bison require nine to 13.",
+    "Black-capped chickadees add more \"dee\" notes to their alarm calls when a predator is more dangerous.",
+    "Female lions approach intruders only when they outnumber them.",
+    "Three defenders will face one outsider, but five or more are needed to take on three.",
+    "Chimpanzees even seem to follow Lanchester's \"square law,\" entering fights only when they outnumber rivals by at least a factor of 1.5."
+  ],
+  "questions": [
+    {
+      "question": "What do bees count to find food?",
+      "options": [
+        "Landmarks",
+        "Neighbors",
+        "Ants",
+        "Wolves"
+      ],
+      "answer": "Landmarks"
+    },
+    {
+      "question": "Why do field mice choose groups of five ants instead of groups of 15 or 30?",
+      "options": [
+        "Because larger groups are more likely to bite them",
+        "Because larger groups would provide too little food",
+        "Because they cannot distinguish groups larger than five",
+        "Because larger groups would be harder for them to carry"
+      ],
+      "answer": "Because larger groups are more likely to bite them"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200907-the-remarkable-ways-animals-understand-numbers"
+}

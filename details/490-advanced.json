@@ -1,0 +1,55 @@
+{
+  "title": "The odd way eclipses affect radio",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When the Moon slides in front of the Sun during the American eclipses of October 14, 2023 and April 2024, hundreds of amateur \"ham\" radio operators won't go quiet - they'll flood the airwaves on purpose, turning a celestial spectacle into a giant citizen science experiment. Among them is Todd Baker, an industrial conveyor belt salesman from Indiana whose call-sign is W1TOD. From his 7.25 acre plot south of Indianapolis, his 30m (100ft) tower lets him chat with operators as far away as New Zealand, 13,000km off. Long-distance contacts like these depend on the skywave effect: radio waves bounce off the ionosphere, a restless layer of atmosphere roughly 80-650km up, just as they did in the first transatlantic broadcast in 1901. The catch is that nobody fully understands how the ionosphere behaves. Cathryn Mitchell, professor of radio science at the University of Bath, calls long-range reception \"really quite astonishing,\" yet the layer ripples, swells, and shrinks in ways scientists are still not good at predicting. An eclipse offers a rare chance to watch it change suddenly in daylight - the Moon's shadow sweeps across the Earth quickly, so unexpected things might happen. Leading the effort is Nathaniel Frissell of the University of Scranton, founder of HamSCI, who will gather data from individual operators, highly sensitive equipment, and public tracking databases at a scale academic instruments alone couldn't match. The stakes go beyond hobbyists: disaster response teams rely on well-tuned radio links, and Ruth Bamford of RAL Space notes that solar flares can expand the ionosphere enough to increase drag on satellites, meaning they might have to be boosted back up so they don't plummet toward the ground. In 1999, Bamford enlisted volunteers during a rare total eclipse visible in the UK - the next one there won't come until 2090. Many logged a spike in signal strength, and hundreds heard a normally inaudible Spanish station fade in and out. Michelle Thompson of the Open Research Institute says operators act as a \"distributed receiver,\" and better gear means finer discoveries each time. There could be more surprises this time around.",
+  "sentences": [
+    "When the Moon slides in front of the Sun during the American eclipses of October 14, 2023 and April 2024, hundreds of amateur \"ham\" radio operators won't go quiet - they'll flood the airwaves on purpose, turning a celestial spectacle into a giant citizen science experiment.",
+    "Among them is Todd Baker, an industrial conveyor belt salesman from Indiana whose call-sign is W1TOD.",
+    "From his 7.25 acre plot south of Indianapolis, his 30m (100ft) tower lets him chat with operators as far away as New Zealand, 13,000km off.",
+    "Long-distance contacts like these depend on the skywave effect: radio waves bounce off the ionosphere, a restless layer of atmosphere roughly 80-650km up, just as they did in the first transatlantic broadcast in 1901.",
+    "The catch is that nobody fully understands how the ionosphere behaves.",
+    "Cathryn Mitchell, professor of radio science at the University of Bath, calls long-range reception \"really quite astonishing,\" yet the layer ripples, swells, and shrinks in ways scientists are still not good at predicting.",
+    "An eclipse offers a rare chance to watch it change suddenly in daylight - the Moon's shadow sweeps across the Earth quickly, so unexpected things might happen.",
+    "Leading the effort is Nathaniel Frissell of the University of Scranton, founder of HamSCI, who will gather data from individual operators, highly sensitive equipment, and public tracking databases at a scale academic instruments alone couldn't match.",
+    "The stakes go beyond hobbyists: disaster response teams rely on well-tuned radio links, and Ruth Bamford of RAL Space notes that solar flares can expand the ionosphere enough to increase drag on satellites, meaning they might have to be boosted back up so they don't plummet toward the ground.",
+    "In 1999, Bamford enlisted volunteers during a rare total eclipse visible in the UK - the next one there won't come until 2090.",
+    "Many logged a spike in signal strength, and hundreds heard a normally inaudible Spanish station fade in and out.",
+    "Michelle Thompson of the Open Research Institute says operators act as a \"distributed receiver,\" and better gear means finer discoveries each time.",
+    "There could be more surprises this time around."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists want to learn when the Moon blocks the Sun?",
+      "options": [
+        "How radio signals change",
+        "How the radio tower gets taller",
+        "Why all operators stop sending signals",
+        "Why the sky layer disappears completely"
+      ],
+      "answer": "How radio signals change"
+    },
+    {
+      "question": "According to the summary, what causes the ionosphere to become thicker during the day and thinner at night?",
+      "options": [
+        "The Moon's shadow moves quickly across Earth",
+        "Sunlight changes the ionosphere",
+        "Radio waves reach New Zealand",
+        "Scientists collect data online"
+      ],
+      "answer": "Sunlight changes the ionosphere"
+    },
+    {
+      "question": "Why can the large number of volunteer radio operators produce findings that academic instruments alone could not match?",
+      "options": [
+        "They can predict every change in the ionosphere",
+        "They can replace all sensitive scientific equipment",
+        "They can act as a distributed receiver and gather data at a much larger scale",
+        "They can make the Moon's shadow move more slowly"
+      ],
+      "answer": "They can act as a distributed receiver and gather data at a much larger scale"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231005-eclipses-do-odd-things-to-radio-waves-to-learn-more-an-army-of-american-amateurs-will-broadcast-during-the-next-ones"
+}

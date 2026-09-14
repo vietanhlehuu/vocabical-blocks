@@ -1,0 +1,33 @@
+{
+  "title": "Would you want to stay in a space hotel?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A company wants to open the first hotel in space. It is called Aurora Station. Guests would fly 200 miles above the Earth. The trip lasts 12 days and starts at $9.5m for one person. The company says people have booked almost seven months ahead. Life on the hotel will be simple. Guests will sleep in sleeping bags and eat dried food. They can look at the Earth. They can do small science jobs. Or they can use a virtual reality room. But some experts say the hotel may not get built.",
+  "sentences": [
+    "A company wants to open the first hotel in space.",
+    "It is called Aurora Station.",
+    "Guests would fly 200 miles above the Earth.",
+    "The trip lasts 12 days and starts at $9.5m for one person.",
+    "The company says people have booked almost seven months ahead.",
+    "Life on the hotel will be simple.",
+    "Guests will sleep in sleeping bags and eat dried food.",
+    "They can look at the Earth.",
+    "They can do small science jobs.",
+    "Or they can use a virtual reality room.",
+    "But some experts say the hotel may not get built."
+  ],
+  "questions": [
+    {
+      "question": "What is the starting price for one person's 12-day trip to Aurora Station?",
+      "options": [
+        "$9.5m",
+        "$20m",
+        "$7.3m",
+        "$200m"
+      ],
+      "answer": "$9.5m"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20190306-would-you-want-to-stay-in-a-space-hotel"
+}

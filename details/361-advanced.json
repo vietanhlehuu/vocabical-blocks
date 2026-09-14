@@ -1,0 +1,51 @@
+{
+  "title": "The superbugs lurking in seas and rivers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Frequent sewage spills into UK rivers and coastal waters are raising concerns beyond the immediate risk of ear infections or stomach upset: untreated sewage may help spread antimicrobial resistance (AMR), where pathogens mutate so that medicines designed to control infections stop working. Drug-resistant 'superbugs' are estimated to be directly linked to 1.27 million deaths each year, and the UN Environment Programme warns AMR could cause 10 million deaths annually by 2050 — a threat Dame Sally Davies has called 'a global antibiotic emergency' and the WHO labels a 'silent pandemic'. The evidence on water exposure is mixed. The University of Exeter's 2018 Beach Bums study, run with Surfers Against Sewage, found surfers' guts were about three times more likely to harbor antibiotic-resistant E. coli than non-surfers', and surfers swallow up to 10 times more water than swimmers; yet a 2023 Irish study found coastal swimmers were less likely than non-swimmers to carry resistant bacteria, possibly because swimmers swallow less water. Wastewater treatment plants remove bacteria roughly 100-fold, but combined sewer overflows bypass treatment, and one study calculated 11 billion liters (2.4 billion gallons) of untreated sewage spilled from just 30 UK plants in 2020 — the volume of 4,352 Olympic pools. Jan-Ulrich Kreft of the University of Birmingham argues overflow volume meters should be a legal requirement, a recommendation left out of the 2021 Environment Act. The problem is global: a 2022 University of York project found a quarter of 258 rivers worldwide tested positive for pharmaceuticals at concentrations that could drive AMR, and the UK has pledged £85 million ($108 million) for international efforts. Water UK maintains treatment works are effective at removing AMR genes, while Surfers Against Sewage, noting 1,924 people reported illness after entering UK waters in 2023 — about 60% at 'excellent'-rated bathing sites — is pushing for an independent inquiry and better-resourced monitoring. Researchers also urge antimicrobial stewardship — doctors and vets prescribing antibiotics only when they are truly needed — while new drug research at Queen's University Belfast and King's College London offers some hope.",
+  "sentences": [
+    "Frequent sewage spills into UK rivers and coastal waters are raising concerns beyond the immediate risk of ear infections or stomach upset: untreated sewage may help spread antimicrobial resistance (AMR), where pathogens mutate so that medicines designed to control infections stop working.",
+    "Drug-resistant 'superbugs' are estimated to be directly linked to 1.27 million deaths each year, and the UN Environment Programme warns AMR could cause 10 million deaths annually by 2050 — a threat Dame Sally Davies has called 'a global antibiotic emergency' and the WHO labels a 'silent pandemic'.",
+    "The evidence on water exposure is mixed.",
+    "The University of Exeter's 2018 Beach Bums study, run with Surfers Against Sewage, found surfers' guts were about three times more likely to harbor antibiotic-resistant E. coli than non-surfers', and surfers swallow up to 10 times more water than swimmers; yet a 2023 Irish study found coastal swimmers were less likely than non-swimmers to carry resistant bacteria, possibly because swimmers swallow less water.",
+    "Wastewater treatment plants remove bacteria roughly 100-fold, but combined sewer overflows bypass treatment, and one study calculated 11 billion liters (2.4 billion gallons) of untreated sewage spilled from just 30 UK plants in 2020 — the volume of 4,352 Olympic pools.",
+    "Jan-Ulrich Kreft of the University of Birmingham argues overflow volume meters should be a legal requirement, a recommendation left out of the 2021 Environment Act.",
+    "The problem is global: a 2022 University of York project found a quarter of 258 rivers worldwide tested positive for pharmaceuticals at concentrations that could drive AMR, and the UK has pledged £85 million ($108 million) for international efforts.",
+    "Water UK maintains treatment works are effective at removing AMR genes, while Surfers Against Sewage, noting 1,924 people reported illness after entering UK waters in 2023 — about 60% at 'excellent'-rated bathing sites — is pushing for an independent inquiry and better-resourced monitoring.",
+    "Researchers also urge antimicrobial stewardship — doctors and vets prescribing antibiotics only when they are truly needed — while new drug research at Queen's University Belfast and King's College London offers some hope."
+  ],
+  "questions": [
+    {
+      "question": "What can untreated sewage carry?",
+      "options": [
+        "Superbugs",
+        "Clean drinking water",
+        "Antibiotic medicines",
+        "Ocean plants"
+      ],
+      "answer": "Superbugs"
+    },
+    {
+      "question": "Why might surfers be more likely than people who stayed out of the sea to carry antibiotic-resistant E. coli?",
+      "options": [
+        "Because surfers may swallow much more water.",
+        "Because surfers take antibiotics more often.",
+        "Because treatment plants add bacteria to the sea.",
+        "Because non-swimmers spend more time in the water."
+      ],
+      "answer": "Because surfers may swallow much more water."
+    },
+    {
+      "question": "What conclusion is best supported by the mixed findings about water exposure and carrying antibiotic-resistant bacteria?",
+      "options": [
+        "Exposure to any coastal water always causes people to carry resistant bacteria.",
+        "Surfers and coastal swimmers carry resistant bacteria at exactly the same rate.",
+        "Water exposure may affect carriage differently depending on circumstances, including how much water people swallow, so the evidence does not establish a simple universal relationship.",
+        "The Irish study proves that sewage cannot spread antimicrobial resistance."
+      ],
+      "answer": "Water exposure may affect carriage differently depending on circumstances, including how much water people swallow, so the evidence does not establish a simple universal relationship."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240709-why-cleaning-sewage-out-of-uk-waterways-could-stop-amr-superbugs"
+}

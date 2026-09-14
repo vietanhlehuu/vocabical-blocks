@@ -1,0 +1,42 @@
+{
+  "title": "The batteries powering the world's fastest racing EVs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Formula E, an all-electric racing series, starts its 12th season on December 6 with a race on the Sao Paulo Street Circuit in Brazil. The 2.93km (1.8-mile) track has only 11 corners, so the cars spend most of the race at full speed. They hit 200mph (322km/h) and go from 0 to 60mph (96km/h) in 1.82 seconds - slower than a Formula One car, but remarkable for electric vehicles. The real story is the battery. It holds about 52 kilowatt-hours, yet a race can consume up to 90kWh. Teams close that gap in two ways. First, regenerative braking: both motors switch to generator mode when the driver brakes, recharging the battery. The rear axle has no friction brakes at all, which also cuts particulate air pollution. Second, a system called Pit Boost lets cars recharge mid-race, taking on 3.85kWh in 30 seconds at 600kW - roughly four times what the fastest commercial chargers deliver. Many of these technologies, like Fortescue Zero's Elysia battery management system now going into Jaguar Land Rover vehicles, are moving into everyday electric cars.",
+  "sentences": [
+    "Formula E, an all-electric racing series, starts its 12th season on December 6 with a race on the Sao Paulo Street Circuit in Brazil.",
+    "The 2.93km (1.8-mile) track has only 11 corners, so the cars spend most of the race at full speed.",
+    "They hit 200mph (322km/h) and go from 0 to 60mph (96km/h) in 1.82 seconds - slower than a Formula One car, but remarkable for electric vehicles.",
+    "The real story is the battery.",
+    "It holds about 52 kilowatt-hours, yet a race can consume up to 90kWh.",
+    "Teams close that gap in two ways.",
+    "First, regenerative braking: both motors switch to generator mode when the driver brakes, recharging the battery.",
+    "The rear axle has no friction brakes at all, which also cuts particulate air pollution.",
+    "Second, a system called Pit Boost lets cars recharge mid-race, taking on 3.85kWh in 30 seconds at 600kW - roughly four times what the fastest commercial chargers deliver.",
+    "Many of these technologies, like Fortescue Zero's Elysia battery management system now going into Jaguar Land Rover vehicles, are moving into everyday electric cars."
+  ],
+  "questions": [
+    {
+      "question": "What happens when Formula E drivers brake?",
+      "options": [
+        "The batteries charge again.",
+        "The cars change into gasoline cars.",
+        "The batteries are removed from the cars.",
+        "The cars stop racing for the rest of the race."
+      ],
+      "answer": "The batteries charge again."
+    },
+    {
+      "question": "Why do Formula E cars spend most of the Sao Paulo race at full speed?",
+      "options": [
+        "The track has only 11 corners.",
+        "The batteries hold more energy than a race uses.",
+        "The cars are slower than Formula One cars.",
+        "The fastest commercial chargers are used during the race."
+      ],
+      "answer": "The track has only 11 corners."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251127-the-batteries-powering-the-worlds-fastest-racing-evs"
+}

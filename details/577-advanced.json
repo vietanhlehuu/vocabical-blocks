@@ -1,0 +1,56 @@
+{
+  "title": "What is the lowest-carbon protein?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Picking a low-carbon protein is harder than supermarket labels suggest, since plenty of products claim to be \"carbon neutral\" without backing it up. The most reliable data comes from the largest ever analysis of food systems, compiled by Joseph Poore of the University of Oxford and Thomas Nemecek of Agroscope. Beef tops the list at 49.9kg of CO2e per 100g of protein, followed by lamb and mutton at 19.9kg. Ruminants belch out methane, which over a 20-year period warms the planet 84 times more than CO2, and farms also burn fuel producing and transporting feed. Cheese is the surprise: at 10.8kg it ranks third in agriculture, above pork (7.6kg) and eggs (4.2kg), because cows need \"a lot of inputs for not much output,\" as physicist Sophie Marbach puts it. Harder cheeses such as parmesan are worse than soft ones since they require more milk. Chicken (5.7kg) and yogurt (2.7kg) are genuinely low-carbon — yogurt's footprint stays small partly because it's spread across by-products like cream and butter. Plants dominate the bottom of the table: peas at 0.4kg, lentils at 0.8kg, tofu at 2.0kg, mostly tied to land cleared for soy. Seafood varies enormously. Farmed prawns hit 18.2kg because mangrove forests are often destroyed for ponds, while farmed bivalves filter their own nutrients and score best across the board; wild ones caught by dredging emit five to 10 times more, and one study estimates seabed dredging releases as much as one billion tonnes of CO2 a year — comparable to global aviation. Newer proteins add nuance: in Raychel Santo's 2020 comparison, plant-based meat runs 1.9kg and cellular meat 5.6kg, against beef's 25.6kg on that study's basis, though growing cells in bioreactors is energy-intensive. Perfect Day's fermented whey sits at 0.3kg, 35 times lower than milk protein, and Solar Foods' gas-fermented powder rivals plant proteins only when powered by renewable electricity. If quitting animal protein entirely feels unrealistic, Marbach's \"low CO2, high-protein diet\" of small animals, eggs and yogurt cuts an individual footprint by up to 50%, while a cheese-heavy vegetarian diet manages just 20%. Even so, the IPCC says reducing animal products is critical to keeping warming under 1.5C.",
+  "sentences": [
+    "Picking a low-carbon protein is harder than supermarket labels suggest, since plenty of products claim to be \"carbon neutral\" without backing it up.",
+    "The most reliable data comes from the largest ever analysis of food systems, compiled by Joseph Poore of the University of Oxford and Thomas Nemecek of Agroscope.",
+    "Beef tops the list at 49.9kg of CO2e per 100g of protein, followed by lamb and mutton at 19.9kg.",
+    "Ruminants belch out methane, which over a 20-year period warms the planet 84 times more than CO2, and farms also burn fuel producing and transporting feed.",
+    "Cheese is the surprise: at 10.8kg it ranks third in agriculture, above pork (7.6kg) and eggs (4.2kg), because cows need \"a lot of inputs for not much output,\" as physicist Sophie Marbach puts it.",
+    "Harder cheeses such as parmesan are worse than soft ones since they require more milk.",
+    "Chicken (5.7kg) and yogurt (2.7kg) are genuinely low-carbon — yogurt's footprint stays small partly because it's spread across by-products like cream and butter.",
+    "Plants dominate the bottom of the table: peas at 0.4kg, lentils at 0.8kg, tofu at 2.0kg, mostly tied to land cleared for soy.",
+    "Seafood varies enormously.",
+    "Farmed prawns hit 18.2kg because mangrove forests are often destroyed for ponds, while farmed bivalves filter their own nutrients and score best across the board; wild ones caught by dredging emit five to 10 times more, and one study estimates seabed dredging releases as much as one billion tonnes of CO2 a year — comparable to global aviation.",
+    "Newer proteins add nuance: in Raychel Santo's 2020 comparison, plant-based meat runs 1.9kg and cellular meat 5.6kg, against beef's 25.6kg on that study's basis, though growing cells in bioreactors is energy-intensive.",
+    "Perfect Day's fermented whey sits at 0.3kg, 35 times lower than milk protein, and Solar Foods' gas-fermented powder rivals plant proteins only when powered by renewable electricity.",
+    "If quitting animal protein entirely feels unrealistic, Marbach's \"low CO2, high-protein diet\" of small animals, eggs and yogurt cuts an individual footprint by up to 50%, while a cheese-heavy vegetarian diet manages just 20%.",
+    "Even so, the IPCC says reducing animal products is critical to keeping warming under 1.5C."
+  ],
+  "questions": [
+    {
+      "question": "Which food makes 49.9kg of CO2e per 100g of protein?",
+      "options": [
+        "Beef",
+        "Chicken",
+        "Peas",
+        "Yogurt"
+      ],
+      "answer": "Beef"
+    },
+    {
+      "question": "What is the relationship between animal products and the world's food-related emissions and calories?",
+      "options": [
+        "They provide most calories and cause few emissions",
+        "They cause most food emissions but provide only 20% of the world's calories",
+        "They cause 35% of food emissions and provide 70% of the world's calories",
+        "They provide 20% of the world's calories and cause only 5.7% of food emissions"
+      ],
+      "answer": "They cause most food emissions but provide only 20% of the world's calories"
+    },
+    {
+      "question": "Which statement best captures the article's comparison between Marbach's low-CO2, high-protein diet and a cheese-heavy vegetarian diet?",
+      "options": [
+        "It cuts an individual's footprint by up to 50%, while a cheese-heavy vegetarian diet cuts it by only 20%",
+        "It cuts an individual's footprint by only 20%, while a cheese-heavy vegetarian diet cuts it by up to 50%",
+        "Both diets can cut food emissions by up to 70% by 2050",
+        "Neither diet reduces emissions because only plant proteins have a low footprint"
+      ],
+      "answer": "It cuts an individual's footprint by up to 50%, while a cheese-heavy vegetarian diet cuts it by only 20%"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221214-what-is-the-lowest-carbon-protein"
+}

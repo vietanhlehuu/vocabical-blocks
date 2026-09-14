@@ -1,0 +1,54 @@
+{
+  "title": "The UK coal-fired power station that became a giant battery",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 30 September 2024, the turbines at Ratcliffe-on-Soar in Nottinghamshire will fall silent, ending coal-fired power generation in the UK at a plant that has been operating since 1967. Coal once fueled the industrial revolution and supplied nearly 90% of British electricity in the 1960s; from that date on, the country will burn none at all. What to do with these sprawling, shuttered sites is a question many countries face, and one increasingly popular answer is to convert them into battery energy storage systems (BESS). The logic is straightforward. Renewables are booming — an International Energy Agency report from January 2024 projected they would generate 33.5% of global electricity in 2024, potentially reaching 41.6% by 2028 — but they're intermittent and less \"dispatchable\" than coal or gas plants that can be switched on demand. Pumped hydropower, the traditional fix, is largely saturated in Europe. Big container-sized batteries can soak up surplus renewable electricity and release it when demand spikes. At Ferrybridge C in West Yorkshire, SSE has installed 136 battery units with 150 megawatts of capacity — enough, by its estimate, for about 250,000 homes — reusing the site's grid connection and concrete foundations. A second SSE project is under way at Fiddler's Ferry in Cheshire, another former coal plant. The scale of the challenge is large: National Grid's July 2024 scenarios put UK battery storage at 4.7 gigawatts in 2023, against a need of 29 to 36 gigawatts by 2050 — a six-to-eightfold increase, with even the lower bound depending partly on green hydrogen taking off. Not every ex-power-station suits batteries, engineer Grazia Todeschini cautions; location matters, and some sites may work better as wind farms or EV fleet-charging hubs. Still, similar conversions are moving abroad: LEAG's lignite complex in Lusatia, Germany, backed by €58 million in EU funding, aims for a Boxberg battery by 2027; AGL Energy's 500-megawatt Liddell Battery in Australia should come online in December 2025; and Energy Vault's 220-megawatt system at Nevada's demolished Reid Gardner station has been running since late April 2024.",
+  "sentences": [
+    "On 30 September 2024, the turbines at Ratcliffe-on-Soar in Nottinghamshire will fall silent, ending coal-fired power generation in the UK at a plant that has been operating since 1967.",
+    "Coal once fueled the industrial revolution and supplied nearly 90% of British electricity in the 1960s; from that date on, the country will burn none at all.",
+    "What to do with these sprawling, shuttered sites is a question many countries face, and one increasingly popular answer is to convert them into battery energy storage systems (BESS).",
+    "The logic is straightforward.",
+    "Renewables are booming — an International Energy Agency report from January 2024 projected they would generate 33.5% of global electricity in 2024, potentially reaching 41.6% by 2028 — but they're intermittent and less \"dispatchable\" than coal or gas plants that can be switched on demand.",
+    "Pumped hydropower, the traditional fix, is largely saturated in Europe.",
+    "Big container-sized batteries can soak up surplus renewable electricity and release it when demand spikes.",
+    "At Ferrybridge C in West Yorkshire, SSE has installed 136 battery units with 150 megawatts of capacity — enough, by its estimate, for about 250,000 homes — reusing the site's grid connection and concrete foundations.",
+    "A second SSE project is under way at Fiddler's Ferry in Cheshire, another former coal plant.",
+    "The scale of the challenge is large: National Grid's July 2024 scenarios put UK battery storage at 4.7 gigawatts in 2023, against a need of 29 to 36 gigawatts by 2050 — a six-to-eightfold increase, with even the lower bound depending partly on green hydrogen taking off.",
+    "Not every ex-power-station suits batteries, engineer Grazia Todeschini cautions; location matters, and some sites may work better as wind farms or EV fleet-charging hubs.",
+    "Still, similar conversions are moving abroad: LEAG's lignite complex in Lusatia, Germany, backed by €58 million in EU funding, aims for a Boxberg battery by 2027; AGL Energy's 500-megawatt Liddell Battery in Australia should come online in December 2025; and Energy Vault's 220-megawatt system at Nevada's demolished Reid Gardner station has been running since late April 2024."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the UK's last coal power station?",
+      "options": [
+        "Ratcliffe-on-Soar",
+        "Ferrybridge",
+        "Fiddler's Ferry",
+        "Liddell"
+      ],
+      "answer": "Ratcliffe-on-Soar"
+    },
+    {
+      "question": "Why do electricity grids need battery storage as wind and solar power grow?",
+      "options": [
+        "Because wind and sunlight are not always available, so extra electricity must be stored for later.",
+        "Because batteries produce more wind and sunlight during the night.",
+        "Because renewable energy can only be used at old coal stations.",
+        "Because coal power stations cannot be connected to the electricity grid."
+      ],
+      "answer": "Because wind and sunlight are not always available, so extra electricity must be stored for later."
+    },
+    {
+      "question": "Which statement best summarizes the article's view of converting former coal plants into battery storage sites?",
+      "options": [
+        "It is a promising way to reuse some sites and support cleaner energy, but location matters and the UK still needs a much larger storage capacity.",
+        "It is the only suitable future use for every former coal plant, and it will immediately meet the UK's storage needs.",
+        "It is mainly a way to preserve coal generation, because batteries can replace renewable electricity completely.",
+        "It is unnecessary because Europe's existing pumped-hydropower facilities can provide all future storage."
+      ],
+      "answer": "It is a promising way to reuse some sites and support cleaner energy, but location matters and the UK still needs a much larger storage capacity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240927-how-coal-fired-power-stations-are-being-turned-into-batteries"
+}

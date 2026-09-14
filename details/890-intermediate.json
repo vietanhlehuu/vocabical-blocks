@@ -1,0 +1,44 @@
+{
+  "title": "Do we really live longer than our ancestors?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It's easy to believe we live much longer than people in the past, but the truth is more complicated. Global life expectancy rose from 52.5 years in 1960 to 72 today. In the UK, records go back further: in 1841, a baby girl was expected to live to just 42 and a boy to 40; by 2016, those numbers were 83 and 79. But life expectancy is just an average. Evidence from societies without modern medicine suggests that in ancient times, about one-third of babies died before their first birthday, and half of children died before age 10. That's what pulled the average down to around 30 or 35, not short adult lives. Historian Walter Scheidel says human life span hasn't really changed much at all. A 1994 study of famous men in ancient Greece and Rome found that those born before 100 BC lived to a median age of 72, close to modern figures. Life was still dangerous, though. Women risked dying in childbirth, and poor Romans who did heavy labor often died around age 30. Records from 1200 to 1745 show that a man who reached 21 could expect to live to between 62 and 70, except during the 14th Century plague, when the number fell to 45. So we may not live longer as individuals, but far more of us now survive to old age.",
+  "sentences": [
+    "It's easy to believe we live much longer than people in the past, but the truth is more complicated.",
+    "Global life expectancy rose from 52.5 years in 1960 to 72 today.",
+    "In the UK, records go back further: in 1841, a baby girl was expected to live to just 42 and a boy to 40; by 2016, those numbers were 83 and 79.",
+    "But life expectancy is just an average.",
+    "Evidence from societies without modern medicine suggests that in ancient times, about one-third of babies died before their first birthday, and half of children died before age 10.",
+    "That's what pulled the average down to around 30 or 35, not short adult lives.",
+    "Historian Walter Scheidel says human life span hasn't really changed much at all.",
+    "A 1994 study of famous men in ancient Greece and Rome found that those born before 100 BC lived to a median age of 72, close to modern figures.",
+    "Life was still dangerous, though.",
+    "Women risked dying in childbirth, and poor Romans who did heavy labor often died around age 30.",
+    "Records from 1200 to 1745 show that a man who reached 21 could expect to live to between 62 and 70, except during the 14th Century plague, when the number fell to 45.",
+    "So we may not live longer as individuals, but far more of us now survive to old age."
+  ],
+  "questions": [
+    {
+      "question": "What made the average life expectancy low in the past?",
+      "options": [
+        "Many children died very young.",
+        "Adults could not live past 40.",
+        "People did not want to live longer.",
+        "Most people moved to colder countries."
+      ],
+      "answer": "Many children died very young."
+    },
+    {
+      "question": "How did the expected lifespans of babies in the UK change between 1841 and 2016?",
+      "options": [
+        "It rose from 42 for girls and 40 for boys to 83 and 79.",
+        "It fell from 83 for girls and 79 for boys to 42 and 40.",
+        "It rose from 40 for girls and 42 for boys to 79 and 83.",
+        "It stayed at about 42 for girls and 40 for boys."
+      ],
+      "answer": "It rose from 42 for girls and 40 for boys to 83 and 79."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181002-how-long-did-ancient-people-live-life-span-versus-longevity"
+}

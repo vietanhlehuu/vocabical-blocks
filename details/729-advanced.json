@@ -1,0 +1,55 @@
+{
+  "title": "Are nut butters bad for your health?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nut butters have a bad reputation that may be partly undeserved. The evidence that whole nuts protect our health is well established — they're rich in fiber and healthy fats and have been linked to lower risks of cardiovascular disease and cancer — yet a 2019 population study tracking more than half a million people found that only whole nuts were associated with reduced cancer, respiratory, and heart disease; peanut butter showed no such benefit. That study couldn't confirm causation, and it noted that peanut butter eaters tend to smoke more, eat more red meat, and exercise less. Researchers also suggest whole-nut eaters may benefit from a wider mix of vitamins and minerals. Intervention research on nut butters remains thin: one study of just 38 adults found that roasted, raw, or salted almonds and almond butter all lowered LDL cholesterol after four weeks, but it was small. Intriguingly, processing may work in nut butter's favor. Calorie counts rely on methods from the early 1900s; US scientists have since found walnuts deliver 21% fewer calories than labeled, almonds 20% fewer, and pistachios 5% fewer, because tough cell walls keep fats and proteins locked away when nuts are chewed whole. Grinding fractures those cells, releasing nutrients — which is why smooth butters may pack more calories than crunchy ones, depending on each nut's cell structure. Chewing whole nuts can also make you feel fuller, though studies show eating nuts doesn't cause weight gain and may even aid weight loss. What matters most, experts say, is what's added: salt can negate heart benefits, and palm oil is 50% saturated fat. Claire Berryman advises checking whether the product separates, since added oils exist purely for texture. Since we average just three grams of nuts daily — roughly one Brazil nut or two almonds — against a recommended closer to 20g, nut butters with some added sugar may still beat eating no nuts at all. The consensus advice: vary your nuts, prefer whole-nut versions with skins for extra fiber, and don't assume pricey almond butter beats peanut butter, which researchers insist is just as healthy.",
+  "sentences": [
+    "Nut butters have a bad reputation that may be partly undeserved.",
+    "The evidence that whole nuts protect our health is well established — they're rich in fiber and healthy fats and have been linked to lower risks of cardiovascular disease and cancer — yet a 2019 population study tracking more than half a million people found that only whole nuts were associated with reduced cancer, respiratory, and heart disease; peanut butter showed no such benefit.",
+    "That study couldn't confirm causation, and it noted that peanut butter eaters tend to smoke more, eat more red meat, and exercise less.",
+    "Researchers also suggest whole-nut eaters may benefit from a wider mix of vitamins and minerals.",
+    "Intervention research on nut butters remains thin: one study of just 38 adults found that roasted, raw, or salted almonds and almond butter all lowered LDL cholesterol after four weeks, but it was small.",
+    "Intriguingly, processing may work in nut butter's favor.",
+    "Calorie counts rely on methods from the early 1900s; US scientists have since found walnuts deliver 21% fewer calories than labeled, almonds 20% fewer, and pistachios 5% fewer, because tough cell walls keep fats and proteins locked away when nuts are chewed whole.",
+    "Grinding fractures those cells, releasing nutrients — which is why smooth butters may pack more calories than crunchy ones, depending on each nut's cell structure.",
+    "Chewing whole nuts can also make you feel fuller, though studies show eating nuts doesn't cause weight gain and may even aid weight loss.",
+    "What matters most, experts say, is what's added: salt can negate heart benefits, and palm oil is 50% saturated fat.",
+    "Claire Berryman advises checking whether the product separates, since added oils exist purely for texture.",
+    "Since we average just three grams of nuts daily — roughly one Brazil nut or two almonds — against a recommended closer to 20g, nut butters with some added sugar may still beat eating no nuts at all.",
+    "The consensus advice: vary your nuts, prefer whole-nut versions with skins for extra fiber, and don't assume pricey almond butter beats peanut butter, which researchers insist is just as healthy."
+  ],
+  "questions": [
+    {
+      "question": "What were whole nuts linked to in the 2019 study?",
+      "options": [
+        "A higher risk of cancer and heart disease",
+        "A lower risk of cancer and heart disease",
+        "A lower risk of smoking-related disease only",
+        "No change in health risk"
+      ],
+      "answer": "A lower risk of cancer and heart disease"
+    },
+    {
+      "question": "Why could the 2019 population study not prove that eating whole nuts causes better health?",
+      "options": [
+        "It studied too few people to find any health pattern",
+        "It measured only the amount of fiber in the nuts",
+        "It was an observational study, and the groups differed in other habits",
+        "It compared almond butter with several kinds of whole nuts"
+      ],
+      "answer": "It was an observational study, and the groups differed in other habits"
+    },
+    {
+      "question": "Given that people eat far fewer nuts than recommended, what does the article imply about nut butter with some added sugar?",
+      "options": [
+        "It may still be better than eating no nuts at all",
+        "It is always healthier than natural nut butter",
+        "Added sugar completely removes the benefits of nuts",
+        "People should replace all whole nuts with sweetened nut butter"
+      ],
+      "answer": "It may still be better than eating no nuts at all"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210225-are-nut-butters-bad-for-your-health"
+}

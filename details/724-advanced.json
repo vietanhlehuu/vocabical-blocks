@@ -1,0 +1,58 @@
+{
+  "title": "The mystery of how big our Universe really is",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nobody knows exactly how big the Universe is, and pinning down that size hinges on a stubborn discrepancy. The farthest visible regions sit roughly 46 billion light years away, and since the Big Bang an estimated 13.8 billion years ago, everything has been expanding outward — like dots on an inflating balloon. The number astronomers use to set the Universe's scale is the Hubble Constant, a measure of how fast the cosmos is expanding right now. When Edwin Hubble first measured it in 1929, he got 500km/s/Mpc; a century of revisions has brought estimates down to somewhere between 67 and 74 km/s/Mpc. The problem is that the two main ways of measuring disagree. One looks at how fast nearby galaxies recede, using Cepheid variable stars — pulsing stars Henrietta Leavitt studied about 100 years ago, whose brightness cycles reveal their true luminosity. Wendy Freedman's team measured 72km/s/Mpc with these stars in 2001; a 2019 Hubble Space Telescope team got 74, and months later a quasar-based method yielded 73. The other approach uses the cosmic microwave background, the stretched radio-wave remnant of the first light after the Big Bang. ESA's Planck satellite measured 67.4km/s/Mpc in 2014 and again in 2018 — about 9% below the local figures — and the Atacama Cosmology Telescope's 2020 data corroborated Planck. Either the local techniques are off, or the Standard Model of Cosmology needs changing. If the latter, the mix of normal matter, dark matter, dark energy and radiation may be wrong, and the Universe might even be younger than 13.8 billion years. Rachael Beaton of Princeton University calls it an engineering challenge requiring constant cross-checking, and notes an alternative explanation — that our local patch of the Universe distorts the measurements — is unlikely but shouldn't be dismissed. Proposed fixes each have downsides: extra early radiation conflicts with precise CMB data, while changing dark energy over time would have to happen in a contrived way. Help is coming, though. ESA's Gaia observatory, launched in 2013, is measuring about one billion stars via parallax, and the James Webb Space Telescope, due late in 2021, will observe infrared wavelengths unobscured by dust. Freedman expects resolution within a year or three; if the gap persists, it will be time for new physics.",
+  "sentences": [
+    "Nobody knows exactly how big the Universe is, and pinning down that size hinges on a stubborn discrepancy.",
+    "The farthest visible regions sit roughly 46 billion light years away, and since the Big Bang an estimated 13.8 billion years ago, everything has been expanding outward — like dots on an inflating balloon.",
+    "The number astronomers use to set the Universe's scale is the Hubble Constant, a measure of how fast the cosmos is expanding right now.",
+    "When Edwin Hubble first measured it in 1929, he got 500km/s/Mpc; a century of revisions has brought estimates down to somewhere between 67 and 74 km/s/Mpc.",
+    "The problem is that the two main ways of measuring disagree.",
+    "One looks at how fast nearby galaxies recede, using Cepheid variable stars — pulsing stars Henrietta Leavitt studied about 100 years ago, whose brightness cycles reveal their true luminosity.",
+    "Wendy Freedman's team measured 72km/s/Mpc with these stars in 2001; a 2019 Hubble Space Telescope team got 74, and months later a quasar-based method yielded 73.",
+    "The other approach uses the cosmic microwave background, the stretched radio-wave remnant of the first light after the Big Bang.",
+    "ESA's Planck satellite measured 67.4km/s/Mpc in 2014 and again in 2018 — about 9% below the local figures — and the Atacama Cosmology Telescope's 2020 data corroborated Planck.",
+    "Either the local techniques are off, or the Standard Model of Cosmology needs changing.",
+    "If the latter, the mix of normal matter, dark matter, dark energy and radiation may be wrong, and the Universe might even be younger than 13.8 billion years.",
+    "Rachael Beaton of Princeton University calls it an engineering challenge requiring constant cross-checking, and notes an alternative explanation — that our local patch of the Universe distorts the measurements — is unlikely but shouldn't be dismissed.",
+    "Proposed fixes each have downsides: extra early radiation conflicts with precise CMB data, while changing dark energy over time would have to happen in a contrived way.",
+    "Help is coming, though.",
+    "ESA's Gaia observatory, launched in 2013, is measuring about one billion stars via parallax, and the James Webb Space Telescope, due late in 2021, will observe infrared wavelengths unobscured by dust.",
+    "Freedman expects resolution within a year or three; if the gap persists, it will be time for new physics."
+  ],
+  "questions": [
+    {
+      "question": "What does the Hubble Constant measure?",
+      "options": [
+        "How fast the Universe is expanding",
+        "How old the Universe is",
+        "How far the visible Universe reaches",
+        "How bright the stars are"
+      ],
+      "answer": "How fast the Universe is expanding"
+    },
+    {
+      "question": "Why do scientists currently get different values for the Hubble Constant?",
+      "options": [
+        "Different measurement methods give different answers",
+        "The Universe expands at different speeds every day",
+        "The farthest visible regions are at different distances",
+        "Scientists use different names for the same measurement"
+      ],
+      "answer": "Different measurement methods give different answers"
+    },
+    {
+      "question": "If the gap between the local and cosmic-microwave-background measurements persists, what conclusion does the article support, while acknowledging that the local techniques themselves could be wrong?",
+      "options": [
+        "Either the local techniques are inaccurate, or the Standard Model of Cosmology needs to change, possibly pointing to new physics",
+        "The cosmic microwave background measurement must be correct, so the Universe is definitely 13.8 billion years old",
+        "The disagreement proves that the Universe is expanding at a constant speed everywhere",
+        "The local measurements are correct, and the Standard Model already explains the difference completely"
+      ],
+      "answer": "Either the local techniques are inaccurate, or the Standard Model of Cosmology needs to change, possibly pointing to new physics"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210326-the-mystery-of-our-expanding-universe"
+}

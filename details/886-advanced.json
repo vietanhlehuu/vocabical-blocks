@@ -1,0 +1,49 @@
+{
+  "title": "Is a low-salt diet as unhealthy as having too much?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Despite decades of warnings, populations worldwide consume roughly twice the recommended salt, with the NHS advising no more than 6g per day against national averages of 8.4g in the UK, 8.5g in the US, and nearly 10.8g globally — and only a quarter of it comes from the salt shaker, the rest hiding in bread, sauces, soups, and cereals. That excess matters because salt drives up blood pressure: hypertension causes 62% of strokes and 49% of coronary heart disease events according to the WHO, which blames excessive sodium for 1.89 million deaths annually. One meta-analysis of 13 studies found that each extra 5g of salt per day was associated with 17% higher cardiovascular risk and 23% higher stroke risk, while England's eight-year data showed a 1.4g drop in daily intake likely contributed to a 42% fall in fatal strokes and 40% fewer heart disease deaths. Yet observational studies struggle to isolate salt from other healthy habits, and rigorous randomized trials are scarce. Into this gap step contrarian researchers who describe a J-shaped curve: one meta-analysis linked intakes below 5.6g or above 12.5g per day to worse outcomes, and Andrew Mente's Lancet study of 130,000 people reported higher cardiovascular risk at \"low\" intakes under 7.5g compared with a \"moderate\" intake of up to 12.5g — double the UK guideline. Critics counter that such studies rely on flawed spot urine measurements rather than 24-hour testing, include unwell participants, and in some cases involve authors with food industry conflicts of interest. Francesco Cappuccio is unequivocal that cutting salt lowers blood pressure in everyone, Sara Stanner calls the evidence on people with hypertension strong, and Ceu Mateus offers a middle path: watch out for hidden salt, but don't try to eliminate it entirely.",
+  "sentences": [
+    "Despite decades of warnings, populations worldwide consume roughly twice the recommended salt, with the NHS advising no more than 6g per day against national averages of 8.4g in the UK, 8.5g in the US, and nearly 10.8g globally — and only a quarter of it comes from the salt shaker, the rest hiding in bread, sauces, soups, and cereals.",
+    "That excess matters because salt drives up blood pressure: hypertension causes 62% of strokes and 49% of coronary heart disease events according to the WHO, which blames excessive sodium for 1.89 million deaths annually.",
+    "One meta-analysis of 13 studies found that each extra 5g of salt per day was associated with 17% higher cardiovascular risk and 23% higher stroke risk, while England's eight-year data showed a 1.4g drop in daily intake likely contributed to a 42% fall in fatal strokes and 40% fewer heart disease deaths.",
+    "Yet observational studies struggle to isolate salt from other healthy habits, and rigorous randomized trials are scarce.",
+    "Into this gap step contrarian researchers who describe a J-shaped curve: one meta-analysis linked intakes below 5.6g or above 12.5g per day to worse outcomes, and Andrew Mente's Lancet study of 130,000 people reported higher cardiovascular risk at \"low\" intakes under 7.5g compared with a \"moderate\" intake of up to 12.5g — double the UK guideline.",
+    "Critics counter that such studies rely on flawed spot urine measurements rather than 24-hour testing, include unwell participants, and in some cases involve authors with food industry conflicts of interest.",
+    "Francesco Cappuccio is unequivocal that cutting salt lowers blood pressure in everyone, Sara Stanner calls the evidence on people with hypertension strong, and Ceu Mateus offers a middle path: watch out for hidden salt, but don't try to eliminate it entirely."
+  ],
+  "questions": [
+    {
+      "question": "What is the best advice about eating salt?",
+      "options": [
+        "Eat much more salt every day.",
+        "Cut down on salt, but do not remove all of it.",
+        "Remove all salt from every meal.",
+        "Eat exactly 10.8g of salt each day."
+      ],
+      "answer": "Cut down on salt, but do not remove all of it."
+    },
+    {
+      "question": "What did an English study suggest about a 1.4g daily reduction in salt intake?",
+      "options": [
+        "It likely contributed to a 42% fall in fatal strokes.",
+        "It caused a 42% rise in fatal strokes.",
+        "It had no connection with strokes or heart disease.",
+        "It increased daily salt intake by 1.4g."
+      ],
+      "answer": "It likely contributed to a 42% fall in fatal strokes."
+    },
+    {
+      "question": "Why do critics challenge studies suggesting that very low salt intake may increase cardiovascular risk?",
+      "options": [
+        "They say all studies prove that eliminating salt is completely safe.",
+        "They argue that the UK guideline is higher than the global average.",
+        "They point to flawed measurements, unwell participants, and possible food-industry conflicts of interest.",
+        "They believe blood pressure is unrelated to salt intake in everyone."
+      ],
+      "answer": "They point to flawed measurements, unwell participants, and possible food-industry conflicts of interest."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181029-eating-less-salt-benefits"
+}

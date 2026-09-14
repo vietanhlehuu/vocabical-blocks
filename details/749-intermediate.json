@@ -1,0 +1,41 @@
+{
+  "title": "How to cut carbon out of your heating",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heating our homes is one of the biggest parts of an individual's carbon footprint. Around the world, heat accounts for nearly half of all energy use and 40% of energy-related CO2 emissions. In the US, heating and cooling rooms produces 38% of residential greenhouse gas emissions, with another 15% from warming water. The UK government plans to phase out gas boilers within five years, and many people see heat pumps as a replacement. Retiree Lucy Craig uses two heat pumps in her north London home; they need only about a quarter of the energy of a traditional gas boiler. But engineer Hannah Jones warns that houses also need to trap heat better — otherwise heat pumps alone won't provide enough energy. Homeowners can start by sealing gaps around doors, adding double-glazing (which could save the UK 20.3 TWh of fuel, or about 1.2% of its yearly emissions), and improving insulation. Radiator reflectors bounce back 95% of lost heat, and lowering room temperature by 1C would cut 1.18 million tonnes of CO2 in the UK if everyone did it. There is one catch: some very efficient products can carry heavy embodied carbon from manufacturing and transport, so natural or reused materials are typically a safer bet.",
+  "sentences": [
+    "Heating our homes is one of the biggest parts of an individual's carbon footprint.",
+    "Around the world, heat accounts for nearly half of all energy use and 40% of energy-related CO2 emissions.",
+    "In the US, heating and cooling rooms produces 38% of residential greenhouse gas emissions, with another 15% from warming water.",
+    "The UK government plans to phase out gas boilers within five years, and many people see heat pumps as a replacement.",
+    "Retiree Lucy Craig uses two heat pumps in her north London home; they need only about a quarter of the energy of a traditional gas boiler.",
+    "But engineer Hannah Jones warns that houses also need to trap heat better — otherwise heat pumps alone won't provide enough energy.",
+    "Homeowners can start by sealing gaps around doors, adding double-glazing (which could save the UK 20.3 TWh of fuel, or about 1.2% of its yearly emissions), and improving insulation.",
+    "Radiator reflectors bounce back 95% of lost heat, and lowering room temperature by 1C would cut 1.18 million tonnes of CO2 in the UK if everyone did it.",
+    "There is one catch: some very efficient products can carry heavy embodied carbon from manufacturing and transport, so natural or reused materials are typically a safer bet."
+  ],
+  "questions": [
+    {
+      "question": "How much energy do Lucy Craig's heat pumps use compared with a gas boiler?",
+      "options": [
+        "About one quarter as much",
+        "About half as much",
+        "About the same amount",
+        "About twice as much"
+      ],
+      "answer": "About one quarter as much"
+    },
+    {
+      "question": "Why does engineer Hannah Jones say that improving a home's ability to trap heat is also necessary when installing a heat pump?",
+      "options": [
+        "A leaky house may need more energy than the heat pump can provide",
+        "Heat pumps work only in houses with single-glazed windows",
+        "Trapping heat makes a heat pump use more energy than a gas boiler",
+        "A house must be heated to a higher temperature before any pump can work"
+      ],
+      "answer": "A leaky house may need more energy than the heat pump can provide"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201116-climate-change-how-to-cut-the-carbon-emissions-from-heating"
+}

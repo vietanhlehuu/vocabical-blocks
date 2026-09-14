@@ -1,0 +1,53 @@
+{
+  "title": "The ingredients for a longer life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In five scattered regions — Nicoya (Costa Rica), Sardinia (Italy), Ikaria (Greece), Okinawa (Japan), and Loma Linda (California) — people's odds of reaching 100 run roughly ten times the US average. The concept began in the early 2000s, when epidemiologist Gianni Pes and demographer Michel Poulain marked Sardinia's longevity hotspots in blue, work that journalist Dan Buettner later turned into a 2008 bestseller. The common threads are moderation, plants, and community. Okinawan elders practice \"Hara hachi bu,\" stopping at 80% fullness; Rozalyn Anderson's long-term macaque studies suggest calorie restriction lowers the risk of cancer, diabetes, and heart disease, though the mechanisms remain only partly understood. Julianne Holt-Lunstad's meta-analysis found relationship quality matters to health as much as exercise or diet, and Buettner reported that all but five of 263 centenarians he interviewed belonged to a faith community — thought to add one to five years. Each place also has quirks. Ikarians drink several cups of tea and coffee daily, which tracks with lower cardiovascular disease; Greek coffee is thought to release chlorogenic acids that reduce inflammation. Okinawa leans on sweet potatoes, introduced in the 1600s, and bitter melon, both possibly protective. And Chrysohoou has noticed low-level radioactivity on Ikaria's granite west, where lifespans run highest — a correlation echoed in the Rocky Mountain States but still unproven. As she cautions, \"It is rather dangerous to expect that radioactivity is good for your health.\" Longevity, it seems, is no single magic ingredient but a combination anyone can borrow from: eat moderately, move often, drink coffee or tea, and find some spiritual solace.",
+  "sentences": [
+    "In five scattered regions — Nicoya (Costa Rica), Sardinia (Italy), Ikaria (Greece), Okinawa (Japan), and Loma Linda (California) — people's odds of reaching 100 run roughly ten times the US average.",
+    "The concept began in the early 2000s, when epidemiologist Gianni Pes and demographer Michel Poulain marked Sardinia's longevity hotspots in blue, work that journalist Dan Buettner later turned into a 2008 bestseller.",
+    "The common threads are moderation, plants, and community.",
+    "Okinawan elders practice \"Hara hachi bu,\" stopping at 80% fullness; Rozalyn Anderson's long-term macaque studies suggest calorie restriction lowers the risk of cancer, diabetes, and heart disease, though the mechanisms remain only partly understood.",
+    "Julianne Holt-Lunstad's meta-analysis found relationship quality matters to health as much as exercise or diet, and Buettner reported that all but five of 263 centenarians he interviewed belonged to a faith community — thought to add one to five years.",
+    "Each place also has quirks.",
+    "Ikarians drink several cups of tea and coffee daily, which tracks with lower cardiovascular disease; Greek coffee is thought to release chlorogenic acids that reduce inflammation.",
+    "Okinawa leans on sweet potatoes, introduced in the 1600s, and bitter melon, both possibly protective.",
+    "And Chrysohoou has noticed low-level radioactivity on Ikaria's granite west, where lifespans run highest — a correlation echoed in the Rocky Mountain States but still unproven.",
+    "As she cautions, \"It is rather dangerous to expect that radioactivity is good for your health.\"",
+    "Longevity, it seems, is no single magic ingredient but a combination anyone can borrow from: eat moderately, move often, drink coffee or tea, and find some spiritual solace."
+  ],
+  "questions": [
+    {
+      "question": "Which five places are called Blue Zones?",
+      "options": [
+        "Nicoya, Sardinia, Ikaria, Okinawa, and Loma Linda",
+        "Nicoya, Sicily, Athens, Tokyo, and California",
+        "Sardinia, Crete, Okinawa, Hawaii, and Loma Linda",
+        "Costa Rica, Italy, Greece, Japan, and the United States"
+      ],
+      "answer": "Nicoya, Sardinia, Ikaria, Okinawa, and Loma Linda"
+    },
+    {
+      "question": "Why may the Okinawan rule of Hara hachi bu help slow aging?",
+      "options": [
+        "It leads people to eat about 10% fewer calories than normal advice.",
+        "It encourages people to eat until their stomach is completely full.",
+        "It replaces a plant-based diet with more food from animals.",
+        "It makes people exercise for 10% longer every day."
+      ],
+      "answer": "It leads people to eat about 10% fewer calories than normal advice."
+    },
+    {
+      "question": "What does the observation about low-level radioactivity on Ikaria suggest, according to the advanced summary?",
+      "options": [
+        "It is associated with the highest lifespans there, but it has not been proven to improve health.",
+        "It proves that radioactivity is the main cause of long life on Ikaria.",
+        "It shows that radioactivity protects people from every major disease.",
+        "It proves that the same level of radioactivity improves health everywhere."
+      ],
+      "answer": "It is associated with the highest lifespans there, but it has not been proven to improve health."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200512-the-ingredients-that-hold-the-secret-to-a-long-life"
+}

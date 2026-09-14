@@ -1,0 +1,52 @@
+{
+  "title": "What existed before the Big Bang?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Exactly what existed before the Big Bang remains a mystery, but some physicists refuse to let the question go. Trace the timeline backward and you find that the first long-lived matter particles, protons and neutrons, showed up around one ten-thousandth of a second after the Big Bang; earlier still lies the grand unified epoch, and then the Planck epoch, a sliver of time just one ten-millionth of a trillionth of a trillionth of a trillionth of a second after the beginning, where our best theories simply collapse. To make sense of it we would need a complete theory of quantum gravity, merging quantum mechanics with general relativity, and despite attempts like string theory and loop quantum gravity, none exists yet. Physics has so far found no confirmed instances of something arising from nothing. Enter Roger Penrose, the 2020 Nobel Prize-winning physicist, whose conformal cyclic cosmology argues that the hot, dense early universe and the cold, empty far future become mathematically identical at their limits, through a procedure called conformal rescaling. In this picture the Big Bang arises from an almost nothing: what remains after every black hole boils away into photons lost in a void. Crucially, the connection is not causal in any ordinary sense; size and even time lose their meaning, and the new hot state sits on its own timeline. Penrose favors endless cycles driven by random quantum events, and he and his collaborators believe faint anomalies in the Big Bang's leftover radiation, seen by the Planck satellite, may be traces of supermassive black holes from a previous universe, though other physicists have challenged these claimed observations and the jury remains out. An alternative reading, using the many-worlds interpretation of quantum mechanics, turns the scheme into a single cycle repeating the same universe forever. Either way, the deeper question of why there is something rather than nothing still stands, and at the limits of our knowledge physics and philosophy become hard to disentangle.",
+  "sentences": [
+    "Exactly what existed before the Big Bang remains a mystery, but some physicists refuse to let the question go.",
+    "Trace the timeline backward and you find that the first long-lived matter particles, protons and neutrons, showed up around one ten-thousandth of a second after the Big Bang; earlier still lies the grand unified epoch, and then the Planck epoch, a sliver of time just one ten-millionth of a trillionth of a trillionth of a trillionth of a second after the beginning, where our best theories simply collapse.",
+    "To make sense of it we would need a complete theory of quantum gravity, merging quantum mechanics with general relativity, and despite attempts like string theory and loop quantum gravity, none exists yet.",
+    "Physics has so far found no confirmed instances of something arising from nothing.",
+    "Enter Roger Penrose, the 2020 Nobel Prize-winning physicist, whose conformal cyclic cosmology argues that the hot, dense early universe and the cold, empty far future become mathematically identical at their limits, through a procedure called conformal rescaling.",
+    "In this picture the Big Bang arises from an almost nothing: what remains after every black hole boils away into photons lost in a void.",
+    "Crucially, the connection is not causal in any ordinary sense; size and even time lose their meaning, and the new hot state sits on its own timeline.",
+    "Penrose favors endless cycles driven by random quantum events, and he and his collaborators believe faint anomalies in the Big Bang's leftover radiation, seen by the Planck satellite, may be traces of supermassive black holes from a previous universe, though other physicists have challenged these claimed observations and the jury remains out.",
+    "An alternative reading, using the many-worlds interpretation of quantum mechanics, turns the scheme into a single cycle repeating the same universe forever.",
+    "Either way, the deeper question of why there is something rather than nothing still stands, and at the limits of our knowledge physics and philosophy become hard to disentangle."
+  ],
+  "questions": [
+    {
+      "question": "When did the first small pieces of matter appear?",
+      "options": [
+        "Before the Big Bang",
+        "About one ten-thousandth of a second after the Big Bang",
+        "When Roger Penrose won the Nobel Prize",
+        "After the Universe became cold and empty"
+      ],
+      "answer": "About one ten-thousandth of a second after the Big Bang"
+    },
+    {
+      "question": "Why do physicists still need a complete theory of quantum gravity when studying the Planck epoch?",
+      "options": [
+        "Because the first protons and neutrons had not appeared yet",
+        "Because the Planck epoch was too cold for normal matter",
+        "Because our best theories break down at that point",
+        "Because the Planck satellite had not measured any radiation"
+      ],
+      "answer": "Because our best theories break down at that point"
+    },
+    {
+      "question": "In Penrose's conformal cyclic cosmology, what does it mean to say that the new Big Bang is not causally produced by the old universe in the ordinary sense?",
+      "options": [
+        "The old universe directly pushes matter into the new universe",
+        "The new hot state follows its own timeline rather than being an ordinary causal continuation",
+        "The new universe cannot contain photons from the old universe",
+        "The old universe ends before any black holes can boil away"
+      ],
+      "answer": "The new hot state follows its own timeline rather than being an ordinary causal continuation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220105-what-existed-before-the-big-bang"
+}

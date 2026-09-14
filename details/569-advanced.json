@@ -1,0 +1,50 @@
+{
+  "title": "The mysterious doodles hidden in a 1,300-year-old book",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Roughly 1,300 years ago, a woman leaned over a copy of the Act of Apostles and etched her name and cartoonish figures into its margins without ink, scratching them so lightly that they were almost invisible to the naked eye. The 8th-Century book, now held at Oxford's Bodleian Library, was long thought to have been owned by a woman, but only in 2022 did Jessica Hodgkinson of the University of Leicester spot an etching on page 18 reading \"EaDBURG BIREð CǷ….N\". Hodgkinson suspects Eadburg was the abbess of a religious community at Minster-in-Thanet in Kent; whether the remaining words allude to \"cwærtern\", the Old English word for prison — echoing the Latin passage about the imprisoned Apostles — remains speculative. The discoveries come thanks to Archiox, a project that engineered surface-mapping technology for the Bodleian. Two devices do the work: the Selene, whose four cameras capture relief down to 25 micrometers (0.025mm), and the Lucida, which uses lasers and two tiny cameras to build 3D scans. The same approach has surfaced a hunting scene and the name \"RODA\" in a 9th-Century manuscript, faint musical staves on the backs of 200-to-300-year-old copper printing plates — possibly inspired by Psalm 9, though no known print of the music exists — and over 2,000 pin holes in the earliest recognizable map of the British Isles, dated to the 14th Century. Curiously, the pin holes don't go all the way through, so researcher John Barrett deduces the map wasn't used to make copies; it was itself copied from an earlier one. Barrett estimates about a third of the plates he has imaged carry something on the back, and Adam Lowe of the Factum Foundation believes thousands of similar discoveries could be waiting in libraries worldwide.",
+  "sentences": [
+    "Roughly 1,300 years ago, a woman leaned over a copy of the Act of Apostles and etched her name and cartoonish figures into its margins without ink, scratching them so lightly that they were almost invisible to the naked eye.",
+    "The 8th-Century book, now held at Oxford's Bodleian Library, was long thought to have been owned by a woman, but only in 2022 did Jessica Hodgkinson of the University of Leicester spot an etching on page 18 reading \"EaDBURG BIREð CǷ….N\".",
+    "Hodgkinson suspects Eadburg was the abbess of a religious community at Minster-in-Thanet in Kent; whether the remaining words allude to \"cwærtern\", the Old English word for prison — echoing the Latin passage about the imprisoned Apostles — remains speculative.",
+    "The discoveries come thanks to Archiox, a project that engineered surface-mapping technology for the Bodleian.",
+    "Two devices do the work: the Selene, whose four cameras capture relief down to 25 micrometers (0.025mm), and the Lucida, which uses lasers and two tiny cameras to build 3D scans.",
+    "The same approach has surfaced a hunting scene and the name \"RODA\" in a 9th-Century manuscript, faint musical staves on the backs of 200-to-300-year-old copper printing plates — possibly inspired by Psalm 9, though no known print of the music exists — and over 2,000 pin holes in the earliest recognizable map of the British Isles, dated to the 14th Century.",
+    "Curiously, the pin holes don't go all the way through, so researcher John Barrett deduces the map wasn't used to make copies; it was itself copied from an earlier one.",
+    "Barrett estimates about a third of the plates he has imaged carry something on the back, and Adam Lowe of the Factum Foundation believes thousands of similar discoveries could be waiting in libraries worldwide."
+  ],
+  "questions": [
+    {
+      "question": "What name did the marks on page 18 spell?",
+      "options": [
+        "Eadburg",
+        "RODA",
+        "Jessica Hodgkinson",
+        "Selene"
+      ],
+      "answer": "Eadburg"
+    },
+    {
+      "question": "Why did the marks in the old book remain almost invisible until now?",
+      "options": [
+        "The woman scratched them into the pages without using ink.",
+        "The book was kept in a room with no natural light.",
+        "The marks were covered by a new layer of Latin text.",
+        "The researchers removed the drawings before studying the book."
+      ],
+      "answer": "The woman scratched them into the pages without using ink."
+    },
+    {
+      "question": "What might the incomplete words after “EaDBURG BIREð CǷ…” allude to, and why does that interpretation remain speculative?",
+      "options": [
+        "They may refer to cwærtern, the Old English word for prison, echoing the passage about the imprisoned Apostles, but the evidence is uncertain.",
+        "They identify the exact place where the book was printed, although the printing record has been lost.",
+        "They describe a hunting scene copied from the later manuscript that contains the name RODA.",
+        "They prove that the book's owner used the pages to make musical copies from the copper plates."
+      ],
+      "answer": "They may refer to cwærtern, the Old English word for prison, echoing the passage about the imprisoned Apostles, but the evidence is uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230208-the-tech-revealing-hidden-doodles-in-old-books-and-objects"
+}

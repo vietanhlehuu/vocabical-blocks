@@ -1,0 +1,52 @@
+{
+  "title": "Want to get better at making decisions? Ask an ant",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We may fancy ourselves the top deliberators in the animal kingdom, but insects — despite poppy-seed-sized brains — routinely outperform human committees, and their tricks have already been borrowed by industry. Ant colonies converge on the shortest foraging route without any central control: scouts wander at random, lay evaporating pheromone trails, and the quickest round trips get retraced before fading, so the efficient path is reinforced while the rest dissolve. Marco Dorigo, co-director of the AI lab at the Université Libre de Bruxelles, points out that simple individuals with only local information can collectively solve complex coordination problems — an insight turned into the ant colony optimization algorithm, used for railway planning, scheduling, telecommunications, transport and logistics, including his own AntNET routing system. Honeybees run a similar search for a new nesting site, except scouts report back with waggle dances whose vigor signals quality and whose choreography encodes distance and direction; corroborating rounds of scouts build toward a quorum of a couple of dozen positive dances, and the colony relocates like a democracy. Christian (Kit) Yates, professor of mathematical biology at the University of Bath, watched juvenile locusts flip-flop direction after a stalling moment when marchers go neutral — fewer active votes means a small nudge produces a larger proportional swing. He confirmed the pattern in a game with 19 humans: allowing abstentions let groups settle on just X or just Y more quickly and cleanly than forced binary voting. His takeaway is contrarian — if you want to overturn the status quo, encourage indecision rather than fight it. Isaac Planas-Sitjà of Tokyo Metropolitan University simulated cockroach aggregation and found uniform groups couldn't match real-world behavior, while high personality variation sped up collective decisions through sheer volume of social interactions; too many bold roaches scatter, though, and too many timid ones settle fast but risk a poor shelter — it's the fine-tuning between cooperation and behavioral diversity that drives collective intelligence. Fruit flies add one more wrinkle: they tally pros and cons, hesitating longer between similar odors, compute net value by choking down bitter-but-nutritious food, and prefer a safe small reward unless hungry or stressed. Their internal states cloud judgment just as ours do — yet those gut feelings can also sharpen it.",
+  "sentences": [
+    "We may fancy ourselves the top deliberators in the animal kingdom, but insects — despite poppy-seed-sized brains — routinely outperform human committees, and their tricks have already been borrowed by industry.",
+    "Ant colonies converge on the shortest foraging route without any central control: scouts wander at random, lay evaporating pheromone trails, and the quickest round trips get retraced before fading, so the efficient path is reinforced while the rest dissolve.",
+    "Marco Dorigo, co-director of the AI lab at the Université Libre de Bruxelles, points out that simple individuals with only local information can collectively solve complex coordination problems — an insight turned into the ant colony optimization algorithm, used for railway planning, scheduling, telecommunications, transport and logistics, including his own AntNET routing system.",
+    "Honeybees run a similar search for a new nesting site, except scouts report back with waggle dances whose vigor signals quality and whose choreography encodes distance and direction; corroborating rounds of scouts build toward a quorum of a couple of dozen positive dances, and the colony relocates like a democracy.",
+    "Christian (Kit) Yates, professor of mathematical biology at the University of Bath, watched juvenile locusts flip-flop direction after a stalling moment when marchers go neutral — fewer active votes means a small nudge produces a larger proportional swing.",
+    "He confirmed the pattern in a game with 19 humans: allowing abstentions let groups settle on just X or just Y more quickly and cleanly than forced binary voting.",
+    "His takeaway is contrarian — if you want to overturn the status quo, encourage indecision rather than fight it.",
+    "Isaac Planas-Sitjà of Tokyo Metropolitan University simulated cockroach aggregation and found uniform groups couldn't match real-world behavior, while high personality variation sped up collective decisions through sheer volume of social interactions; too many bold roaches scatter, though, and too many timid ones settle fast but risk a poor shelter — it's the fine-tuning between cooperation and behavioral diversity that drives collective intelligence.",
+    "Fruit flies add one more wrinkle: they tally pros and cons, hesitating longer between similar odors, compute net value by choking down bitter-but-nutritious food, and prefer a safe small reward unless hungry or stressed.",
+    "Their internal states cloud judgment just as ours do — yet those gut feelings can also sharpen it."
+  ],
+  "questions": [
+    {
+      "question": "What do ants leave on the ground when they look for food?",
+      "options": [
+        "Smell trails",
+        "Small stones",
+        "Feathers",
+        "Drops of water"
+      ],
+      "answer": "Smell trails"
+    },
+    {
+      "question": "In the human game studied by Christian (Kit) Yates, what happened when people were allowed to abstain from voting?",
+      "options": [
+        "The group reached consensus more quickly and cleanly.",
+        "The group stopped making any decision.",
+        "The group always chose both options together.",
+        "The group needed a leader to choose for them."
+      ],
+      "answer": "The group reached consensus more quickly and cleanly."
+    },
+    {
+      "question": "Why does the advanced summary suggest that encouraging indecision can help overturn the status quo?",
+      "options": [
+        "With fewer active votes, a small influence can cause a larger proportional shift.",
+        "Indecision makes every group member vote for both choices at once.",
+        "A group with abstentions automatically gives control to its oldest member.",
+        "People become unable to notice any change in the group's decision."
+      ],
+      "answer": "With fewer active votes, a small influence can cause a larger proportional shift."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260810-what-insects-can-teach-us-about-decision-making"
+}

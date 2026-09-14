@@ -1,0 +1,58 @@
+{
+  "title": "The secrets of the Alps' strange red snow",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the French Alps in late spring and early summer, hikers can come across blood-red snow patches among gray limestone. The color comes from microscopic algae: normally green thanks to chlorophyll, they respond to strong solar radiation by producing red carotenoid pigments that shield it. An 1819 book noted the phenomenon's discovery during an Arctic expedition in 1818, yet red snow remains full of mysteries. Just two years ago, botanists at Charles University in Prague identified an entirely new genus of snow algae, Sanguina, from Europe, the Americas, and both polar regions; other species such as Chlamydomonas nivalis also stain snow red and pink. Red snow matters because it tracks climate change. Liane G Benning of the German Research Centre for Geosciences in Potsdam says rising carbon dioxide levels warm the air and melt more snow; once liquid water appears, the algae start growing. The pigment darkens the surface, cutting how much heat the snow reflects back into space — the albedo effect. Benning calls it a runaway effect: the algae melt their own habitat. One study estimated red blooms could cut snow albedo by 13% over a single melt season, and the extra absorbed heat can speed the melting of snow packs and glaciers. Satellite imagery of Fildes Peninsula on King George Island showed 26% of the snow darkened by algae in January 2017. Benning and Eric Maréchal in Grenoble believe blooms will occur more often as the planet warms, though little widespread data shows whether they already are. Maréchal's team, part of the ALPALGA consortium of five French institutes, collected their first samples of 2021 in June at the Lautaret pass in Hautes-Alpes. Unusually, the snow was ochre yellow rather than red — strong winds had carried Saharan sand that interfered with the algae's color, a chance to test whether sand helps or hinders growth. The algae grow only above 2,000m (6,562ft), flourishing around 2,400m (7,874ft), likely because of the quality and longevity of the snowpacks there, and puzzlingly scientists have so far failed to grow them on real snow in a laboratory. Early tests revealed zooplankton among the algae — snow teems with an ecosystem of algae, bacteria, fungi, and unicellular animals. The colored patches last only a few weeks each year; when cold weather returns, the color disappears, and one theory holds that the algae then go dormant, turning nearly transparent as they freeze.",
+  "sentences": [
+    "In the French Alps in late spring and early summer, hikers can come across blood-red snow patches among gray limestone.",
+    "The color comes from microscopic algae: normally green thanks to chlorophyll, they respond to strong solar radiation by producing red carotenoid pigments that shield it.",
+    "An 1819 book noted the phenomenon's discovery during an Arctic expedition in 1818, yet red snow remains full of mysteries.",
+    "Just two years ago, botanists at Charles University in Prague identified an entirely new genus of snow algae, Sanguina, from Europe, the Americas, and both polar regions; other species such as Chlamydomonas nivalis also stain snow red and pink.",
+    "Red snow matters because it tracks climate change.",
+    "Liane G Benning of the German Research Centre for Geosciences in Potsdam says rising carbon dioxide levels warm the air and melt more snow; once liquid water appears, the algae start growing.",
+    "The pigment darkens the surface, cutting how much heat the snow reflects back into space — the albedo effect.",
+    "Benning calls it a runaway effect: the algae melt their own habitat.",
+    "One study estimated red blooms could cut snow albedo by 13% over a single melt season, and the extra absorbed heat can speed the melting of snow packs and glaciers.",
+    "Satellite imagery of Fildes Peninsula on King George Island showed 26% of the snow darkened by algae in January 2017.",
+    "Benning and Eric Maréchal in Grenoble believe blooms will occur more often as the planet warms, though little widespread data shows whether they already are.",
+    "Maréchal's team, part of the ALPALGA consortium of five French institutes, collected their first samples of 2021 in June at the Lautaret pass in Hautes-Alpes.",
+    "Unusually, the snow was ochre yellow rather than red — strong winds had carried Saharan sand that interfered with the algae's color, a chance to test whether sand helps or hinders growth.",
+    "The algae grow only above 2,000m (6,562ft), flourishing around 2,400m (7,874ft), likely because of the quality and longevity of the snowpacks there, and puzzlingly scientists have so far failed to grow them on real snow in a laboratory.",
+    "Early tests revealed zooplankton among the algae — snow teems with an ecosystem of algae, bacteria, fungi, and unicellular animals.",
+    "The colored patches last only a few weeks each year; when cold weather returns, the color disappears, and one theory holds that the algae then go dormant, turning nearly transparent as they freeze."
+  ],
+  "questions": [
+    {
+      "question": "Why can snow in the French Alps turn red?",
+      "options": [
+        "Strong sunlight makes green algae produce red pigments.",
+        "Red dust from nearby mountains covers the snow.",
+        "Cold air changes the snow crystals into red ice.",
+        "Hikers add red paint to the snow."
+      ],
+      "answer": "Strong sunlight makes green algae produce red pigments."
+    },
+    {
+      "question": "How does the red pigment in the algae help create a cycle that makes the snow melt faster?",
+      "options": [
+        "It makes the snow reflect more heat, so the algae stop growing.",
+        "It darkens the snow, causing it to absorb more heat, melt faster, and support more algae growth.",
+        "It cools the snow surface, which turns the algae from red back to green.",
+        "It covers the snow with sand, preventing sunlight from reaching the algae."
+      ],
+      "answer": "It darkens the snow, causing it to absorb more heat, melt faster, and support more algae growth."
+    },
+    {
+      "question": "Which statement best captures the scientists' conclusion about the relationship between global warming and red-snow blooms?",
+      "options": [
+        "Global warming has already caused red-snow blooms to increase everywhere, as confirmed by extensive worldwide data.",
+        "Global warming may make blooms more frequent by melting more snow and providing liquid water for algae to grow, but broad evidence has not yet shown whether they are already increasing.",
+        "Global warming is expected to reduce blooms because warmer air prevents algae from surviving on snow.",
+        "Red-snow blooms cause global warming, while changes in temperature have no important effect on them."
+      ],
+      "answer": "Global warming may make blooms more frequent by melting more snow and providing liquid water for algae to grow, but broad evidence has not yet shown whether they are already increasing."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210729-why-snow-in-the-alps-is-turning-red"
+}

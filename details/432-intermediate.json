@@ -1,0 +1,43 @@
+{
+  "title": "How our drinking water could come from thin air",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Las Vegas, one of the worst droughts in recorded history has brought water shortages and limits on use. Yet companies at the Consumer Electronics Show (CES) in January showed machines that pull drinking water straight from the air. It's an old idea — people in Peru have used trees and nets to catch fog since the 1500s — but new technology gives it a modern twist. Cody Friesen, an associate professor of materials science at Arizona State University, founded Zero Mass Water in 2014. Today the company, called Source Global, works in more than 50 countries and has a private valuation of more than $1bn (£800m). Its hydropanels use sunlight to power fans that pull air into a desiccant material (a substance that soaks up moisture). The trapped water condenses into liquid, minerals get added, and it becomes safe to drink. A panel costs about $2,000 (£1,500) and lasts at least 15 years, making four to five liters per day. With artificial intelligence tracking humidity, temperature and sunlight, that number could rise toward seven, eight or nine liters, says investor Adam Sharkawy. Source cautions that yield depends heavily on weather and sun. Rivals are popping up too: Canada's Rainmaker claims up to 20,000 liters per unit daily, and Kara Water won a CES innovation award for a $4,899 water cooler, along with a coffee machine that refills itself from the air.",
+  "sentences": [
+    "In Las Vegas, one of the worst droughts in recorded history has brought water shortages and limits on use.",
+    "Yet companies at the Consumer Electronics Show (CES) in January showed machines that pull drinking water straight from the air.",
+    "It's an old idea — people in Peru have used trees and nets to catch fog since the 1500s — but new technology gives it a modern twist.",
+    "Cody Friesen, an associate professor of materials science at Arizona State University, founded Zero Mass Water in 2014.",
+    "Today the company, called Source Global, works in more than 50 countries and has a private valuation of more than $1bn (£800m).",
+    "Its hydropanels use sunlight to power fans that pull air into a desiccant material (a substance that soaks up moisture).",
+    "The trapped water condenses into liquid, minerals get added, and it becomes safe to drink.",
+    "A panel costs about $2,000 (£1,500) and lasts at least 15 years, making four to five liters per day.",
+    "With artificial intelligence tracking humidity, temperature and sunlight, that number could rise toward seven, eight or nine liters, says investor Adam Sharkawy.",
+    "Source cautions that yield depends heavily on weather and sun.",
+    "Rivals are popping up too: Canada's Rainmaker claims up to 20,000 liters per unit daily, and Kara Water won a CES innovation award for a $4,899 water cooler, along with a coffee machine that refills itself from the air."
+  ],
+  "questions": [
+    {
+      "question": "What powers the fan inside the solar panel?",
+      "options": [
+        "Sunlight",
+        "Wind",
+        "Batteries",
+        "Rainwater"
+      ],
+      "answer": "Sunlight"
+    },
+    {
+      "question": "Why could artificial intelligence help a hydropanel produce more water each day?",
+      "options": [
+        "It can make the panel larger.",
+        "It can monitor humidity, temperature, and sunlight.",
+        "It can replace sunlight with electricity.",
+        "It can remove the need for air."
+      ],
+      "answer": "It can monitor humidity, temperature, and sunlight."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240205-drinking-water-the-solar-panels-and-self-filling-coffee-machine-that-pull-moisture-out-of-the-air"
+}

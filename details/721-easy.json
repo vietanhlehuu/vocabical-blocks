@@ -1,0 +1,32 @@
+{
+  "title": "The hydrogen revolution in the skies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A small plane flew using hydrogen fuel. It took off in the UK in late summer 2020. The company ZeroAvia built it, and the flight went well. Planes make about 2.5% of the world's carbon dioxide (a gas that heats the planet) emissions. Hydrogen could help, because its only waste is clean water. It also holds three times more energy than jet fuel by weight. But there are problems. Hydrogen tanks are big and heavy, and liquid hydrogen costs more than four times as much as normal jet fuel. Some companies want to use other new fuels instead. These can go into today's planes, but they will also be expensive for years.",
+  "sentences": [
+    "A small plane flew using hydrogen fuel.",
+    "It took off in the UK in late summer 2020.",
+    "The company ZeroAvia built it, and the flight went well.",
+    "Planes make about 2.5% of the world's carbon dioxide (a gas that heats the planet) emissions.",
+    "Hydrogen could help, because its only waste is clean water.",
+    "It also holds three times more energy than jet fuel by weight.",
+    "But there are problems.",
+    "Hydrogen tanks are big and heavy, and liquid hydrogen costs more than four times as much as normal jet fuel.",
+    "Some companies want to use other new fuels instead.",
+    "These can go into today's planes, but they will also be expensive for years."
+  ],
+  "questions": [
+    {
+      "question": "Which company built the small hydrogen-powered plane?",
+      "options": [
+        "ZeroAvia",
+        "Airbus",
+        "Boeing",
+        "Rolls-Royce"
+      ],
+      "answer": "ZeroAvia"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210401-the-worlds-first-commercial-hydrogen-plane"
+}

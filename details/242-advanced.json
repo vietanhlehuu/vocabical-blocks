@@ -1,0 +1,55 @@
+{
+  "title": "'Wind theft': The mysterious effect plaguing wind farms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The race to net zero is filling European seas with offshore wind farms, and it has produced an unexpected problem: under certain weather conditions, one wind farm can slow the wind reaching another. As Peter Baas of the Dutch company Whiffle explains, turbines extract energy from the air, so the wind behind them moves more slowly. This \"wake effect\" matters because wakes from very large, dense offshore farms can stretch more than 100km (62 miles) — though they typically extend tens of kilometers — and studies suggest an upwind farm can cut a downwind producer's output by 10% or more. Eirik Finserås, a Norwegian lawyer specializing in offshore wind energy, notes that the colloquial term \"wind theft\" is misleading since nobody owns the wind, but its consequences for developers are real. Simulations by Baas and researchers at Delft University of Technology and the Royal Netherlands Meteorological Institute suggest wake impacts on North Sea production will likely grow over the next decades as the sea becomes crowded. The urgency comes from scale: Pablo Ouro, leading a new UK project launched this spring at the University of Manchester, points out that Britain needs roughly three times more offshore capacity by 2030 — thousands more turbines operating close together — to meet the government's pledge that renewables cover its electricity needs. His project will model wakes in 2030, partly because current UK spacing guidelines may not reflect how far wakes actually reach, and nobody knows exactly how six or more neighboring farms interact. Bigger machines compound things: blades spanning more than 100m (328ft) may create longer wakes, though Ouro says more research is needed. Finserås, whose doctoral study at the University of Bergen examined how a planned Norwegian farm could hurt a Danish one downwind, warns of legal and political conflicts, weaker investment, and a \"race to the water\" where states rush development and risk neglecting marine protection. Offshore farms cost huge sums, he notes, and developers must project output for the typical 25 or 30 year lifespan; even small unexpected shortfalls can make a farm not financially viable. He recommends that European countries consult each other and regulate wind as a shared resource, much like cross-border oil deposits or fish. China is also studying the problem. Ouro, flooded with emails since the project was announced in March, is blunt about the stakes: \"We have to deliver this.\"",
+  "sentences": [
+    "The race to net zero is filling European seas with offshore wind farms, and it has produced an unexpected problem: under certain weather conditions, one wind farm can slow the wind reaching another.",
+    "As Peter Baas of the Dutch company Whiffle explains, turbines extract energy from the air, so the wind behind them moves more slowly.",
+    "This \"wake effect\" matters because wakes from very large, dense offshore farms can stretch more than 100km (62 miles) — though they typically extend tens of kilometers — and studies suggest an upwind farm can cut a downwind producer's output by 10% or more.",
+    "Eirik Finserås, a Norwegian lawyer specializing in offshore wind energy, notes that the colloquial term \"wind theft\" is misleading since nobody owns the wind, but its consequences for developers are real.",
+    "Simulations by Baas and researchers at Delft University of Technology and the Royal Netherlands Meteorological Institute suggest wake impacts on North Sea production will likely grow over the next decades as the sea becomes crowded.",
+    "The urgency comes from scale: Pablo Ouro, leading a new UK project launched this spring at the University of Manchester, points out that Britain needs roughly three times more offshore capacity by 2030 — thousands more turbines operating close together — to meet the government's pledge that renewables cover its electricity needs.",
+    "His project will model wakes in 2030, partly because current UK spacing guidelines may not reflect how far wakes actually reach, and nobody knows exactly how six or more neighboring farms interact.",
+    "Bigger machines compound things: blades spanning more than 100m (328ft) may create longer wakes, though Ouro says more research is needed.",
+    "Finserås, whose doctoral study at the University of Bergen examined how a planned Norwegian farm could hurt a Danish one downwind, warns of legal and political conflicts, weaker investment, and a \"race to the water\" where states rush development and risk neglecting marine protection.",
+    "Offshore farms cost huge sums, he notes, and developers must project output for the typical 25 or 30 year lifespan; even small unexpected shortfalls can make a farm not financially viable.",
+    "He recommends that European countries consult each other and regulate wind as a shared resource, much like cross-border oil deposits or fish.",
+    "China is also studying the problem.",
+    "Ouro, flooded with emails since the project was announced in March, is blunt about the stakes: \"We have to deliver this.\""
+  ],
+  "questions": [
+    {
+      "question": "What happens to the wind behind a spinning turbine?",
+      "options": [
+        "It becomes slower.",
+        "It becomes stronger.",
+        "It changes into rain.",
+        "It stops the farm from making electricity."
+      ],
+      "answer": "It becomes slower."
+    },
+    {
+      "question": "Why is the wind theft problem becoming more urgent in offshore areas?",
+      "options": [
+        "Offshore wind is expanding quickly, putting more turbines close together.",
+        "Offshore wind farms are producing less electricity because the sea is warmer.",
+        "Countries are removing most offshore turbines before 2030.",
+        "The UK plans to stop using renewable electricity by 2030."
+      ],
+      "answer": "Offshore wind is expanding quickly, putting more turbines close together."
+    },
+    {
+      "question": "Which statement best explains why the term “wind theft” is misleading even though the problem can seriously affect offshore wind developers?",
+      "options": [
+        "No one owns the wind, but wakes can reduce another farm's output and threaten its finances.",
+        "Wind is privately owned, but offshore farms never lose any electricity.",
+        "The term is accurate because one country can legally claim all nearby wind.",
+        "The problem matters only to marine-protection groups, not to developers."
+      ],
+      "answer": "No one owns the wind, but wakes can reduce another farm's output and threaten its finances."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250506-renewable-energys-trouble-with-wind-theft"
+}

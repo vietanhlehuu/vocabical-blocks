@@ -1,0 +1,37 @@
+{
+  "title": "How Google's balloons surprised their creator",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google once tried to fly balloons from Puerto Rico to Peru. The balloons would bring internet to faraway places. A computer program controlled them. But the balloon kept going the wrong way. Later, the team understood why. The AI had learned an old sailing trick called \"tacking\". Boats go in a zig-zag path when the wind is bad. No person taught the AI this. It learned by itself. One balloon even set a flight time record. This surprised the workers a lot. AI can find new ways to solve problems. People did not plan these ways. Sometimes this is good. But it can also be unsafe, like with self-driving cars.",
+  "sentences": [
+    "Google once tried to fly balloons from Puerto Rico to Peru.",
+    "The balloons would bring internet to faraway places.",
+    "A computer program controlled them.",
+    "But the balloon kept going the wrong way.",
+    "Later, the team understood why.",
+    "The AI had learned an old sailing trick called \"tacking\".",
+    "Boats go in a zig-zag path when the wind is bad.",
+    "No person taught the AI this.",
+    "It learned by itself.",
+    "One balloon even set a flight time record.",
+    "This surprised the workers a lot.",
+    "AI can find new ways to solve problems.",
+    "People did not plan these ways.",
+    "Sometimes this is good.",
+    "But it can also be unsafe, like with self-driving cars."
+  ],
+  "questions": [
+    {
+      "question": "What sailing trick did the AI learn by itself?",
+      "options": [
+        "Flying in a straight line",
+        "Tacking",
+        "Building helium balloons",
+        "Driving a self-driving car"
+      ],
+      "answer": "Tacking"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210222-how-googles-hot-air-balloon-surprised-its-creators"
+}

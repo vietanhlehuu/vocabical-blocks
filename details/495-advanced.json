@@ -1,0 +1,51 @@
+{
+  "title": "How I rewired my brain in six weeks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Science journalist Melissa Hogenboom set out to see whether ordinary people can meaningfully reshape their own brains. To find out, she put herself inside an fMRI scanner at Royal Holloway, University of London, before and after a six-week brain-training experiment. The brain's plasticity — its ability to adapt in structure and function — was once thought to fade after youth, but researchers now see it as a lifelong force, one that may even help delay degenerative brain disease. Working with Thorsten Barnhofer, a clinical psychology professor at the University of Surrey who studies mindfulness for severe depression, Hogenboom practiced 30 minutes of guided meditation daily, either in one block or two 15-minute sessions, plus weekly Zoom coaching. Barnhofer notes that sustained cortisol from stress can turn toxic for the brain and directly inhibit plasticity; mindfulness can buffer stress and ruminative worry. Along the way she filmed other scientists for her documentary Brain Hacks: she pushed her 5k runs to about 21 minutes because exercise enhances plasticity, visited Gillian Forrester's Baby Lab project Baby Grow, which tracks infants' first 18 months to catch cognitive disorders early while brains are most plastic, and met Angelo Quartarone in Sicily, whose rehabilitation center uses robotics, virtual reality, and mild electrical currents to accelerate recovery — one patient regained motor skills through simulated computer games. The second scan showed real results: the right side of her amygdala, key to emotional processing, had minutely shrunk, matching literature on how buffering stress reduces it, while her cingulate cortex, tied to mind-wandering, had slightly grown, matching her felt sense of a more restful mind. Her caveats are honest: she is a sample size of one, much of this was illustrative rather than scientific, and any measured change could be random since the brain never stops changing. Even so, she found the challenge worthwhile — if life doesn't get in the way of daily meditation.",
+  "sentences": [
+    "Science journalist Melissa Hogenboom set out to see whether ordinary people can meaningfully reshape their own brains.",
+    "To find out, she put herself inside an fMRI scanner at Royal Holloway, University of London, before and after a six-week brain-training experiment.",
+    "The brain's plasticity — its ability to adapt in structure and function — was once thought to fade after youth, but researchers now see it as a lifelong force, one that may even help delay degenerative brain disease.",
+    "Working with Thorsten Barnhofer, a clinical psychology professor at the University of Surrey who studies mindfulness for severe depression, Hogenboom practiced 30 minutes of guided meditation daily, either in one block or two 15-minute sessions, plus weekly Zoom coaching.",
+    "Barnhofer notes that sustained cortisol from stress can turn toxic for the brain and directly inhibit plasticity; mindfulness can buffer stress and ruminative worry.",
+    "Along the way she filmed other scientists for her documentary Brain Hacks: she pushed her 5k runs to about 21 minutes because exercise enhances plasticity, visited Gillian Forrester's Baby Lab project Baby Grow, which tracks infants' first 18 months to catch cognitive disorders early while brains are most plastic, and met Angelo Quartarone in Sicily, whose rehabilitation center uses robotics, virtual reality, and mild electrical currents to accelerate recovery — one patient regained motor skills through simulated computer games.",
+    "The second scan showed real results: the right side of her amygdala, key to emotional processing, had minutely shrunk, matching literature on how buffering stress reduces it, while her cingulate cortex, tied to mind-wandering, had slightly grown, matching her felt sense of a more restful mind.",
+    "Her caveats are honest: she is a sample size of one, much of this was illustrative rather than scientific, and any measured change could be random since the brain never stops changing.",
+    "Even so, she found the challenge worthwhile — if life doesn't get in the way of daily meditation."
+  ],
+  "questions": [
+    {
+      "question": "What did Melissa do for 30 minutes each day?",
+      "options": [
+        "She meditated.",
+        "She ran in a park.",
+        "She read science books.",
+        "She slept."
+      ],
+      "answer": "She meditated."
+    },
+    {
+      "question": "Why did Barnhofer say that managing stress helps keep the brain plastic?",
+      "options": [
+        "High levels of cortisol can become toxic to the brain.",
+        "Stress makes people run faster.",
+        "Cortisol makes the brain stop changing when people are young.",
+        "Managing stress makes meditation unnecessary."
+      ],
+      "answer": "High levels of cortisol can become toxic to the brain."
+    },
+    {
+      "question": "Which conclusion best reflects both what Hogenboom's experiment suggests and what it cannot prove?",
+      "options": [
+        "Ordinary habits may be linked to small brain changes, but this one-person study cannot prove that they caused the changes.",
+        "Daily meditation definitely caused permanent brain growth in everyone who practices it.",
+        "The brain changes only during childhood, so adult brain scans cannot show meaningful results.",
+        "The experiment proved that exercise, meditation, and robotics have exactly the same effect on the brain."
+      ],
+      "answer": "Ordinary habits may be linked to small brain changes, but this one-person study cannot prove that they caused the changes."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230912-how-i-hacked-my-brain"
+}

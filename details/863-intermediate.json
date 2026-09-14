@@ -1,0 +1,46 @@
+{
+  "title": "The power of our hidden senses",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some people can map their surroundings by making clicks with their mouth and listening for echoes, the same way bats and dolphins sense the world. This skill, called echolocation, is best known among blind people, but research shows anyone can learn the basics, blind or sighted. Lore Thaler, a psychology professor at Durham University, studies \"echo experts.\" These experts can detect whether a disc one meter away has been shifted by about the width of a finger. They can tell if an object 2m (6ft 6in) away is a lamppost, car, or tree. Even beginners can detect a wall more than 30m (98ft) away. Still, echolocation doesn't work like vision. Some bats use ultrasound to hunt moths, but humans can't track such tiny targets. And since it only works on three-dimensional objects, you can't read printed text with it. Thaler says it's still powerful when used with a cane or guide dog. It helps blind people travel more safely and avoid obstacles at head level, which builds confidence. Sighted people who learn to echolocate may even use parts of the brain normally used for vision. There's a catch, though: children under 10 don't seem able to combine hearing with vision the way adults can. In lab tests, children learned to do this after detailed feedback, but researchers don't know if the training lasts.",
+  "sentences": [
+    "Some people can map their surroundings by making clicks with their mouth and listening for echoes, the same way bats and dolphins sense the world.",
+    "This skill, called echolocation, is best known among blind people, but research shows anyone can learn the basics, blind or sighted.",
+    "Lore Thaler, a psychology professor at Durham University, studies \"echo experts.\"",
+    "These experts can detect whether a disc one meter away has been shifted by about the width of a finger.",
+    "They can tell if an object 2m (6ft 6in) away is a lamppost, car, or tree.",
+    "Even beginners can detect a wall more than 30m (98ft) away.",
+    "Still, echolocation doesn't work like vision.",
+    "Some bats use ultrasound to hunt moths, but humans can't track such tiny targets.",
+    "And since it only works on three-dimensional objects, you can't read printed text with it.",
+    "Thaler says it's still powerful when used with a cane or guide dog.",
+    "It helps blind people travel more safely and avoid obstacles at head level, which builds confidence.",
+    "Sighted people who learn to echolocate may even use parts of the brain normally used for vision.",
+    "There's a catch, though: children under 10 don't seem able to combine hearing with vision the way adults can.",
+    "In lab tests, children learned to do this after detailed feedback, but researchers don't know if the training lasts."
+  ],
+  "questions": [
+    {
+      "question": "What is echolocation?",
+      "options": [
+        "A way to see better in bright light",
+        "A way to sense the world by making sounds and listening to echoes",
+        "A way to read printed words without looking",
+        "A way to communicate with dolphins"
+      ],
+      "answer": "A way to sense the world by making sounds and listening to echoes"
+    },
+    {
+      "question": "Why can echolocation help blind people move around more safely and feel more confident?",
+      "options": [
+        "It lets them read printed text with sound.",
+        "It makes their eyesight return temporarily.",
+        "It helps them detect obstacles, including objects at head level.",
+        "It allows them to track tiny moths like some bats do."
+      ],
+      "answer": "It helps them detect obstacles, including objects at head level."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190314-the-power-of-hidden-senses-like-echolocation"
+}

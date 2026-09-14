@@ -1,0 +1,55 @@
+{
+  "title": "The gaming tech that may help find alien life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In early 2017, Australia's iconic Parkes radio telescope began devoting a quarter of its observation time to Breakthrough Listen, a global hunt for extraterrestrial intelligence backed by billionaire Yuri Milner and supported by Stephen Hawking. The 64-meter dish in New South Wales has a long history - it even relayed the first live TV pictures of astronauts on the Moon - and it blends old and new technology in odd ways. A beige DEC PDP 11 computer, built long before any modern Mac, has steered the dish without incident since 1982; operations scientist John Sarkissian of Csiro explains that because it has no operating system, it simply doesn't crash. Next to it sit four shielded racks, chilled by blasts of icy air, waiting for equipment that would otherwise heat up fast. That equipment centers on the Graphics Processing Unit, the same technology that lets gamers render images really quickly on screens, and it can make sense of complex, accidental transmissions. Csiro program director John Reynolds notes that aliens probably wouldn't broadcast a pure beacon; more likely, like us, they would leak something such as a GPS-style signal, which requires heavy processing to spot. Thirteen new receivers will let the dish observe 13 directions at once, producing many terabytes of data daily. Targets include possible Earth-like planets around our nearest stars and galaxies hundreds of light years away - a distance only an incredibly advanced civilization could transmit across. False alarms are nothing new. A regularly pulsating signal nicknamed LGM, for Little Green Men, turned out to be a pulsar, a new type of neutron star found by Cambridge radio astronomer Jocelyn Bell-Burnell in 1967. At Parkes itself, mystery spikes appearing every lunchtime came from workers' microwave ovens, now banned. Any promising signal gets ranked on the Rio Scale and will be thoroughly verified before anyone announces anything. Reynolds admits the probability of success is low, yet insists that if we look hard enough we'll find it - it's just a question of when.",
+  "sentences": [
+    "In early 2017, Australia's iconic Parkes radio telescope began devoting a quarter of its observation time to Breakthrough Listen, a global hunt for extraterrestrial intelligence backed by billionaire Yuri Milner and supported by Stephen Hawking.",
+    "The 64-meter dish in New South Wales has a long history - it even relayed the first live TV pictures of astronauts on the Moon - and it blends old and new technology in odd ways.",
+    "A beige DEC PDP 11 computer, built long before any modern Mac, has steered the dish without incident since 1982; operations scientist John Sarkissian of Csiro explains that because it has no operating system, it simply doesn't crash.",
+    "Next to it sit four shielded racks, chilled by blasts of icy air, waiting for equipment that would otherwise heat up fast.",
+    "That equipment centers on the Graphics Processing Unit, the same technology that lets gamers render images really quickly on screens, and it can make sense of complex, accidental transmissions.",
+    "Csiro program director John Reynolds notes that aliens probably wouldn't broadcast a pure beacon; more likely, like us, they would leak something such as a GPS-style signal, which requires heavy processing to spot.",
+    "Thirteen new receivers will let the dish observe 13 directions at once, producing many terabytes of data daily.",
+    "Targets include possible Earth-like planets around our nearest stars and galaxies hundreds of light years away - a distance only an incredibly advanced civilization could transmit across.",
+    "False alarms are nothing new.",
+    "A regularly pulsating signal nicknamed LGM, for Little Green Men, turned out to be a pulsar, a new type of neutron star found by Cambridge radio astronomer Jocelyn Bell-Burnell in 1967.",
+    "At Parkes itself, mystery spikes appearing every lunchtime came from workers' microwave ovens, now banned.",
+    "Any promising signal gets ranked on the Rio Scale and will be thoroughly verified before anyone announces anything.",
+    "Reynolds admits the probability of success is low, yet insists that if we look hard enough we'll find it - it's just a question of when."
+  ],
+  "questions": [
+    {
+      "question": "What technology do the new computers use?",
+      "options": [
+        "Microwave oven technology",
+        "Gaming technology called a Graphics Processing Unit",
+        "Technology from the old PDP 11 computer",
+        "Technology that sends GPS signals"
+      ],
+      "answer": "Gaming technology called a Graphics Processing Unit"
+    },
+    {
+      "question": "Why do scientists need a lot of processing power to find some possible alien signals?",
+      "options": [
+        "The signals are too loud for a simple display.",
+        "The signals are not intended for Earth and need complex processing to be detected.",
+        "The signals come only from microwave ovens at lunchtime.",
+        "The signals can be seen clearly without any computer processing."
+      ],
+      "answer": "The signals are not intended for Earth and need complex processing to be detected."
+    },
+    {
+      "question": "What does the project’s low chance of success, together with its careful ranking and verification of promising signals, suggest about how the scientists approach the search?",
+      "options": [
+        "They treat every unusual signal as proof of alien intelligence.",
+        "They continue the search with cautious, systematic checks despite the uncertainty.",
+        "They avoid investigating distant planets because success is unlikely.",
+        "They announce promising signals immediately to encourage public interest."
+      ],
+      "answer": "They continue the search with cautious, systematic checks despite the uncertainty."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170123-the-gaming-tech-that-may-help-find-alien-life"
+}

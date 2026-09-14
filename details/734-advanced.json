@@ -1,0 +1,56 @@
+{
+  "title": "If Planet Nine exists, why has no one seen it?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For more than a century, astronomers have chased a phantom ninth planet. Percival Lowell, a wealthy businessman-turned-astronomer, spent his fortune — and eventually his health — searching for a \"Planet X\" he believed was disturbing the orbits of Uranus and Neptune. Pluto's 1930 discovery looked like vindication until it proved far too small, and by 1989 Voyager 2 had shown that Neptune was fractionally lighter than first thought, meaning the outer planets' orbits made sense all along. The plot twisted in 1992 with the discovery of the Kuiper Belt, a vast ring of frozen bodies holding hundreds of thousands of objects larger than 100km across, plus up to a trillion comets. After Eris surfaced, the International Astronomical Union voted in 2006 to demote Pluto to dwarf-planet status. Yet those same oddballs offered a fresh lead: Sedna swings from about 76 Earth-Sun distances to more than 900 on an orbit lasting 11,000 years, as if something is tugging it away. In 2016, Caltech's Mike Brown and Konstantin Batygin argued that a planet five to ten times Earth's mass best explains why these objects cluster so strangely — the odds of chance, they calculated, were just 0.007% — and roughly 19 now fit the pattern. So why has nobody seen it? The planet would travel up to 600 times farther from the Sun than Earth, reflecting little light, and Batygin says the 8.2m Subaru Telescope in Hawaii is the only game in town, offering maybe three nights a year. He expects the Vera Rubin telescope, which will photograph the entire sky every few nights from Chile, will probably find it. Then there's the wild card: physicists James Unwin and Jakub Scholtz note that all the evidence is gravitational, and suggest the culprit could be a primordial black hole born in the Big Bang's first second — Planet Nine's mass squeezed into an object the size of an orange, invisible to any existing telescope. Finding it might take tiny probes pushed by an Earthbound laser array to 20% of the speed of light, technology already developed for the Breakthrough Starshot mission. Unwin sees no cause for panic — “It's not like a vacuum cleaner” — while Scholtz relishes the exotic physics small black holes would offer, like extreme spaghettification. Batygin calls the idea creative but favors a planet, noting that worlds of similar mass are among the galaxy's most common.",
+  "sentences": [
+    "For more than a century, astronomers have chased a phantom ninth planet.",
+    "Percival Lowell, a wealthy businessman-turned-astronomer, spent his fortune — and eventually his health — searching for a \"Planet X\" he believed was disturbing the orbits of Uranus and Neptune.",
+    "Pluto's 1930 discovery looked like vindication until it proved far too small, and by 1989 Voyager 2 had shown that Neptune was fractionally lighter than first thought, meaning the outer planets' orbits made sense all along.",
+    "The plot twisted in 1992 with the discovery of the Kuiper Belt, a vast ring of frozen bodies holding hundreds of thousands of objects larger than 100km across, plus up to a trillion comets.",
+    "After Eris surfaced, the International Astronomical Union voted in 2006 to demote Pluto to dwarf-planet status.",
+    "Yet those same oddballs offered a fresh lead: Sedna swings from about 76 Earth-Sun distances to more than 900 on an orbit lasting 11,000 years, as if something is tugging it away.",
+    "In 2016, Caltech's Mike Brown and Konstantin Batygin argued that a planet five to ten times Earth's mass best explains why these objects cluster so strangely — the odds of chance, they calculated, were just 0.007% — and roughly 19 now fit the pattern.",
+    "So why has nobody seen it?",
+    "The planet would travel up to 600 times farther from the Sun than Earth, reflecting little light, and Batygin says the 8.2m Subaru Telescope in Hawaii is the only game in town, offering maybe three nights a year.",
+    "He expects the Vera Rubin telescope, which will photograph the entire sky every few nights from Chile, will probably find it.",
+    "Then there's the wild card: physicists James Unwin and Jakub Scholtz note that all the evidence is gravitational, and suggest the culprit could be a primordial black hole born in the Big Bang's first second — Planet Nine's mass squeezed into an object the size of an orange, invisible to any existing telescope.",
+    "Finding it might take tiny probes pushed by an Earthbound laser array to 20% of the speed of light, technology already developed for the Breakthrough Starshot mission.",
+    "Unwin sees no cause for panic — “It's not like a vacuum cleaner” — while Scholtz relishes the exotic physics small black holes would offer, like extreme spaghettification.",
+    "Batygin calls the idea creative but favors a planet, noting that worlds of similar mass are among the galaxy's most common."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in 1930?",
+      "options": [
+        "Pluto",
+        "Planet Nine",
+        "Sedna",
+        "The Vera Rubin telescope"
+      ],
+      "answer": "Pluto"
+    },
+    {
+      "question": "Why has nobody seen Planet Nine yet?",
+      "options": [
+        "It is extremely far away and dim.",
+        "It is hidden behind Pluto.",
+        "It moves inside Earth's orbit.",
+        "Scientists have stopped searching for it."
+      ],
+      "answer": "It is extremely far away and dim."
+    },
+    {
+      "question": "Which statement best explains why Batygin favors a planet over a primordial black hole as the explanation for the strange orbits?",
+      "options": [
+        "He believes the gravitational evidence rules out any kind of black hole.",
+        "Worlds with a similar mass are among the most common in the galaxy, making a planet plausible.",
+        "A primordial black hole would reflect more light than a planet.",
+        "The Vera Rubin telescope has already confirmed that the object is a planet."
+      ],
+      "answer": "Worlds with a similar mass are among the most common in the galaxy, making a planet plausible."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210216-the-massive-planet-scientists-cant-find"
+}

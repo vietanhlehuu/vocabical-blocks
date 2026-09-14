@@ -1,0 +1,43 @@
+{
+  "title": "The new 'gold rush' for green lithium",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lithium is key to clean energy because it powers the batteries in electric cars and stores power from wind and solar. Demand has grown fast as countries like the UK, France, Norway, and Canada plan to phase out combustion-engine cars. The World Bank says five times more lithium than is mined today will be needed to meet climate targets by 2050. But getting it the usual way causes three problems: carbon emissions, water use, and land damage. Hard rock mining releases 15 tonnes of CO2 for every tonne of lithium, and brine reservoirs in dry areas use huge amounts of water. A cleaner option is to pull lithium from hot geothermal water. In Cornwall, England, such water was first found in 1864, but nobody needed the metal back then. Today, the company Cornish Lithium is developing sites near Redruth, where the brine holds up to 260 milligrams per liter. The United Downs deep geothermal project it works with won £4 million ($5.3 million) from the UK government. Similar work is happening in Germany's Rhine Valley, where Vulcan Energy Resources found 181 milligrams per liter, and around California's Salton Sea. Experts say the method looks promising, though removing other minerals from the water remains a challenge.",
+  "sentences": [
+    "Lithium is key to clean energy because it powers the batteries in electric cars and stores power from wind and solar.",
+    "Demand has grown fast as countries like the UK, France, Norway, and Canada plan to phase out combustion-engine cars.",
+    "The World Bank says five times more lithium than is mined today will be needed to meet climate targets by 2050.",
+    "But getting it the usual way causes three problems: carbon emissions, water use, and land damage.",
+    "Hard rock mining releases 15 tonnes of CO2 for every tonne of lithium, and brine reservoirs in dry areas use huge amounts of water.",
+    "A cleaner option is to pull lithium from hot geothermal water.",
+    "In Cornwall, England, such water was first found in 1864, but nobody needed the metal back then.",
+    "Today, the company Cornish Lithium is developing sites near Redruth, where the brine holds up to 260 milligrams per liter.",
+    "The United Downs deep geothermal project it works with won £4 million ($5.3 million) from the UK government.",
+    "Similar work is happening in Germany's Rhine Valley, where Vulcan Energy Resources found 181 milligrams per liter, and around California's Salton Sea.",
+    "Experts say the method looks promising, though removing other minerals from the water remains a challenge."
+  ],
+  "questions": [
+    {
+      "question": "What is one problem with normal lithium mining?",
+      "options": [
+        "It uses lots of water.",
+        "It can only happen in Cornwall.",
+        "It produces no carbon dioxide.",
+        "It makes electric cars less popular."
+      ],
+      "answer": "It uses lots of water."
+    },
+    {
+      "question": "Why has demand for lithium grown quickly in recent years, according to the summary?",
+      "options": [
+        "Countries are planning to phase out combustion-engine cars.",
+        "People no longer use wind and solar power.",
+        "The World Bank has stopped setting climate targets.",
+        "Brine reservoirs have made lithium unnecessary."
+      ],
+      "answer": "Countries are planning to phase out combustion-engine cars."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201124-how-geothermal-lithium-could-revolutionise-green-energy"
+}

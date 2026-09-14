@@ -1,0 +1,41 @@
+{
+  "title": "Could a drug designed for weight loss help athletes perform better?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Serena Williams said she trained eight hours a day but still couldn't lose weight after having her child, so she began taking tirzepatide, sold as Zepbound and Mounjaro. These drugs copy gut hormones like GLP-1 that make us feel full, so people eat less and lose weight. Now her return to professional tennis has raised a question: could these drugs also improve athletic performance? Experts say the evidence isn't clear yet. To count as doping, a substance must boost performance, risk an athlete's health, or violate the spirit of sport, explains David Cowan of King's College London. GLP-1s aren't banned, but Wada keeps them on a list of drugs to monitor for patterns of misuse. In sports with strict weight classes, like boxing and wrestling, they could be considered doping. Research also shows the drugs reduce inflammation and heart risks even beyond weight loss. But they can cause muscle loss and stomach problems, and they may leave athletes without enough fuel for hard training.",
+  "sentences": [
+    "Serena Williams said she trained eight hours a day but still couldn't lose weight after having her child, so she began taking tirzepatide, sold as Zepbound and Mounjaro.",
+    "These drugs copy gut hormones like GLP-1 that make us feel full, so people eat less and lose weight.",
+    "Now her return to professional tennis has raised a question: could these drugs also improve athletic performance?",
+    "Experts say the evidence isn't clear yet.",
+    "To count as doping, a substance must boost performance, risk an athlete's health, or violate the spirit of sport, explains David Cowan of King's College London.",
+    "GLP-1s aren't banned, but Wada keeps them on a list of drugs to monitor for patterns of misuse.",
+    "In sports with strict weight classes, like boxing and wrestling, they could be considered doping.",
+    "Research also shows the drugs reduce inflammation and heart risks even beyond weight loss.",
+    "But they can cause muscle loss and stomach problems, and they may leave athletes without enough fuel for hard training."
+  ],
+  "questions": [
+    {
+      "question": "What problem can tirzepatide cause for athletes?",
+      "options": [
+        "Muscle loss",
+        "Stronger muscles",
+        "Better eyesight",
+        "Faster healing of injuries"
+      ],
+      "answer": "Muscle loss"
+    },
+    {
+      "question": "Why does Wada keep GLP-1 drugs on a monitoring list instead of banning them?",
+      "options": [
+        "To monitor patterns of misuse",
+        "Because they are proven to improve performance",
+        "Because they have been studied extensively in elite athletes",
+        "To require every athlete to use them"
+      ],
+      "answer": "To monitor patterns of misuse"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260814-should-glp-1s-be-considered-performance-enhancing-drugs"
+}

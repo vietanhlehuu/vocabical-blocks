@@ -1,0 +1,35 @@
+{
+  "title": "The quest to make an ice cream that doesn't melt",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ice cream melts fast on hot days. But some ice cream in Japan did not melt. Kanazawa Ice made ice pops and soft-serve that stayed solid. Scientists put polyphenols into it. Polyphenols are molecules found in many fruits. A food scientist named Cameron Wicks wanted to know how this works. In her lab, she mixed cream with tannic acid, a kind of polyphenol. She used 0.75%, 1.5%, and 3% of it. After 24 hours, the mixtures got thick like a gel. The 3% mixture was so strong you could cut it. The acid holds the fat in place. So the ice cream keeps its shape. But it still gets warm and soft.",
+  "sentences": [
+    "Ice cream melts fast on hot days.",
+    "But some ice cream in Japan did not melt.",
+    "Kanazawa Ice made ice pops and soft-serve that stayed solid.",
+    "Scientists put polyphenols into it.",
+    "Polyphenols are molecules found in many fruits.",
+    "A food scientist named Cameron Wicks wanted to know how this works.",
+    "In her lab, she mixed cream with tannic acid, a kind of polyphenol.",
+    "She used 0.75%, 1.5%, and 3% of it.",
+    "After 24 hours, the mixtures got thick like a gel.",
+    "The 3% mixture was so strong you could cut it.",
+    "The acid holds the fat in place.",
+    "So the ice cream keeps its shape.",
+    "But it still gets warm and soft."
+  ],
+  "questions": [
+    {
+      "question": "What did polyphenols help the ice cream do?",
+      "options": [
+        "Keep its shape in heat",
+        "Become colder immediately",
+        "Melt faster on hot days",
+        "Turn into a fruit drink"
+      ],
+      "answer": "Keep its shape in heat"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250801-the-quest-to-make-an-ice-cream-that-doesnt-melt"
+}

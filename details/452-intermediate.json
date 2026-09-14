@@ -1,0 +1,41 @@
+{
+  "title": "Should we geoengineer volcanoes?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1986, a volcanic lake in Cameroon released a cloud of CO2 gas that suffocated more than 1,700 people and 3,000 livestock. Afterward, engineers siphoned the deadly gas out of Lake Nyos, first with a simple garden hose and later with bigger pipes, and it worked. That is one example of \"geoengineering\" a volcano to save lives. Other attempts have had mixed results. In Iceland, authorities have tried to direct lava flows with mounds of rock, and in 1973 they tried cooling the lava at Heimaey with seawater, which saved the harbor but caused pressure to build up elsewhere. In 1919, a mudflow called a lahar killed more than 5,000 people at Mt Kelud in Indonesia. Engineers drilled tunnels to drain the crater lake, but the drilling unexpectedly deepened it, and an eruption in 1966 killed 300 people. Volcanologist Michael Cassidy of the University of Birmingham and his colleagues argue that scientists should study both the safety and the ethics of volcano geoengineering, even though they are not calling for its immediate use. The risks and uncertainties, they write, are far too large for now.",
+  "sentences": [
+    "In 1986, a volcanic lake in Cameroon released a cloud of CO2 gas that suffocated more than 1,700 people and 3,000 livestock.",
+    "Afterward, engineers siphoned the deadly gas out of Lake Nyos, first with a simple garden hose and later with bigger pipes, and it worked.",
+    "That is one example of \"geoengineering\" a volcano to save lives.",
+    "Other attempts have had mixed results.",
+    "In Iceland, authorities have tried to direct lava flows with mounds of rock, and in 1973 they tried cooling the lava at Heimaey with seawater, which saved the harbor but caused pressure to build up elsewhere.",
+    "In 1919, a mudflow called a lahar killed more than 5,000 people at Mt Kelud in Indonesia.",
+    "Engineers drilled tunnels to drain the crater lake, but the drilling unexpectedly deepened it, and an eruption in 1966 killed 300 people.",
+    "Volcanologist Michael Cassidy of the University of Birmingham and his colleagues argue that scientists should study both the safety and the ethics of volcano geoengineering, even though they are not calling for its immediate use.",
+    "The risks and uncertainties, they write, are far too large for now."
+  ],
+  "questions": [
+    {
+      "question": "What happened after scientists used pipes to remove gas from the lake?",
+      "options": [
+        "The gas was brought under control.",
+        "The lake became completely dry.",
+        "More than 1,700 people died.",
+        "The gas moved up the hills."
+      ],
+      "answer": "The gas was brought under control."
+    },
+    {
+      "question": "Why did cooling the lava with seawater at Heimaey have a mixed result?",
+      "options": [
+        "It saved the harbor but caused pressure to build elsewhere.",
+        "It stopped the eruption but destroyed the entire island.",
+        "It moved the lava away but released a deadly gas cloud.",
+        "It cooled the lava everywhere but made the harbor unusable."
+      ],
+      "answer": "It saved the harbor but caused pressure to build elsewhere."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231221-volcano-geoengineering-eruption-lava-iceland-reykjanes"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The rocket scientists mixing up a giant firework",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At Europe's spaceport in Kourou, French Guiana, engineers mix the ingredients for solid rocket fuel. David Quancard of ArianeGroup compares the process to baking a cake: it starts as a liquid and then gets cooked. Because mixing the fuel is so dangerous, everything happens behind thick concrete walls, and workers control the machines remotely from a blockhouse several hundred meters away. Huge rotating blades spin between 500 and 1,000 times a minute without touching the sides to avoid any risk of a spark. Each batch weighs 12 tonnes. Solid fuel works like a firework: once you light it, you can't stop it. That's why the rockets must be built at the launch site instead of shipped across the Atlantic. The fuel powers Ariane 5 boosters and the first three stages of the 30m-high Vega rocket. Both rockets have strong records — Ariane 5 has flown 98 times with only two failures, and all 11 Vega launches since 2012 have succeeded. Now both are getting upgrades, including the P120C, the largest solid booster ever made in a single structure.",
+  "sentences": [
+    "At Europe's spaceport in Kourou, French Guiana, engineers mix the ingredients for solid rocket fuel.",
+    "David Quancard of ArianeGroup compares the process to baking a cake: it starts as a liquid and then gets cooked.",
+    "Because mixing the fuel is so dangerous, everything happens behind thick concrete walls, and workers control the machines remotely from a blockhouse several hundred meters away.",
+    "Huge rotating blades spin between 500 and 1,000 times a minute without touching the sides to avoid any risk of a spark.",
+    "Each batch weighs 12 tonnes.",
+    "Solid fuel works like a firework: once you light it, you can't stop it.",
+    "That's why the rockets must be built at the launch site instead of shipped across the Atlantic.",
+    "The fuel powers Ariane 5 boosters and the first three stages of the 30m-high Vega rocket.",
+    "Both rockets have strong records — Ariane 5 has flown 98 times with only two failures, and all 11 Vega launches since 2012 have succeeded.",
+    "Now both are getting upgrades, including the P120C, the largest solid booster ever made in a single structure."
+  ],
+  "questions": [
+    {
+      "question": "What happens to the rocket fuel after workers cook the liquid?",
+      "options": [
+        "It becomes solid.",
+        "It becomes colder and stays liquid.",
+        "It turns into a gas.",
+        "It disappears completely."
+      ],
+      "answer": "It becomes solid."
+    },
+    {
+      "question": "Why must the rockets be built at the launch site instead of being shipped across the Atlantic?",
+      "options": [
+        "The rockets are too large to fit on ships.",
+        "Once solid fuel is lit, it cannot be stopped, so shipping it is too dangerous.",
+        "The launch site is the only place where workers can find aluminum.",
+        "The rockets need to be tested only in tropical weather."
+      ],
+      "answer": "Once solid fuel is lit, it cannot be stopped, so shipping it is too dangerous."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180706-the-rocket-scientists-mixing-up-a-giant-firework"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Is the Western way of raising kids weird?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In many Western countries, parents expect babies to sleep alone in a nursery. But in most of the world, sharing a room, and often a bed, is normal. A 2016 review found that over 70% of parents in India and Indonesia bedshare, and over 80% in Sri Lanka and Vietnam. Debmita Dutta, a doctor in Bangalore, says the tradition stays strong even in homes where kids have their own rooms. Western families often try sleep training instead, including \"cry it out\" methods. The American Academy of Pediatrics advises room-sharing to lower the risk of sudden infant death syndrome (SIDS), but warns against bedsharing. Yet Rashmi Das, a pediatrics professor in India, says weak evidence makes it hard to say whether bedsharing itself raises the risk; countries where bedsharing is traditional have some of the lowest SIDS rates. Families of Pakistani origin in Britain also show lower risk than white British families. One expert adds that night waking is normal through a baby's first year, and supporting tired parents may help more than \"fixing\" the baby.",
+  "sentences": [
+    "In many Western countries, parents expect babies to sleep alone in a nursery.",
+    "But in most of the world, sharing a room, and often a bed, is normal.",
+    "A 2016 review found that over 70% of parents in India and Indonesia bedshare, and over 80% in Sri Lanka and Vietnam.",
+    "Debmita Dutta, a doctor in Bangalore, says the tradition stays strong even in homes where kids have their own rooms.",
+    "Western families often try sleep training instead, including \"cry it out\" methods.",
+    "The American Academy of Pediatrics advises room-sharing to lower the risk of sudden infant death syndrome (SIDS), but warns against bedsharing.",
+    "Yet Rashmi Das, a pediatrics professor in India, says weak evidence makes it hard to say whether bedsharing itself raises the risk; countries where bedsharing is traditional have some of the lowest SIDS rates.",
+    "Families of Pakistani origin in Britain also show lower risk than white British families.",
+    "One expert adds that night waking is normal through a baby's first year, and supporting tired parents may help more than \"fixing\" the baby."
+  ],
+  "questions": [
+    {
+      "question": "Where do babies sleep in much of the world?",
+      "options": [
+        "Near their parents, often in the same room",
+        "In a separate room from their parents",
+        "Only in a hospital near medical staff",
+        "Outside the family home with other families"
+      ],
+      "answer": "Near their parents, often in the same room"
+    },
+    {
+      "question": "What different advice does the American Academy of Pediatrics give about room-sharing and bedsharing?",
+      "options": [
+        "It recommends room-sharing to lower SIDS risk but warns parents not to bedshare.",
+        "It recommends bedsharing to lower SIDS risk but warns parents to use separate rooms.",
+        "It recommends sleep training instead of both room-sharing and bedsharing.",
+        "It says room-sharing and bedsharing carry exactly the same safety risk."
+      ],
+      "answer": "It recommends room-sharing to lower SIDS risk but warns parents not to bedshare."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210222-the-unusual-ways-western-parents-raise-children"
+}

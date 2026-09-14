@@ -1,0 +1,40 @@
+{
+  "title": "The upstart company that wants to build the world's largest aircraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A startup called Radia is trying to build the WindRunner, which would be the largest aircraft in the world. Mark Lundstrom, an aerospace engineer, founded the Colorado company in 2016 after a 'eureka moment' about moving huge wind turbine blades. Offshore turbines use blades up to 100m (345ft), but onshore ones stay around 70m (230ft) because the blades are so hard to transport. Longer blades could double or triple the economically viable US land for wind farms, Lundstrom says, and might enable more than one million 'super' turbines worldwide by 2050. Radia has raised over $150m (£110m) and hired experienced suppliers such as Italy's Leonardo for the fuselage and Spain's Aernnova for the wing. The plane would measure 108m (356ft) long with an 80m (261ft) wingspan, carry three 80m blades or one 105m blade, and land on a 1,800m (6,000ft) unpaved runway. Still, no engine partner has been named, and aviation author Chris Pocock doubts it can work without more investment. Radia has only tested a small model in a wind tunnel; its first flight is planned by the end of the decade.",
+  "sentences": [
+    "A startup called Radia is trying to build the WindRunner, which would be the largest aircraft in the world.",
+    "Mark Lundstrom, an aerospace engineer, founded the Colorado company in 2016 after a 'eureka moment' about moving huge wind turbine blades.",
+    "Offshore turbines use blades up to 100m (345ft), but onshore ones stay around 70m (230ft) because the blades are so hard to transport.",
+    "Longer blades could double or triple the economically viable US land for wind farms, Lundstrom says, and might enable more than one million 'super' turbines worldwide by 2050.",
+    "Radia has raised over $150m (£110m) and hired experienced suppliers such as Italy's Leonardo for the fuselage and Spain's Aernnova for the wing.",
+    "The plane would measure 108m (356ft) long with an 80m (261ft) wingspan, carry three 80m blades or one 105m blade, and land on a 1,800m (6,000ft) unpaved runway.",
+    "Still, no engine partner has been named, and aviation author Chris Pocock doubts it can work without more investment.",
+    "Radia has only tested a small model in a wind tunnel; its first flight is planned by the end of the decade."
+  ],
+  "questions": [
+    {
+      "question": "What does Radia want the WindRunner to carry?",
+      "options": [
+        "Huge wind turbine blades",
+        "Passengers between major cities",
+        "Small cars and trucks",
+        "Fuel for offshore ships"
+      ],
+      "answer": "Huge wind turbine blades"
+    },
+    {
+      "question": "Why are onshore wind turbine blades usually shorter than offshore blades, according to the summary?",
+      "options": [
+        "They are too difficult to transport to remote land sites.",
+        "They produce less energy than offshore blades.",
+        "They must fit inside the WindRunner's payload bay.",
+        "They are made only by inexperienced suppliers."
+      ],
+      "answer": "They are too difficult to transport to remote land sites."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250729-windrunner-the-company-that-wants-to-build-the-worlds-largest-aircraft"
+}

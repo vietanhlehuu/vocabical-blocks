@@ -1,0 +1,43 @@
+{
+  "title": "'Wind theft': The mysterious effect plaguing wind farms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind farms can accidentally take each other's wind — a problem people call \"wind theft\". When spinning turbines pull energy from the air, they leave behind slower wind called a wake. For very large offshore farms, this wake can stretch more than 100km (62 miles) in certain weather. Studies suggest that a farm built upwind can cut a downwind farm's output by 10% or more. Norwegian lawyer Eirik Finserås says the name is misleading, since nobody owns the wind, but the effects are real. The issue is becoming urgent because offshore wind is expanding fast. The UK needs about three times more offshore capacity by 2030, which means thousands more turbines in crowded waters. A new research project at the University of Manchester, led by Pablo Ouro, will model how wakes could affect UK wind farms in 2030. Turbines are also growing — some blades now span more than 100m (328ft), about the length of a football pitch. Finserås warns that even small wake effects can upset investment plans and may cause a \"race to the water\". He recommends that countries cooperate and treat wind as a shared resource.",
+  "sentences": [
+    "Wind farms can accidentally take each other's wind — a problem people call \"wind theft\".",
+    "When spinning turbines pull energy from the air, they leave behind slower wind called a wake.",
+    "For very large offshore farms, this wake can stretch more than 100km (62 miles) in certain weather.",
+    "Studies suggest that a farm built upwind can cut a downwind farm's output by 10% or more.",
+    "Norwegian lawyer Eirik Finserås says the name is misleading, since nobody owns the wind, but the effects are real.",
+    "The issue is becoming urgent because offshore wind is expanding fast.",
+    "The UK needs about three times more offshore capacity by 2030, which means thousands more turbines in crowded waters.",
+    "A new research project at the University of Manchester, led by Pablo Ouro, will model how wakes could affect UK wind farms in 2030.",
+    "Turbines are also growing — some blades now span more than 100m (328ft), about the length of a football pitch.",
+    "Finserås warns that even small wake effects can upset investment plans and may cause a \"race to the water\".",
+    "He recommends that countries cooperate and treat wind as a shared resource."
+  ],
+  "questions": [
+    {
+      "question": "What happens to the wind behind a spinning turbine?",
+      "options": [
+        "It becomes slower.",
+        "It becomes stronger.",
+        "It changes into rain.",
+        "It stops the farm from making electricity."
+      ],
+      "answer": "It becomes slower."
+    },
+    {
+      "question": "Why is the wind theft problem becoming more urgent in offshore areas?",
+      "options": [
+        "Offshore wind is expanding quickly, putting more turbines close together.",
+        "Offshore wind farms are producing less electricity because the sea is warmer.",
+        "Countries are removing most offshore turbines before 2030.",
+        "The UK plans to stop using renewable electricity by 2030."
+      ],
+      "answer": "Offshore wind is expanding quickly, putting more turbines close together."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250506-renewable-energys-trouble-with-wind-theft"
+}

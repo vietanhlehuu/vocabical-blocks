@@ -1,0 +1,55 @@
+{
+  "title": "Weather makers: How microbes living in the clouds affect our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "High above our heads, clouds turn out to be floating habitats teeming with life — trillions of bacteria, fungi, viruses, and single-celled organisms riding the winds for hundreds or thousands of miles. The idea is older than you might think: Louis Pasteur demonstrated airborne germs back in 1860, though his contemporaries scoffed. Only in recent decades have aerobiologists, armed with drones and DNA sequencing, begun to map this aerobiome properly. Much of that work happens atop Puy de Dôme, an extinct volcano in central France where clouds regularly blanket the peak. There, Pierre Amato of the University of Clermont Auvergne has found up to 100,000 cells in every millimeter of cloud water, and his team has confidently identified more than 28,000 species of bacteria and over 2,600 species of fungi — after rejecting thousands of likely contaminants. Far from merely surviving, some microbes thrive there: comparisons of RNA to DNA suggest active growth, and Methylobacterium uses sunlight to break down organic carbon inside cloud droplets, perhaps a million tons worldwide each year. The aerobiome even shapes the weather. Biological molecules from fungi, algae, pollen, and bacteria — Pseudomonas above all — seed ice crystals in clouds, triggering rain, possibly in a cycle that benefits the plants the bacteria live on. There are caveats: scientists remain unsure why Pseudomonas is such an effective rainmaker, and the plant-bacteria-rain loop remains speculation. Sara Seager of MIT has even speculated that Venus's cooler clouds could once have sheltered microbial refugees. The sobering twist is human: clouds carry antibiotic resistance genes born of our own drug overuse and livestock farming. Resistant infections killed 700,000 people worldwide in 2014 and 1.27 million five years later. A 2023 survey found bacteria in clouds carrying 29 different kinds of resistance genes — up to nine per bacterium, and up to 10,000 genes per cubic meter of cloud — and Amato's team estimates 2.2 trillion trillion of them rain down each year.",
+  "sentences": [
+    "High above our heads, clouds turn out to be floating habitats teeming with life — trillions of bacteria, fungi, viruses, and single-celled organisms riding the winds for hundreds or thousands of miles.",
+    "The idea is older than you might think: Louis Pasteur demonstrated airborne germs back in 1860, though his contemporaries scoffed.",
+    "Only in recent decades have aerobiologists, armed with drones and DNA sequencing, begun to map this aerobiome properly.",
+    "Much of that work happens atop Puy de Dôme, an extinct volcano in central France where clouds regularly blanket the peak.",
+    "There, Pierre Amato of the University of Clermont Auvergne has found up to 100,000 cells in every millimeter of cloud water, and his team has confidently identified more than 28,000 species of bacteria and over 2,600 species of fungi — after rejecting thousands of likely contaminants.",
+    "Far from merely surviving, some microbes thrive there: comparisons of RNA to DNA suggest active growth, and Methylobacterium uses sunlight to break down organic carbon inside cloud droplets, perhaps a million tons worldwide each year.",
+    "The aerobiome even shapes the weather.",
+    "Biological molecules from fungi, algae, pollen, and bacteria — Pseudomonas above all — seed ice crystals in clouds, triggering rain, possibly in a cycle that benefits the plants the bacteria live on.",
+    "There are caveats: scientists remain unsure why Pseudomonas is such an effective rainmaker, and the plant-bacteria-rain loop remains speculation.",
+    "Sara Seager of MIT has even speculated that Venus's cooler clouds could once have sheltered microbial refugees.",
+    "The sobering twist is human: clouds carry antibiotic resistance genes born of our own drug overuse and livestock farming.",
+    "Resistant infections killed 700,000 people worldwide in 2014 and 1.27 million five years later.",
+    "A 2023 survey found bacteria in clouds carrying 29 different kinds of resistance genes — up to nine per bacterium, and up to 10,000 genes per cubic meter of cloud — and Amato's team estimates 2.2 trillion trillion of them rain down each year."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in clouds?",
+      "options": [
+        "Over 28,000 kinds of bacteria",
+        "Exactly 2.2 trillion trillion fungi",
+        "No living things",
+        "Only one kind of microbe"
+      ],
+      "answer": "Over 28,000 kinds of bacteria"
+    },
+    {
+      "question": "Why can some cloud bacteria help cause rain?",
+      "options": [
+        "They help ice form in clouds, which triggers rain.",
+        "They absorb all the sunlight above the clouds.",
+        "They turn every cloud directly into falling snow.",
+        "They remove the organic carbon that stops storms."
+      ],
+      "answer": "They help ice form in clouds, which triggers rain."
+    },
+    {
+      "question": "Which statement best reflects the scientists' qualification about the possible plant-bacteria-rain cycle?",
+      "options": [
+        "Bacteria may help seed ice and rain that benefits plants, but the cycle is still speculative and the reason for Pseudomonas's effectiveness is unclear.",
+        "Scientists have proved that plants send Pseudomonas into clouds to guarantee rainfall.",
+        "The cycle has been rejected because bacteria cannot grow or affect weather inside clouds.",
+        "Scientists know the cycle is caused only by sunlight and has no connection with ice formation."
+      ],
+      "answer": "Bacteria may help seed ice and rain that benefits plants, but the cycle is still speculative and the reason for Pseudomonas's effectiveness is unclear."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250610-the-microbes-that-thrive-in-the-clouds"
+}

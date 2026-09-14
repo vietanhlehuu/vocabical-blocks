@@ -1,0 +1,55 @@
+{
+  "title": "Can technology save you from a shark attack?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Shark bites in Australia doubled when researchers compared 2000–2015 with 1990–2000, even though fatalities have stayed fairly steady at around one per year. In Western Australia, 15 deaths since 2000 pushed the state government to offer an AUS$200 rebate, seen as controversial, toward the AUS$750 Shark Shield FREEDOM7 — one of the only repellents independently tested by scientists. That trial, reported in PLoS ONE in 2016, found the device repelled white sharks in South Africa 90% of the time, but only out to about 1m. The Shark Shield exploits the ampullae of Lorenzini, sensory organs around a shark's snout that detect the faint electric fields prey emit; a strong artificial field overloads them. Carl Meyer of the Hawaii Institute of Marine Biology agrees electrical repellents hold the greatest potential, but notes many products cover barely a meter: hardly enough to shroud your whole body. Alternatives fare worse. Magnetic fields from wristbands like Sharkbanz fade within centimeters. Sharks hear poorly at the high frequencies of orca calls (and research suggests tiger sharks eat plenty of sea snakes anyway, undercutting camouflage claims). Chemical sprays like Anti-Shark 100 dissipate so fast you'd need to spot the shark coming, which as Blake Chapman points out doesn't buy much time against species that favor sneak attacks. Chapman argues no device can be entirely effective; a starving 3m to 5m great white, bull, or tiger shark almost certainly won't be deterred by anything we've discovered. Huveneers counters that South African trials showed sharks can and will abort attacks at very short range, though he cautions that devices proven for one place and activity — say, repelling white sharks from Cape Town surfers — might fail entirely for divers facing bull sharks in Sydney Harbour. For perspective, some estimates put the odds of being bitten off Perth at about one in 30 million — you're roughly 100 times more likely to be struck by lightning. Chapman's bottom line: education beats gadgets, but if a repellent gives people peace of mind to enjoy the ocean, it's already doing its job.",
+  "sentences": [
+    "Shark bites in Australia doubled when researchers compared 2000–2015 with 1990–2000, even though fatalities have stayed fairly steady at around one per year.",
+    "In Western Australia, 15 deaths since 2000 pushed the state government to offer an AUS$200 rebate, seen as controversial, toward the AUS$750 Shark Shield FREEDOM7 — one of the only repellents independently tested by scientists.",
+    "That trial, reported in PLoS ONE in 2016, found the device repelled white sharks in South Africa 90% of the time, but only out to about 1m.",
+    "The Shark Shield exploits the ampullae of Lorenzini, sensory organs around a shark's snout that detect the faint electric fields prey emit; a strong artificial field overloads them.",
+    "Carl Meyer of the Hawaii Institute of Marine Biology agrees electrical repellents hold the greatest potential, but notes many products cover barely a meter: hardly enough to shroud your whole body.",
+    "Alternatives fare worse.",
+    "Magnetic fields from wristbands like Sharkbanz fade within centimeters.",
+    "Sharks hear poorly at the high frequencies of orca calls (and research suggests tiger sharks eat plenty of sea snakes anyway, undercutting camouflage claims).",
+    "Chemical sprays like Anti-Shark 100 dissipate so fast you'd need to spot the shark coming, which as Blake Chapman points out doesn't buy much time against species that favor sneak attacks.",
+    "Chapman argues no device can be entirely effective; a starving 3m to 5m great white, bull, or tiger shark almost certainly won't be deterred by anything we've discovered.",
+    "Huveneers counters that South African trials showed sharks can and will abort attacks at very short range, though he cautions that devices proven for one place and activity — say, repelling white sharks from Cape Town surfers — might fail entirely for divers facing bull sharks in Sydney Harbour.",
+    "For perspective, some estimates put the odds of being bitten off Perth at about one in 30 million — you're roughly 100 times more likely to be struck by lightning.",
+    "Chapman's bottom line: education beats gadgets, but if a repellent gives people peace of mind to enjoy the ocean, it's already doing its job."
+  ],
+  "questions": [
+    {
+      "question": "What does the Shark Shield make?",
+      "options": [
+        "An electric field",
+        "A strong light",
+        "A chemical spray",
+        "A loud sound"
+      ],
+      "answer": "An electric field"
+    },
+    {
+      "question": "Why do sound devices that play killer whale calls often fail to keep sharks away?",
+      "options": [
+        "Sharks hear poorly at high frequencies",
+        "Sharks cannot hear any sounds underwater",
+        "The devices work only within one metre",
+        "The calls make sharks move closer to surfers"
+      ],
+      "answer": "Sharks hear poorly at high frequencies"
+    },
+    {
+      "question": "What important limitation does Huveneers identify about shark-repellent devices tested in one place and for one activity?",
+      "options": [
+        "A device effective against white sharks near Cape Town surfers may fail for divers facing bull sharks in Sydney Harbour",
+        "A device tested in South Africa will always work better than one tested in Australia",
+        "A device that works for surfers will protect every diver from every shark species",
+        "A device can be judged reliable only when it has been tested for at least ten years"
+      ],
+      "answer": "A device effective against white sharks near Cape Town surfers may fail for divers facing bull sharks in Sydney Harbour"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180228-can-technology-save-us-from-shark-attacks"
+}

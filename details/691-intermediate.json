@@ -1,0 +1,42 @@
+{
+  "title": "How aircraft conquered Antarctica",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Airplanes changed how humans explored Antarctica. On 20 December 1928, Australian pilot Sir George Hubert Wilkins took off from Deception Island in a Lockheed Vega designed by Jack Northrop. In a flight of almost 10 hours, filmed by two movie cameras, he and co-pilot Carl Ben Eielson crossed at least 1,000 miles (1,600km) of territory that had never been recorded. They also saw about 100,000sq miles (258,998sq km) of the continent from above. In November 1929, American explorer Richard Byrd flew to the South Pole, hoping to beat Wilkins, who was heading back to Antarctica. His plane struggled to climb over a giant ice wall, but an updraft lifted it over, and Byrd dropped the US flag at the pole. Later expeditions grew bigger; Operation Highjump in 1946 brought 13 ships, 33 aircraft, and 4,700 men. Aviation helped push countries toward science instead of war, leading to the Antarctic Treaty signed in 1959 by 12 nations, now 46. Flying is still risky, though. In 2019, a Chilean Air Force C-130 Hercules crashed, killing 38 passengers and crew, and its cause remains unknown.",
+  "sentences": [
+    "Airplanes changed how humans explored Antarctica.",
+    "On 20 December 1928, Australian pilot Sir George Hubert Wilkins took off from Deception Island in a Lockheed Vega designed by Jack Northrop.",
+    "In a flight of almost 10 hours, filmed by two movie cameras, he and co-pilot Carl Ben Eielson crossed at least 1,000 miles (1,600km) of territory that had never been recorded.",
+    "They also saw about 100,000sq miles (258,998sq km) of the continent from above.",
+    "In November 1929, American explorer Richard Byrd flew to the South Pole, hoping to beat Wilkins, who was heading back to Antarctica.",
+    "His plane struggled to climb over a giant ice wall, but an updraft lifted it over, and Byrd dropped the US flag at the pole.",
+    "Later expeditions grew bigger; Operation Highjump in 1946 brought 13 ships, 33 aircraft, and 4,700 men.",
+    "Aviation helped push countries toward science instead of war, leading to the Antarctic Treaty signed in 1959 by 12 nations, now 46.",
+    "Flying is still risky, though.",
+    "In 2019, a Chilean Air Force C-130 Hercules crashed, killing 38 passengers and crew, and its cause remains unknown."
+  ],
+  "questions": [
+    {
+      "question": "Who flew to the South Pole in November 1929?",
+      "options": [
+        "Richard Byrd",
+        "Sir George Hubert Wilkins",
+        "Victoria Auld",
+        "Carl Ben Eielson"
+      ],
+      "answer": "Richard Byrd"
+    },
+    {
+      "question": "What important result followed aviation's role in pushing countries toward science instead of war?",
+      "options": [
+        "The Antarctic Treaty was signed in 1959.",
+        "The Antarctic Treaty was signed in 1946.",
+        "Operation Highjump brought 12 ships to Antarctica.",
+        "The cause of the 2019 crash was known."
+      ],
+      "answer": "The Antarctic Treaty was signed in 1959."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210829-the-aircraft-that-opened-up-antarctica"
+}

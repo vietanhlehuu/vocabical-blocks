@@ -1,0 +1,41 @@
+{
+  "title": "The spotted lanternfly is ravaging the eastern US. Pet dogs are coming to the rescue",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The spotted lanternfly, an inch-long bug with scarlet underwings, is spreading across the eastern US and causing serious damage. It came from China and Vietnam, probably on imported goods, and was first found in the US in the 2010s. The insect eats the sap of more than 70 plant species and leaves behind a sticky substance called honeydew, which grows black mold that ruins fruit. In Pennsylvania alone, it already costs the logging and agriculture industry about $50m (£37m) a year, and that could rise tenfold. The bug has reached 19 states plus the District of Columbia, and it may reach California between 2027 and 2033. That state produces 95% of US wine exports, so the threat to the wine industry is real. Trained detection dogs are expensive, so a citizen-science program run with Virginia Tech and Texas Tech trains ordinary pet owners and their dogs instead. In tests, the pet dogs found egg masses 82% of the time in controlled trials and 61% in the field, and they can find up to three times more eggs than humans in thick plants. So far, 80 volunteer teams have passed the certification test.",
+  "sentences": [
+    "The spotted lanternfly, an inch-long bug with scarlet underwings, is spreading across the eastern US and causing serious damage.",
+    "It came from China and Vietnam, probably on imported goods, and was first found in the US in the 2010s.",
+    "The insect eats the sap of more than 70 plant species and leaves behind a sticky substance called honeydew, which grows black mold that ruins fruit.",
+    "In Pennsylvania alone, it already costs the logging and agriculture industry about $50m (£37m) a year, and that could rise tenfold.",
+    "The bug has reached 19 states plus the District of Columbia, and it may reach California between 2027 and 2033.",
+    "That state produces 95% of US wine exports, so the threat to the wine industry is real.",
+    "Trained detection dogs are expensive, so a citizen-science program run with Virginia Tech and Texas Tech trains ordinary pet owners and their dogs instead.",
+    "In tests, the pet dogs found egg masses 82% of the time in controlled trials and 61% in the field, and they can find up to three times more eggs than humans in thick plants.",
+    "So far, 80 volunteer teams have passed the certification test."
+  ],
+  "questions": [
+    {
+      "question": "What can trained pet dogs find?",
+      "options": [
+        "Groups of spotted lanternfly eggs",
+        "The plants' sap",
+        "The black mold",
+        "Grape fields"
+      ],
+      "answer": "Groups of spotted lanternfly eggs"
+    },
+    {
+      "question": "Why could California's wine industry face a serious threat from the spotted lanternfly?",
+      "options": [
+        "The state produces 95% of US wine exports, and the bug may reach it between 2027 and 2033.",
+        "The state has the largest number of spotted lanternflies in the eastern US.",
+        "The bug can live only in California's grape fields.",
+        "California has no programs to train dogs to find the bug's eggs."
+      ],
+      "answer": "The state produces 95% of US wine exports, and the bug may reach it between 2027 and 2033."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260727-the-spotted-lanternfly-is-ravaging-the-eastern-us-pet-dogs-are-coming-to-the-rescue"
+}

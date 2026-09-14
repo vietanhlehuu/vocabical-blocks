@@ -1,0 +1,57 @@
+{
+  "title": "Interoception: The inner sense driving your thoughts",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2005, on day 29 of a 600-mile (966km) canoe journey across the Canadian subarctic, 17-year-old Alex Messenger was mauled by a 600lb (272kg) grizzly bear, and his body reacted before his conscious mind caught up. That gap between bodily signal and awareness sits at the heart of interoception: our ability to perceive internal signals such as heartbeat, breath, hunger, or gut sensations. Researchers including Jennifer Murphy, Sahib Khalsa, Sarah Garfinkel, and Anil Seth argue this sense may profoundly influence emotion, decision-making, and even our very sense of self, though many mechanisms remain untested. The field traces back to William James's 1884 claim that emotions are born of the body. Yet appraisal theories since added that interpretation in context matters: the same racing heart reads as terror before a bear, excitement on a date. Evidence is suggestive rather than settled. Garfinkel found people spot fearful faces more easily during systole, when the heart contracts. A 2023 Stanford study using optogenetic pacemakers raised mice's heart rates. The result was anxiety-like behavior, but only in risky contexts, exactly as appraisal theory predicts, though Seth cautions this doesn't prove the mice felt anxiety. Measurement remains a stubborn obstacle; roughly 40% of people can't consciously perceive their heartbeat. Still, hedge fund traders with keener heartbeat perception made more profitable decisions and had longer careers, without demonstrated causation. Real applications are already emerging from the lab. Khalsa's vibrating swallowable capsule probes gut sensitivity in anorexia nervosa, while Garfinkel and Critchley's Adie therapy significantly lowered anxiety in autistic adults after a randomized controlled trial. Seth goes further, framing the self as \"interoceptive inference\": the brain's predictions about the body, with emotions as variations on feeling good or bad. Meditation might help you tune in, he suggests, though obsessing over every sensation could backfire.",
+  "sentences": [
+    "In 2005, on day 29 of a 600-mile (966km) canoe journey across the Canadian subarctic, 17-year-old Alex Messenger was mauled by a 600lb (272kg) grizzly bear, and his body reacted before his conscious mind caught up.",
+    "That gap between bodily signal and awareness sits at the heart of interoception: our ability to perceive internal signals such as heartbeat, breath, hunger, or gut sensations.",
+    "Researchers including Jennifer Murphy, Sahib Khalsa, Sarah Garfinkel, and Anil Seth argue this sense may profoundly influence emotion, decision-making, and even our very sense of self, though many mechanisms remain untested.",
+    "The field traces back to William James's 1884 claim that emotions are born of the body.",
+    "Yet appraisal theories since added that interpretation in context matters: the same racing heart reads as terror before a bear, excitement on a date.",
+    "Evidence is suggestive rather than settled.",
+    "Garfinkel found people spot fearful faces more easily during systole, when the heart contracts.",
+    "A 2023 Stanford study using optogenetic pacemakers raised mice's heart rates.",
+    "The result was anxiety-like behavior, but only in risky contexts, exactly as appraisal theory predicts, though Seth cautions this doesn't prove the mice felt anxiety.",
+    "Measurement remains a stubborn obstacle; roughly 40% of people can't consciously perceive their heartbeat.",
+    "Still, hedge fund traders with keener heartbeat perception made more profitable decisions and had longer careers, without demonstrated causation.",
+    "Real applications are already emerging from the lab.",
+    "Khalsa's vibrating swallowable capsule probes gut sensitivity in anorexia nervosa, while Garfinkel and Critchley's Adie therapy significantly lowered anxiety in autistic adults after a randomized controlled trial.",
+    "Seth goes further, framing the self as \"interoceptive inference\": the brain's predictions about the body, with emotions as variations on feeling good or bad.",
+    "Meditation might help you tune in, he suggests, though obsessing over every sensation could backfire."
+  ],
+  "questions": [
+    {
+      "question": "What does interoception mean?",
+      "options": [
+        "Feeling signals from inside your body",
+        "Predicting what will happen in the future",
+        "Understanding what other people are thinking",
+        "Controlling every movement of your body"
+      ],
+      "answer": "Feeling signals from inside your body"
+    },
+    {
+      "question": "What did the 2023 Stanford study find about mice with faster heart rates?",
+      "options": [
+        "They acted more anxiously, but only in risky situations",
+        "They became calmer in every situation",
+        "They showed anxiety even when there was no risk",
+        "They made more profitable decisions than human traders"
+      ],
+      "answer": "They acted more anxiously, but only in risky situations"
+    },
+    {
+      "question": "Which conclusion best reflects the article's overall view of interoception and emotion?",
+      "options": [
+        "Interoception may influence emotion, but context matters and the evidence does not yet establish every mechanism or causal link",
+        "Interoception completely determines emotion, regardless of the situation",
+        "Body signals have no meaningful connection with emotion or decision-making",
+        "The reported studies prove that mice and humans consciously feel every change in their bodies"
+      ],
+      "answer": "Interoception may influence emotion, but context matters and the evidence does not yet establish every mechanism or causal link"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240322-interoception-the-mysterious-inner-sense-driving-your-emotions"
+}

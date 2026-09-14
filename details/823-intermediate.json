@@ -1,0 +1,43 @@
+{
+  "title": "Why the world is running out of sand",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sand is the world's second most consumed natural resource after water, but the planet is running out of it. People use around 50 billion tonnes of sand and gravel each year, enough to cover the entire United Kingdom. The problem isn't supply but type: desert sand has been eroded by wind into smooth, rounded grains that can't lock together in concrete, so builders need the angular sand from riverbeds, lakes, and shorelines. Demand comes mostly from rapid urbanization. Since 1950, the world's urban population has more than quadrupled to about 4.2 billion, and the United Nations expects another 2.5 billion city dwellers within three decades. India's construction sand use has more than tripled since 2000, and Dubai, which sits beside a desert, imports sand from Australia. This hunger for sand carries a heavy price. Ocean dredging has damaged coral reefs, marine habitats, and fishermen's livelihoods. Vietnam's Mekong Delta, home to 20 million people, is losing land partly because miners strip its sand faster than the river can replace it. Criminal gangs have entered the trade too; sand mafias in India have injured hundreds and killed dozens, while activists in Mexico and elsewhere have been murdered. Researchers are now testing replacements like fly ash and shredded plastic, but experts say far better management is needed.",
+  "sentences": [
+    "Sand is the world's second most consumed natural resource after water, but the planet is running out of it.",
+    "People use around 50 billion tonnes of sand and gravel each year, enough to cover the entire United Kingdom.",
+    "The problem isn't supply but type: desert sand has been eroded by wind into smooth, rounded grains that can't lock together in concrete, so builders need the angular sand from riverbeds, lakes, and shorelines.",
+    "Demand comes mostly from rapid urbanization.",
+    "Since 1950, the world's urban population has more than quadrupled to about 4.2 billion, and the United Nations expects another 2.5 billion city dwellers within three decades.",
+    "India's construction sand use has more than tripled since 2000, and Dubai, which sits beside a desert, imports sand from Australia.",
+    "This hunger for sand carries a heavy price.",
+    "Ocean dredging has damaged coral reefs, marine habitats, and fishermen's livelihoods.",
+    "Vietnam's Mekong Delta, home to 20 million people, is losing land partly because miners strip its sand faster than the river can replace it.",
+    "Criminal gangs have entered the trade too; sand mafias in India have injured hundreds and killed dozens, while activists in Mexico and elsewhere have been murdered.",
+    "Researchers are now testing replacements like fly ash and shredded plastic, but experts say far better management is needed."
+  ],
+  "questions": [
+    {
+      "question": "Which natural resource is used more than sand?",
+      "options": [
+        "Water",
+        "Wood",
+        "Oil",
+        "Coal"
+      ],
+      "answer": "Water"
+    },
+    {
+      "question": "Why is desert sand generally unsuitable for making concrete?",
+      "options": [
+        "Its grains are too smooth and round to lock together",
+        "It contains too much water to mix with cement",
+        "Its grains are too sharp and angular for concrete",
+        "It is too heavy for builders to transport"
+      ],
+      "answer": "Its grains are too smooth and round to lock together"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20191108-why-the-world-is-running-out-of-sand"
+}

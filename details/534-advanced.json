@@ -1,0 +1,54 @@
+{
+  "title": "The high cost of an El Niño in 2023",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists have confirmed that an El Niño pattern began in June 2023, set off by a vast body of warm water drifting across the tropical Pacific toward South America. Forecasters expect it to strengthen into winter, and Emily Becker put the odds of a strong event at its peak at 56%, with about an 84% chance of at least a moderate one. Combined with rising emissions, scientists give a 66% chance the world breaks through the 1.5C warming limit at least one year between now and 2027. The economic stakes are large. Researchers at Dartmouth College estimate an El Niño starting in 2023 could cost the global economy as much as $3.4tn (£2.7tn) over the following five years, and they project $84tn (£68tn) in losses this century as climate change makes the events more frequent and stronger. After the strong events of 1982-83 and 1997-98, US GDP was 3% lower half a decade later than it otherwise would have been — a hit of roughly $699bn (£565bn) if repeated today — while coastal Peru and Indonesia suffered 10% drops. Co-author Justin Mankin stresses that El Niño is not simply a shock economies quickly recover from; productivity stays depressed for much longer than the year after. The weather effects hinge on strength. Canada and the northern US typically see warmer, drier winters, while the southern states and Gulf coast turn wetter. David DeWitt of NOAA's Climate Prediction Center warns that when rain arrives fast on drought-parched ground, it can trigger devastating mudslides in California, where 98% of homeowners don't hold flood insurance. El Niño usually trims Atlantic hurricanes but can boost Pacific ones, and during the 2015-2016 event outbreaks of mosquito- and rodent-borne diseases grew between 2.5%-28% more intense. Tim Lenton of the University of Exeter notes that every 0.1C of avoided warming saves 140 million people from unprecedented heat — current policies point toward 2.7C of warming, which could leave two billion people exposed.",
+  "sentences": [
+    "Scientists have confirmed that an El Niño pattern began in June 2023, set off by a vast body of warm water drifting across the tropical Pacific toward South America.",
+    "Forecasters expect it to strengthen into winter, and Emily Becker put the odds of a strong event at its peak at 56%, with about an 84% chance of at least a moderate one.",
+    "Combined with rising emissions, scientists give a 66% chance the world breaks through the 1.5C warming limit at least one year between now and 2027.",
+    "The economic stakes are large.",
+    "Researchers at Dartmouth College estimate an El Niño starting in 2023 could cost the global economy as much as $3.4tn (£2.7tn) over the following five years, and they project $84tn (£68tn) in losses this century as climate change makes the events more frequent and stronger.",
+    "After the strong events of 1982-83 and 1997-98, US GDP was 3% lower half a decade later than it otherwise would have been — a hit of roughly $699bn (£565bn) if repeated today — while coastal Peru and Indonesia suffered 10% drops.",
+    "Co-author Justin Mankin stresses that El Niño is not simply a shock economies quickly recover from; productivity stays depressed for much longer than the year after.",
+    "The weather effects hinge on strength.",
+    "Canada and the northern US typically see warmer, drier winters, while the southern states and Gulf coast turn wetter.",
+    "David DeWitt of NOAA's Climate Prediction Center warns that when rain arrives fast on drought-parched ground, it can trigger devastating mudslides in California, where 98% of homeowners don't hold flood insurance.",
+    "El Niño usually trims Atlantic hurricanes but can boost Pacific ones, and during the 2015-2016 event outbreaks of mosquito- and rodent-borne diseases grew between 2.5%-28% more intense.",
+    "Tim Lenton of the University of Exeter notes that every 0.1C of avoided warming saves 140 million people from unprecedented heat — current policies point toward 2.7C of warming, which could leave two billion people exposed."
+  ],
+  "questions": [
+    {
+      "question": "What weather may the southern US have during an El Niño winter?",
+      "options": [
+        "More rain and floods",
+        "A warmer, drier winter",
+        "Fewer storms and no rain",
+        "No change in the weather"
+      ],
+      "answer": "More rain and floods"
+    },
+    {
+      "question": "Why can El Niño rain cause mudslides in California?",
+      "options": [
+        "The rain falls slowly on already wet ground.",
+        "The rain may arrive quickly after years of drought.",
+        "The rain freezes and expands inside the hills.",
+        "The rain makes Atlantic hurricanes move inland."
+      ],
+      "answer": "The rain may arrive quickly after years of drought."
+    },
+    {
+      "question": "Which statement best captures the broader implications described for a strong El Niño in a warming world?",
+      "options": [
+        "Economic damage may last beyond one year, while climate change could make future events more frequent and costly.",
+        "Economic damage ends after one year, even when El Niño events become stronger.",
+        "Climate change is expected to prevent strong El Niño events and reduce their economic effects.",
+        "Strong El Niño events mainly affect weather and have little connection with long-term human risks."
+      ],
+      "answer": "Economic damage may last beyond one year, while climate change could make future events more frequent and costly."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230525-what-will-an-el-nino-in-2023-mean-for-you"
+}

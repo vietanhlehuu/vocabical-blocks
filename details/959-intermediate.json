@@ -1,0 +1,42 @@
+{
+  "title": "Time lords: The clocks that rule our world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern clocks are so exact that the best one loses only a second every 300 million years. These atomic clocks, invented about 60 years ago, use caesium atoms and microwaves to measure time. A clock at NIST in Boulder, Colorado holds the record; a clock at the National Physical Laboratory in England comes second, losing one second every 138 million years. Almost everyone uses these clocks without knowing it — they keep GPS and TV broadcasts working correctly. But sharing time information can go wrong. In June 2013, Reuters released trading data 15 milliseconds early because of a timing error, leading to $28 million of transactions by robot traders. Trader clocks can also differ slightly, and some traders use those differences to make money. GPS signals can even be jammed with devices costing about £20. So NPL now sells precise time through a private underground cable network, like a utility. Future clocks using strontium and visible light may be far more accurate still.",
+  "sentences": [
+    "Modern clocks are so exact that the best one loses only a second every 300 million years.",
+    "These atomic clocks, invented about 60 years ago, use caesium atoms and microwaves to measure time.",
+    "A clock at NIST in Boulder, Colorado holds the record; a clock at the National Physical Laboratory in England comes second, losing one second every 138 million years.",
+    "Almost everyone uses these clocks without knowing it — they keep GPS and TV broadcasts working correctly.",
+    "But sharing time information can go wrong.",
+    "In June 2013, Reuters released trading data 15 milliseconds early because of a timing error, leading to $28 million of transactions by robot traders.",
+    "Trader clocks can also differ slightly, and some traders use those differences to make money.",
+    "GPS signals can even be jammed with devices costing about £20.",
+    "So NPL now sells precise time through a private underground cable network, like a utility.",
+    "Future clocks using strontium and visible light may be far more accurate still."
+  ],
+  "questions": [
+    {
+      "question": "What did robots do after trading data was sent 15 milliseconds early?",
+      "options": [
+        "They made $28 million of trades.",
+        "They delayed GPS signals.",
+        "They built new atomic clocks.",
+        "They found oil under the ground."
+      ],
+      "answer": "They made $28 million of trades."
+    },
+    {
+      "question": "Why can slight differences between trader clocks help some traders make money?",
+      "options": [
+        "They can exploit differences in the timing of information.",
+        "They can make GPS signals stronger.",
+        "They can prevent all trading data from being shared.",
+        "They can make atomic clocks lose more time."
+      ],
+      "answer": "They can exploit differences in the timing of information."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20150218-the-clocks-that-rule-our-world"
+}

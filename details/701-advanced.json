@@ -1,0 +1,55 @@
+{
+  "title": "How to cool a city struggling with heatwaves",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tokyo staged the 2020 Olympic and Paralympic Games at the hottest time of year, something no Japanese Summer Games had faced before, since the 1964 Games ran in mid-October. The stakes were real: in 2019, Japan reportedly saw 162 deaths from suspected heat-related illnesses after an extreme heatwave, and in 2018 record temperatures sent thousands of people to the hospital and were declared a natural disaster by the country's weather agency. Some of Tokyo's fixes flopped. About 300kg of artificial snow sprayed over 2,000 seats at the Sea Forest Waterway kept spectators amused but left the temperature pinned at a steady 25.1C. Other measures worked better. Solar-blocking paint first developed by NASA can lower pavement heat by up to 8C, and the Japan National Stadium was built with more wood than most modern architecture, partly to reduce heat absorbed by metal, with a shape planned to move air through it. Air conditioning posed its own problem: Michiyo Kakegawa of Soka University points out that HCFC refrigerants can trap up to 1,810 times more heat in the atmosphere than carbon dioxide. Takasago Thermal Engineering's Swirling Induction system at Ariake Arena pushes cool air in a spiral along the floor, cutting the energy needed to cool a room by up to 40%, and solar panel roofs point toward a future goal of \"zero energy buildings.\" Misting towers cool venues and even the horses, though they run continuously and use roughly 600-800ml of water per minute, adding to the environmental impact. The most contested call was moving the marathon and race walk to Sapporo, 517 miles (832km) north and on average 5C cooler, almost certainly a response to Doha 2019, where 40% of marathon runners dropped out. Tokyo governor Yuriko Koike called it \"a decision without an agreement,\" and runner Ayuko Suzuki worried it took away some home advantage, arguing the race would have been fine in Tokyo with proper preparation, such as cooling athletes' palms. Weathernews' Kazuo Asada stresses individual caution: jumping from a cold air-conditioned room into scorching heat can shock the body and lead to heat stroke, so he advises placing palms or the soles of the feet in cool water. As more cities face heatwaves, Tokyo's lesson may be simple: preparation is key.",
+  "sentences": [
+    "Tokyo staged the 2020 Olympic and Paralympic Games at the hottest time of year, something no Japanese Summer Games had faced before, since the 1964 Games ran in mid-October.",
+    "The stakes were real: in 2019, Japan reportedly saw 162 deaths from suspected heat-related illnesses after an extreme heatwave, and in 2018 record temperatures sent thousands of people to the hospital and were declared a natural disaster by the country's weather agency.",
+    "Some of Tokyo's fixes flopped.",
+    "About 300kg of artificial snow sprayed over 2,000 seats at the Sea Forest Waterway kept spectators amused but left the temperature pinned at a steady 25.1C.",
+    "Other measures worked better.",
+    "Solar-blocking paint first developed by NASA can lower pavement heat by up to 8C, and the Japan National Stadium was built with more wood than most modern architecture, partly to reduce heat absorbed by metal, with a shape planned to move air through it.",
+    "Air conditioning posed its own problem: Michiyo Kakegawa of Soka University points out that HCFC refrigerants can trap up to 1,810 times more heat in the atmosphere than carbon dioxide.",
+    "Takasago Thermal Engineering's Swirling Induction system at Ariake Arena pushes cool air in a spiral along the floor, cutting the energy needed to cool a room by up to 40%, and solar panel roofs point toward a future goal of \"zero energy buildings.\"",
+    "Misting towers cool venues and even the horses, though they run continuously and use roughly 600-800ml of water per minute, adding to the environmental impact.",
+    "The most contested call was moving the marathon and race walk to Sapporo, 517 miles (832km) north and on average 5C cooler, almost certainly a response to Doha 2019, where 40% of marathon runners dropped out.",
+    "Tokyo governor Yuriko Koike called it \"a decision without an agreement,\" and runner Ayuko Suzuki worried it took away some home advantage, arguing the race would have been fine in Tokyo with proper preparation, such as cooling athletes' palms.",
+    "Weathernews' Kazuo Asada stresses individual caution: jumping from a cold air-conditioned room into scorching heat can shock the body and lead to heat stroke, so he advises placing palms or the soles of the feet in cool water.",
+    "As more cities face heatwaves, Tokyo's lesson may be simple: preparation is key."
+  ],
+  "questions": [
+    {
+      "question": "How much cooler can special paint make hot pavement?",
+      "options": [
+        "Up to 8C cooler",
+        "Exactly 25.1C cooler",
+        "About 40C cooler",
+        "Only 1C cooler"
+      ],
+      "answer": "Up to 8C cooler"
+    },
+    {
+      "question": "Why were the marathon and race walk moved from Tokyo to Sapporo for the Olympics?",
+      "options": [
+        "Sapporo is, on average, 5C cooler",
+        "Sapporo has much more artificial snow",
+        "Tokyo had no stadium for these events",
+        "The events were canceled after the Doha championships"
+      ],
+      "answer": "Sapporo is, on average, 5C cooler"
+    },
+    {
+      "question": "What broader lesson does Tokyo's response to Olympic heat suggest as more cities face heatwaves?",
+      "options": [
+        "Preparation is key, including both planned measures and individual caution",
+        "A single cooling invention can solve every heat problem",
+        "Moving all outdoor events is always the best solution",
+        "Environmental costs should be ignored during major sporting events"
+      ],
+      "answer": "Preparation is key, including both planned measures and individual caution"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210728-how-tokyo-is-cooling-down-for-the-olympics"
+}

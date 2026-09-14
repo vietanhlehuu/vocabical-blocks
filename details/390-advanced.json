@@ -1,0 +1,55 @@
+{
+  "title": "Plastic-choked rivers in Ecuador are being cleared with conveyor belts",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Plastic bottles, sports balls, and what look like toy-pram wheels drift down the San Pedro River through Quito, Ecuador, bound for the Pacific Ocean. Before they get there, a floating barrier called the Azure system cuts their journey short. Built by the start-up Ichthion, the boom stretches across the surface and extends just 60cm (2ft) down, letting fish and other organisms pass underneath while the current funnels debris to one bank, where an operator guides it onto a mobile conveyor belt feeding containers on shore. The design can stop around 80 tonnes of plastic per day, though the most taken from this stretch has been 1.5 tonnes — roughly the weight of a female hippopotamus. Research suggests rivers carry up to 80% of ocean-bound plastic. Founder Inty Grønneberg insists extraction isn't enough: his team documents everything it collects to trace whether pollution comes from factories or failing municipal systems, and it's training an AI to classify plastics automatically, with upstream drone images planned next. Co-founder Yessica Benavides stresses community involvement through clean-up days, awareness campaigns, and local hiring. Not everyone is convinced clean-up tech is the answer. Win Cowger of the Moore Institute for Plastic Pollution Research worries that widespread barriers could block the sediments and organic matter coastal ecosystems rely on, and he points to greenwashing claims — clean-up promoted so producers can keep making plastic. Jordyn Wolfand of the University of Portland, who evaluated over 40 systems, found no single best approach, though placing them farther upstream tends to help. Cost matters, too: the Netherlands' Bubble Barrier gathers about 80kg (176lb) dry weight of plastic a month in Amsterdam but can cost tens of thousands of dollars yearly to run, whereas Azure was built to be cheap, with one shared mobile belt switched on briefly. Ecuador's crisis is worsened by imports — between 2018 and 2022 the country took in over 48,000 tonnes of plastic waste from 42 countries, mainly the United States. Grønneberg and Cowger land in the same place: reducing production and consumption of plastic is the real solution.",
+  "sentences": [
+    "Plastic bottles, sports balls, and what look like toy-pram wheels drift down the San Pedro River through Quito, Ecuador, bound for the Pacific Ocean.",
+    "Before they get there, a floating barrier called the Azure system cuts their journey short.",
+    "Built by the start-up Ichthion, the boom stretches across the surface and extends just 60cm (2ft) down, letting fish and other organisms pass underneath while the current funnels debris to one bank, where an operator guides it onto a mobile conveyor belt feeding containers on shore.",
+    "The design can stop around 80 tonnes of plastic per day, though the most taken from this stretch has been 1.5 tonnes — roughly the weight of a female hippopotamus.",
+    "Research suggests rivers carry up to 80% of ocean-bound plastic.",
+    "Founder Inty Grønneberg insists extraction isn't enough: his team documents everything it collects to trace whether pollution comes from factories or failing municipal systems, and it's training an AI to classify plastics automatically, with upstream drone images planned next.",
+    "Co-founder Yessica Benavides stresses community involvement through clean-up days, awareness campaigns, and local hiring.",
+    "Not everyone is convinced clean-up tech is the answer.",
+    "Win Cowger of the Moore Institute for Plastic Pollution Research worries that widespread barriers could block the sediments and organic matter coastal ecosystems rely on, and he points to greenwashing claims — clean-up promoted so producers can keep making plastic.",
+    "Jordyn Wolfand of the University of Portland, who evaluated over 40 systems, found no single best approach, though placing them farther upstream tends to help.",
+    "Cost matters, too: the Netherlands' Bubble Barrier gathers about 80kg (176lb) dry weight of plastic a month in Amsterdam but can cost tens of thousands of dollars yearly to run, whereas Azure was built to be cheap, with one shared mobile belt switched on briefly.",
+    "Ecuador's crisis is worsened by imports — between 2018 and 2022 the country took in over 48,000 tonnes of plastic waste from 42 countries, mainly the United States.",
+    "Grønneberg and Cowger land in the same place: reducing production and consumption of plastic is the real solution."
+  ],
+  "questions": [
+    {
+      "question": "What does the floating barrier stop and collect?",
+      "options": [
+        "Plastic and other trash",
+        "Fish and other river animals",
+        "Clean water for nearby homes",
+        "Boats traveling to the Pacific Ocean"
+      ],
+      "answer": "Plastic and other trash"
+    },
+    {
+      "question": "Why does Ichthion record the waste it collects?",
+      "options": [
+        "To measure the river's water level",
+        "To find where the garbage comes from and help fix the problem",
+        "To decide which fish can live under the barrier",
+        "To calculate how much the conveyor belt costs"
+      ],
+      "answer": "To find where the garbage comes from and help fix the problem"
+    },
+    {
+      "question": "Which statement best reflects the summaries' overall conclusion about river clean-up technology?",
+      "options": [
+        "River barriers alone will solve the world's plastic pollution problem.",
+        "Clean-up technology is useless because plastic cannot be collected from rivers.",
+        "Clean-up systems can help, but reducing plastic production and consumption is the real solution.",
+        "The best system is always the cheapest one, regardless of the river site."
+      ],
+      "answer": "Clean-up systems can help, but reducing plastic production and consumption is the real solution."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240419-ecuadors-conveyor-belt-to-clear-river-plastic"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "The problem of thinking in straight lines",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We are taught from childhood to reason in straight lines, and that habit runs deeper than we realize. Consider a schoolbook question: if Jane pays £5 for 10 grapefruits, how many does £50 buy? Most of us answer 100 without hesitation, scaling input and output in lockstep. Linear relationships — where a fixed change in one quantity always produces a fixed change in another — describe parts of the world. At a fixed exchange rate, £100 converts to NZ$200; doubling the pounds doubles the dollars. Converting Celsius to Fahrenheit is also linear, though not directly proportional: a rise of 5C is always a rise of 9F no matter where you start. The trouble comes from overfamiliarity. Because linearity feels so natural, we impose it on systems that don't obey it. Bank balances and debts grow exponentially — interest accrues on interest — yet linearity bias leads us to underestimate how quickly those sums balloon. That cuts both ways: saving looks less appealing while taking on debt looks more attractive than it should. Research has found that individuals with higher linearity bias carry higher debt-to-income ratios. The classroom itself deserves much of the blame. In \"pseudo-linearity\" problems, students are told sprinter Laura runs 100m (328ft) in 13 seconds, then asked how long 1km (3,280ft) takes her. There's no way to know from the information given, yet most students scale up by ten and answer 130 seconds — a time that would smash the 1km world record of two minutes and 11 seconds, since no athlete can hold top 100m pace for a full kilometer. Artificial intelligence has absorbed the same habit: ChatGPT answered that nine towels need nine hours to dry because three take three hours, though on a long enough line they dry in parallel. The writer argues this matters beyond math class. Emergent phenomena — wetness arising from molecules of H2O that aren't individually wet, snowflakes forming intricate fractals — show that whole systems exceed the sum of their parts. Living in a nonlinear world while thinking in straight lines means our predictions can be way off the mark and our plans can blow up in our faces, often without our noticing.",
+  "sentences": [
+    "We are taught from childhood to reason in straight lines, and that habit runs deeper than we realize.",
+    "Consider a schoolbook question: if Jane pays £5 for 10 grapefruits, how many does £50 buy?",
+    "Most of us answer 100 without hesitation, scaling input and output in lockstep.",
+    "Linear relationships — where a fixed change in one quantity always produces a fixed change in another — describe parts of the world.",
+    "At a fixed exchange rate, £100 converts to NZ$200; doubling the pounds doubles the dollars.",
+    "Converting Celsius to Fahrenheit is also linear, though not directly proportional: a rise of 5C is always a rise of 9F no matter where you start.",
+    "The trouble comes from overfamiliarity.",
+    "Because linearity feels so natural, we impose it on systems that don't obey it.",
+    "Bank balances and debts grow exponentially — interest accrues on interest — yet linearity bias leads us to underestimate how quickly those sums balloon.",
+    "That cuts both ways: saving looks less appealing while taking on debt looks more attractive than it should.",
+    "Research has found that individuals with higher linearity bias carry higher debt-to-income ratios.",
+    "The classroom itself deserves much of the blame.",
+    "In \"pseudo-linearity\" problems, students are told sprinter Laura runs 100m (328ft) in 13 seconds, then asked how long 1km (3,280ft) takes her.",
+    "There's no way to know from the information given, yet most students scale up by ten and answer 130 seconds — a time that would smash the 1km world record of two minutes and 11 seconds, since no athlete can hold top 100m pace for a full kilometer.",
+    "Artificial intelligence has absorbed the same habit: ChatGPT answered that nine towels need nine hours to dry because three take three hours, though on a long enough line they dry in parallel.",
+    "The writer argues this matters beyond math class.",
+    "Emergent phenomena — wetness arising from molecules of H2O that aren't individually wet, snowflakes forming intricate fractals — show that whole systems exceed the sum of their parts.",
+    "Living in a nonlinear world while thinking in straight lines means our predictions can be way off the mark and our plans can blow up in our faces, often without our noticing."
+  ],
+  "questions": [
+    {
+      "question": "In the example, what can £5 buy?",
+      "options": [
+        "10 grapefruits",
+        "50 grapefruits",
+        "100 grapefruits",
+        "3 grapefruits"
+      ],
+      "answer": "10 grapefruits"
+    },
+    {
+      "question": "Why can people underestimate how quickly money in a bank account or debt changes?",
+      "options": [
+        "Because banks always change their exchange rates",
+        "Because people assume that money disappears at night",
+        "Because interest builds on interest",
+        "Because debt grows only when people spend cash"
+      ],
+      "answer": "Because interest builds on interest"
+    },
+    {
+      "question": "What does the Laura running problem show about linearity bias and the limits of the information given?",
+      "options": [
+        "It shows that a runner's 1km time can always be calculated by multiplying the 100m time by ten.",
+        "It shows that students may apply linear scaling even when the data are insufficient, producing a result that conflicts with the physical reality of a full-kilometre race.",
+        "It shows that the 1km world record is based on the assumption that athletes run every distance at the same speed.",
+        "It shows that students have enough information to predict Laura's exact 1km time, but usually choose the wrong unit."
+      ],
+      "answer": "It shows that students may apply linear scaling even when the data are insufficient, producing a result that conflicts with the physical reality of a full-kilometre race."
+    }
+  ],
+  "level": "advanced",
+  "source_url": null
+}

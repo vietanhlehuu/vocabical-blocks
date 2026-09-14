@@ -1,0 +1,42 @@
+{
+  "title": "Is water always the best choice on a hot day?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We're told to drink six to eight glasses of fluid a day, and water seems like the obvious pick — it has no sugar and no calories. But experts say the best drink depends on who you are and what you're doing. When you sweat, you lose both water and salt. If you replace only the water, your body gets rid of some of it as urine. That's why milk can actually hydrate you better than water: it contains salt and lactose, a natural sugar that helps your gut absorb water. Coconut water works well too. Sugary drinks are different — in the short term they can dehydrate you, because water moves into the intestines to digest them. Sports drinks with electrolytes do help athletes who sweat heavily over long periods, but Sophie Killer, a performance nutrition consultant, says the rest of us don't need them, since they contain carbs we don't burn sitting at a desk. Studies show one in five people are dehydrated in a given week. Her simple advice: drink water with a meal, so your body absorbs it slowly instead of sending it straight to the bladder.",
+  "sentences": [
+    "We're told to drink six to eight glasses of fluid a day, and water seems like the obvious pick — it has no sugar and no calories.",
+    "But experts say the best drink depends on who you are and what you're doing.",
+    "When you sweat, you lose both water and salt.",
+    "If you replace only the water, your body gets rid of some of it as urine.",
+    "That's why milk can actually hydrate you better than water: it contains salt and lactose, a natural sugar that helps your gut absorb water.",
+    "Coconut water works well too.",
+    "Sugary drinks are different — in the short term they can dehydrate you, because water moves into the intestines to digest them.",
+    "Sports drinks with electrolytes do help athletes who sweat heavily over long periods, but Sophie Killer, a performance nutrition consultant, says the rest of us don't need them, since they contain carbs we don't burn sitting at a desk.",
+    "Studies show one in five people are dehydrated in a given week.",
+    "Her simple advice: drink water with a meal, so your body absorbs it slowly instead of sending it straight to the bladder."
+  ],
+  "questions": [
+    {
+      "question": "Who may need sports drinks?",
+      "options": [
+        "Athletes who sweat a lot.",
+        "Everyone who drinks six to eight glasses a day.",
+        "People who never sweat on hot days.",
+        "Only people who drink tea or coffee."
+      ],
+      "answer": "Athletes who sweat a lot."
+    },
+    {
+      "question": "Why can milk hydrate you better than plain water after you sweat?",
+      "options": [
+        "It contains salt and lactose, which help the gut absorb water.",
+        "It contains no calories, so the body keeps all its water.",
+        "It makes people sweat more, replacing water automatically.",
+        "It sends water straight to the bladder for faster absorption."
+      ],
+      "answer": "It contains salt and lactose, which help the gut absorb water."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210802-is-water-always-the-best-choice-on-a-hot-day"
+}

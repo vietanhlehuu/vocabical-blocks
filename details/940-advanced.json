@@ -1,0 +1,56 @@
+{
+  "title": "How airline pilots beat jet lag",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Jet lag is the result of a disruption to the circadian rhythm — our internal clocks are not set to 24 hours, and exposure to light at the wrong time desynchronizes the sleep schedule from that clock. Aircraft speed makes it worse: the time-zone changes come too rapidly for the body to follow. Pilots and flight attendants take the hit day after day, and they are not immune. Erin E Flynn-Evans of Nasa's fatigue countermeasures group points out that pilots suffer like anyone else but typically get education sessions on managing rest, and most airlines operate fatigue risk management programs that even let pilots call in 'fatigued' rather than fly unsafely. Her core advice hinges on direction of travel. Flying east, start waking early for several days beforehand with bright lights, then avoid light on travel day (sunglasses help), and sleep with curtains open on arrival. Flying west, do the opposite: stay up late, chase evening light, and soak up all the light you can on the plane. Timing matters relative to the zone you left — flying Los Angeles to New York, keep your watch on LA time and avoid bright light before 3am LA time. Stephen Landells of Balpa adds plenty of water, light meals at sensible times, and no caffeine or other stimulants. Mark Vanhoenacker swears by an '11am rule', 20-minute naps with an alarm, exercise, and finding somewhere green on his first day. Nasa's team estimates adaptation takes about a day per time zone; Vanhoenacker has trimmed it to roughly two hours per time zone per day — about three days for a six-hour shift. But full adjustment rarely happens. A DLR Institute of Aerospace Medicine study of 12 pilots on 11-hour round trips between Dusseldorf and Atlanta found some pilots were so tired on return flights that their fatigue was said to affect their performance, and some crew turn to prescription sleeping pills like Ambien — not banned by the FAA, though regulations govern how long they must wait before flying. Flight attendant Betty Thesky warns passengers against overmedicating or mixing sleeping pills with alcohol, which can lead to behavior they never remember but always regret.",
+  "sentences": [
+    "Jet lag is the result of a disruption to the circadian rhythm — our internal clocks are not set to 24 hours, and exposure to light at the wrong time desynchronizes the sleep schedule from that clock.",
+    "Aircraft speed makes it worse: the time-zone changes come too rapidly for the body to follow.",
+    "Pilots and flight attendants take the hit day after day, and they are not immune.",
+    "Erin E Flynn-Evans of Nasa's fatigue countermeasures group points out that pilots suffer like anyone else but typically get education sessions on managing rest, and most airlines operate fatigue risk management programs that even let pilots call in 'fatigued' rather than fly unsafely.",
+    "Her core advice hinges on direction of travel.",
+    "Flying east, start waking early for several days beforehand with bright lights, then avoid light on travel day (sunglasses help), and sleep with curtains open on arrival.",
+    "Flying west, do the opposite: stay up late, chase evening light, and soak up all the light you can on the plane.",
+    "Timing matters relative to the zone you left — flying Los Angeles to New York, keep your watch on LA time and avoid bright light before 3am LA time.",
+    "Stephen Landells of Balpa adds plenty of water, light meals at sensible times, and no caffeine or other stimulants.",
+    "Mark Vanhoenacker swears by an '11am rule', 20-minute naps with an alarm, exercise, and finding somewhere green on his first day.",
+    "Nasa's team estimates adaptation takes about a day per time zone; Vanhoenacker has trimmed it to roughly two hours per time zone per day — about three days for a six-hour shift.",
+    "But full adjustment rarely happens.",
+    "A DLR Institute of Aerospace Medicine study of 12 pilots on 11-hour round trips between Dusseldorf and Atlanta found some pilots were so tired on return flights that their fatigue was said to affect their performance, and some crew turn to prescription sleeping pills like Ambien — not banned by the FAA, though regulations govern how long they must wait before flying.",
+    "Flight attendant Betty Thesky warns passengers against overmedicating or mixing sleeping pills with alcohol, which can lead to behavior they never remember but always regret."
+  ],
+  "questions": [
+    {
+      "question": "About how long does it take to adjust to jet lag for each time zone crossed?",
+      "options": [
+        "About one hour",
+        "About one day",
+        "About one week",
+        "About one month"
+      ],
+      "answer": "About one day"
+    },
+    {
+      "question": "According to Erin E Flynn-Evans, how does the direction of a flight affect adjustment to jet lag?",
+      "options": [
+        "People usually adjust more easily when flying west than when flying east.",
+        "People usually adjust more easily when flying east than when flying west.",
+        "The direction of travel has no effect on adjustment.",
+        "People adjust equally well only when they fly north or south."
+      ],
+      "answer": "People usually adjust more easily when flying west than when flying east."
+    },
+    {
+      "question": "What does the advanced summary suggest about the relationship between estimated adaptation time and full adjustment to the new time zone?",
+      "options": [
+        "A shorter estimated adjustment time guarantees that full adjustment has occurred.",
+        "Estimated adjustment time concerns basic adaptation, but full adjustment often does not occur.",
+        "Full adjustment always occurs before travelers begin the return flight.",
+        "The summary rejects all estimates because jet lag ends immediately after landing."
+      ],
+      "answer": "Estimated adjustment time concerns basic adaptation, but full adjustment often does not occur."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160314-how-airline-pilots-beat-jet-lag"
+}

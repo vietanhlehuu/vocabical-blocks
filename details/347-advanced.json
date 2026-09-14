@@ -1,0 +1,47 @@
+{
+  "title": "Elite athletes face appalling online abuse. This Games, the Paris Olympics is trying to shield them from it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The 2024 Summer Olympics is expected to generate more than half a billion social media posts — a volume that would take close to 16 years to read at one second per post — and amid the cheering sits hate, coordinated harassment, and threats of violence aimed at upwards of 15,000 athletes and 2,000 officials. To shield them, the IOC has deployed Threat Matrix, an AI system built on large language models that goes beyond simple word filters: it uses sentiment analysis to catch sarcasm, reads how images and emojis shift meaning, and navigates nuance across more than 35 languages in partnership with Facebook, Instagram, TikTok and X. It categorizes abusive posts and flags them to human reviewers — \"the AI does most of the heavy lifting, but human triage is critical,\" says Kirsty Burrows, head of the IOC's Safe Sport Unit — after which a rapid response team may support the victim, request takedowns, or alert law enforcement, ideally before the athlete ever sees the abuse. The stakes are real: Sloane Stephens received over 2,000 abusive messages after one match, an abusive hashtag about figure skater Zhu Yi drew over 200 million views on Weibo within hours of her fall at the 2022 Games, and research led by Loughborough University's Emily Hayday, covering more than 240,000 tweets posted within 72 hours of trigger events, documented psychological and physical harm, including one athlete's suicide. Yet neither Burrows nor Hayday treats AI as sufficient: platforms sometimes can't remove less extreme abuse because of free speech concerns, many sports organizations still have no systems for handling abuse, tennis governing bodies and the NCAA have adopted or explored Threat Matrix, and the IOC pairs the tool with a mindful social media course — part of what Burrows calls a holistic effort to foster psychologically safe environments.",
+  "sentences": [
+    "The 2024 Summer Olympics is expected to generate more than half a billion social media posts — a volume that would take close to 16 years to read at one second per post — and amid the cheering sits hate, coordinated harassment, and threats of violence aimed at upwards of 15,000 athletes and 2,000 officials.",
+    "To shield them, the IOC has deployed Threat Matrix, an AI system built on large language models that goes beyond simple word filters: it uses sentiment analysis to catch sarcasm, reads how images and emojis shift meaning, and navigates nuance across more than 35 languages in partnership with Facebook, Instagram, TikTok and X.",
+    "It categorizes abusive posts and flags them to human reviewers — \"the AI does most of the heavy lifting, but human triage is critical,\" says Kirsty Burrows, head of the IOC's Safe Sport Unit — after which a rapid response team may support the victim, request takedowns, or alert law enforcement, ideally before the athlete ever sees the abuse.",
+    "The stakes are real: Sloane Stephens received over 2,000 abusive messages after one match, an abusive hashtag about figure skater Zhu Yi drew over 200 million views on Weibo within hours of her fall at the 2022 Games, and research led by Loughborough University's Emily Hayday, covering more than 240,000 tweets posted within 72 hours of trigger events, documented psychological and physical harm, including one athlete's suicide.",
+    "Yet neither Burrows nor Hayday treats AI as sufficient: platforms sometimes can't remove less extreme abuse because of free speech concerns, many sports organizations still have no systems for handling abuse, tennis governing bodies and the NCAA have adopted or explored Threat Matrix, and the IOC pairs the tool with a mindful social media course — part of what Burrows calls a holistic effort to foster psychologically safe environments."
+  ],
+  "questions": [
+    {
+      "question": "What does Threat Matrix do when it finds a bad post?",
+      "options": [
+        "The IOC ignores the post.",
+        "People check the post.",
+        "The athlete must answer the post.",
+        "The system sends every post to the police."
+      ],
+      "answer": "People check the post."
+    },
+    {
+      "question": "Why does the IOC work with human reviewers after Threat Matrix flags abusive posts?",
+      "options": [
+        "To check the posts and decide what help or action is needed.",
+        "To translate every post into English for all athletes.",
+        "To stop athletes from using social media during the Games.",
+        "To replace the rapid response team with an AI system."
+      ],
+      "answer": "To check the posts and decide what help or action is needed."
+    },
+    {
+      "question": "Which statement best captures why the IOC combines Threat Matrix with human action and wider organizational support?",
+      "options": [
+        "AI can identify and sort abuse, but human judgment and broader support are still needed because AI alone cannot handle every case.",
+        "The IOC believes human reviewers are no longer useful once AI reads 35 languages.",
+        "Threat Matrix is used mainly to increase the number of social media posts about the Olympics.",
+        "The IOC avoids working with online platforms because free speech rules make abuse impossible to remove."
+      ],
+      "answer": "AI can identify and sort abuse, but human judgment and broader support are still needed because AI alone cannot handle every case."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240731-the-ai-tool-protecting-olympians-from-cyberbullies"
+}

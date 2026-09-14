@@ -1,0 +1,57 @@
+{
+  "title": "How did the last Neanderthals live?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The last Neanderthals may have clung on longer in Gibraltar than almost anywhere else. Four caves at the southern tip of the Iberian peninsula hold evidence of their presence, and Gorham's cave has been excavated yearly by Clive Finlayson, his wife Geraldine, and son Stewart. Sediment layers show occupation on and off for more than 100,000 years, with one layer dated between 24,000 and 33,000 years ago — among the last known traces of the species anywhere. Gibraltar's steep cliffs preserved what rising seas submerged elsewhere, and Unesco granted the site world heritage status in 2016. What the caves reveal is a species far removed from the old brutish stereotype. We share 99.5% of our DNA with Neanderthals, and everyone outside Africa still carries some of theirs. The cave's remains show they exploited seafood and marine mammals, hunted or scavenged woolly mammoths, rhinos, deer, and ibex, and left behind bones from over 150 bird species. Cut marks concentrated on wing bones suggest they harvested feathers — mostly black ones — possibly wearing them as decorative capes, which points to symbolic thinking once thought uniquely human. A 2014 wall marking dubbed the \"Neanderthal hash tag,\" whose deepest groove required 60 strokes of a stone tool, was the first evidence of Neanderthal art, followed by 64,000-year-old paintings attributed to them in Spain in 2018. A 2013 study of the hyoid bone suggested their speech worked like ours. They also taught us something: Marie Soressi's team found that deer-rib bone tools, common at Neanderthal sites from roughly 40,000 to 60,000 years ago, later appeared where only modern humans lived — potentially the first thing transmitted from Neanderthals to us. Yet differences mattered. John Stewart notes they underused small game like rabbits, lacking our nets and traps, while Chris Stringer explains that repeated climate swings kept them from building diversity, leaving the final populations small and inbred. A 2019 study led by Anna Degioanni proposed that declining fertility may have hastened their decline — a \"point of no return,\" as Finlayson puts it. Still, they are not entirely gone: large parts of their genome live on in us.",
+  "sentences": [
+    "The last Neanderthals may have clung on longer in Gibraltar than almost anywhere else.",
+    "Four caves at the southern tip of the Iberian peninsula hold evidence of their presence, and Gorham's cave has been excavated yearly by Clive Finlayson, his wife Geraldine, and son Stewart.",
+    "Sediment layers show occupation on and off for more than 100,000 years, with one layer dated between 24,000 and 33,000 years ago — among the last known traces of the species anywhere.",
+    "Gibraltar's steep cliffs preserved what rising seas submerged elsewhere, and Unesco granted the site world heritage status in 2016.",
+    "What the caves reveal is a species far removed from the old brutish stereotype.",
+    "We share 99.5% of our DNA with Neanderthals, and everyone outside Africa still carries some of theirs.",
+    "The cave's remains show they exploited seafood and marine mammals, hunted or scavenged woolly mammoths, rhinos, deer, and ibex, and left behind bones from over 150 bird species.",
+    "Cut marks concentrated on wing bones suggest they harvested feathers — mostly black ones — possibly wearing them as decorative capes, which points to symbolic thinking once thought uniquely human.",
+    "A 2014 wall marking dubbed the \"Neanderthal hash tag,\" whose deepest groove required 60 strokes of a stone tool, was the first evidence of Neanderthal art, followed by 64,000-year-old paintings attributed to them in Spain in 2018.",
+    "A 2013 study of the hyoid bone suggested their speech worked like ours.",
+    "They also taught us something: Marie Soressi's team found that deer-rib bone tools, common at Neanderthal sites from roughly 40,000 to 60,000 years ago, later appeared where only modern humans lived — potentially the first thing transmitted from Neanderthals to us.",
+    "Yet differences mattered.",
+    "John Stewart notes they underused small game like rabbits, lacking our nets and traps, while Chris Stringer explains that repeated climate swings kept them from building diversity, leaving the final populations small and inbred.",
+    "A 2019 study led by Anna Degioanni proposed that declining fertility may have hastened their decline — a \"point of no return,\" as Finlayson puts it.",
+    "Still, they are not entirely gone: large parts of their genome live on in us."
+  ],
+  "questions": [
+    {
+      "question": "Where did the last Neanderthals live?",
+      "options": [
+        "In caves in Gibraltar",
+        "On islands near Africa",
+        "In forests in Asia",
+        "On the coast of Australia"
+      ],
+      "answer": "In caves in Gibraltar"
+    },
+    {
+      "question": "Why do scientists think Neanderthals collected black feathers?",
+      "options": [
+        "To use them as food",
+        "To decorate themselves, perhaps in a feathered cape",
+        "To build traps for mammoths",
+        "To keep birds from entering the caves"
+      ],
+      "answer": "To decorate themselves, perhaps in a feathered cape"
+    },
+    {
+      "question": "Which conclusion best combines the evidence of Neanderthal abilities with the evidence about why their final populations declined?",
+      "options": [
+        "They showed symbolic thinking and passed some cultural practices to modern humans, but small, inbred populations were vulnerable to climate shifts and declining fertility.",
+        "They were biologically and culturally unlike modern humans, and their population grew until it moved out of Gibraltar.",
+        "Their artistic behavior proves that climate changes had no meaningful effect on their survival.",
+        "Their disappearance was caused mainly by a lack of access to seafood and large animals."
+      ],
+      "answer": "They showed symbolic thinking and passed some cultural practices to modern humans, but small, inbred populations were vulnerable to climate shifts and declining fertility."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200128-how-did-the-last-neanderthals-live"
+}

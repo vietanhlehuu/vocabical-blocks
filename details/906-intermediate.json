@@ -1,0 +1,44 @@
+{
+  "title": "What it's like to live in Nasa's new spacecraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa's new Orion spacecraft will carry four astronauts, but life inside won't be comfortable. The capsule is \"really cramped,\" according to Steve Bowen, a former submarine commander who has flown on three Space Shuttle missions. He is helping engineers settle the final interior design and controls. Orion looks much like the Apollo spacecraft that carried three astronauts to the Moon, but missions in Orion are planned for at least three weeks, and there is no getting off. On the early flights, astronauts will have just nine cubic meters (316 cubic feet) for working, sleeping, exercising, and relaxing, plus a galley and a toilet. Bowen doesn't think the tight space is prohibitive — people have lived in confined places before — but nobody finds it too spacious. Safety matters, too. One big criticism of the Space Shuttle was the lack of any escape system, made horribly apparent when Challenger broke apart after liftoff in 1986, killing all seven crew members. Orion, launching on Nasa's giant SLS rocket, will carry a small escape rocket to drag the capsule away if the launcher fails. An abort system test is coming up in the next few months. Coming home, Orion will splash down in the ocean after entering the atmosphere at about 11km/s (6.8mps) under parachutes. The capsule is so heavy that helicopters can't lift it, so the crew may have to wait inside before getting out — and Bowen says getting seasick is a real possibility.",
+  "sentences": [
+    "Nasa's new Orion spacecraft will carry four astronauts, but life inside won't be comfortable.",
+    "The capsule is \"really cramped,\" according to Steve Bowen, a former submarine commander who has flown on three Space Shuttle missions.",
+    "He is helping engineers settle the final interior design and controls.",
+    "Orion looks much like the Apollo spacecraft that carried three astronauts to the Moon, but missions in Orion are planned for at least three weeks, and there is no getting off.",
+    "On the early flights, astronauts will have just nine cubic meters (316 cubic feet) for working, sleeping, exercising, and relaxing, plus a galley and a toilet.",
+    "Bowen doesn't think the tight space is prohibitive — people have lived in confined places before — but nobody finds it too spacious.",
+    "Safety matters, too.",
+    "One big criticism of the Space Shuttle was the lack of any escape system, made horribly apparent when Challenger broke apart after liftoff in 1986, killing all seven crew members.",
+    "Orion, launching on Nasa's giant SLS rocket, will carry a small escape rocket to drag the capsule away if the launcher fails.",
+    "An abort system test is coming up in the next few months.",
+    "Coming home, Orion will splash down in the ocean after entering the atmosphere at about 11km/s (6.8mps) under parachutes.",
+    "The capsule is so heavy that helicopters can't lift it, so the crew may have to wait inside before getting out — and Bowen says getting seasick is a real possibility."
+  ],
+  "questions": [
+    {
+      "question": "How many astronauts will Orion carry into space?",
+      "options": [
+        "Four astronauts",
+        "Three astronauts",
+        "Six astronauts",
+        "Two astronauts"
+      ],
+      "answer": "Four astronauts"
+    },
+    {
+      "question": "Why will Orion carry a small escape rocket?",
+      "options": [
+        "To help the capsule land more slowly in the ocean",
+        "To pull the capsule away if the launcher fails",
+        "To give the astronauts more room inside the capsule",
+        "To lift the heavy capsule onto a helicopter"
+      ],
+      "answer": "To pull the capsule away if the launcher fails"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180425-inside-the-cramped-confines-of-nasas-new-spacecraft"
+}

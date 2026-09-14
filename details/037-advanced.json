@@ -1,0 +1,50 @@
+{
+  "title": "'They were competing for supremacy': Which is the oldest English accent?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When BBC journalists Molly Gorman and William Park set out to settle whose accent is older — her northern-flavored East Midlands speech or his Suffolk drawl — they unearthed a history that upends England's usual assumptions about prestige. The south's Received Pronunciation, spoken by the King and once called \"BBC English\", carries social status today, yet the story of English is one of layer upon layer: Angles and Saxons arriving in the 5th and 6th Centuries, then Jutes, Danes, Friesians, and Vikings, each leaving regional fingerprints before the Norman invasion of 1066 folded in French. Linguists like Natalie Braber, Chris Montgomery, and Danielle Turton explain how the printing press of 1476 froze spellings that had tracked pronunciation, and how the Great Vowel Shift between the 12th and 18th Centuries scrambled vowels unevenly across the country. Crucially, the foot/strut split shows the south branched off from the 17th Century onward — meaning the northern short \"oo\" is, as Turton puts it, absolutely the original. Even Received Pronunciation didn't exist until the 18th Century, and Richard III likely spoke with a Yorkshire accent. Old sounds survive elsewhere too: rhotic \"r\"s live on in American, Irish, and Scottish English, and American English has even kept older words like \"sidewalk\" that British English let go, while parts of East Anglia preserve older vowel distinctions in pairs like \"road\" and \"rowed\". Yet bias persists: studies show northern accents have been stigmatized since the 14th Century, rated lower on status traits though higher on warmth, affecting housing and job prospects. Montgomery's verdict: no accent is simply the oldest — different places guarded different linguistic fossils.",
+  "sentences": [
+    "When BBC journalists Molly Gorman and William Park set out to settle whose accent is older — her northern-flavored East Midlands speech or his Suffolk drawl — they unearthed a history that upends England's usual assumptions about prestige.",
+    "The south's Received Pronunciation, spoken by the King and once called \"BBC English\", carries social status today, yet the story of English is one of layer upon layer: Angles and Saxons arriving in the 5th and 6th Centuries, then Jutes, Danes, Friesians, and Vikings, each leaving regional fingerprints before the Norman invasion of 1066 folded in French.",
+    "Linguists like Natalie Braber, Chris Montgomery, and Danielle Turton explain how the printing press of 1476 froze spellings that had tracked pronunciation, and how the Great Vowel Shift between the 12th and 18th Centuries scrambled vowels unevenly across the country.",
+    "Crucially, the foot/strut split shows the south branched off from the 17th Century onward — meaning the northern short \"oo\" is, as Turton puts it, absolutely the original.",
+    "Even Received Pronunciation didn't exist until the 18th Century, and Richard III likely spoke with a Yorkshire accent.",
+    "Old sounds survive elsewhere too: rhotic \"r\"s live on in American, Irish, and Scottish English, and American English has even kept older words like \"sidewalk\" that British English let go, while parts of East Anglia preserve older vowel distinctions in pairs like \"road\" and \"rowed\".",
+    "Yet bias persists: studies show northern accents have been stigmatized since the 14th Century, rated lower on status traits though higher on warmth, affecting housing and job prospects.",
+    "Montgomery's verdict: no accent is simply the oldest — different places guarded different linguistic fossils."
+  ],
+  "questions": [
+    {
+      "question": "How do people in the north say “bath”?",
+      "options": [
+        "With a short “a” sound",
+        "With a long “ah” sound",
+        "With an “uh” sound",
+        "With a short “oo” sound"
+      ],
+      "answer": "With a short “a” sound"
+    },
+    {
+      "question": "Why is it difficult to decide which regional accent is older?",
+      "options": [
+        "Different regions preserved different ancient sounds",
+        "All regions adopted exactly the same pronunciation",
+        "The printing press removed every old pronunciation",
+        "French influence affected only the northern regions"
+      ],
+      "answer": "Different regions preserved different ancient sounds"
+    },
+    {
+      "question": "What does the foot/strut split suggest about the relationship between southern prestige and linguistic age?",
+      "options": [
+        "The prestigious southern accent is newer in this feature, while the northern pronunciation preserves the original sound",
+        "The prestigious southern accent is the oldest because the King uses it",
+        "The northern pronunciation is newer because it kept an “oo” sound",
+        "Both pronunciations developed at the same time during the Norman invasion"
+      ],
+      "answer": "The prestigious southern accent is newer in this feature, while the northern pronunciation preserves the original sound"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260708-which-is-the-oldest-english-accent"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Time lords: The clocks that rule our world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Time-keeping has reached astonishing precision: the best atomic clock, at the National Institute of Standards and Technology in Boulder, Colorado, loses just one second every 300 million years, edging out the National Physical Laboratory's clock in Teddington, England, which slips one second every 138 million years. Steven Jefferts of NIST credits cooling the device to liquid nitrogen temperatures to minimize tiny errors — though it is room-sized and serves mainly to calibrate other clocks. Such precision quietly underpins daily life: atomic clocks tune broadcast frequencies and make GPS possible, since location depends on measuring minuscule signal delays from satellites. When timing goes wrong, money moves fast — in June 2013, Reuters released trading data 15 milliseconds early due to a glitch, triggering $28 million of transactions by automated traders. Leon Lobo of NPL notes that in high-frequency trading, institutional clocks drift apart below the microsecond level, letting some traders exploit discrepancies, and GPS-based corrections are vulnerable to £20 jammers — sometimes used innocently by delivery drivers hiding detours. NPL's answer is a 'dark network,' wiring clients directly to its atomic clocks so that time arrives like electricity or broadband. Within a decade, strontium optical clocks excited by visible light may be accurate enough to have barely drifted since the Big Bang. Raising such a clock by a centimeter shifts its frequency, turning it into a gravity meter that could probe for underground oil or gas. Jefferts adds that any unexplained drift in frequency might even suggest the laws of physics themselves are changing.",
+  "sentences": [
+    "Time-keeping has reached astonishing precision: the best atomic clock, at the National Institute of Standards and Technology in Boulder, Colorado, loses just one second every 300 million years, edging out the National Physical Laboratory's clock in Teddington, England, which slips one second every 138 million years.",
+    "Steven Jefferts of NIST credits cooling the device to liquid nitrogen temperatures to minimize tiny errors — though it is room-sized and serves mainly to calibrate other clocks.",
+    "Such precision quietly underpins daily life: atomic clocks tune broadcast frequencies and make GPS possible, since location depends on measuring minuscule signal delays from satellites.",
+    "When timing goes wrong, money moves fast — in June 2013, Reuters released trading data 15 milliseconds early due to a glitch, triggering $28 million of transactions by automated traders.",
+    "Leon Lobo of NPL notes that in high-frequency trading, institutional clocks drift apart below the microsecond level, letting some traders exploit discrepancies, and GPS-based corrections are vulnerable to £20 jammers — sometimes used innocently by delivery drivers hiding detours.",
+    "NPL's answer is a 'dark network,' wiring clients directly to its atomic clocks so that time arrives like electricity or broadband.",
+    "Within a decade, strontium optical clocks excited by visible light may be accurate enough to have barely drifted since the Big Bang.",
+    "Raising such a clock by a centimeter shifts its frequency, turning it into a gravity meter that could probe for underground oil or gas.",
+    "Jefferts adds that any unexplained drift in frequency might even suggest the laws of physics themselves are changing."
+  ],
+  "questions": [
+    {
+      "question": "What did robots do after trading data was sent 15 milliseconds early?",
+      "options": [
+        "They made $28 million of trades.",
+        "They delayed GPS signals.",
+        "They built new atomic clocks.",
+        "They found oil under the ground."
+      ],
+      "answer": "They made $28 million of trades."
+    },
+    {
+      "question": "Why can slight differences between trader clocks help some traders make money?",
+      "options": [
+        "They can exploit differences in the timing of information.",
+        "They can make GPS signals stronger.",
+        "They can prevent all trading data from being shared.",
+        "They can make atomic clocks lose more time."
+      ],
+      "answer": "They can exploit differences in the timing of information."
+    },
+    {
+      "question": "Why could raising a strontium optical clock by just one centimeter turn it into a gravity meter?",
+      "options": [
+        "Its temperature would reveal the laws of physics.",
+        "Its frequency would shift with the change in height.",
+        "Its signals would become strong enough to jam GPS.",
+        "Its accuracy would immediately decline by one second."
+      ],
+      "answer": "Its frequency would shift with the change in height."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150218-the-clocks-that-rule-our-world"
+}

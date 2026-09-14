@@ -1,0 +1,42 @@
+{
+  "title": "Why Saturn's moons have been so hard to find",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronomers keep finding new moons around Saturn. In May this year, a team led by Edward Ashton of the Academia Sinica Institute of Astronomy and Astrophysics in Taiwan announced 62 new discoveries. That raised Saturn's confirmed count to 145, passing Jupiter as the planet with the most known moons. The work took more than two years with a telescope on Mauna Kea in Hawaii, even though four spacecraft have already visited Saturn. Why did these moons stay hidden so long? Early astronomers such as Christiaan Huygens, who found Titan in 1655, mostly saw large moons on predictable orbits. The new finds are small irregular moons that move on tilted, stretched paths and reflect little light. Digital camera sensors changed the hunt in the 1990s and 2000s, and a newer method called \"shift stack\" let researchers combine many images to reveal faint dots. Weeks after the announcement, the scientists fixed an orbit problem and added one more moon, bringing the total to 146. Scientists believe many of these moons are pieces from old collisions, so studying them may explain how the Solar System formed.",
+  "sentences": [
+    "Astronomers keep finding new moons around Saturn.",
+    "In May this year, a team led by Edward Ashton of the Academia Sinica Institute of Astronomy and Astrophysics in Taiwan announced 62 new discoveries.",
+    "That raised Saturn's confirmed count to 145, passing Jupiter as the planet with the most known moons.",
+    "The work took more than two years with a telescope on Mauna Kea in Hawaii, even though four spacecraft have already visited Saturn.",
+    "Why did these moons stay hidden so long?",
+    "Early astronomers such as Christiaan Huygens, who found Titan in 1655, mostly saw large moons on predictable orbits.",
+    "The new finds are small irregular moons that move on tilted, stretched paths and reflect little light.",
+    "Digital camera sensors changed the hunt in the 1990s and 2000s, and a newer method called \"shift stack\" let researchers combine many images to reveal faint dots.",
+    "Weeks after the announcement, the scientists fixed an orbit problem and added one more moon, bringing the total to 146.",
+    "Scientists believe many of these moons are pieces from old collisions, so studying them may explain how the Solar System formed."
+  ],
+  "questions": [
+    {
+      "question": "What is Saturn's current total number of moons?",
+      "options": [
+        "145",
+        "146",
+        "62",
+        "more than 350"
+      ],
+      "answer": "146"
+    },
+    {
+      "question": "Why were many of Saturn's new moons difficult for earlier astronomers to see?",
+      "options": [
+        "They were small, dim, and moved on irregular orbits.",
+        "They were larger than Mercury and moved around the equator.",
+        "They were hidden by Saturn's four visiting spacecraft.",
+        "They appeared only during the short month of May."
+      ],
+      "answer": "They were small, dim, and moved on irregular orbits."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230703-why-saturns-moons-have-remained-hidden-from-view"
+}

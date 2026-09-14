@@ -1,0 +1,43 @@
+{
+  "title": "The quest that discovered thousands of new species",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In December 1872, a Royal Navy ship called HMS Challenger left Portsmouth, England, on a voyage that would help create a new science. Over 1,250 days, it traveled 68,000 nautical miles (125,900km) around the world, led by Captain George Nares and chief scientist Charles Wyville Thomson. On board were five scientists, an official artist, 21 naval officers, and 216 crew members. The ship's small steam engine mainly powered the dredging equipment, so most of the journey was under sail. The crew made 362 soundings, lowering weighted lines to measure depth while dredges pulled up mud and animals from the seafloor. Everywhere the ship stopped, it found new species, and the total reached into the thousands. In March 1875, near Guam, one sounding measured 4,475 fathoms (26,850ft or 8.1km), the deepest point in the ocean discovered so far, now called Challenger Deep. Challenger returned home in May 1876 with only around 140 crew members; deaths and desertions had taken their toll. Turning everything into scientific reports took 23 years and filled 50 volumes. Today the voyage matters more than ever. Its specimens and readings come from about 150 years ago, before there was any plastic in the ocean, so scientists can compare them with modern samples as rising carbon dioxide makes seawater more acidic.",
+  "sentences": [
+    "In December 1872, a Royal Navy ship called HMS Challenger left Portsmouth, England, on a voyage that would help create a new science.",
+    "Over 1,250 days, it traveled 68,000 nautical miles (125,900km) around the world, led by Captain George Nares and chief scientist Charles Wyville Thomson.",
+    "On board were five scientists, an official artist, 21 naval officers, and 216 crew members.",
+    "The ship's small steam engine mainly powered the dredging equipment, so most of the journey was under sail.",
+    "The crew made 362 soundings, lowering weighted lines to measure depth while dredges pulled up mud and animals from the seafloor.",
+    "Everywhere the ship stopped, it found new species, and the total reached into the thousands.",
+    "In March 1875, near Guam, one sounding measured 4,475 fathoms (26,850ft or 8.1km), the deepest point in the ocean discovered so far, now called Challenger Deep.",
+    "Challenger returned home in May 1876 with only around 140 crew members; deaths and desertions had taken their toll.",
+    "Turning everything into scientific reports took 23 years and filled 50 volumes.",
+    "Today the voyage matters more than ever.",
+    "Its specimens and readings come from about 150 years ago, before there was any plastic in the ocean, so scientists can compare them with modern samples as rising carbon dioxide makes seawater more acidic."
+  ],
+  "questions": [
+    {
+      "question": "How long did HMS Challenger's trip take?",
+      "options": [
+        "Three and a half years",
+        "Three and a half months",
+        "One year",
+        "Twenty-three years"
+      ],
+      "answer": "Three and a half years"
+    },
+    {
+      "question": "Why was most of HMS Challenger's journey made under sail instead of steam power?",
+      "options": [
+        "Its small steam engine was mainly used for dredging equipment.",
+        "The crew had no experience using a steam engine.",
+        "The ship's steam engine was removed before the voyage began.",
+        "The voyage stayed close to shore where sailing was required."
+      ],
+      "answer": "Its small steam engine was mainly used for dredging equipment."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210204-the-quest-that-discovered-thousands-of-new-species"
+}

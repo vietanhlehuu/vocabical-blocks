@@ -1,0 +1,52 @@
+{
+  "title": "How your house will go carbon free",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Housing is responsible for 17 to 21 percent of global energy-related carbon emissions, covering everything from running appliances to heating water, with construction materials pushing the footprint higher still. If the world hopes to hit net zero by 2050 and keep warming within the 1.5C pledge of the Paris Agreement, homes will need a thorough overhaul — yet architect Maria Smith of Buro Happold insists we shouldn't wait for breakthrough technologies, because the knowledge and tools already exist. The first step is slashing energy demand through passive design: heavy insulation, smart window placement, and ventilation systems that keep fresh air flowing in airtight buildings. Passivhaus standards cut space heating by roughly 75 percent and can trim fuel bills by up to 90 percent, and Brussels made them mandatory for new builds in 2015, while a Norwich passive council housing row won RIBA's Stirling Prize in 2019. Materials matter too: about 10 percent of global energy-related emissions come from building materials, so timber, hemp, cork, and bamboo can substitute for concrete and bricks. One study estimated that swapping concrete floors for timber-and-steel composite structures could avoid 20-80 million tonnes of CO2 globally by 2050 — before even counting the carbon the timber would lock away — though researchers stress that reusing what already exists is often the lowest-carbon choice. Retrofitting is essential since roughly half of today's building area will still stand in 2050, and as much as 80 percent in the UK. Paul Testa's Enerphit renovation of his Sheffield home shows what's possible: his heating bill dropped to £300 a year from around £120 monthly, with stable indoor temperatures of about 21C downstairs. Heat pumps, which use four times less energy than gas boilers, complete the picture, and a green hydrogen project in Fife, Scotland aims to heat 300 homes by 2023. Crucially, Testa adds, such homes aren't just greener — they're healthier places to live.",
+  "sentences": [
+    "Housing is responsible for 17 to 21 percent of global energy-related carbon emissions, covering everything from running appliances to heating water, with construction materials pushing the footprint higher still.",
+    "If the world hopes to hit net zero by 2050 and keep warming within the 1.5C pledge of the Paris Agreement, homes will need a thorough overhaul — yet architect Maria Smith of Buro Happold insists we shouldn't wait for breakthrough technologies, because the knowledge and tools already exist.",
+    "The first step is slashing energy demand through passive design: heavy insulation, smart window placement, and ventilation systems that keep fresh air flowing in airtight buildings.",
+    "Passivhaus standards cut space heating by roughly 75 percent and can trim fuel bills by up to 90 percent, and Brussels made them mandatory for new builds in 2015, while a Norwich passive council housing row won RIBA's Stirling Prize in 2019.",
+    "Materials matter too: about 10 percent of global energy-related emissions come from building materials, so timber, hemp, cork, and bamboo can substitute for concrete and bricks.",
+    "One study estimated that swapping concrete floors for timber-and-steel composite structures could avoid 20-80 million tonnes of CO2 globally by 2050 — before even counting the carbon the timber would lock away — though researchers stress that reusing what already exists is often the lowest-carbon choice.",
+    "Retrofitting is essential since roughly half of today's building area will still stand in 2050, and as much as 80 percent in the UK.",
+    "Paul Testa's Enerphit renovation of his Sheffield home shows what's possible: his heating bill dropped to £300 a year from around £120 monthly, with stable indoor temperatures of about 21C downstairs.",
+    "Heat pumps, which use four times less energy than gas boilers, complete the picture, and a green hydrogen project in Fife, Scotland aims to heat 300 homes by 2023.",
+    "Crucially, Testa adds, such homes aren't just greener — they're healthier places to live."
+  ],
+  "questions": [
+    {
+      "question": "What share of the world's carbon emissions comes from homes?",
+      "options": [
+        "About 17 to 21 percent",
+        "About 5 to 9 percent",
+        "About 30 to 35 percent",
+        "About 50 to 60 percent"
+      ],
+      "answer": "About 17 to 21 percent"
+    },
+    {
+      "question": "Why do experts say housing does not need to wait for new technology to move toward net zero?",
+      "options": [
+        "Because housing creates very little carbon pollution",
+        "Because the necessary tools and methods already exist",
+        "Because governments have stopped setting climate targets",
+        "Because new buildings use more energy than old buildings"
+      ],
+      "answer": "Because the necessary tools and methods already exist"
+    },
+    {
+      "question": "Which statement best captures the article's overall approach to making housing both lower-carbon and more suitable for people to live in?",
+      "options": [
+        "Replace every existing building with a brand-new high-tech structure",
+        "Focus only on renewable energy, while ignoring design and construction materials",
+        "Reduce energy demand, choose materials carefully, reuse or retrofit buildings where possible, and improve health and comfort",
+        "Delay major housing changes until breakthrough technologies become available"
+      ],
+      "answer": "Reduce energy demand, choose materials carefully, reuse or retrofit buildings where possible, and improve health and comfort"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211105-how-your-house-will-go-carbon-free"
+}

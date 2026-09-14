@@ -1,0 +1,41 @@
+{
+  "title": "The chicken drumsticks made from cauliflower",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Germany, nursing home residents ate a meal that looked like a golden roasted chicken drumstick, but it was actually puree shaped by a 3D printer. The project, called Performance, was led by the company Biozoon for elderly people with trouble swallowing, a condition known as dysphagia (a swallowing problem). Workers mixed fresh broccoli, cauliflower, and potato puree with vitamins, calcium, carbohydrate, and protein to match each diner's needs, then added a gelling agent so the printed shape would hold. During the taste tests, participants gained an average of 1.7kg (3.7lb), and over half praised the texture. Better food matters because the world is aging fast. The United Nations reported in 2019 that one in six people will be over age 65 by 2050, and the number of people aged 80 or over could triple from 143 million to 426 million. Eating problems are common: a Hong Kong study found one in three Chinese people aged 60 and above have chewing difficulties, and food intake can drop by as much as 25% after age 70. Still, 3D printing faces hurdles. Printers work differently in different room temperatures, and printing took too long, so Biozoon's project instead led to a new company focused on printing chocolates.",
+  "sentences": [
+    "In Germany, nursing home residents ate a meal that looked like a golden roasted chicken drumstick, but it was actually puree shaped by a 3D printer.",
+    "The project, called Performance, was led by the company Biozoon for elderly people with trouble swallowing, a condition known as dysphagia (a swallowing problem).",
+    "Workers mixed fresh broccoli, cauliflower, and potato puree with vitamins, calcium, carbohydrate, and protein to match each diner's needs, then added a gelling agent so the printed shape would hold.",
+    "During the taste tests, participants gained an average of 1.7kg (3.7lb), and over half praised the texture.",
+    "Better food matters because the world is aging fast.",
+    "The United Nations reported in 2019 that one in six people will be over age 65 by 2050, and the number of people aged 80 or over could triple from 143 million to 426 million.",
+    "Eating problems are common: a Hong Kong study found one in three Chinese people aged 60 and above have chewing difficulties, and food intake can drop by as much as 25% after age 70.",
+    "Still, 3D printing faces hurdles.",
+    "Printers work differently in different room temperatures, and printing took too long, so Biozoon's project instead led to a new company focused on printing chocolates."
+  ],
+  "questions": [
+    {
+      "question": "What did the 3D printer make the soft vegetable paste look like?",
+      "options": [
+        "A chicken drumstick",
+        "A bowl of soup",
+        "A slice of bread",
+        "A piece of fruit"
+      ],
+      "answer": "A chicken drumstick"
+    },
+    {
+      "question": "Why did workers add a gelling agent to the puree before printing it?",
+      "options": [
+        "To make the puree taste sweeter",
+        "To help the printed shape hold together",
+        "To add more vegetables to the meal",
+        "To make the printer work at a higher speed"
+      ],
+      "answer": "To help the printed shape hold together"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200414-food-for-the-old-the-chicken-made-from-cauliflower"
+}

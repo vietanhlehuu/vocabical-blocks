@@ -1,0 +1,58 @@
+{
+  "title": "Why aliens might already know that humans exist",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Humanity has been inadvertently announcing itself to the galaxy for roughly a century. Radio transmissions were at their most detectable between 1900 and World War Two, when receivers were less sensitive and stations had to broadcast at higher power. Modern TV and mobile phone signals are far fainter — as University of Wisconsin astronomer Thomas Beatty puts it, radio stations \"want to broadcast to the ground.\" Yet our deep-space operations keep leaking powerful transmissions: Nasa's Voyager 1, now 24 billion kilometers (15 billion miles) away, communicates through the Deep Space Network. In April, Howard Isaacson of the University of California, Berkeley calculated that transmissions up to 20 kilowatts have already washed over four nearby stars, and that more than 1,000 stars could receive them by 2300. By 2031, the closest will have had time to send a reply. Alien astronomers needn't wait for our signals, though. In 2021, Jacqueline Faherty of the American Museum of Natural History identified nearly 2,000 stars within 300 light-years positioned to watch Earth transit the Sun, letting them read our atmosphere's gases. Paul Rimmer of the University of Cambridge says oxygen, nitrogen, and water vapor would suggest a stable liquid ocean; nitrogen dioxide points to combustion; and chlorofluorocarbons that, in Macy Huston's words, can only be produced by technology. City lights might be even more revealing — Beatty calculated sodium from streetlights has sharp spectral features no natural process produces — although less than 1% of Earth's surface is covered by cities today. If urbanization swells tenfold by 2150, as he projects, we might shine like a beacon. Even now, Jonathan Jiang showed a planet's light can yield a crude map of land and oceans. Whether we should advertise our presence remains debated. Aside from the famous Arecibo message of 1974, only a handful of deliberate broadcasts have been sent. Rimmer would happily transmit and hope for an answer but insists the choice should be made globally; Beatty imagines planet-sized artificial structures if we wanted to get noticed. Beth Biller isn't worried about Independence Day scenarios, and Seth Shostak of the Seti Institute notes spotting us takes no miracles — just our own technology on a larger scale.",
+  "sentences": [
+    "Humanity has been inadvertently announcing itself to the galaxy for roughly a century.",
+    "Radio transmissions were at their most detectable between 1900 and World War Two, when receivers were less sensitive and stations had to broadcast at higher power.",
+    "Modern TV and mobile phone signals are far fainter — as University of Wisconsin astronomer Thomas Beatty puts it, radio stations \"want to broadcast to the ground.\"",
+    "Yet our deep-space operations keep leaking powerful transmissions: Nasa's Voyager 1, now 24 billion kilometers (15 billion miles) away, communicates through the Deep Space Network.",
+    "In April, Howard Isaacson of the University of California, Berkeley calculated that transmissions up to 20 kilowatts have already washed over four nearby stars, and that more than 1,000 stars could receive them by 2300.",
+    "By 2031, the closest will have had time to send a reply.",
+    "Alien astronomers needn't wait for our signals, though.",
+    "In 2021, Jacqueline Faherty of the American Museum of Natural History identified nearly 2,000 stars within 300 light-years positioned to watch Earth transit the Sun, letting them read our atmosphere's gases.",
+    "Paul Rimmer of the University of Cambridge says oxygen, nitrogen, and water vapor would suggest a stable liquid ocean; nitrogen dioxide points to combustion; and chlorofluorocarbons that, in Macy Huston's words, can only be produced by technology.",
+    "City lights might be even more revealing — Beatty calculated sodium from streetlights has sharp spectral features no natural process produces — although less than 1% of Earth's surface is covered by cities today.",
+    "If urbanization swells tenfold by 2150, as he projects, we might shine like a beacon.",
+    "Even now, Jonathan Jiang showed a planet's light can yield a crude map of land and oceans.",
+    "Whether we should advertise our presence remains debated.",
+    "Aside from the famous Arecibo message of 1974, only a handful of deliberate broadcasts have been sent.",
+    "Rimmer would happily transmit and hope for an answer but insists the choice should be made globally; Beatty imagines planet-sized artificial structures if we wanted to get noticed.",
+    "Beth Biller isn't worried about Independence Day scenarios, and Seth Shostak of the Seti Institute notes spotting us takes no miracles — just our own technology on a larger scale."
+  ],
+  "questions": [
+    {
+      "question": "What has Earth been sending into space for about 100 years?",
+      "options": [
+        "Radio signals",
+        "City lights",
+        "Oxygen and water",
+        "Large telescopes"
+      ],
+      "answer": "Radio signals"
+    },
+    {
+      "question": "Why were Earth's radio signals strongest from 1900 until World War Two?",
+      "options": [
+        "Stations had to broadcast at higher power because radios were less sensitive.",
+        "Spacecraft had not yet begun sending powerful transmissions home.",
+        "Mobile phones and televisions were transmitting more strongly than today.",
+        "Nearby stars were deliberately amplifying Earth's broadcasts."
+      ],
+      "answer": "Stations had to broadcast at higher power because radios were less sensitive."
+    },
+    {
+      "question": "According to the advanced summary, how could Earth's detectability change as urbanization increases, despite cities currently covering less than 1% of its surface?",
+      "options": [
+        "A tenfold rise in urbanization by 2150 could make Earth's city lights shine like a beacon, even though artificial light is already technologically distinctive.",
+        "Because cities cover less than 1% of Earth, their lights will remain impossible for alien astronomers to detect in every future scenario.",
+        "Greater urbanization will hide Earth's atmosphere, preventing alien astronomers from using gases to look for signs of life or industry.",
+        "Earth will become easier to detect only when it sends a deliberate message, since natural observations cannot reveal human technology."
+      ],
+      "answer": "A tenfold rise in urbanization by 2150 could make Earth's city lights shine like a beacon, even though artificial light is already technologically distinctive."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231024-how-aliens-might-detect-our-existence-on-earth"
+}

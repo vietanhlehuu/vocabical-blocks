@@ -1,0 +1,57 @@
+{
+  "title": "The power of our hidden senses",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Closing your eyes and clicking at a dinner plate may look eccentric, but it's how many people start learning echolocation — navigating by echo, the way bats and dolphins do. The concept has been known since the 1940s, though it has only been studied systematically in the last decade, both as a potentially life-changing skill for blind people and as a way of examining how the brain deals with sensory information. Lore Thaler, a psychology professor at Durham University and one of the world's leading experts on human echolocation, measures what she calls \"echo experts\" — long-time users with really good acuity. Using mouth clicks alone, they can detect whether a disc one meter away has been shifted by about the width of a finger, or tell whether an object 2m (6ft 6in) away is a lamppost, car, or tree. Even newcomers can detect a wall more than 30m (98ft) away. That said, echolocation doesn't provide the same accuracy as vision. Some bat species use ultrasound to hunt moths, but human echolocators struggle to track such tiny targets, and since it works only on three-dimensional objects, it can't read printed text. Alongside a cane or guide dog, her research has shown it can be transformative: safer travel, avoiding obstacles at head level, even recognizing one's own porch. Thaler, who is sighted herself, has taught the technique to blind adults and children as young as three. Preliminary brain-scan results add a twist: when sighted people learn to navigate by sound, they engage the part of the brain that usually deals with vision, suggesting the brain may process sensory information more flexibly than we assume — seeing with our ears, if you like. Our real sensory superpower may lie in combining senses. Peripheral vision is poor, but pairing it with hearing — the \"bimodal precision advantage\" — can help you locate an approaching car and cross the road safely. There's a snag: children under 10 have failed to show that effect in lots of studies, so they tend to tune into either vision or hearing rather than both, which makes it harder for children with some vision loss to benefit from echolocation. James Negen's team succeeded in a lab setting: after detailed feedback on how they used each sense, children combined them like adults and made more accurate judgments. Whether such training has a lasting effect is still unknown.",
+  "sentences": [
+    "Closing your eyes and clicking at a dinner plate may look eccentric, but it's how many people start learning echolocation — navigating by echo, the way bats and dolphins do.",
+    "The concept has been known since the 1940s, though it has only been studied systematically in the last decade, both as a potentially life-changing skill for blind people and as a way of examining how the brain deals with sensory information.",
+    "Lore Thaler, a psychology professor at Durham University and one of the world's leading experts on human echolocation, measures what she calls \"echo experts\" — long-time users with really good acuity.",
+    "Using mouth clicks alone, they can detect whether a disc one meter away has been shifted by about the width of a finger, or tell whether an object 2m (6ft 6in) away is a lamppost, car, or tree.",
+    "Even newcomers can detect a wall more than 30m (98ft) away.",
+    "That said, echolocation doesn't provide the same accuracy as vision.",
+    "Some bat species use ultrasound to hunt moths, but human echolocators struggle to track such tiny targets, and since it works only on three-dimensional objects, it can't read printed text.",
+    "Alongside a cane or guide dog, her research has shown it can be transformative: safer travel, avoiding obstacles at head level, even recognizing one's own porch.",
+    "Thaler, who is sighted herself, has taught the technique to blind adults and children as young as three.",
+    "Preliminary brain-scan results add a twist: when sighted people learn to navigate by sound, they engage the part of the brain that usually deals with vision, suggesting the brain may process sensory information more flexibly than we assume — seeing with our ears, if you like.",
+    "Our real sensory superpower may lie in combining senses.",
+    "Peripheral vision is poor, but pairing it with hearing — the \"bimodal precision advantage\" — can help you locate an approaching car and cross the road safely.",
+    "There's a snag: children under 10 have failed to show that effect in lots of studies, so they tend to tune into either vision or hearing rather than both, which makes it harder for children with some vision loss to benefit from echolocation.",
+    "James Negen's team succeeded in a lab setting: after detailed feedback on how they used each sense, children combined them like adults and made more accurate judgments.",
+    "Whether such training has a lasting effect is still unknown."
+  ],
+  "questions": [
+    {
+      "question": "What is echolocation?",
+      "options": [
+        "A way to see better in bright light",
+        "A way to sense the world by making sounds and listening to echoes",
+        "A way to read printed words without looking",
+        "A way to communicate with dolphins"
+      ],
+      "answer": "A way to sense the world by making sounds and listening to echoes"
+    },
+    {
+      "question": "Why can echolocation help blind people move around more safely and feel more confident?",
+      "options": [
+        "It lets them read printed text with sound.",
+        "It makes their eyesight return temporarily.",
+        "It helps them detect obstacles, including objects at head level.",
+        "It allows them to track tiny moths like some bats do."
+      ],
+      "answer": "It helps them detect obstacles, including objects at head level."
+    },
+    {
+      "question": "What broader idea do the brain-scan results and the discussion of combining senses support?",
+      "options": [
+        "The brain can use only one sense at a time.",
+        "Sound permanently replaces vision after training.",
+        "Children under 10 always combine hearing and vision better than adults.",
+        "The brain may process sensory information flexibly, especially when senses are combined."
+      ],
+      "answer": "The brain may process sensory information flexibly, especially when senses are combined."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190314-the-power-of-hidden-senses-like-echolocation"
+}

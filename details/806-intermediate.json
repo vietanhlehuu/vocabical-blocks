@@ -1,0 +1,42 @@
+{
+  "title": "Is it possible to build wildlife-friendly windfarms?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind energy is one of the greenest ways to make power, but it comes with a problem: turbines can kill birds and bats that fly into them, and they can also change the places where animals live. In Souris, on Prince Edward Island in Canada, the PEI Energy Corporation wants to add seven new turbines to the 10 already there. The new machines would be 175 meters tall, taller than the current 125-150m ones. Fred Cheverie of the PEI Wildlife Federation is worried because the site sits near wetlands where birds nest. He says 52 vulnerable bird species pass through the area, along with four endangered species. The numbers show the problem is real: one study predicted wind turbine growth in Canada could kill about 233,000 birds a year, and another estimated turbines kill 140,000 to 328,000 birds yearly in the US. Still, experts like Jim Murphy say wind power is needed to fight climate change, so companies should pick locations carefully and follow wildlife laws. Helpful tools exist, such as IdentiFlight, a robot camera system that spots eagles so operators can shut down turbines in time. Sound devices may keep bats away too, though these methods need more testing. As Murphy admits, \"the problem is far from solved.\"",
+  "sentences": [
+    "Wind energy is one of the greenest ways to make power, but it comes with a problem: turbines can kill birds and bats that fly into them, and they can also change the places where animals live.",
+    "In Souris, on Prince Edward Island in Canada, the PEI Energy Corporation wants to add seven new turbines to the 10 already there.",
+    "The new machines would be 175 meters tall, taller than the current 125-150m ones.",
+    "Fred Cheverie of the PEI Wildlife Federation is worried because the site sits near wetlands where birds nest.",
+    "He says 52 vulnerable bird species pass through the area, along with four endangered species.",
+    "The numbers show the problem is real: one study predicted wind turbine growth in Canada could kill about 233,000 birds a year, and another estimated turbines kill 140,000 to 328,000 birds yearly in the US.",
+    "Still, experts like Jim Murphy say wind power is needed to fight climate change, so companies should pick locations carefully and follow wildlife laws.",
+    "Helpful tools exist, such as IdentiFlight, a robot camera system that spots eagles so operators can shut down turbines in time.",
+    "Sound devices may keep bats away too, though these methods need more testing.",
+    "As Murphy admits, \"the problem is far from solved.\""
+  ],
+  "questions": [
+    {
+      "question": "How many new wind turbines does the company plan to add in Souris?",
+      "options": [
+        "Seven",
+        "Ten",
+        "Fifteen",
+        "Twenty-five"
+      ],
+      "answer": "Seven"
+    },
+    {
+      "question": "Why is Fred Cheverie worried about the proposed wind turbines in Souris?",
+      "options": [
+        "The site is near wetlands where many vulnerable and endangered birds pass through.",
+        "The new turbines would be too short to produce enough energy.",
+        "The site is far from all places where birds and bats live.",
+        "The company plans to remove all existing turbines from the area."
+      ],
+      "answer": "The site is near wetlands where many vulnerable and endangered birds pass through."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200302-how-do-wind-farms-affect-bats-birds-and-other-wildlife"
+}

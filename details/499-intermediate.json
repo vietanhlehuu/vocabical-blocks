@@ -1,0 +1,41 @@
+{
+  "title": "The mysteries of the Moon's South Pole",
+  "introduction": null,
+  "language": "en",
+  "main_content": "India's Chandrayaan-3 lander has made the first soft landing near the Moon's South Pole, touching down on 23 August 2023 about 370 miles (600km) from it. Its small rover, Pragyaan, moves at around 1cm per second and has found something strange: the surface temperature is about 50C, but just 80mm below the ground it drops to -10C. The rover also detected sulfur, aluminum, titanium and other elements in the soil. Scientists care about this region because some craters never see sunlight. The Moon tilts only 1.5 degrees on its axis, compared with Earth's 23.5 degrees, so these dark, freezing craters may have stored water ice for billions of years. That ice could give astronauts drinking water and even rocket fuel. In 2009, Nasa slammed an empty rocket into a South Pole crater, and the material it threw up showed evidence of water. More missions are coming: Nasa's Viper rover should drive into a dark crater in late 2024, and in 2025 Nasa plans to land astronauts at the South Pole for its Artemis III mission. China, Russia, and an Indian-Japanese partnership also have plans there.",
+  "sentences": [
+    "India's Chandrayaan-3 lander has made the first soft landing near the Moon's South Pole, touching down on 23 August 2023 about 370 miles (600km) from it.",
+    "Its small rover, Pragyaan, moves at around 1cm per second and has found something strange: the surface temperature is about 50C, but just 80mm below the ground it drops to -10C.",
+    "The rover also detected sulfur, aluminum, titanium and other elements in the soil.",
+    "Scientists care about this region because some craters never see sunlight.",
+    "The Moon tilts only 1.5 degrees on its axis, compared with Earth's 23.5 degrees, so these dark, freezing craters may have stored water ice for billions of years.",
+    "That ice could give astronauts drinking water and even rocket fuel.",
+    "In 2009, Nasa slammed an empty rocket into a South Pole crater, and the material it threw up showed evidence of water.",
+    "More missions are coming: Nasa's Viper rover should drive into a dark crater in late 2024, and in 2025 Nasa plans to land astronauts at the South Pole for its Artemis III mission.",
+    "China, Russia, and an Indian-Japanese partnership also have plans there."
+  ],
+  "questions": [
+    {
+      "question": "Where did India's Chandrayaan-3 mission land?",
+      "options": [
+        "Near the Moon's South Pole",
+        "On the Moon's equator",
+        "Near Earth's North Pole",
+        "Inside a dark crater on Mars"
+      ],
+      "answer": "Near the Moon's South Pole"
+    },
+    {
+      "question": "Why may some craters near the Moon's South Pole have kept water ice for billions of years?",
+      "options": [
+        "They never see sunlight and remain extremely cold",
+        "They receive sunlight throughout the year",
+        "The Moon's axis tilts more than Earth's axis",
+        "The rover placed ice there during its exploration"
+      ],
+      "answer": "They never see sunlight and remain extremely cold"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230830-the-mysteries-of-the-moons-south-pole"
+}

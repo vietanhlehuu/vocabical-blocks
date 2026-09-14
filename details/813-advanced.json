@@ -1,0 +1,52 @@
+{
+  "title": "Why and how does Future Planet count carbon?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Future Planet, the BBC's section covering the climate crisis and environment, attaches a carbon estimate to every story it publishes — a step that, to its knowledge, makes it the first major environment publication to do so. The reasoning is straightforward: journalism releases CO2 through travel, lighting, laptops, and phone calls, and even digital publishing emits carbon; taken as a whole, the internet would be the sixth greatest emitter of greenhouse gases if it were a country. The team breaks each story's footprint into two parts: reporter transport and digital infrastructure. Travel is weighed before a story is even commissioned — a flight-bound pitch is highly unlikely to be approved, and Future Planet has remained flight-free. The stakes are concrete: a single flight from London to Cape Town emits 1.6 tonnes of carbon, equivalent to running an average home's electricity for nearly 100 days. Working with local reporters worldwide minimizes long-distance trips, and reporters log their journeys into an independently audited carbon calculator. For the digital side, the team partnered with Wholegrain Digital (the only agency they could find offering website emissions calculations) to build a per-pageview estimate, derived from actual pageviews of a test story over six months rather than a standard URL-based calculation. Variables like image count and page length introduce cumulative uncertainty, so the digital figure is shown as a range — this piece is estimated at 1.2g to 3.6g of CO2 per pageview. The team candidly lists what it can't measure — emissions from ordinary trains and buses, per-click server energy, readers' devices — and open questions like whether office power or a journalist's lunch should count. Still, they argue that heading in the right direction beats taking no steps at all, and they plan to refine their method as estimation tools improve.",
+  "sentences": [
+    "Future Planet, the BBC's section covering the climate crisis and environment, attaches a carbon estimate to every story it publishes — a step that, to its knowledge, makes it the first major environment publication to do so.",
+    "The reasoning is straightforward: journalism releases CO2 through travel, lighting, laptops, and phone calls, and even digital publishing emits carbon; taken as a whole, the internet would be the sixth greatest emitter of greenhouse gases if it were a country.",
+    "The team breaks each story's footprint into two parts: reporter transport and digital infrastructure.",
+    "Travel is weighed before a story is even commissioned — a flight-bound pitch is highly unlikely to be approved, and Future Planet has remained flight-free.",
+    "The stakes are concrete: a single flight from London to Cape Town emits 1.6 tonnes of carbon, equivalent to running an average home's electricity for nearly 100 days.",
+    "Working with local reporters worldwide minimizes long-distance trips, and reporters log their journeys into an independently audited carbon calculator.",
+    "For the digital side, the team partnered with Wholegrain Digital (the only agency they could find offering website emissions calculations) to build a per-pageview estimate, derived from actual pageviews of a test story over six months rather than a standard URL-based calculation.",
+    "Variables like image count and page length introduce cumulative uncertainty, so the digital figure is shown as a range — this piece is estimated at 1.2g to 3.6g of CO2 per pageview.",
+    "The team candidly lists what it can't measure — emissions from ordinary trains and buses, per-click server energy, readers' devices — and open questions like whether office power or a journalist's lunch should count.",
+    "Still, they argue that heading in the right direction beats taking no steps at all, and they plan to refine their method as estimation tools improve."
+  ],
+  "questions": [
+    {
+      "question": "What does Future Planet put on every story?",
+      "options": [
+        "A carbon number",
+        "A flight schedule",
+        "A list of local reporters",
+        "A phone number"
+      ],
+      "answer": "A carbon number"
+    },
+    {
+      "question": "Why does Future Planet show the digital part of a story's carbon footprint as a range rather than as one exact number?",
+      "options": [
+        "Because reader numbers cannot be predicted exactly",
+        "Because the team uses different currencies",
+        "Because every story requires a flight",
+        "Because local reporters measure the internet"
+      ],
+      "answer": "Because reader numbers cannot be predicted exactly"
+    },
+    {
+      "question": "Why did the team base its digital emissions estimate on actual pageviews of a test story over six months instead of using a standard URL-based calculation?",
+      "options": [
+        "Because it reflects real reader numbers rather than a generic estimate",
+        "Because URL-based calculations measure only reporter transport",
+        "Because the test story was the only article published online",
+        "Because six months is the standard length of every Future Planet story"
+      ],
+      "answer": "Because it reflects real reader numbers rather than a generic estimate"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200131-why-and-how-does-future-planet-count-carbon"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Google just updated its algorithm. The Internet will never be the same",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Over the past two years, a string of updates to Google Search — in 2022, September 2023, and March 2024 — have shaken the economics of the web, and critics warn the disruption could become an extinction-level event for the businesses that make much of the web's content. HouseFresh, an independent review site started by Gisele Navarro and her husband that grew into a business with 15 full-time employees, saw thousands of daily visitors dwindle to hundreds after the September 2023 and March updates; Navarro says she laid off most of her team and calls the site doomed if nothing changes. Third-party data from Semrush indicates New York Magazine lost 32% of its Google Search traffic over six months, GQ.com shrank 26%, OprahDaily.com dropped nearly 58%, and Urban Dictionary shed some 18 million page views — more than half its search traffic. A New York Magazine spokesperson disputed the findings as incomplete, and Semrush's figures are estimates, but more than half a dozen media executives told the BBC the broad trends are real. Meanwhile Reddit surged 126%, and posted its first quarterly earnings as a public company: $243m (£191m) in revenue, up 48% year over year. Ready Steady Cut slashed its staff of 20 down to four after traffic halved overnight, and editor Daniel Hart says nearly a year of following Google's recovery advice accomplished nothing. The deepest grievance is \"AI Overviews\", which answers queries directly at the top of results. Google's head of search, Liz Reid, claims the feature increases clicks to websites, but the company hasn't published supporting data. Travel writer David Leiter says his article on slot canyons near Las Vegas was replaced by an AI answer listing places that aren't even slot canyons, and that the updates erased 95% of his traffic. Katie Berry of Housewife How-Tos reports a 70% drop after 2022, falling further during AI testing. Google acknowledges AI can err, says responses draw on multiple webpages, and points publishers to a tag controlling links. All of this unfolds as Google — worth £1.7tn ($2.2tn) and holding more than 90% of global search — awaits a US Department of Justice antitrust ruling that could bring fines or a forced breakup. \"Google controls the roads,\" Navarro says. \"If tomorrow they decide the roads won't go to an entire town, that town dies.\"",
+  "sentences": [
+    "Over the past two years, a string of updates to Google Search — in 2022, September 2023, and March 2024 — have shaken the economics of the web, and critics warn the disruption could become an extinction-level event for the businesses that make much of the web's content.",
+    "HouseFresh, an independent review site started by Gisele Navarro and her husband that grew into a business with 15 full-time employees, saw thousands of daily visitors dwindle to hundreds after the September 2023 and March updates; Navarro says she laid off most of her team and calls the site doomed if nothing changes.",
+    "Third-party data from Semrush indicates New York Magazine lost 32% of its Google Search traffic over six months, GQ.com shrank 26%, OprahDaily.com dropped nearly 58%, and Urban Dictionary shed some 18 million page views — more than half its search traffic.",
+    "A New York Magazine spokesperson disputed the findings as incomplete, and Semrush's figures are estimates, but more than half a dozen media executives told the BBC the broad trends are real.",
+    "Meanwhile Reddit surged 126%, and posted its first quarterly earnings as a public company: $243m (£191m) in revenue, up 48% year over year.",
+    "Ready Steady Cut slashed its staff of 20 down to four after traffic halved overnight, and editor Daniel Hart says nearly a year of following Google's recovery advice accomplished nothing.",
+    "The deepest grievance is \"AI Overviews\", which answers queries directly at the top of results.",
+    "Google's head of search, Liz Reid, claims the feature increases clicks to websites, but the company hasn't published supporting data.",
+    "Travel writer David Leiter says his article on slot canyons near Las Vegas was replaced by an AI answer listing places that aren't even slot canyons, and that the updates erased 95% of his traffic.",
+    "Katie Berry of Housewife How-Tos reports a 70% drop after 2022, falling further during AI testing.",
+    "Google acknowledges AI can err, says responses draw on multiple webpages, and points publishers to a tag controlling links.",
+    "All of this unfolds as Google — worth £1.7tn ($2.2tn) and holding more than 90% of global search — awaits a US Department of Justice antitrust ruling that could bring fines or a forced breakup.",
+    "\"Google controls the roads,\" Navarro says.",
+    "\"If tomorrow they decide the roads won't go to an entire town, that town dies.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened to Reddit's traffic from Google?",
+      "options": [
+        "It went up 126%.",
+        "It fell by 126%.",
+        "It stayed the same.",
+        "It disappeared completely."
+      ],
+      "answer": "It went up 126%."
+    },
+    {
+      "question": "According to Semrush's data, how did the changes in Google traffic compare for New York Magazine and OprahDaily.com?",
+      "options": [
+        "New York Magazine lost 32%, while OprahDaily.com lost nearly 58%.",
+        "New York Magazine lost nearly 58%, while OprahDaily.com lost 32%.",
+        "Both sites gained about 32% of their Google traffic.",
+        "New York Magazine lost 48%, while OprahDaily.com gained 58%."
+      ],
+      "answer": "New York Magazine lost 32%, while OprahDaily.com lost nearly 58%."
+    },
+    {
+      "question": "Which statement best reflects the advanced summary's qualification about the evidence that Google's updates harmed websites?",
+      "options": [
+        "The figures are estimates and some findings were disputed, but media executives said the broad pattern was real.",
+        "The figures are exact, and every website agreed that Google's updates caused its losses.",
+        "The figures show that website traffic generally increased, despite a few unimportant complaints.",
+        "The evidence came only from Google, which published complete data confirming all the reported losses."
+      ],
+      "answer": "The figures are estimates and some findings were disputed, but media executives said the broad pattern was real."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240524-how-googles-new-algorithm-will-shape-your-internet"
+}

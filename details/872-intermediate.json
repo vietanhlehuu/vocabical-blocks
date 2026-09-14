@@ -1,0 +1,42 @@
+{
+  "title": "How streaming music could be harming the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Streaming is now the most popular way to listen to music, but vinyl is making a comeback. Vinyl sales have jumped 1,427% since 2007, with around four million LPs sold in the UK in 2018 alone. That means more non-recyclable plastic discs. Early records were made of shellac, a natural resin from the Kerria lacca bug, which had a lower carbon footprint than modern vinyl. Today's records contain about 135g of PVC, and producing 4.1m records would release 1.9 thousand tons of CO2 — about the yearly footprint of almost 400 people. CDs replaced records in the 80s, but they can't be recycled because they're made of mixed materials, and cheap ones were easily damaged and thrown away. Streaming isn't automatically greener either: files live on cooled servers, and every time you press play, data travels across a network that uses energy. A hi-fi system streaming music uses an estimated 107 kilowatt hours a year (about £15), while a CD player uses 34.7 kilowatt hours (£5). The best choice depends on how often you listen — streaming an album more than 27 times likely uses more energy than making a CD. Owning copies of your favorite music might actually be the greenest option.",
+  "sentences": [
+    "Streaming is now the most popular way to listen to music, but vinyl is making a comeback.",
+    "Vinyl sales have jumped 1,427% since 2007, with around four million LPs sold in the UK in 2018 alone.",
+    "That means more non-recyclable plastic discs.",
+    "Early records were made of shellac, a natural resin from the Kerria lacca bug, which had a lower carbon footprint than modern vinyl.",
+    "Today's records contain about 135g of PVC, and producing 4.1m records would release 1.9 thousand tons of CO2 — about the yearly footprint of almost 400 people.",
+    "CDs replaced records in the 80s, but they can't be recycled because they're made of mixed materials, and cheap ones were easily damaged and thrown away.",
+    "Streaming isn't automatically greener either: files live on cooled servers, and every time you press play, data travels across a network that uses energy.",
+    "A hi-fi system streaming music uses an estimated 107 kilowatt hours a year (about £15), while a CD player uses 34.7 kilowatt hours (£5).",
+    "The best choice depends on how often you listen — streaming an album more than 27 times likely uses more energy than making a CD.",
+    "Owning copies of your favorite music might actually be the greenest option."
+  ],
+  "questions": [
+    {
+      "question": "What material is vinyl made from?",
+      "options": [
+        "Plastic",
+        "Wood",
+        "Glass",
+        "Paper"
+      ],
+      "answer": "Plastic"
+    },
+    {
+      "question": "Why is streaming not automatically a greener way to listen to music?",
+      "options": [
+        "Digital files are stored on cooled servers, and data travels through energy-using networks.",
+        "Streaming requires making a new vinyl record for every song.",
+        "Streaming uses shellac, which is difficult to obtain from insects.",
+        "Digital music players use more plastic than all vinyl records combined."
+      ],
+      "answer": "Digital files are stored on cooled servers, and data travels through energy-using networks."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190207-why-streaming-music-may-be-bad-for-climate-change"
+}

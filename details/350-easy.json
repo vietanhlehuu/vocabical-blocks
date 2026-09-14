@@ -1,0 +1,34 @@
+{
+  "title": "The bizarre history of internet outages",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The internet breaks more easily than people think. On October 20, 2025, millions of people could not use their apps, games, or online banking. The problem came from a service run by Amazon Web Services. Roblox, Fortnite, and Pokémon Go stopped working. Dozens of banks went down too. This has happened before. In 2024, a bad software update broke about 8.5 million computers. Airlines canceled over 46,000 flights in one day. In 2011, an old woman in Armenia cut a cable with a spade. Then 2.9 million people lost the internet. Sharks bite cables under the sea. Experts say it will happen again.",
+  "sentences": [
+    "The internet breaks more easily than people think.",
+    "On October 20, 2025, millions of people could not use their apps, games, or online banking.",
+    "The problem came from a service run by Amazon Web Services.",
+    "Roblox, Fortnite, and Pokémon Go stopped working.",
+    "Dozens of banks went down too.",
+    "This has happened before.",
+    "In 2024, a bad software update broke about 8.5 million computers.",
+    "Airlines canceled over 46,000 flights in one day.",
+    "In 2011, an old woman in Armenia cut a cable with a spade.",
+    "Then 2.9 million people lost the internet.",
+    "Sharks bite cables under the sea.",
+    "Experts say it will happen again."
+  ],
+  "questions": [
+    {
+      "question": "What caused the internet problems on October 20, 2025?",
+      "options": [
+        "A service run by Amazon Web Services",
+        "A shark biting an undersea cable",
+        "A bad software update from CrowdStrike",
+        "A woman cutting a cable in Armenia"
+      ],
+      "answer": "A service run by Amazon Web Services"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240724-the-day-the-internet-turned-off"
+}

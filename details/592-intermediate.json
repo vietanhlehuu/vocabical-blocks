@@ -1,0 +1,40 @@
+{
+  "title": "The search for what causes SIDS",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sudden infant death syndrome (SIDS) kills thousands of babies each year while they sleep, and doctors still don't know its cause. In the US in 2020, an estimated 1,389 babies died from SIDS, with another 1,062 dying of unknown causes. Safe sleep campaigns have saved many lives: in 1990, 155 US infants died suddenly for every 100,000 live births, a rate that fell to 94 by 2000. But since then progress has stopped, and in 2020 the rate was still 93. Carmel Harrington, an Australian researcher whose son Damien died in 1991, studied an enzyme called BChE in about 700 babies, including 26 who died of SIDS. The babies who died had lower BChE activity on average, but headlines wrongly claimed she had found the cause. Most researchers now think several factors combine: a vulnerable period after birth, some genetic predisposition, and a trigger such as an infection or sleeping on the belly. Biomarkers like serotonin appear in only some cases, and there's no test families can use yet.",
+  "sentences": [
+    "Sudden infant death syndrome (SIDS) kills thousands of babies each year while they sleep, and doctors still don't know its cause.",
+    "In the US in 2020, an estimated 1,389 babies died from SIDS, with another 1,062 dying of unknown causes.",
+    "Safe sleep campaigns have saved many lives: in 1990, 155 US infants died suddenly for every 100,000 live births, a rate that fell to 94 by 2000.",
+    "But since then progress has stopped, and in 2020 the rate was still 93.",
+    "Carmel Harrington, an Australian researcher whose son Damien died in 1991, studied an enzyme called BChE in about 700 babies, including 26 who died of SIDS.",
+    "The babies who died had lower BChE activity on average, but headlines wrongly claimed she had found the cause.",
+    "Most researchers now think several factors combine: a vulnerable period after birth, some genetic predisposition, and a trigger such as an infection or sleeping on the belly.",
+    "Biomarkers like serotonin appear in only some cases, and there's no test families can use yet."
+  ],
+  "questions": [
+    {
+      "question": "What can parents do to lower the risk of SIDS?",
+      "options": [
+        "Put babies on their backs, keep their faces clear, and do not smoke.",
+        "Give babies a special enzyme medicine every night.",
+        "Keep babies awake during the night.",
+        "Wait for doctors to find the exact cause before taking action."
+      ],
+      "answer": "Put babies on their backs, keep their faces clear, and do not smoke."
+    },
+    {
+      "question": "Why did headlines wrongly say that Carmel Harrington had found the cause of SIDS?",
+      "options": [
+        "She proved that every baby with low BChE activity would die.",
+        "She found that infections were the only trigger involved.",
+        "Her study found lower average BChE activity in babies who died, but this did not prove causation.",
+        "Her research showed that safe sleep campaigns had stopped saving lives."
+      ],
+      "answer": "Her study found lower average BChE activity in babies who died, but this did not prove causation."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221024-the-search-for-what-causes-sids"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "What life might be like in alien oceans",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astrobiologists increasingly see the icy moons of Jupiter and Saturn as the most promising places to look for alien life in our Solar System, and a fleet of missions over the next decade aims to test that idea. Some of these moons hold vast amounts of liquid water: Europa is thought to contain more than all of Earth's oceans combined, protected by kilometers-deep ice from radiation and asteroid impacts. Nasa's Clipper mission, expected to take off on 14 October, will spend six years reaching the moon. These oceans are heated not by the Sun but by radioactive decay or tidal forces, and evidence points to water on Europa, Enceladus, Callisto and Ganymede. One study published this June estimates the Enceladus ocean is around one billion years old; others suggest it may be billions of years old. The water is salty, and molecules detected by Cassini hint at hydrothermal vents like those that teem with life in Earth's deep oceans. Yet scientists caution against expecting anything like the shark-like predators imagined in one speculative scenario. Andrew Knoll of Harvard points out that for some 90% of Earth's history, life was purely microbial, and chemosynthesis-based ecosystems on Europa or Enceladus could probably support only a small biomass. Dimitar Sasselov, though, calls speculation fun and thinks small predatory multicellular organisms remain possible. Titan presents a different puzzle: its clouds, rain and seas are liquid methane and ethane at around -180C (-292F), so any life would need a completely different, independent biochemistry. Cornell researchers showed in 2015 that nitrogen-carbon-hydrogen molecules could build cells in such conditions, and vinyl cyanide has since been confirmed in Titan's atmosphere. Intriguingly, both Titan and Ganymede may hide water oceans beneath their ice; on Ganymede, some scientists think there could even be several stacked ocean layers, each hosting life adapted to its depth. Nasa's Dragonfly mission launches in 2026 and reaches Titan in 2034; a conceptual submarine might one day explore Kraken Mare, some 1,000 km wide. Farther ahead, when the Sun becomes a red giant in about five billion years, melted ice could make these moons habitable — perhaps even for refugees from a scorched Earth.",
+  "sentences": [
+    "Astrobiologists increasingly see the icy moons of Jupiter and Saturn as the most promising places to look for alien life in our Solar System, and a fleet of missions over the next decade aims to test that idea.",
+    "Some of these moons hold vast amounts of liquid water: Europa is thought to contain more than all of Earth's oceans combined, protected by kilometers-deep ice from radiation and asteroid impacts.",
+    "Nasa's Clipper mission, expected to take off on 14 October, will spend six years reaching the moon.",
+    "These oceans are heated not by the Sun but by radioactive decay or tidal forces, and evidence points to water on Europa, Enceladus, Callisto and Ganymede.",
+    "One study published this June estimates the Enceladus ocean is around one billion years old; others suggest it may be billions of years old.",
+    "The water is salty, and molecules detected by Cassini hint at hydrothermal vents like those that teem with life in Earth's deep oceans.",
+    "Yet scientists caution against expecting anything like the shark-like predators imagined in one speculative scenario.",
+    "Andrew Knoll of Harvard points out that for some 90% of Earth's history, life was purely microbial, and chemosynthesis-based ecosystems on Europa or Enceladus could probably support only a small biomass.",
+    "Dimitar Sasselov, though, calls speculation fun and thinks small predatory multicellular organisms remain possible.",
+    "Titan presents a different puzzle: its clouds, rain and seas are liquid methane and ethane at around -180C (-292F), so any life would need a completely different, independent biochemistry.",
+    "Cornell researchers showed in 2015 that nitrogen-carbon-hydrogen molecules could build cells in such conditions, and vinyl cyanide has since been confirmed in Titan's atmosphere.",
+    "Intriguingly, both Titan and Ganymede may hide water oceans beneath their ice; on Ganymede, some scientists think there could even be several stacked ocean layers, each hosting life adapted to its depth.",
+    "Nasa's Dragonfly mission launches in 2026 and reaches Titan in 2034; a conceptual submarine might one day explore Kraken Mare, some 1,000 km wide.",
+    "Farther ahead, when the Sun becomes a red giant in about five billion years, melted ice could make these moons habitable — perhaps even for refugees from a scorched Earth."
+  ],
+  "questions": [
+    {
+      "question": "Which moon has seas of liquid methane instead of water?",
+      "options": [
+        "Europa",
+        "Enceladus",
+        "Titan",
+        "Ganymede"
+      ],
+      "answer": "Titan"
+    },
+    {
+      "question": "Why do astrobiologists consider some icy moons more promising places to find life than nearby planets?",
+      "options": [
+        "They receive more sunlight than the nearby planets.",
+        "They contain huge amounts of liquid water beneath thick ice.",
+        "They have warmer surfaces and thinner atmospheres.",
+        "They are closer to Earth and easier to reach."
+      ],
+      "answer": "They contain huge amounts of liquid water beneath thick ice."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's nuanced view of possible life in the oceans of Europa and Enceladus?",
+      "options": [
+        "The evidence proves that large shark-like predators already live there.",
+        "The oceans could support mainly microbes or a small biomass, although small predatory multicellular organisms remain possible.",
+        "The oceans cannot support life because they are heated from inside rather than by the Sun.",
+        "Scientists agree that only plants can survive in these oceans."
+      ],
+      "answer": "The oceans could support mainly microbes or a small biomass, although small predatory multicellular organisms remain possible."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190926-what-life-might-be-like-in-the-alien-oceans"
+}

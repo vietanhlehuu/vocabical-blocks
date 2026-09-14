@@ -1,0 +1,53 @@
+{
+  "title": "Would you want to stay in a space hotel?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Orion Span unveiled Aurora Station last April at the Space 2.0 Conference in San Jose, California, it pitched the world's first hotel in orbit: a module the size of a large private jet carrying guests 200 miles above the Earth for 12 days, starting at $9.5m (£7.3m) apiece, with the waiting list booked nearly seven months out. Founder Frank Bunger promises guests a taste of an astronaut's life — sleeping bags attached to the superstructure, freeze-dried food, a pre-launch health screening, and micro-gravity experiments like growing food — plus a virtual reality \"holodeck\" for anyone who gets bored. He even claims the smaller, simpler design makes it safer than the ISS, though he admits it won't be insured until liftoff. The experts, however, are far more wary. Christian Laesser of the University of St Gallen calls Aurora a \"nice gadget\" whose construction remains to be seen, while Robert A Goehlich of Embry-Riddle notes that reality, hoaxes, and science fiction blur together in this field. Space tourism itself isn't new — Dennis Tito paid a reported $20m for a week on the ISS back in 2001. Ten commercial spaceports are already taking shape across the United States, and the country already has rules on the books — the 2016 Commercial Space Launch Competitive Act — which covers liability, indemnification, and risk. Yet deadlines here invite disappointment: Virgin Galactic is nine years behind schedule despite a successful December test flight, SpaceX and Blue Origin are still testing, and XCOR Aerospace went bankrupt in 2017. Health questions loom too, from claustrophobia in the 43.5ft-long module to nausea, bone loss on long trips (though a 12-day stay spares guests), and charged particles that could cause genetic damage. Laesser likens space to Antarctica 30 years ago — a frontier that might yet open. Exactly when, though, nobody can say.",
+  "sentences": [
+    "When Orion Span unveiled Aurora Station last April at the Space 2.0 Conference in San Jose, California, it pitched the world's first hotel in orbit: a module the size of a large private jet carrying guests 200 miles above the Earth for 12 days, starting at $9.5m (£7.3m) apiece, with the waiting list booked nearly seven months out.",
+    "Founder Frank Bunger promises guests a taste of an astronaut's life — sleeping bags attached to the superstructure, freeze-dried food, a pre-launch health screening, and micro-gravity experiments like growing food — plus a virtual reality \"holodeck\" for anyone who gets bored.",
+    "He even claims the smaller, simpler design makes it safer than the ISS, though he admits it won't be insured until liftoff.",
+    "The experts, however, are far more wary.",
+    "Christian Laesser of the University of St Gallen calls Aurora a \"nice gadget\" whose construction remains to be seen, while Robert A Goehlich of Embry-Riddle notes that reality, hoaxes, and science fiction blur together in this field.",
+    "Space tourism itself isn't new — Dennis Tito paid a reported $20m for a week on the ISS back in 2001.",
+    "Ten commercial spaceports are already taking shape across the United States, and the country already has rules on the books — the 2016 Commercial Space Launch Competitive Act — which covers liability, indemnification, and risk.",
+    "Yet deadlines here invite disappointment: Virgin Galactic is nine years behind schedule despite a successful December test flight, SpaceX and Blue Origin are still testing, and XCOR Aerospace went bankrupt in 2017.",
+    "Health questions loom too, from claustrophobia in the 43.5ft-long module to nausea, bone loss on long trips (though a 12-day stay spares guests), and charged particles that could cause genetic damage.",
+    "Laesser likens space to Antarctica 30 years ago — a frontier that might yet open.",
+    "Exactly when, though, nobody can say."
+  ],
+  "questions": [
+    {
+      "question": "What is the starting price for one person's 12-day trip to Aurora Station?",
+      "options": [
+        "$9.5m",
+        "$20m",
+        "$7.3m",
+        "$200m"
+      ],
+      "answer": "$9.5m"
+    },
+    {
+      "question": "Why might someone lose their place on the waiting list for Aurora Station?",
+      "options": [
+        "Because guests must grow food before launch.",
+        "Because delaying the trip could mean they become too old to take the place.",
+        "Because the hotel only stays above Earth for seven days.",
+        "Because Virgin Galactic has already stopped all space tourism."
+      ],
+      "answer": "Because delaying the trip could mean they become too old to take the place."
+    },
+    {
+      "question": "Which statement best captures the contrast between Orion Span's confident proposal and the experts' assessment of Aurora Station?",
+      "options": [
+        "The project is presented as a simpler, potentially safer orbital hotel, but its construction and timing remain uncertain amid technical, health, and industry risks.",
+        "The project is considered fully insured and ready to open, although Orion Span has not yet announced its design.",
+        "Experts agree that the project is impossible because space tourism has never happened and no country has rules for it.",
+        "The project is expected to open soon because its health risks have been eliminated and competing companies have finished testing."
+      ],
+      "answer": "The project is presented as a simpler, potentially safer orbital hotel, but its construction and timing remain uncertain amid technical, health, and industry risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190306-would-you-want-to-stay-in-a-space-hotel"
+}

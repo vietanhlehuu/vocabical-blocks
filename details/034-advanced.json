@@ -1,0 +1,56 @@
+{
+  "title": "How period trackers share your private details",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Mozilla Foundation, the nonprofit behind the Firefox browser, examined the privacy practices of six popular period trackers — Flo, Clue, Stardust, Spot On, Period Calendar and Euki — and found a mixed picture. Stardust was the only app caught sharing detailed reproductive health data with another company: it sends pregnancy status, birth control, moods, alcohol consumption and specific symptoms to a data management firm called RudderStack, which isn't named in its privacy policy. A spokesperson says RudderStack is merely a technical pipeline, contractually barred from selling the data, and doesn't store it long-term. Privacy researcher Shoshana Wodinsky, who conducted Mozilla's tests, says people deserve better. Spot On, made by Planned Parenthood, has its own complications: the app itself doesn't share data, but tapping features like an AI chatbot opens the organization's website, which passes what kind of care you're looking for — including HIV testing or gender-affirming care — to an analytics company called AB Tasty. \"Someone could probably fix this in an afternoon,\" Wodinsky says. Most apps don't share health details, but many send ID numbers to ad platforms run by Google, Meta, Microsoft and TikTok. That's typically legal, yet since the US Supreme Court overturned federal abortion protections in 2022, experts fear such data could surface in criminal cases. Sara Geoghegan of the Electronic Privacy Information Center warns that revealing you use a period app can show law enforcement there's a trove of health data to request. Euki alone earns an unreserved recommendation: it stores everything on your device, requires no account, and offers a decoy feature against snoops. Flo and Clue scored relatively well thanks to granular controls, though both keep health data on their own servers. Their spokespeople call cloud storage necessary and secure, pointing to Flo's Anonymous Mode; Flo says it has never received a subpoena. Track records matter too: Flo settled with the Federal Trade Commission in 2021 over allegations it shared sensitive user data despite promising privacy. Geoghegan argues the risks underline the need for US regulation, where there's no national privacy law.",
+  "sentences": [
+    "The Mozilla Foundation, the nonprofit behind the Firefox browser, examined the privacy practices of six popular period trackers — Flo, Clue, Stardust, Spot On, Period Calendar and Euki — and found a mixed picture.",
+    "Stardust was the only app caught sharing detailed reproductive health data with another company: it sends pregnancy status, birth control, moods, alcohol consumption and specific symptoms to a data management firm called RudderStack, which isn't named in its privacy policy.",
+    "A spokesperson says RudderStack is merely a technical pipeline, contractually barred from selling the data, and doesn't store it long-term.",
+    "Privacy researcher Shoshana Wodinsky, who conducted Mozilla's tests, says people deserve better.",
+    "Spot On, made by Planned Parenthood, has its own complications: the app itself doesn't share data, but tapping features like an AI chatbot opens the organization's website, which passes what kind of care you're looking for — including HIV testing or gender-affirming care — to an analytics company called AB Tasty.",
+    "\"Someone could probably fix this in an afternoon,\" Wodinsky says.",
+    "Most apps don't share health details, but many send ID numbers to ad platforms run by Google, Meta, Microsoft and TikTok.",
+    "That's typically legal, yet since the US Supreme Court overturned federal abortion protections in 2022, experts fear such data could surface in criminal cases.",
+    "Sara Geoghegan of the Electronic Privacy Information Center warns that revealing you use a period app can show law enforcement there's a trove of health data to request.",
+    "Euki alone earns an unreserved recommendation: it stores everything on your device, requires no account, and offers a decoy feature against snoops.",
+    "Flo and Clue scored relatively well thanks to granular controls, though both keep health data on their own servers.",
+    "Their spokespeople call cloud storage necessary and secure, pointing to Flo's Anonymous Mode; Flo says it has never received a subpoena.",
+    "Track records matter too: Flo settled with the Federal Trade Commission in 2021 over allegations it shared sensitive user data despite promising privacy.",
+    "Geoghegan argues the risks underline the need for US regulation, where there's no national privacy law."
+  ],
+  "questions": [
+    {
+      "question": "Which app does Mozilla say is the best choice?",
+      "options": [
+        "Euki",
+        "Flo",
+        "Stardust",
+        "Spot On"
+      ],
+      "answer": "Euki"
+    },
+    {
+      "question": "Why are experts worried that period-tracking app data could cause problems for users?",
+      "options": [
+        "The data could be used in criminal cases.",
+        "The apps could stop working after one year.",
+        "The data could make advertisements disappear.",
+        "The apps could prevent users from creating accounts."
+      ],
+      "answer": "The data could be used in criminal cases."
+    },
+    {
+      "question": "Which statement best explains the privacy complication involving Spot On?",
+      "options": [
+        "The app itself does not share data, but its website can send care-seeking information to AB Tasty.",
+        "The app shares all user health data directly with Google and Meta.",
+        "The app stores all health data on users' phones and never opens a website.",
+        "The app's AI chatbot creates fake medical information to protect users from snoops."
+      ],
+      "answer": "The app itself does not share data, but its website can send care-seeking information to AB Tasty."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260715-how-period-trackers-share-womens-private-details"
+}

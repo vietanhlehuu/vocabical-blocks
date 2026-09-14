@@ -1,0 +1,44 @@
+{
+  "title": "Apollo in 50 numbers: The technology",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo program pushed computers to their limit, and some of that technology looks surprisingly simple today. To reach the Moon, astronauts used the Apollo Guidance Computer, developed by MIT. It was about the size of a small suitcase and held thousands of silicon chips. Its memory was tiny – 74 KB of permanent memory and 4 KB of RAM – similar to home computers from the 1980s. Still, its software was hard-wired, so it couldn't crash. On the ground, Nasa bought five IBM 360 computers in Houston to track each spacecraft's speed, path, and health in real time, with a spare ready if one failed. During the first Moon landing, alarms called 1201 and 1202 sounded in Neil Armstrong's headset just five minutes after his descent engine fired. Nobody on the spacecraft knew what they meant, but mission controllers had seen them in simulations. Guidance officer Steve Bales gave the go-ahead to continue. The computer was simply busy and had set aside calculations it didn't need right away. Apollo crews even carried early portable cassette players – nine flew on the missions. And when Apollo 15 reached lunar orbit, the crew released a 36kg satellite that sent data back for around six months.",
+  "sentences": [
+    "The Apollo program pushed computers to their limit, and some of that technology looks surprisingly simple today.",
+    "To reach the Moon, astronauts used the Apollo Guidance Computer, developed by MIT.",
+    "It was about the size of a small suitcase and held thousands of silicon chips.",
+    "Its memory was tiny – 74 KB of permanent memory and 4 KB of RAM – similar to home computers from the 1980s.",
+    "Still, its software was hard-wired, so it couldn't crash.",
+    "On the ground, Nasa bought five IBM 360 computers in Houston to track each spacecraft's speed, path, and health in real time, with a spare ready if one failed.",
+    "During the first Moon landing, alarms called 1201 and 1202 sounded in Neil Armstrong's headset just five minutes after his descent engine fired.",
+    "Nobody on the spacecraft knew what they meant, but mission controllers had seen them in simulations.",
+    "Guidance officer Steve Bales gave the go-ahead to continue.",
+    "The computer was simply busy and had set aside calculations it didn't need right away.",
+    "Apollo crews even carried early portable cassette players – nine flew on the missions.",
+    "And when Apollo 15 reached lunar orbit, the crew released a 36kg satellite that sent data back for around six months."
+  ],
+  "questions": [
+    {
+      "question": "How much memory did the Apollo Guidance Computer have?",
+      "options": [
+        "74 KB",
+        "4 KB",
+        "120 KB",
+        "360 KB"
+      ],
+      "answer": "74 KB"
+    },
+    {
+      "question": "Why did mission controllers allow the Moon landing to continue after the 1201 and 1202 alarms sounded?",
+      "options": [
+        "The computer was busy, had set aside calculations it did not need immediately, and controllers had seen similar warnings in simulations.",
+        "The alarms showed that the spacecraft had already landed safely.",
+        "The astronauts had repaired the computer before the alarms sounded.",
+        "The Houston computers had stopped tracking the spacecraft."
+      ],
+      "answer": "The computer was busy, had set aside calculations it did not need immediately, and controllers had seen similar warnings in simulations."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190704-apollo-in-50-numbers-the-technology"
+}

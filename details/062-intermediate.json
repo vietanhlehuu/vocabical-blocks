@@ -1,0 +1,43 @@
+{
+  "title": "Seven ways to trick yourself into eating better",
+  "introduction": null,
+  "language": "en",
+  "main_content": "You might believe you are in control of your food choices, but your senses shape them constantly. Charles Spence, a food psychologist at the University of Oxford, says flavor isn't just about taste — sight, sound, smell, and touch all play a role before food even reaches your mouth. In supermarkets, eye-catching packaging draws our attention, an effect called salience bias. Brown, green, and white packages seem healthier, while red, yellow, and shiny ones suggest something indulgent. Placement matters too: stores put tempting products near the checkouts, which leads us to buy things we hadn't planned on. England has banned foods high in fat, salt, and sugar near checkouts for this reason. At home, Spence suggests hiding brightly colored packages inside an opaque jar. How food is served counts as well: the same dessert tastes sweeter on a white round plate than on a black angular one, and heavier containers and cutlery can make a meal feel more satisfying. Sound helps too — slow music makes people eat slower, higher-pitched music brings out sweetness, and lower-pitched music brings out bitterness. Barbara Rolls, a professor at Pennsylvania State University, found that people felt just as full when the energy density of their meals was reduced by 25% with pureed vegetables such as cauliflower or spinach. Because the portions stayed the same size, they didn't notice the change.",
+  "sentences": [
+    "You might believe you are in control of your food choices, but your senses shape them constantly.",
+    "Charles Spence, a food psychologist at the University of Oxford, says flavor isn't just about taste — sight, sound, smell, and touch all play a role before food even reaches your mouth.",
+    "In supermarkets, eye-catching packaging draws our attention, an effect called salience bias.",
+    "Brown, green, and white packages seem healthier, while red, yellow, and shiny ones suggest something indulgent.",
+    "Placement matters too: stores put tempting products near the checkouts, which leads us to buy things we hadn't planned on.",
+    "England has banned foods high in fat, salt, and sugar near checkouts for this reason.",
+    "At home, Spence suggests hiding brightly colored packages inside an opaque jar.",
+    "How food is served counts as well: the same dessert tastes sweeter on a white round plate than on a black angular one, and heavier containers and cutlery can make a meal feel more satisfying.",
+    "Sound helps too — slow music makes people eat slower, higher-pitched music brings out sweetness, and lower-pitched music brings out bitterness.",
+    "Barbara Rolls, a professor at Pennsylvania State University, found that people felt just as full when the energy density of their meals was reduced by 25% with pureed vegetables such as cauliflower or spinach.",
+    "Because the portions stayed the same size, they didn't notice the change."
+  ],
+  "questions": [
+    {
+      "question": "What can make people buy candy without planning?",
+      "options": [
+        "Slow music in the store",
+        "Candy placed near the checkout",
+        "Dessert served on a white plate",
+        "Vegetables added to a meal"
+      ],
+      "answer": "Candy placed near the checkout"
+    },
+    {
+      "question": "Why did people fail to notice that their meals had 25% less energy density?",
+      "options": [
+        "The meals were served on larger plates.",
+        "The food was made much sweeter.",
+        "The portions remained the same size.",
+        "The meals contained more added sugar."
+      ],
+      "answer": "The portions remained the same size."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260605-how-to-trick-yourself-into-eating-better"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The reason why some people don't wash their hands",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Millions of people don't wash their hands after using the toilet. A 2015 study found that only 26.2 percent of bathroom visits with possible contact with waste were followed by washing with soap. Even in rich countries, where soap is easy to find, just half of people use it. This matters because hand washing can cut the risk of breathing infections by 6 to 44 percent, and scientists say a country's handwashing habits are a good predictor of how widely Covid-19 spreads. Psychologists point to hidden reasons for skipping the sink. The \"optimism bias\" makes people believe bad things won't happen to them — students who felt this way during the 2009 swine flu outbreak planned to wash less. Social norms also play a role: we follow what others around us do. That may be why women in the UK were twice as likely as men to wash at motorway service stations, and why Saudi Arabia scored highest, with 97 percent of people saying they wash with soap. Feelings of disgust matter too. Researchers found that students who watched a revolting video washed far more afterward than those who saw an educational one, and posters showing waste on a bread roll worked better than plain instructions in real bathrooms.",
+  "sentences": [
+    "Millions of people don't wash their hands after using the toilet.",
+    "A 2015 study found that only 26.2 percent of bathroom visits with possible contact with waste were followed by washing with soap.",
+    "Even in rich countries, where soap is easy to find, just half of people use it.",
+    "This matters because hand washing can cut the risk of breathing infections by 6 to 44 percent, and scientists say a country's handwashing habits are a good predictor of how widely Covid-19 spreads.",
+    "Psychologists point to hidden reasons for skipping the sink.",
+    "The \"optimism bias\" makes people believe bad things won't happen to them — students who felt this way during the 2009 swine flu outbreak planned to wash less.",
+    "Social norms also play a role: we follow what others around us do.",
+    "That may be why women in the UK were twice as likely as men to wash at motorway service stations, and why Saudi Arabia scored highest, with 97 percent of people saying they wash with soap.",
+    "Feelings of disgust matter too.",
+    "Researchers found that students who watched a revolting video washed far more afterward than those who saw an educational one, and posters showing waste on a bread roll worked better than plain instructions in real bathrooms."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of toilet visits ended with washing with soap?",
+      "options": [
+        "26.2 percent",
+        "50 percent",
+        "6 percent",
+        "44 percent"
+      ],
+      "answer": "26.2 percent"
+    },
+    {
+      "question": "Why might optimism bias make students wash their hands less during an outbreak?",
+      "options": [
+        "They believe bad things will not happen to them.",
+        "They cannot find soap in any bathroom.",
+        "They think washing hands causes breathing infections.",
+        "They copy doctors who never wash their hands."
+      ],
+      "answer": "They believe bad things will not happen to them."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200417-the-hidden-reasons-some-people-dont-wash-their-hands"
+}

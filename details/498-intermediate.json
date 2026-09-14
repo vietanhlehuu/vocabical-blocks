@@ -1,0 +1,41 @@
+{
+  "title": "Why your laptop is a gold mine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Each year, the world throws away an estimated 50 million tonnes of electronic waste, but only 20% of it is formally recycled. Old laptops and phones actually contain gold — about 7% of the world's gold is sitting in disused electronics. The Royal Mint, the UK's official coin maker near Cardiff in Wales, has patented a clean way to recover it together with the Canadian start-up Excir. Chemist Hayley Messenger says their \"magic green solution\" dissolves gold from circuit boards at room temperature in just four minutes, and the same solution can be reused up to 20 times. Later this year, the Mint will open a multi-million-pound factory able to process 90 tonnes of circuit boards per week, recovering hundreds of kilograms of gold annually. About 50 suppliers deliver boards from around the country. The leftovers aren't wasted either: copper, steel and tin go to specialist recyclers, and some processing energy becomes synthetic gas to power the site, part of a plan to run on 70% renewable power. Experts say far more could be done. UK households are hoarding 527 million old electricals, including 31 million laptops, and in the US, mobile phones holding $60m (£47m) worth of gold and silver are thrown out every year.",
+  "sentences": [
+    "Each year, the world throws away an estimated 50 million tonnes of electronic waste, but only 20% of it is formally recycled.",
+    "Old laptops and phones actually contain gold — about 7% of the world's gold is sitting in disused electronics.",
+    "The Royal Mint, the UK's official coin maker near Cardiff in Wales, has patented a clean way to recover it together with the Canadian start-up Excir.",
+    "Chemist Hayley Messenger says their \"magic green solution\" dissolves gold from circuit boards at room temperature in just four minutes, and the same solution can be reused up to 20 times.",
+    "Later this year, the Mint will open a multi-million-pound factory able to process 90 tonnes of circuit boards per week, recovering hundreds of kilograms of gold annually.",
+    "About 50 suppliers deliver boards from around the country.",
+    "The leftovers aren't wasted either: copper, steel and tin go to specialist recyclers, and some processing energy becomes synthetic gas to power the site, part of a plan to run on 70% renewable power.",
+    "Experts say far more could be done.",
+    "UK households are hoarding 527 million old electricals, including 31 million laptops, and in the US, mobile phones holding $60m (£47m) worth of gold and silver are thrown out every year."
+  ],
+  "questions": [
+    {
+      "question": "How much of this waste gets recycled each year?",
+      "options": [
+        "10%",
+        "20%",
+        "50%",
+        "70%"
+      ],
+      "answer": "20%"
+    },
+    {
+      "question": "What makes the Royal Mint and Excir's gold-recovery solution especially useful for processing electronic waste?",
+      "options": [
+        "It dissolves gold at room temperature in four minutes and can be reused up to 20 times.",
+        "It melts every metal on a circuit board immediately at a very high temperature.",
+        "It removes gold only after the circuit boards have been shipped abroad for smelting.",
+        "It produces gold without needing any circuit boards or other electronic parts."
+      ],
+      "answer": "It dissolves gold at room temperature in four minutes and can be reused up to 20 times."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230904-how-the-royal-mint-is-turning-electronic-waste-into-gold"
+}

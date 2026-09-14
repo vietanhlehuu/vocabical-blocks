@@ -1,0 +1,41 @@
+{
+  "title": "How electric scooters are driving China's salt battery push",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Hangzhou, China, the scooter maker Yadea showed off new electric mopeds that run on sodium-ion batteries instead of the usual lead-acid or lithium-ion cells. The scooters cost between £300 and £500 ($400 and $660), and special chargers can bring them from 0% to 80% power in 15 minutes. Sodium is an abundant element that can be taken from sea salt, and it is about 400 times more common than lithium. That could make batteries cheaper and reduce dependence on minerals that are hard to get. Two-wheelers are a huge market: around 55 million electric two-wheelers were sold in China in 2023, nearly six times the number of all electric cars sold there that year. Yadea even tested battery swapping with 150,000 food delivery couriers in Shenzhen. Still, there are problems. Sodium batteries store at least 30% less energy than lithium ones, and experts say they cannot yet compete on price or performance in cars. Some researchers believe they may be safer than lithium batteries, but others warn there is not enough research yet to be sure.",
+  "sentences": [
+    "In Hangzhou, China, the scooter maker Yadea showed off new electric mopeds that run on sodium-ion batteries instead of the usual lead-acid or lithium-ion cells.",
+    "The scooters cost between £300 and £500 ($400 and $660), and special chargers can bring them from 0% to 80% power in 15 minutes.",
+    "Sodium is an abundant element that can be taken from sea salt, and it is about 400 times more common than lithium.",
+    "That could make batteries cheaper and reduce dependence on minerals that are hard to get.",
+    "Two-wheelers are a huge market: around 55 million electric two-wheelers were sold in China in 2023, nearly six times the number of all electric cars sold there that year.",
+    "Yadea even tested battery swapping with 150,000 food delivery couriers in Shenzhen.",
+    "Still, there are problems.",
+    "Sodium batteries store at least 30% less energy than lithium ones, and experts say they cannot yet compete on price or performance in cars.",
+    "Some researchers believe they may be safer than lithium batteries, but others warn there is not enough research yet to be sure."
+  ],
+  "questions": [
+    {
+      "question": "What can a charger do in 15 minutes?",
+      "options": [
+        "Fill a battery to 80% power.",
+        "Make a battery last 80 years.",
+        "Change a sodium battery into a lithium battery.",
+        "Charge an electric car for a long journey."
+      ],
+      "answer": "Fill a battery to 80% power."
+    },
+    {
+      "question": "Why could using sodium instead of lithium help make batteries cheaper and reduce dependence on hard-to-get minerals?",
+      "options": [
+        "Sodium is abundant and can come from sea salt.",
+        "Sodium batteries store more energy than lithium batteries.",
+        "Lithium is only found in electric cars.",
+        "Sodium batteries do not need any minerals."
+      ],
+      "answer": "Sodium is abundant and can come from sea salt."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250530-how-electric-scooters-are-driving-chinas-salt-battery-push"
+}

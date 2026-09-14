@@ -1,0 +1,52 @@
+{
+  "title": "The ultra-cold temperatures needed for epic nuclear science",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep beneath the border between France and Switzerland, Cern's Large Hadron Collider smashes subatomic particles together so physicists can measure them ever more precisely. After an upgrade due to bear fruit by the 2030s it will produce far more collisions, and if any measurement strays from the values laid out by the Standard Model of physics, \"we'll know there must be some new physics,\" as Martin Aleksa, technical coordinator of the Atlas experiment, puts it. Oddly enough, part of that frontier research rests on technology straight out of supermarket fridges. Heat exchanger maker Swep developed a device that will cool parts of the Atlas experiment to -45C (-49F) once the upgrade is finished, cutting electronics noise linked with radiation. Its design allows carbon dioxide to serve as the refrigerant — less climate-damaging than what came before, though still a greenhouse gas — and Swep sees commercial spinoffs too, from chill cabinets to industrial cooling. Deeper in the collider, over 1,000 electromagnets sit at 1.9 Kelvin (-271C), colder than the Boomerang Nebula, the coldest known natural spot in the Universe. Below 10 Kelvin, the niobium-titanium coils become superconductors, carrying current with no resistance so they don't overheat; getting there takes weeks of staged cooling with liquid helium. Dilution refrigeration goes further still, exploiting how helium-3 floats atop helium-4 like oil on water — Richard Haley of Lancaster University likens it to \"upside-down evaporation\" — reaching down to 5-10 millikelvin. Helium-3 is so scarce that a liter can cost thousands of pounds. These techniques reach beyond particle physics: dilution fridges keep error-prone qubits cold in quantum computers, chilled semiconductors can be imaged sharply when cooled as low as three Kelvin, and scientists have even slowed light from its usual 1.08 billion km/h to just 61 km/h.",
+  "sentences": [
+    "Deep beneath the border between France and Switzerland, Cern's Large Hadron Collider smashes subatomic particles together so physicists can measure them ever more precisely.",
+    "After an upgrade due to bear fruit by the 2030s it will produce far more collisions, and if any measurement strays from the values laid out by the Standard Model of physics, \"we'll know there must be some new physics,\" as Martin Aleksa, technical coordinator of the Atlas experiment, puts it.",
+    "Oddly enough, part of that frontier research rests on technology straight out of supermarket fridges.",
+    "Heat exchanger maker Swep developed a device that will cool parts of the Atlas experiment to -45C (-49F) once the upgrade is finished, cutting electronics noise linked with radiation.",
+    "Its design allows carbon dioxide to serve as the refrigerant — less climate-damaging than what came before, though still a greenhouse gas — and Swep sees commercial spinoffs too, from chill cabinets to industrial cooling.",
+    "Deeper in the collider, over 1,000 electromagnets sit at 1.9 Kelvin (-271C), colder than the Boomerang Nebula, the coldest known natural spot in the Universe.",
+    "Below 10 Kelvin, the niobium-titanium coils become superconductors, carrying current with no resistance so they don't overheat; getting there takes weeks of staged cooling with liquid helium.",
+    "Dilution refrigeration goes further still, exploiting how helium-3 floats atop helium-4 like oil on water — Richard Haley of Lancaster University likens it to \"upside-down evaporation\" — reaching down to 5-10 millikelvin.",
+    "Helium-3 is so scarce that a liter can cost thousands of pounds.",
+    "These techniques reach beyond particle physics: dilution fridges keep error-prone qubits cold in quantum computers, chilled semiconductors can be imaged sharply when cooled as low as three Kelvin, and scientists have even slowed light from its usual 1.08 billion km/h to just 61 km/h."
+  ],
+  "questions": [
+    {
+      "question": "Where is the Large Hadron Collider buried?",
+      "options": [
+        "Between France and Switzerland",
+        "Inside a quantum computer",
+        "Under the Boomerang Nebula",
+        "In the center of the Universe"
+      ],
+      "answer": "Between France and Switzerland"
+    },
+    {
+      "question": "Why will some parts of the Atlas experiment be cooled to -45C (-49F) after the LHC upgrade?",
+      "options": [
+        "To reduce electronics noise caused by radiation",
+        "To make the particle collisions happen more slowly",
+        "To turn the electromagnets into superconductors",
+        "To replace all helium with carbon dioxide"
+      ],
+      "answer": "To reduce electronics noise caused by radiation"
+    },
+    {
+      "question": "Which statement best explains how the LHC's cooling technologies connect particle physics with broader scientific and commercial uses?",
+      "options": [
+        "They support precise particle research while also enabling applications such as quantum computing and industrial cooling",
+        "They show that all cooling methods used in the LHC were originally created for quantum computers",
+        "They make the LHC environmentally harmless by removing every greenhouse gas from its systems",
+        "They are useful only because they allow scientists to observe the coldest natural place in the Universe"
+      ],
+      "answer": "They support precise particle research while also enabling applications such as quantum computing and industrial cooling"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260112-the-ultra-cold-temperatures-needed-for-epic-nuclear-science"
+}

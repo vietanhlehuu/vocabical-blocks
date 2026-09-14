@@ -1,0 +1,54 @@
+{
+  "title": "'He was always in the right spot': How Brazil is betting on 'smart vests' in its bid for World Cup glory",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Brazil, with a record five men's World Cup titles, has stumbled in its past five tournaments, and for 2026 the federation is leaning on wearable technology to find an edge. Most professional players in Brazil wear sensor-laden \"smart vests\" under their strips at their clubs, capturing sprint speeds, heart rates, fatigue levels, and injury recovery data. Clubs relay that information to the national team's sports science department, letting staff monitor players year-round — a real advantage for a national side whose squad members are scattered across leagues and continents. \"On a daily basis, when we are not with the players, we communicate with the clubs,\" explains Guilherme Passos, head of sports science. The data shapes selection, tactical roles, and especially the rehabilitation of hamstring injuries, where high-speed running metrics help scientists judge whether a muscle has safely recovered; it can even suggest whether a fast winger suits a counter-attacking system or a player should start rather than come on as an impact substitute. The vests will keep streaming live data throughout the tournament. The reporter Paul Carter tested a Catapult vest with Boston Legacy of the NWSL: his heart rate hit 177 beats per minute, and his \"player load\" showed far more stress per distance than an elite footballer generates. But the article's central caveat is that more data doesn't automatically mean better decisions. Passos recalls a player covering only around 6km (3.7 miles) a match — roughly half his teammates' distance — who turned out, on video review, to be constantly in the perfect tactical position and highly efficient. Football is not athletics, he argues; excellent metrics may still be the wrong fit for a system, and psychology and technique matter. Even with Fifa and Lenovo's AI assistant, Football AI Pro, analyzing millions of data points at this World Cup, Brazil's leaders insist the decisive factor is the specialized people translating data into practical decisions. Glory, ultimately, will be decided on the pitch.",
+  "sentences": [
+    "Brazil, with a record five men's World Cup titles, has stumbled in its past five tournaments, and for 2026 the federation is leaning on wearable technology to find an edge.",
+    "Most professional players in Brazil wear sensor-laden \"smart vests\" under their strips at their clubs, capturing sprint speeds, heart rates, fatigue levels, and injury recovery data.",
+    "Clubs relay that information to the national team's sports science department, letting staff monitor players year-round — a real advantage for a national side whose squad members are scattered across leagues and continents.",
+    "\"On a daily basis, when we are not with the players, we communicate with the clubs,\" explains Guilherme Passos, head of sports science.",
+    "The data shapes selection, tactical roles, and especially the rehabilitation of hamstring injuries, where high-speed running metrics help scientists judge whether a muscle has safely recovered; it can even suggest whether a fast winger suits a counter-attacking system or a player should start rather than come on as an impact substitute.",
+    "The vests will keep streaming live data throughout the tournament.",
+    "The reporter Paul Carter tested a Catapult vest with Boston Legacy of the NWSL: his heart rate hit 177 beats per minute, and his \"player load\" showed far more stress per distance than an elite footballer generates.",
+    "But the article's central caveat is that more data doesn't automatically mean better decisions.",
+    "Passos recalls a player covering only around 6km (3.7 miles) a match — roughly half his teammates' distance — who turned out, on video review, to be constantly in the perfect tactical position and highly efficient.",
+    "Football is not athletics, he argues; excellent metrics may still be the wrong fit for a system, and psychology and technique matter.",
+    "Even with Fifa and Lenovo's AI assistant, Football AI Pro, analyzing millions of data points at this World Cup, Brazil's leaders insist the decisive factor is the specialized people translating data into practical decisions.",
+    "Glory, ultimately, will be decided on the pitch."
+  ],
+  "questions": [
+    {
+      "question": "What do Brazil's smart vests measure?",
+      "options": [
+        "How fast players run and how tired they are.",
+        "How many goals players score in each tournament.",
+        "How much money clubs spend on their players.",
+        "How many countries players visit each year."
+      ],
+      "answer": "How fast players run and how tired they are."
+    },
+    {
+      "question": "Why is the daily data from Brazilian clubs especially useful to the national team staff?",
+      "options": [
+        "They let staff monitor players who are spread across different leagues and continents.",
+        "They allow staff to spend every day training with all the national team's players.",
+        "They show that Brazilian players run farther than players from every other nation.",
+        "They replace the need for coaches to watch matches or make tactical decisions."
+      ],
+      "answer": "They let staff monitor players who are spread across different leagues and continents."
+    },
+    {
+      "question": "What central limitation of performance data does the article emphasize, despite Brazil's use of smart vests and AI analysis?",
+      "options": [
+        "More data does not automatically produce better decisions; experts must interpret it alongside psychology, technique, and tactical fit.",
+        "Data is useful only when players run farther than all of their teammates in every match.",
+        "AI analysis makes human judgment unnecessary when millions of data points are available.",
+        "Wearable technology can measure injuries but cannot provide information about running or fatigue."
+      ],
+      "answer": "More data does not automatically produce better decisions; experts must interpret it alongside psychology, technique, and tactical fit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260611-he-was-always-in-the-right-spot-how-brazil-is-betting-on-smart-vests-in-its-bid-for-world-cup-glory"
+}

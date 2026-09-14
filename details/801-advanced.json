@@ -1,0 +1,54 @@
+{
+  "title": "How do you keep a space station clean?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "By 1998, after 12 years in orbit, Russia's Mir space station was falling apart — power cuts, unreliable computers, a leaking climate control system — yet nothing prepared its crew for what an inspection panel revealed: globules of murky water, each roughly the size of a football, teeming with bacteria, fungi, and mites. Worse still were colonies eating the rubberized window seals and acid-excreting bugs slowly chewing through electrical cabling. Every module had launched near-pristine from clean rooms; everything alive aboard had hitched a ride with its human occupants. That legacy shaped the International Space Station, which by November this year will have been continuously occupied for 20 years. Christine Moissl-Eichinger of the Medical University of Graz led a European Space Agency study of the ISS microbiome and found a stable community of some 55 different types of microorganisms. Though they've adapted to metal surfaces — so-called technophiles that could pose long-term risks to station systems — they showed no greater resistance to antibiotics or other traits harmful to humans. Keeping the station habitable falls partly to the crew, who wipe down surfaces weekly with antimicrobial wipes and vacuum up debris, and partly to engineering: the ISS is kept drier than Mir, with constant airflow pushing dust toward filters rather than letting it settle. Christophe Lasseur, who heads life support research at Esa, notes that anything loose — pencils, glasses — drifts toward the air vents. The bigger question looms beyond low Earth orbit. Past the Van Allen radiation belts, radiation exposure could speed microbial evolution through genetic mutation, and Nasa's planned Gateway lunar station may sit empty for months at a time — conditions Lasseur warns could favor microbial growth. Meanwhile, a working group of major space agencies is set to publish recommendations on protecting Mars from human contamination, and scientists remain wary about returning Martian samples to Earth. There's also the matter of some 96 bags of Apollo-era human waste on the Moon, which Nasa hopes to examine for surviving bacteria when people return within the next decade.",
+  "sentences": [
+    "By 1998, after 12 years in orbit, Russia's Mir space station was falling apart — power cuts, unreliable computers, a leaking climate control system — yet nothing prepared its crew for what an inspection panel revealed: globules of murky water, each roughly the size of a football, teeming with bacteria, fungi, and mites.",
+    "Worse still were colonies eating the rubberized window seals and acid-excreting bugs slowly chewing through electrical cabling.",
+    "Every module had launched near-pristine from clean rooms; everything alive aboard had hitched a ride with its human occupants.",
+    "That legacy shaped the International Space Station, which by November this year will have been continuously occupied for 20 years.",
+    "Christine Moissl-Eichinger of the Medical University of Graz led a European Space Agency study of the ISS microbiome and found a stable community of some 55 different types of microorganisms.",
+    "Though they've adapted to metal surfaces — so-called technophiles that could pose long-term risks to station systems — they showed no greater resistance to antibiotics or other traits harmful to humans.",
+    "Keeping the station habitable falls partly to the crew, who wipe down surfaces weekly with antimicrobial wipes and vacuum up debris, and partly to engineering: the ISS is kept drier than Mir, with constant airflow pushing dust toward filters rather than letting it settle.",
+    "Christophe Lasseur, who heads life support research at Esa, notes that anything loose — pencils, glasses — drifts toward the air vents.",
+    "The bigger question looms beyond low Earth orbit.",
+    "Past the Van Allen radiation belts, radiation exposure could speed microbial evolution through genetic mutation, and Nasa's planned Gateway lunar station may sit empty for months at a time — conditions Lasseur warns could favor microbial growth.",
+    "Meanwhile, a working group of major space agencies is set to publish recommendations on protecting Mars from human contamination, and scientists remain wary about returning Martian samples to Earth.",
+    "There's also the matter of some 96 bags of Apollo-era human waste on the Moon, which Nasa hopes to examine for surviving bacteria when people return within the next decade."
+  ],
+  "questions": [
+    {
+      "question": "What did the Mir crew find in 1998?",
+      "options": [
+        "A new type of food for astronauts",
+        "Football-sized balls of dirty water with microbes",
+        "A broken telescope outside the station",
+        "Old waste bags collected from the Moon"
+      ],
+      "answer": "Football-sized balls of dirty water with microbes"
+    },
+    {
+      "question": "How did the problems on Mir affect the way the International Space Station is operated?",
+      "options": [
+        "Mir's crew stopped cleaning because the microbes were harmless",
+        "Engineers removed metal surfaces from the station",
+        "ISS crews wipe surfaces weekly and use a vacuum cleaner",
+        "The station was made warmer to slow bacterial growth"
+      ],
+      "answer": "ISS crews wipe surfaces weekly and use a vacuum cleaner"
+    },
+    {
+      "question": "Why could missions beyond the Van Allen radiation belts create a greater microbial-management concern than missions in low Earth orbit?",
+      "options": [
+        "Radiation would destroy every microbe, so spacecraft would have no living organisms",
+        "Dry conditions would prevent microbes from changing during long missions",
+        "Without metal surfaces, microbes would become harmless on the Moon and Mars",
+        "Radiation could speed microbial change, and crewless periods could favor growth"
+      ],
+      "answer": "Radiation could speed microbial change, and crewless periods could favor growth"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200311-how-do-you-keep-a-space-station-clean"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "The quest that discovered thousands of new species",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When HMS Challenger set sail from Portsmouth in December 1872, during a bitter British winter, few aboard could have guessed the voyage would give oceanography its foundation. Over 1,250 days, the former warship, its guns removed but still flying the naval flag, covered 68,000 nautical miles (125,900km) around the globe under Captain George Nares and chief scientist Charles Wyville Thomson, who was later knighted. She carried five scientists, a prosector, an official artist, 21 naval officers, and 216 crew. Though she had a small steam engine, it mostly ran the dredging platform or held the ship steady during soundings; the epic journey itself was made under sail, through icebergs in the far south, calls across Polynesia and Southeast Asia, and heavy weather soon after leaving port. The work was relentless drudgery, and sailors literally called it \"drudging,\" hauling up dredge after dredge of gloopy mud. The crew completed 362 soundings, each combining depth measurement, water and silt samples, temperature readings at several depths, and netted fauna. In March 1875, near Guam, a routine sounding by pure chance struck what we now know as the Mariana Trench at 4,475 fathoms (26,850ft or 8.1km), still the deepest point discovered, now named Challenger Deep. New species turned up everywhere; thousands were shipped back to England and sent to experts worldwide, whatever their nationality, which historians say gave the resulting reports their lasting authority. Those reports took 23 years and grew to 50 volumes, each the thickness of a family Bible; Thomson died partway through, apparently worn down by dealing with the publishers. Challenger came home in May 1876 with only around 140 of her original company, deaths and desertions having thinned the ranks. Her legacy keeps growing: because her samples predate plastic pollution and capture conditions roughly 150 years ago, near the start of industrial carbon emissions, researchers now use her shells, specimens, and precise temperature differences as a baseline for tracking how rising carbon dioxide is acidifying the oceans, evidence that could prove vital as the deep ocean keeps changing beyond our sight.",
+  "sentences": [
+    "When HMS Challenger set sail from Portsmouth in December 1872, during a bitter British winter, few aboard could have guessed the voyage would give oceanography its foundation.",
+    "Over 1,250 days, the former warship, its guns removed but still flying the naval flag, covered 68,000 nautical miles (125,900km) around the globe under Captain George Nares and chief scientist Charles Wyville Thomson, who was later knighted.",
+    "She carried five scientists, a prosector, an official artist, 21 naval officers, and 216 crew.",
+    "Though she had a small steam engine, it mostly ran the dredging platform or held the ship steady during soundings; the epic journey itself was made under sail, through icebergs in the far south, calls across Polynesia and Southeast Asia, and heavy weather soon after leaving port.",
+    "The work was relentless drudgery, and sailors literally called it \"drudging,\" hauling up dredge after dredge of gloopy mud.",
+    "The crew completed 362 soundings, each combining depth measurement, water and silt samples, temperature readings at several depths, and netted fauna.",
+    "In March 1875, near Guam, a routine sounding by pure chance struck what we now know as the Mariana Trench at 4,475 fathoms (26,850ft or 8.1km), still the deepest point discovered, now named Challenger Deep.",
+    "New species turned up everywhere; thousands were shipped back to England and sent to experts worldwide, whatever their nationality, which historians say gave the resulting reports their lasting authority.",
+    "Those reports took 23 years and grew to 50 volumes, each the thickness of a family Bible; Thomson died partway through, apparently worn down by dealing with the publishers.",
+    "Challenger came home in May 1876 with only around 140 of her original company, deaths and desertions having thinned the ranks.",
+    "Her legacy keeps growing: because her samples predate plastic pollution and capture conditions roughly 150 years ago, near the start of industrial carbon emissions, researchers now use her shells, specimens, and precise temperature differences as a baseline for tracking how rising carbon dioxide is acidifying the oceans, evidence that could prove vital as the deep ocean keeps changing beyond our sight."
+  ],
+  "questions": [
+    {
+      "question": "How long did HMS Challenger's trip take?",
+      "options": [
+        "Three and a half years",
+        "Three and a half months",
+        "One year",
+        "Twenty-three years"
+      ],
+      "answer": "Three and a half years"
+    },
+    {
+      "question": "Why was most of HMS Challenger's journey made under sail instead of steam power?",
+      "options": [
+        "Its small steam engine was mainly used for dredging equipment.",
+        "The crew had no experience using a steam engine.",
+        "The ship's steam engine was removed before the voyage began.",
+        "The voyage stayed close to shore where sailing was required."
+      ],
+      "answer": "Its small steam engine was mainly used for dredging equipment."
+    },
+    {
+      "question": "Why are HMS Challenger's old samples especially valuable for studying modern changes in the ocean?",
+      "options": [
+        "They provide a baseline from before plastic pollution and near the beginning of industrial carbon emissions.",
+        "They show that the deep ocean has remained completely unchanged since the 1870s.",
+        "They contain modern measurements collected after carbon dioxide began acidifying the oceans.",
+        "They prove that plastic pollution was already widespread when the voyage took place."
+      ],
+      "answer": "They provide a baseline from before plastic pollution and near the beginning of industrial carbon emissions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210204-the-quest-that-discovered-thousands-of-new-species"
+}

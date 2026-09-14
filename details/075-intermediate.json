@@ -1,0 +1,42 @@
+{
+  "title": "Trillions of miles of data: Your car is spying on you, and it's only just the beginning",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your car may be collecting far more information about you than you realize. Modern cars are computers on wheels, and many record your location, who rides with you, how you drive, and even details like your weight, age, race, and facial expressions. Most new cars have internet connections, so this data can be sent out while you drive. A 2023 Mozilla analysis looked at the privacy policies of 25 car brands, and every one failed the group's privacy standards. Mozilla called cars the worst product category it had ever reviewed for privacy. Insurance companies are among the biggest buyers of this data, and it can cost you money. One driver found a data broker held 130 pages of information about six months of his trips, and his insurance costs jumped 21% after the data was shared. The Federal Trade Commission stepped in, and General Motors is now barred from selling vehicle data for five years. A new US law will soon require cameras that check whether drivers are drunk or tired, but it includes no rules about what happens to that data. Experts say you can opt out of insurance tracking programs, adjust your car's privacy settings, and ask companies to delete your data.",
+  "sentences": [
+    "Your car may be collecting far more information about you than you realize.",
+    "Modern cars are computers on wheels, and many record your location, who rides with you, how you drive, and even details like your weight, age, race, and facial expressions.",
+    "Most new cars have internet connections, so this data can be sent out while you drive.",
+    "A 2023 Mozilla analysis looked at the privacy policies of 25 car brands, and every one failed the group's privacy standards.",
+    "Mozilla called cars the worst product category it had ever reviewed for privacy.",
+    "Insurance companies are among the biggest buyers of this data, and it can cost you money.",
+    "One driver found a data broker held 130 pages of information about six months of his trips, and his insurance costs jumped 21% after the data was shared.",
+    "The Federal Trade Commission stepped in, and General Motors is now barred from selling vehicle data for five years.",
+    "A new US law will soon require cameras that check whether drivers are drunk or tired, but it includes no rules about what happens to that data.",
+    "Experts say you can opt out of insurance tracking programs, adjust your car's privacy settings, and ask companies to delete your data."
+  ],
+  "questions": [
+    {
+      "question": "What can most new cars do while you drive?",
+      "options": [
+        "Send data out",
+        "Stop recording all information",
+        "Work without any internet connection",
+        "Delete every record automatically"
+      ],
+      "answer": "Send data out"
+    },
+    {
+      "question": "Why can information collected by cars cost drivers money?",
+      "options": [
+        "Insurance companies buy the data, and sharing it can raise insurance costs.",
+        "Car companies use the data to give every driver a free insurance policy.",
+        "The data makes cars use more fuel whenever they connect to the internet.",
+        "Drivers must pay data brokers to keep their trips from being recorded."
+      ],
+      "answer": "Insurance companies buy the data, and sharing it can raise insurance costs."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260513-your-car-is-spying-on-you-its-about-to-get-worse"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "The cement that could turn your house into a giant battery",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Researchers at MIT have turned concrete into an energy storage device. Damian Stefaniuk and his colleagues mixed three cheap materials: water, cement, and carbon black, a soot-like substance that conducts electricity well. When they wired the dark blocks to an LED, it lit up. At first, even the professors did not believe it worked. The idea matters because renewable energy from the Sun and wind comes and goes, so it must be stored. Batteries depend on lithium, but there are only 101 lithium mines in the world, and mining it uses lots of energy and water. A supercapacitor charges much faster than a lithium-ion battery and lasts longer, though it releases energy quickly, which makes it poor for phones or electric cars. Right now the concrete stores a little under 300 watt-hours per cubic meter, enough to power a 10-watt LED bulb for 30 hours. Stefaniuk says a foundation holding 30-40 cubic meters of concrete could meet a house's daily energy needs.",
+  "sentences": [
+    "Researchers at MIT have turned concrete into an energy storage device.",
+    "Damian Stefaniuk and his colleagues mixed three cheap materials: water, cement, and carbon black, a soot-like substance that conducts electricity well.",
+    "When they wired the dark blocks to an LED, it lit up.",
+    "At first, even the professors did not believe it worked.",
+    "The idea matters because renewable energy from the Sun and wind comes and goes, so it must be stored.",
+    "Batteries depend on lithium, but there are only 101 lithium mines in the world, and mining it uses lots of energy and water.",
+    "A supercapacitor charges much faster than a lithium-ion battery and lasts longer, though it releases energy quickly, which makes it poor for phones or electric cars.",
+    "Right now the concrete stores a little under 300 watt-hours per cubic meter, enough to power a 10-watt LED bulb for 30 hours.",
+    "Stefaniuk says a foundation holding 30-40 cubic meters of concrete could meet a house's daily energy needs."
+  ],
+  "questions": [
+    {
+      "question": "What did the new concrete power?",
+      "options": [
+        "A small light",
+        "A mobile phone",
+        "An electric car",
+        "A house"
+      ],
+      "answer": "A small light"
+    },
+    {
+      "question": "Why could the concrete energy-storage device be useful when more electricity comes from the Sun and wind?",
+      "options": [
+        "Because solar and wind power are always available",
+        "Because solar and wind power come and go, so their energy must be stored",
+        "Because concrete produces more electricity than the Sun and wind",
+        "Because lithium mines use no energy or water"
+      ],
+      "answer": "Because solar and wind power come and go, so their energy must be stored"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240610-how-the-concrete-in-your-house-could-be-turned-into-a-battery"
+}

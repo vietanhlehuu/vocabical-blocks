@@ -1,0 +1,52 @@
+{
+  "title": "The other 'Niño' that fuels the most destructive hurricanes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Last year showed how a single storm in the wrong place can unleash chaos: despite a near-normal season, one hurricane became one of the deadliest tropical cyclones in US history, and along with Fiona's damage in Puerto Rico, helped make it the third-costliest season on record. For 2023, NOAA has upgraded its outlook, warning that the Atlantic season is now likely to be above normal. The complication is a push-and-pull between competing climate patterns. El Niño, the dominant Pacific pattern, increases vertical wind shear over the Atlantic, which can tear developing hurricanes apart — yet it has also been linked to higher storm risk in the northeast Pacific, where Tropical Storm Hilary became the first storm to hit Southern California since 1939. Meanwhile, researchers including NOAA oceanographer Hosmay Lopez are drawing attention to the under-studied Atlantic Niño, a temperature cycle off equatorial Africa. Storms born there — Cape Verde hurricanes — have long stretches of open ocean to feed on warm water, and they account for 80-85% of all major hurricanes striking the US and Caribbean, giving Atlantic Niño potentially outsized influence on a season's destructiveness. Phil Klotzbach of Colorado State University calls this year a \"clash of the titans\": although El Niño is building quickly, Atlantic sea surface temperatures are at record highs, and NOAA's August forecast puts the odds of an above-normal season at around 60%. Colorado State estimates a 48% probability of a major hurricane making landfall along the US coastline, up from the long-term average of 43%. Climate change adds further uncertainty: research suggests Atlantic Niños may weaken under global warming even as human-made heating loads the dice toward more intense storms. The forecasters' message is simple: get prepared.",
+  "sentences": [
+    "Last year showed how a single storm in the wrong place can unleash chaos: despite a near-normal season, one hurricane became one of the deadliest tropical cyclones in US history, and along with Fiona's damage in Puerto Rico, helped make it the third-costliest season on record.",
+    "For 2023, NOAA has upgraded its outlook, warning that the Atlantic season is now likely to be above normal.",
+    "The complication is a push-and-pull between competing climate patterns.",
+    "El Niño, the dominant Pacific pattern, increases vertical wind shear over the Atlantic, which can tear developing hurricanes apart — yet it has also been linked to higher storm risk in the northeast Pacific, where Tropical Storm Hilary became the first storm to hit Southern California since 1939.",
+    "Meanwhile, researchers including NOAA oceanographer Hosmay Lopez are drawing attention to the under-studied Atlantic Niño, a temperature cycle off equatorial Africa.",
+    "Storms born there — Cape Verde hurricanes — have long stretches of open ocean to feed on warm water, and they account for 80-85% of all major hurricanes striking the US and Caribbean, giving Atlantic Niño potentially outsized influence on a season's destructiveness.",
+    "Phil Klotzbach of Colorado State University calls this year a \"clash of the titans\": although El Niño is building quickly, Atlantic sea surface temperatures are at record highs, and NOAA's August forecast puts the odds of an above-normal season at around 60%.",
+    "Colorado State estimates a 48% probability of a major hurricane making landfall along the US coastline, up from the long-term average of 43%.",
+    "Climate change adds further uncertainty: research suggests Atlantic Niños may weaken under global warming even as human-made heating loads the dice toward more intense storms.",
+    "The forecasters' message is simple: get prepared."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists call the warm water pattern in the Atlantic Ocean?",
+      "options": [
+        "The Atlantic Niño",
+        "The Pacific Niño",
+        "The Cape Verde Cycle",
+        "The Caribbean Warm Wave"
+      ],
+      "answer": "The Atlantic Niño"
+    },
+    {
+      "question": "Why does El Niño usually weaken hurricanes in the Atlantic Ocean?",
+      "options": [
+        "It creates wind shear that tears storms apart.",
+        "It cools all Atlantic waters below normal levels.",
+        "It stops storms from forming near West Africa.",
+        "It moves Atlantic storms into the northeast Pacific."
+      ],
+      "answer": "It creates wind shear that tears storms apart."
+    },
+    {
+      "question": "Which statement best captures the uncertainty described in the advanced summary about how climate change may affect Atlantic hurricane seasons?",
+      "options": [
+        "Atlantic Niños may weaken, while human-caused warming may make storms more intense.",
+        "Atlantic Niños will strengthen, while human-caused warming will make storms less intense.",
+        "Both Atlantic Niños and human-caused warming are expected to reduce hurricane risk.",
+        "Climate change has no clear connection to Atlantic hurricane intensity or risk."
+      ],
+      "answer": "Atlantic Niños may weaken, while human-caused warming may make storms more intense."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230825-the-other-nio-that-fuels-the-most-destructive-hurricanes"
+}

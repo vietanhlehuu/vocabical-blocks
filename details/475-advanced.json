@@ -1,0 +1,53 @@
+{
+  "title": "How bubble curtains protect porpoises from wind farm noise",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As Europe races to turn the North Sea into what several countries have pledged will be \"the world's largest green power plant\" — 300GW of offshore wind capacity by 2050 — regulators are grappling with the noise created by building turbines at sea. Pile-driving, which drives steel foundations into the seabed with thousands of hydraulic hammer blows, is among the most intense human-made noises inflicted on the marine environment; at close range it can cause temporary or permanent hearing loss in harbour porpoises, which rely on echolocation in often murky waters. Germany's answer, pioneered by the engineering firm Hydrotechnik Lübeck with government funding, was the big bubble curtain: a perforated hose encircling the site, releasing air that forms a noise-buffering veil. Because sound travels faster through water than air, the waves lose energy crossing the bubbles. The record is striking. Germany has measured every pile-driving event since 2011 — more than 1,000 foundations monitored at 750 meters (2,460ft) — and since 2014 levels have consistently stayed below the official threshold. Juretzek of the Federal Maritime and Hydrographic Agency cites a noise reduction of over 99 percent, equivalent to a 20-decibel cut, with best results from double bubble curtains combined with barriers like steel sleeves; at Hollandse Kust Zuid's 139 turbines, Vattenfall's measurements stayed below the Dutch limit. A 2017 study of the DanTysk wind farm found the curtains effectively reduced habitat loss and hearing risks, and the technology has reached the US Vineyard Wind project off Massachusetts. Yet Ursula Siebert of the University of Veterinary Medicine in Hannover cautions that porpoises are hardly starting healthy: females average under four years of life in the Baltic and under six in the North Sea, against a potential 20-plus years, after decades of fishing entanglement, pollution, and food loss. She argues there's hardly any recovery phase left between construction projects, and wants a more honest debate about the population — possibly including consuming less energy. Juretzek counters that climate change itself threatens marine life, so the expansion must continue, but be as kind to wildlife as possible.",
+  "sentences": [
+    "As Europe races to turn the North Sea into what several countries have pledged will be \"the world's largest green power plant\" — 300GW of offshore wind capacity by 2050 — regulators are grappling with the noise created by building turbines at sea.",
+    "Pile-driving, which drives steel foundations into the seabed with thousands of hydraulic hammer blows, is among the most intense human-made noises inflicted on the marine environment; at close range it can cause temporary or permanent hearing loss in harbour porpoises, which rely on echolocation in often murky waters.",
+    "Germany's answer, pioneered by the engineering firm Hydrotechnik Lübeck with government funding, was the big bubble curtain: a perforated hose encircling the site, releasing air that forms a noise-buffering veil.",
+    "Because sound travels faster through water than air, the waves lose energy crossing the bubbles.",
+    "The record is striking.",
+    "Germany has measured every pile-driving event since 2011 — more than 1,000 foundations monitored at 750 meters (2,460ft) — and since 2014 levels have consistently stayed below the official threshold.",
+    "Juretzek of the Federal Maritime and Hydrographic Agency cites a noise reduction of over 99 percent, equivalent to a 20-decibel cut, with best results from double bubble curtains combined with barriers like steel sleeves; at Hollandse Kust Zuid's 139 turbines, Vattenfall's measurements stayed below the Dutch limit.",
+    "A 2017 study of the DanTysk wind farm found the curtains effectively reduced habitat loss and hearing risks, and the technology has reached the US Vineyard Wind project off Massachusetts.",
+    "Yet Ursula Siebert of the University of Veterinary Medicine in Hannover cautions that porpoises are hardly starting healthy: females average under four years of life in the Baltic and under six in the North Sea, against a potential 20-plus years, after decades of fishing entanglement, pollution, and food loss.",
+    "She argues there's hardly any recovery phase left between construction projects, and wants a more honest debate about the population — possibly including consuming less energy.",
+    "Juretzek counters that climate change itself threatens marine life, so the expansion must continue, but be as kind to wildlife as possible."
+  ],
+  "questions": [
+    {
+      "question": "What does Germany's big bubble curtain do?",
+      "options": [
+        "It breaks up loud underwater sound.",
+        "It makes the sea safer for building turbines.",
+        "It helps porpoises find food and swim.",
+        "It stops wind turbines from making electricity."
+      ],
+      "answer": "It breaks up loud underwater sound."
+    },
+    {
+      "question": "Why can pile-driving noise harm harbour porpoises or drive them away from a construction site?",
+      "options": [
+        "They depend on hearing to hunt, navigate, and communicate.",
+        "Their food disappears when steel foundations are built.",
+        "They can live only far from every offshore wind farm.",
+        "Their fins are damaged by construction ships."
+      ],
+      "answer": "They depend on hearing to hunt, navigate, and communicate."
+    },
+    {
+      "question": "Which statement best captures the tension described in the article between expanding offshore wind power and protecting harbour porpoises?",
+      "options": [
+        "Wind expansion should continue because climate change threatens marine life, but projects need the strongest protections possible and an honest view of porpoises' decline.",
+        "Wind expansion should continue without special controls because bubble curtains have solved porpoises' wider problems.",
+        "Wind expansion should stop because protecting porpoises matters more than addressing climate change.",
+        "Wind expansion should be replaced by fossil fuels because no method can reduce underwater noise."
+      ],
+      "answer": "Wind expansion should continue because climate change threatens marine life, but projects need the strongest protections possible and an honest view of porpoises' decline."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231106-the-big-bubble-curtains-protecting-porpoises-from-wind-farm-noise"
+}

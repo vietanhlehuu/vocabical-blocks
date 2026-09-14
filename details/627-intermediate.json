@@ -1,0 +1,42 @@
+{
+  "title": "What's really inside babies' first foods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Human milk is considered the best first food for babies. The World Health Organization recommends that infants get only breast milk for the first six months of life. Breast milk is rich in antibodies (proteins that fight sickness), and it changes during a feed — the first thin milk quenches thirst, while later, creamier milk fills the baby up. More than 80 percent of babies in the US are breastfed at birth, but that rate drops to 58 percent at six months. Formula has also improved since it was first made commercially in 1865 from just four ingredients. Yet both milks can carry unwanted substances. In 2017, the Clean Label Project found arsenic in almost 80 percent of 86 infant formula samples, and soy formulas contained seven times more cadmium than other types. A later study of 91 formulas showed that 22 percent of samples exceeded California's limit for lead and 23 percent its cadmium limit. The FDA says it monitors baby foods and is working with companies to try to lower toxic elements through its Closer to Zero plan. Meanwhile, scientists are studying the gut bacteria that breast milk feeds — more than 150 kinds of special sugars called HMOs — and companies like BioMilq and Turtle Tree Labs are trying to grow human milk components in labs.",
+  "sentences": [
+    "Human milk is considered the best first food for babies.",
+    "The World Health Organization recommends that infants get only breast milk for the first six months of life.",
+    "Breast milk is rich in antibodies (proteins that fight sickness), and it changes during a feed — the first thin milk quenches thirst, while later, creamier milk fills the baby up.",
+    "More than 80 percent of babies in the US are breastfed at birth, but that rate drops to 58 percent at six months.",
+    "Formula has also improved since it was first made commercially in 1865 from just four ingredients.",
+    "Yet both milks can carry unwanted substances.",
+    "In 2017, the Clean Label Project found arsenic in almost 80 percent of 86 infant formula samples, and soy formulas contained seven times more cadmium than other types.",
+    "A later study of 91 formulas showed that 22 percent of samples exceeded California's limit for lead and 23 percent its cadmium limit.",
+    "The FDA says it monitors baby foods and is working with companies to try to lower toxic elements through its Closer to Zero plan.",
+    "Meanwhile, scientists are studying the gut bacteria that breast milk feeds — more than 150 kinds of special sugars called HMOs — and companies like BioMilq and Turtle Tree Labs are trying to grow human milk components in labs."
+  ],
+  "questions": [
+    {
+      "question": "What does the World Health Organization recommend for babies during their first six months?",
+      "options": [
+        "Only breast milk",
+        "Only baby formula",
+        "Breast milk and solid food",
+        "Water and fruit juice"
+      ],
+      "answer": "Only breast milk"
+    },
+    {
+      "question": "How does human milk change during a feeding, according to the intermediate summary?",
+      "options": [
+        "It changes from thin milk that quenches thirst to creamier milk that fills the baby up",
+        "It changes from creamy milk that fills the baby up to thin milk that quenches thirst",
+        "It stays equally thin from the beginning to the end of the feeding",
+        "It becomes solid food as the feeding continues"
+      ],
+      "answer": "It changes from thin milk that quenches thirst to creamier milk that fills the baby up"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220622-whats-really-inside-babies-first-foods"
+}

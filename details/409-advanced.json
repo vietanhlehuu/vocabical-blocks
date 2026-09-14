@@ -1,0 +1,55 @@
+{
+  "title": "Where we might find aliens in the next decade",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Forget Hollywood visions of little green men: the hunt for alien life is a systematic effort with results possibly a decade away. \"I think in 10 years we'll have some evidence about whether there's anything organic on some nearby planets,\" says Lord Martin Rees, the UK astronomer royal. Earlier efforts were humbling — Seti's mid-20th-Century radio searches came up empty and Mars proved dry — so scientists brace for a modest first detection: microbes, or chemical markers in a distant atmosphere. Mars is arguably the busiest hunting ground. Nasa's Perseverance rover is scooping samples from a dried-up lake in Jezero Crater for return to Earth in the early 2030s through Mars Sample Return, though funding cuts under President Donald Trump threaten that leg. Susanne Schwenzer of The Open University says past life could leave a fingerprint in rock-water chemistry, and fossilized microbes are possible. Yet because Mars and Earth shared material early on, life there might share our genesis — which is why the icy moons matter. Finding life beneath the multi-kilometer ice of Jupiter's Europa or Saturn's Enceladus would prove a second, independent origin. Europa Clipper launched in October 2024, following Juice in April 2023; arriving in 2030 and 2031, they'll map the ocean rather than find life, and Britney Schmidt of Cornell calls actually reaching those waters a \"100-year-problem\". Beyond the solar system, more than 5,500 exoplanets are known, and JWST is probing TRAPPIST-1's seven Earth-sized worlds. Results published in September 2025 hinted at an atmosphere on TRAPPIST-1e; concrete answers come in 2026, and Jessie Christiansen says \"the next 20 years of exoplanet search will depend on that result.\" Breakthrough Listen has moved beyond the empty 100-light-year zone, and the Square Kilometer Array comes online in 2028. Even then, evidence will build gradually — hotly debated hints like phosphine on Venus show how uncertain such claims stay — and a null result would carry its own weighty lesson: maybe life is genuinely rare.",
+  "sentences": [
+    "Forget Hollywood visions of little green men: the hunt for alien life is a systematic effort with results possibly a decade away.",
+    "\"I think in 10 years we'll have some evidence about whether there's anything organic on some nearby planets,\" says Lord Martin Rees, the UK astronomer royal.",
+    "Earlier efforts were humbling — Seti's mid-20th-Century radio searches came up empty and Mars proved dry — so scientists brace for a modest first detection: microbes, or chemical markers in a distant atmosphere.",
+    "Mars is arguably the busiest hunting ground.",
+    "Nasa's Perseverance rover is scooping samples from a dried-up lake in Jezero Crater for return to Earth in the early 2030s through Mars Sample Return, though funding cuts under President Donald Trump threaten that leg.",
+    "Susanne Schwenzer of The Open University says past life could leave a fingerprint in rock-water chemistry, and fossilized microbes are possible.",
+    "Yet because Mars and Earth shared material early on, life there might share our genesis — which is why the icy moons matter.",
+    "Finding life beneath the multi-kilometer ice of Jupiter's Europa or Saturn's Enceladus would prove a second, independent origin.",
+    "Europa Clipper launched in October 2024, following Juice in April 2023; arriving in 2030 and 2031, they'll map the ocean rather than find life, and Britney Schmidt of Cornell calls actually reaching those waters a \"100-year-problem\".",
+    "Beyond the solar system, more than 5,500 exoplanets are known, and JWST is probing TRAPPIST-1's seven Earth-sized worlds.",
+    "Results published in September 2025 hinted at an atmosphere on TRAPPIST-1e; concrete answers come in 2026, and Jessie Christiansen says \"the next 20 years of exoplanet search will depend on that result.\"",
+    "Breakthrough Listen has moved beyond the empty 100-light-year zone, and the Square Kilometer Array comes online in 2028.",
+    "Even then, evidence will build gradually — hotly debated hints like phosphine on Venus show how uncertain such claims stay — and a null result would carry its own weighty lesson: maybe life is genuinely rare."
+  ],
+  "questions": [
+    {
+      "question": "Where is the rover collecting rock samples?",
+      "options": [
+        "Jezero Crater",
+        "Europa",
+        "TRAPPIST-1",
+        "Enceladus"
+      ],
+      "answer": "Jezero Crater"
+    },
+    {
+      "question": "Why would finding life under the ice of Europa or Enceladus be especially important?",
+      "options": [
+        "It could show that life began independently in another place.",
+        "It would prove that Mars has a large ocean under its surface.",
+        "It would allow the spacecraft to detect life immediately.",
+        "It could explain why all known exoplanets have atmospheres."
+      ],
+      "answer": "It could show that life began independently in another place."
+    },
+    {
+      "question": "What broader conclusion does the article suggest if increasingly careful searches find no convincing evidence of alien life?",
+      "options": [
+        "Life may genuinely be rare in the universe.",
+        "Scientists should stop studying planets outside our solar system.",
+        "The first discovery will probably be a dramatic encounter with intelligent beings.",
+        "A lack of evidence would prove that life never existed anywhere else."
+      ],
+      "answer": "Life may genuinely be rare in the universe."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240308-how-the-hunt-for-alien-life-is-hotting-up"
+}

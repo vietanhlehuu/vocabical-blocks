@@ -1,0 +1,40 @@
+{
+  "title": "The flu that transformed the 20th Century",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The 1918 flu pandemic hit a world still recovering from war, and it changed the 20th Century in surprising ways. It killed many young adults between 20 and 40 years old. Men were at greater risk than women, except pregnant women, who died or miscarried at high rates. One theory, called \"original antigenic sin,\" says people's immune systems fight best against the first flu they ever met — so older people may have been protected by an earlier virus from around 1830. Death rates varied hugely: some parts of Asia had death rates 30 times higher than parts of Europe, and Denmark lost about 0.4 percent of its people while Hungary lost about three times that. Poor people, immigrants, and ethnic minorities suffered most because of crowded housing, poor food, and weak healthcare. A study of England's 2009 pandemic found the poorest fifth of the population died at three times the rate of the richest. Afterward, governments reorganized health ministries and moved toward healthcare for everyone — Britain's National Health Service arrived in 1948.",
+  "sentences": [
+    "The 1918 flu pandemic hit a world still recovering from war, and it changed the 20th Century in surprising ways.",
+    "It killed many young adults between 20 and 40 years old.",
+    "Men were at greater risk than women, except pregnant women, who died or miscarried at high rates.",
+    "One theory, called \"original antigenic sin,\" says people's immune systems fight best against the first flu they ever met — so older people may have been protected by an earlier virus from around 1830.",
+    "Death rates varied hugely: some parts of Asia had death rates 30 times higher than parts of Europe, and Denmark lost about 0.4 percent of its people while Hungary lost about three times that.",
+    "Poor people, immigrants, and ethnic minorities suffered most because of crowded housing, poor food, and weak healthcare.",
+    "A study of England's 2009 pandemic found the poorest fifth of the population died at three times the rate of the richest.",
+    "Afterward, governments reorganized health ministries and moved toward healthcare for everyone — Britain's National Health Service arrived in 1948."
+  ],
+  "questions": [
+    {
+      "question": "Where did about 30 times more people die from the 1918 flu than in parts of Europe?",
+      "options": [
+        "Parts of Asia",
+        "Britain",
+        "Denmark",
+        "North America"
+      ],
+      "answer": "Parts of Asia"
+    },
+    {
+      "question": "According to the intermediate summary, which group was an important exception to the higher risk faced by men during the 1918 flu pandemic?",
+      "options": [
+        "Pregnant women",
+        "Women over 60",
+        "Children under five",
+        "Healthy immigrants"
+      ],
+      "answer": "Pregnant women"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181016-the-flu-that-transformed-the-20th-century"
+}

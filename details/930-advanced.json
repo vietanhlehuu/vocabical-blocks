@@ -1,0 +1,58 @@
+{
+  "title": "What if the aliens we are looking for are AI?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Humanity has been announcing itself to the cosmos for over a century. Signals from the 1936 Olympics, the world's first major televised event, will soon have swept past several potentially habitable planets; Game of Thrones has already reached the nearest star beyond our Solar System. Still, nobody has called back. Seth Shostak, senior astronomer at Seti, which has hunted for extraterrestrial intelligence for more than half a century, floats a provocative explanation: we should not expect some sort of soft squishy protoplasmic alien behind the microphone. If we manage to create artificial intelligence within a couple of hundred years of inventing radio, he argues, any civilization we hear from has almost certainly blown past that milestone - and within 50 years could have built machines smarter than all humans put together. Most intelligence in the cosmos, he ventures, is probably synthetic. That assumption carries an awkward catch for current methods. Seti aims its California radio dishes at star systems with planets that might hold liquid oceans and life-supporting atmospheres - the very habitats that shaped human evolution. But machine intelligences could thrive anywhere, especially near abundant energy sources, meaning Seti may literally be looking in the wrong place. Astronomer Stuart Clark suggests spending the money differently: equipping observatories with piggyback gear that combs every incoming signal for repeating patterns. None of this is settled. Truly thinking machines may not even be possible, as Clark himself cautions. Broadcasting messages outward is another option, though Stephen Hawking warned in 2010 it could expose Earth to something we would not want to meet. Shostak disagrees but notes Seti has no broadcasting capability anyway. Can we ever conclude we are alone? You cannot prove that negative, Shostak says - and for him, it is very, very early days to think about giving up.",
+  "sentences": [
+    "Humanity has been announcing itself to the cosmos for over a century.",
+    "Signals from the 1936 Olympics, the world's first major televised event, will soon have swept past several potentially habitable planets; Game of Thrones has already reached the nearest star beyond our Solar System.",
+    "Still, nobody has called back.",
+    "Seth Shostak, senior astronomer at Seti, which has hunted for extraterrestrial intelligence for more than half a century, floats a provocative explanation: we should not expect some sort of soft squishy protoplasmic alien behind the microphone.",
+    "If we manage to create artificial intelligence within a couple of hundred years of inventing radio, he argues, any civilization we hear from has almost certainly blown past that milestone - and within 50 years could have built machines smarter than all humans put together.",
+    "Most intelligence in the cosmos, he ventures, is probably synthetic.",
+    "That assumption carries an awkward catch for current methods.",
+    "Seti aims its California radio dishes at star systems with planets that might hold liquid oceans and life-supporting atmospheres - the very habitats that shaped human evolution.",
+    "But machine intelligences could thrive anywhere, especially near abundant energy sources, meaning Seti may literally be looking in the wrong place.",
+    "Astronomer Stuart Clark suggests spending the money differently: equipping observatories with piggyback gear that combs every incoming signal for repeating patterns.",
+    "None of this is settled.",
+    "Truly thinking machines may not even be possible, as Clark himself cautions.",
+    "Broadcasting messages outward is another option, though Stephen Hawking warned in 2010 it could expose Earth to something we would not want to meet.",
+    "Shostak disagrees but notes Seti has no broadcasting capability anyway.",
+    "Can we ever conclude we are alone?",
+    "You cannot prove that negative, Shostak says - and for him, it is very, very early days to think about giving up."
+  ],
+  "questions": [
+    {
+      "question": "What kind of beings might real aliens be, according to Seth Shostak?",
+      "options": [
+        "Soft biological creatures like humans",
+        "Thinking machines or AI",
+        "Planets with oceans and atmospheres",
+        "Radio signals from Earth"
+      ],
+      "answer": "Thinking machines or AI"
+    },
+    {
+      "question": "Why might SETI be looking in the wrong places if most intelligence in the universe is synthetic?",
+      "options": [
+        "It searches only for signals from the 1936 Olympics.",
+        "It focuses on planets with oceans and atmospheres like Earth's.",
+        "It has stopped using radio telescopes.",
+        "It assumes that no civilization can create artificial intelligence."
+      ],
+      "answer": "It focuses on planets with oceans and atmospheres like Earth's."
+    },
+    {
+      "question": "What problem does the possibility of machine intelligence create for SETI's current search strategy?",
+      "options": [
+        "SETI may be targeting the habitats that shaped humans instead of the places where machines could thrive.",
+        "SETI cannot receive signals from planets that have oceans and atmospheres.",
+        "SETI has proved that biological life is more intelligent than machines.",
+        "SETI must broadcast messages because observatories cannot scan incoming signals."
+      ],
+      "answer": "SETI may be targeting the habitats that shaped humans instead of the places where machines could thrive."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160922-what-if-the-aliens-we-are-looking-for-are-ai"
+}

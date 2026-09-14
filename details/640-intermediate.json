@@ -1,0 +1,43 @@
+{
+  "title": "How ending mining would change the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern society depends heavily on mining, and our appetite keeps growing. Someone in a middle-income country uses roughly 17 tonnes of raw materials a year, while a person in a high-income country uses 26 tonnes. A researcher in Vienna, Victor Maus, studied satellite photos and found that active mines cover around 100,000 square kilometers — larger than Austria. If mining stopped, an estimated four million formal jobs would vanish, along with more than 100 million livelihoods tied to small-scale artisanal mining. Energy would be the first crisis: with 35% of the world still using coal for electricity, blackouts would spread quickly, though unevenly — coal provides just 15% of Europe's power but 84% of South Africa's. Within weeks, sand and gravel stocks for concrete would empty; the UN says we use 40-50 billion tonnes of sand a year. Copper stockpiles might last only six to 10 weeks, pushing prices up and theft up with them. Oil supplies would soon run dry — America's strategic reserve holds 730 million barrels, enough for three months at most — and half of food production, which depends on synthetic fertilizers, would be at risk. Iceland and Norway, which run almost entirely on hydroelectric and geothermal power, would cope best. Ironically, wind and solar farms need huge amounts of mined metals too, so renewable energy would actually decline. The one bright side: a no-mining world might push breakthroughs in recycling and smarter product design.",
+  "sentences": [
+    "Modern society depends heavily on mining, and our appetite keeps growing.",
+    "Someone in a middle-income country uses roughly 17 tonnes of raw materials a year, while a person in a high-income country uses 26 tonnes.",
+    "A researcher in Vienna, Victor Maus, studied satellite photos and found that active mines cover around 100,000 square kilometers — larger than Austria.",
+    "If mining stopped, an estimated four million formal jobs would vanish, along with more than 100 million livelihoods tied to small-scale artisanal mining.",
+    "Energy would be the first crisis: with 35% of the world still using coal for electricity, blackouts would spread quickly, though unevenly — coal provides just 15% of Europe's power but 84% of South Africa's.",
+    "Within weeks, sand and gravel stocks for concrete would empty; the UN says we use 40-50 billion tonnes of sand a year.",
+    "Copper stockpiles might last only six to 10 weeks, pushing prices up and theft up with them.",
+    "Oil supplies would soon run dry — America's strategic reserve holds 730 million barrels, enough for three months at most — and half of food production, which depends on synthetic fertilizers, would be at risk.",
+    "Iceland and Norway, which run almost entirely on hydroelectric and geothermal power, would cope best.",
+    "Ironically, wind and solar farms need huge amounts of mined metals too, so renewable energy would actually decline.",
+    "The one bright side: a no-mining world might push breakthroughs in recycling and smarter product design."
+  ],
+  "questions": [
+    {
+      "question": "What would happen first if mining stopped?",
+      "options": [
+        "Four million people lose their jobs.",
+        "Coal becomes cheaper everywhere.",
+        "All food production stops immediately.",
+        "Concrete becomes easier to produce."
+      ],
+      "answer": "Four million people lose their jobs."
+    },
+    {
+      "question": "Why would renewable energy decline if mining stopped, even though it does not mainly burn coal?",
+      "options": [
+        "Renewable energy always needs more coal than other energy sources.",
+        "Wind and solar farms need large amounts of mined metals.",
+        "Hydroelectric power would stop working within a few weeks.",
+        "Renewable energy uses most of the world's concrete sand."
+      ],
+      "answer": "Wind and solar farms need large amounts of mined metals."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220413-how-ending-mining-would-change-the-world"
+}

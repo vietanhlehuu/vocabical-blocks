@@ -1,0 +1,53 @@
+{
+  "title": "Why your laptop is a gold mine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Royal Mint — the UK's official coin producer, based near Cardiff in South Wales — has spent two years developing, with the Canadian start-up Excir, a patented chemistry that extracts 99% of the gold from discarded laptop and phone circuit boards. Chemist Hayley Messenger showed a visiting reporter how it works: a \"magic green solution\" dissolves the gold at room temperature in just four minutes, gets reused up to 20 times with the dissolved-gold concentration rising each round, and yields nuggets crafted into jewelry. A multi-million-pound factory opening later this year will process 90 tonnes of boards per week once fully operational, supplied by a network of 50 e-waste suppliers, recovering hundreds of kilograms of gold annually. The context is stark. E-waste is the world's fastest-growing waste stream: roughly 50 million tonnes a year, of which only 20% is formally recycled, and the World Economic Forum estimated in 2019 that annual production could more than double to 120 million tonnes by 2050. Conventional recovery means shipping devices abroad for crude, carbon-intensive smelting; Mark Loveridge, the Mint's commercial director, argues that countries producing the waste should sort it themselves, cutting \"waste miles\" while the company works to globalize the technology. The new plant is built around a zero-waste goal. Non-gold components return to the supply chain; copper concentrate, steel and tin are sold; fiberglass char goes to a cement works; and processing energy becomes synthetic gas feeding the site, part of a plan to generate 70% of its power from renewables. Gold content varies from 60 to 900 parts per million depending on the feedstock. Kate Hinton of Material Focus notes that UK households are hoarding 527 million small old electricals — including 31 million laptops weighing around 190,000 tonnes — and wants recycling to become the social norm, though she cautions gold is only a small share compared with copper-rich chargers, plugs and cables. Elsewhere, the UK firm N2S recovered 129 tonnes of copper alone in 2021, and Mint's Sydney-based operation will service about 25% of Australia's circuit-board waste (roughly 3,000 tonnes), with plans to expand into the UK by 2024.",
+  "sentences": [
+    "The Royal Mint — the UK's official coin producer, based near Cardiff in South Wales — has spent two years developing, with the Canadian start-up Excir, a patented chemistry that extracts 99% of the gold from discarded laptop and phone circuit boards.",
+    "Chemist Hayley Messenger showed a visiting reporter how it works: a \"magic green solution\" dissolves the gold at room temperature in just four minutes, gets reused up to 20 times with the dissolved-gold concentration rising each round, and yields nuggets crafted into jewelry.",
+    "A multi-million-pound factory opening later this year will process 90 tonnes of boards per week once fully operational, supplied by a network of 50 e-waste suppliers, recovering hundreds of kilograms of gold annually.",
+    "The context is stark.",
+    "E-waste is the world's fastest-growing waste stream: roughly 50 million tonnes a year, of which only 20% is formally recycled, and the World Economic Forum estimated in 2019 that annual production could more than double to 120 million tonnes by 2050.",
+    "Conventional recovery means shipping devices abroad for crude, carbon-intensive smelting; Mark Loveridge, the Mint's commercial director, argues that countries producing the waste should sort it themselves, cutting \"waste miles\" while the company works to globalize the technology.",
+    "The new plant is built around a zero-waste goal.",
+    "Non-gold components return to the supply chain; copper concentrate, steel and tin are sold; fiberglass char goes to a cement works; and processing energy becomes synthetic gas feeding the site, part of a plan to generate 70% of its power from renewables.",
+    "Gold content varies from 60 to 900 parts per million depending on the feedstock.",
+    "Kate Hinton of Material Focus notes that UK households are hoarding 527 million small old electricals — including 31 million laptops weighing around 190,000 tonnes — and wants recycling to become the social norm, though she cautions gold is only a small share compared with copper-rich chargers, plugs and cables.",
+    "Elsewhere, the UK firm N2S recovered 129 tonnes of copper alone in 2021, and Mint's Sydney-based operation will service about 25% of Australia's circuit-board waste (roughly 3,000 tonnes), with plans to expand into the UK by 2024."
+  ],
+  "questions": [
+    {
+      "question": "How much of this waste gets recycled each year?",
+      "options": [
+        "10%",
+        "20%",
+        "50%",
+        "70%"
+      ],
+      "answer": "20%"
+    },
+    {
+      "question": "What makes the Royal Mint and Excir's gold-recovery solution especially useful for processing electronic waste?",
+      "options": [
+        "It dissolves gold at room temperature in four minutes and can be reused up to 20 times.",
+        "It melts every metal on a circuit board immediately at a very high temperature.",
+        "It removes gold only after the circuit boards have been shipped abroad for smelting.",
+        "It produces gold without needing any circuit boards or other electronic parts."
+      ],
+      "answer": "It dissolves gold at room temperature in four minutes and can be reused up to 20 times."
+    },
+    {
+      "question": "Which statement best captures both the new plant's zero-waste strategy and an important qualification about the value of gold in e-waste?",
+      "options": [
+        "The plant aims to reuse or recycle every significant output, but gold is only a small share of e-waste's value compared with copper-rich parts.",
+        "The plant's main environmental benefit comes from treating gold as the only valuable material and discarding the other components.",
+        "The plant avoids all processing energy by sending every circuit board abroad, where gold is recovered through conventional smelting.",
+        "The plant can recover the same amount of gold from every type of feedstock, making copper, steel and tin economically unimportant."
+      ],
+      "answer": "The plant aims to reuse or recycle every significant output, but gold is only a small share of e-waste's value compared with copper-rich parts."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230904-how-the-royal-mint-is-turning-electronic-waste-into-gold"
+}

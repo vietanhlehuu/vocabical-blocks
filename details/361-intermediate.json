@@ -1,0 +1,41 @@
+{
+  "title": "The superbugs lurking in seas and rivers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sewage spills are putting untreated waste into UK rivers and coastal water, and scientists warn this could help spread drug-resistant bacteria, often called 'superbugs'. These bacteria change so that antibiotics no longer work against them. Researchers estimate superbugs are directly linked to 1.27 million deaths each year, and the UN Environment Programme says AMR could cause 10 million deaths a year by 2050. A University of Exeter study called Beach Bums found surfers were about three times more likely to carry antibiotic-resistant E. coli than people who stayed out of the sea, possibly because surfers swallow much more water. However, a 2023 Irish study found coastal swimmers were less likely than non-swimmers to carry resistant bacteria, so the picture is not fully clear. Wastewater treatment plants remove most bacteria, but combined sewer overflows release raw sewage during heavy rain, and one study calculated 11 billion liters of untreated sewage spilled from just 30 UK plants in 2020. Campaigners at Surfers Against Sewage want better monitoring and an independent inquiry, since only two bacteria types are routinely measured. The UK government has pledged £85 million ($108 million) for international AMR work. Experts also advise people to avoid overusing antibiotics and to stay out of rivers after heavy rain.",
+  "sentences": [
+    "Sewage spills are putting untreated waste into UK rivers and coastal water, and scientists warn this could help spread drug-resistant bacteria, often called 'superbugs'.",
+    "These bacteria change so that antibiotics no longer work against them.",
+    "Researchers estimate superbugs are directly linked to 1.27 million deaths each year, and the UN Environment Programme says AMR could cause 10 million deaths a year by 2050.",
+    "A University of Exeter study called Beach Bums found surfers were about three times more likely to carry antibiotic-resistant E. coli than people who stayed out of the sea, possibly because surfers swallow much more water.",
+    "However, a 2023 Irish study found coastal swimmers were less likely than non-swimmers to carry resistant bacteria, so the picture is not fully clear.",
+    "Wastewater treatment plants remove most bacteria, but combined sewer overflows release raw sewage during heavy rain, and one study calculated 11 billion liters of untreated sewage spilled from just 30 UK plants in 2020.",
+    "Campaigners at Surfers Against Sewage want better monitoring and an independent inquiry, since only two bacteria types are routinely measured.",
+    "The UK government has pledged £85 million ($108 million) for international AMR work.",
+    "Experts also advise people to avoid overusing antibiotics and to stay out of rivers after heavy rain."
+  ],
+  "questions": [
+    {
+      "question": "What can untreated sewage carry?",
+      "options": [
+        "Superbugs",
+        "Clean drinking water",
+        "Antibiotic medicines",
+        "Ocean plants"
+      ],
+      "answer": "Superbugs"
+    },
+    {
+      "question": "Why might surfers be more likely than people who stayed out of the sea to carry antibiotic-resistant E. coli?",
+      "options": [
+        "Because surfers may swallow much more water.",
+        "Because surfers take antibiotics more often.",
+        "Because treatment plants add bacteria to the sea.",
+        "Because non-swimmers spend more time in the water."
+      ],
+      "answer": "Because surfers may swallow much more water."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240709-why-cleaning-sewage-out-of-uk-waterways-could-stop-amr-superbugs"
+}

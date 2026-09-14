@@ -1,0 +1,54 @@
+{
+  "title": "The words you can't say on the internet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Across social media, users have developed a coded vocabulary — \"unalived\" for killed, \"pew pews\" for guns — known as algospeak, built on the belief that algorithms bury posts containing forbidden words. The companies deny it: YouTube spokesperson Boot Bullwinkle insists there is no list of banned or restricted words, and Meta and TikTok call the idea a myth. Yet the record is messier than their denials. Investigations by the BBC and Human Rights Watch found that Facebook and Instagram systematically restricted Palestinian content in the weeks after the 7 October Hamas attacks; Meta called any suggestion of deliberate suppression \"unequivocally false\". In 2019, leaked documents showed TikTok told moderators to suppress videos from users who were \"ugly\", poor, disabled, or LGBTQ+, which the company later called a blunt anti-bullying measure. In 2023, TikTok admitted it had a secret \"heating\" button for making hand-picked videos go viral, and it would not say whether the practice continues. Creators navigate this opacity by guessing. Alex Pearlman, who has millions of followers, says TikTok took down several of his Jeffrey Epstein videos in a single day, denied his appeals, and left strikes on his account, so he took to calling Epstein \"the Island Man\". In August 2025, thousands of Americans described protests over ICE raids as a fictional Los Angeles music festival to slip past the algorithm — though linguist Adam Aleksic found no evidence platforms actually suppressed the protest coverage. People were \"hypercorrecting\", and the code words made the videos even more viral, which convinced users the censorship was real. Researchers call this the \"algorithmic imaginary\": beliefs about algorithms, right or wrong, end up shaping user behavior and the systems themselves. Sarah T Roberts of UCLA argues the platforms' real motive is money — keeping advertisers comfortable and regulators away — and asks whether spiraling inside profit-driven platforms is really the best way to engage in civic life.",
+  "sentences": [
+    "Across social media, users have developed a coded vocabulary — \"unalived\" for killed, \"pew pews\" for guns — known as algospeak, built on the belief that algorithms bury posts containing forbidden words.",
+    "The companies deny it: YouTube spokesperson Boot Bullwinkle insists there is no list of banned or restricted words, and Meta and TikTok call the idea a myth.",
+    "Yet the record is messier than their denials.",
+    "Investigations by the BBC and Human Rights Watch found that Facebook and Instagram systematically restricted Palestinian content in the weeks after the 7 October Hamas attacks; Meta called any suggestion of deliberate suppression \"unequivocally false\".",
+    "In 2019, leaked documents showed TikTok told moderators to suppress videos from users who were \"ugly\", poor, disabled, or LGBTQ+, which the company later called a blunt anti-bullying measure.",
+    "In 2023, TikTok admitted it had a secret \"heating\" button for making hand-picked videos go viral, and it would not say whether the practice continues.",
+    "Creators navigate this opacity by guessing.",
+    "Alex Pearlman, who has millions of followers, says TikTok took down several of his Jeffrey Epstein videos in a single day, denied his appeals, and left strikes on his account, so he took to calling Epstein \"the Island Man\".",
+    "In August 2025, thousands of Americans described protests over ICE raids as a fictional Los Angeles music festival to slip past the algorithm — though linguist Adam Aleksic found no evidence platforms actually suppressed the protest coverage.",
+    "People were \"hypercorrecting\", and the code words made the videos even more viral, which convinced users the censorship was real.",
+    "Researchers call this the \"algorithmic imaginary\": beliefs about algorithms, right or wrong, end up shaping user behavior and the systems themselves.",
+    "Sarah T Roberts of UCLA argues the platforms' real motive is money — keeping advertisers comfortable and regulators away — and asks whether spiraling inside profit-driven platforms is really the best way to engage in civic life."
+  ],
+  "questions": [
+    {
+      "question": "What is algospeak?",
+      "options": [
+        "Using strange or coded words instead of normal words",
+        "Writing computer programs for social media apps",
+        "Making every video popular with paid advertising",
+        "Deleting all social media accounts permanently"
+      ],
+      "answer": "Using strange or coded words instead of normal words"
+    },
+    {
+      "question": "Why did thousands of Americans describe protests against ICE raids as a fictional music festival in August 2025?",
+      "options": [
+        "To fool the algorithm",
+        "To advertise a real music festival in Los Angeles",
+        "To hide the protests from people who supported ICE raids",
+        "To show that linguists had confirmed the news was false"
+      ],
+      "answer": "To fool the algorithm"
+    },
+    {
+      "question": "Which statement best explains the article’s idea of the “algorithmic imaginary”?",
+      "options": [
+        "Beliefs about algorithms, whether correct or not, can change user behavior and shape the platforms themselves",
+        "Algorithms always suppress political content whenever users use coded words",
+        "Users create coded language mainly because platforms publish complete banned-word lists",
+        "Platforms use algorithms only to remove content that advertisers have already rejected"
+      ],
+      "answer": "Beliefs about algorithms, whether correct or not, can change user behavior and shape the platforms themselves"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251118-the-words-you-cant-say-on-the-internet"
+}

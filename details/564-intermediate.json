@@ -1,0 +1,42 @@
+{
+  "title": "Is air pollution causing us to lose our sense of smell?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our sense of smell helps us taste food, stay safe, and remember the past, but everyday air pollution may be quietly wearing it away. A doctor at Johns Hopkins School of Medicine in Baltimore, Murugappan Ramanathan Jr, studied 2,690 patients seen at the hospital over four years. Around 20% had anosmia, the medical name for losing the sense of smell, and most did not smoke. The neighborhoods where these patients lived had significantly higher levels of PM2.5, tiny particles mostly produced by burning fuel in vehicles, power stations, and homes. Even after adjusting for age, sex, race, weight, alcohol, or tobacco use, the result held: even small increases in PM2.5 exposure may be linked to anosmia. Recent studies in Brescia, Italy, and São Paulo, Brazil, reported similar findings. Scientists see two possible causes: particles may pass through the olfactory bulb into the brain and cause inflammation, or they may damage the smelling nerves directly. Worryingly, none of the patients lived in pollution hotspots, so even low levels may cause harm over time. Smell loss may also be an early warning sign for dementia; by the time Alzheimer's is diagnosed, almost 90% of patients have anosmia. Ramanathan says we need tight regulations and control.",
+  "sentences": [
+    "Our sense of smell helps us taste food, stay safe, and remember the past, but everyday air pollution may be quietly wearing it away.",
+    "A doctor at Johns Hopkins School of Medicine in Baltimore, Murugappan Ramanathan Jr, studied 2,690 patients seen at the hospital over four years.",
+    "Around 20% had anosmia, the medical name for losing the sense of smell, and most did not smoke.",
+    "The neighborhoods where these patients lived had significantly higher levels of PM2.5, tiny particles mostly produced by burning fuel in vehicles, power stations, and homes.",
+    "Even after adjusting for age, sex, race, weight, alcohol, or tobacco use, the result held: even small increases in PM2.5 exposure may be linked to anosmia.",
+    "Recent studies in Brescia, Italy, and São Paulo, Brazil, reported similar findings.",
+    "Scientists see two possible causes: particles may pass through the olfactory bulb into the brain and cause inflammation, or they may damage the smelling nerves directly.",
+    "Worryingly, none of the patients lived in pollution hotspots, so even low levels may cause harm over time.",
+    "Smell loss may also be an early warning sign for dementia; by the time Alzheimer's is diagnosed, almost 90% of patients have anosmia.",
+    "Ramanathan says we need tight regulations and control."
+  ],
+  "questions": [
+    {
+      "question": "What did doctors find about the patients' ability to smell?",
+      "options": [
+        "About 20% could not smell, and most of them did not smoke.",
+        "About 20% smoked, and all of them could smell normally.",
+        "Most patients could not smell because they smoked.",
+        "Only a few patients had problems with their sense of smell."
+      ],
+      "answer": "About 20% could not smell, and most of them did not smoke."
+    },
+    {
+      "question": "Why were the higher PM2.5 levels in the patients' neighborhoods concerning, even though the patients did not live in pollution hotspots?",
+      "options": [
+        "Because even low levels may cause harm over time.",
+        "Because all the patients lived next to power stations.",
+        "Because the study showed that only very high pollution causes smell loss.",
+        "Because the patients had all been exposed to pollution for exactly four years."
+      ],
+      "answer": "Because even low levels may cause harm over time."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230220-is-air-pollution-causing-us-to-lose-our-sense-of-smell"
+}

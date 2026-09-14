@@ -1,0 +1,41 @@
+{
+  "title": "The food that could last 2,000 years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "During World War Two, Nazi forces surrounded Leningrad in September 1941, and people starved until the siege ended in January 1943. Even then, botanists defended the city's huge seed collection rather than eat it, and it survived intact. Why does food go bad? Food scientist Michael Sulu of University College London explains that microbes cause most spoiling. Drying works best because microbes need water; salting also removes moisture, while air-tight containers alone are not enough, since some microbes live without oxygen. Sugary foods keep well: refined sugar supports no microbial growth at all, though a Twinkie actually lasts only a few weeks despite its famous reputation. Honey found in Egyptian tombs was up to 3,000 years old, and bog butter up to 4,000 years old has been dug up in Ireland and Scotland. A 1,700-year-old Roman bottle of wine sits unopened in Speyer, Germany. Today, the Global Seed Vault in Svalbard, Norway, stores 986,243 samples — nearly five billion seeds — frozen at -18C (-0.4F).",
+  "sentences": [
+    "During World War Two, Nazi forces surrounded Leningrad in September 1941, and people starved until the siege ended in January 1943.",
+    "Even then, botanists defended the city's huge seed collection rather than eat it, and it survived intact.",
+    "Why does food go bad?",
+    "Food scientist Michael Sulu of University College London explains that microbes cause most spoiling.",
+    "Drying works best because microbes need water; salting also removes moisture, while air-tight containers alone are not enough, since some microbes live without oxygen.",
+    "Sugary foods keep well: refined sugar supports no microbial growth at all, though a Twinkie actually lasts only a few weeks despite its famous reputation.",
+    "Honey found in Egyptian tombs was up to 3,000 years old, and bog butter up to 4,000 years old has been dug up in Ireland and Scotland.",
+    "A 1,700-year-old Roman bottle of wine sits unopened in Speyer, Germany.",
+    "Today, the Global Seed Vault in Svalbard, Norway, stores 986,243 samples — nearly five billion seeds — frozen at -18C (-0.4F)."
+  ],
+  "questions": [
+    {
+      "question": "Why did the seed bank in Leningrad stay safe?",
+      "options": [
+        "The city had plenty of food.",
+        "Scientists protected it instead of eating the seeds.",
+        "Enemy soldiers moved the seeds to Norway.",
+        "The seeds were stored in wet ground."
+      ],
+      "answer": "Scientists protected it instead of eating the seeds."
+    },
+    {
+      "question": "Why does drying preserve food better than salting or using an airtight container alone?",
+      "options": [
+        "Drying removes the water that microbes need, while some microbes can live without oxygen.",
+        "Drying adds sugar, which prevents every kind of microbial growth.",
+        "Drying freezes food at -18C and stops all chemical changes.",
+        "Drying keeps food safe mainly because it makes food taste salty."
+      ],
+      "answer": "Drying removes the water that microbes need, while some microbes can live without oxygen."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200330-which-foods-are-best-to-eat-after-the-apocalypse"
+}

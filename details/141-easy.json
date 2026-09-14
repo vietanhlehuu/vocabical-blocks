@@ -1,0 +1,34 @@
+{
+  "title": "The ultra-cold temperatures needed for epic nuclear science",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Large Hadron Collider is a huge machine. It is buried under the ground between France and Switzerland. Scientists at Cern use it to smash tiny particles into each other. This teaches them about our Universe. By the 2030s, the machine will make many more particle crashes. The parts must stay very cold for this work. Some parts will cool down to -45C (-49F). More than 1,000 magnets are much colder: 1.9 Kelvin (-271C). That is colder than the coldest place known in nature. Special fridges do this cooling. A company called Swep built a new cooler that uses carbon dioxide instead of older chemicals. The same kind of cooling also helps quantum computers work.",
+  "sentences": [
+    "The Large Hadron Collider is a huge machine.",
+    "It is buried under the ground between France and Switzerland.",
+    "Scientists at Cern use it to smash tiny particles into each other.",
+    "This teaches them about our Universe.",
+    "By the 2030s, the machine will make many more particle crashes.",
+    "The parts must stay very cold for this work.",
+    "Some parts will cool down to -45C (-49F).",
+    "More than 1,000 magnets are much colder: 1.9 Kelvin (-271C).",
+    "That is colder than the coldest place known in nature.",
+    "Special fridges do this cooling.",
+    "A company called Swep built a new cooler that uses carbon dioxide instead of older chemicals.",
+    "The same kind of cooling also helps quantum computers work."
+  ],
+  "questions": [
+    {
+      "question": "Where is the Large Hadron Collider buried?",
+      "options": [
+        "Between France and Switzerland",
+        "Inside a quantum computer",
+        "Under the Boomerang Nebula",
+        "In the center of the Universe"
+      ],
+      "answer": "Between France and Switzerland"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260112-the-ultra-cold-temperatures-needed-for-epic-nuclear-science"
+}

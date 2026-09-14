@@ -1,0 +1,43 @@
+{
+  "title": "How to drink from the enormous lakes in the air",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The air around us holds an enormous amount of water. Worldwide, about 3,100 cubic miles of it floats as humidity — more than all the water in Lake Superior, the largest lake in North America. Companies are racing to pull that water out of the air and turn it into safe drinking water. The need is real: by 2025, two-thirds of the world's population is projected to live under severe water stress, and already 2.1 billion people lack clean drinking water. Most machines work like dehumidifiers: metal coils get cold, water drops form on them, and the water is then filtered and treated. A South African firm's home cooler makes 32 liters a day. But these devices work best when the air is humid, usually above 60%. Newer ideas go further. Zero Mass Water sells a solar panel that pulls in water even at very low humidity, producing 3-5 liters a day starting at $4,000. In rural Ethiopia, tall bamboo towers catch fog and dew without any electricity. Each approach may help different places in its own way.",
+  "sentences": [
+    "The air around us holds an enormous amount of water.",
+    "Worldwide, about 3,100 cubic miles of it floats as humidity — more than all the water in Lake Superior, the largest lake in North America.",
+    "Companies are racing to pull that water out of the air and turn it into safe drinking water.",
+    "The need is real: by 2025, two-thirds of the world's population is projected to live under severe water stress, and already 2.1 billion people lack clean drinking water.",
+    "Most machines work like dehumidifiers: metal coils get cold, water drops form on them, and the water is then filtered and treated.",
+    "A South African firm's home cooler makes 32 liters a day.",
+    "But these devices work best when the air is humid, usually above 60%.",
+    "Newer ideas go further.",
+    "Zero Mass Water sells a solar panel that pulls in water even at very low humidity, producing 3-5 liters a day starting at $4,000.",
+    "In rural Ethiopia, tall bamboo towers catch fog and dew without any electricity.",
+    "Each approach may help different places in its own way."
+  ],
+  "questions": [
+    {
+      "question": "How much water is held in the air around the world?",
+      "options": [
+        "About 3,100 cubic miles",
+        "About 310 cubic miles",
+        "About 31,000 cubic miles",
+        "About 3.1 cubic miles"
+      ],
+      "answer": "About 3,100 cubic miles"
+    },
+    {
+      "question": "Why do most air-to-water machines work best when the air humidity is above 60%?",
+      "options": [
+        "Because humid air contains more water vapor for the machines to collect",
+        "Because dry air makes the machines produce too much water",
+        "Because the machines need sunlight to freeze the air",
+        "Because humidity removes the need to filter the water"
+      ],
+      "answer": "Because humid air contains more water vapor for the machines to collect"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180821-climate-change-may-force-us-to-conjure-water-from-thin-air"
+}

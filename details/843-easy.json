@@ -1,0 +1,33 @@
+{
+  "title": "Apollo in 50 numbers: The cost",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo program sent astronauts (space travelers) to the Moon. It cost about $25 billion. That is like $175 billion today. About 400,000 people worked on it. Many Americans did not support the program. In 1967, only 34% of the public approved. A spacesuit (a special suit for space) for the Moon cost about $100,000. A company that made bras sewed the suits by hand. The Moon landers cost $388 million to build. Once, a lander spun out of control, but an astronaut saved it. Buzz Aldrin asked for $33.31 for his trip to the Moon.",
+  "sentences": [
+    "The Apollo program sent astronauts (space travelers) to the Moon.",
+    "It cost about $25 billion.",
+    "That is like $175 billion today.",
+    "About 400,000 people worked on it.",
+    "Many Americans did not support the program.",
+    "In 1967, only 34% of the public approved.",
+    "A spacesuit (a special suit for space) for the Moon cost about $100,000.",
+    "A company that made bras sewed the suits by hand.",
+    "The Moon landers cost $388 million to build.",
+    "Once, a lander spun out of control, but an astronaut saved it.",
+    "Buzz Aldrin asked for $33.31 for his trip to the Moon."
+  ],
+  "questions": [
+    {
+      "question": "How much did the Apollo program cost?",
+      "options": [
+        "$25 billion",
+        "$2.5 billion",
+        "$175 billion",
+        "$388 million"
+      ],
+      "answer": "$25 billion"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20190712-apollo-in-50-numbers-the-cost"
+}

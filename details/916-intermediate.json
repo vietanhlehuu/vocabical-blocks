@@ -1,0 +1,42 @@
+{
+  "title": "Voyager: Inside the world's greatest space mission",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1977, Nasa launched two spacecraft, Voyager 1 and Voyager 2, on a mission that changed how we see the Solar System. Over 40 years they flew past Jupiter, Saturn, Uranus, and Neptune, sending back surprising pictures. Before Voyager, scientists thought only Earth had active volcanoes and liquid oceans. At Jupiter they found Io had ten times Earth's volcanic activity, and Europa's cracked ice later proved to hide an ocean. Voyager 1 left the Solar System in 2013 and is now 20 billion kilometers away; a radio signal takes 38 hours to reach it and return. Its transmitter uses only about 12 watts, roughly the power of a refrigerator lightbulb, yet Nasa's giant dishes around the world still pick up its calls. Each craft carries a golden record with music, speech, and sounds from Earth, meant as a message to alien life. Carl Sagan's team had just six weeks to build it. The spacecraft run on nuclear batteries that lose a little power every year, so managers expect to shut them down within about 10 years. Even then, the records could float through space for billions of years.",
+  "sentences": [
+    "In 1977, Nasa launched two spacecraft, Voyager 1 and Voyager 2, on a mission that changed how we see the Solar System.",
+    "Over 40 years they flew past Jupiter, Saturn, Uranus, and Neptune, sending back surprising pictures.",
+    "Before Voyager, scientists thought only Earth had active volcanoes and liquid oceans.",
+    "At Jupiter they found Io had ten times Earth's volcanic activity, and Europa's cracked ice later proved to hide an ocean.",
+    "Voyager 1 left the Solar System in 2013 and is now 20 billion kilometers away; a radio signal takes 38 hours to reach it and return.",
+    "Its transmitter uses only about 12 watts, roughly the power of a refrigerator lightbulb, yet Nasa's giant dishes around the world still pick up its calls.",
+    "Each craft carries a golden record with music, speech, and sounds from Earth, meant as a message to alien life.",
+    "Carl Sagan's team had just six weeks to build it.",
+    "The spacecraft run on nuclear batteries that lose a little power every year, so managers expect to shut them down within about 10 years.",
+    "Even then, the records could float through space for billions of years."
+  ],
+  "questions": [
+    {
+      "question": "What does each Voyager spacecraft carry?",
+      "options": [
+        "A golden record",
+        "A large telescope",
+        "A piece of the Moon",
+        "A group of astronauts"
+      ],
+      "answer": "A golden record"
+    },
+    {
+      "question": "What did scientists later confirm beneath Europa's cracked ice?",
+      "options": [
+        "A hidden ocean",
+        "Active volcanoes",
+        "Thick clouds of smog",
+        "A layer of liquid metal"
+      ],
+      "answer": "A hidden ocean"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170818-voyager-inside-the-worlds-greatest-space-mission"
+}

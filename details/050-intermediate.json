@@ -1,0 +1,39 @@
+{
+  "title": "The unsettling world of the 'TikTok Farlands'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep inside TikTok there is a hidden space users call the \"TikTok Farlands\", full of strange, dark, and sometimes disturbing videos that the app's algorithm normally never shows. According to internet culture reporter Aidan Walker, you cannot reach it through normal recommendations; you need a random string of letters and numbers shared by another user, almost like a password. When a BBC writer tried one of these codes, they found nightmarish AI-generated figures and distorted faces. The name comes from a famous old Minecraft glitch, where walking far enough produced broken, chaotic landscapes. Some users believe tricks like posting a 500-word comment make the algorithm show similar content, though nobody can prove it, since algorithms are a black box. Professor Jessica Maddox of the University of Georgia says people are simply trying to take back control of their feeds. Still, some supposedly obscure Farlands videos have millions of views, and TikTok did not respond to questions.",
+  "sentences": [
+    "Deep inside TikTok there is a hidden space users call the \"TikTok Farlands\", full of strange, dark, and sometimes disturbing videos that the app's algorithm normally never shows.",
+    "According to internet culture reporter Aidan Walker, you cannot reach it through normal recommendations; you need a random string of letters and numbers shared by another user, almost like a password.",
+    "When a BBC writer tried one of these codes, they found nightmarish AI-generated figures and distorted faces.",
+    "The name comes from a famous old Minecraft glitch, where walking far enough produced broken, chaotic landscapes.",
+    "Some users believe tricks like posting a 500-word comment make the algorithm show similar content, though nobody can prove it, since algorithms are a black box.",
+    "Professor Jessica Maddox of the University of Georgia says people are simply trying to take back control of their feeds.",
+    "Still, some supposedly obscure Farlands videos have millions of views, and TikTok did not respond to questions."
+  ],
+  "questions": [
+    {
+      "question": "How many views might a real Farlands video have?",
+      "options": [
+        "Only 3 views",
+        "Only 30 views",
+        "About 500 views",
+        "Millions of views"
+      ],
+      "answer": "Only 30 views"
+    },
+    {
+      "question": "According to Professor Jessica Maddox, what are users trying to do when they use tricks such as 500-word comments?",
+      "options": [
+        "They want TikTok to recommend more cheerful videos.",
+        "They want to make their videos popular with millions of viewers.",
+        "They are trying to take back control of their feeds.",
+        "They are trying to repair an old Minecraft glitch."
+      ],
+      "answer": "They are trying to take back control of their feeds."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260618-the-terrifying-world-of-the-tiktok-farlands"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "How our drinking water could come from thin air",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In drought-stricken Las Vegas — where Southern Nevada endures one of the worst dry spells in recorded history — talking about a plentiful source of water all around us might sound strange. Yet that's exactly what several start-ups were doing at January's Consumer Electronics Show (CES), reviving a technique people have used for centuries: pulling moisture out of the atmosphere. In Peru, communities have caught fog with trees and nets since the 1500s, and still do today. What's new is the engineering. Cody Friesen, an associate professor of materials science at Arizona State University, developed a solar-powered hydropanel that absorbs water vapor in large volumes when exposed to sunlight. Sunlight drives fans that pull air into a desiccant material that traps moisture; as the panel warms, the water is released as vapor, condenses into liquid, and minerals are added to make it drinkable. Friesen founded Zero Mass Water in 2014; now called Source Global, the company operates in more than 50 countries and has a private valuation above $1bn (£800m). Even Scottsdale's sub-5% summer humidity doesn't stop production, Friesen says — and the Earth's atmosphere holds about six times as much water as the planet's rivers. A panel costs about $2,000 (£1,500) and lasts at least 15 years. Adam Sharkawy of the venture capital firm Material Impact, which invested in Source, says AI-driven monitoring of humidity, temperature, sunlight and usage could push yields past the baseline four to five liters per panel per day toward seven, eight or nine. Source cautions that output depends heavily on weather patterns and sun exposure. Friesen even imagines a version working on Mars, whose atmosphere averages 1% water vapor. Competition is brewing worldwide: Canada's Rainmaker claims up to 20,000 liters per unit per day, Austria's Phantor–Imhotep Industries says 10,000, and Kara Water won a CES innovation award last year with a $4,899 (£3,800) cooler producing up to 10 liters a day — plus a self-refilling coffee machine called the Kara Pod. Whether these devices will live up to their promise is too early to say.",
+  "sentences": [
+    "In drought-stricken Las Vegas — where Southern Nevada endures one of the worst dry spells in recorded history — talking about a plentiful source of water all around us might sound strange.",
+    "Yet that's exactly what several start-ups were doing at January's Consumer Electronics Show (CES), reviving a technique people have used for centuries: pulling moisture out of the atmosphere.",
+    "In Peru, communities have caught fog with trees and nets since the 1500s, and still do today.",
+    "What's new is the engineering.",
+    "Cody Friesen, an associate professor of materials science at Arizona State University, developed a solar-powered hydropanel that absorbs water vapor in large volumes when exposed to sunlight.",
+    "Sunlight drives fans that pull air into a desiccant material that traps moisture; as the panel warms, the water is released as vapor, condenses into liquid, and minerals are added to make it drinkable.",
+    "Friesen founded Zero Mass Water in 2014; now called Source Global, the company operates in more than 50 countries and has a private valuation above $1bn (£800m).",
+    "Even Scottsdale's sub-5% summer humidity doesn't stop production, Friesen says — and the Earth's atmosphere holds about six times as much water as the planet's rivers.",
+    "A panel costs about $2,000 (£1,500) and lasts at least 15 years.",
+    "Adam Sharkawy of the venture capital firm Material Impact, which invested in Source, says AI-driven monitoring of humidity, temperature, sunlight and usage could push yields past the baseline four to five liters per panel per day toward seven, eight or nine.",
+    "Source cautions that output depends heavily on weather patterns and sun exposure.",
+    "Friesen even imagines a version working on Mars, whose atmosphere averages 1% water vapor.",
+    "Competition is brewing worldwide: Canada's Rainmaker claims up to 20,000 liters per unit per day, Austria's Phantor–Imhotep Industries says 10,000, and Kara Water won a CES innovation award last year with a $4,899 (£3,800) cooler producing up to 10 liters a day — plus a self-refilling coffee machine called the Kara Pod.",
+    "Whether these devices will live up to their promise is too early to say."
+  ],
+  "questions": [
+    {
+      "question": "What powers the fan inside the solar panel?",
+      "options": [
+        "Sunlight",
+        "Wind",
+        "Batteries",
+        "Rainwater"
+      ],
+      "answer": "Sunlight"
+    },
+    {
+      "question": "Why could artificial intelligence help a hydropanel produce more water each day?",
+      "options": [
+        "It can make the panel larger.",
+        "It can monitor humidity, temperature, and sunlight.",
+        "It can replace sunlight with electricity.",
+        "It can remove the need for air."
+      ],
+      "answer": "It can monitor humidity, temperature, and sunlight."
+    },
+    {
+      "question": "What does Source Global's warning that output depends heavily on weather and sun exposure suggest about AI-based estimates of seven, eight, or nine liters per panel per day?",
+      "options": [
+        "They are guaranteed in every location and season.",
+        "They are possible improvements, but actual output may vary with conditions.",
+        "They apply only when a panel is used indoors.",
+        "They show that weather no longer affects water production."
+      ],
+      "answer": "They are possible improvements, but actual output may vary with conditions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240205-drinking-water-the-solar-panels-and-self-filling-coffee-machine-that-pull-moisture-out-of-the-air"
+}

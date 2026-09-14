@@ -1,0 +1,51 @@
+{
+  "title": "The atomic bomb marker inside your body",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Eighty years after the Trinity test — detonated in New Mexico on July 16, 1945, with an 18.6kt blast whose fallout covered more than 2,700 square miles — the signature of atmospheric nuclear testing still lingers in our cells. During the 1950s, more than 500 above-ground explosions, mainly by the US and Russia, reacted with natural nitrogen to produce extra carbon-14; by the 1960s the atmosphere held almost twice its previous level. Unlike direct fallout, the resulting \"bomb spike\" is harmless, yet some have even described it as the mushroom cloud's silver lining. Because levels have declined steadily since that peak, measuring the isotope's proportion can date any organic material formed within the past 70-80 years to within one to two years — something classic radiocarbon dating, constrained by the isotope's 5,730-year half-life, cannot do below about 300 years. Forensic scientists apply it to teeth, bone, hair, or eye lenses to estimate age at death; in 2010 it confirmed when a body was dumped in a northern Italian lake, and in 2004 hair from a Ukrainian mass grave pinpointed a Nazi war crime committed between 1941 and 1952. Kirsty Spalding's Karolinska Institute team used bomb carbon-14 in DNA to date cells, showing that fat cells are continually replaced while their number stays constant across adulthood, and that new neurons may arise in the hippocampus throughout adult life — the still-unsettled finding known as adult neurogenesis. The spike even entered geology: in July 2023 the Anthropocene Working Group recommended Crawford Lake in Ontario, Canada — chosen from 12 candidates — as the site of the \"golden spike\" marking the era's start; its chair, geologist Colin Waters, says the radiocarbon signal should remain detectable for about 60,000 years. But in March 2024 the International Commission on Stratigraphy's Subcommission on Quaternary Stratigraphy rejected the Anthropocene proposal, leaving the designation in limbo. Should it ever be formalized, our own tissues would carry one of its markers.",
+  "sentences": [
+    "Eighty years after the Trinity test — detonated in New Mexico on July 16, 1945, with an 18.6kt blast whose fallout covered more than 2,700 square miles — the signature of atmospheric nuclear testing still lingers in our cells.",
+    "During the 1950s, more than 500 above-ground explosions, mainly by the US and Russia, reacted with natural nitrogen to produce extra carbon-14; by the 1960s the atmosphere held almost twice its previous level.",
+    "Unlike direct fallout, the resulting \"bomb spike\" is harmless, yet some have even described it as the mushroom cloud's silver lining.",
+    "Because levels have declined steadily since that peak, measuring the isotope's proportion can date any organic material formed within the past 70-80 years to within one to two years — something classic radiocarbon dating, constrained by the isotope's 5,730-year half-life, cannot do below about 300 years.",
+    "Forensic scientists apply it to teeth, bone, hair, or eye lenses to estimate age at death; in 2010 it confirmed when a body was dumped in a northern Italian lake, and in 2004 hair from a Ukrainian mass grave pinpointed a Nazi war crime committed between 1941 and 1952.",
+    "Kirsty Spalding's Karolinska Institute team used bomb carbon-14 in DNA to date cells, showing that fat cells are continually replaced while their number stays constant across adulthood, and that new neurons may arise in the hippocampus throughout adult life — the still-unsettled finding known as adult neurogenesis.",
+    "The spike even entered geology: in July 2023 the Anthropocene Working Group recommended Crawford Lake in Ontario, Canada — chosen from 12 candidates — as the site of the \"golden spike\" marking the era's start; its chair, geologist Colin Waters, says the radiocarbon signal should remain detectable for about 60,000 years.",
+    "But in March 2024 the International Commission on Stratigraphy's Subcommission on Quaternary Stratigraphy rejected the Anthropocene proposal, leaving the designation in limbo.",
+    "Should it ever be formalized, our own tissues would carry one of its markers."
+  ],
+  "questions": [
+    {
+      "question": "What was the first atomic bomb test called?",
+      "options": [
+        "Trinity",
+        "Crawford Lake",
+        "Anthropocene",
+        "Manhattan"
+      ],
+      "answer": "Trinity"
+    },
+    {
+      "question": "How can forensic teams use the bomb spike?",
+      "options": [
+        "To estimate when a person was born or died",
+        "To determine the exact location of every nuclear test",
+        "To make radioactive particles harmless",
+        "To prove that Crawford Lake is the start of the Anthropocene"
+      ],
+      "answer": "To estimate when a person was born or died"
+    },
+    {
+      "question": "Why can measuring the bomb spike date recent organic material more precisely than classic radiocarbon dating?",
+      "options": [
+        "Its level has declined steadily, allowing material formed in the past 70–80 years to be dated within one to two years, while classic radiocarbon dating cannot resolve ages below about 300 years",
+        "Its level stayed constant after the tests, so it can date any material from any period more accurately than classic radiocarbon dating, including very old material",
+        "It is dangerous fallout with a much shorter half-life than carbon-14, so it destroys older material and reveals exact ages without needing comparison with other evidence",
+        "It entered only human cells, whereas classic radiocarbon dating can be used only on rocks, so neither method can date other kinds of organic material"
+      ],
+      "answer": "Its level has declined steadily, allowing material formed in the past 70–80 years to be dated within one to two years, while classic radiocarbon dating cannot resolve ages below about 300 years"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230808-atomic-bomb-spike-carbon-radioactive-body-anthropocene"
+}

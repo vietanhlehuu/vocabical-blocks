@@ -1,0 +1,54 @@
+{
+  "title": "Pathfinder 1: The airship that could usher in a new age",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 24 October 2024, LTA Research announced on LinkedIn that Pathfinder 1, the airship bankrolled by Google co-founder Sergey Brin, had made its first untethered flight at Nasa's Moffett Field in California. It was the first rigid airship of that size to fly since the 1930s; the last giant, the Graf Zeppelin II, flew for the final time on 20 August 1939. The type's reputation never recovered from the 1937 Hindenburg crash, which killed 36 people, including one on the ground. Brin's interest began around 2012; he founded LTA Research the following year, and in 2017 the company leased space at Moffett Field and began research at the Akron Airdock in Ohio, where it built a 12-engine, 50ft-long (15m) electric test craft. Pathfinder 1 finally emerged from Hangar Two in November 2023, but stayed tethered for months as engineers checked everything. The design reflects lessons from the past: angled rather than cross-shaped tail fins, staggered engines, carbon fiber and titanium in the frame, sensors, and helium instead of flammable hydrogen. Helium is safer but generates less lift and is in short supply, making it expensive. Pathfinder 1 is a proof of concept, and LTA wants to mass-produce larger craft, including the planned Pathfinder 3, which would be one-third larger (there is no Pathfinder 2). Experts are cautiously encouraged. Alan Shrimpton, editor of the Airship Journal, calls the flight a morale boost for a sector where investors demand to see something flying today, but warns that a crash would be an almost insurmountable hurdle for the whole industry. Diana Little of Anumá Aerospace sees airships as part of aviation's search for decarbonization. John Geoghegan, author of When Giants Ruled the Sky, is more skeptical: interest in airships is cyclical, prototypes keep appearing, but none has ever panned out, and he remains to be convinced there is an economic case.",
+  "sentences": [
+    "On 24 October 2024, LTA Research announced on LinkedIn that Pathfinder 1, the airship bankrolled by Google co-founder Sergey Brin, had made its first untethered flight at Nasa's Moffett Field in California.",
+    "It was the first rigid airship of that size to fly since the 1930s; the last giant, the Graf Zeppelin II, flew for the final time on 20 August 1939.",
+    "The type's reputation never recovered from the 1937 Hindenburg crash, which killed 36 people, including one on the ground.",
+    "Brin's interest began around 2012; he founded LTA Research the following year, and in 2017 the company leased space at Moffett Field and began research at the Akron Airdock in Ohio, where it built a 12-engine, 50ft-long (15m) electric test craft.",
+    "Pathfinder 1 finally emerged from Hangar Two in November 2023, but stayed tethered for months as engineers checked everything.",
+    "The design reflects lessons from the past: angled rather than cross-shaped tail fins, staggered engines, carbon fiber and titanium in the frame, sensors, and helium instead of flammable hydrogen.",
+    "Helium is safer but generates less lift and is in short supply, making it expensive.",
+    "Pathfinder 1 is a proof of concept, and LTA wants to mass-produce larger craft, including the planned Pathfinder 3, which would be one-third larger (there is no Pathfinder 2).",
+    "Experts are cautiously encouraged.",
+    "Alan Shrimpton, editor of the Airship Journal, calls the flight a morale boost for a sector where investors demand to see something flying today, but warns that a crash would be an almost insurmountable hurdle for the whole industry.",
+    "Diana Little of Anumá Aerospace sees airships as part of aviation's search for decarbonization.",
+    "John Geoghegan, author of When Giants Ruled the Sky, is more skeptical: interest in airships is cyclical, prototypes keep appearing, but none has ever panned out, and he remains to be convinced there is an economic case."
+  ],
+  "questions": [
+    {
+      "question": "What gas does Pathfinder 1 use?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "answer": "Helium"
+    },
+    {
+      "question": "Why did the engineers choose helium instead of hydrogen for Pathfinder 1?",
+      "options": [
+        "Because helium is safer, even though it provides less lift and costs more.",
+        "Because hydrogen is safer and provides more lift.",
+        "Because helium was cheaper and easier to obtain than hydrogen.",
+        "Because the engineers wanted to copy the gas system of old airships."
+      ],
+      "answer": "Because helium is safer, even though it provides less lift and costs more."
+    },
+    {
+      "question": "According to Alan Shrimpton, why is Pathfinder 1’s successful flight encouraging for the airship industry, yet a crash could still be especially damaging?",
+      "options": [
+        "The flight boosts morale, but a crash could become an almost insurmountable hurdle for the whole industry.",
+        "The flight proves that large airships are already profitable, so a crash would have little effect.",
+        "The flight mainly helps investors, while a crash would affect only LTA Research.",
+        "The flight ends the need for investors, and a crash would simply delay production models."
+      ],
+      "answer": "The flight boosts morale, but a crash could become an almost insurmountable hurdle for the whole industry."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250214-pathfinder-1-the-airship-that-could-usher-in-a-new-age"
+}

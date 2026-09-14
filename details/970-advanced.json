@@ -1,0 +1,50 @@
+{
+  "title": "The rise and fall of artificial gravity",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Space wrecks the human body: bones thin, muscles waste, vision falters, sleep suffers, the cardiovascular system slows, and — per Sharmila Bhattacharya's research at Nasa — the immune system takes a hit too. After months in orbit, Mars-bound crews could barely stagger onto the red planet. Agencies are probing countermeasures (ESA's 21-day bed rest studies; an upcoming year-long joint Nasa/Russian ISS mission testing exercise and nutrition), but for journeys deeper into the solar system, some argue for resurrecting artificial gravity, an idea Nasa all but abandoned in the 1970s. Spinning craft generate centripetal force that mimics gravity — bigger wheels spinning faster produce more of it. H E Ross sketched a steam-powered 'refueling station' in 1949, and industry studies commissioned near the end of Apollo produced enormous designs, including a McDonnell-Douglas 'space base' offering roughly half Earth gravity and a North American Rockwell concept housing 12 to 50 crew. More recently, 2011's Nautilus-X — a $3.7 billion ship for six people, its inflatable outer wheel modeled on a module Nasa ordered from Bigelow Aerospace — would have been the first true spacecraft with artificial gravity and the basis for a nine-to-twelve-person Mars vehicle, but it died from shifting priorities and tight budgets. Cheaper routes exist: Gemini-era tethered spinning, or MIT's small centrifuge experiments, which offset some effects of weightlessness despite causing motion sickness. David Baker suspects orbital hotels may ultimately force the issue — with about 50% of people getting space sick, paying guests would demand fake gravity — and hotel magnate Robert Bigelow has mused about extending his real estate empire into orbit.",
+  "sentences": [
+    "Space wrecks the human body: bones thin, muscles waste, vision falters, sleep suffers, the cardiovascular system slows, and — per Sharmila Bhattacharya's research at Nasa — the immune system takes a hit too.",
+    "After months in orbit, Mars-bound crews could barely stagger onto the red planet.",
+    "Agencies are probing countermeasures (ESA's 21-day bed rest studies; an upcoming year-long joint Nasa/Russian ISS mission testing exercise and nutrition), but for journeys deeper into the solar system, some argue for resurrecting artificial gravity, an idea Nasa all but abandoned in the 1970s.",
+    "Spinning craft generate centripetal force that mimics gravity — bigger wheels spinning faster produce more of it.",
+    "H E Ross sketched a steam-powered 'refueling station' in 1949, and industry studies commissioned near the end of Apollo produced enormous designs, including a McDonnell-Douglas 'space base' offering roughly half Earth gravity and a North American Rockwell concept housing 12 to 50 crew.",
+    "More recently, 2011's Nautilus-X — a $3.7 billion ship for six people, its inflatable outer wheel modeled on a module Nasa ordered from Bigelow Aerospace — would have been the first true spacecraft with artificial gravity and the basis for a nine-to-twelve-person Mars vehicle, but it died from shifting priorities and tight budgets.",
+    "Cheaper routes exist: Gemini-era tethered spinning, or MIT's small centrifuge experiments, which offset some effects of weightlessness despite causing motion sickness.",
+    "David Baker suspects orbital hotels may ultimately force the issue — with about 50% of people getting space sick, paying guests would demand fake gravity — and hotel magnate Robert Bigelow has mused about extending his real estate empire into orbit."
+  ],
+  "questions": [
+    {
+      "question": "What can happen to astronauts' bodies when they live in space?",
+      "options": [
+        "They can lose bone and muscle.",
+        "They become stronger and taller.",
+        "They stop needing sleep.",
+        "Their vision always becomes perfect."
+      ],
+      "answer": "They can lose bone and muscle."
+    },
+    {
+      "question": "According to the summary, how does changing the size and speed of a spinning wheel affect its artificial-gravity effect?",
+      "options": [
+        "A larger wheel and faster rotation produce a stronger effect.",
+        "A smaller wheel and slower rotation produce a stronger effect.",
+        "Only the wheel's color changes the strength of the effect.",
+        "The size and speed have no effect on artificial gravity."
+      ],
+      "answer": "A larger wheel and faster rotation produce a stronger effect."
+    },
+    {
+      "question": "Why might orbital hotels eventually make artificial gravity a more urgent issue, according to the summary?",
+      "options": [
+        "Paying guests would likely demand it because many people get space sick.",
+        "Hotels would need it mainly to make their buildings look larger from Earth.",
+        "It would remove the need for exercise and nutrition plans on every mission.",
+        "It would guarantee that every guest could travel to Mars without any health risk."
+      ],
+      "answer": "Paying guests would likely demand it because many people get space sick."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20130121-worth-the-weight"
+}

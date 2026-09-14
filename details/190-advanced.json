@@ -1,0 +1,52 @@
+{
+  "title": "The surprising foods that lead to better sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A heavy late meal can wreck a night's sleep, but research suggests that what we eat across the whole day matters far more than any single bedtime snack. Small trials have linked tart cherry juice, kiwifruit, and warm milk to better sleep, and melatonin-rich foods like eggs, fish, nuts, and seeds have been shown in numerous studies to improve sleep quality. Yet as Marie-Pierre St-Onge of Columbia University puts it, you can't eat poorly all day and expect a glass of tart cherry juice to make up for it — building the neurochemicals that promote sleep takes longer than a couple of hours. The most sleep-friendly pattern appears to be a plant-based diet rich in wholegrains, dairy, and lean proteins including fish. In her 2021 study, Erica Jansen of the University of Michigan had more than 1,000 participants increase their fruit and vegetable intake; women who added three or more daily servings were more than twice as likely to see insomnia symptoms ease. A 2024 study of over 11,000 students in Spain tied low tryptophan intake to shorter sleep and higher insomnia risk, though tryptophan works best paired with high-fiber carbohydrates. Other plausible mechanisms include reduced inflammation, gut bacteria fermentation via the gut-brain axis, and polyphenols — though St-Onge notes polyphenol databases are unreliable since content varies by soil, weather, and farming. Magnesium, recommended at about 420mg daily for adults over 30, may calm the nervous system by lowering cortisol; in Heather Hausenblas's 2024 study, two weeks of magnesium supplements improved deep and REM sleep versus a placebo, though she stresses it isn't a cure-all. Timing counts too: Jansen advises stopping eating a few hours before bed, keeping consistent meal times, and eating breakfast early — ideally dairy-rich, in bright daylight. Open questions remain, and both researchers stress that sleep disorders like insomnia need testing and treatment, not just dietary tweaks.",
+  "sentences": [
+    "A heavy late meal can wreck a night's sleep, but research suggests that what we eat across the whole day matters far more than any single bedtime snack.",
+    "Small trials have linked tart cherry juice, kiwifruit, and warm milk to better sleep, and melatonin-rich foods like eggs, fish, nuts, and seeds have been shown in numerous studies to improve sleep quality.",
+    "Yet as Marie-Pierre St-Onge of Columbia University puts it, you can't eat poorly all day and expect a glass of tart cherry juice to make up for it — building the neurochemicals that promote sleep takes longer than a couple of hours.",
+    "The most sleep-friendly pattern appears to be a plant-based diet rich in wholegrains, dairy, and lean proteins including fish.",
+    "In her 2021 study, Erica Jansen of the University of Michigan had more than 1,000 participants increase their fruit and vegetable intake; women who added three or more daily servings were more than twice as likely to see insomnia symptoms ease.",
+    "A 2024 study of over 11,000 students in Spain tied low tryptophan intake to shorter sleep and higher insomnia risk, though tryptophan works best paired with high-fiber carbohydrates.",
+    "Other plausible mechanisms include reduced inflammation, gut bacteria fermentation via the gut-brain axis, and polyphenols — though St-Onge notes polyphenol databases are unreliable since content varies by soil, weather, and farming.",
+    "Magnesium, recommended at about 420mg daily for adults over 30, may calm the nervous system by lowering cortisol; in Heather Hausenblas's 2024 study, two weeks of magnesium supplements improved deep and REM sleep versus a placebo, though she stresses it isn't a cure-all.",
+    "Timing counts too: Jansen advises stopping eating a few hours before bed, keeping consistent meal times, and eating breakfast early — ideally dairy-rich, in bright daylight.",
+    "Open questions remain, and both researchers stress that sleep disorders like insomnia need testing and treatment, not just dietary tweaks."
+  ],
+  "questions": [
+    {
+      "question": "What can big meals late at night do to your sleep?",
+      "options": [
+        "They can hurt your sleep.",
+        "They always help you sleep longer.",
+        "They have no effect on sleep.",
+        "They make your body produce more melatonin."
+      ],
+      "answer": "They can hurt your sleep."
+    },
+    {
+      "question": "In the 2021 study, how did women who added three or more servings of fruit and vegetables each day compare with other participants?",
+      "options": [
+        "They were more than twice as likely to see better sleep.",
+        "They were less likely to see better sleep.",
+        "They were exactly as likely to see better sleep.",
+        "They were more than twice as likely to sleep worse."
+      ],
+      "answer": "They were more than twice as likely to see better sleep."
+    },
+    {
+      "question": "What nuanced conclusion does the advanced summary support about tart cherry juice as a sleep aid?",
+      "options": [
+        "It may help, but it cannot make up for a poor overall diet.",
+        "It is the only food or drink needed for good sleep.",
+        "It works only when consumed immediately after a heavy meal.",
+        "It has been proven to cure all sleep disorders."
+      ],
+      "answer": "It may help, but it cannot make up for a poor overall diet."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250822-the-best-foods-to-help-you-sleep-better"
+}

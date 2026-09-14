@@ -1,0 +1,41 @@
+{
+  "title": "The battery invented 120 years before its time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the early 1900s, Thomas Edison drove an electric car powered by a nickel-iron battery, a design based on a patent by Swedish inventor Ernst Waldemar Jungner from 1899. Edison said the battery charged twice as fast as lead-acid batteries, and he had a deal with Ford Motors to build electric cars with it. But the battery was larger and more expensive than lead-acid batteries, and it released hydrogen gas while charging, which could be dangerous. By the time Edison improved his design, gasoline cars were winning, so the deal fell through. More than a century later, engineers saw new value in this old idea. In the mid 2010s, a team at Delft University of Technology in the Netherlands found something surprising: when the battery charges, it releases hydrogen through the same chemical reaction used to make hydrogen fuel from water (this process is called electrolysis). Even better, the battery stored more energy while doing it and stayed healthy. Team leader Fokko Mulder named the invention the \"battolyser.\" It works at 80-90% energy efficiency and can help solve two problems for renewable energy: storing electricity for cloudy or windless days, and making clean hydrogen fuel when the battery is full.",
+  "sentences": [
+    "In the early 1900s, Thomas Edison drove an electric car powered by a nickel-iron battery, a design based on a patent by Swedish inventor Ernst Waldemar Jungner from 1899.",
+    "Edison said the battery charged twice as fast as lead-acid batteries, and he had a deal with Ford Motors to build electric cars with it.",
+    "But the battery was larger and more expensive than lead-acid batteries, and it released hydrogen gas while charging, which could be dangerous.",
+    "By the time Edison improved his design, gasoline cars were winning, so the deal fell through.",
+    "More than a century later, engineers saw new value in this old idea.",
+    "In the mid 2010s, a team at Delft University of Technology in the Netherlands found something surprising: when the battery charges, it releases hydrogen through the same chemical reaction used to make hydrogen fuel from water (this process is called electrolysis).",
+    "Even better, the battery stored more energy while doing it and stayed healthy.",
+    "Team leader Fokko Mulder named the invention the \"battolyser.\"",
+    "It works at 80-90% energy efficiency and can help solve two problems for renewable energy: storing electricity for cloudy or windless days, and making clean hydrogen fuel when the battery is full."
+  ],
+  "questions": [
+    {
+      "question": "Why did Edison's nickel-iron battery not become popular?",
+      "options": [
+        "It was too small and charged too slowly.",
+        "It was large and expensive, and it released hydrogen gas.",
+        "It could work only in gasoline cars.",
+        "It stopped storing energy after one year."
+      ],
+      "answer": "It was large and expensive, and it released hydrogen gas."
+    },
+    {
+      "question": "Why did Edison's deal with Ford Motors to build electric cars fall through?",
+      "options": [
+        "Edison refused to improve the battery.",
+        "The battery charged more slowly than lead-acid batteries.",
+        "Gasoline cars were becoming more successful before Edison could perfect the design.",
+        "Ford Motors decided to make hydrogen fuel instead of cars."
+      ],
+      "answer": "Gasoline cars were becoming more successful before Edison could perfect the design."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210223-the-battery-invented-120-years-too-soon"
+}

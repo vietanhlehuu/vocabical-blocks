@@ -1,0 +1,57 @@
+{
+  "title": "'A place of legend': The ancient engineering marvels of the world's tallest church",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Antoni Gaudí died in June 1926, days after a tram struck him on his way to church, he left behind a church that was never meant to be finished quickly. The Sagrada Família in Barcelona has outlasted him by a century, and on the 100-year anniversary of his death, Pope Leo XIV is visiting to inaugurate its central pinnacle, the Tower of Jesus Christ, which stands complete at 172.5 meters (566 feet) — making it the tallest church in the world. That height once seemed out of reach. Gaudí's sketches and models were destroyed during the Spanish Civil War in 1936, and for years the towers were thought too tall for their foundations. His answer to structural problems was to look backward. He drew on the catenary arch — the curve a hanging chain makes, flipped upside down — from the Arch of Taq-iKisra in Ctesiphon, in present-day Iraq. Built around the 3rd to 6th Centuries AD and still the largest brick arch in the world at 30 meters (100 feet), it keeps stone in compression, so the structure supports itself. Gaudí dismissed the flying buttresses of neo-gothic churches as \"crutches\" and designed branching columns that resemble trees. The modern challenge came with the 138-meter (453-foot) Tower of the Virgin Mary, whose columns would have been overloaded under traditional masonry. In 2014 the Sagrada Família brought in engineers at Arup, who proposed a radical shift: skip the steel frame and reinforced concrete entirely, and use thin stone panels pre-stressed with internal steel tendons. Compression keeps the stone strong even in wind, which would otherwise put the windward side in tension and invite cracks. Six central towers, including the Tower of Jesus Christ, were built this way. The build is far from over — the Glory Façade remains unfinished — and maintenance is changing too. Climbers once needed two years to survey every crack; with drones and trained AI, director Fernando Villa says the whole basilica could be scanned in one month. As Villa puts it, \"Nature is his teacher.\"",
+  "sentences": [
+    "When Antoni Gaudí died in June 1926, days after a tram struck him on his way to church, he left behind a church that was never meant to be finished quickly.",
+    "The Sagrada Família in Barcelona has outlasted him by a century, and on the 100-year anniversary of his death, Pope Leo XIV is visiting to inaugurate its central pinnacle, the Tower of Jesus Christ, which stands complete at 172.5 meters (566 feet) — making it the tallest church in the world.",
+    "That height once seemed out of reach.",
+    "Gaudí's sketches and models were destroyed during the Spanish Civil War in 1936, and for years the towers were thought too tall for their foundations.",
+    "His answer to structural problems was to look backward.",
+    "He drew on the catenary arch — the curve a hanging chain makes, flipped upside down — from the Arch of Taq-iKisra in Ctesiphon, in present-day Iraq.",
+    "Built around the 3rd to 6th Centuries AD and still the largest brick arch in the world at 30 meters (100 feet), it keeps stone in compression, so the structure supports itself.",
+    "Gaudí dismissed the flying buttresses of neo-gothic churches as \"crutches\" and designed branching columns that resemble trees.",
+    "The modern challenge came with the 138-meter (453-foot) Tower of the Virgin Mary, whose columns would have been overloaded under traditional masonry.",
+    "In 2014 the Sagrada Família brought in engineers at Arup, who proposed a radical shift: skip the steel frame and reinforced concrete entirely, and use thin stone panels pre-stressed with internal steel tendons.",
+    "Compression keeps the stone strong even in wind, which would otherwise put the windward side in tension and invite cracks.",
+    "Six central towers, including the Tower of Jesus Christ, were built this way.",
+    "The build is far from over — the Glory Façade remains unfinished — and maintenance is changing too.",
+    "Climbers once needed two years to survey every crack; with drones and trained AI, director Fernando Villa says the whole basilica could be scanned in one month.",
+    "As Villa puts it, \"Nature is his teacher.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened to Antoni Gaudí in June 1926?",
+      "options": [
+        "A streetcar hit him, and he died a few days later.",
+        "He finished the Sagrada Família and then retired.",
+        "He moved from Barcelona to Iraq to study an old arch.",
+        "Pope Leo XIV appointed him to design a new church."
+      ],
+      "answer": "A streetcar hit him, and he died a few days later."
+    },
+    {
+      "question": "Why does the catenary arch help a structure support its own weight?",
+      "options": [
+        "Its upside-down chain-shaped curve lets the structure support its own weight.",
+        "It uses flying buttresses to push the walls outward.",
+        "Its steel frame carries all the weight instead of the stone.",
+        "It makes the foundations wider by adding heavy concrete."
+      ],
+      "answer": "Its upside-down chain-shaped curve lets the structure support its own weight."
+    },
+    {
+      "question": "How did Arup's proposal solve the weight problem in the Tower of the Virgin Mary while helping protect the stone from wind-related cracking?",
+      "options": [
+        "It replaced a heavy steel frame with thin stone panels containing internal steel tendons, so compression could keep the stone strong.",
+        "It replaced the stone panels with a reinforced-concrete frame designed to absorb all wind forces.",
+        "It lowered the tower until its columns were no longer overloaded and removed the need for internal steel.",
+        "It added traditional flying buttresses so the columns could carry more weight without changing the tower's materials."
+      ],
+      "answer": "It replaced a heavy steel frame with thin stone panels containing internal steel tendons, so compression could keep the stone strong."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260608-sagrada-famlia-the-ancient-engineering-marvels-of-the-worlds-tallest-church"
+}

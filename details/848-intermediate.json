@@ -1,0 +1,45 @@
+{
+  "title": "How to rehabilitate old oil supertankers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Around 10,420 oil tankers are carrying about 3.8 billion barrels of crude oil across the oceans right now. As the world uses less oil, hundreds of these huge ships reach the end of their service lives every year. Most get sent to breaking yards in Bangladesh, India and Pakistan, where workers with little safety equipment take them apart. In 2018, more than 100 tankers were scrapped, a record number. Some engineers want a better ending for them. Andrew Deaner's company, ShipEco Marine, wants to turn old tankers into \"waveships\" — floating power stations that make electricity from ocean waves. The plan borrows an idea from oil-industry diving ships: chambers called moon pools cut through the hull. When water rises and falls inside, it works like a giant piston and drives air past turbines at the top. Engineer Florent Trarieux tested scale models at Cranfield University, and the UK government paid for some of the studies. A tanker could produce between 10 and 30 megawatts, and a very large one could hold up to 35 moon pools, each 20 meters wide. Because a ship can move, it could chase storms where waves carry more energy than they do near the shore. But wave expert Stephen Salter has doubts. He says cutting a round hole raises stress by a factor of three, so the hull might need heavy changes to stay safe at sea.",
+  "sentences": [
+    "Around 10,420 oil tankers are carrying about 3.8 billion barrels of crude oil across the oceans right now.",
+    "As the world uses less oil, hundreds of these huge ships reach the end of their service lives every year.",
+    "Most get sent to breaking yards in Bangladesh, India and Pakistan, where workers with little safety equipment take them apart.",
+    "In 2018, more than 100 tankers were scrapped, a record number.",
+    "Some engineers want a better ending for them.",
+    "Andrew Deaner's company, ShipEco Marine, wants to turn old tankers into \"waveships\" — floating power stations that make electricity from ocean waves.",
+    "The plan borrows an idea from oil-industry diving ships: chambers called moon pools cut through the hull.",
+    "When water rises and falls inside, it works like a giant piston and drives air past turbines at the top.",
+    "Engineer Florent Trarieux tested scale models at Cranfield University, and the UK government paid for some of the studies.",
+    "A tanker could produce between 10 and 30 megawatts, and a very large one could hold up to 35 moon pools, each 20 meters wide.",
+    "Because a ship can move, it could chase storms where waves carry more energy than they do near the shore.",
+    "But wave expert Stephen Salter has doubts.",
+    "He says cutting a round hole raises stress by a factor of three, so the hull might need heavy changes to stay safe at sea."
+  ],
+  "questions": [
+    {
+      "question": "What can the turbines make from ocean waves?",
+      "options": [
+        "Electricity",
+        "Crude oil",
+        "Fresh food",
+        "Steel parts"
+      ],
+      "answer": "Electricity"
+    },
+    {
+      "question": "Why could a waveship move toward storms instead of staying near the shore?",
+      "options": [
+        "Storms can have waves that carry more energy than waves near the shore.",
+        "Storms make the ship use less water in its moon pools.",
+        "The shore has no turbines that can produce electricity.",
+        "Moving toward storms protects the hull from all stress."
+      ],
+      "answer": "Storms can have waves that carry more energy than waves near the shore."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190627-turning-oil-supertankers-into-green-power-stations"
+}

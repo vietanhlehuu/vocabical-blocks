@@ -1,0 +1,57 @@
+{
+  "title": "The troubling ways a heatwave can warp your mind",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heat doesn't just make us sweat — it may warp our judgment, our tempers, and even our will to live. The evidence stretches back centuries: Shakespeare described \"mad blood stirring\" in Verona's oppressive summer of 1597, and early crime statistics from the late 19th Century showed offenses against people peaking in summer while property crimes clustered in winter. Modern research has only deepened the picture. Between April 2010 and 2018, the UK saw 14% more violent crime at 20C than at 10C; in South Africa, each additional degree brings a 1.5% rise in murders; similar patterns have surfaced in Mexico, Greece, Taiwan, Finland, Spain, and the United States. Even uprisings obey the thermometer — one study of revolts from 1791 to 1880 found the overwhelming majority erupted in summer, wherever they occurred. The connection extends to self-harm: an analysis of 1,320,148 suicides across 12 countries linked higher temperatures to increased risk overall, peaking at 27C. Why remains a mystery. One candidate is simple discomfort: heat makes us angrier, more stressed, and less happy, which could spill over into aggression. Biology might matter too — Finnish researchers found ambient temperature correlated with blood serotonin levels, and that measure tracked the monthly violent crime rate. Rising testosterone in warm months is another suspect. But the caveats are real. These studies rest on correlation, not causation; summer also means festivals, socially acceptable daytime drinking, and crowded streets, and as Trevor Harley points out, \"it is difficult to disentangle these things.\" He also notes the rioting relationship is U-shaped — in extreme heat, people simply won't move. The Covid-19 pandemic may serve as a natural experiment by removing typical summer activities. Either way, the implications are uneasy: scientists predict a 2C rise in global average temperatures could push violent crime up more than 3% in temperate regions, and we're currently on track for over 3C even if every current climate commitment is met.",
+  "sentences": [
+    "Heat doesn't just make us sweat — it may warp our judgment, our tempers, and even our will to live.",
+    "The evidence stretches back centuries: Shakespeare described \"mad blood stirring\" in Verona's oppressive summer of 1597, and early crime statistics from the late 19th Century showed offenses against people peaking in summer while property crimes clustered in winter.",
+    "Modern research has only deepened the picture.",
+    "Between April 2010 and 2018, the UK saw 14% more violent crime at 20C than at 10C; in South Africa, each additional degree brings a 1.5% rise in murders; similar patterns have surfaced in Mexico, Greece, Taiwan, Finland, Spain, and the United States.",
+    "Even uprisings obey the thermometer — one study of revolts from 1791 to 1880 found the overwhelming majority erupted in summer, wherever they occurred.",
+    "The connection extends to self-harm: an analysis of 1,320,148 suicides across 12 countries linked higher temperatures to increased risk overall, peaking at 27C.",
+    "Why remains a mystery.",
+    "One candidate is simple discomfort: heat makes us angrier, more stressed, and less happy, which could spill over into aggression.",
+    "Biology might matter too — Finnish researchers found ambient temperature correlated with blood serotonin levels, and that measure tracked the monthly violent crime rate.",
+    "Rising testosterone in warm months is another suspect.",
+    "But the caveats are real.",
+    "These studies rest on correlation, not causation; summer also means festivals, socially acceptable daytime drinking, and crowded streets, and as Trevor Harley points out, \"it is difficult to disentangle these things.\"",
+    "He also notes the rioting relationship is U-shaped — in extreme heat, people simply won't move.",
+    "The Covid-19 pandemic may serve as a natural experiment by removing typical summer activities.",
+    "Either way, the implications are uneasy: scientists predict a 2C rise in global average temperatures could push violent crime up more than 3% in temperate regions, and we're currently on track for over 3C even if every current climate commitment is met."
+  ],
+  "questions": [
+    {
+      "question": "What happens to the risk of suicide on hot days?",
+      "options": [
+        "It becomes higher.",
+        "It disappears completely.",
+        "It becomes lower.",
+        "It stays exactly the same."
+      ],
+      "answer": "It becomes higher."
+    },
+    {
+      "question": "Why do experts say that the research does not prove that heat causes crime?",
+      "options": [
+        "Summer activities, such as festivals and daytime drinking, could be the real causes.",
+        "The studies were carried out only during the winter.",
+        "Researchers found that crime always decreases in crowded places.",
+        "Experts agree that heat has no connection with people's behaviour."
+      ],
+      "answer": "Summer activities, such as festivals and daytime drinking, could be the real causes."
+    },
+    {
+      "question": "What does the U-shaped relationship between heat and rioting imply?",
+      "options": [
+        "Rioting may increase as temperatures rise, but decline in extreme heat because people avoid moving.",
+        "Rioting occurs only when temperatures remain exactly the same all day.",
+        "Extreme heat always causes more rioting because it makes people move faster.",
+        "Rioting decreases in warm weather and rises only when the weather becomes cold."
+      ],
+      "answer": "Rioting may increase as temperatures rise, but decline in extreme heat because people avoid moving."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200817-the-sinister-ways-heatwaves-warp-the-mind"
+}

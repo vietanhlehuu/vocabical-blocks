@@ -1,0 +1,35 @@
+{
+  "title": "Is there something special about the human voice?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI can copy human voices now. Sometimes it is very hard to know if a voice is real. Criminals use fake voices to trick people out of money. Someone copied the voice of the late British broadcaster Sir Michael Parkinson. The fake voice made a podcast with eight parts. Sir David Attenborough was very upset to hear his own voice copied. The chatbot ChatGPT can speak in 50 languages. In one test, people listened to recordings. A person read some. AI made others. About half could not tell the real voices from the fake ones. One boss said criminals copied his voice to fool his workers. Experts say you should call people back on a number you know.",
+  "sentences": [
+    "AI can copy human voices now.",
+    "Sometimes it is very hard to know if a voice is real.",
+    "Criminals use fake voices to trick people out of money.",
+    "Someone copied the voice of the late British broadcaster Sir Michael Parkinson.",
+    "The fake voice made a podcast with eight parts.",
+    "Sir David Attenborough was very upset to hear his own voice copied.",
+    "The chatbot ChatGPT can speak in 50 languages.",
+    "In one test, people listened to recordings.",
+    "A person read some.",
+    "AI made others.",
+    "About half could not tell the real voices from the fake ones.",
+    "One boss said criminals copied his voice to fool his workers.",
+    "Experts say you should call people back on a number you know."
+  ],
+  "questions": [
+    {
+      "question": "How many languages can ChatGPT speak?",
+      "options": [
+        "50 languages",
+        "8 languages",
+        "20 languages",
+        "100 languages"
+      ],
+      "answer": "50 languages"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20241122-ai-deepfakes-is-there-something-special-about-the-human-voice"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Is it finally safe to ditch your phone case? I put it to the test",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When BBC technology journalist Thomas Germain bought an iPhone for $1,199 (£919), he noticed something odd: some people carry theirs completely naked — no case, no screen protector — and treat it as a quiet status symbol. He decided to spend a month case-free to see whether the fear was justified. The materials science backs the no-case crowd, up to a point. Corning, whose Gorilla Glass dominates the market, strengthens glass by dunking it in molten salt at 400C (752F), swapping smaller ions for larger ones to create compressive stress. Its lab numbers tell the story: Gorilla Glass 5 survived 0.8m (2.6ft) drops in 2016, Gorilla Glass Victus handled 2m (6.6ft) by 2020, and Gorilla Armor 2 on the Samsung Ultra S25 has reportedly braved 2.2m (7.2ft). Independent evidence lines up — Allstate counted 78 million Americans who damaged phones in 2024, down from 87 million in 2020 — and Consumer Reports hasn't seen a phone fail its brutal 50-drop concrete test in years, though tester Rich Fisco, who keeps his own phone cased ('I'm cheap'), warns that one bad landing on a rock can still end things. Manufacturers hedge: Apple declined to comment while selling $49 cases; Spigen's Justin Ma admits cases aren't necessary but notes his company covers 100 million devices in a market worth almost $25bn (£19bn). Germain's own experiment was telling: his phone survived both a kitchen drop and a three-step tumble down a staircase, leaving just a gash in the aluminum siding, while his friend's older iPhone smashed its front and camera lens. He concluded that with newer devices a case is genuinely optional — if you'll accept real risks. Still, after a month of frayed nerves, he slipped his case back on.",
+  "sentences": [
+    "When BBC technology journalist Thomas Germain bought an iPhone for $1,199 (£919), he noticed something odd: some people carry theirs completely naked — no case, no screen protector — and treat it as a quiet status symbol.",
+    "He decided to spend a month case-free to see whether the fear was justified.",
+    "The materials science backs the no-case crowd, up to a point.",
+    "Corning, whose Gorilla Glass dominates the market, strengthens glass by dunking it in molten salt at 400C (752F), swapping smaller ions for larger ones to create compressive stress.",
+    "Its lab numbers tell the story: Gorilla Glass 5 survived 0.8m (2.6ft) drops in 2016, Gorilla Glass Victus handled 2m (6.6ft) by 2020, and Gorilla Armor 2 on the Samsung Ultra S25 has reportedly braved 2.2m (7.2ft).",
+    "Independent evidence lines up — Allstate counted 78 million Americans who damaged phones in 2024, down from 87 million in 2020 — and Consumer Reports hasn't seen a phone fail its brutal 50-drop concrete test in years, though tester Rich Fisco, who keeps his own phone cased ('I'm cheap'), warns that one bad landing on a rock can still end things.",
+    "Manufacturers hedge: Apple declined to comment while selling $49 cases; Spigen's Justin Ma admits cases aren't necessary but notes his company covers 100 million devices in a market worth almost $25bn (£19bn).",
+    "Germain's own experiment was telling: his phone survived both a kitchen drop and a three-step tumble down a staircase, leaving just a gash in the aluminum siding, while his friend's older iPhone smashed its front and camera lens.",
+    "He concluded that with newer devices a case is genuinely optional — if you'll accept real risks.",
+    "Still, after a month of frayed nerves, he slipped his case back on."
+  ],
+  "questions": [
+    {
+      "question": "What happened when the writer dropped his phone down the stairs?",
+      "options": [
+        "The side got a small cut, but the glass did not break.",
+        "The screen broke, but the side was not damaged.",
+        "The phone was completely destroyed.",
+        "Nothing happened to the phone at all."
+      ],
+      "answer": "The side got a small cut, but the glass did not break."
+    },
+    {
+      "question": "What does the change from Gorilla Glass 5 to Gorilla Glass Victus suggest about phone glass?",
+      "options": [
+        "Phone glass became able to survive much higher drops.",
+        "Phone glass became more likely to break in small falls.",
+        "Phone glass stopped being used by major phone makers.",
+        "Phone glass became completely impossible to break."
+      ],
+      "answer": "Phone glass became able to survive much higher drops."
+    },
+    {
+      "question": "Which conclusion best captures Germain’s view after considering stronger materials, independent evidence, and the risk of an unlucky landing?",
+      "options": [
+        "A case is essential for every modern phone, regardless of how it is used.",
+        "A case is genuinely optional with newer phones, but going without one means accepting real risks.",
+        "Modern phones are so strong that cases and screen protectors are never useful.",
+        "Independent tests prove that older phones are safer than newer phones without cases."
+      ],
+      "answer": "A case is genuinely optional with newer phones, but going without one means accepting real risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250410-why-your-phone-doesnt-need-a-case-anymore"
+}

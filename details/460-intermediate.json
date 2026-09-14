@@ -1,0 +1,40 @@
+{
+  "title": "Can we really fuel planes with fat and sugar?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A Virgin Atlantic Boeing 787 has become the first commercial airliner to cross the Atlantic powered entirely by Sustainable Aviation Fuel (SAF), made from plant sugars and waste fats instead of fossil fuels. Chairman Richard Branson celebrated the landing in New York, though the flight needed a special permit because international rules currently limit flights to 50% SAF. Supporters point out that SAF can cut carbon emissions by around 70%, depending on the biomass source. The problem is scale. One study estimated that growing sugar cane for commercial jets would require 125 million hectares of land — about the size of California, Oregon, Washington, Nevada, and Louisiana combined. SAF makes up just 0.1% of aviation fuel today, while the industry expects to need 450 billion liters by 2050; only 300 million liters were produced in 2022. Waste fats help but are scarce: all of Ireland's biomass waste could replace only about 4% of the country's fossil fuels. Some critics, like economist Josh Moos, call the flight \"greenwashing\" and argue flying less is the real answer.",
+  "sentences": [
+    "A Virgin Atlantic Boeing 787 has become the first commercial airliner to cross the Atlantic powered entirely by Sustainable Aviation Fuel (SAF), made from plant sugars and waste fats instead of fossil fuels.",
+    "Chairman Richard Branson celebrated the landing in New York, though the flight needed a special permit because international rules currently limit flights to 50% SAF.",
+    "Supporters point out that SAF can cut carbon emissions by around 70%, depending on the biomass source.",
+    "The problem is scale.",
+    "One study estimated that growing sugar cane for commercial jets would require 125 million hectares of land — about the size of California, Oregon, Washington, Nevada, and Louisiana combined.",
+    "SAF makes up just 0.1% of aviation fuel today, while the industry expects to need 450 billion liters by 2050; only 300 million liters were produced in 2022.",
+    "Waste fats help but are scarce: all of Ireland's biomass waste could replace only about 4% of the country's fossil fuels.",
+    "Some critics, like economist Josh Moos, call the flight \"greenwashing\" and argue flying less is the real answer."
+  ],
+  "questions": [
+    {
+      "question": "What was special about the Virgin Atlantic flight?",
+      "options": [
+        "It was the first commercial plane to cross the Atlantic using only biofuel.",
+        "It was the first plane to fly from New York to London without passengers.",
+        "It was the first plane to use only normal jet fuel on a long flight.",
+        "It was the first plane to cross the Atlantic without a special permit."
+      ],
+      "answer": "It was the first commercial plane to cross the Atlantic using only biofuel."
+    },
+    {
+      "question": "Why did the Virgin Atlantic flight need a special permit to use 100% SAF?",
+      "options": [
+        "The plane was carrying too many passengers for international rules.",
+        "International rules currently limit flights to 50% SAF.",
+        "SAF can be used only on flights between London and New York.",
+        "The airline had not produced enough normal jet fuel for the flight."
+      ],
+      "answer": "International rules currently limit flights to 50% SAF."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231201-can-we-really-fuel-planes-with-fat-and-sugar"
+}

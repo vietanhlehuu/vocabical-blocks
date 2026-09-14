@@ -1,0 +1,39 @@
+{
+  "title": "The search for the world's largest methane sources",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Methane is a powerful greenhouse gas that traps far more heat than carbon dioxide in the short term, and cutting its leaks is one of the fastest ways to slow global warming. About 60% of the world's methane comes from human activities such as farming, waste disposal, and fossil fuel production, and a UN report says nearly half of the roughly 380 million metric tonnes released each year could be cut this decade with existing methods. That would prevent almost 0.3C of warming by the 2040s. New satellites can now spot these leaks from space, because ground sensors cover only small areas and airplane surveys are slow and costly. Recent finds include emissions from Russian oil and gas operations that rose 32% in 2020, plus large releases from pipelines in Turkmenistan, a landfill in Bangladesh, and coal mines in the US Appalachian Basin. Upcoming projects such as Carbon Mapper and MethaneSAT promise even sharper detail. Still, experts warn that better measurement must be matched by stronger regulations.",
+  "sentences": [
+    "Methane is a powerful greenhouse gas that traps far more heat than carbon dioxide in the short term, and cutting its leaks is one of the fastest ways to slow global warming.",
+    "About 60% of the world's methane comes from human activities such as farming, waste disposal, and fossil fuel production, and a UN report says nearly half of the roughly 380 million metric tonnes released each year could be cut this decade with existing methods.",
+    "That would prevent almost 0.3C of warming by the 2040s.",
+    "New satellites can now spot these leaks from space, because ground sensors cover only small areas and airplane surveys are slow and costly.",
+    "Recent finds include emissions from Russian oil and gas operations that rose 32% in 2020, plus large releases from pipelines in Turkmenistan, a landfill in Bangladesh, and coal mines in the US Appalachian Basin.",
+    "Upcoming projects such as Carbon Mapper and MethaneSAT promise even sharper detail.",
+    "Still, experts warn that better measurement must be matched by stronger regulations."
+  ],
+  "questions": [
+    {
+      "question": "What did a new satellite find in Russia last year?",
+      "options": [
+        "Big methane leaks",
+        "A new oil field",
+        "Many new farms",
+        "A rise in carbon dioxide"
+      ],
+      "answer": "Big methane leaks"
+    },
+    {
+      "question": "Why are satellites useful for finding methane leaks?",
+      "options": [
+        "They can measure methane only inside factories.",
+        "They can cover large areas faster than ground sensors and airplane surveys.",
+        "They stop companies from producing fossil fuels.",
+        "They make methane harmless before it reaches the air."
+      ],
+      "answer": "They can cover large areas faster than ground sensors and airplane surveys."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210805-the-search-for-the-worlds-largest-methane-sources"
+}

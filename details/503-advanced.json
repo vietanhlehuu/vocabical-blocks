@@ -1,0 +1,52 @@
+{
+  "title": "The people eavesdropping on the ocean",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Beneath the surface, the ocean hums with life: whales, at least 100 invertebrate species, and some 1,000 fish species all make sound, out of almost 250,000 known marine species. Because light penetrates only a few hundred feet while low-frequency whale calls can cross entire ocean basins, much marine life relies on sound to navigate, find mates, and survive. Yet scientists believe only 10% of ocean species have been discovered, with roughly two million remaining unknown — a knowledge gap considered one of the biggest barriers to restoring biodiversity threatened by overfishing, pollution, and climate change. Hydrophones offer a low-cost, non-invasive way to monitor even murky waters; after prices fell over the past decade, researchers like Steve Simpson of the University of Bristol could afford 20 or 30 each, and thousands now dot the oceans. On June 8, a world-first collaboration compared audio from more than 250 sites for World Oceans Passive Acoustic Monitoring Day. Healthy reefs crackle with snapping shrimp — a sound that vanished when much of the Great Barrier Reef died in 2015–16 — and reefs sometimes go quiet before the decline is visible, though Simpson has heard communities return inside marine protected areas. His team has even begun decoding clownfish \"language\" on reefs in Moorea, French Polynesia. Artificial intelligence has removed data processing as a bottleneck: machine learning can sift ten years of recordings at once, and Jill Munger of Conservation Metrics trains models on a fraction of Annie Innes-Gold's hydrophone data from three artificial reefs in Hawai'i's Kāne'ohe Bay. Many sounds remain unidentified — including the mysterious \"cascading saw,\" heard prolifically at Palmyra Atoll and possibly in the Red Sea — though recordings will feed the upcoming open-access Global Library of Underwater Biological Sounds. Human noise increasingly drowns marine life out, but Simpson remains hopeful: \"We've heard glimpses of a future which isn't one we need to fear.\"",
+  "sentences": [
+    "Beneath the surface, the ocean hums with life: whales, at least 100 invertebrate species, and some 1,000 fish species all make sound, out of almost 250,000 known marine species.",
+    "Because light penetrates only a few hundred feet while low-frequency whale calls can cross entire ocean basins, much marine life relies on sound to navigate, find mates, and survive.",
+    "Yet scientists believe only 10% of ocean species have been discovered, with roughly two million remaining unknown — a knowledge gap considered one of the biggest barriers to restoring biodiversity threatened by overfishing, pollution, and climate change.",
+    "Hydrophones offer a low-cost, non-invasive way to monitor even murky waters; after prices fell over the past decade, researchers like Steve Simpson of the University of Bristol could afford 20 or 30 each, and thousands now dot the oceans.",
+    "On June 8, a world-first collaboration compared audio from more than 250 sites for World Oceans Passive Acoustic Monitoring Day.",
+    "Healthy reefs crackle with snapping shrimp — a sound that vanished when much of the Great Barrier Reef died in 2015–16 — and reefs sometimes go quiet before the decline is visible, though Simpson has heard communities return inside marine protected areas.",
+    "His team has even begun decoding clownfish \"language\" on reefs in Moorea, French Polynesia.",
+    "Artificial intelligence has removed data processing as a bottleneck: machine learning can sift ten years of recordings at once, and Jill Munger of Conservation Metrics trains models on a fraction of Annie Innes-Gold's hydrophone data from three artificial reefs in Hawai'i's Kāne'ohe Bay.",
+    "Many sounds remain unidentified — including the mysterious \"cascading saw,\" heard prolifically at Palmyra Atoll and possibly in the Red Sea — though recordings will feed the upcoming open-access Global Library of Underwater Biological Sounds.",
+    "Human noise increasingly drowns marine life out, but Simpson remains hopeful: \"We've heard glimpses of a future which isn't one we need to fear.\""
+  ],
+  "questions": [
+    {
+      "question": "What do hydrophones record?",
+      "options": [
+        "Light under water",
+        "Sound under water",
+        "The temperature of reefs",
+        "The number of ocean species"
+      ],
+      "answer": "Sound under water"
+    },
+    {
+      "question": "Why can researchers now use 20 or 30 hydrophones?",
+      "options": [
+        "Hydrophones became smaller than fish.",
+        "Scientists stopped using underwater microphones.",
+        "The prices of hydrophones dropped in the past decade.",
+        "Whales began making louder sounds than before."
+      ],
+      "answer": "The prices of hydrophones dropped in the past decade."
+    },
+    {
+      "question": "What conclusion about reef sounds is best supported by the evidence in the article?",
+      "options": [
+        "A quiet reef is always healthy because it has fewer animals.",
+        "Reef sounds can give an early warning of decline and may also indicate recovery in protected areas.",
+        "Reef sounds can show damage only after it is clearly visible.",
+        "A reef becomes healthy whenever human noise increases around it."
+      ],
+      "answer": "Reef sounds can give an early warning of decline and may also indicate recovery in protected areas."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230815-how-undersea-sounds-help-us-understand-ocean-life"
+}

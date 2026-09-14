@@ -1,0 +1,41 @@
+{
+  "title": "The hunt for Marie Curie's radioactive fingerprints in Paris",
+  "introduction": null,
+  "language": "en",
+  "main_content": "More than 100 years after Marie Curie handled radioactive material with her bare hands, a reporter visited her old lab and office in Paris with a Geiger counter. The machine found traces of radioactivity on her doorknob and on the back of her chair. The levels are low, about 0.24 microsievert per hour, well within safe limits. Curie worked there from 1914 until 1934, the year she died. She and her husband Pierre had discovered radium in 1898. Radiation expert Marc Ammerich has tested about 9,000 items from the family so far, including a dining table with two radioactive patches, like handprints. Experts must decide whether to save these objects as heritage or send them to a nuclear waste facility. Museum director Renaud Huynh says the traces should be preserved, because they show how Curie worked. Curie died at 66 of leukemia, though radium may not have been the cause.",
+  "sentences": [
+    "More than 100 years after Marie Curie handled radioactive material with her bare hands, a reporter visited her old lab and office in Paris with a Geiger counter.",
+    "The machine found traces of radioactivity on her doorknob and on the back of her chair.",
+    "The levels are low, about 0.24 microsievert per hour, well within safe limits.",
+    "Curie worked there from 1914 until 1934, the year she died.",
+    "She and her husband Pierre had discovered radium in 1898.",
+    "Radiation expert Marc Ammerich has tested about 9,000 items from the family so far, including a dining table with two radioactive patches, like handprints.",
+    "Experts must decide whether to save these objects as heritage or send them to a nuclear waste facility.",
+    "Museum director Renaud Huynh says the traces should be preserved, because they show how Curie worked.",
+    "Curie died at 66 of leukemia, though radium may not have been the cause."
+  ],
+  "questions": [
+    {
+      "question": "Why does the museum keep the small radioactive traces?",
+      "options": [
+        "To show how Curie worked",
+        "To make the old lab safer",
+        "To prove that the radiation is dangerous",
+        "To celebrate the discovery of radium"
+      ],
+      "answer": "To show how Curie worked"
+    },
+    {
+      "question": "After finding radioactive traces on objects from the Curie family, what choice must experts make?",
+      "options": [
+        "Whether to preserve them as heritage or send them to a nuclear waste facility",
+        "Whether to give them to Curie's family or sell them to visitors",
+        "Whether to use them again in the laboratory or destroy the museum",
+        "Whether to move them to Paris or return them to the place where radium was found"
+      ],
+      "answer": "Whether to preserve them as heritage or send them to a nuclear waste facility"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250605-the-hunt-for-marie-curies-radioactive-fingerprints-in-paris"
+}

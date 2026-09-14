@@ -1,0 +1,52 @@
+{
+  "title": "The unsung heroes who prevented the Apollo 13 disaster",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Apollo 13 set out for the Moon in April 1970, the mission could barely attract attention. Publicity, astronaut Jim Lovell recalls, was something you'd find on a newspaper's weather page, and no major network carried the crew's live television broadcast. That indifference vanished that evening: after the crew finished their broadcast 55 hours and 46 minutes into the flight, a routine instruction to stir the cryogenic tanks was followed by a bang and the master alarm. Lovell looked out the hatch and saw the spacecraft venting oxygen into space; one tank was gone and the second was rapidly draining. At mission control in Houston, Sy Liebergot — responsible for the life support systems and nearing the end of an eight-hour shift that would stretch three more days — began powering down the command module so its single remaining fuel cell could last long enough for the crew to move into the lunar lander. That lander was designed to keep two people alive for two days; now it would carry three men for four. Unable to land, they looped around the Moon to intercept Earth while controllers worked around the clock, famously rigging square carbon dioxide scrubbers into round holes with a plastic cover, an old sock, and duct tape. Even the return was fraught: power meant for warming the parachute systems had been sacrificed, and Lovell knew that if the pyrotechnics failed, the capsule would hit the water too fast to survive. On 17 April, viewers worldwide watched all three parachutes open as Apollo 13 splashed down in the Pacific. Lovell later reflected that the explosion was probably the best thing that could have happened to the space program.",
+  "sentences": [
+    "When Apollo 13 set out for the Moon in April 1970, the mission could barely attract attention.",
+    "Publicity, astronaut Jim Lovell recalls, was something you'd find on a newspaper's weather page, and no major network carried the crew's live television broadcast.",
+    "That indifference vanished that evening: after the crew finished their broadcast 55 hours and 46 minutes into the flight, a routine instruction to stir the cryogenic tanks was followed by a bang and the master alarm.",
+    "Lovell looked out the hatch and saw the spacecraft venting oxygen into space; one tank was gone and the second was rapidly draining.",
+    "At mission control in Houston, Sy Liebergot — responsible for the life support systems and nearing the end of an eight-hour shift that would stretch three more days — began powering down the command module so its single remaining fuel cell could last long enough for the crew to move into the lunar lander.",
+    "That lander was designed to keep two people alive for two days; now it would carry three men for four.",
+    "Unable to land, they looped around the Moon to intercept Earth while controllers worked around the clock, famously rigging square carbon dioxide scrubbers into round holes with a plastic cover, an old sock, and duct tape.",
+    "Even the return was fraught: power meant for warming the parachute systems had been sacrificed, and Lovell knew that if the pyrotechnics failed, the capsule would hit the water too fast to survive.",
+    "On 17 April, viewers worldwide watched all three parachutes open as Apollo 13 splashed down in the Pacific.",
+    "Lovell later reflected that the explosion was probably the best thing that could have happened to the space program."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the three men on Apollo 13?",
+      "options": [
+        "They were all safe.",
+        "They all died in space.",
+        "They landed on the Moon.",
+        "They stayed in space forever."
+      ],
+      "answer": "They were all safe."
+    },
+    {
+      "question": "Why did the Apollo 13 crew move into the lunar lander?",
+      "options": [
+        "The damaged ship was powered down to save power.",
+        "The lunar lander had room for ten people.",
+        "They wanted to begin their landing on the Moon.",
+        "The television networks asked them to change ships."
+      ],
+      "answer": "The damaged ship was powered down to save power."
+    },
+    {
+      "question": "What does Jim Lovell's later reflection that the explosion was probably the best thing that could have happened to the space program suggest?",
+      "options": [
+        "The crisis, although extremely dangerous, revealed the program's ability to solve unexpected problems and bring the crew home.",
+        "The explosion was harmless because the spacecraft had been designed for such an accident.",
+        "The space program benefited mainly because the public lost interest in the mission.",
+        "The crew succeeded because the explosion allowed them to complete the planned Moon landing."
+      ],
+      "answer": "The crisis, although extremely dangerous, revealed the program's ability to solve unexpected problems and bring the crew home."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170419-the-unsung-heroes-who-prevented-the-apollo-13-disaster"
+}

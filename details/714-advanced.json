@@ -1,0 +1,52 @@
+{
+  "title": "What the sound of your name says about you",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Show most people a round shape and a spiky one, and they'll likely dub the round one 'Bouba' and the spiky one 'Kiki'. This bouba-kiki effect, documented across many languages, turns out to reach far beyond shapes. Cognitive psychologist David Sidhu of University College London and psycholinguist Penny Pexman of the University of Calgary found that people attribute rounded or spiky personalities to names themselves: smoother-sounding names like Molly strike us as agreeable, emotional, and conscientious, while harsher ones like Kate seem extroverted. The explanation may lie in mouth-feel — an 'm' simply feels smoother than a 't' — and it extends even to flavors, with milk chocolate reading as bouba and potato chips as kiki. Yet when the researchers tested whether these sound associations track reality, they found no evidence that Bobs are friendlier or Kirks more extroverted. Preliminary results from an ongoing study suggest that the bias weakens as real information comes in: shown videos of people with supposedly round or spiky names, participants' judgments didn't change at all. Nor are the associations universal. Psycholinguist Suzy Styles of Nanyang Technological University and her PhD student Nan Shang found that English and Mandarin speakers read the same two Mandarin tones in opposite ways: English speakers took the high tone as spiky, while Mandarin speakers judged the high tone rounded — hearing it as smooth and steady — and the falling tone spiky. The Himba of Northern Namibia matched the general trend on shapes but judged milk chocolate spiky-tasting, and Syuba speakers in Nepal couldn't form consistent responses to the nonsense words at all. The research challenges linguistics' long-held view that sounds are arbitrary, and Sidhu supports calls to anonymize CVs and papers under review, removing names to counter unconscious bias.",
+  "sentences": [
+    "Show most people a round shape and a spiky one, and they'll likely dub the round one 'Bouba' and the spiky one 'Kiki'.",
+    "This bouba-kiki effect, documented across many languages, turns out to reach far beyond shapes.",
+    "Cognitive psychologist David Sidhu of University College London and psycholinguist Penny Pexman of the University of Calgary found that people attribute rounded or spiky personalities to names themselves: smoother-sounding names like Molly strike us as agreeable, emotional, and conscientious, while harsher ones like Kate seem extroverted.",
+    "The explanation may lie in mouth-feel — an 'm' simply feels smoother than a 't' — and it extends even to flavors, with milk chocolate reading as bouba and potato chips as kiki.",
+    "Yet when the researchers tested whether these sound associations track reality, they found no evidence that Bobs are friendlier or Kirks more extroverted.",
+    "Preliminary results from an ongoing study suggest that the bias weakens as real information comes in: shown videos of people with supposedly round or spiky names, participants' judgments didn't change at all.",
+    "Nor are the associations universal.",
+    "Psycholinguist Suzy Styles of Nanyang Technological University and her PhD student Nan Shang found that English and Mandarin speakers read the same two Mandarin tones in opposite ways: English speakers took the high tone as spiky, while Mandarin speakers judged the high tone rounded — hearing it as smooth and steady — and the falling tone spiky.",
+    "The Himba of Northern Namibia matched the general trend on shapes but judged milk chocolate spiky-tasting, and Syuba speakers in Nepal couldn't form consistent responses to the nonsense words at all.",
+    "The research challenges linguistics' long-held view that sounds are arbitrary, and Sidhu supports calls to anonymize CVs and papers under review, removing names to counter unconscious bias."
+  ],
+  "questions": [
+    {
+      "question": "What does a person's name show?",
+      "options": [
+        "The person's real character",
+        "The guesses people make about the person",
+        "The person's future behavior",
+        "The person's favorite shape"
+      ],
+      "answer": "The guesses people make about the person"
+    },
+    {
+      "question": "Why might sound patterns help people learn words?",
+      "options": [
+        "They can connect sounds with qualities such as shape or size.",
+        "They make every word mean the same thing in every language.",
+        "They prove that names accurately describe people's personalities.",
+        "They prevent people from learning words with unfamiliar sounds."
+      ],
+      "answer": "They can connect sounds with qualities such as shape or size."
+    },
+    {
+      "question": "What do the findings imply about sound-based judgments of names?",
+      "options": [
+        "They are reliable because names reveal people's actual personalities.",
+        "They reflect biases that may weaken when real information about a person becomes available.",
+        "They are universal because all languages and cultures interpret sounds in the same way.",
+        "They remain unchanged even after people see videos of the person."
+      ],
+      "answer": "They reflect biases that may weaken when real information about a person becomes available."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210430-what-the-sound-of-your-name-says-about-you"
+}

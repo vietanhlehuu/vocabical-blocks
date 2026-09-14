@@ -1,0 +1,57 @@
+{
+  "title": "From Mercury to Artemis: The evolution of mission control",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Space missions can succeed or fail depending on the support they get from mission control — Nasa's most important room on the ground. The original, Mercury Control Center, sat in Building 1385 at Cape Canaveral, Florida, overseeing America's single-man Mercury flights and early two-man Gemini missions in the early 1960s, and it became the template for everything that followed. Each console watched a different spacecraft system, a flight director sat at the back making the calls, and all communication with astronauts ran through a single capsule communicator. On the main screen, a mechanical capsule suspended on wires mimicked the spacecraft's flight. Chris Kraft invented this concept; when he joined Nasa as one of its first employees in 1958, it had no rockets, spacecraft, or astronauts, yet ten years later he oversaw the first manned flight around the Moon. He could be unforgiving: after Scott Carpenter fell behind on his procedures during his 1962 mission and nearly plummeted out of control, Kraft swore he would never fly into space again. He didn't. For Apollo, Nasa moved to Houston, Texas, with five IBM 360 computers tracking speed, trajectory, and health in real time. In 1969, after Neil Armstrong reported \"The Eagle has Landed,\" capcom Charlie Duke replied, \"You got a bunch of guys about to turn blue here. We're breathing again!\" Many controllers were recruited straight out of college and were still in their 20s; Poppy Northcutt broke the pattern as the first woman, joining in the mid-1960s. When Apollo 13's oxygen tank exploded, imperiling three astronauts, flight director Gene Kranz coined \"failure is not an option\" — and controllers brought them home. In 1984, flight director Jay Greene helped run STS 51-A, which retrieved two malfunctioning satellites, while astronaut Anna Fisher operated the shuttle's robotic arm. Today's Artemis room has touchscreens and laptops — flight dynamics officer Julie Reed worked Artemis I, an uncrewed Orion test flight, in 2022 — and Houston also runs an ISS room. A European team now oversees the service module, which makes up half the spacecraft, and the Marshall Space Flight Center in Huntsville, Alabama, will support science operations on the Moon. Mission Operations Control Room 2 became a National Historic Landmark in 1985, and Nasa began restoring it to its Apollo-era glory in 2019.",
+  "sentences": [
+    "Space missions can succeed or fail depending on the support they get from mission control — Nasa's most important room on the ground.",
+    "The original, Mercury Control Center, sat in Building 1385 at Cape Canaveral, Florida, overseeing America's single-man Mercury flights and early two-man Gemini missions in the early 1960s, and it became the template for everything that followed.",
+    "Each console watched a different spacecraft system, a flight director sat at the back making the calls, and all communication with astronauts ran through a single capsule communicator.",
+    "On the main screen, a mechanical capsule suspended on wires mimicked the spacecraft's flight.",
+    "Chris Kraft invented this concept; when he joined Nasa as one of its first employees in 1958, it had no rockets, spacecraft, or astronauts, yet ten years later he oversaw the first manned flight around the Moon.",
+    "He could be unforgiving: after Scott Carpenter fell behind on his procedures during his 1962 mission and nearly plummeted out of control, Kraft swore he would never fly into space again.",
+    "He didn't.",
+    "For Apollo, Nasa moved to Houston, Texas, with five IBM 360 computers tracking speed, trajectory, and health in real time.",
+    "In 1969, after Neil Armstrong reported \"The Eagle has Landed,\" capcom Charlie Duke replied, \"You got a bunch of guys about to turn blue here. We're breathing again!\"",
+    "Many controllers were recruited straight out of college and were still in their 20s; Poppy Northcutt broke the pattern as the first woman, joining in the mid-1960s.",
+    "When Apollo 13's oxygen tank exploded, imperiling three astronauts, flight director Gene Kranz coined \"failure is not an option\" — and controllers brought them home.",
+    "In 1984, flight director Jay Greene helped run STS 51-A, which retrieved two malfunctioning satellites, while astronaut Anna Fisher operated the shuttle's robotic arm.",
+    "Today's Artemis room has touchscreens and laptops — flight dynamics officer Julie Reed worked Artemis I, an uncrewed Orion test flight, in 2022 — and Houston also runs an ISS room.",
+    "A European team now oversees the service module, which makes up half the spacecraft, and the Marshall Space Flight Center in Huntsville, Alabama, will support science operations on the Moon.",
+    "Mission Operations Control Room 2 became a National Historic Landmark in 1985, and Nasa began restoring it to its Apollo-era glory in 2019."
+  ],
+  "questions": [
+    {
+      "question": "What did mission controllers do during Apollo 13?",
+      "options": [
+        "They saved the three astronauts.",
+        "They sent the astronauts to the Moon.",
+        "They built a new spacecraft.",
+        "They closed the Houston control room."
+      ],
+      "answer": "They saved the three astronauts."
+    },
+    {
+      "question": "Why did Chris Kraft swear that Scott Carpenter would never fly again after the 1962 mission?",
+      "options": [
+        "Carpenter became distracted during the mission.",
+        "Carpenter refused to work with the mission-control team.",
+        "Carpenter damaged all five IBM 360 computers.",
+        "Carpenter announced that he was leaving Nasa."
+      ],
+      "answer": "Carpenter became distracted during the mission."
+    },
+    {
+      "question": "Which statement best captures how mission control has changed while still preserving continuity with Chris Kraft's original design?",
+      "options": [
+        "Technology has changed to touchscreens and laptops, but Kraft's mission-control concept remains the template for later operations.",
+        "Modern rooms use the same mechanical capsule display and have replaced all Houston rooms with one room in Huntsville.",
+        "Mission control has kept its original computers unchanged, although it no longer supports space missions from Earth.",
+        "The original layout was abandoned after Apollo 13, and today's rooms are used only for uncrewed flights."
+      ],
+      "answer": "Technology has changed to touchscreens and laptops, but Kraft's mission-control concept remains the template for later operations."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260327-from-mercury-to-artemis-the-evolution-of-mission-control"
+}

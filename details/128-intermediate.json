@@ -1,0 +1,43 @@
+{
+  "title": "'They've probably been untouched for 49 million years': The New Mexico cave expanding our search for alien life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep under the desert of southern New Mexico lies Carlsbad Caverns National Park, a system of 119 caves formed four to 11 million years ago by sulfuric acid eating away limestone. Almost 350,000 tourists visit each year, but few know about a discovery made there in 2018. Microbial biologist Lars Behrendt and cave biologist Hazel Barton shone a flashlight on a dark wall and found green microbes, called cyanobacteria, living in complete darkness. Cyanobacteria normally make food from sunlight through photosynthesis, like plants do with chlorophyll. But these cave microbes use special forms called chlorophyll d and f, which capture near-infrared light that human eyes cannot see. The limestone rock reflects near-infrared light deep into the caves, like a hall of mirrors. In the darkest spot, researchers measured 695 times more near-infrared light than at the entrance. This matters for the search for alien life. Red dwarfs, or M-type stars, are the most common stars in our galaxy, and they give off lots of near-infrared light. Barton and Behrendt have proposed new work to Nasa to find how little light photosynthesis needs. That could help narrow down which exoplanets scientists should point the James Webb Space Telescope at.",
+  "sentences": [
+    "Deep under the desert of southern New Mexico lies Carlsbad Caverns National Park, a system of 119 caves formed four to 11 million years ago by sulfuric acid eating away limestone.",
+    "Almost 350,000 tourists visit each year, but few know about a discovery made there in 2018.",
+    "Microbial biologist Lars Behrendt and cave biologist Hazel Barton shone a flashlight on a dark wall and found green microbes, called cyanobacteria, living in complete darkness.",
+    "Cyanobacteria normally make food from sunlight through photosynthesis, like plants do with chlorophyll.",
+    "But these cave microbes use special forms called chlorophyll d and f, which capture near-infrared light that human eyes cannot see.",
+    "The limestone rock reflects near-infrared light deep into the caves, like a hall of mirrors.",
+    "In the darkest spot, researchers measured 695 times more near-infrared light than at the entrance.",
+    "This matters for the search for alien life.",
+    "Red dwarfs, or M-type stars, are the most common stars in our galaxy, and they give off lots of near-infrared light.",
+    "Barton and Behrendt have proposed new work to Nasa to find how little light photosynthesis needs.",
+    "That could help narrow down which exoplanets scientists should point the James Webb Space Telescope at."
+  ],
+  "questions": [
+    {
+      "question": "How many caves are in the Carlsbad cave system?",
+      "options": [
+        "119",
+        "11",
+        "695",
+        "350,000"
+      ],
+      "answer": "119"
+    },
+    {
+      "question": "Why can the cave microbes make food deep inside the caves despite the lack of visible light?",
+      "options": [
+        "They use chlorophyll d and f to capture near-infrared light, which the limestone reflects deep into the caves.",
+        "They use chlorophyll a to turn sulfuric acid into food.",
+        "Tourists bring enough sunlight into the caves for photosynthesis.",
+        "The limestone absorbs visible light and sends it to the microbes."
+      ],
+      "answer": "They use chlorophyll d and f to capture near-infrared light, which the limestone reflects deep into the caves."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260130-how-deep-caves-are-transforming-our-search-for-extraterrestrial-life"
+}

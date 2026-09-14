@@ -1,0 +1,53 @@
+{
+  "title": "The mosquito-bourne virus that's spreading without a cure",
+  "introduction": null,
+  "language": "en",
+  "main_content": "West Nile virus has been around for decades, yet it is now spreading across the US and Europe with still no human vaccine and no dedicated treatment — a gap thrown into relief when Anthony Fauci, the 83-year-old former face of America's Covid-19 response, was hospitalized after reportedly being bitten by an infected mosquito in his own Washington DC backyard. The CDC estimates that 2,000 Americans fall ill annually, producing 1,200 life-threatening neurological illnesses and over 120 deaths. The virus first surfaced in the western hemisphere during a mysterious 1999 New York City outbreak that ultimately infected roughly 8,200 people; since then there have been more than 59,000 US cases and over 2,900 deaths, though some estimates put actual infections above three million. Birds are the main carriers, with mosquitoes passing the virus to humans after feeding on infected birds. Most infections are asymptomatic, but in around 1 in 150 people the virus invades the brain, and those who are immunocompromised, over 60, or have diabetes or hypertension are especially vulnerable. Kristy Murray of Emory University, who has tracked severe cases for two decades, says about 10% of severe patients die from the acute infection and 70-80% suffer long-term neurological consequences — depression, personality change, brain shrinkage resembling traumatic injury. Ironically, effective horse vaccines have existed for 20 years, while nine human vaccine candidates trialed between 2004 and 2016 all stalled before Phase 3, hampered by outbreaks too sporadic to prove efficacy — though Murray notes a 2012 Texas outbreak with over 2,000 cases, more than 800 severe, could have supplied participants had trials waited. A 2006 cost-effectiveness study discouraged manufacturers, but Carolyn Gould of the CDC argues targeted vaccination of high-risk groups or regions could now pay off, given a total economic burden of $56 million (£42 million) and short- and long-term costs that can exceed $700,000 (£530,000) per patient. Paul Tambyah of the International Society for Infectious Diseases calls the stalemate \"a lack of imagination\", proposing an international trial spanning hundreds of sites including endemic Africa. For treatment, he points to the Covid-era lesson of dexamethasone, arguing steroids that calm brain inflammation may prove more valuable than antivirals, of which none are licensed for any flavivirus. Both researchers hope Fauci's illness will finally push policymakers to fund a disease Murray says has been neglected for 25 years.",
+  "sentences": [
+    "West Nile virus has been around for decades, yet it is now spreading across the US and Europe with still no human vaccine and no dedicated treatment — a gap thrown into relief when Anthony Fauci, the 83-year-old former face of America's Covid-19 response, was hospitalized after reportedly being bitten by an infected mosquito in his own Washington DC backyard.",
+    "The CDC estimates that 2,000 Americans fall ill annually, producing 1,200 life-threatening neurological illnesses and over 120 deaths.",
+    "The virus first surfaced in the western hemisphere during a mysterious 1999 New York City outbreak that ultimately infected roughly 8,200 people; since then there have been more than 59,000 US cases and over 2,900 deaths, though some estimates put actual infections above three million.",
+    "Birds are the main carriers, with mosquitoes passing the virus to humans after feeding on infected birds.",
+    "Most infections are asymptomatic, but in around 1 in 150 people the virus invades the brain, and those who are immunocompromised, over 60, or have diabetes or hypertension are especially vulnerable.",
+    "Kristy Murray of Emory University, who has tracked severe cases for two decades, says about 10% of severe patients die from the acute infection and 70-80% suffer long-term neurological consequences — depression, personality change, brain shrinkage resembling traumatic injury.",
+    "Ironically, effective horse vaccines have existed for 20 years, while nine human vaccine candidates trialed between 2004 and 2016 all stalled before Phase 3, hampered by outbreaks too sporadic to prove efficacy — though Murray notes a 2012 Texas outbreak with over 2,000 cases, more than 800 severe, could have supplied participants had trials waited.",
+    "A 2006 cost-effectiveness study discouraged manufacturers, but Carolyn Gould of the CDC argues targeted vaccination of high-risk groups or regions could now pay off, given a total economic burden of $56 million (£42 million) and short- and long-term costs that can exceed $700,000 (£530,000) per patient.",
+    "Paul Tambyah of the International Society for Infectious Diseases calls the stalemate \"a lack of imagination\", proposing an international trial spanning hundreds of sites including endemic Africa.",
+    "For treatment, he points to the Covid-era lesson of dexamethasone, arguing steroids that calm brain inflammation may prove more valuable than antivirals, of which none are licensed for any flavivirus.",
+    "Both researchers hope Fauci's illness will finally push policymakers to fund a disease Murray says has been neglected for 25 years."
+  ],
+  "questions": [
+    {
+      "question": "What carries West Nile virus?",
+      "options": [
+        "Mosquitoes",
+        "Birds",
+        "Horses",
+        "Doctors"
+      ],
+      "answer": "Mosquitoes"
+    },
+    {
+      "question": "Why did the nine human West Nile vaccine trials between 2004 and 2016 not reach Phase 3?",
+      "options": [
+        "The vaccines were unsafe for horses.",
+        "West Nile outbreaks were too unpredictable to prove that the vaccines worked.",
+        "The trials included only people under 60.",
+        "A human vaccine was already available worldwide."
+      ],
+      "answer": "West Nile outbreaks were too unpredictable to prove that the vaccines worked."
+    },
+    {
+      "question": "Which statement best captures why Anthony Fauci's illness could influence future West Nile policy, according to the advanced summary?",
+      "options": [
+        "It could draw attention to a neglected disease gap and encourage policymakers to fund prevention and treatment research.",
+        "It proved that a human vaccine is already effective and ready for widespread use.",
+        "It showed that West Nile virus mainly affects famous doctors rather than vulnerable groups.",
+        "It ended the need for international research because the illness occurred in Washington DC."
+      ],
+      "answer": "It could draw attention to a neglected disease gap and encourage policymakers to fund prevention and treatment research."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240919-the-virus-spreading-without-a-cure"
+}

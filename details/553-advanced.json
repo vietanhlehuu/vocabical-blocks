@@ -1,0 +1,50 @@
+{
+  "title": "Climate change: Can we really take CO2 back out the air?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The IPCC's new report delivers an uncomfortable message: rapid cuts to fossil fuel use remain the surest path to keeping warming near 1.5C, yet after decades of failure to curb emissions, most pathways — including virtually all scenarios consistent with the Paris Agreement — now also depend on removing CO2 from the air to counterbalance hard-to-abate sectors like agriculture, aviation and shipping. Humanity currently removes around two billion tons of CO2 annually, overwhelmingly through land management: 99.9% comes from forests, afforestation and reforestation, equal to roughly 5% of the 36.6 GtCO2 released by fossil fuels and cement in 2022. Every technological method combined — direct air capture, bioenergy with CCS, biochar, enhanced rock weathering — removes just two million tons a year, 0.005% of those emissions, and Oxford-led researchers calculate capture would need to grow four to six orders of magnitude by mid-century. Skeptics abound. Lili Fuhr of the Center for International Environmental Law argues that betting on technofixes increases the risk of temperature overshoot; others warn removal offers governments a convenient excuse to postpone deep cuts. Even proponents see practical limits: bioenergy with CCS could imperil food systems, ocean alkalinization may harm marine life, DAC is energy-intensive and costly, though the IPCC notes geological storage capacity exists for all CO2 needed through 2100. Steve Smith of Oxford stresses the lion's share of the gap to 2030 should still be closed by cutting emissions. With current policies pointing toward 2.8C of warming by 2100, the world may face undoing damage with tools harder and riskier than prevention would have been.",
+  "sentences": [
+    "The IPCC's new report delivers an uncomfortable message: rapid cuts to fossil fuel use remain the surest path to keeping warming near 1.5C, yet after decades of failure to curb emissions, most pathways — including virtually all scenarios consistent with the Paris Agreement — now also depend on removing CO2 from the air to counterbalance hard-to-abate sectors like agriculture, aviation and shipping.",
+    "Humanity currently removes around two billion tons of CO2 annually, overwhelmingly through land management: 99.9% comes from forests, afforestation and reforestation, equal to roughly 5% of the 36.6 GtCO2 released by fossil fuels and cement in 2022.",
+    "Every technological method combined — direct air capture, bioenergy with CCS, biochar, enhanced rock weathering — removes just two million tons a year, 0.005% of those emissions, and Oxford-led researchers calculate capture would need to grow four to six orders of magnitude by mid-century.",
+    "Skeptics abound.",
+    "Lili Fuhr of the Center for International Environmental Law argues that betting on technofixes increases the risk of temperature overshoot; others warn removal offers governments a convenient excuse to postpone deep cuts.",
+    "Even proponents see practical limits: bioenergy with CCS could imperil food systems, ocean alkalinization may harm marine life, DAC is energy-intensive and costly, though the IPCC notes geological storage capacity exists for all CO2 needed through 2100.",
+    "Steve Smith of Oxford stresses the lion's share of the gap to 2030 should still be closed by cutting emissions.",
+    "With current policies pointing toward 2.8C of warming by 2100, the world may face undoing damage with tools harder and riskier than prevention would have been."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists say must come first?",
+      "options": [
+        "Removing CO2 from air",
+        "Cutting emissions",
+        "Building more cement factories",
+        "Making removal methods cheaper"
+      ],
+      "answer": "Cutting emissions"
+    },
+    {
+      "question": "How much CO2 do all the newer removal technologies combined remove each year?",
+      "options": [
+        "Two million tons",
+        "Two billion tons",
+        "36.6 billion tons",
+        "Four to six million tons"
+      ],
+      "answer": "Two million tons"
+    },
+    {
+      "question": "Which statement best captures how the IPCC balances rapid emissions cuts with CO2 removal in pathways for limiting warming?",
+      "options": [
+        "Rapid emissions cuts remain the safest priority, but most climate pathways also need CO2 removal for sectors that are hard to decarbonize; removal should not replace deep cuts.",
+        "CO2 removal is now reliable enough to replace rapid cuts in fossil-fuel use and other emissions.",
+        "Because geological storage is available, the IPCC says the risks of forests, bioenergy, and direct air capture are no longer important.",
+        "The IPCC concludes that avoiding warming is no longer possible, so governments should focus mainly on repairing climate damage."
+      ],
+      "answer": "Rapid emissions cuts remain the safest priority, but most climate pathways also need CO2 removal for sectors that are hard to decarbonize; removal should not replace deep cuts."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230321-ipcc-the-rising-need-for-negative-emissions"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "The icy village where you must remove your appendix",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Villas Las Estrellas sits on King George Island in Antarctica, one of the few places on the continent where people stay for years rather than weeks or months. Of its roughly 100 residents, most are rotating scientists and personnel from Chile's air force or navy, and those serving longer military stints sometimes bring their families along. That family life explains the settlement's strangest rule: every long-term resident, children included, must have their appendix removed before moving in. It's a precaution: the nearest major hospital lies more than 1,000km (625 miles) away, beyond the tip of King George Island and across the icy Southern Ocean, and while there are a few doctors on base, none are specialist surgeons. Any serious complication would mean an evacuation. Life there is industrial rather than picturesque: basic buildings cling to black rock, exhaust and chemical toilets scent the air, and a gravel landing strip served by a Lockheed C-130 Hercules is the main way in or out. Yet inside, homes are cozy, complete with a school, post office, bank, and even a plaque marking Stephen Hawking's visit. The yearly mean temperature is -2.3C (27.8F) — warmer than the Antarctic mainland — though winter plunged to -47C (-52F). \"This winter we could not leave our home for weeks,\" says Sergio Cubillos, the Chilean commander who has lived there more than two years with his wife and son. Pregnancy is discouraged among the military as too risky. A welcome sign points to distant cities — \"Beijing: 17,501km\" — a reminder of how far away everything is. Still, residents describe a one-of-a-kind life at the extreme end of the world that few people will ever share — minus their appendix, of course.",
+  "sentences": [
+    "Villas Las Estrellas sits on King George Island in Antarctica, one of the few places on the continent where people stay for years rather than weeks or months.",
+    "Of its roughly 100 residents, most are rotating scientists and personnel from Chile's air force or navy, and those serving longer military stints sometimes bring their families along.",
+    "That family life explains the settlement's strangest rule: every long-term resident, children included, must have their appendix removed before moving in.",
+    "It's a precaution: the nearest major hospital lies more than 1,000km (625 miles) away, beyond the tip of King George Island and across the icy Southern Ocean, and while there are a few doctors on base, none are specialist surgeons.",
+    "Any serious complication would mean an evacuation.",
+    "Life there is industrial rather than picturesque: basic buildings cling to black rock, exhaust and chemical toilets scent the air, and a gravel landing strip served by a Lockheed C-130 Hercules is the main way in or out.",
+    "Yet inside, homes are cozy, complete with a school, post office, bank, and even a plaque marking Stephen Hawking's visit.",
+    "The yearly mean temperature is -2.3C (27.8F) — warmer than the Antarctic mainland — though winter plunged to -47C (-52F).",
+    "\"This winter we could not leave our home for weeks,\" says Sergio Cubillos, the Chilean commander who has lived there more than two years with his wife and son.",
+    "Pregnancy is discouraged among the military as too risky.",
+    "A welcome sign points to distant cities — \"Beijing: 17,501km\" — a reminder of how far away everything is.",
+    "Still, residents describe a one-of-a-kind life at the extreme end of the world that few people will ever share — minus their appendix, of course."
+  ],
+  "questions": [
+    {
+      "question": "What must long-term residents do before moving into Villas Las Estrellas?",
+      "options": [
+        "Have their appendix removed",
+        "Learn to fly a plane",
+        "Build a new hospital",
+        "Leave Antarctica every winter"
+      ],
+      "answer": "Have their appendix removed"
+    },
+    {
+      "question": "Why must every long-term resident, including children, have their appendix removed before moving to the village?",
+      "options": [
+        "The nearest major hospital is very far away, and base doctors are not specialist surgeons",
+        "The village school requires all children to have the operation",
+        "The cold weather makes the appendix stop working",
+        "Most residents are training to become surgeons"
+      ],
+      "answer": "The nearest major hospital is very far away, and base doctors are not specialist surgeons"
+    },
+    {
+      "question": "What does the rule requiring appendix removal before arrival imply about the kind of family life possible at Villas Las Estrellas?",
+      "options": [
+        "Families can live there for extended periods, but only after taking precautions against a medical problem that could require evacuation",
+        "Families can live there safely because the settlement has specialist surgeons on base",
+        "Families can live there without limits because the island is warmer than the Antarctic mainland",
+        "Families cannot live there because the settlement is intended only for short tourist visits"
+      ],
+      "answer": "Families can live there for extended periods, but only after taking precautions against a medical problem that could require evacuation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180810-villas-las-estrellas-antarctica-base-residents-surgery"
+}

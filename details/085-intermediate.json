@@ -1,0 +1,40 @@
+{
+  "title": "AI chatbots could be making you stupider",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Researchers are warning that outsourcing our thinking to AI chatbots may come at a real cost. Nataliya Kosmyna, a scientist at the MIT Media Lab, noticed students forgetting content more easily and getting suspiciously similar AI-written cover letters. She and her colleagues recruited 54 students to write short essays in three groups: one using ChatGPT, one using Google search with AI summaries turned off, and one using no technology. The ChatGPT users showed brain activity reduced by up to 55%, could not quote from their own essays, and produced work teachers called \"soulless\". Studies at the University of Pennsylvania describe \"cognitive surrender\", where people accept AI answers without scrutiny. Doctors who used an AI cancer-screening tool for three months got worse at spotting tumors on their own. Scientist Vivienne Ming warns that weak cognitive effort has been linked to decline later in life. Her advice: think first, then let AI challenge your ideas.",
+  "sentences": [
+    "Researchers are warning that outsourcing our thinking to AI chatbots may come at a real cost.",
+    "Nataliya Kosmyna, a scientist at the MIT Media Lab, noticed students forgetting content more easily and getting suspiciously similar AI-written cover letters.",
+    "She and her colleagues recruited 54 students to write short essays in three groups: one using ChatGPT, one using Google search with AI summaries turned off, and one using no technology.",
+    "The ChatGPT users showed brain activity reduced by up to 55%, could not quote from their own essays, and produced work teachers called \"soulless\".",
+    "Studies at the University of Pennsylvania describe \"cognitive surrender\", where people accept AI answers without scrutiny.",
+    "Doctors who used an AI cancer-screening tool for three months got worse at spotting tumors on their own.",
+    "Scientist Vivienne Ming warns that weak cognitive effort has been linked to decline later in life.",
+    "Her advice: think first, then let AI challenge your ideas."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the brain activity of the students who used ChatGPT?",
+      "options": [
+        "It was up to 55% lower.",
+        "It was up to 55% higher.",
+        "It stayed exactly the same.",
+        "It stopped completely."
+      ],
+      "answer": "It was up to 55% lower."
+    },
+    {
+      "question": "Why did researchers warn that outsourcing thinking to AI chatbots may come at a real cost?",
+      "options": [
+        "Because AI users may show weaker brain activity and remember less of their own work.",
+        "Because AI users always spend more time searching for information.",
+        "Because AI tools prevent students from writing essays at all.",
+        "Because researchers found that Google search weakens memory more than ChatGPT."
+      ],
+      "answer": "Because AI users may show weaker brain activity and remember less of their own work."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260417-ai-chatbots-could-be-making-you-stupider"
+}

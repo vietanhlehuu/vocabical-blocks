@@ -1,0 +1,41 @@
+{
+  "title": "Why climate change is inherently racist",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Climate change and racism are deeply intertwined. When Hurricane Katrina hit New Orleans in 2005, the city's black neighborhoods suffered the most. Twelve years later, black districts of Houston took the full force of Hurricane Harvey. The same pattern exists worldwide: people of color in the Global South have small carbon footprints but face the worst effects. Zambia's average footprint is just 0.36 tons per person per year, less than one-tenth of the UK average, yet a prolonged drought left over a million people needing food assistance in 2021. Zambian climate scientist Mulako Kabisa says three decades of higher temperatures and reduced rainfall have caused crop failures, livestock deaths, and losses to the country's GDP. Activist Veronica Mulenga says African voices were poorly represented at COP26, where a lack of vaccines and funding stopped many delegates and activists from attending. One study found the Global North is responsible for 92% of excess global emissions, while the Global South accounts for only 8%. Researchers like Jason Hickel link this imbalance to colonialism, and campaigners now call for rich nations to compensate poorer ones.",
+  "sentences": [
+    "Climate change and racism are deeply intertwined.",
+    "When Hurricane Katrina hit New Orleans in 2005, the city's black neighborhoods suffered the most.",
+    "Twelve years later, black districts of Houston took the full force of Hurricane Harvey.",
+    "The same pattern exists worldwide: people of color in the Global South have small carbon footprints but face the worst effects.",
+    "Zambia's average footprint is just 0.36 tons per person per year, less than one-tenth of the UK average, yet a prolonged drought left over a million people needing food assistance in 2021.",
+    "Zambian climate scientist Mulako Kabisa says three decades of higher temperatures and reduced rainfall have caused crop failures, livestock deaths, and losses to the country's GDP.",
+    "Activist Veronica Mulenga says African voices were poorly represented at COP26, where a lack of vaccines and funding stopped many delegates and activists from attending.",
+    "One study found the Global North is responsible for 92% of excess global emissions, while the Global South accounts for only 8%.",
+    "Researchers like Jason Hickel link this imbalance to colonialism, and campaigners now call for rich nations to compensate poorer ones."
+  ],
+  "questions": [
+    {
+      "question": "How much carbon dioxide does each person in Zambia produce each year?",
+      "options": [
+        "0.36 tons",
+        "3.6 tons",
+        "36 tons",
+        "0.036 tons"
+      ],
+      "answer": "0.36 tons"
+    },
+    {
+      "question": "What combination of climate changes did Mulako Kabisa say had caused crop failures, livestock deaths, and GDP losses in Zambia?",
+      "options": [
+        "Three decades of higher temperatures and reduced rainfall",
+        "One year of record floods and falling temperatures",
+        "Three decades of lower temperatures and increased rainfall",
+        "A short period of mild weather and stable rainfall"
+      ],
+      "answer": "Three decades of higher temperatures and reduced rainfall"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220125-why-climate-change-is-inherently-racist"
+}

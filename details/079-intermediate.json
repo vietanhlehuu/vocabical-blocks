@@ -1,0 +1,40 @@
+{
+  "title": "Your heart rate is more uneven than you think. This is what it says about your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The time between your heartbeats changes slightly from beat to beat, and doctors call this heart rate variability. Even a healthy heart has these tiny changes, measured in milliseconds, and in general a higher score is better than a lower one. There is no single ideal number, since it depends on age, fitness, sex, and the device you use. One wearable brand reports an average of 65 milliseconds for men and 62 for women among its active users, with 25-year-olds averaging 78 compared to 44 for 55-year-olds. High variability shows that your nervous system can switch between its stress response and its relaxation mode; low variability suggests you are stuck feeling stressed. Researchers link lower scores to anxiety, depression, PTSD, dementia, and schizophrenia, though many studies are small and hard to compare because measurement methods differ. Some experts recommend slow breathing exercises, such as inhaling for four seconds and exhaling for six, done twice a day for about 20 minutes. Others caution that improving healthy habits matters more than chasing the score itself, and chest straps measure more accurately than wrist devices.",
+  "sentences": [
+    "The time between your heartbeats changes slightly from beat to beat, and doctors call this heart rate variability.",
+    "Even a healthy heart has these tiny changes, measured in milliseconds, and in general a higher score is better than a lower one.",
+    "There is no single ideal number, since it depends on age, fitness, sex, and the device you use.",
+    "One wearable brand reports an average of 65 milliseconds for men and 62 for women among its active users, with 25-year-olds averaging 78 compared to 44 for 55-year-olds.",
+    "High variability shows that your nervous system can switch between its stress response and its relaxation mode; low variability suggests you are stuck feeling stressed.",
+    "Researchers link lower scores to anxiety, depression, PTSD, dementia, and schizophrenia, though many studies are small and hard to compare because measurement methods differ.",
+    "Some experts recommend slow breathing exercises, such as inhaling for four seconds and exhaling for six, done twice a day for about 20 minutes.",
+    "Others caution that improving healthy habits matters more than chasing the score itself, and chest straps measure more accurately than wrist devices."
+  ],
+  "questions": [
+    {
+      "question": "What does higher heart rate variability usually show?",
+      "options": [
+        "The body can calm down after stress.",
+        "The heart beats exactly like a clock.",
+        "The person never feels stressed.",
+        "The person has low blood pressure."
+      ],
+      "answer": "The body can calm down after stress."
+    },
+    {
+      "question": "Why is there no single ideal heart rate variability number for everyone?",
+      "options": [
+        "It depends on age, fitness, sex, and the device used.",
+        "It is always exactly the same in a healthy heart.",
+        "It depends only on how much water a person drinks.",
+        "Doctors cannot measure it in milliseconds."
+      ],
+      "answer": "It depends on age, fitness, sex, and the device used."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260506-heart-rate-variability-can-say-a-lot-about-your-health-and-heres-how-to-track-it"
+}

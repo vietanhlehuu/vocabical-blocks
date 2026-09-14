@@ -1,0 +1,41 @@
+{
+  "title": "Why it’s not surprising that ship collisions still happen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A tanker loaded with nearly 12,000 tonnes of oil crashed into the US Navy destroyer John S McCain off Malaysia at night, and ten sailors are missing. It came just two months after the USS Fitzgerald was hit by a container ship off Japan, where seven US sailors died. Both accidents involved modern ships fitted with radar, GPS tracking, and automatic identification systems, which raises an obvious question: how did this happen? Peter Roberts of RUSI says collisions are avoidable when crews keep a proper lookout, but he has sailed on commercial ships where no one was on the bridge and alarms had to wake the watchkeeper. Because two similar accidents happened so close together, some observers wondered about sabotage or hacked navigation systems, pointing to reported GPS spoofing in the Black Sea. There's no evidence of that in these cases, though. Investigator Henrik Uth says human error is usually the real cause, and he notes crews often prevent disasters that never make the news. Since the 2008 financial crisis, shipping companies may have spent too little on crews. Still, insurers saw progress: Allianz recorded 85 total losses of large ships in 2016, down 16% from the year before, and just one came from a collision.",
+  "sentences": [
+    "A tanker loaded with nearly 12,000 tonnes of oil crashed into the US Navy destroyer John S McCain off Malaysia at night, and ten sailors are missing.",
+    "It came just two months after the USS Fitzgerald was hit by a container ship off Japan, where seven US sailors died.",
+    "Both accidents involved modern ships fitted with radar, GPS tracking, and automatic identification systems, which raises an obvious question: how did this happen?",
+    "Peter Roberts of RUSI says collisions are avoidable when crews keep a proper lookout, but he has sailed on commercial ships where no one was on the bridge and alarms had to wake the watchkeeper.",
+    "Because two similar accidents happened so close together, some observers wondered about sabotage or hacked navigation systems, pointing to reported GPS spoofing in the Black Sea.",
+    "There's no evidence of that in these cases, though.",
+    "Investigator Henrik Uth says human error is usually the real cause, and he notes crews often prevent disasters that never make the news.",
+    "Since the 2008 financial crisis, shipping companies may have spent too little on crews.",
+    "Still, insurers saw progress: Allianz recorded 85 total losses of large ships in 2016, down 16% from the year before, and just one came from a collision."
+  ],
+  "questions": [
+    {
+      "question": "What happened to ten sailors from the John S McCain?",
+      "options": [
+        "They are missing.",
+        "They were rescued immediately.",
+        "They died in a fire.",
+        "They moved to another ship."
+      ],
+      "answer": "They are missing."
+    },
+    {
+      "question": "Why did some observers wonder whether sabotage or hacked navigation systems had caused the two accidents?",
+      "options": [
+        "The accidents happened close together, and GPS spoofing had been reported elsewhere.",
+        "The ships had no radar, GPS, or other safety systems.",
+        "Investigators found hackers controlling both ships.",
+        "The crews had publicly planned to damage the ships."
+      ],
+      "answer": "The accidents happened close together, and GPS spoofing had been reported elsewhere."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170822-why-its-not-surprising-that-ship-collisions-still-happen"
+}

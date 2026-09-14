@@ -1,0 +1,54 @@
+{
+  "title": "Should everyone be taking vitamin D?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Vitamin D occupies an odd place in medicine: nearly everyone agrees it matters, yet experts remain deeply divided over whether healthy adults should supplement it. Technically not a vitamin but a hormone that drives calcium absorption, it's hard to obtain from food — hence official guidance like Public Health England's advice that all adults take 10 micrograms daily in autumn and winter, and US guidance of 15 micrograms per day through fortified foods or supplements. The case for universal supplementation rests on shaky ground, though. Tim Spector of King's College London argues the underlying research is 'probably flawed,' having been based on elderly care-home residents who barely see the sun. Meta-analyses on fractures cut both ways, and one randomized study found high-dose monthly supplements increased falls among the elderly by 20-30%. The disease links fare no better. Adrian Martineau's analysis of 25 trials involving 11,000 patients found only a modest benefit against respiratory infections — 33 people would need supplements to prevent one infection — yet a 2022 study found no link, including for Covid-19, and his 2023 work showed no effect on asthma attacks. Cancer associations may run backwards: Ian Reid of the University of Auckland contends that illness causes low vitamin D, since sick people spend less time outdoors, rather than the reverse. Even seasonal affective disorder lacks a proven direct connection. Meanwhile, high doses carry real risks — nausea, vomiting, and possibly cardiovascular harm — while Birmingham researchers warn that poorly implemented infant supplementation programs have already caused life-threatening deficiencies. Attention now turns to the VITAL trial at Brigham and Women's Hospital, tracking 25,000 adults, with results expected in 2025. Until then, the consensus is narrow: supplements benefit those with genuinely low levels, and especially over summer they're probably a waste of money at worst.",
+  "sentences": [
+    "Vitamin D occupies an odd place in medicine: nearly everyone agrees it matters, yet experts remain deeply divided over whether healthy adults should supplement it.",
+    "Technically not a vitamin but a hormone that drives calcium absorption, it's hard to obtain from food — hence official guidance like Public Health England's advice that all adults take 10 micrograms daily in autumn and winter, and US guidance of 15 micrograms per day through fortified foods or supplements.",
+    "The case for universal supplementation rests on shaky ground, though.",
+    "Tim Spector of King's College London argues the underlying research is 'probably flawed,' having been based on elderly care-home residents who barely see the sun.",
+    "Meta-analyses on fractures cut both ways, and one randomized study found high-dose monthly supplements increased falls among the elderly by 20-30%.",
+    "The disease links fare no better.",
+    "Adrian Martineau's analysis of 25 trials involving 11,000 patients found only a modest benefit against respiratory infections — 33 people would need supplements to prevent one infection — yet a 2022 study found no link, including for Covid-19, and his 2023 work showed no effect on asthma attacks.",
+    "Cancer associations may run backwards: Ian Reid of the University of Auckland contends that illness causes low vitamin D, since sick people spend less time outdoors, rather than the reverse.",
+    "Even seasonal affective disorder lacks a proven direct connection.",
+    "Meanwhile, high doses carry real risks — nausea, vomiting, and possibly cardiovascular harm — while Birmingham researchers warn that poorly implemented infant supplementation programs have already caused life-threatening deficiencies.",
+    "Attention now turns to the VITAL trial at Brigham and Women's Hospital, tracking 25,000 adults, with results expected in 2025.",
+    "Until then, the consensus is narrow: supplements benefit those with genuinely low levels, and especially over summer they're probably a waste of money at worst."
+  ],
+  "questions": [
+    {
+      "question": "What does vitamin D help the body use?",
+      "options": [
+        "Calcium",
+        "Sunlight",
+        "Vitamin C",
+        "Protein"
+      ],
+      "answer": "Calcium"
+    },
+    {
+      "question": "Why do experts disagree about whether healthy people need extra vitamin D?",
+      "options": [
+        "Research has produced mixed results about its benefits for healthy people.",
+        "Healthy people cannot get vitamin D from sunlight.",
+        "Vitamin D supplements are always too expensive for patients.",
+        "Experts agree that low vitamin D never affects the body."
+      ],
+      "answer": "Research has produced mixed results about its benefits for healthy people."
+    },
+    {
+      "question": "Which statement best captures the narrow consensus described in the advanced summary about vitamin D supplements?",
+      "options": [
+        "Supplements clearly help people with genuinely low levels, but universal use by healthy adults remains uncertain and high doses can be harmful.",
+        "All adults should take high doses because the benefits for every disease are firmly proven.",
+        "Supplements are useless for everyone because vitamin D has no effect on calcium absorption.",
+        "Healthy adults should avoid all vitamin D because even normal doses always cause serious illness."
+      ],
+      "answer": "Supplements clearly help people with genuinely low levels, but universal use by healthy adults remains uncertain and high doses can be harmful."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181010-do-vitamin-d-supplements-work"
+}

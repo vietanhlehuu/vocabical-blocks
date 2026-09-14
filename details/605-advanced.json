@@ -1,0 +1,53 @@
+{
+  "title": "Why a workout is good for your gut bacteria",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The human gut hosts roughly 100 trillion microbes that ferment fiber, synthesize vitamins, regulate fat metabolism, and interact with the immune system. Over the past decade, researchers have built a case that physical activity reshapes this community in ways that may benefit health. Jeffrey Woods and Jacob Allen of the University of Illinois at Urbana-Champaign report that exercise appears to boost bacterial communities producing short chain fatty acids (SCFAs), compounds that modify metabolism and immunity. Animal work offers hints: mice allowed to run voluntarily had fewer Turicibacter bacteria, which are associated with bowel disease risk, while mice pushed to run showed far more of it, possibly because chronic stress counteracted the benefits. Human evidence is suggestive but nuanced. In Woods' study, 20 women and 12 men did moderate-to-vigorous aerobic exercise three times weekly for six weeks; butyrate producers rose regardless of BMI, though only lean participants showed more SCFAs in stool samples. When subjects returned to sedentary habits for six weeks, their gut microbes reverted, showing these shifts are transient and reversible. Jarna Hannukainen's team at the University of Turku studied 18 sedentary people with type 2 diabetes or prediabetes doing either high-intensity intervals or moderate continuous cycling for two weeks. Both modes increased Bacteroidetes, which help break down sugars and proteins and prompt anti-inflammatory molecules, while reducing Clostridium and Blautia, thought to aggravate inflammation at high levels; inflammatory markers fell significantly. How exercise drives these changes remains unclear — lactate, immune shifts, blood flow, and hormones are all candidate mechanisms, none definitively tested. Effects likely vary with diet, stress, sleep, and an individual's existing microbes.",
+  "sentences": [
+    "The human gut hosts roughly 100 trillion microbes that ferment fiber, synthesize vitamins, regulate fat metabolism, and interact with the immune system.",
+    "Over the past decade, researchers have built a case that physical activity reshapes this community in ways that may benefit health.",
+    "Jeffrey Woods and Jacob Allen of the University of Illinois at Urbana-Champaign report that exercise appears to boost bacterial communities producing short chain fatty acids (SCFAs), compounds that modify metabolism and immunity.",
+    "Animal work offers hints: mice allowed to run voluntarily had fewer Turicibacter bacteria, which are associated with bowel disease risk, while mice pushed to run showed far more of it, possibly because chronic stress counteracted the benefits.",
+    "Human evidence is suggestive but nuanced.",
+    "In Woods' study, 20 women and 12 men did moderate-to-vigorous aerobic exercise three times weekly for six weeks; butyrate producers rose regardless of BMI, though only lean participants showed more SCFAs in stool samples.",
+    "When subjects returned to sedentary habits for six weeks, their gut microbes reverted, showing these shifts are transient and reversible.",
+    "Jarna Hannukainen's team at the University of Turku studied 18 sedentary people with type 2 diabetes or prediabetes doing either high-intensity intervals or moderate continuous cycling for two weeks.",
+    "Both modes increased Bacteroidetes, which help break down sugars and proteins and prompt anti-inflammatory molecules, while reducing Clostridium and Blautia, thought to aggravate inflammation at high levels; inflammatory markers fell significantly.",
+    "How exercise drives these changes remains unclear — lactate, immune shifts, blood flow, and hormones are all candidate mechanisms, none definitively tested.",
+    "Effects likely vary with diet, stress, sleep, and an individual's existing microbes."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the helpful gut bacteria when the adults stopped exercising?",
+      "options": [
+        "They returned to how they were before.",
+        "They disappeared completely.",
+        "They changed into harmful bacteria.",
+        "They continued to grow for many months."
+      ],
+      "answer": "They returned to how they were before."
+    },
+    {
+      "question": "Why did the researchers describe the changes in gut microbes as temporary?",
+      "options": [
+        "The microbes returned to their starting state when people became sedentary again.",
+        "The participants exercised for only one day.",
+        "The microbes changed only in people with a high body mass index.",
+        "The participants stopped producing short-chain fatty acids permanently."
+      ],
+      "answer": "The microbes returned to their starting state when people became sedentary again."
+    },
+    {
+      "question": "Which conclusion best combines the human findings about exercise and gut microbes?",
+      "options": [
+        "Exercise can alter gut microbes in potentially helpful ways, but the effects vary, can reverse, and their exact causes remain uncertain.",
+        "Exercise permanently improves gut microbes in everyone through one proven biological mechanism.",
+        "Only high-intensity exercise changes gut microbes, while moderate exercise has no measurable effect.",
+        "Human studies prove that gut microbes, rather than diet or stress, are the only cause of inflammation."
+      ],
+      "answer": "Exercise can alter gut microbes in potentially helpful ways, but the effects vary, can reverse, and their exact causes remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220825-how-exercise-can-give-your-gut-microbes-a-boost"
+}

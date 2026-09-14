@@ -1,0 +1,44 @@
+{
+  "title": "The nerve centre running a new mission to the Moon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Nasa's Artemis II flies to the Moon, a room full of engineers in Houston will guide it. The mission, now planned for April 2026, will carry four astronauts in a loop around the Moon — farther than humans have ever gone. It will be the first crewed Moon mission since 1972. Mission control will work in three shifts, 24 hours a day, talking with the crew and watching everything from the flight path to the astronauts' heartbeats. The team's job, says flight director Fiona Antkowiak, is to keep the astronauts safe, keep the Orion spacecraft safe, and achieve the mission goals — in that order. Much has changed since Apollo. Keyboards and touchscreens replaced the old consoles, smoking is banned, and the room is far more diverse. But some names are the same, like Eecom, the desk that handles life support. Behind the scenes, engineers in the Orion Mission Evaluation Room (Mer) — the same people who built the spacecraft, including a team from Europe that built its service module — study problems in detail and help resolve them. The controllers have spent months in simulations where, as Antkowiak puts it, \"10 things break in three hours.\" On day two, the flight director will decide whether to send Orion to the Moon. Once that choice is made, there is no quick way home.",
+  "sentences": [
+    "When Nasa's Artemis II flies to the Moon, a room full of engineers in Houston will guide it.",
+    "The mission, now planned for April 2026, will carry four astronauts in a loop around the Moon — farther than humans have ever gone.",
+    "It will be the first crewed Moon mission since 1972.",
+    "Mission control will work in three shifts, 24 hours a day, talking with the crew and watching everything from the flight path to the astronauts' heartbeats.",
+    "The team's job, says flight director Fiona Antkowiak, is to keep the astronauts safe, keep the Orion spacecraft safe, and achieve the mission goals — in that order.",
+    "Much has changed since Apollo.",
+    "Keyboards and touchscreens replaced the old consoles, smoking is banned, and the room is far more diverse.",
+    "But some names are the same, like Eecom, the desk that handles life support.",
+    "Behind the scenes, engineers in the Orion Mission Evaluation Room (Mer) — the same people who built the spacecraft, including a team from Europe that built its service module — study problems in detail and help resolve them.",
+    "The controllers have spent months in simulations where, as Antkowiak puts it, \"10 things break in three hours.\"",
+    "On day two, the flight director will decide whether to send Orion to the Moon.",
+    "Once that choice is made, there is no quick way home."
+  ],
+  "questions": [
+    {
+      "question": "What will the mission control team do during the Artemis II trip?",
+      "options": [
+        "Talk to the astronauts and watch the spacecraft",
+        "Build the spacecraft in Houston",
+        "Choose a new Moon for the mission",
+        "Train the astronauts to fly without a spacecraft"
+      ],
+      "answer": "Talk to the astronauts and watch the spacecraft"
+    },
+    {
+      "question": "Why is the flight director's decision on day two especially important?",
+      "options": [
+        "It decides whether Orion will travel to the Moon, and there is no quick way home afterward",
+        "It determines which engineers will work the next shift in Houston",
+        "It gives the astronauts their first chance to leave the spacecraft",
+        "It confirms that the mission will last exactly ten days"
+      ],
+      "answer": "It decides whether Orion will travel to the Moon, and there is no quick way home afterward"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260326-the-mission-control-for-the-next-artemis-mission"
+}

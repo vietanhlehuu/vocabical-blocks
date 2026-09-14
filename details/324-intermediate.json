@@ -1,0 +1,43 @@
+{
+  "title": "Why children perceive time slower than adults",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Children often feel that time moves slowly, and scientists are only starting to understand why. Teresa McCormack, a professor of psychology at Queen's University Belfast, calls children and time a hugely understudied topic. Even basic questions stay open, she says — like when children first learn to tell the past and the future apart. Young kids notice routines such as meal times and bed times, but that isn't the same as an adult sense of clock and calendar time. In 1987, Zoltán Nádasdy of Eötvös Loránd University in Budapest had students run a simple experiment: children and adults watched two one-minute videos and judged which felt longest. Decades later his team repeated it with an action-packed cops-and-robbers clip and a boring rowing video. The result was the same — four- to five-year-olds found the action video longer, while most grown-ups found the boring one longer. Without a sense organ for time, Nádasdy explains, people reach for shortcuts called heuristics. Feelings shape time too: research by Sylvie Droit-Volet and John Wearden found that time passes faster when we're happier and drags when we're sad. Adrian Bejan of Duke University adds another idea: as we age, signals travel farther from the eyes to the brain, so adults receive fewer mental images per unit of clock time, which makes time feel compressed. New activities and exercise may help adults slow time down again.",
+  "sentences": [
+    "Children often feel that time moves slowly, and scientists are only starting to understand why.",
+    "Teresa McCormack, a professor of psychology at Queen's University Belfast, calls children and time a hugely understudied topic.",
+    "Even basic questions stay open, she says — like when children first learn to tell the past and the future apart.",
+    "Young kids notice routines such as meal times and bed times, but that isn't the same as an adult sense of clock and calendar time.",
+    "In 1987, Zoltán Nádasdy of Eötvös Loránd University in Budapest had students run a simple experiment: children and adults watched two one-minute videos and judged which felt longest.",
+    "Decades later his team repeated it with an action-packed cops-and-robbers clip and a boring rowing video.",
+    "The result was the same — four- to five-year-olds found the action video longer, while most grown-ups found the boring one longer.",
+    "Without a sense organ for time, Nádasdy explains, people reach for shortcuts called heuristics.",
+    "Feelings shape time too: research by Sylvie Droit-Volet and John Wearden found that time passes faster when we're happier and drags when we're sad.",
+    "Adrian Bejan of Duke University adds another idea: as we age, signals travel farther from the eyes to the brain, so adults receive fewer mental images per unit of clock time, which makes time feel compressed.",
+    "New activities and exercise may help adults slow time down again."
+  ],
+  "questions": [
+    {
+      "question": "What did most adults say about the two videos?",
+      "options": [
+        "The exciting video felt longer.",
+        "The boring video felt longer.",
+        "Both videos felt the same length.",
+        "They could not understand the videos."
+      ],
+      "answer": "The boring video felt longer."
+    },
+    {
+      "question": "According to Adrian Bejan, why may time feel more compressed to adults as they age?",
+      "options": [
+        "Adults receive fewer mental images per unit of clock time because signals travel farther from the eyes to the brain.",
+        "Adults stop noticing meal and bed times.",
+        "Adults use clocks and calendars less often than children.",
+        "Adults feel happier during boring activities."
+      ],
+      "answer": "Adults receive fewer mental images per unit of clock time because signals travel farther from the eyes to the brain."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240906-does-time-go-slower-for-children"
+}

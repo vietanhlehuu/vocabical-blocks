@@ -1,0 +1,57 @@
+{
+  "title": "The environmental case for buying a coal mine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The idea sounds absurd: climate activists buying coal mines. But that is exactly what Greenpeace Nordic attempted. In 2014, Sweden's state-owned Vattenfall advertised its German lignite mines for sale, and acting director Martina Krueger's team submitted a genuine bid — not a publicity stunt — complete with economic calculations. Their goal was to shut everything down and leave the coal in the ground. They recognized they couldn't simply let the mines rot: there were moral duties to workers and legal obligations to remediate the land, so they envisioned a foundation managing a just transition, funded by Vattenfall and government support. Vattenfall rejected the offer, selling instead to EPH, a Czech company; controversy has since followed over who pays for long-term cleanup. A spokesperson said EPH and PPF Group had submitted the best offer meeting the criteria for a reliable owner. The intellectual case traces back to economist Bard Harstad of the University of Oslo, who built on a little-known 1993 paper about \"carbon leakage\" — a free-rider problem where nations that skip climate treaties exploit cheap fossil fuels as everyone else cuts demand. Buying marginal mines at low cost and closing them, Harstad argued in a 2019 Science paper co-authored with colleagues, would prevent new mines from opening elsewhere and strengthen international agreements. Others agree: Alex Tabarrok of George Mason University noted a West Virginia mine listed at $7.8m (£5.7m/€6.8m), expected to emit around 25,000 tonnes of CO2 monthly, which might cost roughly $2.5m (£1.8m/€2.2m) to sequester — meaning it would pay for itself in just over three months. Legal barriers remain significant. In 2016, writer and environmentalist Terry Tempest Williams bid $2,500 (£1,840/€2,200) for oil rights on 450 hectares of Utah land, only to have the Bureau of Land Management cancel her leases under frontier-era \"use it or lose it\" norms. Temple Stoellinger of the University of Wyoming, James Salzman of UCLA, and other scholars have argued in Science that conservationists deserve a seat at auctions for public land. Yet they concede a law change would be highly political, given lost jobs and royalties. Precedents exist — groups have bought grazing permits, timber leases in Montana, and trawling permits in California — which is why Richard Fisher suggests it may be only a matter of time before someone proves the strategy works.",
+  "sentences": [
+    "The idea sounds absurd: climate activists buying coal mines.",
+    "But that is exactly what Greenpeace Nordic attempted.",
+    "In 2014, Sweden's state-owned Vattenfall advertised its German lignite mines for sale, and acting director Martina Krueger's team submitted a genuine bid — not a publicity stunt — complete with economic calculations.",
+    "Their goal was to shut everything down and leave the coal in the ground.",
+    "They recognized they couldn't simply let the mines rot: there were moral duties to workers and legal obligations to remediate the land, so they envisioned a foundation managing a just transition, funded by Vattenfall and government support.",
+    "Vattenfall rejected the offer, selling instead to EPH, a Czech company; controversy has since followed over who pays for long-term cleanup.",
+    "A spokesperson said EPH and PPF Group had submitted the best offer meeting the criteria for a reliable owner.",
+    "The intellectual case traces back to economist Bard Harstad of the University of Oslo, who built on a little-known 1993 paper about \"carbon leakage\" — a free-rider problem where nations that skip climate treaties exploit cheap fossil fuels as everyone else cuts demand.",
+    "Buying marginal mines at low cost and closing them, Harstad argued in a 2019 Science paper co-authored with colleagues, would prevent new mines from opening elsewhere and strengthen international agreements.",
+    "Others agree: Alex Tabarrok of George Mason University noted a West Virginia mine listed at $7.8m (£5.7m/€6.8m), expected to emit around 25,000 tonnes of CO2 monthly, which might cost roughly $2.5m (£1.8m/€2.2m) to sequester — meaning it would pay for itself in just over three months.",
+    "Legal barriers remain significant.",
+    "In 2016, writer and environmentalist Terry Tempest Williams bid $2,500 (£1,840/€2,200) for oil rights on 450 hectares of Utah land, only to have the Bureau of Land Management cancel her leases under frontier-era \"use it or lose it\" norms.",
+    "Temple Stoellinger of the University of Wyoming, James Salzman of UCLA, and other scholars have argued in Science that conservationists deserve a seat at auctions for public land.",
+    "Yet they concede a law change would be highly political, given lost jobs and royalties.",
+    "Precedents exist — groups have bought grazing permits, timber leases in Montana, and trawling permits in California — which is why Richard Fisher suggests it may be only a matter of time before someone proves the strategy works."
+  ],
+  "questions": [
+    {
+      "question": "Why did Greenpeace try to buy Vattenfall's coal mines?",
+      "options": [
+        "To close them and leave the coal underground",
+        "To sell them to a Czech company",
+        "To drill for oil in Utah",
+        "To build new coal mines in Germany"
+      ],
+      "answer": "To close them and leave the coal underground"
+    },
+    {
+      "question": "What did Vattenfall do after Greenpeace made an offer for its German lignite mines?",
+      "options": [
+        "It accepted the offer and funded worker retraining",
+        "It rejected the offer and sold the mines to EPH",
+        "It closed the mines and left the coal underground",
+        "It gave the mines to the German government for cleanup"
+      ],
+      "answer": "It rejected the offer and sold the mines to EPH"
+    },
+    {
+      "question": "According to Bard Harstad's argument, why could buying marginal mines cheaply and closing them help strengthen international climate agreements?",
+      "options": [
+        "It would make every country increase its coal use at the same time",
+        "It would guarantee that mine workers immediately received higher wages",
+        "It could prevent new mines from opening elsewhere and reduce carbon leakage",
+        "It could allow governments to avoid all legal and political disagreements"
+      ],
+      "answer": "It could prevent new mines from opening elsewhere and reduce carbon leakage"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220118-the-environmental-case-for-buying-a-coal-mine"
+}

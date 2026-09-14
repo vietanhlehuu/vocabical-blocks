@@ -1,0 +1,41 @@
+{
+  "title": "TV channels are using AI-generated presenters to read the news. The question is, will we trust them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Channel 1, a start-up in Los Angeles founded by Adam Mosam and Scott Zabielski, is building a streaming TV news channel presented by AI-generated anchors. A 22-minute test video showed polished anchors reading the day's news, but none of them were real. The company says AI can tailor stories to each viewer and even translate scripts and interviews into other languages. It isn't the first: Kuwait News has an AI persona called Fedha, Greece's state broadcaster ERT used one named Hermes in May 2023, and South Korea's SBS gave its presenting duties to an AI deepfake named Zae-In for five months this year. The big question is trust. An Ipsos survey found just 42% of people in the UK trust TV newsreaders, down 16 percentage points in a year. Many viewers now get news from influencers instead. Mosam admits you'll never feel the same connection with an AI as with a person. Expert Nic Newman thinks AI anchors could work for short bulletins, but says the human element will stay important for real news programmes.",
+  "sentences": [
+    "Channel 1, a start-up in Los Angeles founded by Adam Mosam and Scott Zabielski, is building a streaming TV news channel presented by AI-generated anchors.",
+    "A 22-minute test video showed polished anchors reading the day's news, but none of them were real.",
+    "The company says AI can tailor stories to each viewer and even translate scripts and interviews into other languages.",
+    "It isn't the first: Kuwait News has an AI persona called Fedha, Greece's state broadcaster ERT used one named Hermes in May 2023, and South Korea's SBS gave its presenting duties to an AI deepfake named Zae-In for five months this year.",
+    "The big question is trust.",
+    "An Ipsos survey found just 42% of people in the UK trust TV newsreaders, down 16 percentage points in a year.",
+    "Many viewers now get news from influencers instead.",
+    "Mosam admits you'll never feel the same connection with an AI as with a person.",
+    "Expert Nic Newman thinks AI anchors could work for short bulletins, but says the human element will stay important for real news programmes."
+  ],
+  "questions": [
+    {
+      "question": "Where is Channel 1 based?",
+      "options": [
+        "Los Angeles",
+        "Kuwait",
+        "Greece",
+        "South Korea"
+      ],
+      "answer": "Los Angeles"
+    },
+    {
+      "question": "According to Channel 1, what is one way AI could improve its news service for viewers?",
+      "options": [
+        "By tailoring stories to each viewer",
+        "By removing all human journalists",
+        "By making every viewer watch the same stories",
+        "By limiting news to one language"
+      ],
+      "answer": "By tailoring stories to each viewer"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240126-ai-news-anchors-why-audiences-might-find-digitally-generated-tv-presenters-hard-to-trust"
+}

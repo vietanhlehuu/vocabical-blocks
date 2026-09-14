@@ -1,0 +1,59 @@
+{
+  "title": "Malacca Strait: How one volcano could trigger world chaos",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every year, roughly 90,000 ships pass through the Malacca Strait, which links the Indian Ocean to the Pacific, and their cargo makes up an estimated 40% of global trade. The World Trade Organization, the US Energy Information Administration, and Chatham House have all called it a trade choke point. Piracy there is generally under control, though collisions happen; in 2017, ten American sailors died when the USS John McCain hit a tanker. At its narrowest the strait is 1.7 miles wide, too wide for one ship to block the way the Ever Given blocked the Suez Canal in 2021. The real dangers are natural. Along the Sunda Trench sit volcanoes including Semeru and Merapi on Java, Krakatau, and Tambora, whose VEI7 eruption in 1815 caused crop failures in Europe and the eastern United States; such events might occur once or twice per millennium. But even smaller eruptions could cause chaos here. A 2018 University of Cambridge study imagined a VEI6 eruption at Marapi producing ash that grounded flights and damaged supply chains, combined with a 1C global temperature drop, wiping an estimated $2.51tn (£2tn/€2.3tn) off global GDP over five years. By comparison, Iceland's Eyjafjallajökull cost an estimated $5bn. Marapi's return period is 750 years, and volcanologist Lara Mani argues the stakes justify taking the risk seriously, especially since \"when a volcano starts, it doesn't tell you when it's going to stop.\" Shipping expert Tristan Smith of University College London offers some reassurance: ships' machinery can cope with ash, rerouted vessels can recover delays by adding one or two knots, and tsunamis are most dangerous where they reach land. Grounded planes and severed cables are worse worries. Turbidity currents severed cables during Hunga Tonga-Hunga Ha'apai's January 2022 eruption, and a 2006 earthquake near Taiwan left Hong Kong barely connected; repairs took 45 days. With trillions of dollars moving through cables daily and satellites able to carry only about 3% of global communication, there's little redundancy. Fixes include tsunami early-warning systems from the Intergovernmental Oceanographic Commission and Unesco, plus a navigational warning service coordinated by the Japanese coast guard, better volcano monitoring, more satellites, and cables taking different routes. China's proposed Thai Canal would add shipping resilience, something Chatham House's Ben Bland says Asian governments are thinking about anyway. Indonesia, Malaysia, and Singapore didn't respond to requests for comment.",
+  "sentences": [
+    "Every year, roughly 90,000 ships pass through the Malacca Strait, which links the Indian Ocean to the Pacific, and their cargo makes up an estimated 40% of global trade.",
+    "The World Trade Organization, the US Energy Information Administration, and Chatham House have all called it a trade choke point.",
+    "Piracy there is generally under control, though collisions happen; in 2017, ten American sailors died when the USS John McCain hit a tanker.",
+    "At its narrowest the strait is 1.7 miles wide, too wide for one ship to block the way the Ever Given blocked the Suez Canal in 2021.",
+    "The real dangers are natural.",
+    "Along the Sunda Trench sit volcanoes including Semeru and Merapi on Java, Krakatau, and Tambora, whose VEI7 eruption in 1815 caused crop failures in Europe and the eastern United States; such events might occur once or twice per millennium.",
+    "But even smaller eruptions could cause chaos here.",
+    "A 2018 University of Cambridge study imagined a VEI6 eruption at Marapi producing ash that grounded flights and damaged supply chains, combined with a 1C global temperature drop, wiping an estimated $2.51tn (£2tn/€2.3tn) off global GDP over five years.",
+    "By comparison, Iceland's Eyjafjallajökull cost an estimated $5bn.",
+    "Marapi's return period is 750 years, and volcanologist Lara Mani argues the stakes justify taking the risk seriously, especially since \"when a volcano starts, it doesn't tell you when it's going to stop.\"",
+    "Shipping expert Tristan Smith of University College London offers some reassurance: ships' machinery can cope with ash, rerouted vessels can recover delays by adding one or two knots, and tsunamis are most dangerous where they reach land.",
+    "Grounded planes and severed cables are worse worries.",
+    "Turbidity currents severed cables during Hunga Tonga-Hunga Ha'apai's January 2022 eruption, and a 2006 earthquake near Taiwan left Hong Kong barely connected; repairs took 45 days.",
+    "With trillions of dollars moving through cables daily and satellites able to carry only about 3% of global communication, there's little redundancy.",
+    "Fixes include tsunami early-warning systems from the Intergovernmental Oceanographic Commission and Unesco, plus a navigational warning service coordinated by the Japanese coast guard, better volcano monitoring, more satellites, and cables taking different routes.",
+    "China's proposed Thai Canal would add shipping resilience, something Chatham House's Ben Bland says Asian governments are thinking about anyway.",
+    "Indonesia, Malaysia, and Singapore didn't respond to requests for comment."
+  ],
+  "questions": [
+    {
+      "question": "What lies between the Malay Peninsula and the island of Sumatra?",
+      "options": [
+        "The Malacca Strait",
+        "The Indian Ocean",
+        "The Pacific Ocean",
+        "The Sunda Trench"
+      ],
+      "answer": "The Malacca Strait"
+    },
+    {
+      "question": "Why could a natural disaster in the Malacca Strait have effects around the world?",
+      "options": [
+        "Busy air routes and seabed internet cables cross the strait.",
+        "The strait contains the world's largest airport.",
+        "All global ships must stop there for repairs.",
+        "The strait is the only route between Europe and Asia."
+      ],
+      "answer": "Busy air routes and seabed internet cables cross the strait."
+    },
+    {
+      "question": "Why do the severe possible consequences of a VEI6 eruption at Marapi justify taking the risk seriously, even though such an eruption is expected only about once every 750 years?",
+      "options": [
+        "Its global economic and supply-chain effects could be enormous, while communication systems have little backup.",
+        "It is likely to happen every year and would block every ship in the strait.",
+        "It would be less damaging than a small eruption in Iceland but more frequent.",
+        "Modern satellites can already carry all global communication if cables fail."
+      ],
+      "answer": "Its global economic and supply-chain effects could be enormous, while communication systems have little backup."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230117-malacca-strait-the-sea-lane-that-could-trigger-world-chaos"
+}

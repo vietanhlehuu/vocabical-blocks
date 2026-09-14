@@ -1,0 +1,53 @@
+{
+  "title": "The people trying to save scents from extinction",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The scent of an old leather-bound book, a traditional pub, or a city street is more than a passing pleasure: according to researchers, these odors carry genuine cultural heritage value, yet they receive almost none of the protection given to buildings or traditions. Cecilia Bembibre of UCL's Institute for Sustainable Heritage points out that museums and historic houses focus overwhelmingly on sight, reserving touch and smell mostly for children. To capture something as intangible as a historical odor, she exposes a polymer fiber so chemical compounds stick to it, analyzes gas samples directly using methods borrowed from the perfume and food industries, or relies on human panels and expert 'noses'. She has extracted smells of old leather gloves, ancient books, and mold, and reinterpreted a 1750 potpourri recipe and the books at St Paul's Cathedral. Formal recognition lags far behind. Unesco's 2003 convention on intangible heritage lists social practices but no scents themselves; only in 2018 were perfumery skills from Pays de Grasse, France, inscribed. Japan's environment minister named its top 100 best-smelling spots back in 2001, and in 2016 Koç University's Istanbul exhibition 'Scents and the City' explored 4,000 years of civilization through odor. Others push the field forward: artist Kate McLean builds 'smellmaps' comparing morning and afternoon streets in Shanghai or documenting the smelly industrial history of Widnes, Lancashire, while Alex Rhys-Taylor of Goldsmiths University argues that London's curry houses, pubs, and exhaust fumes reveal migration paths rooted in colonial history — though he warns a transnational aromascape of flat whites and microbreweries is flattening those differences. In one striking experiment, Bembibre recreated an old library's smell both chemically and through perfumer Sarah McCartney's interpretation; the vote came out almost 50:50, and if anything more people preferred the artistic version, suggesting a mimic needn't be exact at the molecular level. Whether an artist's interpretation carries more or less authenticity remains open, as does the curatorial question Katy Lithgow raises of which smells deserve preserving — and Rhys-Taylor cautions against archiving only the aromas of privileged spaces. The open questions of authenticity and selection will shape the smells archive she dreams of; meanwhile, Bembibre plans to keep recording the odors still around today and reviving those already lost.",
+  "sentences": [
+    "The scent of an old leather-bound book, a traditional pub, or a city street is more than a passing pleasure: according to researchers, these odors carry genuine cultural heritage value, yet they receive almost none of the protection given to buildings or traditions.",
+    "Cecilia Bembibre of UCL's Institute for Sustainable Heritage points out that museums and historic houses focus overwhelmingly on sight, reserving touch and smell mostly for children.",
+    "To capture something as intangible as a historical odor, she exposes a polymer fiber so chemical compounds stick to it, analyzes gas samples directly using methods borrowed from the perfume and food industries, or relies on human panels and expert 'noses'.",
+    "She has extracted smells of old leather gloves, ancient books, and mold, and reinterpreted a 1750 potpourri recipe and the books at St Paul's Cathedral.",
+    "Formal recognition lags far behind.",
+    "Unesco's 2003 convention on intangible heritage lists social practices but no scents themselves; only in 2018 were perfumery skills from Pays de Grasse, France, inscribed.",
+    "Japan's environment minister named its top 100 best-smelling spots back in 2001, and in 2016 Koç University's Istanbul exhibition 'Scents and the City' explored 4,000 years of civilization through odor.",
+    "Others push the field forward: artist Kate McLean builds 'smellmaps' comparing morning and afternoon streets in Shanghai or documenting the smelly industrial history of Widnes, Lancashire, while Alex Rhys-Taylor of Goldsmiths University argues that London's curry houses, pubs, and exhaust fumes reveal migration paths rooted in colonial history — though he warns a transnational aromascape of flat whites and microbreweries is flattening those differences.",
+    "In one striking experiment, Bembibre recreated an old library's smell both chemically and through perfumer Sarah McCartney's interpretation; the vote came out almost 50:50, and if anything more people preferred the artistic version, suggesting a mimic needn't be exact at the molecular level.",
+    "Whether an artist's interpretation carries more or less authenticity remains open, as does the curatorial question Katy Lithgow raises of which smells deserve preserving — and Rhys-Taylor cautions against archiving only the aromas of privileged spaces.",
+    "The open questions of authenticity and selection will shape the smells archive she dreams of; meanwhile, Bembibre plans to keep recording the odors still around today and reviving those already lost."
+  ],
+  "questions": [
+    {
+      "question": "What does Cecilia Bembibre want to build?",
+      "options": [
+        "An archive for smells",
+        "A museum for old books",
+        "A list of the world's best-smelling places",
+        "A map of every city in Europe"
+      ],
+      "answer": "An archive for smells"
+    },
+    {
+      "question": "What happens when Bembibre exposes a polymer fiber to an odor?",
+      "options": [
+        "The chemicals in the odor stick to the fiber",
+        "The fiber changes the odor into a perfume",
+        "The odor disappears before it can be analyzed",
+        "The fiber produces a new smell from the air"
+      ],
+      "answer": "The chemicals in the odor stick to the fiber"
+    },
+    {
+      "question": "What does the nearly 50:50 vote in the old-library-smell experiment suggest about recreating a historical odor?",
+      "options": [
+        "A recreation can work even if it is not an exact molecular copy",
+        "Only a chemically exact copy can be judged authentic",
+        "People always prefer artistic interpretations to real smells",
+        "Historical smells cannot be recreated with laboratory methods"
+      ],
+      "answer": "A recreation can work even if it is not an exact molecular copy"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200108-why-preserving-certain-scents-is-important"
+}

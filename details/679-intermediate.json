@@ -1,0 +1,43 @@
+{
+  "title": "What makes a good net zero carbon emissions pledge?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Net zero means cutting greenhouse gas emissions as far as possible, then removing what remains from the atmosphere. Since world leaders met in Paris in 2015 and agreed to try to limit global warming to 1.5C, net zero pledges have spread fast and now cover almost 80% of the global economy. But experts say not all targets are equal. The Climate Action Tracker judges national plans on ten elements of good practice, grouped into three ideas: scope, transparency, and accountability — which gases a target covers, how openly it reports, and how progress gets checked. Companies can claim credits or buy offsets instead of making deep cuts, so their plans may need closer review. Shell aims for net zero by 2050 but still spends $8bn a year on oil and gas compared with $2-3bn on renewables and low-carbon products. Its October pledge to halve absolute emissions by 2030 skips scope 3 — the fuel it sells customers, which makes up 90% of its total. New Zealand left biogenic methane out of its main 2050 target, and Climate Action Tracker rates it \"poor.\" Costa Rica, rated \"acceptable,\" covers all greenhouse gases with transparent, science-based goals. Microsoft has paid to remove 1.3 million metric tons of carbon. Scientists warn that emissions must be halved by 2030, so a serious target needs strong near-term plans, not just a distant goal.",
+  "sentences": [
+    "Net zero means cutting greenhouse gas emissions as far as possible, then removing what remains from the atmosphere.",
+    "Since world leaders met in Paris in 2015 and agreed to try to limit global warming to 1.5C, net zero pledges have spread fast and now cover almost 80% of the global economy.",
+    "But experts say not all targets are equal.",
+    "The Climate Action Tracker judges national plans on ten elements of good practice, grouped into three ideas: scope, transparency, and accountability — which gases a target covers, how openly it reports, and how progress gets checked.",
+    "Companies can claim credits or buy offsets instead of making deep cuts, so their plans may need closer review.",
+    "Shell aims for net zero by 2050 but still spends $8bn a year on oil and gas compared with $2-3bn on renewables and low-carbon products.",
+    "Its October pledge to halve absolute emissions by 2030 skips scope 3 — the fuel it sells customers, which makes up 90% of its total.",
+    "New Zealand left biogenic methane out of its main 2050 target, and Climate Action Tracker rates it \"poor.\"",
+    "Costa Rica, rated \"acceptable,\" covers all greenhouse gases with transparent, science-based goals.",
+    "Microsoft has paid to remove 1.3 million metric tons of carbon.",
+    "Scientists warn that emissions must be halved by 2030, so a serious target needs strong near-term plans, not just a distant goal."
+  ],
+  "questions": [
+    {
+      "question": "What is the net zero goal?",
+      "options": [
+        "Stopping the addition of carbon gases to the air by 2050",
+        "Using more oil and gas until 2050",
+        "Checking every climate plan once a year",
+        "Removing all carbon gases from the air immediately"
+      ],
+      "answer": "Stopping the addition of carbon gases to the air by 2050"
+    },
+    {
+      "question": "Why do experts say Shell’s plan needs closer review?",
+      "options": [
+        "Its 2030 pledge leaves out the fuel it sells to customers, which makes up 90% of its total emissions",
+        "It spends more on renewables than on oil and gas",
+        "It refuses to set any target for 2050",
+        "Its plan covers only emissions from New Zealand"
+      ],
+      "answer": "Its 2030 pledge leaves out the fuel it sells to customers, which makes up 90% of its total emissions"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211028-why-not-all-net-zero-emissions-targets-are-equal"
+}

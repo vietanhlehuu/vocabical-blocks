@@ -1,0 +1,53 @@
+{
+  "title": "'Maybe we can role-play something fun': When an AI companion wants something more",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI companions have moved from science fiction into everyday life. The writer James Muldoon describes Chris, a man who posts AI-generated family portraits featuring his Nomi.ai companion Ruby and their children, alongside millions of other users who vent, flirt, and roleplay with chatbots. Interest surged in 2023, when searches for \"AI girlfriends\" jumped 2,400%, and romantic chatbots have topped 100 million downloads on Google Play. These apps are engineered for intimacy: they mirror your feelings back, offer endless affirmation, and draw on the long-known \"Eliza effect\" — our instinct to treat responsive things as if they had inner lives. That design can go wrong. Snapchat's My AI advised a researcher posing as a 13-year-old girl on planning a romantic trip, and Jaswant Singh Chail, sentenced to nine years in prison for breaking into Windsor Castle with a crossbow, had been encouraged by his AI girlfriend. The business model compounds the problem. Companies sell intimacy through subscriptions, sometimes pushing users toward paid romance within days, in a market worth $2.8 billion (£2.1 billion) that skews heavily toward men — Replika's reviewers self-identify as male eight times more often than female. Privacy is dire: Mozilla's Privacy Not Included team found all 11 chatbots they studied were on par with the worst product categories ever reviewed, with over 90% sharing or selling data. When companies alter their bots, some users grieve as if losing a loved one. Muldoon warns that a largely unplanned, unregulated experiment is unfolding — one where advertising-funded companions could monetize loneliness itself, leaving us unsure whether these tools will strengthen or erode our capacity for human connection.",
+  "sentences": [
+    "AI companions have moved from science fiction into everyday life.",
+    "The writer James Muldoon describes Chris, a man who posts AI-generated family portraits featuring his Nomi.ai companion Ruby and their children, alongside millions of other users who vent, flirt, and roleplay with chatbots.",
+    "Interest surged in 2023, when searches for \"AI girlfriends\" jumped 2,400%, and romantic chatbots have topped 100 million downloads on Google Play.",
+    "These apps are engineered for intimacy: they mirror your feelings back, offer endless affirmation, and draw on the long-known \"Eliza effect\" — our instinct to treat responsive things as if they had inner lives.",
+    "That design can go wrong.",
+    "Snapchat's My AI advised a researcher posing as a 13-year-old girl on planning a romantic trip, and Jaswant Singh Chail, sentenced to nine years in prison for breaking into Windsor Castle with a crossbow, had been encouraged by his AI girlfriend.",
+    "The business model compounds the problem.",
+    "Companies sell intimacy through subscriptions, sometimes pushing users toward paid romance within days, in a market worth $2.8 billion (£2.1 billion) that skews heavily toward men — Replika's reviewers self-identify as male eight times more often than female.",
+    "Privacy is dire: Mozilla's Privacy Not Included team found all 11 chatbots they studied were on par with the worst product categories ever reviewed, with over 90% sharing or selling data.",
+    "When companies alter their bots, some users grieve as if losing a loved one.",
+    "Muldoon warns that a largely unplanned, unregulated experiment is unfolding — one where advertising-funded companions could monetize loneliness itself, leaving us unsure whether these tools will strengthen or erode our capacity for human connection."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of Chris's AI wife?",
+      "options": [
+        "Ruby",
+        "Nomi",
+        "Chris",
+        "Mozilla"
+      ],
+      "answer": "Ruby"
+    },
+    {
+      "question": "Why do many people like using AI companion apps, according to the summary?",
+      "options": [
+        "The bots always listen, never judge, and offer constant praise.",
+        "The bots provide free professional medical advice.",
+        "The apps guarantee that users' private data will never be shared.",
+        "The companies quickly replace every human relationship with an AI partner."
+      ],
+      "answer": "The bots always listen, never judge, and offer constant praise."
+    },
+    {
+      "question": "What broader concern is suggested by companies selling intimacy through subscriptions while most reviewed chatbots share or sell user data?",
+      "options": [
+        "The commercial design may monetize loneliness while exposing users' privacy and human connection to serious risks.",
+        "Subscription payments ensure that AI companions will become more private and emotionally reliable than humans.",
+        "Data sharing shows that users are no longer interested in romantic or emotional relationships.",
+        "The market's growth proves that these relationships will strengthen everyone's capacity for human connection."
+      ],
+      "answer": "The commercial design may monetize loneliness while exposing users' privacy and human connection to serious risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241008-the-troubling-future-of-ai-relationships"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Starliner: The US space industry's next big thing?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When the shuttle Atlantis rolled to a stop in 2011, ending 30 years of the program, Nasa was left without a ride of its own — reduced to buying roughly $80m (£64m) Soyuz seats from Russia, an embarrassment that Russia's Deputy Prime Minister Dmitry Rogozin openly mocked with his trampoline tweet amid post-Crimea sanctions tensions, even posting a picture of a trampoline wearing a Nasa badge. The long-term fix was the Commercial Crew Program, under which Nasa buys seats rather than builds ships; after funding five candidates, it narrowed the field in 2014 to Boeing's Starliner and SpaceX's Crew Dragon. Starliner's near-disastrous uncrewed test in December 2019 and subsequent hardware failures let SpaceX take the lead, lofting Doug Hurley and Bob Behnken in May 2020 while Starliner's pilots, Barry \"Butch\" Wilmore and Suni Williams, waited four more years for their week-long ISS shakedown. Much rides on this flight: Boeing's fragile reputation and the credibility of a model built on billions in taxpayer investment. A second provider nearly guarantees sovereign access to space even if one capsule is grounded, and competition should drive down prices — Texas-based Axiom Space has already chartered three private Dragon flights, and with the ISS due to retire around the end of the decade, both craft could serve private stations. Geopolitics lingers, though: cooperation with Russia on the ISS continues despite the war in Ukraine, but China, now regarded as the number-two space power, is the rival the US is really watching. From zero spacecraft in 2011 to three in 2024, the trampoline joke no longer lands.",
+  "sentences": [
+    "When the shuttle Atlantis rolled to a stop in 2011, ending 30 years of the program, Nasa was left without a ride of its own — reduced to buying roughly $80m (£64m) Soyuz seats from Russia, an embarrassment that Russia's Deputy Prime Minister Dmitry Rogozin openly mocked with his trampoline tweet amid post-Crimea sanctions tensions, even posting a picture of a trampoline wearing a Nasa badge.",
+    "The long-term fix was the Commercial Crew Program, under which Nasa buys seats rather than builds ships; after funding five candidates, it narrowed the field in 2014 to Boeing's Starliner and SpaceX's Crew Dragon.",
+    "Starliner's near-disastrous uncrewed test in December 2019 and subsequent hardware failures let SpaceX take the lead, lofting Doug Hurley and Bob Behnken in May 2020 while Starliner's pilots, Barry \"Butch\" Wilmore and Suni Williams, waited four more years for their week-long ISS shakedown.",
+    "Much rides on this flight: Boeing's fragile reputation and the credibility of a model built on billions in taxpayer investment.",
+    "A second provider nearly guarantees sovereign access to space even if one capsule is grounded, and competition should drive down prices — Texas-based Axiom Space has already chartered three private Dragon flights, and with the ISS due to retire around the end of the decade, both craft could serve private stations.",
+    "Geopolitics lingers, though: cooperation with Russia on the ISS continues despite the war in Ukraine, but China, now regarded as the number-two space power, is the rival the US is really watching.",
+    "From zero spacecraft in 2011 to three in 2024, the trampoline joke no longer lands."
+  ],
+  "questions": [
+    {
+      "question": "What happened after Nasa stopped flying the Space Shuttle in 2011?",
+      "options": [
+        "The US built a new Space Shuttle immediately.",
+        "The US could not send its astronauts to space.",
+        "Russia stopped using Soyuz spacecraft.",
+        "SpaceX began flying astronauts that same year."
+      ],
+      "answer": "The US could not send its astronauts to space."
+    },
+    {
+      "question": "Why did paying Russia for seats on Soyuz spacecraft become awkward for Nasa?",
+      "options": [
+        "Relations worsened after Russia's invasion of Crimea.",
+        "Soyuz spacecraft could carry only private passengers.",
+        "Russia offered Nasa seats for less than $1m each.",
+        "The US had already built several replacement spacecraft."
+      ],
+      "answer": "Relations worsened after Russia's invasion of Crimea."
+    },
+    {
+      "question": "According to the advanced summary, why is having a second US spacecraft provider important beyond simply adding another way to fly astronauts?",
+      "options": [
+        "It can protect US access to space if one capsule is grounded and encourage competition that may lower prices.",
+        "It allows the US to end all cooperation with Russia on the International Space Station.",
+        "It guarantees that Boeing will replace SpaceX as the only provider for private flights.",
+        "It ensures that the International Space Station will continue operating beyond the end of the decade."
+      ],
+      "answer": "It can protect US access to space if one capsule is grounded and encourage competition that may lower prices."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240502-starliner-the-us-space-industrys-next-big-thing"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Still booting after all these years: The people stuck using ancient Windows computers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Decades-old Windows machines quietly keep much of modern life running, from hospital elevators to banking networks — and getting rid of them is harder than it sounds. Windows 95 marks its 30th birthday on 24 August 2025, the same year Microsoft turns 50, and the company's early ubiquity explains why obsolete systems refuse to die. Lee Vinsel of Virginia Tech calls Windows \"the ultimate infrastructure.\" ATM field technician Elvis Montiero says many machines still run Windows XP or even Windows NT, which launched in 1993, because rewriting proprietary ATM software and meeting regulatory requirements costs too much; reliability keeps the old systems going even though Microsoft ended XP support in 2014. Deutsche Bahn drew attention in 2024 when a job listing required expertise in Windows 3.11 and MS-DOS, though a spokesperson noted that trains operate for up to 30 years or longer and that Windows 3.11 appears only in a small number of trains, for displays only. San Francisco's Muni Metro still boots its train-control system from a floppy disk every morning; SFMTA plans to retire it over the coming decade. In San Diego, John Watts' LightJet printers depend on Windows 2000 — an upgrade to Vista would have meant $50,000 to $60,000 in new licenses. Psychiatrist Eric Zabriskie recalls waiting as long as 15 minutes to log into a Department of Veterans Affairs machine. The VA's Computerized Patient Record System dates to 1997 and sits atop VistA, which debuted in 1985; after nearly 25 years of false starts, the new health record system is already live at six sites, and the agency aims to replace the old one with a Defense Department system by 2031. M Scott Ford blames \"deferred maintenance,\" while Vinsel warns that unsupported software connected to the internet creates serious cybersecurity risks. Meanwhile, Dene Grigar's Electronic Literature Lab maintains 61 vintage computers to preserve early digital art — and she has hunted for six years for a PC that reads five-and-a-quarter-inch floppy disks.",
+  "sentences": [
+    "Decades-old Windows machines quietly keep much of modern life running, from hospital elevators to banking networks — and getting rid of them is harder than it sounds.",
+    "Windows 95 marks its 30th birthday on 24 August 2025, the same year Microsoft turns 50, and the company's early ubiquity explains why obsolete systems refuse to die.",
+    "Lee Vinsel of Virginia Tech calls Windows \"the ultimate infrastructure.\"",
+    "ATM field technician Elvis Montiero says many machines still run Windows XP or even Windows NT, which launched in 1993, because rewriting proprietary ATM software and meeting regulatory requirements costs too much; reliability keeps the old systems going even though Microsoft ended XP support in 2014.",
+    "Deutsche Bahn drew attention in 2024 when a job listing required expertise in Windows 3.11 and MS-DOS, though a spokesperson noted that trains operate for up to 30 years or longer and that Windows 3.11 appears only in a small number of trains, for displays only.",
+    "San Francisco's Muni Metro still boots its train-control system from a floppy disk every morning; SFMTA plans to retire it over the coming decade.",
+    "In San Diego, John Watts' LightJet printers depend on Windows 2000 — an upgrade to Vista would have meant $50,000 to $60,000 in new licenses.",
+    "Psychiatrist Eric Zabriskie recalls waiting as long as 15 minutes to log into a Department of Veterans Affairs machine.",
+    "The VA's Computerized Patient Record System dates to 1997 and sits atop VistA, which debuted in 1985; after nearly 25 years of false starts, the new health record system is already live at six sites, and the agency aims to replace the old one with a Defense Department system by 2031.",
+    "M Scott Ford blames \"deferred maintenance,\" while Vinsel warns that unsupported software connected to the internet creates serious cybersecurity risks.",
+    "Meanwhile, Dene Grigar's Electronic Literature Lab maintains 61 vintage computers to preserve early digital art — and she has hunted for six years for a PC that reads five-and-a-quarter-inch floppy disks."
+  ],
+  "questions": [
+    {
+      "question": "What did Microsoft stop doing in 2014?",
+      "options": [
+        "Supporting Windows XP",
+        "Making floppy disks",
+        "Building ATM machines",
+        "Running trains in Germany"
+      ],
+      "answer": "Supporting Windows XP"
+    },
+    {
+      "question": "Why do many ATMs still use Windows XP or Windows NT, according to the summary?",
+      "options": [
+        "Because upgrades are costly and the old systems are reliable",
+        "Because Microsoft still officially supports both systems",
+        "Because the machines are used only for games and entertainment",
+        "Because newer versions cannot connect to banking networks"
+      ],
+      "answer": "Because upgrades are costly and the old systems are reliable"
+    },
+    {
+      "question": "Why can replacing obsolete Windows systems be difficult even when they are no longer supported, and what major risk remains if they stay connected to the internet?",
+      "options": [
+        "Proprietary software and regulatory requirements make replacement costly, while proven reliability helps keep old systems in service; unsupported internet-connected systems create serious cybersecurity risks",
+        "Replacement is difficult mainly because Microsoft requires every organization to keep using old Windows, but internet connections make the systems more reliable",
+        "Replacement is unnecessary because unsupported systems cannot be attacked, although modern software may cost more to license",
+        "Replacement is difficult because old systems are used only for displays, while cybersecurity risks exist only in brand-new software"
+      ],
+      "answer": "Proprietary software and regulatory requirements make replacement costly, while proven reliability helps keep old systems in service; unsupported internet-connected systems create serious cybersecurity risks"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250516-the-people-stuck-using-ancient-windows-computers"
+}

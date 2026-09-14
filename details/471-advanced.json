@@ -1,0 +1,52 @@
+{
+  "title": "Is time travel really possible? Here’s what physics says",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Physics gives a split verdict on time travel: jumping into the future is genuinely achievable, but going backward appears either wildly difficult or flat-out impossible. Relativity shows that the flow of time isn't constant — it slows at high speeds and in intense gravitational fields, effects behind the twin paradox and even the fact that your head ages faster than your feet. These effects matter practically: GPS satellite clocks tick faster than Earth's, and without constant readjustment Google Maps would drift by about 10km (six miles) a day. Traveling fast enough or sitting near a black hole would let you skip decades while the universe marches on. Backward travel is another story entirely. Barak Shoshany of Brock University admits it \"may or may not be possible\" given insufficient theories. Closed time-like curves, first described mathematically by Kurt Gödel in a 1949 study, have no evidence anywhere in the universe, and Richard Gott's 1991 cosmic-string scenario requires hypothetical objects never detected. Wormholes, though allowed by general relativity, would be short-lived, microscopically tiny, and prone to collapsing under their own gravity unless expanded with \"negative energy,\" which Emma Osborne doubts is possible \"in any way,\" a verdict Vedral sums up as not \"a very realistic proposal.\" Quantum mechanics offers retrocausality as a loophole, but Emily Adlam notes it's far from universally accepted, and any signal to the past would require destroying all records of having sent it. The final caveat: relativity and quantum mechanics remain incompatible, so until a deeper theory arrives, \"we cannot be sure.\"",
+  "sentences": [
+    "Physics gives a split verdict on time travel: jumping into the future is genuinely achievable, but going backward appears either wildly difficult or flat-out impossible.",
+    "Relativity shows that the flow of time isn't constant — it slows at high speeds and in intense gravitational fields, effects behind the twin paradox and even the fact that your head ages faster than your feet.",
+    "These effects matter practically: GPS satellite clocks tick faster than Earth's, and without constant readjustment Google Maps would drift by about 10km (six miles) a day.",
+    "Traveling fast enough or sitting near a black hole would let you skip decades while the universe marches on.",
+    "Backward travel is another story entirely.",
+    "Barak Shoshany of Brock University admits it \"may or may not be possible\" given insufficient theories.",
+    "Closed time-like curves, first described mathematically by Kurt Gödel in a 1949 study, have no evidence anywhere in the universe, and Richard Gott's 1991 cosmic-string scenario requires hypothetical objects never detected.",
+    "Wormholes, though allowed by general relativity, would be short-lived, microscopically tiny, and prone to collapsing under their own gravity unless expanded with \"negative energy,\" which Emma Osborne doubts is possible \"in any way,\" a verdict Vedral sums up as not \"a very realistic proposal.\"",
+    "Quantum mechanics offers retrocausality as a loophole, but Emily Adlam notes it's far from universally accepted, and any signal to the past would require destroying all records of having sent it.",
+    "The final caveat: relativity and quantum mechanics remain incompatible, so until a deeper theory arrives, \"we cannot be sure.\""
+  ],
+  "questions": [
+    {
+      "question": "Why do GPS satellite clocks need fixes?",
+      "options": [
+        "Because their clocks run faster than clocks on Earth",
+        "Because satellites cannot measure distance",
+        "Because time stops in space",
+        "Because Google Maps changes the time every day"
+      ],
+      "answer": "Because their clocks run faster than clocks on Earth"
+    },
+    {
+      "question": "What happens in the twin paradox when one twin travels near the speed of light?",
+      "options": [
+        "The traveling twin ages less than the twin who stays on Earth",
+        "Both twins age at exactly the same rate",
+        "The traveling twin becomes older than the twin on Earth",
+        "Neither twin ages while the journey is happening"
+      ],
+      "answer": "The traveling twin ages less than the twin who stays on Earth"
+    },
+    {
+      "question": "What is the main reason the article says we still cannot be sure that backward time travel is possible?",
+      "options": [
+        "Relativity and quantum mechanics are still incompatible",
+        "Scientists have proved that backward travel always works",
+        "GPS satellites prevent all forms of backward travel",
+        "Physics has proved that future travel is impossible"
+      ],
+      "answer": "Relativity and quantum mechanics are still incompatible"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231110-doctor-who-is-time-travel-really-possible-heres-what-physics-says"
+}

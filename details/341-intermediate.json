@@ -1,0 +1,43 @@
+{
+  "title": "What happens when astronauts get stuck in space",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sunita Williams and Butch Wilmore flew to the International Space Station for an eight-day mission, but they have now been there for more than two months. Their spacecraft, Boeing's new Starliner, has problems with its thrusters — small engines. Some thrusters powered down, and there were leaks in the propulsion system. Engineers have tested everything on the ground, but they still don't understand the physics behind the issue. In orbit, testing shows the thrusters are performing well, which makes things even more confusing. Nasa may send Starliner back to Earth without a crew and launch a SpaceX Crew Dragon with only two astronauts instead. Then Williams and Wilmore would stay on the station until February 2025. Ken Bowersox, Nasa's director of space operations, said the chances of an uncrewed return \"have increased a little bit.\" Life on the station isn't bad. Astronaut Victor Glover, who spent six months there in 2020-21, called it a \"seven-bedroom, three-bathroom ensuite,\" and a recent resupply mission brought plenty of food. The pair run experiments, repair spacesuits, deep clean equipment racks, and have even done some Olympic training while Nasa works toward its final decision, still likely a few weeks away.",
+  "sentences": [
+    "Sunita Williams and Butch Wilmore flew to the International Space Station for an eight-day mission, but they have now been there for more than two months.",
+    "Their spacecraft, Boeing's new Starliner, has problems with its thrusters — small engines.",
+    "Some thrusters powered down, and there were leaks in the propulsion system.",
+    "Engineers have tested everything on the ground, but they still don't understand the physics behind the issue.",
+    "In orbit, testing shows the thrusters are performing well, which makes things even more confusing.",
+    "Nasa may send Starliner back to Earth without a crew and launch a SpaceX Crew Dragon with only two astronauts instead.",
+    "Then Williams and Wilmore would stay on the station until February 2025.",
+    "Ken Bowersox, Nasa's director of space operations, said the chances of an uncrewed return \"have increased a little bit.\"",
+    "Life on the station isn't bad.",
+    "Astronaut Victor Glover, who spent six months there in 2020-21, called it a \"seven-bedroom, three-bathroom ensuite,\" and a recent resupply mission brought plenty of food.",
+    "The pair run experiments, repair spacesuits, deep clean equipment racks, and have even done some Olympic training while Nasa works toward its final decision, still likely a few weeks away."
+  ],
+  "questions": [
+    {
+      "question": "Why might Nasa send Starliner back to Earth without the astronauts?",
+      "options": [
+        "The astronauts wanted to stay longer.",
+        "The spacecraft might not bring them home safely.",
+        "The space station had no more food.",
+        "The astronauts needed to train for the Olympics."
+      ],
+      "answer": "The spacecraft might not bring them home safely."
+    },
+    {
+      "question": "Why is the Starliner problem especially confusing for engineers?",
+      "options": [
+        "The thrusters work well in orbit even though ground tests have not explained the problem.",
+        "The thrusters stopped working because the station had too much food.",
+        "Engineers have never tested any part of the spacecraft on the ground.",
+        "The spacecraft has no propulsion system to test in orbit."
+      ],
+      "answer": "The thrusters work well in orbit even though ground tests have not explained the problem."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240809-what-happens-when-astronauts-get-stuck-in-space"
+}

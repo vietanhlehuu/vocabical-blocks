@@ -1,0 +1,52 @@
+{
+  "title": "Our body is a mosaic of fungi. Some scientists think they could be influencing our brain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Fungi live across the human body—on the skin, in mucous membranes, and alongside bacteria in the gut—and scientists are increasingly asking whether these quiet residents could influence our brains. Doctors have long known fungi can cause deadly brain infections. Cases have risen in recent decades as more people have weakened immune systems, whether from the global spread of HIV or from immune-suppressing drugs given to cancer and transplant patients. Such infections are often fatal—Aspergillus reaches mortality rates above 90%—and survivors are frequently left with lasting brain damage. The newer, contested question is whether fungi might also contribute to conditions like Alzheimer's. Richard Lathe, a molecular biologist at the University of Edinburgh, points to a handful of cases where patients initially diagnosed with Alzheimer's turned out to have microbial brain infections, and their dementia symptoms remitted after infection-fighting treatment. He argues that the proteins long blamed for Alzheimer's may actually serve as an immune defense against microbes, and that age-weakened immunity lets microbes accumulate in the brain. In an unreviewed pre-print, his team found more bacterial, viral, and fungal fragments in the brains of Alzheimer's patients than in healthy people. Others push back: Matthew Olm of the University of Colorado Boulder says contamination is hard to rule out, and that finding fragments doesn't prove causation—though he concedes there's enough smoke to make the hypothesis worth funding. Meanwhile, Iliyan Iliev's lab at Weill Cornell Medicine found that Candida albicans colonizing mice's guts made the animals markedly more social, hinting at gut-to-brain signaling never yet shown in humans.",
+  "sentences": [
+    "Fungi live across the human body—on the skin, in mucous membranes, and alongside bacteria in the gut—and scientists are increasingly asking whether these quiet residents could influence our brains.",
+    "Doctors have long known fungi can cause deadly brain infections.",
+    "Cases have risen in recent decades as more people have weakened immune systems, whether from the global spread of HIV or from immune-suppressing drugs given to cancer and transplant patients.",
+    "Such infections are often fatal—Aspergillus reaches mortality rates above 90%—and survivors are frequently left with lasting brain damage.",
+    "The newer, contested question is whether fungi might also contribute to conditions like Alzheimer's.",
+    "Richard Lathe, a molecular biologist at the University of Edinburgh, points to a handful of cases where patients initially diagnosed with Alzheimer's turned out to have microbial brain infections, and their dementia symptoms remitted after infection-fighting treatment.",
+    "He argues that the proteins long blamed for Alzheimer's may actually serve as an immune defense against microbes, and that age-weakened immunity lets microbes accumulate in the brain.",
+    "In an unreviewed pre-print, his team found more bacterial, viral, and fungal fragments in the brains of Alzheimer's patients than in healthy people.",
+    "Others push back: Matthew Olm of the University of Colorado Boulder says contamination is hard to rule out, and that finding fragments doesn't prove causation—though he concedes there's enough smoke to make the hypothesis worth funding.",
+    "Meanwhile, Iliyan Iliev's lab at Weill Cornell Medicine found that Candida albicans colonizing mice's guts made the animals markedly more social, hinting at gut-to-brain signaling never yet shown in humans."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the women with schizophrenia who had signs of a common fungus?",
+      "options": [
+        "They did worse on memory tests.",
+        "They completely recovered from schizophrenia.",
+        "They developed a deadly brain infection.",
+        "They had better memory than other women."
+      ],
+      "answer": "They did worse on memory tests."
+    },
+    {
+      "question": "Why have fungal brain infections increased, according to the intermediate summary?",
+      "options": [
+        "More people have weakened immune systems.",
+        "People are breathing in fewer fungal spores.",
+        "Aspergillus has become harmless to humans.",
+        "Fungi have disappeared from the human gut."
+      ],
+      "answer": "More people have weakened immune systems."
+    },
+    {
+      "question": "What conclusion about fungi and brain-related conditions is most consistent with the advanced summary?",
+      "options": [
+        "The evidence makes the hypothesis worth studying, but does not yet prove that fungi cause these conditions.",
+        "The evidence proves that fungi are the main cause of Alzheimer's disease in humans.",
+        "The evidence shows that gut fungi change human social behavior in the same way as in mice.",
+        "The evidence rules out contamination as an explanation for fungal or microbial fragments in brains."
+      ],
+      "answer": "The evidence makes the hypothesis worth studying, but does not yet prove that fungi cause these conditions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250716-how-fungi-residing-in-our-bodies-could-influence-our-minds-and-brains"
+}

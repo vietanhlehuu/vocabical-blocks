@@ -1,0 +1,41 @@
+{
+  "title": "The people eavesdropping on the ocean",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The ocean is a noisy place. Whales, fish, and even tiny animals make clicks, grunts, and barks, and scientists say sound is one of the main tools sea creatures use to survive. Light only reaches a few hundred feet down, but sound can travel for thousands of kilometers. Scientists believe just 10% of ocean species have been found, with around two million still undiscovered. Researchers use hydrophones (underwater recorders) to listen to marine life cheaply and without disturbing it. Prices dropped in the past decade, so researchers can now have 20 or 30 hydrophones, and there are thousands in the world's oceans. On June 8, scientists compared audio from over 250 sites around the world. A healthy coral reef is loud with sounds like snapping shrimp, but reefs can go quiet before the damage is visible. Artificial intelligence now helps analyze huge amounts of data, so scientists no longer need students with headphones listening to every recording.",
+  "sentences": [
+    "The ocean is a noisy place.",
+    "Whales, fish, and even tiny animals make clicks, grunts, and barks, and scientists say sound is one of the main tools sea creatures use to survive.",
+    "Light only reaches a few hundred feet down, but sound can travel for thousands of kilometers.",
+    "Scientists believe just 10% of ocean species have been found, with around two million still undiscovered.",
+    "Researchers use hydrophones (underwater recorders) to listen to marine life cheaply and without disturbing it.",
+    "Prices dropped in the past decade, so researchers can now have 20 or 30 hydrophones, and there are thousands in the world's oceans.",
+    "On June 8, scientists compared audio from over 250 sites around the world.",
+    "A healthy coral reef is loud with sounds like snapping shrimp, but reefs can go quiet before the damage is visible.",
+    "Artificial intelligence now helps analyze huge amounts of data, so scientists no longer need students with headphones listening to every recording."
+  ],
+  "questions": [
+    {
+      "question": "What do hydrophones record?",
+      "options": [
+        "Light under water",
+        "Sound under water",
+        "The temperature of reefs",
+        "The number of ocean species"
+      ],
+      "answer": "Sound under water"
+    },
+    {
+      "question": "Why can researchers now use 20 or 30 hydrophones?",
+      "options": [
+        "Hydrophones became smaller than fish.",
+        "Scientists stopped using underwater microphones.",
+        "The prices of hydrophones dropped in the past decade.",
+        "Whales began making louder sounds than before."
+      ],
+      "answer": "The prices of hydrophones dropped in the past decade."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230815-how-undersea-sounds-help-us-understand-ocean-life"
+}

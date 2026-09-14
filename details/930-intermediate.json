@@ -1,0 +1,43 @@
+{
+  "title": "What if the aliens we are looking for are AI?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For over a century, Earth has been broadcasting its presence to the cosmos. Signals from the 1936 Olympics, the world's first major televised event, have now passed several planets that could support life, yet no one has answered. Seth Shostak, senior astronomer at Seti, an organization that has searched for intelligent life for more than half a century, offers an unusual explanation: aliens may not be biological creatures at all. He believes most intelligence in the universe is probably synthetic. After all, if humanity develops artificial intelligence within a couple of hundred years of inventing radio, other civilizations likely passed that point long ago. Within about 50 years of creating AI, he says, a civilization could build machines smarter than all humans combined. This creates a problem for Seti's search, which points radio telescopes at planets with oceans and atmospheres similar to Earth's. Machine intelligences could live anywhere, perhaps near large energy sources. Astronomer Stuart Clark suggests the money might be better spent placing equipment at existing observatories to scan every received signal for repeating patterns. Stephen Hawking has warned that broadcasting messages into space could leave Earth vulnerable to attack and exploitation, though Shostak disagrees. Both experts agree on one thing: it is far too early to stop looking.",
+  "sentences": [
+    "For over a century, Earth has been broadcasting its presence to the cosmos.",
+    "Signals from the 1936 Olympics, the world's first major televised event, have now passed several planets that could support life, yet no one has answered.",
+    "Seth Shostak, senior astronomer at Seti, an organization that has searched for intelligent life for more than half a century, offers an unusual explanation: aliens may not be biological creatures at all.",
+    "He believes most intelligence in the universe is probably synthetic.",
+    "After all, if humanity develops artificial intelligence within a couple of hundred years of inventing radio, other civilizations likely passed that point long ago.",
+    "Within about 50 years of creating AI, he says, a civilization could build machines smarter than all humans combined.",
+    "This creates a problem for Seti's search, which points radio telescopes at planets with oceans and atmospheres similar to Earth's.",
+    "Machine intelligences could live anywhere, perhaps near large energy sources.",
+    "Astronomer Stuart Clark suggests the money might be better spent placing equipment at existing observatories to scan every received signal for repeating patterns.",
+    "Stephen Hawking has warned that broadcasting messages into space could leave Earth vulnerable to attack and exploitation, though Shostak disagrees.",
+    "Both experts agree on one thing: it is far too early to stop looking."
+  ],
+  "questions": [
+    {
+      "question": "What kind of beings might real aliens be, according to Seth Shostak?",
+      "options": [
+        "Soft biological creatures like humans",
+        "Thinking machines or AI",
+        "Planets with oceans and atmospheres",
+        "Radio signals from Earth"
+      ],
+      "answer": "Thinking machines or AI"
+    },
+    {
+      "question": "Why might SETI be looking in the wrong places if most intelligence in the universe is synthetic?",
+      "options": [
+        "It searches only for signals from the 1936 Olympics.",
+        "It focuses on planets with oceans and atmospheres like Earth's.",
+        "It has stopped using radio telescopes.",
+        "It assumes that no civilization can create artificial intelligence."
+      ],
+      "answer": "It focuses on planets with oceans and atmospheres like Earth's."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160922-what-if-the-aliens-we-are-looking-for-are-ai"
+}

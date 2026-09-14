@@ -1,0 +1,53 @@
+{
+  "title": "How the seasons change our sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Research from Germany suggests our sleep needs shift with the seasons — and that even city dwellers surrounded by artificial light are not immune. The study, led by Dieter Kunz of St Hedwig Hospital in Berlin, tracked detailed sleep recordings from 188 urban patients with disturbed sleep patterns. Despite relying mostly on artificial lighting, they slept an hour longer in December than in June, and their REM sleep ran 30 minutes longer in winter. Kunz's team was caught off guard by seasonal shifts in slow wave sleep as well, since deep sleep is a homeostatic process driven by how long you've been awake rather than the circadian clock; participants' deep sleep was 30 minutes shorter in September than in February. \"We still have no idea what it means functionally,\" Kunz admitted. There's an important caveat: because the subjects suffered from insomnia and similar conditions, the findings need replication in a healthy population. Sleep expert Neil Stanley called the deep-sleep pattern \"puzzling,\" given that SWS supports memory, learning, and immunity. He points to our evolutionary past — brains wired to dark-light cycles see little point in leaping out of bed on a dark winter morning. Temperature matters too: bodies want skin temperatures between 31-35C (87.8-95F). If the results hold up, Kunz argues, sticking rigidly to a summer schedule means missing out on one to two hours of sleep per winter night, which he doubts improves health. Poor sleep is associated with higher risks of type 2 diabetes, heart disease, obesity and depression, according to the CDC, and a Norwegian study led by Ingeborg Forthun found patients sleeping fewer than six hours had a higher risk of infection — though those sleeping over nine hours did too.",
+  "sentences": [
+    "Research from Germany suggests our sleep needs shift with the seasons — and that even city dwellers surrounded by artificial light are not immune.",
+    "The study, led by Dieter Kunz of St Hedwig Hospital in Berlin, tracked detailed sleep recordings from 188 urban patients with disturbed sleep patterns.",
+    "Despite relying mostly on artificial lighting, they slept an hour longer in December than in June, and their REM sleep ran 30 minutes longer in winter.",
+    "Kunz's team was caught off guard by seasonal shifts in slow wave sleep as well, since deep sleep is a homeostatic process driven by how long you've been awake rather than the circadian clock; participants' deep sleep was 30 minutes shorter in September than in February.",
+    "\"We still have no idea what it means functionally,\" Kunz admitted.",
+    "There's an important caveat: because the subjects suffered from insomnia and similar conditions, the findings need replication in a healthy population.",
+    "Sleep expert Neil Stanley called the deep-sleep pattern \"puzzling,\" given that SWS supports memory, learning, and immunity.",
+    "He points to our evolutionary past — brains wired to dark-light cycles see little point in leaping out of bed on a dark winter morning.",
+    "Temperature matters too: bodies want skin temperatures between 31-35C (87.8-95F).",
+    "If the results hold up, Kunz argues, sticking rigidly to a summer schedule means missing out on one to two hours of sleep per winter night, which he doubts improves health.",
+    "Poor sleep is associated with higher risks of type 2 diabetes, heart disease, obesity and depression, according to the CDC, and a Norwegian study led by Ingeborg Forthun found patients sleeping fewer than six hours had a higher risk of infection — though those sleeping over nine hours did too."
+  ],
+  "questions": [
+    {
+      "question": "How much longer did the participants sleep in December than in June?",
+      "options": [
+        "30 minutes",
+        "One hour",
+        "Two hours",
+        "Three hours"
+      ],
+      "answer": "One hour"
+    },
+    {
+      "question": "Why did the researchers say the findings should be repeated with healthy people?",
+      "options": [
+        "The study included patients with sleep problems, so the results may not apply to healthy people.",
+        "The participants lived in different countries, so their seasons were difficult to compare.",
+        "The researchers recorded sleep only during the summer months.",
+        "The participants did not use electric lights in their homes."
+      ],
+      "answer": "The study included patients with sleep problems, so the results may not apply to healthy people."
+    },
+    {
+      "question": "What does the seasonal change in sleep among people living with artificial light most strongly suggest?",
+      "options": [
+        "Artificial light completely removes the body's seasonal sleep pattern.",
+        "Seasonal sleep needs may persist even when people live in cities and rely mostly on artificial light.",
+        "City dwellers need less sleep in winter because electric light extends the day.",
+        "Seasonal sleep changes occur only in people with serious insomnia."
+      ],
+      "answer": "Seasonal sleep needs may persist even when people live in cities and rely mostly on artificial light."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230315-how-the-seasons-change-our-sleep"
+}

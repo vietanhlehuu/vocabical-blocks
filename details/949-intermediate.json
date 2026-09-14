@@ -1,0 +1,41 @@
+{
+  "title": "To find aliens, we need to build a giant space parasol",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronomers have discovered thousands of planets outside our Solar System, so scientists now want to answer a bigger question: is there life on any of them? The problem is that a Sun-like star is 10 billion times brighter than an Earth-sized planet, so the star's glare hides the planet. One possible solution is Starshade, a flower-shaped screen that would unfold in space and block a star's light, letting a telescope look directly at the planets orbiting that star. It could expand to a diameter of 34m (112ft) and then move up to 50,000 kilometers (31,250 miles) away from its telescope. Scientists hope to find gases like oxygen in a planet's atmosphere, because on Earth, plants and photosynthetic bacteria make almost all of our oxygen. Researchers have already tested models in the desert and in a lab at Princeton University. If the project gets enough funding, Nasa could launch Starshade as early as 2026. A second option is a coronagraph, an instrument inside a telescope, which may fly on a mission called WFIRST. Nasa wants several approaches in case one fails.",
+  "sentences": [
+    "Astronomers have discovered thousands of planets outside our Solar System, so scientists now want to answer a bigger question: is there life on any of them?",
+    "The problem is that a Sun-like star is 10 billion times brighter than an Earth-sized planet, so the star's glare hides the planet.",
+    "One possible solution is Starshade, a flower-shaped screen that would unfold in space and block a star's light, letting a telescope look directly at the planets orbiting that star.",
+    "It could expand to a diameter of 34m (112ft) and then move up to 50,000 kilometers (31,250 miles) away from its telescope.",
+    "Scientists hope to find gases like oxygen in a planet's atmosphere, because on Earth, plants and photosynthetic bacteria make almost all of our oxygen.",
+    "Researchers have already tested models in the desert and in a lab at Princeton University.",
+    "If the project gets enough funding, Nasa could launch Starshade as early as 2026.",
+    "A second option is a coronagraph, an instrument inside a telescope, which may fly on a mission called WFIRST.",
+    "Nasa wants several approaches in case one fails."
+  ],
+  "questions": [
+    {
+      "question": "What is Starshade designed to do?",
+      "options": [
+        "To block a star's light so a telescope can see nearby planets",
+        "To make Earth-size planets brighter than their stars",
+        "To carry astronauts to planets around other stars",
+        "To measure how wide a star is in space"
+      ],
+      "answer": "To block a star's light so a telescope can see nearby planets"
+    },
+    {
+      "question": "Why do scientists hope to find gases such as oxygen in a planet's atmosphere?",
+      "options": [
+        "Because these gases make the planet easier to reach",
+        "Because oxygen is the brightest gas near a star",
+        "Because plants and photosynthetic bacteria make almost all of Earth's oxygen",
+        "Because every planet outside our Solar System contains oxygen"
+      ],
+      "answer": "Because plants and photosynthetic bacteria make almost all of Earth's oxygen"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20151115-to-find-aliens-we-need-to-build-a-giant-space-parasol"
+}

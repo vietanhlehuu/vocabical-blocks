@@ -1,0 +1,54 @@
+{
+  "title": "Should we all be taking vitamin supplements?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Vitamin and mineral supplements are a $32.7bn (£24.2bn) global market, and over 74% of Americans and two-thirds of Britons take them, yet the evidence behind them is messy. The consensus is that no pill replaces a balanced diet: vitamins from food are absorbed more easily, and food brings fiber and other nutrients along. Bess Dawson-Hughes of Tufts University notes the average American eats only half the recommended fruits and vegetables, which leaves real gaps. Mega-dosing is where the story turns dark. Vitamin D toxicity can cause seizures, coma, and death; excess vitamin A can cause severe headaches, blurred vision, and worse. Trials led by JoAnn Manson of Harvard found that antioxidants beta-carotene, vitamin C, and vitamin E did not prevent cancer or cardiovascular disease, and high-dose beta-carotene may raise lung cancer risk in smokers, while mega-dosing vitamin E is linked to hemorrhagic stroke because it thins the blood. There are brighter spots, though they come with caveats. Manson's Vital trial, with more than 25,000 US adults, found no overall effect of vitamin D on cancer or heart disease, but a 17% reduction in cancer deaths, rising to a statistically significant 25% among those taking it two years or more. Vitamin D didn't prevent fractures in Vital, Vida, or D-Health, though Dawson-Hughes argues participants likely started with optimal levels anyway. Multivitamins look more promising for older adults: Manson's physician's health study II found an 8% lower cancer risk over 11 years, and 18% among those over 70, while the 2023 Cosmos trial showed 60% less cognitive decline over three years. The bottom line: most people don't need supplements, but pregnant women (multivitamins and folic acid), people with low fish intake (omega-3, a 19% reduction in major cardiovascular events), those with malabsorption conditions like Crohn's disease, adults over 60, and nursing home residents may genuinely benefit. Both experts warn that more is not necessarily better, though Manson calls a daily multivitamin a reasonable form of insurance.",
+  "sentences": [
+    "Vitamin and mineral supplements are a $32.7bn (£24.2bn) global market, and over 74% of Americans and two-thirds of Britons take them, yet the evidence behind them is messy.",
+    "The consensus is that no pill replaces a balanced diet: vitamins from food are absorbed more easily, and food brings fiber and other nutrients along.",
+    "Bess Dawson-Hughes of Tufts University notes the average American eats only half the recommended fruits and vegetables, which leaves real gaps.",
+    "Mega-dosing is where the story turns dark.",
+    "Vitamin D toxicity can cause seizures, coma, and death; excess vitamin A can cause severe headaches, blurred vision, and worse.",
+    "Trials led by JoAnn Manson of Harvard found that antioxidants beta-carotene, vitamin C, and vitamin E did not prevent cancer or cardiovascular disease, and high-dose beta-carotene may raise lung cancer risk in smokers, while mega-dosing vitamin E is linked to hemorrhagic stroke because it thins the blood.",
+    "There are brighter spots, though they come with caveats.",
+    "Manson's Vital trial, with more than 25,000 US adults, found no overall effect of vitamin D on cancer or heart disease, but a 17% reduction in cancer deaths, rising to a statistically significant 25% among those taking it two years or more.",
+    "Vitamin D didn't prevent fractures in Vital, Vida, or D-Health, though Dawson-Hughes argues participants likely started with optimal levels anyway.",
+    "Multivitamins look more promising for older adults: Manson's physician's health study II found an 8% lower cancer risk over 11 years, and 18% among those over 70, while the 2023 Cosmos trial showed 60% less cognitive decline over three years.",
+    "The bottom line: most people don't need supplements, but pregnant women (multivitamins and folic acid), people with low fish intake (omega-3, a 19% reduction in major cardiovascular events), those with malabsorption conditions like Crohn's disease, adults over 60, and nursing home residents may genuinely benefit.",
+    "Both experts warn that more is not necessarily better, though Manson calls a daily multivitamin a reasonable form of insurance."
+  ],
+  "questions": [
+    {
+      "question": "What does the easy summary say about most people and vitamin pills?",
+      "options": [
+        "Most people do not need vitamin pills.",
+        "Most people must take vitamin pills every day.",
+        "Most people should stop eating foods with vitamins.",
+        "Most people need vitamin pills instead of healthy food."
+      ],
+      "answer": "Most people do not need vitamin pills."
+    },
+    {
+      "question": "In JoAnn Manson's Vital trial, what happened to people who took vitamin D for two years or more?",
+      "options": [
+        "Their cancer deaths fell by 25%.",
+        "Their risk of fractures fell by 25%.",
+        "Their risk of lung cancer rose by 25%.",
+        "Their cognitive decline fell by 25%."
+      ],
+      "answer": "Their cancer deaths fell by 25%."
+    },
+    {
+      "question": "Which statement best captures the nuanced finding about vitamin D in Manson's Vital trial?",
+      "options": [
+        "Vitamin D had no overall effect on cancer or heart disease, but cancer deaths fell by 17% overall and by a statistically significant 25% among people taking it for two years or more.",
+        "Vitamin D prevented cancer and heart disease for everyone, with the strongest effect among people taking it for less than two years.",
+        "Vitamin D reduced fractures and heart disease overall, but it increased cancer deaths among people taking it for two years or more.",
+        "Vitamin D had no effect on cancer deaths at any duration, although it clearly prevented fractures in all three trials."
+      ],
+      "answer": "Vitamin D had no overall effect on cancer or heart disease, but cancer deaths fell by 17% overall and by a statistically significant 25% among people taking it for two years or more."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250811-should-we-all-be-taking-vitamin-supplements"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "What is the best clothing to keep you cool in a heatwave?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As climate change makes extreme heatwaves more frequent, clothing has become a serious piece of the cooling puzzle: researchers estimate that dressing appropriately could allow air-conditioning to be turned up by 2C (3.6F), saving considerable energy and cutting emissions over time. The conventional wisdom—wear white because it reflects sunlight—is more complicated than it looks. A 1980 study of Bedouins, who wear black robes in the desert, found that heat exposure was the same whether they wore black or white: black fabric acts as a better radiator, shedding absorbed heat before it reaches the skin, and loose-fitting clothes create a chimney-like upward current of air. Fit, in fact, matters more than color, though tight clothing should be white; textured fabrics such as seersucker or pique also lift material off the skin. Fabric choice is crucial. Stylist Heather Newberger points out that an oversized denim jumpsuit feels far hotter than gauze or chiffon. In dry heat, wicking alone can suffice, but when the air is humid, sweat has nowhere to go, so physicist Rhett Allain recommends materials that let water vapor pass through—something some newer sports fabrics do far better than cotton. Uncoated cotton, linen, nylon, and polyester all breathe to some degree, though cotton and linen dry slowly; merino wool wicks without retaining odor, while nylon and polyester dry fast but hold smells. MIT researchers note a catch: cotton and polyester reflect nearly 99% of infrared but let 30-40% of visible light through, which can warm the body faster. And of course, as George Havenith of Loughborough University observes, the least clothing is best for cooling—skin exposed to air sheds heat through evaporation—though protecting yourself from UV rays comes first. The frontier lies in smart fabrics—nylon and polyester fibers thinned to around one micrometer and woven into 30-micrometer yarn, adaptive coatings that open up as temperatures rise, strips that bend toward the air and cool the body by more than 2C (3.6F), and phase-change materials that melt to absorb excess heat. The simplest trick, Allain suggests, is wearing wet clothes: evaporation pulls heat straight from your skin.",
+  "sentences": [
+    "As climate change makes extreme heatwaves more frequent, clothing has become a serious piece of the cooling puzzle: researchers estimate that dressing appropriately could allow air-conditioning to be turned up by 2C (3.6F), saving considerable energy and cutting emissions over time.",
+    "The conventional wisdom—wear white because it reflects sunlight—is more complicated than it looks.",
+    "A 1980 study of Bedouins, who wear black robes in the desert, found that heat exposure was the same whether they wore black or white: black fabric acts as a better radiator, shedding absorbed heat before it reaches the skin, and loose-fitting clothes create a chimney-like upward current of air.",
+    "Fit, in fact, matters more than color, though tight clothing should be white; textured fabrics such as seersucker or pique also lift material off the skin.",
+    "Fabric choice is crucial.",
+    "Stylist Heather Newberger points out that an oversized denim jumpsuit feels far hotter than gauze or chiffon.",
+    "In dry heat, wicking alone can suffice, but when the air is humid, sweat has nowhere to go, so physicist Rhett Allain recommends materials that let water vapor pass through—something some newer sports fabrics do far better than cotton.",
+    "Uncoated cotton, linen, nylon, and polyester all breathe to some degree, though cotton and linen dry slowly; merino wool wicks without retaining odor, while nylon and polyester dry fast but hold smells.",
+    "MIT researchers note a catch: cotton and polyester reflect nearly 99% of infrared but let 30-40% of visible light through, which can warm the body faster.",
+    "And of course, as George Havenith of Loughborough University observes, the least clothing is best for cooling—skin exposed to air sheds heat through evaporation—though protecting yourself from UV rays comes first.",
+    "The frontier lies in smart fabrics—nylon and polyester fibers thinned to around one micrometer and woven into 30-micrometer yarn, adaptive coatings that open up as temperatures rise, strips that bend toward the air and cool the body by more than 2C (3.6F), and phase-change materials that melt to absorb excess heat.",
+    "The simplest trick, Allain suggests, is wearing wet clothes: evaporation pulls heat straight from your skin."
+  ],
+  "questions": [
+    {
+      "question": "According to the summary, what matters more than clothing color in hot weather?",
+      "options": [
+        "The fit of the clothes",
+        "The brand of the clothes",
+        "The price of the clothes",
+        "The pattern on the clothes"
+      ],
+      "answer": "The fit of the clothes"
+    },
+    {
+      "question": "Why can breathable fabrics be especially helpful in humid weather?",
+      "options": [
+        "They help sweat evaporate and let water vapor pass through.",
+        "They make the body produce more sweat.",
+        "They prevent all sunlight from reaching the body.",
+        "They make heavy clothing dry more slowly."
+      ],
+      "answer": "They help sweat evaporate and let water vapor pass through."
+    },
+    {
+      "question": "The advanced summary says that wearing less clothing usually improves cooling, but what qualification does it give?",
+      "options": [
+        "Protection from UV rays comes first.",
+        "Black clothing must always be worn.",
+        "Air-conditioning must be turned off completely.",
+        "Only wool clothing can be used safely."
+      ],
+      "answer": "Protection from UV rays comes first."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230802-what-is-the-best-clothing-to-keep-you-cool"
+}

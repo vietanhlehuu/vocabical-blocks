@@ -1,0 +1,41 @@
+{
+  "title": "The Alpine villages producing their own power",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Small hydropower plants have supplied remote Alpine communities for generations. At the Furtalm, a mountain farm in South Tyrol in northern Italy, a tiny plant by a stream powers everything, from the milking machine to the kitchen, so electricity is basically free. The region is one of Europe's hydropower centers: it produces more than 7,300 gigawatt hours a year, about 90% of its electricity, and around half is exported in summer. Of roughly 1,000 plants, most are small or medium-sized. Many of these plants belong to cooperatives. The Pflersch cooperative has about 300 members who pay just 3.1 euro cents per kilowatt hour (up to a set monthly limit), while Italian households paid 66 euro cents at the time of reporting, and the valley is self-sufficient for most of the year. But critics argue the ecological cost may be higher than previously thought. Small dams can block migrating fish, and in countries like Switzerland, more than 1,400 smaller plants together produce only about 10% of hydropower output. Experts suggest using them mainly as a last resort for isolated communities.",
+  "sentences": [
+    "Small hydropower plants have supplied remote Alpine communities for generations.",
+    "At the Furtalm, a mountain farm in South Tyrol in northern Italy, a tiny plant by a stream powers everything, from the milking machine to the kitchen, so electricity is basically free.",
+    "The region is one of Europe's hydropower centers: it produces more than 7,300 gigawatt hours a year, about 90% of its electricity, and around half is exported in summer.",
+    "Of roughly 1,000 plants, most are small or medium-sized.",
+    "Many of these plants belong to cooperatives.",
+    "The Pflersch cooperative has about 300 members who pay just 3.1 euro cents per kilowatt hour (up to a set monthly limit), while Italian households paid 66 euro cents at the time of reporting, and the valley is self-sufficient for most of the year.",
+    "But critics argue the ecological cost may be higher than previously thought.",
+    "Small dams can block migrating fish, and in countries like Switzerland, more than 1,400 smaller plants together produce only about 10% of hydropower output.",
+    "Experts suggest using them mainly as a last resort for isolated communities."
+  ],
+  "questions": [
+    {
+      "question": "What does the tiny hydropower plant power on Alexandra Larch's farm?",
+      "options": [
+        "The milking machine",
+        "The farm tractors",
+        "The heating system",
+        "The village school"
+      ],
+      "answer": "The milking machine"
+    },
+    {
+      "question": "Why do critics argue that small hydropower plants may have a higher ecological cost than previously thought?",
+      "options": [
+        "Their dams can block migrating fish.",
+        "They use too much electricity themselves.",
+        "They export most of their power in summer.",
+        "They can operate only during the winter."
+      ],
+      "answer": "Their dams can block migrating fish."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221129-the-alpine-villages-producing-their-own-power"
+}

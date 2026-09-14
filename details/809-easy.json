@@ -1,0 +1,33 @@
+{
+  "title": "The ethereal art of fog-catching",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Abel Cruz grew up near Cusco, Peru. As a boy, he walked more than an hour every day to get water. Then he and his father made canals from banana leaves to collect rain. Later, Cruz started to catch fog. Big nets on hills catch tiny drops of water from mist. Each net can collect between 200 and 400 liters of water a day. Cruz has helped put up more than 2,000 nets. They are in villages in Peru, Bolivia, Colombia, and Mexico. In the desert city of Lima, the air is dirty, so people cannot drink the fog water. They use it for crops and animals. In villages far from cities, the water is often clean enough to drink.",
+  "sentences": [
+    "Abel Cruz grew up near Cusco, Peru.",
+    "As a boy, he walked more than an hour every day to get water.",
+    "Then he and his father made canals from banana leaves to collect rain.",
+    "Later, Cruz started to catch fog.",
+    "Big nets on hills catch tiny drops of water from mist.",
+    "Each net can collect between 200 and 400 liters of water a day.",
+    "Cruz has helped put up more than 2,000 nets.",
+    "They are in villages in Peru, Bolivia, Colombia, and Mexico.",
+    "In the desert city of Lima, the air is dirty, so people cannot drink the fog water.",
+    "They use it for crops and animals.",
+    "In villages far from cities, the water is often clean enough to drink."
+  ],
+  "questions": [
+    {
+      "question": "How much water can one fog-catching net collect each day?",
+      "options": [
+        "Between 20 and 40 liters",
+        "Between 200 and 400 liters",
+        "Between 2,000 and 4,000 liters",
+        "More than 10,000 liters"
+      ],
+      "answer": "Between 200 and 400 liters"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20200221-how-fog-can-solve-water-shortage-from-climate-change-in-peru"
+}

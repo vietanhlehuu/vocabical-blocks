@@ -1,0 +1,43 @@
+{
+  "title": "The mystery viruses far worse than flu",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1485, a mysterious illness called the English Sweat arrived in London with the army of King Henry VII. Victims sweated heavily and often died within hours; the fatality rate reached up to 50%, and about 15,000 people died in six weeks. No one knows what caused it, but one leading theory points to a hantavirus, a virus family that usually infects rodents. The big worry today is that the next pandemic may come from an unknown pathogen, not from famous ones like flu or Ebola. Kevin Olival of the EcoHealth Alliance says a novel virus is quite likely to cause it. Even the World Health Organization now lists \"Disease X\" on its watch list. Scientist Amesh Adalja led a Johns Hopkins University study of what makes pathogens dangerous. Most pandemic pathogens are viruses, especially RNA viruses, which change quickly because they copy themselves without checking for mistakes. Viruses that spread through breathing are hardest to stop. Zoonotic viruses, which jump from animals to people, caused nearly every pandemic in history, including the 1918 flu, which killed between 50 and 100 million people. Olival estimates millions of unknown viruses may still be hiding in animals, so researchers are trying to figure out which ones could threaten humans.",
+  "sentences": [
+    "In 1485, a mysterious illness called the English Sweat arrived in London with the army of King Henry VII.",
+    "Victims sweated heavily and often died within hours; the fatality rate reached up to 50%, and about 15,000 people died in six weeks.",
+    "No one knows what caused it, but one leading theory points to a hantavirus, a virus family that usually infects rodents.",
+    "The big worry today is that the next pandemic may come from an unknown pathogen, not from famous ones like flu or Ebola.",
+    "Kevin Olival of the EcoHealth Alliance says a novel virus is quite likely to cause it.",
+    "Even the World Health Organization now lists \"Disease X\" on its watch list.",
+    "Scientist Amesh Adalja led a Johns Hopkins University study of what makes pathogens dangerous.",
+    "Most pandemic pathogens are viruses, especially RNA viruses, which change quickly because they copy themselves without checking for mistakes.",
+    "Viruses that spread through breathing are hardest to stop.",
+    "Zoonotic viruses, which jump from animals to people, caused nearly every pandemic in history, including the 1918 flu, which killed between 50 and 100 million people.",
+    "Olival estimates millions of unknown viruses may still be hiding in animals, so researchers are trying to figure out which ones could threaten humans."
+  ],
+  "questions": [
+    {
+      "question": "What happened when the English Sweat came to London in 1485?",
+      "options": [
+        "It killed 15,000 people in six weeks.",
+        "Scientists quickly found that it was caused by flu.",
+        "It affected only rats and mice.",
+        "It spread across the world in a few hours."
+      ],
+      "answer": "It killed 15,000 people in six weeks."
+    },
+    {
+      "question": "Why are RNA viruses especially concerning as possible pandemic pathogens?",
+      "options": [
+        "They change quickly because they copy themselves without checking for mistakes.",
+        "They can infect only rodents and cannot infect people.",
+        "They are the only pathogens that spread through breathing.",
+        "They have already caused every pandemic in history."
+      ],
+      "answer": "They change quickly because they copy themselves without checking for mistakes."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181101-the-mystery-viruses-far-worse-than-flu"
+}

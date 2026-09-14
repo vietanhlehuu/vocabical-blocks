@@ -1,0 +1,55 @@
+{
+  "title": "What happens to your brain in space?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Spaceflight reshapes the human body in ways scientists have documented for some 70 years: without gravity, weight-bearing bones and working muscles waste away, fluids pool in the upper body, and even the heart changes. Astronauts on the International Space Station typically spend two hours a day in the gym, yet after six months in orbit they are still carried out of their returning spacecraft on stretchers, and it can take up to four years for their bones to recover. What zero gravity does to the brain has received far less attention — and, according to a new study, that gap could become a serious problem for missions beyond the Moon. Researchers at Birkbeck, University of London, publishing in Frontiers in Psychology and sharing their findings exclusively with the BBC, pooled data from 15 brain imaging studies involving some 377 participants, including astronauts and volunteers in Earth-based simulations such as bedrest studies. Lead author Elisa Raffaella Ferrè describes the result as \"a beautiful neuroplasticity\": both structural and functional alterations appear in a cluster of areas governing movement, balance, and body awareness, with changes also seen in the operculum, where multisensory signals converge. The brain, Ferrè argues, is built on gravity detection — she calls it the first signal a developing fetus receives — so it rewires itself when gravity disappears. Adaptation is clearly useful; without it, astronauts would face constant trouble moving, and the Apollo footage shows how poorly their balance and locomotion worked on the lunar surface. But recalibration takes time and resources. That lag is mostly harmless on the space station, where crew members are simply clumsy for a while and get help when they come home. A Mars mission is another matter: after roughly eight months in microgravity, a crew so well adapted to weightlessness might struggle to climb out of their craft under Martian gravity, roughly one-third of Earth's, while making landing decisions without real-time contact with Earth. \"You can have an amazing rocket, but if you're not able to pilot it... there might be trouble,\" Ferrè warns. A centrifuge-equipped spacecraft would counteract bone, muscle, and brain changes, but Esa flight surgeon Alessandro Alcibiade notes that \"mass is money\" in space. Ferrè is instead developing techniques that use small electrical currents to stimulate the brain's gravity-sensing areas — and she sees the research as a window onto the brain that Earth itself cannot offer.",
+  "sentences": [
+    "Spaceflight reshapes the human body in ways scientists have documented for some 70 years: without gravity, weight-bearing bones and working muscles waste away, fluids pool in the upper body, and even the heart changes.",
+    "Astronauts on the International Space Station typically spend two hours a day in the gym, yet after six months in orbit they are still carried out of their returning spacecraft on stretchers, and it can take up to four years for their bones to recover.",
+    "What zero gravity does to the brain has received far less attention — and, according to a new study, that gap could become a serious problem for missions beyond the Moon.",
+    "Researchers at Birkbeck, University of London, publishing in Frontiers in Psychology and sharing their findings exclusively with the BBC, pooled data from 15 brain imaging studies involving some 377 participants, including astronauts and volunteers in Earth-based simulations such as bedrest studies.",
+    "Lead author Elisa Raffaella Ferrè describes the result as \"a beautiful neuroplasticity\": both structural and functional alterations appear in a cluster of areas governing movement, balance, and body awareness, with changes also seen in the operculum, where multisensory signals converge.",
+    "The brain, Ferrè argues, is built on gravity detection — she calls it the first signal a developing fetus receives — so it rewires itself when gravity disappears.",
+    "Adaptation is clearly useful; without it, astronauts would face constant trouble moving, and the Apollo footage shows how poorly their balance and locomotion worked on the lunar surface.",
+    "But recalibration takes time and resources.",
+    "That lag is mostly harmless on the space station, where crew members are simply clumsy for a while and get help when they come home.",
+    "A Mars mission is another matter: after roughly eight months in microgravity, a crew so well adapted to weightlessness might struggle to climb out of their craft under Martian gravity, roughly one-third of Earth's, while making landing decisions without real-time contact with Earth.",
+    "\"You can have an amazing rocket, but if you're not able to pilot it... there might be trouble,\" Ferrè warns.",
+    "A centrifuge-equipped spacecraft would counteract bone, muscle, and brain changes, but Esa flight surgeon Alessandro Alcibiade notes that \"mass is money\" in space.",
+    "Ferrè is instead developing techniques that use small electrical currents to stimulate the brain's gravity-sensing areas — and she sees the research as a window onto the brain that Earth itself cannot offer."
+  ],
+  "questions": [
+    {
+      "question": "What happens to astronauts after six months in space?",
+      "options": [
+        "They may leave their spacecraft on stretchers.",
+        "They become stronger without exercise.",
+        "They return to normal immediately.",
+        "They stop losing calcium after one day."
+      ],
+      "answer": "They may leave their spacecraft on stretchers."
+    },
+    {
+      "question": "Why could walking out of a spacecraft on Mars be difficult after about eight months in microgravity?",
+      "options": [
+        "The brain must adjust from microgravity to Martian gravity, which is about one-third of Earth's.",
+        "Mars has no gravity, so astronauts cannot stand there.",
+        "Exercise on the space station makes astronauts unable to move on Mars.",
+        "The spacecraft's spinning system makes Martian gravity much stronger than Earth's."
+      ],
+      "answer": "The brain must adjust from microgravity to Martian gravity, which is about one-third of Earth's."
+    },
+    {
+      "question": "Why is the brain's slow adjustment to weightlessness mostly harmless on the space station but potentially dangerous on a Mars mission?",
+      "options": [
+        "Station crews can receive help while recovering, but Mars crews may need to move and make landing decisions quickly without real-time help from Earth.",
+        "Station crews experience Earth's gravity every day, while Mars crews never experience gravity.",
+        "Mars missions are dangerous only because astronauts exercise less than station crews.",
+        "The brain changes on the station are permanent, but they disappear as soon as a crew reaches Mars."
+      ],
+      "answer": "Station crews can receive help while recovering, but Mars crews may need to move and make landing decisions quickly without real-time help from Earth."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260707-what-happens-to-your-brain-in-space"
+}

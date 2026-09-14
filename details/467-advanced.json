@@ -1,0 +1,54 @@
+{
+  "title": "How did time begin, and how will it end?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cosmologists broadly agree the Universe began 13.8 billion years ago in the Big Bang, when everything was compressed into an infinitely tiny singularity before expanding astonishingly fast. Asking what came before strikes most physicists as meaningless — astrophysicist Emma Osborne puts it simply: time started when the Universe did, an idea quantum physicist Vlatko Vedral traces back to Thomas Aquinas. Yet the earliest moments remain \"very much an open book\": infinities break our theories, leading some physicists like Barak Shoshany to argue singularities don't really exist but merely signal a theory that's no longer valid. Dark matter and dark energy also defy any assumptions about early-universe behavior. Some researchers even imagine our Big Bang unfolding inside a broader super-universe. What does seem clear is that time flows one way, and many physicists suspect its arrow emerges from ever-increasing entropy rather than being fundamental. But Vlatko Vedral objects that there's no evidence the Universe began in a low-entropy state — the cosmic microwave background looks \"highly entropic if anything.\" Philosopher Emily Adlam favors questioning the whole explanatory paradigm: perhaps the Universe fixes all of history at once, sudoku-style, so past, present, and future are equally fixed. As for endings, the Big Crunch now seems implausible because evidence has accumulated since the 1990s that the expansion of the Universe is speeding up, and few take the Big Rip seriously. Vacuum decay — a bubble of altered physics expanding at roughly light speed — remains theoretical and trillions of years off, though cosmologist Katie Mack admits it's random and unpredictable. The most widely accepted scenario is the heat death: galaxies drift apart, stars go dark, entropy maxes out, and the arrow of time dissolves into something no longer meaningful. Adlam argues an underlying linear structure might persist, though no conscious beings would remain to experience it.",
+  "sentences": [
+    "Cosmologists broadly agree the Universe began 13.8 billion years ago in the Big Bang, when everything was compressed into an infinitely tiny singularity before expanding astonishingly fast.",
+    "Asking what came before strikes most physicists as meaningless — astrophysicist Emma Osborne puts it simply: time started when the Universe did, an idea quantum physicist Vlatko Vedral traces back to Thomas Aquinas.",
+    "Yet the earliest moments remain \"very much an open book\": infinities break our theories, leading some physicists like Barak Shoshany to argue singularities don't really exist but merely signal a theory that's no longer valid.",
+    "Dark matter and dark energy also defy any assumptions about early-universe behavior.",
+    "Some researchers even imagine our Big Bang unfolding inside a broader super-universe.",
+    "What does seem clear is that time flows one way, and many physicists suspect its arrow emerges from ever-increasing entropy rather than being fundamental.",
+    "But Vlatko Vedral objects that there's no evidence the Universe began in a low-entropy state — the cosmic microwave background looks \"highly entropic if anything.\"",
+    "Philosopher Emily Adlam favors questioning the whole explanatory paradigm: perhaps the Universe fixes all of history at once, sudoku-style, so past, present, and future are equally fixed.",
+    "As for endings, the Big Crunch now seems implausible because evidence has accumulated since the 1990s that the expansion of the Universe is speeding up, and few take the Big Rip seriously.",
+    "Vacuum decay — a bubble of altered physics expanding at roughly light speed — remains theoretical and trillions of years off, though cosmologist Katie Mack admits it's random and unpredictable.",
+    "The most widely accepted scenario is the heat death: galaxies drift apart, stars go dark, entropy maxes out, and the arrow of time dissolves into something no longer meaningful.",
+    "Adlam argues an underlying linear structure might persist, though no conscious beings would remain to experience it."
+  ],
+  "questions": [
+    {
+      "question": "What do most scientists say about what came before the Big Bang?",
+      "options": [
+        "The question has no answer because time began with the Universe.",
+        "The Universe was already very large and full of stars.",
+        "Time moved backward before the Universe began.",
+        "Scientists know that another Universe existed before it."
+      ],
+      "answer": "The question has no answer because time began with the Universe."
+    },
+    {
+      "question": "What problem do scientists face when they explain the one-way direction of time using entropy?",
+      "options": [
+        "They have no evidence that the Universe began in a low-entropy state.",
+        "They have proved that entropy stopped increasing after the Big Bang.",
+        "They know that entropy measures the speed of light instead of disorder.",
+        "They have found that time changes direction whenever galaxies spread apart."
+      ],
+      "answer": "They have no evidence that the Universe began in a low-entropy state."
+    },
+    {
+      "question": "Which statement best captures the heat-death scenario and Emily Adlam's qualification about the fate of time?",
+      "options": [
+        "Galaxies drift apart and stars go dark; the arrow of time loses meaning, though a linear structure may persist without observers.",
+        "Galaxies reunite in a Big Crunch; the arrow of time becomes clearer, allowing conscious beings to keep observing it.",
+        "Vacuum decay destroys everything within years; its unpredictable bubble proves that time has several fundamental directions.",
+        "Entropy decreases while stars keep shining, so conscious beings experience a stable, meaningful arrow of time indefinitely."
+      ],
+      "answer": "Galaxies drift apart and stars go dark; the arrow of time loses meaning, though a linear structure may persist without observers."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231115-how-did-time-begin-and-how-will-it-end"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Can we heat buildings without burning fossil fuels?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most homes today use gas or wood to stay warm. Burning these fuels puts carbon dioxide into the air and helps make the planet warmer. In Brussels, a water company found a surprising helper: the sewers. The dirty water under the streets stays at 12-15C, even in winter. Olivier Broers works for the water company. He made a plastic pipe. It takes this heat out of the sewer. A machine called a heat pump makes it hot enough for homes. He says 20km of pipes could save 26,000 tonnes of CO2 a year. Other ideas help too. Thick walls keep the heat inside, and special windows and balconies catch warm sunlight.",
+  "sentences": [
+    "Most homes today use gas or wood to stay warm.",
+    "Burning these fuels puts carbon dioxide into the air and helps make the planet warmer.",
+    "In Brussels, a water company found a surprising helper: the sewers.",
+    "The dirty water under the streets stays at 12-15C, even in winter.",
+    "Olivier Broers works for the water company.",
+    "He made a plastic pipe.",
+    "It takes this heat out of the sewer.",
+    "A machine called a heat pump makes it hot enough for homes.",
+    "He says 20km of pipes could save 26,000 tonnes of CO2 a year.",
+    "Other ideas help too.",
+    "Thick walls keep the heat inside, and special windows and balconies catch warm sunlight."
+  ],
+  "questions": [
+    {
+      "question": "What does the pipe take from the sewer?",
+      "options": [
+        "Heat",
+        "Fresh water",
+        "Carbon dioxide",
+        "Sunlight"
+      ],
+      "answer": "Heat"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20200204-what-is-the-most-sustainable-way-to-heat-homes"
+}

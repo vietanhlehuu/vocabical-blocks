@@ -1,0 +1,41 @@
+{
+  "title": "The hydrogen revolution in the skies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In late summer 2020, a six-seater plane powered by hydrogen flew for the first time at Cranfield airport in the UK. The California-based start-up ZeroAvia developed it with partners, and everything worked perfectly. Aviation is hard to electrify: before the pandemic, commercial flights produced about 2.5% of global carbon dioxide emissions, more than Germany's share. Emissions per passenger have fallen more than 50% since 1990, but growing traffic has canceled out those gains, and passenger numbers could reach 10 billion a year by 2050. Hydrogen looks promising because its only waste product is water, and it carries three times more energy per unit of mass than jet fuel. ZeroAvia plans commercial flights with up to 20 passengers as early as 2023, and 80-seat planes flying 500 nautical miles (926km) by 2026. Airbus also has three hydrogen concept aircraft that could be ready by 2035. But critics point to real problems: liquid hydrogen needs tanks four times larger than jet fuel tanks, airports would need new infrastructure, and only about 1% of today's hydrogen is made cleanly with renewable power. Instead, many in the industry back sustainable aviation fuels, which can be dropped into existing planes without redesign.",
+  "sentences": [
+    "In late summer 2020, a six-seater plane powered by hydrogen flew for the first time at Cranfield airport in the UK.",
+    "The California-based start-up ZeroAvia developed it with partners, and everything worked perfectly.",
+    "Aviation is hard to electrify: before the pandemic, commercial flights produced about 2.5% of global carbon dioxide emissions, more than Germany's share.",
+    "Emissions per passenger have fallen more than 50% since 1990, but growing traffic has canceled out those gains, and passenger numbers could reach 10 billion a year by 2050.",
+    "Hydrogen looks promising because its only waste product is water, and it carries three times more energy per unit of mass than jet fuel.",
+    "ZeroAvia plans commercial flights with up to 20 passengers as early as 2023, and 80-seat planes flying 500 nautical miles (926km) by 2026.",
+    "Airbus also has three hydrogen concept aircraft that could be ready by 2035.",
+    "But critics point to real problems: liquid hydrogen needs tanks four times larger than jet fuel tanks, airports would need new infrastructure, and only about 1% of today's hydrogen is made cleanly with renewable power.",
+    "Instead, many in the industry back sustainable aviation fuels, which can be dropped into existing planes without redesign."
+  ],
+  "questions": [
+    {
+      "question": "Which company built the small hydrogen-powered plane?",
+      "options": [
+        "ZeroAvia",
+        "Airbus",
+        "Boeing",
+        "Rolls-Royce"
+      ],
+      "answer": "ZeroAvia"
+    },
+    {
+      "question": "Why have improvements in emissions per passenger not reduced aviation's overall emissions?",
+      "options": [
+        "Growing passenger traffic canceled out the efficiency gains.",
+        "Planes began using more carbon-intensive jet fuel.",
+        "Hydrogen-powered planes produced more waste than expected.",
+        "Airports stopped measuring emissions per passenger."
+      ],
+      "answer": "Growing passenger traffic canceled out the efficiency gains."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210401-the-worlds-first-commercial-hydrogen-plane"
+}

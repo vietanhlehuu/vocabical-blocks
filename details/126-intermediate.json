@@ -1,0 +1,42 @@
+{
+  "title": "Have you got what it takes to go to the Moon?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa is getting ready to send astronauts back to the Moon. Victor Glover, who will pilot Artemis II, says space is harder than it looks. He and three crewmates will spend 10 days in a small Orion capsule with limited water and food, and no resupply ships. Even simple things like using the bathroom wake up the whole crew. Future missions plan to build a base near the Moon's South Pole, where nights last two weeks and the surface has dust, extreme temperatures, and radiation. Choosing the right astronauts is difficult because they must be good at everything, not just one thing, says Sergi Vaquer Araujo of the European Space Agency. Today's astronauts do not need to be as fit as those from the 1950s, but conditions like asthma or heart problems can disqualify them. Teamwork matters most now; during Esa selection, candidates sometimes had to lose for the team to win. British surgeon Nina Purvis spent a winter at the Concordia station in Antarctica with 12 other people, where temperatures reach around -80C (-112F), testing how isolated crews stay mentally healthy. Two young Danish designers also lived 60 days in a tiny prototype Moon habitat in Greenland.",
+  "sentences": [
+    "Nasa is getting ready to send astronauts back to the Moon.",
+    "Victor Glover, who will pilot Artemis II, says space is harder than it looks.",
+    "He and three crewmates will spend 10 days in a small Orion capsule with limited water and food, and no resupply ships.",
+    "Even simple things like using the bathroom wake up the whole crew.",
+    "Future missions plan to build a base near the Moon's South Pole, where nights last two weeks and the surface has dust, extreme temperatures, and radiation.",
+    "Choosing the right astronauts is difficult because they must be good at everything, not just one thing, says Sergi Vaquer Araujo of the European Space Agency.",
+    "Today's astronauts do not need to be as fit as those from the 1950s, but conditions like asthma or heart problems can disqualify them.",
+    "Teamwork matters most now; during Esa selection, candidates sometimes had to lose for the team to win.",
+    "British surgeon Nina Purvis spent a winter at the Concordia station in Antarctica with 12 other people, where temperatures reach around -80C (-112F), testing how isolated crews stay mentally healthy.",
+    "Two young Danish designers also lived 60 days in a tiny prototype Moon habitat in Greenland."
+  ],
+  "questions": [
+    {
+      "question": "Who will pilot Artemis II?",
+      "options": [
+        "Victor Glover",
+        "Nina Purvis",
+        "Sergi Vaquer Araujo",
+        "Sebastian Aristotelis"
+      ],
+      "answer": "Victor Glover"
+    },
+    {
+      "question": "Why is choosing astronauts difficult for space agencies today?",
+      "options": [
+        "Astronauts must be good at many things, including teamwork.",
+        "Astronauts must have experience living on the Moon.",
+        "Astronauts must be more physically fit than all 1950s astronauts.",
+        "Astronauts must work alone without help from a team."
+      ],
+      "answer": "Astronauts must be good at many things, including teamwork."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260202-the-skills-that-could-take-you-to-the-moon"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "The menu tweaks that lower diners' emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At Wahaca, a popular chain of Mexican restaurants in the UK, every dish on the menu carries two labels: calories and a carbon footprint. The chain didn't welcome the UK rule requiring businesses with more than 250 staff to print calorie counts—co-founder Thomasina Miers once called calories a blunt tool—but she saw a chance to talk about carbon instead. Working with the Swedish startup Klimato, Wahaca now tags dishes as low carbon (0.6kg of CO2e or less, like a sweet potato burrito at 0.46kg), medium (between 0.6kg and 1.6kg), or high (a chargrilled steak burrito hits 3.04kg). The stakes are considerable: global food production accounts for 35% of human-caused greenhouse gas emissions, with animal-based foods contributing 57% yet supplying only 20% of the world's calories. The UK's Climate Change Committee recommends cutting meat and dairy consumption 20% by 2030, rising to 35% for meat by 2050. A growing body of research suggests such labels actually change what people order. Psychologists at the Julius-Maximilian University of Würzburg found that making low-emission dishes the default cut CO2e per dish by an average of 500g—almost a third—while carbon labels alone reduced emissions by 200g, or 13.5%. A World Resources Institute study of 6,000 Americans found that messages inviting diners to \"join a growing movement\" roughly doubled vegetarian orders. Still, experts urge caution. Anne Bordier of WRI says bare figures are \"quite meaningless\" without motivating messages, and terms like \"vegan\" can put people off—better to talk about flavor. With some 120 eco-labels already competing, Oxford researcher Michael Clark wants regulation and a single unified metric; no country mandates environmental food labeling yet, though France is developing Eco-Score. He also warns against letting carbon crowd out water, land, and biodiversity: wild-caught fisheries use little land but drag weighted nets across the seafloor. Miers agrees labels tell only part of the story. \"It's not about telling people what they can or can't eat.\"",
+  "sentences": [
+    "At Wahaca, a popular chain of Mexican restaurants in the UK, every dish on the menu carries two labels: calories and a carbon footprint.",
+    "The chain didn't welcome the UK rule requiring businesses with more than 250 staff to print calorie counts—co-founder Thomasina Miers once called calories a blunt tool—but she saw a chance to talk about carbon instead.",
+    "Working with the Swedish startup Klimato, Wahaca now tags dishes as low carbon (0.6kg of CO2e or less, like a sweet potato burrito at 0.46kg), medium (between 0.6kg and 1.6kg), or high (a chargrilled steak burrito hits 3.04kg).",
+    "The stakes are considerable: global food production accounts for 35% of human-caused greenhouse gas emissions, with animal-based foods contributing 57% yet supplying only 20% of the world's calories.",
+    "The UK's Climate Change Committee recommends cutting meat and dairy consumption 20% by 2030, rising to 35% for meat by 2050.",
+    "A growing body of research suggests such labels actually change what people order.",
+    "Psychologists at the Julius-Maximilian University of Würzburg found that making low-emission dishes the default cut CO2e per dish by an average of 500g—almost a third—while carbon labels alone reduced emissions by 200g, or 13.5%.",
+    "A World Resources Institute study of 6,000 Americans found that messages inviting diners to \"join a growing movement\" roughly doubled vegetarian orders.",
+    "Still, experts urge caution.",
+    "Anne Bordier of WRI says bare figures are \"quite meaningless\" without motivating messages, and terms like \"vegan\" can put people off—better to talk about flavor.",
+    "With some 120 eco-labels already competing, Oxford researcher Michael Clark wants regulation and a single unified metric; no country mandates environmental food labeling yet, though France is developing Eco-Score.",
+    "He also warns against letting carbon crowd out water, land, and biodiversity: wild-caught fisheries use little land but drag weighted nets across the seafloor.",
+    "Miers agrees labels tell only part of the story.",
+    "\"It's not about telling people what they can or can't eat.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened when low-carbon dishes were the normal choice on some menus?",
+      "options": [
+        "Carbon pollution fell by almost one third.",
+        "Carbon pollution doubled.",
+        "The number of calories in each dish fell by one third.",
+        "People stopped ordering animal-based foods completely."
+      ],
+      "answer": "Carbon pollution fell by almost one third."
+    },
+    {
+      "question": "According to the carbon-label system used by Wahaca, how is a dish with between 0.6kg and 1.6kg of CO2e classified?",
+      "options": [
+        "Low carbon",
+        "Medium",
+        "High carbon",
+        "No carbon rating"
+      ],
+      "answer": "Medium"
+    },
+    {
+      "question": "What combination best reflects the experts’ caution about carbon labels in the advanced summary?",
+      "options": [
+        "Labels can change some orders, but figures may need motivating messages and should not hide water, land, or biodiversity impacts.",
+        "Labels can change all orders, so figures need no explanation and other environmental impacts do not matter.",
+        "Labels work only when they replace calorie counts, use the word vegan, and tell diners what they must avoid.",
+        "Labels rarely change orders, so motivating messages and common environmental measures are unnecessary."
+      ],
+      "answer": "Labels can change some orders, but figures may need motivating messages and should not hide water, land, or biodiversity impacts."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221121-the-menu-tweaks-that-lower-diners-emissions"
+}

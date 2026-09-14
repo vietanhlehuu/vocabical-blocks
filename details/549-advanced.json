@@ -1,0 +1,52 @@
+{
+  "title": "How do fish survive in the deep ocean?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists last week filmed what is now the deepest fish ever documented: an unknown snailfish from the genus Pseudoliparis, captured by an autonomous camera swimming at 8,336m (27,349ft) in the Izu-Ogasawara trench, southeast of Japan. Alan Jamieson, a marine biologist at the University of Western Australia, identified the fish. The previous record was the Mariana snailfish, recorded at 8,178m (26,831ft) in the Mariana Trench between Japan and Papua New Guinea. These depths belong to the hadal zone - named for Hades, the Greek god of the underworld - which stretches from 6 to 11km down and combines total darkness, crushing pressure, and near-freezing cold. At the bottom of the Mariana Trench the pressure hits 1,086 bars, which researcher Abbie Chapman compares to 100 elephants standing on your head. Scientists once assumed such conditions ruled out life entirely, but that view collapsed in 1977 when a US research team dropped a remotely operated vehicle 8,000ft into the Pacific and found hydrothermal vents teeming with creatures - up to 600 never-before-seen species since, including a snail with iron armor and a hairy-chested crab nicknamed The Hoff. Survival comes down to cellular adaptation. Piezolyte molecules keep membranes and proteins from being crushed, and TMAO levels rise with depth; University of Leeds researchers found in 2022 that TMAO forms strong hydrogen bonds with water, acting like an anchor point within the water network. Deep-sea fish also lack swim bladders, which would rupture under the pressure difference, and instead of photosynthesis they run on chemosynthesis, living off chemicals seeping from the sea floor. Some, like Mexican cavefish, even grow larger red blood cells packed with hemoglobin to cope with low oxygen.",
+  "sentences": [
+    "Scientists last week filmed what is now the deepest fish ever documented: an unknown snailfish from the genus Pseudoliparis, captured by an autonomous camera swimming at 8,336m (27,349ft) in the Izu-Ogasawara trench, southeast of Japan.",
+    "Alan Jamieson, a marine biologist at the University of Western Australia, identified the fish.",
+    "The previous record was the Mariana snailfish, recorded at 8,178m (26,831ft) in the Mariana Trench between Japan and Papua New Guinea.",
+    "These depths belong to the hadal zone - named for Hades, the Greek god of the underworld - which stretches from 6 to 11km down and combines total darkness, crushing pressure, and near-freezing cold.",
+    "At the bottom of the Mariana Trench the pressure hits 1,086 bars, which researcher Abbie Chapman compares to 100 elephants standing on your head.",
+    "Scientists once assumed such conditions ruled out life entirely, but that view collapsed in 1977 when a US research team dropped a remotely operated vehicle 8,000ft into the Pacific and found hydrothermal vents teeming with creatures - up to 600 never-before-seen species since, including a snail with iron armor and a hairy-chested crab nicknamed The Hoff.",
+    "Survival comes down to cellular adaptation.",
+    "Piezolyte molecules keep membranes and proteins from being crushed, and TMAO levels rise with depth; University of Leeds researchers found in 2022 that TMAO forms strong hydrogen bonds with water, acting like an anchor point within the water network.",
+    "Deep-sea fish also lack swim bladders, which would rupture under the pressure difference, and instead of photosynthesis they run on chemosynthesis, living off chemicals seeping from the sea floor.",
+    "Some, like Mexican cavefish, even grow larger red blood cells packed with hemoglobin to cope with low oxygen."
+  ],
+  "questions": [
+    {
+      "question": "What was the deepest fish ever recorded?",
+      "options": [
+        "An unknown snailfish",
+        "Another snailfish seen at 8,178m",
+        "One of the 600 new species",
+        "A scientist named Alan Jamieson"
+      ],
+      "answer": "An unknown snailfish"
+    },
+    {
+      "question": "Why do piezolyte molecules help deep-sea animals survive in the deepest ocean zone?",
+      "options": [
+        "They keep cells and proteins from being crushed.",
+        "They create sunlight for photosynthesis.",
+        "They make the ocean water warmer.",
+        "They help animals rise quickly to the surface."
+      ],
+      "answer": "They keep cells and proteins from being crushed."
+    },
+    {
+      "question": "Which combination best summarizes the cellular, structural, and energy adaptations described for deep-sea animals living under extreme pressure and without sunlight?",
+      "options": [
+        "Piezolytes and rising TMAO protect cells, missing swim bladders avoid rupture, chemosynthesis provides energy, and some fish enlarge red blood cells.",
+        "Photosynthesis provides energy, swim bladders withstand the pressure, and larger eyes produce oxygen for fish living in darkness.",
+        "Thick scales resist the pressure, warm water prevents freezing, and sunlight supplies food throughout the deepest zone.",
+        "Iron armor protects all deep-sea species, air breathing supplies oxygen, and swim bladders help fish control their depth."
+      ],
+      "answer": "Piezolytes and rising TMAO protect cells, missing swim bladders avoid rupture, chemosynthesis provides energy, and some fish enlarge red blood cells."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230404-how-do-animals-survive-in-the-deep-ocean"
+}

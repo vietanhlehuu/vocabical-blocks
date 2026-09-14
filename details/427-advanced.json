@@ -1,0 +1,54 @@
+{
+  "title": "The far-reaching impacts of wildfire smoke – and how to protect yourself",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wildfire smoke is quietly reshaping what it means to breathe clean air, and not just for people who live near forests. According to the World Health Organization, all but 1% of humanity now inhales air that exceeds safe pollutant limits, and the problem is getting worse in some places even as policy cleans it up elsewhere. A First Street Foundation report found that more than 25% of Americans already experience unhealthy air days; by 2050 that exposure is set to rise by more than half, with the worst hazardous days jumping 27%. Wildfire smoke is a major culprit. One study found PM2.5 from smoke climbed by up to five micrograms per cubic meter across the western US in a decade, enough, the authors wrote, to reverse decades of policy-driven gains. Fires can hurl plumes 14 miles (23km) into the stratosphere, letting smoke cross oceans; in 2020, Siberian peat fires released record pollution including mercury. The smoke itself grows nastier as it ages: toxicity doubles within hours of emission and can peak at four times that of ordinary particulates, so even heavily diluted, oxidized smoke far from the flames may harm health, as atmospheric chemist Athanasios Nenes notes. Beyond the lungs, growing but still-debated evidence ties PM2.5 to impaired judgment, poorer school results, obesity (children in the most polluted areas are more than twice as likely to be considered obese), and possibly a fifth of the global burden of type 2 diabetes. Pollution may also erode smell itself, wearing away nerves in the olfactory bulbs. Crucially, the burden falls unevenly: confounding factors complicate the mental-health picture, but an estimated 716 million of the world's lowest-income people live amid unsafe air, and in the US black and minority groups face greater exposure than non-Hispanic white people. Fixes exist: cleaner transport and cooking, rapid fossil-fuel cuts, wildfire prevention. But pristine air, like that at Cape Grim or Ny-Ålesund, remains out of reach for the other 99% of us.",
+  "sentences": [
+    "Wildfire smoke is quietly reshaping what it means to breathe clean air, and not just for people who live near forests.",
+    "According to the World Health Organization, all but 1% of humanity now inhales air that exceeds safe pollutant limits, and the problem is getting worse in some places even as policy cleans it up elsewhere.",
+    "A First Street Foundation report found that more than 25% of Americans already experience unhealthy air days; by 2050 that exposure is set to rise by more than half, with the worst hazardous days jumping 27%.",
+    "Wildfire smoke is a major culprit.",
+    "One study found PM2.5 from smoke climbed by up to five micrograms per cubic meter across the western US in a decade, enough, the authors wrote, to reverse decades of policy-driven gains.",
+    "Fires can hurl plumes 14 miles (23km) into the stratosphere, letting smoke cross oceans; in 2020, Siberian peat fires released record pollution including mercury.",
+    "The smoke itself grows nastier as it ages: toxicity doubles within hours of emission and can peak at four times that of ordinary particulates, so even heavily diluted, oxidized smoke far from the flames may harm health, as atmospheric chemist Athanasios Nenes notes.",
+    "Beyond the lungs, growing but still-debated evidence ties PM2.5 to impaired judgment, poorer school results, obesity (children in the most polluted areas are more than twice as likely to be considered obese), and possibly a fifth of the global burden of type 2 diabetes.",
+    "Pollution may also erode smell itself, wearing away nerves in the olfactory bulbs.",
+    "Crucially, the burden falls unevenly: confounding factors complicate the mental-health picture, but an estimated 716 million of the world's lowest-income people live amid unsafe air, and in the US black and minority groups face greater exposure than non-Hispanic white people.",
+    "Fixes exist: cleaner transport and cooking, rapid fossil-fuel cuts, wildfire prevention.",
+    "But pristine air, like that at Cape Grim or Ny-Ålesund, remains out of reach for the other 99% of us."
+  ],
+  "questions": [
+    {
+      "question": "What part of the body can wildfire smoke hurt?",
+      "options": [
+        "The lungs",
+        "The bones",
+        "The teeth",
+        "The skin"
+      ],
+      "answer": "The lungs"
+    },
+    {
+      "question": "Why is wildfire smoke especially dangerous to the lungs, according to the summary?",
+      "options": [
+        "Its particles are toxic to immune cells in the lungs",
+        "It contains more oxygen than ordinary air",
+        "Its particles are harmless to immune cells in the lungs",
+        "It stays only near the wildfire and cannot travel far"
+      ],
+      "answer": "Its particles are toxic to immune cells in the lungs"
+    },
+    {
+      "question": "What does the summary imply about wildfire smoke that travels far from the flames, even after it has become diluted and changed over time?",
+      "options": [
+        "Even diluted, aged smoke may still harm health because its toxicity can increase",
+        "Smoke becomes completely harmless as soon as it crosses an ocean",
+        "Only people living within one mile of the flames can be affected",
+        "Smoke far from the flames contains no particles from the wildfire"
+      ],
+      "answer": "Even diluted, aged smoke may still harm health because its toxicity can increase"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240213-unhealthy-air-how-pollution-changes-your-body-and-mind"
+}

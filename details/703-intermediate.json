@@ -1,0 +1,44 @@
+{
+  "title": "The argument for switching off lights at night",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every year, huge numbers of birds die after flying into brightly lit buildings. In Philadelphia on the morning of October 2, 2020, Stephen Maciejewski, a volunteer with Audubon Pennsylvania, collected around 400 dead birds — usually he expects only 20. Migrating birds were already flying low in low cloud, fog, and rain; the city lights drew them into glass towers. About 1,500 birds died that night, and pictures of the colorful birds on the streets spread around the world. The event led to \"Lights Out Philly\": building owners agreed to turn off or dim lights between midnight and 06:00 during key migration periods, joining 39 similar programs across the US. An estimated 100 million to one billion birds die every year in the US from hitting buildings. But birds are not the only victims. Behavioral ecologist Brett Seymoure says light pollution masks a vital natural signal. Artificial light also confuses insects, turtles, fish, and bats, and it disturbs human sleep. There is hope, though. Researchers found that dimming a Chicago building cut bird deaths by about 60%. Cities are acting as well: France's outdoor lighting laws led to a 6% drop in light pollution, and Tucson, Arizona has saved more than $2m a year since switching to dimmable LED street lights.",
+  "sentences": [
+    "Every year, huge numbers of birds die after flying into brightly lit buildings.",
+    "In Philadelphia on the morning of October 2, 2020, Stephen Maciejewski, a volunteer with Audubon Pennsylvania, collected around 400 dead birds — usually he expects only 20.",
+    "Migrating birds were already flying low in low cloud, fog, and rain; the city lights drew them into glass towers.",
+    "About 1,500 birds died that night, and pictures of the colorful birds on the streets spread around the world.",
+    "The event led to \"Lights Out Philly\": building owners agreed to turn off or dim lights between midnight and 06:00 during key migration periods, joining 39 similar programs across the US.",
+    "An estimated 100 million to one billion birds die every year in the US from hitting buildings.",
+    "But birds are not the only victims.",
+    "Behavioral ecologist Brett Seymoure says light pollution masks a vital natural signal.",
+    "Artificial light also confuses insects, turtles, fish, and bats, and it disturbs human sleep.",
+    "There is hope, though.",
+    "Researchers found that dimming a Chicago building cut bird deaths by about 60%.",
+    "Cities are acting as well: France's outdoor lighting laws led to a 6% drop in light pollution, and Tucson, Arizona has saved more than $2m a year since switching to dimmable LED street lights."
+  ],
+  "questions": [
+    {
+      "question": "What time do Philadelphia buildings turn off or lower their lights during bird migration?",
+      "options": [
+        "From 18:00 to midnight",
+        "From midnight to 06:00",
+        "From 06:00 to noon",
+        "All day and all night"
+      ],
+      "answer": "From midnight to 06:00"
+    },
+    {
+      "question": "Why were migrating birds especially likely to hit glass towers in Philadelphia on October 2, 2020?",
+      "options": [
+        "They were flying low in low clouds, fog, and rain, while city lights drew them toward the glass towers.",
+        "They were following bright flowers growing on the roofs of the towers.",
+        "They were escaping from insects that were living inside the glass buildings.",
+        "They could not find enough food because the buildings had turned off their lights."
+      ],
+      "answer": "They were flying low in low clouds, fog, and rain, while city lights drew them toward the glass towers."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210719-why-light-pollution-is-harming-our-wildlife"
+}

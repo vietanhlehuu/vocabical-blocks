@@ -1,0 +1,41 @@
+{
+  "title": "Sit-to-stand: The simple test that reveals how you're ageing",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The sit-to-stand test measures how many times you can rise from a chair to a full standing position in 30 seconds. Doctors often use it to screen older people, but you can easily do it at home with a straight-backed chair and a timer. According to Jugdeep Dhesi, a geriatrician at Guy's and St Thomas' NHS Foundation Trust in London, it reveals strength, balance, and flexibility, and may help flag the risk of falls or heart problems. For people aged 60-64, the CDC average is 14 stands for a man and 12 for a woman; for ages 85-89, it's 8. The test isn't just for older adults. Researchers in Switzerland asked nearly 7,000 adults to take it: 20-24-year-old men averaged 50 per minute and women 47, though some reached 72. A low score may signal weaker heart and lung function, a higher chance of falling, or worse outcomes after surgery. Falls are common: about 30% of people over 65 fall each year, rising to about 50% for those over 80. Dhesi says staying active, doing seated exercises, climbing stairs, and joining senior exercise classes can improve your score — and tests like this don't predict how long you'll live, but they can prompt you to take action.",
+  "sentences": [
+    "The sit-to-stand test measures how many times you can rise from a chair to a full standing position in 30 seconds.",
+    "Doctors often use it to screen older people, but you can easily do it at home with a straight-backed chair and a timer.",
+    "According to Jugdeep Dhesi, a geriatrician at Guy's and St Thomas' NHS Foundation Trust in London, it reveals strength, balance, and flexibility, and may help flag the risk of falls or heart problems.",
+    "For people aged 60-64, the CDC average is 14 stands for a man and 12 for a woman; for ages 85-89, it's 8.",
+    "The test isn't just for older adults.",
+    "Researchers in Switzerland asked nearly 7,000 adults to take it: 20-24-year-old men averaged 50 per minute and women 47, though some reached 72.",
+    "A low score may signal weaker heart and lung function, a higher chance of falling, or worse outcomes after surgery.",
+    "Falls are common: about 30% of people over 65 fall each year, rising to about 50% for those over 80.",
+    "Dhesi says staying active, doing seated exercises, climbing stairs, and joining senior exercise classes can improve your score — and tests like this don't predict how long you'll live, but they can prompt you to take action."
+  ],
+  "questions": [
+    {
+      "question": "What can a low score on the sit-to-stand test point to?",
+      "options": [
+        "Health risks",
+        "Better eyesight",
+        "A longer memory",
+        "Faster walking speed"
+      ],
+      "answer": "Health risks"
+    },
+    {
+      "question": "According to the Swiss research, how did the average results for men aged 20–24 compare with those for women of the same age?",
+      "options": [
+        "Men averaged 50 stands per minute, while women averaged 47.",
+        "Men averaged 47 stands per minute, while women averaged 50.",
+        "Men and women both averaged 72 stands per minute.",
+        "Men and women both averaged 8 stands in 30 seconds."
+      ],
+      "answer": "Men averaged 50 stands per minute, while women averaged 47."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250404-sit-to-stand-the-simple-test-that-reveals-how-youre-ageing"
+}

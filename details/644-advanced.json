@@ -1,0 +1,54 @@
+{
+  "title": "How the next 'supercontinent' will form",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Maps make the continents look permanent, but from the Earth's perspective they are more like leaves drifting across a pond. All seven were once assembled in a single supercontinent, Pangaea, and there is evidence of earlier ones stretching back over three billion years, including Pannotia, Rodinia, Columbia/Nuna, Kenorland and Ur. Supercontinents disperse and reassemble in cycles, and we are halfway through one now. For geologist Joao Duarte at the University of Lisbon, thinking about the next one began with an odd event: an earthquake that struck Portugal in November 1755, among the most powerful quakes of the past 250 years. It killed 60,000 people and sent a tsunami across the Atlantic — strange, because quakes that size usually happen near subduction zones, not along the Atlantic's passive boundary. In 2016, Duarte and colleagues proposed that the stitches between these plates could be unraveling, so a subduction zone might spread from the Mediterranean along western Africa and possibly past Ireland and the UK, eventually closing the Atlantic. Duarte then joined oceanographer Matthias Green of Bangor University and geologist Hannah Davies of Lisbon to turn past geologists' ideas into quantitative digital models. They produced four trajectories, each projecting roughly 200-250 million years ahead: Novopangaea (Atlantic open, Pacific closes), which Davies calls the most plausible right now; Amasia (the Arctic closes, continents arrange around the North Pole except Antarctica); Pangaea Ultima (Atlantic spreading slows and a new subduction zone forms off the east coast of the Americas); and Aurica, Duarte's scenario in which both oceans close and Australia and the Americas sit at the center. The models give scientists a base for testing theories about deep-future tides and climate — work Duarte says standard IPCC models cannot do. With physicist Michael Way of the Nasa Goddard Institute for Space Studies, who ran months of supercomputer simulations, they found striking differences: Amasia would be much chillier, with ice sheets building up, while Aurica would be balmier, with coasts akin to Brazil's today and more liquid water. The work also serves as a proxy for exoplanet climates, since future Earth would look alien from orbit — you probably wouldn't recognize it as Earth. Davies cautions the scenarios are speculative — geological surprises could change everything — but the rearrangement itself is certain.",
+  "sentences": [
+    "Maps make the continents look permanent, but from the Earth's perspective they are more like leaves drifting across a pond.",
+    "All seven were once assembled in a single supercontinent, Pangaea, and there is evidence of earlier ones stretching back over three billion years, including Pannotia, Rodinia, Columbia/Nuna, Kenorland and Ur.",
+    "Supercontinents disperse and reassemble in cycles, and we are halfway through one now.",
+    "For geologist Joao Duarte at the University of Lisbon, thinking about the next one began with an odd event: an earthquake that struck Portugal in November 1755, among the most powerful quakes of the past 250 years.",
+    "It killed 60,000 people and sent a tsunami across the Atlantic — strange, because quakes that size usually happen near subduction zones, not along the Atlantic's passive boundary.",
+    "In 2016, Duarte and colleagues proposed that the stitches between these plates could be unraveling, so a subduction zone might spread from the Mediterranean along western Africa and possibly past Ireland and the UK, eventually closing the Atlantic.",
+    "Duarte then joined oceanographer Matthias Green of Bangor University and geologist Hannah Davies of Lisbon to turn past geologists' ideas into quantitative digital models.",
+    "They produced four trajectories, each projecting roughly 200-250 million years ahead: Novopangaea (Atlantic open, Pacific closes), which Davies calls the most plausible right now; Amasia (the Arctic closes, continents arrange around the North Pole except Antarctica); Pangaea Ultima (Atlantic spreading slows and a new subduction zone forms off the east coast of the Americas); and Aurica, Duarte's scenario in which both oceans close and Australia and the Americas sit at the center.",
+    "The models give scientists a base for testing theories about deep-future tides and climate — work Duarte says standard IPCC models cannot do.",
+    "With physicist Michael Way of the Nasa Goddard Institute for Space Studies, who ran months of supercomputer simulations, they found striking differences: Amasia would be much chillier, with ice sheets building up, while Aurica would be balmier, with coasts akin to Brazil's today and more liquid water.",
+    "The work also serves as a proxy for exoplanet climates, since future Earth would look alien from orbit — you probably wouldn't recognize it as Earth.",
+    "Davies cautions the scenarios are speculative — geological surprises could change everything — but the rearrangement itself is certain."
+  ],
+  "questions": [
+    {
+      "question": "What was Pangaea?",
+      "options": [
+        "One big piece of land",
+        "A computer model",
+        "A kind of weather",
+        "A future planet"
+      ],
+      "answer": "One big piece of land"
+    },
+    {
+      "question": "Why did Joao Duarte begin thinking about the next supercontinent?",
+      "options": [
+        "He wanted to predict weather on other planets.",
+        "He studied the strange 1755 earthquake in Portugal.",
+        "He discovered that all seven continents were already moving north.",
+        "He was asked by NASA to design a new map of Earth."
+      ],
+      "answer": "He studied the strange 1755 earthquake in Portugal."
+    },
+    {
+      "question": "Which statement best summarizes what the models can show and what remains uncertain about Earth's future supercontinent?",
+      "options": [
+        "The models prove that Aurica will form, and its climate will be warmer than every other possibility.",
+        "The models show that all four scenarios will happen in sequence, although scientists disagree about their timing.",
+        "The models provide ways to test possible future climates, but the exact geological path is uncertain even though the continents will eventually rearrange.",
+        "The models mainly explain why the 1755 Portugal earthquake happened and cannot be used to study future climates."
+      ],
+      "answer": "The models provide ways to test possible future climates, but the exact geological path is uncertain even though the continents will eventually rearrange."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220401-how-the-next-supercontinent-will-form"
+}

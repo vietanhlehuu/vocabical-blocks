@@ -1,0 +1,33 @@
+{
+  "title": "Why humans will never understand AI",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1956, Jack D Cowan visited Wilfred Taylor in London. He saw a strange \"learning machine.\" It was an early neural network (a computer system copied from the brain). Nobody could explain how it worked. Today these systems run ChatGPT and Google Translate. They can even recognize faces. But they have \"hidden layers.\" Even their makers often cannot say why they give an answer. Some countries want new rules. They want companies to show how their AI works. Still, the writer thinks we may understand AI less as it grows.",
+  "sentences": [
+    "In 1956, Jack D Cowan visited Wilfred Taylor in London.",
+    "He saw a strange \"learning machine.\"",
+    "It was an early neural network (a computer system copied from the brain).",
+    "Nobody could explain how it worked.",
+    "Today these systems run ChatGPT and Google Translate.",
+    "They can even recognize faces.",
+    "But they have \"hidden layers.\"",
+    "Even their makers often cannot say why they give an answer.",
+    "Some countries want new rules.",
+    "They want companies to show how their AI works.",
+    "Still, the writer thinks we may understand AI less as it grows."
+  ],
+  "questions": [
+    {
+      "question": "What did Jack D Cowan see when he visited Wilfred Taylor in London?",
+      "options": [
+        "A strange learning machine",
+        "A room full of books",
+        "A machine that recognized faces",
+        "A modern translation computer"
+      ],
+      "answer": "A strange learning machine"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230405-why-ai-is-becoming-impossible-for-humans-to-understand"
+}

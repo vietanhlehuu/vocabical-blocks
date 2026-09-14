@@ -1,0 +1,54 @@
+{
+  "title": "The mysterious properties of the wax in your ear",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Human earwax — cerumen, to give it its proper name — is produced only in the outermost bit of the ear canal, where between one and two thousand sebaceous glands and modified sweat glands mix their secretions with dead skin and stray hairs. Its main job has long been thought to be lubrication — early lip balms were actually made from the stuff — though it's also believed to keep insects from creeping into the head. Whether it doubles as an antibiotic is far murkier. In 1980, NIH researchers Tuu-Jyi Chai and Toby C Chai gathered cerumen from 12 people with what they called a \"sterile earwax hook\" and found it killed off 99% of several bacterial strains, including H. influenzae and an E. coli strain known as K-12, while other strains were more resistant, dying off at rates between 30% and 80%. A 2011 German study pointed the same way, but a 2000 study at La Laguna University in the Canary Islands reached the opposite conclusion: earwax often promoted bacterial growth, perhaps because it offers such a rich supply of nutrients. One beguiling explanation for the conflicting results is wax type — the earlier studies used dry earwax, the later one the wet form — though even then it's by no means clear that this explains anything. Which type you carry comes down to a single letter on a single gene, ABCC11, a rare case of Mendelian inheritance so predictable that earwax has been used to track ancient human migration patterns. Wet wax is more common among people of Caucasian or African descent; East Asians more often have the dry, flaky kind. Then there's removal. Celsus was prescribing hot oils, vinegar, and radish juice back in the first century CE; today doctors may soften impacted wax with almond or olive oil before irrigation, though no method has proven better, safer, or more effective than another. In the UK, around 2.3 million people see a doctor about earwax each year, and some four million ears get treated. Cotton swabs can push wax deeper, perforate the eardrum, or leave cotton lodged inside, and ear candling has no scientific support at all.",
+  "sentences": [
+    "Human earwax — cerumen, to give it its proper name — is produced only in the outermost bit of the ear canal, where between one and two thousand sebaceous glands and modified sweat glands mix their secretions with dead skin and stray hairs.",
+    "Its main job has long been thought to be lubrication — early lip balms were actually made from the stuff — though it's also believed to keep insects from creeping into the head.",
+    "Whether it doubles as an antibiotic is far murkier.",
+    "In 1980, NIH researchers Tuu-Jyi Chai and Toby C Chai gathered cerumen from 12 people with what they called a \"sterile earwax hook\" and found it killed off 99% of several bacterial strains, including H. influenzae and an E. coli strain known as K-12, while other strains were more resistant, dying off at rates between 30% and 80%.",
+    "A 2011 German study pointed the same way, but a 2000 study at La Laguna University in the Canary Islands reached the opposite conclusion: earwax often promoted bacterial growth, perhaps because it offers such a rich supply of nutrients.",
+    "One beguiling explanation for the conflicting results is wax type — the earlier studies used dry earwax, the later one the wet form — though even then it's by no means clear that this explains anything.",
+    "Which type you carry comes down to a single letter on a single gene, ABCC11, a rare case of Mendelian inheritance so predictable that earwax has been used to track ancient human migration patterns.",
+    "Wet wax is more common among people of Caucasian or African descent; East Asians more often have the dry, flaky kind.",
+    "Then there's removal.",
+    "Celsus was prescribing hot oils, vinegar, and radish juice back in the first century CE; today doctors may soften impacted wax with almond or olive oil before irrigation, though no method has proven better, safer, or more effective than another.",
+    "In the UK, around 2.3 million people see a doctor about earwax each year, and some four million ears get treated.",
+    "Cotton swabs can push wax deeper, perforate the eardrum, or leave cotton lodged inside, and ear candling has no scientific support at all."
+  ],
+  "questions": [
+    {
+      "question": "What is the main job of earwax?",
+      "options": [
+        "To keep the ear from getting too dry",
+        "To make the ear produce more bacteria",
+        "To pull hard wax out of the ear",
+        "To improve the sense of smell"
+      ],
+      "answer": "To keep the ear from getting too dry"
+    },
+    {
+      "question": "Why might some studies have found that earwax kills bacteria while another study found that it helps bacteria grow?",
+      "options": [
+        "The studies used different types of earwax: dry wax in the earlier studies and wet wax in the later study.",
+        "The studies tested earwax from people of different ages, and only older people have protective earwax.",
+        "The later study used cotton swabs, which changed the earwax into a harmful substance.",
+        "The earlier studies measured insects, while the later study measured bacteria."
+      ],
+      "answer": "The studies used different types of earwax: dry wax in the earlier studies and wet wax in the later study."
+    },
+    {
+      "question": "What qualification does the summary place on the idea that the conflicting bacteria results were caused by using dry earwax in some studies and wet earwax in another?",
+      "options": [
+        "It is a plausible explanation, but the summary says it is far from certain that it explains the conflicting results.",
+        "It is confirmed because every study used exactly the same amount of earwax.",
+        "It is ruled out because wet and dry earwax are controlled by different genes.",
+        "It is confirmed only for studies that examined insects rather than bacteria."
+      ],
+      "answer": "It is a plausible explanation, but the summary says it is far from certain that it explains the conflicting results."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160429-the-mysterious-properties-of-the-wax-in-your-ear"
+}

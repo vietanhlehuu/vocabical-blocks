@@ -1,0 +1,35 @@
+{
+  "title": "The mathematical muddle created by leap years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every four years we get an extra day: February 29. But the rules are not simple. Years that end in 00 do not have a leap day. But there is one exception. If the year can be divided by 400, we add one. The year 2000 had one, for example. Why? A real year is not 365 days long. It is about 365 and one quarter days. Julius Caesar saw this problem in 46 BCE. His new calendar added a leap day every four years. Later, people made better rules so the calendar would stay close to the seasons. Without leap days, after about 750 years, Christmas would come in summer.",
+  "sentences": [
+    "Every four years we get an extra day: February 29.",
+    "But the rules are not simple.",
+    "Years that end in 00 do not have a leap day.",
+    "But there is one exception.",
+    "If the year can be divided by 400, we add one.",
+    "The year 2000 had one, for example.",
+    "Why?",
+    "A real year is not 365 days long.",
+    "It is about 365 and one quarter days.",
+    "Julius Caesar saw this problem in 46 BCE.",
+    "His new calendar added a leap day every four years.",
+    "Later, people made better rules so the calendar would stay close to the seasons.",
+    "Without leap days, after about 750 years, Christmas would come in summer."
+  ],
+  "questions": [
+    {
+      "question": "What happens in a year that can be divided by 400?",
+      "options": [
+        "It has a leap day.",
+        "It always has 365 days.",
+        "It skips February.",
+        "It starts a new season."
+      ],
+      "answer": "It has a leap day."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240228-leap-year-the-imperfect-solution-to-fix-the-calendar"
+}

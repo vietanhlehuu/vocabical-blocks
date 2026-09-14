@@ -1,0 +1,42 @@
+{
+  "title": "How cutting your food waste can help the climate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "All food creates greenhouse gases before it reaches your plate, and wasted food keeps polluting as it rots. According to the UN's Food and Agriculture Organization, if food waste were a country, it would be the third largest emitter of greenhouse gases, after the US and China. About a third of global emissions come from agriculture, yet roughly 30% of the food we produce is wasted - around 1.8 billion tonnes a year. Stopping all that waste would cut total emissions by 8%. Where food is wasted depends on where people live. In low income countries, 40% of food is lost after harvest, often because of poor infrastructure. In richer places like Europe and Canada, households cause most of it - 53% of food waste in Europe and 47% in Canada. A Canadian study of 94 families found each threw out about 3kg of avoidable food a week, equal to 23.3kg of carbon emissions. Experts suggest checking what you already have at home before shopping, making lists and meal plans, and wasting less meat and dairy, since they have much higher emissions than vegetables. Composting helps too: one study found its emissions are only 14% of sending the same food to landfill.",
+  "sentences": [
+    "All food creates greenhouse gases before it reaches your plate, and wasted food keeps polluting as it rots.",
+    "According to the UN's Food and Agriculture Organization, if food waste were a country, it would be the third largest emitter of greenhouse gases, after the US and China.",
+    "About a third of global emissions come from agriculture, yet roughly 30% of the food we produce is wasted - around 1.8 billion tonnes a year.",
+    "Stopping all that waste would cut total emissions by 8%.",
+    "Where food is wasted depends on where people live.",
+    "In low income countries, 40% of food is lost after harvest, often because of poor infrastructure.",
+    "In richer places like Europe and Canada, households cause most of it - 53% of food waste in Europe and 47% in Canada.",
+    "A Canadian study of 94 families found each threw out about 3kg of avoidable food a week, equal to 23.3kg of carbon emissions.",
+    "Experts suggest checking what you already have at home before shopping, making lists and meal plans, and wasting less meat and dairy, since they have much higher emissions than vegetables.",
+    "Composting helps too: one study found its emissions are only 14% of sending the same food to landfill."
+  ],
+  "questions": [
+    {
+      "question": "About what percentage of the food we produce is wasted?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "50%"
+      ],
+      "answer": "30%"
+    },
+    {
+      "question": "Why is 40% of food lost after harvest in low-income countries?",
+      "options": [
+        "Because households buy too much food",
+        "Because infrastructure is often poor",
+        "Because meat and dairy have high emissions",
+        "Because composting produces too much methane"
+      ],
+      "answer": "Because infrastructure is often poor"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200224-how-cutting-your-food-waste-can-help-the-climate"
+}

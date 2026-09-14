@@ -1,0 +1,52 @@
+{
+  "title": "The cement that could turn your house into a giant battery",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In a Cambridge, Massachusetts lab, Damian Stefaniuk flicked a switch and a lump of black concrete lit an LED — a moment he himself calls \"a wonderful day\". The trick lies in carbon black, a highly conductive, soot-like substance. Combined with cement and water, it forms branching networks that conduct electricity; soaked in potassium chloride and separated by a membrane, two plates of this material become a supercapacitor built from water, cement, and carbon black alone. Lithium, by contrast, comes from just 101 mines worldwide, and analysts doubt they can keep up with growing demand; mining it consumes energy and water and sometimes leaks toxic chemicals into local supplies. Supercapacitors charge far faster than lithium-ion batteries and degrade less, but they discharge rapidly, which suits them poorly for phones, laptops, or electric cars needing steady output. Still, the researchers at MIT and Harvard's Wyss Institute imagine roads that recharge electric cars wirelessly as they drive, and walls, foundations, or columns that both support structures and store energy. Current capacity is modest: a little under 300 watt-hours per cubic meter, enough to run a 10-watt LED for 30 hours, though Stefaniuk says a foundation of 30-40 cubic meters could meet a residential house's daily needs. The team has scaled up from cent-sized 1V units wired together to power a 3V LED, then produced a 12V device, and larger versions have even powered a handheld games console; next they plan a 45-cubic-meter version storing around 10kWh. Challenges remain: more carbon black stores more energy but weakens the concrete, and cement production causes 5-8% of global human-made CO2 emissions — the supercapacitor requires freshly made cement rather than retrofits. Michael Short of Teesside University, whose colleagues are developing low-emissions cement from steel and chemical by-products, calls it promising, but cautions that desirable properties at small scale may reduce or vanish when scaled up.",
+  "sentences": [
+    "In a Cambridge, Massachusetts lab, Damian Stefaniuk flicked a switch and a lump of black concrete lit an LED — a moment he himself calls \"a wonderful day\".",
+    "The trick lies in carbon black, a highly conductive, soot-like substance.",
+    "Combined with cement and water, it forms branching networks that conduct electricity; soaked in potassium chloride and separated by a membrane, two plates of this material become a supercapacitor built from water, cement, and carbon black alone.",
+    "Lithium, by contrast, comes from just 101 mines worldwide, and analysts doubt they can keep up with growing demand; mining it consumes energy and water and sometimes leaks toxic chemicals into local supplies.",
+    "Supercapacitors charge far faster than lithium-ion batteries and degrade less, but they discharge rapidly, which suits them poorly for phones, laptops, or electric cars needing steady output.",
+    "Still, the researchers at MIT and Harvard's Wyss Institute imagine roads that recharge electric cars wirelessly as they drive, and walls, foundations, or columns that both support structures and store energy.",
+    "Current capacity is modest: a little under 300 watt-hours per cubic meter, enough to run a 10-watt LED for 30 hours, though Stefaniuk says a foundation of 30-40 cubic meters could meet a residential house's daily needs.",
+    "The team has scaled up from cent-sized 1V units wired together to power a 3V LED, then produced a 12V device, and larger versions have even powered a handheld games console; next they plan a 45-cubic-meter version storing around 10kWh.",
+    "Challenges remain: more carbon black stores more energy but weakens the concrete, and cement production causes 5-8% of global human-made CO2 emissions — the supercapacitor requires freshly made cement rather than retrofits.",
+    "Michael Short of Teesside University, whose colleagues are developing low-emissions cement from steel and chemical by-products, calls it promising, but cautions that desirable properties at small scale may reduce or vanish when scaled up."
+  ],
+  "questions": [
+    {
+      "question": "What did the new concrete power?",
+      "options": [
+        "A small light",
+        "A mobile phone",
+        "An electric car",
+        "A house"
+      ],
+      "answer": "A small light"
+    },
+    {
+      "question": "Why could the concrete energy-storage device be useful when more electricity comes from the Sun and wind?",
+      "options": [
+        "Because solar and wind power are always available",
+        "Because solar and wind power come and go, so their energy must be stored",
+        "Because concrete produces more electricity than the Sun and wind",
+        "Because lithium mines use no energy or water"
+      ],
+      "answer": "Because solar and wind power come and go, so their energy must be stored"
+    },
+    {
+      "question": "Which statement best captures both the promise of concrete supercapacitors and the challenge of using them on a larger scale?",
+      "options": [
+        "They can store energy in structures, but scaling them up may weaken the concrete and still involves cement emissions",
+        "They already store as much energy as lithium-ion batteries and have no environmental costs",
+        "They are mainly suitable for phones and electric cars because they release energy slowly and steadily",
+        "They avoid cement completely because existing concrete can be converted without adding new material"
+      ],
+      "answer": "They can store energy in structures, but scaling them up may weaken the concrete and still involves cement emissions"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240610-how-the-concrete-in-your-house-could-be-turned-into-a-battery"
+}

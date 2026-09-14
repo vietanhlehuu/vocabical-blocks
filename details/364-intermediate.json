@@ -1,0 +1,43 @@
+{
+  "title": "Beyond the aurorae: How solar flares spill out across the Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In May 2024, a powerful solar storm sent charged particles toward Earth and produced rare aurora displays. People saw them as far south as London and Ohio. The geomagnetic storm was the strongest in two decades. The Sun is reaching solar maximum, the busiest point of its 11-year cycle, so scientists may see more storms in the next couple of years. Spacecraft are watching closely. Esa's Solar Orbiter has studied the Sun since 2020, and Nasa's Maven has orbited Mars since 2014. Between 14 and 20 May, Maven detected the strongest activity it had ever seen at Mars, including an X8.7 flare and a bigger X12 flare. The flares heated Mars' atmosphere and damaged spacecraft solar panels. Images from Nasa's Curiosity Rover showed streaks where particles hit the camera's sensor. Computers on board spacecraft such as BepiColombo and Mars Express also suffered a big jump in memory errors. Scientists say the extra activity helps them learn more about space weather.",
+  "sentences": [
+    "In May 2024, a powerful solar storm sent charged particles toward Earth and produced rare aurora displays.",
+    "People saw them as far south as London and Ohio.",
+    "The geomagnetic storm was the strongest in two decades.",
+    "The Sun is reaching solar maximum, the busiest point of its 11-year cycle, so scientists may see more storms in the next couple of years.",
+    "Spacecraft are watching closely.",
+    "Esa's Solar Orbiter has studied the Sun since 2020, and Nasa's Maven has orbited Mars since 2014.",
+    "Between 14 and 20 May, Maven detected the strongest activity it had ever seen at Mars, including an X8.7 flare and a bigger X12 flare.",
+    "The flares heated Mars' atmosphere and damaged spacecraft solar panels.",
+    "Images from Nasa's Curiosity Rover showed streaks where particles hit the camera's sensor.",
+    "Computers on board spacecraft such as BepiColombo and Mars Express also suffered a big jump in memory errors.",
+    "Scientists say the extra activity helps them learn more about space weather."
+  ],
+  "questions": [
+    {
+      "question": "What made the whole sky glow on Mars?",
+      "options": [
+        "Particles from a solar storm",
+        "Light from Earth's aurorae",
+        "Heat from Mars's surface",
+        "Signals from a spacecraft"
+      ],
+      "answer": "Particles from a solar storm"
+    },
+    {
+      "question": "Why may scientists see more solar storms in the next couple of years?",
+      "options": [
+        "The Sun is reaching the busiest point of its 11-year cycle",
+        "Mars is moving closer to Earth each year",
+        "Spacecraft are creating new storms near the Sun",
+        "London and Ohio are becoming more active solar regions"
+      ],
+      "answer": "The Sun is reaching the busiest point of its 11-year cycle"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240702-beyond-the-northern-lights-how-solar-flares-spill-out-across-the-solar-system"
+}

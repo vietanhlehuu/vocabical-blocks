@@ -1,0 +1,55 @@
+{
+  "title": "The hidden toll of lockdown on rainforests",
+  "introduction": null,
+  "language": "en",
+  "main_content": "While lockdown cleaned up city air and brought wildlife into empty streets, it had the opposite effect in the tropics. Conservation International's Sebastian Troeng notes that reports of increased deforestation arrive almost daily from Brazil, Colombia, the Philippines, Kenya, Cambodia, Venezuela, Madagascar, and elsewhere — a trend he warns could be hard to reverse because it stems from economic pressures rather than the pandemic itself. Two forces drive it: criminal groups exploiting reduced government presence, and rural people pushed by poverty to rely on forests for food and income. In some countries, including Madagascar and Cambodia, urban-to-rural migration has added pressure. The Brazilian Amazon worries him most. INPE, the country's space research agency, recorded a 64% jump in deforestation this April versus last April, and a 55% rise over the first four months of 2020, clearing 1,202 square kilometers (464 square miles). IPAM's Ane Alencar calls it opportunistic: with enforcement agencies Ibama and ICMBio cutting monitoring services in March, most destruction happened through land grabbing — 53% of it on undesignated public land, protected areas, and indigenous territories in the year's first three months, up from 38% the previous year. Deforestation has climbed since President Jair Bolsonaro took office; environmentalists say his development policies have bolstered land grabbing, though he recently authorized army deployment against fires and illegal logging. Conservationists dread a repeat of 2019, when fires surged 84% over 2018 and smoke triggered respiratory illness alerts just as hospitals strain under Covid-19 — 'a triple nightmare,' Alencar says. Colombia faces its own pressures: SINCHI registered 12,953 hot points in March, nearly triple last March's 4,691, and scientists say 93% of hot points later become fires. Miguel Pacheco of WWF-Colombia says quarantine didn't cause the spike but could worsen it as armed groups exploit reduced monitoring flights — part of a pattern dating to the 2016 FARC peace agreement, which opened former guerrilla zones to exploitation. Solutions, experts agree, require better monitoring, crackdowns on organized crime, and empowering local communities; in Guaviare and Caqueta, community-managed areas cut deforestation hot spots by up to 70% in 2018. Troeng points to the Philippines' public crackdown and Peru's continuing patrols as encouraging signs, urging governments to treat this as an opportunity when reinvesting in economic recovery.",
+  "sentences": [
+    "While lockdown cleaned up city air and brought wildlife into empty streets, it had the opposite effect in the tropics.",
+    "Conservation International's Sebastian Troeng notes that reports of increased deforestation arrive almost daily from Brazil, Colombia, the Philippines, Kenya, Cambodia, Venezuela, Madagascar, and elsewhere — a trend he warns could be hard to reverse because it stems from economic pressures rather than the pandemic itself.",
+    "Two forces drive it: criminal groups exploiting reduced government presence, and rural people pushed by poverty to rely on forests for food and income.",
+    "In some countries, including Madagascar and Cambodia, urban-to-rural migration has added pressure.",
+    "The Brazilian Amazon worries him most.",
+    "INPE, the country's space research agency, recorded a 64% jump in deforestation this April versus last April, and a 55% rise over the first four months of 2020, clearing 1,202 square kilometers (464 square miles).",
+    "IPAM's Ane Alencar calls it opportunistic: with enforcement agencies Ibama and ICMBio cutting monitoring services in March, most destruction happened through land grabbing — 53% of it on undesignated public land, protected areas, and indigenous territories in the year's first three months, up from 38% the previous year.",
+    "Deforestation has climbed since President Jair Bolsonaro took office; environmentalists say his development policies have bolstered land grabbing, though he recently authorized army deployment against fires and illegal logging.",
+    "Conservationists dread a repeat of 2019, when fires surged 84% over 2018 and smoke triggered respiratory illness alerts just as hospitals strain under Covid-19 — 'a triple nightmare,' Alencar says.",
+    "Colombia faces its own pressures: SINCHI registered 12,953 hot points in March, nearly triple last March's 4,691, and scientists say 93% of hot points later become fires.",
+    "Miguel Pacheco of WWF-Colombia says quarantine didn't cause the spike but could worsen it as armed groups exploit reduced monitoring flights — part of a pattern dating to the 2016 FARC peace agreement, which opened former guerrilla zones to exploitation.",
+    "Solutions, experts agree, require better monitoring, crackdowns on organized crime, and empowering local communities; in Guaviare and Caqueta, community-managed areas cut deforestation hot spots by up to 70% in 2018.",
+    "Troeng points to the Philippines' public crackdown and Peru's continuing patrols as encouraging signs, urging governments to treat this as an opportunity when reinvesting in economic recovery."
+  ],
+  "questions": [
+    {
+      "question": "What happened to forest loss in Brazil in April compared with last year?",
+      "options": [
+        "It rose by 64%.",
+        "It fell by 64%.",
+        "It stayed exactly the same.",
+        "It rose by 14%."
+      ],
+      "answer": "It rose by 64%."
+    },
+    {
+      "question": "Why did some rural people put more pressure on forests during lockdown?",
+      "options": [
+        "They lost jobs and depended more on nature for food and income.",
+        "They were hired to protect forests from criminal groups.",
+        "They moved to cities because forest air became polluted.",
+        "They received more money from environmental agencies."
+      ],
+      "answer": "They lost jobs and depended more on nature for food and income."
+    },
+    {
+      "question": "Why might increased deforestation continue even after Covid measures are lifted?",
+      "options": [
+        "It is driven by economic pressures that are not limited to the pandemic.",
+        "It is caused only by cleaner air in cities.",
+        "It will end automatically when all cities reopen.",
+        "It is mainly the result of tourists returning to rainforests."
+      ],
+      "answer": "It is driven by economic pressures that are not limited to the pandemic."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200518-why-lockdown-is-harming-the-amazon-rainforest"
+}

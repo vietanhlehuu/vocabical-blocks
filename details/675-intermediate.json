@@ -1,0 +1,40 @@
+{
+  "title": "How your house will go carbon free",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our homes play a surprisingly large part in climate change. Residential buildings cause between 17 and 21 percent of global carbon emissions from energy use, from powering TVs to heating water, and building materials like cement and steel add even more. To meet the Paris Agreement's goal of keeping warming under 1.5C, housing needs to reach net zero by 2050. Experts say we don't need to wait for new technology because the tools already exist. Well-insulated \"passive\" houses can cut space heating needs by around 75 percent and fuel bills by up to 90 percent. In 2015, Brussels made passive standards required for all new buildings, and old houses can be retrofitted too. Architect Paul Testa upgraded his 1970s house this way, and his heating bill fell to £300 a year from around £120 a month. Finally, heat pumps powered by renewable electricity and solar panels can take a home to zero carbon.",
+  "sentences": [
+    "Our homes play a surprisingly large part in climate change.",
+    "Residential buildings cause between 17 and 21 percent of global carbon emissions from energy use, from powering TVs to heating water, and building materials like cement and steel add even more.",
+    "To meet the Paris Agreement's goal of keeping warming under 1.5C, housing needs to reach net zero by 2050.",
+    "Experts say we don't need to wait for new technology because the tools already exist.",
+    "Well-insulated \"passive\" houses can cut space heating needs by around 75 percent and fuel bills by up to 90 percent.",
+    "In 2015, Brussels made passive standards required for all new buildings, and old houses can be retrofitted too.",
+    "Architect Paul Testa upgraded his 1970s house this way, and his heating bill fell to £300 a year from around £120 a month.",
+    "Finally, heat pumps powered by renewable electricity and solar panels can take a home to zero carbon."
+  ],
+  "questions": [
+    {
+      "question": "What share of the world's carbon emissions comes from homes?",
+      "options": [
+        "About 17 to 21 percent",
+        "About 5 to 9 percent",
+        "About 30 to 35 percent",
+        "About 50 to 60 percent"
+      ],
+      "answer": "About 17 to 21 percent"
+    },
+    {
+      "question": "Why do experts say housing does not need to wait for new technology to move toward net zero?",
+      "options": [
+        "Because housing creates very little carbon pollution",
+        "Because the necessary tools and methods already exist",
+        "Because governments have stopped setting climate targets",
+        "Because new buildings use more energy than old buildings"
+      ],
+      "answer": "Because the necessary tools and methods already exist"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211105-how-your-house-will-go-carbon-free"
+}

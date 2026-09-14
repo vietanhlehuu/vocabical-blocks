@@ -1,0 +1,45 @@
+{
+  "title": "Batteries of the future: How cotton and seawater might power our devices",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Batteries power our phones, cars, and cash machines, but mining the materials inside them harms the environment. Digging up lithium takes large amounts of water and energy, and it can leave huge scars in the landscape. Graphite, the material most batteries use for the anode, is mined or made from fossil fuels. Cobalt often comes from the Democratic Republic of Congo, where there have been reports of dangerous working conditions. Some companies see better options in nature. PJP Eye, a Japanese firm working with Kyushu University, makes battery anodes from carbon created by burning cotton at temperatures above 3,000C (5,432F). The company claims its battery can charge up to 10 times faster than today's lithium-ion batteries, and a Chinese e-bike using it will go on sale in Japan. Stora Enso in Finland uses lignin from trees. Scientists in Germany have even designed a battery that pulls sodium out of seawater, which Stefano Passerini of the Helmholtz Institute Ulm calls a practically unlimited resource. There's a catch: sodium reacts violently with water, and Passerini warns of an explosion if seawater leaks through. Others study calcium, henna pigments, or corn waste. The big challenge, analysts say, is scale. Demand for graphite may triple, reaching about two megatonnes a year by 2030, up from 700 kilotonnes now.",
+  "sentences": [
+    "Batteries power our phones, cars, and cash machines, but mining the materials inside them harms the environment.",
+    "Digging up lithium takes large amounts of water and energy, and it can leave huge scars in the landscape.",
+    "Graphite, the material most batteries use for the anode, is mined or made from fossil fuels.",
+    "Cobalt often comes from the Democratic Republic of Congo, where there have been reports of dangerous working conditions.",
+    "Some companies see better options in nature.",
+    "PJP Eye, a Japanese firm working with Kyushu University, makes battery anodes from carbon created by burning cotton at temperatures above 3,000C (5,432F).",
+    "The company claims its battery can charge up to 10 times faster than today's lithium-ion batteries, and a Chinese e-bike using it will go on sale in Japan.",
+    "Stora Enso in Finland uses lignin from trees.",
+    "Scientists in Germany have even designed a battery that pulls sodium out of seawater, which Stefano Passerini of the Helmholtz Institute Ulm calls a practically unlimited resource.",
+    "There's a catch: sodium reacts violently with water, and Passerini warns of an explosion if seawater leaks through.",
+    "Others study calcium, henna pigments, or corn waste.",
+    "The big challenge, analysts say, is scale.",
+    "Demand for graphite may triple, reaching about two megatonnes a year by 2030, up from 700 kilotonnes now."
+  ],
+  "questions": [
+    {
+      "question": "What material does PJP Eye use to make carbon for its batteries?",
+      "options": [
+        "Burned cotton",
+        "Seawater",
+        "Trees",
+        "Graphite"
+      ],
+      "answer": "Burned cotton"
+    },
+    {
+      "question": "What do analysts identify as the biggest challenge for using new materials in batteries?",
+      "options": [
+        "Producing enough of the new materials to meet demand.",
+        "Making all batteries work without any energy.",
+        "Burning cotton at temperatures below 3,000C.",
+        "Finding cobalt only in Finland."
+      ],
+      "answer": "Producing enough of the new materials to meet demand."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231108-batteries-of-the-future-how-cotton-and-seawater-might-power-our-devices"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "How India's lattice buildings cool without air con",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For centuries, Indian builders used jaali, a lattice screen full of small holes cut from marble or red sandstone. It was popular from the 16th to the 18th century, and the Taj Mahal in Agra has famous carved examples. The Hawa Mahal, or \"Wind Palace,\" built in 1799 in Jaipur, has 953 windows with lattice screens that let in a gentle breeze. Architect Yatin Pandya says these screens let air circulate, protect buildings from sunlight, and give people privacy. Buildings are a big climate problem: in 2019, they produced 38% of global CO2 emissions, and the number of air conditioners worldwide is expected to more than triple by 2050. India faced record heat in 2022, reaching 49C (120F) in Delhi in May, so the government launched the India Cooling Action Plan in 2019. Architects are now bringing jaali back. It works through the Venturi effect: air gets compressed as it passes through the small holes and comes out cooler. At the Punjab Kesari newspaper headquarters in New Delhi, a double jaali screen pulls colder air inside and reduces the load on the air conditioner. At a student building in Gurugram, the jaali cut air conditioning needs by 35%. There are some limits, though. The holes may not keep out insects, and one design does not fit every climate.",
+  "sentences": [
+    "For centuries, Indian builders used jaali, a lattice screen full of small holes cut from marble or red sandstone.",
+    "It was popular from the 16th to the 18th century, and the Taj Mahal in Agra has famous carved examples.",
+    "The Hawa Mahal, or \"Wind Palace,\" built in 1799 in Jaipur, has 953 windows with lattice screens that let in a gentle breeze.",
+    "Architect Yatin Pandya says these screens let air circulate, protect buildings from sunlight, and give people privacy.",
+    "Buildings are a big climate problem: in 2019, they produced 38% of global CO2 emissions, and the number of air conditioners worldwide is expected to more than triple by 2050.",
+    "India faced record heat in 2022, reaching 49C (120F) in Delhi in May, so the government launched the India Cooling Action Plan in 2019.",
+    "Architects are now bringing jaali back.",
+    "It works through the Venturi effect: air gets compressed as it passes through the small holes and comes out cooler.",
+    "At the Punjab Kesari newspaper headquarters in New Delhi, a double jaali screen pulls colder air inside and reduces the load on the air conditioner.",
+    "At a student building in Gurugram, the jaali cut air conditioning needs by 35%.",
+    "There are some limits, though.",
+    "The holes may not keep out insects, and one design does not fit every climate."
+  ],
+  "questions": [
+    {
+      "question": "How many jaali windows does the Hawa Mahal have?",
+      "options": [
+        "953",
+        "395",
+        "1799",
+        "38"
+      ],
+      "answer": "953"
+    },
+    {
+      "question": "According to the summary, how does the Venturi effect help jaali cool the air?",
+      "options": [
+        "Air is compressed through small holes and comes out cooler.",
+        "Sunlight is trapped in the holes and turned into cold air.",
+        "The screens heat the air before sending it into the building.",
+        "Water flows through the holes and removes all indoor heat."
+      ],
+      "answer": "Air is compressed through small holes and comes out cooler."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220920-how-indias-lattice-buildings-cool-without-air-con"
+}

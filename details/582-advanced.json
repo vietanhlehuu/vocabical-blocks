@@ -1,0 +1,54 @@
+{
+  "title": "The Alpine villages producing their own power",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the Alpine farms of South Tyrol, electricity has long come from the streams next door. The Furtalm, a mountain farm in the northern Italian Alps, runs entirely on a tiny hydropower plant hidden out of sight — enough for the milking machine, the cheese dairy, and the kitchen where hikers eat homemade dumplings. \"Electricity is free here,\" says Alexandra Larch, whose family runs the farm. It's a way of life rooted in necessity: after the traditionally German-speaking region came under Italian rule in the early 20th Century, big dams served distant factories rather than remote valleys, so communities built their own plants. Franz Schwitzer's Pflersch cooperative, which lit up its first hamlet almost 100 years ago, now counts roughly 300 members paying 3.1 euro cents per kilowatt hour, against a typical-household market price of 66 euro cents at the time, and could run in isolation from the grid for nine months of the year, given normal weather. South Tyrol generates more than 7,300 gigawatt hours of hydropower a year — some 90% of its electricity — yet over 80% comes from just 30 big plants. The hundreds of small ones contribute little: Switzerland's more than 1,400 plants of up to 10 megawatts produce about 10% of its hydropower output, and globally small plants represent an estimated 91% of installations but only 11% of output. Aquatic ecologist Thiago Couto warns that for every large dam operating there are another eleven small ones, fragmenting rivers and blocking migratory fish — an impact environmental activists have called \"death by a thousand cuts\" — and says the boom is often driven more by subsidies than rural electrification. Still, the evidence is mixed. A five-year study in the Matschertal valley found no significant impact on the small aquatic animals it monitored, though co-author Roberta Bottarin notes there are no fish in that stretch and cautions against treating it as a green light. Christine Weber of Eawag favors case-by-case assessment; her 2018 review found the boom \"exacerbating\" fragmentation and biodiversity loss. Critics still make exceptions for isolated communities, and Schwitzer insists small hydro's social role matters too.",
+  "sentences": [
+    "In the Alpine farms of South Tyrol, electricity has long come from the streams next door.",
+    "The Furtalm, a mountain farm in the northern Italian Alps, runs entirely on a tiny hydropower plant hidden out of sight — enough for the milking machine, the cheese dairy, and the kitchen where hikers eat homemade dumplings.",
+    "\"Electricity is free here,\" says Alexandra Larch, whose family runs the farm.",
+    "It's a way of life rooted in necessity: after the traditionally German-speaking region came under Italian rule in the early 20th Century, big dams served distant factories rather than remote valleys, so communities built their own plants.",
+    "Franz Schwitzer's Pflersch cooperative, which lit up its first hamlet almost 100 years ago, now counts roughly 300 members paying 3.1 euro cents per kilowatt hour, against a typical-household market price of 66 euro cents at the time, and could run in isolation from the grid for nine months of the year, given normal weather.",
+    "South Tyrol generates more than 7,300 gigawatt hours of hydropower a year — some 90% of its electricity — yet over 80% comes from just 30 big plants.",
+    "The hundreds of small ones contribute little: Switzerland's more than 1,400 plants of up to 10 megawatts produce about 10% of its hydropower output, and globally small plants represent an estimated 91% of installations but only 11% of output.",
+    "Aquatic ecologist Thiago Couto warns that for every large dam operating there are another eleven small ones, fragmenting rivers and blocking migratory fish — an impact environmental activists have called \"death by a thousand cuts\" — and says the boom is often driven more by subsidies than rural electrification.",
+    "Still, the evidence is mixed.",
+    "A five-year study in the Matschertal valley found no significant impact on the small aquatic animals it monitored, though co-author Roberta Bottarin notes there are no fish in that stretch and cautions against treating it as a green light.",
+    "Christine Weber of Eawag favors case-by-case assessment; her 2018 review found the boom \"exacerbating\" fragmentation and biodiversity loss.",
+    "Critics still make exceptions for isolated communities, and Schwitzer insists small hydro's social role matters too."
+  ],
+  "questions": [
+    {
+      "question": "What does the tiny hydropower plant power on Alexandra Larch's farm?",
+      "options": [
+        "The milking machine",
+        "The farm tractors",
+        "The heating system",
+        "The village school"
+      ],
+      "answer": "The milking machine"
+    },
+    {
+      "question": "Why do critics argue that small hydropower plants may have a higher ecological cost than previously thought?",
+      "options": [
+        "Their dams can block migrating fish.",
+        "They use too much electricity themselves.",
+        "They export most of their power in summer.",
+        "They can operate only during the winter."
+      ],
+      "answer": "Their dams can block migrating fish."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about the role and environmental impact of small hydropower plants?",
+      "options": [
+        "Small hydropower can be socially valuable for isolated communities, but its wider environmental effects are mixed and should be assessed case by case.",
+        "Small hydropower is the main source of South Tyrol's electricity and has been proven harmless to aquatic life.",
+        "Because small plants are numerous, they produce most of the world's hydropower output and should replace large dams everywhere.",
+        "The evidence shows that subsidies have no role in the growth of small hydropower when rural communities need electricity."
+      ],
+      "answer": "Small hydropower can be socially valuable for isolated communities, but its wider environmental effects are mixed and should be assessed case by case."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221129-the-alpine-villages-producing-their-own-power"
+}

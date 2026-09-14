@@ -1,0 +1,44 @@
+{
+  "title": "Would humans evolve again if we rewound time?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Would humans evolve again if history restarted? The American paleontologist Stephen Jay Gould posed this thought experiment in the late 1980s. His answer was no. He believed that replaying the tape of life a million times would never produce anything like Homo sapiens again, because chance plays a huge role in evolution — from mass extinctions caused by asteroid impacts to random genetic mutations. Yet experiments with bacteria tell a more surprising story. Microbes evolve quickly, so scientists can rerun evolution many times in the lab. One long-running experiment has followed 12 separate populations of E. coli since 1988, spanning more than 65,000 generations — far more than the 7,500-10,000 generations since modern humans appeared. All 12 populations grew faster, became fitter, and developed larger cells, often following very predictable paths. Natural selection acts like a guiding hand, keeping helpful changes and letting harmful ones fade. Unrelated species can even evolve the same traits, like wings and beaks, which appeared separately in extinct pterosaurs and birds. So evolution may be partly predictable. Humans might never walk the Earth again, but whatever world replaced ours would probably feel familiar.",
+  "sentences": [
+    "Would humans evolve again if history restarted?",
+    "The American paleontologist Stephen Jay Gould posed this thought experiment in the late 1980s.",
+    "His answer was no.",
+    "He believed that replaying the tape of life a million times would never produce anything like Homo sapiens again, because chance plays a huge role in evolution — from mass extinctions caused by asteroid impacts to random genetic mutations.",
+    "Yet experiments with bacteria tell a more surprising story.",
+    "Microbes evolve quickly, so scientists can rerun evolution many times in the lab.",
+    "One long-running experiment has followed 12 separate populations of E. coli since 1988, spanning more than 65,000 generations — far more than the 7,500-10,000 generations since modern humans appeared.",
+    "All 12 populations grew faster, became fitter, and developed larger cells, often following very predictable paths.",
+    "Natural selection acts like a guiding hand, keeping helpful changes and letting harmful ones fade.",
+    "Unrelated species can even evolve the same traits, like wings and beaks, which appeared separately in extinct pterosaurs and birds.",
+    "So evolution may be partly predictable.",
+    "Humans might never walk the Earth again, but whatever world replaced ours would probably feel familiar."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists observe in the 12 groups of E. coli?",
+      "options": [
+        "All changed in similar ways",
+        "Only one group changed",
+        "None of the groups changed",
+        "All groups became human"
+      ],
+      "answer": "All changed in similar ways"
+    },
+    {
+      "question": "Why could scientists rerun evolution many times in the laboratory?",
+      "options": [
+        "Because microbes evolve quickly",
+        "Because humans reproduce every generation",
+        "Because mutations never happen by chance",
+        "Because all species follow exactly the same path"
+      ],
+      "answer": "Because microbes evolve quickly"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190709-would-humans-evolve-again-if-we-rewound-time"
+}

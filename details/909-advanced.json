@@ -1,0 +1,55 @@
+{
+  "title": "The world’s most nutritious foods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In an effort to cut through nutrition noise at a time when lockdowns had many people rethinking their diets, BBC Future revisited a ranking built by scientists who analyzed more than 1,000 raw foods and assigned each a nutritional score. The logic behind the scoring is subtle: no ideal food exists that would meet, but never exceed, our daily nutrient demands on its own. Instead, the score rewards foods that, eaten in combination with others, are likely to meet those needs without overloading any one nutrient. The result is a list full of surprises. Almonds take the top spot with a score of 97, praised for mono-unsaturated fats that promote cardiovascular health and may help with diabetes. The cherimoya follows at 96, then ocean perch at 89. Pork fat lands at number 8 with a score of 73, ahead of many vegetables, because it is more unsaturated than lamb or beef fat and a decent source of B vitamins and minerals. Leafy greens fill much of the rest of the list: Swiss chard scores 78, beet greens 70, and watercress 68. Spinach appears twice, at numbers 45 and 24, because preparation matters: freezing helps prevent nutrients from degrading, so frozen spinach outranks fresh. The authors hedge carefully throughout. Octopus, though nutritious, may carry shellfish toxins; perch, pike, and bluefin tuna carry mercury warnings for pregnant women; clams demand care to avoid food poisoning. They also caution that some listed foods are endangered species they would not recommend, and urge buyers to research ingredients' provenance. The ranking draws on the study \"Uncovering the Nutritional Landscape of Food\" in PLoS ONE, with nutritional data from the USDA's National Nutrient Database, Release 28, plus insights from the Encyclopaedia of Food and Health (2016).",
+  "sentences": [
+    "In an effort to cut through nutrition noise at a time when lockdowns had many people rethinking their diets, BBC Future revisited a ranking built by scientists who analyzed more than 1,000 raw foods and assigned each a nutritional score.",
+    "The logic behind the scoring is subtle: no ideal food exists that would meet, but never exceed, our daily nutrient demands on its own.",
+    "Instead, the score rewards foods that, eaten in combination with others, are likely to meet those needs without overloading any one nutrient.",
+    "The result is a list full of surprises.",
+    "Almonds take the top spot with a score of 97, praised for mono-unsaturated fats that promote cardiovascular health and may help with diabetes.",
+    "The cherimoya follows at 96, then ocean perch at 89.",
+    "Pork fat lands at number 8 with a score of 73, ahead of many vegetables, because it is more unsaturated than lamb or beef fat and a decent source of B vitamins and minerals.",
+    "Leafy greens fill much of the rest of the list: Swiss chard scores 78, beet greens 70, and watercress 68.",
+    "Spinach appears twice, at numbers 45 and 24, because preparation matters: freezing helps prevent nutrients from degrading, so frozen spinach outranks fresh.",
+    "The authors hedge carefully throughout.",
+    "Octopus, though nutritious, may carry shellfish toxins; perch, pike, and bluefin tuna carry mercury warnings for pregnant women; clams demand care to avoid food poisoning.",
+    "They also caution that some listed foods are endangered species they would not recommend, and urge buyers to research ingredients' provenance.",
+    "The ranking draws on the study \"Uncovering the Nutritional Landscape of Food\" in PLoS ONE, with nutritional data from the USDA's National Nutrient Database, Release 28, plus insights from the Encyclopaedia of Food and Health (2016)."
+  ],
+  "questions": [
+    {
+      "question": "Which food came first?",
+      "options": [
+        "Cherimoya",
+        "Almonds",
+        "Ocean perch",
+        "Watercress"
+      ],
+      "answer": "Almonds"
+    },
+    {
+      "question": "Why did frozen spinach rank higher than fresh spinach?",
+      "options": [
+        "Freezing helps prevent its nutrients from degrading.",
+        "Fresh spinach contains too much mercury.",
+        "Frozen spinach has more calories than fresh spinach.",
+        "Scientists tested only frozen spinach."
+      ],
+      "answer": "Freezing helps prevent its nutrients from degrading."
+    },
+    {
+      "question": "According to the scoring logic, which eating approach best matches how foods should help meet daily nutrient needs?",
+      "options": [
+        "Eating one perfect food that meets every need on its own",
+        "Combining different foods to meet daily needs without overloading one nutrient",
+        "Choosing foods with the highest amount of every nutrient",
+        "Eating only foods that appear in the top three"
+      ],
+      "answer": "Combining different foods to meet daily needs without overloading one nutrient"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180126-the-100-most-nutritious-foods"
+}

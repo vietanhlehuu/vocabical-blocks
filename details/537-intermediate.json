@@ -1,0 +1,42 @@
+{
+  "title": "What will replace the International Space Station?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The International Space Station, the largest thing humans have ever built in space, will be taken out of orbit in 2031 because its hardware is getting old. The project began in 1998 when Russia launched the Zarya module, and crews have lived there continuously since November 2000. The station spans a football field, weighs more than 400 tonnes, and orbits Earth at 18,000mph. It cost at least $150bn (£120bn). Scientists ran thousands of experiments aboard, from studying Alzheimer's and Parkinson's to growing lettuce in space. Experts do not agree on its value. Space policy expert Wendy Whitman Cobb calls it a great story of cooperation between the US and Russia after the Cold War. But Lord Martin Rees says the price was too high for the science alone and prefers robotic missions. After the ISS ends, companies such as Axiom Space hope to build commercial stations, though some scientists doubt these can make money. Nasa will use the $3bn (£2.4bn) it spends each year on the ISS to send astronauts back to the Moon.",
+  "sentences": [
+    "The International Space Station, the largest thing humans have ever built in space, will be taken out of orbit in 2031 because its hardware is getting old.",
+    "The project began in 1998 when Russia launched the Zarya module, and crews have lived there continuously since November 2000.",
+    "The station spans a football field, weighs more than 400 tonnes, and orbits Earth at 18,000mph.",
+    "It cost at least $150bn (£120bn).",
+    "Scientists ran thousands of experiments aboard, from studying Alzheimer's and Parkinson's to growing lettuce in space.",
+    "Experts do not agree on its value.",
+    "Space policy expert Wendy Whitman Cobb calls it a great story of cooperation between the US and Russia after the Cold War.",
+    "But Lord Martin Rees says the price was too high for the science alone and prefers robotic missions.",
+    "After the ISS ends, companies such as Axiom Space hope to build commercial stations, though some scientists doubt these can make money.",
+    "Nasa will use the $3bn (£2.4bn) it spends each year on the ISS to send astronauts back to the Moon."
+  ],
+  "questions": [
+    {
+      "question": "When will the International Space Station end?",
+      "options": [
+        "In 2031",
+        "In 2025",
+        "In 1998",
+        "In November 2000"
+      ],
+      "answer": "In 2031"
+    },
+    {
+      "question": "Why will the International Space Station be taken out of orbit in 2031?",
+      "options": [
+        "Because its hardware is getting old",
+        "Because scientists have finished all experiments",
+        "Because Russia has stopped launching modules",
+        "Because it is too small for astronauts"
+      ],
+      "answer": "Because its hardware is getting old"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230512-what-will-replace-the-international-space-station"
+}

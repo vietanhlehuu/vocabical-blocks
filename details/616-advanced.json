@@ -1,0 +1,53 @@
+{
+  "title": "How to properly brush your teeth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For all its familiarity, toothbrushing is something most of us get wrong. One Swedish study found as few as 1 in 10 people practice the best technique, and a Bupa survey of 2,000 Britons found almost half didn't know how to brush properly — hardly surprising, given that researchers have counted at least 66 conflicting pieces of expert advice on the subject. Josefine Hirschfeld of the University of Birmingham argues that anyone who has never been trained by a dentist probably brushes incorrectly. The priority isn't removing food remnants but disrupting the biofilm — dental plaque, home to some 700 bacterial species — and above all at the gumline, where microbes infiltrate tissue and eventually trigger periodontitis. The modified Bass technique, holding the brush at 45 degrees and making small vibratory strokes along the gumline, is among the most effective, though it takes genuine dexterity; pressure should stay within roughly 150-400g, since brushing too hard can tear gum tissue and wear grooves into enamel over time. Official bodies recommend at least two minutes, twice daily, yet measured sessions run from 33 to 97 seconds and only about 25% of people brush adequately — a gap easily closed with timers or electric brushes. Timing matters too: after acidic breakfasts like coffee or citrus, the American Dental Association advises waiting 60 minutes before brushing, because acid temporarily softens enamel while saliva remineralizes it; the evening brush, however, should always come last before bed, when saliva flow drops. On tools, medium bristles and modestly abrasive paste are safest — whitening charcoal products have little supporting evidence and many lack fluoride — while meta-analyses give electric toothbrushes a moderate evidence edge (though their authors disclosed industry funding). Flossing remains contentious in trials, but a withdrawn review was later updated to find flossing significantly reduces gingivitis, and Carter reckons perhaps just 1 in 20 Britons floss habitually; a 2019 survey found one-third of UK adults never had. Fluoride content — at least 1,350 ppm for adults and 1,000 ppm for children — is the decisive ingredient, and spitting rather than rinsing keeps it working longer. The payoff extends beyond teeth: growing evidence links gum inflammation to type 2 diabetes, cardiovascular disease, and cognitive decline.",
+  "sentences": [
+    "For all its familiarity, toothbrushing is something most of us get wrong.",
+    "One Swedish study found as few as 1 in 10 people practice the best technique, and a Bupa survey of 2,000 Britons found almost half didn't know how to brush properly — hardly surprising, given that researchers have counted at least 66 conflicting pieces of expert advice on the subject.",
+    "Josefine Hirschfeld of the University of Birmingham argues that anyone who has never been trained by a dentist probably brushes incorrectly.",
+    "The priority isn't removing food remnants but disrupting the biofilm — dental plaque, home to some 700 bacterial species — and above all at the gumline, where microbes infiltrate tissue and eventually trigger periodontitis.",
+    "The modified Bass technique, holding the brush at 45 degrees and making small vibratory strokes along the gumline, is among the most effective, though it takes genuine dexterity; pressure should stay within roughly 150-400g, since brushing too hard can tear gum tissue and wear grooves into enamel over time.",
+    "Official bodies recommend at least two minutes, twice daily, yet measured sessions run from 33 to 97 seconds and only about 25% of people brush adequately — a gap easily closed with timers or electric brushes.",
+    "Timing matters too: after acidic breakfasts like coffee or citrus, the American Dental Association advises waiting 60 minutes before brushing, because acid temporarily softens enamel while saliva remineralizes it; the evening brush, however, should always come last before bed, when saliva flow drops.",
+    "On tools, medium bristles and modestly abrasive paste are safest — whitening charcoal products have little supporting evidence and many lack fluoride — while meta-analyses give electric toothbrushes a moderate evidence edge (though their authors disclosed industry funding).",
+    "Flossing remains contentious in trials, but a withdrawn review was later updated to find flossing significantly reduces gingivitis, and Carter reckons perhaps just 1 in 20 Britons floss habitually; a 2019 survey found one-third of UK adults never had.",
+    "Fluoride content — at least 1,350 ppm for adults and 1,000 ppm for children — is the decisive ingredient, and spitting rather than rinsing keeps it working longer.",
+    "The payoff extends beyond teeth: growing evidence links gum inflammation to type 2 diabetes, cardiovascular disease, and cognitive decline."
+  ],
+  "questions": [
+    {
+      "question": "What do experts say is more important to clean than the teeth themselves?",
+      "options": [
+        "The gumline",
+        "The tongue",
+        "The roof of the mouth",
+        "The lips"
+      ],
+      "answer": "The gumline"
+    },
+    {
+      "question": "Why is the gumline especially important when brushing your teeth?",
+      "options": [
+        "Microbes can enter the gums there and cause disease.",
+        "Food stays there longer than anywhere else in the mouth.",
+        "It is the only place where fluoride toothpaste can work.",
+        "The gumline is harder than the rest of the teeth."
+      ],
+      "answer": "Microbes can enter the gums there and cause disease."
+    },
+    {
+      "question": "Which statement best summarizes the article's advice about when to brush in relation to meals and sleep?",
+      "options": [
+        "Wait 60 minutes after an acidic breakfast before brushing, but make the evening brushing the last thing before bed.",
+        "Brush immediately after an acidic breakfast, but avoid brushing in the evening before bed.",
+        "Wait 60 minutes after every meal before brushing, and brush before eating breakfast.",
+        "Brush before an acidic breakfast and immediately after dinner to protect enamel while sleeping."
+      ],
+      "answer": "Wait 60 minutes after an acidic breakfast before brushing, but make the evening brushing the last thing before bed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220718-the-best-way-to-brush-your-teeth"
+}

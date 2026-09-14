@@ -1,0 +1,54 @@
+{
+  "title": "How the war in Ukraine is killing marine mammals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Dolphins and porpoises have been washing up on Black Sea shores in striking numbers since Russia's full-scale invasion of Ukraine in February 2022, and researchers increasingly blame the noise of war. Ivan Rusev, head of research at Ukraine's Tuzly National Nature Park, typically finds three or four dead dolphins a year along the park's 44km of coast; after the invasion, his team counted 35 dead cetaceans on just 5km of accessible shoreline between February 24 and the end of August. Unlike earlier carcasses, these bore no marks from fishing gear. By May 2022, roughly 2,500 strandings had been reported across the region, though Rusev believes the true toll is far higher since most dolphins sink unseen. Romania's Mare Nostrum logged 194 stranded animals through September, versus its usual fewer than 100. The leading suspect is acoustic trauma, chiefly from sonar used by Russia's six Black Sea submarines, which a Rusi analysis says substantially outmatch other regional navies. Precedent supports the hypothesis: the US Navy acknowledged sonar caused a 2000 mass stranding in the Bahamas, and naval exercises were probably behind a 2008 event in Cornwall that killed at least 26 dolphins. Yet proving causation is difficult — inner-ear damage is detectable only within 24 hours of death, before decay sets in — so scientists hedge. Pavel Goldin of Kyiv's Schmalhausen Institute calls the timing significant but still treats acoustic trauma as a serious hypothesis rather than a proven cause, while conservationist Dimitar Popov notes sonar rarely kills outright; it disables navigation and feeding, leaving animals to strand alive or starve. War has also scattered the animals: Popov recorded the highest cetacean density off Bulgaria in six years. The conflict compounds pressure on a sea already fragile — technically dead below about 180m, with 87% of its water anoxic — where a 2019 Accobams survey estimated about 253,000 cetaceans, down from perhaps one to two million in 1900. Rusev has proposed a 5,000sq km maritime national park, which Ukraine's environment ministry backs, but experts caution that paper protections mean little without enforcement in a region plagued by illegal fishing and corruption.",
+  "sentences": [
+    "Dolphins and porpoises have been washing up on Black Sea shores in striking numbers since Russia's full-scale invasion of Ukraine in February 2022, and researchers increasingly blame the noise of war.",
+    "Ivan Rusev, head of research at Ukraine's Tuzly National Nature Park, typically finds three or four dead dolphins a year along the park's 44km of coast; after the invasion, his team counted 35 dead cetaceans on just 5km of accessible shoreline between February 24 and the end of August.",
+    "Unlike earlier carcasses, these bore no marks from fishing gear.",
+    "By May 2022, roughly 2,500 strandings had been reported across the region, though Rusev believes the true toll is far higher since most dolphins sink unseen.",
+    "Romania's Mare Nostrum logged 194 stranded animals through September, versus its usual fewer than 100.",
+    "The leading suspect is acoustic trauma, chiefly from sonar used by Russia's six Black Sea submarines, which a Rusi analysis says substantially outmatch other regional navies.",
+    "Precedent supports the hypothesis: the US Navy acknowledged sonar caused a 2000 mass stranding in the Bahamas, and naval exercises were probably behind a 2008 event in Cornwall that killed at least 26 dolphins.",
+    "Yet proving causation is difficult — inner-ear damage is detectable only within 24 hours of death, before decay sets in — so scientists hedge.",
+    "Pavel Goldin of Kyiv's Schmalhausen Institute calls the timing significant but still treats acoustic trauma as a serious hypothesis rather than a proven cause, while conservationist Dimitar Popov notes sonar rarely kills outright; it disables navigation and feeding, leaving animals to strand alive or starve.",
+    "War has also scattered the animals: Popov recorded the highest cetacean density off Bulgaria in six years.",
+    "The conflict compounds pressure on a sea already fragile — technically dead below about 180m, with 87% of its water anoxic — where a 2019 Accobams survey estimated about 253,000 cetaceans, down from perhaps one to two million in 1900.",
+    "Rusev has proposed a 5,000sq km maritime national park, which Ukraine's environment ministry backs, but experts caution that paper protections mean little without enforcement in a region plagued by illegal fishing and corruption."
+  ],
+  "questions": [
+    {
+      "question": "Why do scientists think the dolphins are dying?",
+      "options": [
+        "The war in Ukraine is probably causing the deaths.",
+        "The dolphins cannot find enough warm water.",
+        "Fishing boats are catching all the dolphins.",
+        "The animals are leaving the Black Sea for food."
+      ],
+      "answer": "The war in Ukraine is probably causing the deaths."
+    },
+    {
+      "question": "Why is the real number of dolphin and porpoise deaths probably higher than the reported number?",
+      "options": [
+        "Most of the bodies sink and are not seen.",
+        "Scientists count the same animals more than once.",
+        "The animals die only in countries without researchers.",
+        "Many bodies are carried into rivers before they reach the sea."
+      ],
+      "answer": "Most of the bodies sink and are not seen."
+    },
+    {
+      "question": "Which statement best captures why researchers consider sonar a serious explanation for the strandings but do not yet call it a proven cause?",
+      "options": [
+        "The timing, the scale of the strandings, and earlier naval incidents support the hypothesis, but the short window for detecting inner-ear damage makes causation difficult to prove.",
+        "Sonar is ruled out because it affects only fish, while the strandings are caused by illegal fishing across the Black Sea.",
+        "The hypothesis is proven because every dead animal had visible marks from sonar, although scientists have not yet published the results.",
+        "Researchers reject sonar because the animals were found alive, and they believe the war changed only where the dolphins travelled."
+      ],
+      "answer": "The timing, the scale of the strandings, and earlier naval incidents support the hypothesis, but the short window for detecting inner-ear damage makes causation difficult to prove."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221222-how-the-war-in-ukraine-is-killing-marine-mammals"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Planting trees doesn’t always help with climate change",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Reforestation has become one of the most popular ideas for fighting climate change, promoted by campaigners like Greta Thunberg, who has argued for protecting and replanting forests, and backed by governments that have planted millions of trees. The logic is sound: growing trees pull carbon dioxide from the air and lock it away for decades or centuries, making forests a natural carbon sink. But the science is messier than the slogans suggest. A widely cited 2019 study led by Thomas Crowther of ETH-Zurich estimated room for an extra 0.9 billion hectares of forest that could store 752 billion tons of CO2, calling tree planting \"one of the most effective carbon drawdown solutions to date.\" Four critical comments published in Science argued the team overestimated storage by a factor of five, and by May 2020 Crowther's group issued a correction admitting headline claims were \"incorrect\" and the data contained \"errors.\" Trees also complicate the climate in other ways: because they are dark, they absorb more heat, so planting in snowy polar regions likely causes net warming while the tropics are the best bet — though Beverly Law of Oregon State University argues the snow-cover concern is overblown since warming will melt much of that snow anyway. Tree emissions form aerosols that cool the planet by seeding clouds, yet can also produce methane or ozone; Dominick Spracklen calls these effects small compared with carbon storage. The most credible estimate comes from Bronsom Griscom's 2017 study: natural climate solutions could theoretically absorb 23.8 billion tons of CO2 per year, though cost-effectiveness makes 11-15 billion more plausible, roughly 30% of what's needed. Genuine uncertainties remain — drought, fire, nutrients — but the biggest obstacles may be political: finding land where people actually want forests, from the sheep-farming hills of Wales to contested ground everywhere.",
+  "sentences": [
+    "Reforestation has become one of the most popular ideas for fighting climate change, promoted by campaigners like Greta Thunberg, who has argued for protecting and replanting forests, and backed by governments that have planted millions of trees.",
+    "The logic is sound: growing trees pull carbon dioxide from the air and lock it away for decades or centuries, making forests a natural carbon sink.",
+    "But the science is messier than the slogans suggest.",
+    "A widely cited 2019 study led by Thomas Crowther of ETH-Zurich estimated room for an extra 0.9 billion hectares of forest that could store 752 billion tons of CO2, calling tree planting \"one of the most effective carbon drawdown solutions to date.\"",
+    "Four critical comments published in Science argued the team overestimated storage by a factor of five, and by May 2020 Crowther's group issued a correction admitting headline claims were \"incorrect\" and the data contained \"errors.\"",
+    "Trees also complicate the climate in other ways: because they are dark, they absorb more heat, so planting in snowy polar regions likely causes net warming while the tropics are the best bet — though Beverly Law of Oregon State University argues the snow-cover concern is overblown since warming will melt much of that snow anyway.",
+    "Tree emissions form aerosols that cool the planet by seeding clouds, yet can also produce methane or ozone; Dominick Spracklen calls these effects small compared with carbon storage.",
+    "The most credible estimate comes from Bronsom Griscom's 2017 study: natural climate solutions could theoretically absorb 23.8 billion tons of CO2 per year, though cost-effectiveness makes 11-15 billion more plausible, roughly 30% of what's needed.",
+    "Genuine uncertainties remain — drought, fire, nutrients — but the biggest obstacles may be political: finding land where people actually want forests, from the sheep-farming hills of Wales to contested ground everywhere."
+  ],
+  "questions": [
+    {
+      "question": "What do trees take in and store?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Snow",
+        "Coal"
+      ],
+      "answer": "Carbon dioxide"
+    },
+    {
+      "question": "Why are the tropics considered a better place for planting trees than snowy polar regions?",
+      "options": [
+        "Dark forests absorb more heat than snow or grass.",
+        "Trees cannot grow in the tropics.",
+        "Snow makes trees remove less carbon dioxide from the air.",
+        "Governments have planted the most trees in polar regions."
+      ],
+      "answer": "Dark forests absorb more heat than snow or grass."
+    },
+    {
+      "question": "What does the article suggest about tree planting as a climate solution, considering both its potential and its limitations?",
+      "options": [
+        "Trees can remove substantial carbon, but their benefits are uncertain and they must be combined with other actions.",
+        "Trees are ineffective because forests never store carbon for long periods.",
+        "Trees can completely reverse climate change if enough land is available.",
+        "Trees should mainly be planted in snowy polar regions because they cool the planet there."
+      ],
+      "answer": "Trees can remove substantial carbon, but their benefits are uncertain and they must be combined with other actions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200521-planting-trees-doesnt-always-help-with-climate-change"
+}

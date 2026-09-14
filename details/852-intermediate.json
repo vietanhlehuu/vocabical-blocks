@@ -1,0 +1,45 @@
+{
+  "title": "The man who discovered umami",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For hundreds of years, people thought food had just four basic tastes: sweet, salty, bitter, and sour. Then a Japanese chemist named Kikunae Ikeda changed that. He spent years studying dashi, a Japanese broth made from seaweed and dried fish flakes, trying to find the molecules behind its special savory flavor. In 1909, he announced his finding in a scientific paper. The molecule was glutamate, an amino acid and a key building block of proteins. He argued that its warm, savory taste deserved a place beside the other basic tastes, and he gave it a name: umami, based on a Japanese word meaning \"delicious.\" His idea was not popular at first. His paper stayed in Japanese until 2002, when it was finally translated into English, and umami did not act like other tastes anyway. But over the next hundred years, scientists found more proof. They discovered two other molecules that trigger the same taste: inosinate in bonito fish flakes and guanylate in dried shiitake mushrooms. Together, these molecules create a much stronger effect than each one alone. About twenty years ago, researchers found special receptors in our taste buds that pick up amino acids, which helped confirm Ikeda's claim. Umami is real, and we know the taste from birth: breast milk has about the same level of glutamate as dashi.",
+  "sentences": [
+    "For hundreds of years, people thought food had just four basic tastes: sweet, salty, bitter, and sour.",
+    "Then a Japanese chemist named Kikunae Ikeda changed that.",
+    "He spent years studying dashi, a Japanese broth made from seaweed and dried fish flakes, trying to find the molecules behind its special savory flavor.",
+    "In 1909, he announced his finding in a scientific paper.",
+    "The molecule was glutamate, an amino acid and a key building block of proteins.",
+    "He argued that its warm, savory taste deserved a place beside the other basic tastes, and he gave it a name: umami, based on a Japanese word meaning \"delicious.\"",
+    "His idea was not popular at first.",
+    "His paper stayed in Japanese until 2002, when it was finally translated into English, and umami did not act like other tastes anyway.",
+    "But over the next hundred years, scientists found more proof.",
+    "They discovered two other molecules that trigger the same taste: inosinate in bonito fish flakes and guanylate in dried shiitake mushrooms.",
+    "Together, these molecules create a much stronger effect than each one alone.",
+    "About twenty years ago, researchers found special receptors in our taste buds that pick up amino acids, which helped confirm Ikeda's claim.",
+    "Umami is real, and we know the taste from birth: breast milk has about the same level of glutamate as dashi."
+  ],
+  "questions": [
+    {
+      "question": "What did Ikeda call the new savory taste?",
+      "options": [
+        "umami",
+        "dashi",
+        "glutamate",
+        "Aji-No-Moto"
+      ],
+      "answer": "umami"
+    },
+    {
+      "question": "Why did researchers' discovery of special receptors in taste buds help confirm Ikeda's claim?",
+      "options": [
+        "They found receptors that detect amino acids.",
+        "They translated Ikeda's paper into English.",
+        "They showed that the molecules are stronger together.",
+        "They found that breast milk contains glutamate."
+      ],
+      "answer": "They found receptors that detect amino acids."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190503-the-mystery-taste-that-always-eluded-us"
+}

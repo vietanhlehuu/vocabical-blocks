@@ -1,0 +1,44 @@
+{
+  "title": "Why human brains were bigger 3,000 years ago",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Human brains have shrunk over time, and scientists say the change began surprisingly recently. Anthropologist Jeremy DeSilva of Dartmouth College and his colleagues found that brain size started to decrease just 3,000 years ago — far sooner than the 30,000 years they had expected. On average, the lost volume equals about four ping pong balls. Why did this happen during an age of growing cities, farming, and writing? One idea comes from ants. Some ant species with large societies evolved bigger brains, but fungus-farming ants did not. DeSilva's team suggests that in complex societies, where work is divided among many members, thinking may become shared — intelligence goes collective. Writing might play a role too, since it lets us store information outside our own brains. Smaller brains do not mean people got stupider. A 2018 study of 13,600 people from the UK Biobank found that bigger brains were linked only weakly to higher IQ test scores; some people with small brains did very well. Co-author Philipp Koellinger said the relationship is \"all over the place\" and does not support biodeterminism. Researchers add that brain structure probably matters more than sheer size.",
+  "sentences": [
+    "Human brains have shrunk over time, and scientists say the change began surprisingly recently.",
+    "Anthropologist Jeremy DeSilva of Dartmouth College and his colleagues found that brain size started to decrease just 3,000 years ago — far sooner than the 30,000 years they had expected.",
+    "On average, the lost volume equals about four ping pong balls.",
+    "Why did this happen during an age of growing cities, farming, and writing?",
+    "One idea comes from ants.",
+    "Some ant species with large societies evolved bigger brains, but fungus-farming ants did not.",
+    "DeSilva's team suggests that in complex societies, where work is divided among many members, thinking may become shared — intelligence goes collective.",
+    "Writing might play a role too, since it lets us store information outside our own brains.",
+    "Smaller brains do not mean people got stupider.",
+    "A 2018 study of 13,600 people from the UK Biobank found that bigger brains were linked only weakly to higher IQ test scores; some people with small brains did very well.",
+    "Co-author Philipp Koellinger said the relationship is \"all over the place\" and does not support biodeterminism.",
+    "Researchers add that brain structure probably matters more than sheer size."
+  ],
+  "questions": [
+    {
+      "question": "About when did human brains begin to get smaller?",
+      "options": [
+        "About 300 years ago",
+        "About 3,000 years ago",
+        "About 30,000 years ago",
+        "About 300,000 years ago"
+      ],
+      "answer": "About 3,000 years ago"
+    },
+    {
+      "question": "According to DeSilva's team, why might complex societies allow some ants and perhaps humans to have smaller individual brains?",
+      "options": [
+        "Each individual must solve every problem alone",
+        "Thinking and information can be shared across the group",
+        "Complex societies give every member more physical strength",
+        "Fungus farming makes all members develop larger brains"
+      ],
+      "answer": "Thinking and information can be shared across the group"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220503-why-human-brains-were-bigger-3000-years-ago"
+}

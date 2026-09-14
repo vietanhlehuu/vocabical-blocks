@@ -1,0 +1,41 @@
+{
+  "title": "The A-Z of AI: 30 terms you need to understand artificial intelligence",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every big technology brings new words we all have to learn, and artificial intelligence is no exception. Most AI today is 'weak', meaning it does one job well. But companies like OpenAI and DeepMind are working toward 'artificial general intelligence' — an AI as flexible as a human mind. That raises the 'alignment problem': how can we be sure AI shares human values? In early July, OpenAI announced a 'superalignment' program, admitting there is currently no solution for steering or controlling a potentially superintelligent AI. Other important terms include 'hallucination' (a confident false answer), 'bias' (AI learning unfair stereotypes from skewed data), and 'jailbreak' (tricking an AI past its safety rules — one researcher got chatbots to explain how to hotwire a car using a word game). The computing power used to train AI has doubled every 3.4 months since 2012; OpenAI's GPT-3, trained in 2020, needed 600,000 times more than a top 2012 system, and it learned from 45TB of text. Voice cloning tools need only a minute of someone speaking. Some researchers signed a letter calling for a six-month pause on powerful AI, and in June 2023 the European Parliament adopted an AI Act that could become the world's first detailed law on artificial intelligence.",
+  "sentences": [
+    "Every big technology brings new words we all have to learn, and artificial intelligence is no exception.",
+    "Most AI today is 'weak', meaning it does one job well.",
+    "But companies like OpenAI and DeepMind are working toward 'artificial general intelligence' — an AI as flexible as a human mind.",
+    "That raises the 'alignment problem': how can we be sure AI shares human values?",
+    "In early July, OpenAI announced a 'superalignment' program, admitting there is currently no solution for steering or controlling a potentially superintelligent AI.",
+    "Other important terms include 'hallucination' (a confident false answer), 'bias' (AI learning unfair stereotypes from skewed data), and 'jailbreak' (tricking an AI past its safety rules — one researcher got chatbots to explain how to hotwire a car using a word game).",
+    "The computing power used to train AI has doubled every 3.4 months since 2012; OpenAI's GPT-3, trained in 2020, needed 600,000 times more than a top 2012 system, and it learned from 45TB of text.",
+    "Voice cloning tools need only a minute of someone speaking.",
+    "Some researchers signed a letter calling for a six-month pause on powerful AI, and in June 2023 the European Parliament adopted an AI Act that could become the world's first detailed law on artificial intelligence."
+  ],
+  "questions": [
+    {
+      "question": "What does an AI hallucination mean?",
+      "options": [
+        "An AI gives a wrong answer but sounds very sure",
+        "An AI learns only from fair data",
+        "An AI follows every human value",
+        "An AI uses less power to train"
+      ],
+      "answer": "An AI gives a wrong answer but sounds very sure"
+    },
+    {
+      "question": "How did GPT-3's training power compare with that of a top 2012 AI system?",
+      "options": [
+        "It was 600,000 times greater",
+        "It was about half as great",
+        "It was exactly the same",
+        "It was less than 100 times greater"
+      ],
+      "answer": "It was 600,000 times greater"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230717-what-you-should-know-about-artificial-intelligence-from-a-z"
+}

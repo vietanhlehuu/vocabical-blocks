@@ -1,0 +1,58 @@
+{
+  "title": "The batteries powering the world's fastest racing EVs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When 20 cars line up on the Sao Paulo Street Circuit on December 6, it will open Formula E's 12th season - the world's fastest racing contest for electric vehicles. The 2.93km (1.8-mile) course has just 11 corners and long straights where the cars run flat out, reaching 200mph (322km/h) and sprinting from 0 to 60mph (96km/h) in 1.82 seconds. That's not quite Formula One pace, which tops out at 233mph (375km/h), but the gap keeps narrowing; a faster next-generation car was announced in November. The batteries themselves are ordinary in chemical terms - lithium-ion with nickel, manganese and cobalt, known as NMC. \"The battery in your TV remote has the same fundamental chemical reaction,\" says Douglas Campling of Fortescue Zero. What sets them apart is packaging and power. Cells about the size of an A5 notebook stack into modules of a few hundred, with cooling plates between them, and the assembly gives the whole chassis its stiffness, saving weight. The pack can deliver or receive energy at 600 kilowatts - a little over 800 horsepower, far beyond what a Toyota Prius battery manages - and its cells have an extremely high C-rate, meaning they charge and discharge rapidly. There's still an apparent shortfall: cars start with at most 52kWh while a race can consume up to around 90kWh, so drivers have only 65% of the energy they need. Two tricks close the gap. Regenerative braking turns the motors on both axles into generators - the rear axle has no friction brakes at all, which removes a source of particulate air pollution - and Formula E often adds corners or chicanes to create enough braking zones. Pit Boost, introduced last season, adds 3.85kWh in 30 seconds at 600kW, about four times what the fastest commercial chargers manage, adding suspense as broadcasts show remaining energy in the final laps. The wider payoff may be ordinary EVs. Campling says range anxiety has \"kind of gone away,\" replaced by charge anxiety, and faster charging is part of the answer. Fortescue Zero's Elysia battery management system, which detects faults and improves performance, is being added to all Jaguar Land Rover vehicles. As Beth Paretta, Formula E's vice president of sporting, puts it: \"The racetrack is a laboratory, and always has been.\"",
+  "sentences": [
+    "When 20 cars line up on the Sao Paulo Street Circuit on December 6, it will open Formula E's 12th season - the world's fastest racing contest for electric vehicles.",
+    "The 2.93km (1.8-mile) course has just 11 corners and long straights where the cars run flat out, reaching 200mph (322km/h) and sprinting from 0 to 60mph (96km/h) in 1.82 seconds.",
+    "That's not quite Formula One pace, which tops out at 233mph (375km/h), but the gap keeps narrowing; a faster next-generation car was announced in November.",
+    "The batteries themselves are ordinary in chemical terms - lithium-ion with nickel, manganese and cobalt, known as NMC.",
+    "\"The battery in your TV remote has the same fundamental chemical reaction,\" says Douglas Campling of Fortescue Zero.",
+    "What sets them apart is packaging and power.",
+    "Cells about the size of an A5 notebook stack into modules of a few hundred, with cooling plates between them, and the assembly gives the whole chassis its stiffness, saving weight.",
+    "The pack can deliver or receive energy at 600 kilowatts - a little over 800 horsepower, far beyond what a Toyota Prius battery manages - and its cells have an extremely high C-rate, meaning they charge and discharge rapidly.",
+    "There's still an apparent shortfall: cars start with at most 52kWh while a race can consume up to around 90kWh, so drivers have only 65% of the energy they need.",
+    "Two tricks close the gap.",
+    "Regenerative braking turns the motors on both axles into generators - the rear axle has no friction brakes at all, which removes a source of particulate air pollution - and Formula E often adds corners or chicanes to create enough braking zones.",
+    "Pit Boost, introduced last season, adds 3.85kWh in 30 seconds at 600kW, about four times what the fastest commercial chargers manage, adding suspense as broadcasts show remaining energy in the final laps.",
+    "The wider payoff may be ordinary EVs.",
+    "Campling says range anxiety has \"kind of gone away,\" replaced by charge anxiety, and faster charging is part of the answer.",
+    "Fortescue Zero's Elysia battery management system, which detects faults and improves performance, is being added to all Jaguar Land Rover vehicles.",
+    "As Beth Paretta, Formula E's vice president of sporting, puts it: \"The racetrack is a laboratory, and always has been.\""
+  ],
+  "questions": [
+    {
+      "question": "What happens when Formula E drivers brake?",
+      "options": [
+        "The batteries charge again.",
+        "The cars change into gasoline cars.",
+        "The batteries are removed from the cars.",
+        "The cars stop racing for the rest of the race."
+      ],
+      "answer": "The batteries charge again."
+    },
+    {
+      "question": "Why do Formula E cars spend most of the Sao Paulo race at full speed?",
+      "options": [
+        "The track has only 11 corners.",
+        "The batteries hold more energy than a race uses.",
+        "The cars are slower than Formula One cars.",
+        "The fastest commercial chargers are used during the race."
+      ],
+      "answer": "The track has only 11 corners."
+    },
+    {
+      "question": "What does the description of the racetrack as a “laboratory” imply about Formula E?",
+      "options": [
+        "Racing helps develop technologies that can later improve everyday electric cars.",
+        "Racing is mainly used to replace all ordinary electric cars.",
+        "Racing proves that electric cars no longer need batteries.",
+        "Racing is separate from the development of commercial electric vehicles."
+      ],
+      "answer": "Racing helps develop technologies that can later improve everyday electric cars."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251127-the-batteries-powering-the-worlds-fastest-racing-evs"
+}

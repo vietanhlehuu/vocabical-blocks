@@ -1,0 +1,44 @@
+{
+  "title": "Why don’t we shoot garbage into the Sun?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On BBC Radio 4, Drs Adam Rutherford and Hannah Fry answer science questions from listeners. One came from Elisabeth Hill through BBC Future’s Facebook page: could we shoot garbage into the Sun? It sounds reasonable — we can land probes on comets, so why not drop trash into our nearest star? The main problem is weight. The average person in the UK produces 1.85kg (4lb) of waste per day; in the US it’s 2.3kg (5lb). Andrew Pontzen of University College London notes that launching the Ariane V rocket costs $200m (£143m), and with a payload of roughly 7,000kg, that works out at around $41,000 (£29,000) per kilogram. Companies like SpaceX hope to cut launch costs to closer to $90m in the coming decade, and space elevators might help someday. Even so, the Sun is 93 million miles away, and unless a mission were planned very carefully, reaching its surface could take about 10 times more energy than getting into orbit. Possible? Yes. Practical? Probably not.",
+  "sentences": [
+    "On BBC Radio 4, Drs Adam Rutherford and Hannah Fry answer science questions from listeners.",
+    "One came from Elisabeth Hill through BBC Future’s Facebook page: could we shoot garbage into the Sun?",
+    "It sounds reasonable — we can land probes on comets, so why not drop trash into our nearest star?",
+    "The main problem is weight.",
+    "The average person in the UK produces 1.85kg (4lb) of waste per day; in the US it’s 2.3kg (5lb).",
+    "Andrew Pontzen of University College London notes that launching the Ariane V rocket costs $200m (£143m), and with a payload of roughly 7,000kg, that works out at around $41,000 (£29,000) per kilogram.",
+    "Companies like SpaceX hope to cut launch costs to closer to $90m in the coming decade, and space elevators might help someday.",
+    "Even so, the Sun is 93 million miles away, and unless a mission were planned very carefully, reaching its surface could take about 10 times more energy than getting into orbit.",
+    "Possible?",
+    "Yes.",
+    "Practical?",
+    "Probably not."
+  ],
+  "questions": [
+    {
+      "question": "What is the biggest problem with sending garbage to the Sun?",
+      "options": [
+        "The weight of the garbage",
+        "The garbage would freeze immediately",
+        "The rockets cannot leave the UK",
+        "The Sun is too cold"
+      ],
+      "answer": "The weight of the garbage"
+    },
+    {
+      "question": "Why could reaching the Sun's surface require about ten times more energy than getting into orbit?",
+      "options": [
+        "Because probes cannot travel beyond Earth's orbit",
+        "Because the Sun is very far away and a direct trip would need enormous fuel",
+        "Because US garbage is heavier than UK garbage",
+        "Because Ariane V can carry only 7kg"
+      ],
+      "answer": "Because the Sun is very far away and a direct trip would need enormous fuel"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160226-why-dont-we-shoot-garbage-into-the-sun"
+}

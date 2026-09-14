@@ -1,0 +1,51 @@
+{
+  "title": "What's the lowest carbon alcohol?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Alcohol gets a quiet free pass in conversations about sustainable diets, argues BBC Future Planet's Jocelyn Timperley, who set out to audit her own drinking. The research base, as Megan Cook of the Centre for Alcohol Policy Research puts it, is \"underdeveloped\": there's little agreement on how to measure alcohol's environmental toll, even though its impact looks substantial. A 2021 UK study attributed roughly 15% of dietary greenhouse gas emissions to drinks, mostly tea, coffee, and alcohol, while a 2018 Swedish study pegged alcohol specifically at 3% — an average of 52kg CO2e per person per year, about four steaks' worth. Drawing on self-reported data from 50,000 Swedes, that study found beer carries about a third of wine's and spirits' footprint per liter, though portion sizes level things out: 0.28kg CO2e for a standard 12oz beer versus 0.32kg for a 5oz glass of wine, with spirits averaging just 0.09kg. Context matters, cautions Kimberly Nicholas of Lund University: meat in Sweden produces some 20 times more emissions per person than alcohol, and flying and driving dwarf both. For wine, packaging dominates — bottles average 550g, driven partly by the perception that heavy \"bodybuilder\" bottles signal quality — which is why bag-in-box wine, first sold in the 1970s, is having a low-carbon revival despite its cheap reputation. Sustainability claims, however, are poorly regulated, and Joseph Poore of Oxford suggests organic wine as one concrete choice. Cook's bottom line is blunt: the surest way to cut alcohol's climate impact is simply to drink less, which would also save lives among the 178,000 Americans who die yearly from excessive drinking. For scale: the emissions of one round-trip flight between New York and London equal roughly 1,250 bottles of wine.",
+  "sentences": [
+    "Alcohol gets a quiet free pass in conversations about sustainable diets, argues BBC Future Planet's Jocelyn Timperley, who set out to audit her own drinking.",
+    "The research base, as Megan Cook of the Centre for Alcohol Policy Research puts it, is \"underdeveloped\": there's little agreement on how to measure alcohol's environmental toll, even though its impact looks substantial.",
+    "A 2021 UK study attributed roughly 15% of dietary greenhouse gas emissions to drinks, mostly tea, coffee, and alcohol, while a 2018 Swedish study pegged alcohol specifically at 3% — an average of 52kg CO2e per person per year, about four steaks' worth.",
+    "Drawing on self-reported data from 50,000 Swedes, that study found beer carries about a third of wine's and spirits' footprint per liter, though portion sizes level things out: 0.28kg CO2e for a standard 12oz beer versus 0.32kg for a 5oz glass of wine, with spirits averaging just 0.09kg.",
+    "Context matters, cautions Kimberly Nicholas of Lund University: meat in Sweden produces some 20 times more emissions per person than alcohol, and flying and driving dwarf both.",
+    "For wine, packaging dominates — bottles average 550g, driven partly by the perception that heavy \"bodybuilder\" bottles signal quality — which is why bag-in-box wine, first sold in the 1970s, is having a low-carbon revival despite its cheap reputation.",
+    "Sustainability claims, however, are poorly regulated, and Joseph Poore of Oxford suggests organic wine as one concrete choice.",
+    "Cook's bottom line is blunt: the surest way to cut alcohol's climate impact is simply to drink less, which would also save lives among the 178,000 Americans who die yearly from excessive drinking.",
+    "For scale: the emissions of one round-trip flight between New York and London equal roughly 1,250 bottles of wine."
+  ],
+  "questions": [
+    {
+      "question": "Which type of wine packaging is much lighter than a glass bottle?",
+      "options": [
+        "A glass bottle",
+        "A wine box",
+        "A metal can",
+        "A plastic jug"
+      ],
+      "answer": "A wine box"
+    },
+    {
+      "question": "What does the comparison of standard serving sizes show about beer and wine?",
+      "options": [
+        "Beer has about half the emissions of wine per serving.",
+        "Beer and wine have almost the same emissions per serving.",
+        "Wine has no emissions when served in a glass.",
+        "Wine has about three times the emissions of beer per serving."
+      ],
+      "answer": "Beer and wine have almost the same emissions per serving."
+    },
+    {
+      "question": "Which statement best reflects the article's qualified view of alcohol's climate impact and the most reliable way to reduce it?",
+      "options": [
+        "Alcohol has no meaningful climate impact because transport emissions are larger.",
+        "Alcohol is the largest source of diet emissions, so changing packaging is enough.",
+        "Alcohol has a substantial but context-dependent impact, and drinking less is the surest reduction.",
+        "Alcohol's impact is fixed by the type of drink, so personal choices cannot change it."
+      ],
+      "answer": "Alcohol has a substantial but context-dependent impact, and drinking less is the surest reduction."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241212-whats-the-lowest-carbon-alcohol"
+}

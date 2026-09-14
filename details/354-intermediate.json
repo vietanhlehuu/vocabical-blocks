@@ -1,0 +1,40 @@
+{
+  "title": "Want to live a long life? Start prioritising your friends",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Science writer David Robson says our friendships may affect our health as much as exercise does. The evidence goes back to the 1960s, when Lester Breslow studied nearly 7,000 people in Alameda County, California, and found the famous health habits known as the \"Alameda 7,\" such as not smoking and sleeping seven to eight hours a night. By 1979, two of his colleagues had found an eighth factor: social connection. People with the most ties were around half as likely to die as those with smaller networks, even after accounting for smoking, diet, and wealth. Later studies support this. In one experiment, 276 volunteers were quarantined and given water drops containing the common-cold virus; those with the fewest connections got sick at three to four times the rate of those with rich networks. Loneliness also raises the risk of heart attack and stroke by about 30%, and it has been linked to type 2 diabetes and dementia. The World Health Organization now calls social connection a global health priority.",
+  "sentences": [
+    "Science writer David Robson says our friendships may affect our health as much as exercise does.",
+    "The evidence goes back to the 1960s, when Lester Breslow studied nearly 7,000 people in Alameda County, California, and found the famous health habits known as the \"Alameda 7,\" such as not smoking and sleeping seven to eight hours a night.",
+    "By 1979, two of his colleagues had found an eighth factor: social connection.",
+    "People with the most ties were around half as likely to die as those with smaller networks, even after accounting for smoking, diet, and wealth.",
+    "Later studies support this.",
+    "In one experiment, 276 volunteers were quarantined and given water drops containing the common-cold virus; those with the fewest connections got sick at three to four times the rate of those with rich networks.",
+    "Loneliness also raises the risk of heart attack and stroke by about 30%, and it has been linked to type 2 diabetes and dementia.",
+    "The World Health Organization now calls social connection a global health priority."
+  ],
+  "questions": [
+    {
+      "question": "What healthy habit did scientists add in 1979?",
+      "options": [
+        "Spending time with friends",
+        "Eating breakfast",
+        "Drinking more water",
+        "Taking vitamin supplements"
+      ],
+      "answer": "Spending time with friends"
+    },
+    {
+      "question": "In the quarantine experiment with 276 volunteers, how did people with the fewest social connections compare with those who had rich networks?",
+      "options": [
+        "They became ill at three to four times the rate.",
+        "They became ill at about half the rate.",
+        "They had the same rate of illness.",
+        "They did not receive the cold virus."
+      ],
+      "answer": "They became ill at three to four times the rate."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240722-why-your-friends-make-you-live-longer"
+}

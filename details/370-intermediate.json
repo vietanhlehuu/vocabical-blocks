@@ -1,0 +1,41 @@
+{
+  "title": "Sunscreen: Are you using it correctly?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sunscreen is one of the best things you can do for your health, experts say. More than 80% of melanoma skin cancer cases are caused by sunburn, and there are about 1.5 million new skin cancer cases worldwide each year — a number that is expected to rise by 50% by 2040. UV radiation damages the DNA in skin cells, which can cause premature aging and raise the risk of skin cancer. Richard Gallo, a professor of medicine at the University of California, says even low doses of solar radiation are a potential carcinogen (a substance that can cause cancer), so low-SPF sunscreen still allows most of the harmful effects to happen in most cases. Experts recommend applying sunscreen 20-30 minutes before going into the sun, and applying it twice, since studies show most people use too little. Reapply it after sweating or swimming. Don't mix sunscreen with moisturizers or other skin products, warns Richard Blackburn of the University of Leeds, because some ingredients may react. Glass filters out most UVB rays but lets in UVA, which is thought to cause 90% of visible skin aging. Sunscreen generally works for up to three years, and concerns that it blocks vitamin D or contains harmful toxins are, on balance, not supported by the evidence.",
+  "sentences": [
+    "Sunscreen is one of the best things you can do for your health, experts say.",
+    "More than 80% of melanoma skin cancer cases are caused by sunburn, and there are about 1.5 million new skin cancer cases worldwide each year — a number that is expected to rise by 50% by 2040.",
+    "UV radiation damages the DNA in skin cells, which can cause premature aging and raise the risk of skin cancer.",
+    "Richard Gallo, a professor of medicine at the University of California, says even low doses of solar radiation are a potential carcinogen (a substance that can cause cancer), so low-SPF sunscreen still allows most of the harmful effects to happen in most cases.",
+    "Experts recommend applying sunscreen 20-30 minutes before going into the sun, and applying it twice, since studies show most people use too little.",
+    "Reapply it after sweating or swimming.",
+    "Don't mix sunscreen with moisturizers or other skin products, warns Richard Blackburn of the University of Leeds, because some ingredients may react.",
+    "Glass filters out most UVB rays but lets in UVA, which is thought to cause 90% of visible skin aging.",
+    "Sunscreen generally works for up to three years, and concerns that it blocks vitamin D or contains harmful toxins are, on balance, not supported by the evidence."
+  ],
+  "questions": [
+    {
+      "question": "When should you put on sunscreen before going outside?",
+      "options": [
+        "20-30 minutes before",
+        "Only after you get sunburned",
+        "Immediately after coming back inside",
+        "One week before"
+      ],
+      "answer": "20-30 minutes before"
+    },
+    {
+      "question": "According to Richard Gallo, why can low-SPF sunscreen still allow most harmful effects of the sun to happen?",
+      "options": [
+        "Even low doses of solar radiation are potential carcinogens",
+        "Low-SPF sunscreen blocks all harmful ultraviolet radiation",
+        "Sunscreen makes skin more sensitive to solar radiation",
+        "Only sunlight passing through glass can cause harm"
+      ],
+      "answer": "Even low doses of solar radiation are potential carcinogens"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240607-are-you-using-suncream-correctly"
+}

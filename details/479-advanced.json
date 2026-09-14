@@ -1,0 +1,51 @@
+{
+  "title": "The drones looking inside explosively intensifying hurricanes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 25 October 2023, Hurricane Otis slammed into the coast of southern Mexico as a category five storm packing 165mph (270km/h) winds, killing at least 27 people and leaving widespread damage and power outages in Acapulco. Forecasters were caught off guard because Otis had \"explosively intensified\" by 110mph (177km/h) within 24 hours — a leap from tropical storm to category five that, according to the National Hurricane Center, has no parallel on record for that part of Mexico. Such rapid intensification, defined as a gain of at least 35 knots (40mph/65km/h) in 24 hours, may become more common as climate change warms the oceans; a 2022 study by researchers at the University of Reading found rising sea temperatures are driving faster transformations into powerful hurricanes. That's why NOAA has partnered with Saildrone, a US company that builds wind-propelled seafaring drones fitted with solar-powered sensors. The vessels — 23ft, 33ft, or 65ft long — can ride out hurricanes and measure everything from atmospheric conditions to ocean currents, building what Julia Paxton of Saildrone describes as a complete picture of the air and water column, from 30,000ft above sea level to several 1,000ft below the surface. Before this project, says NOAA scientist Greg Foltz, there were no platforms that could be steered into a hurricane's path to measure the exchange of heat and momentum between ocean and atmosphere. The mission isn't about predicting this season's storms but improving future models, so communities receive reliable intensity forecasts — critical because evacuating millions of people is expensive and shouldn't happen unless a major impact seems likely. The approach has already produced results: in 2021 a saildrone sailed through the eye wall of Hurricane Sam, recording winds around 90mph near the ocean surface, and in 2023 twelve drones beamed real-time data from the western Atlantic, Caribbean, and Gulf of Mexico. MIT's Kerry Emanuel calls the program fantastic, noting that satellites reveal where storms form but not necessarily how strong they are.",
+  "sentences": [
+    "On 25 October 2023, Hurricane Otis slammed into the coast of southern Mexico as a category five storm packing 165mph (270km/h) winds, killing at least 27 people and leaving widespread damage and power outages in Acapulco.",
+    "Forecasters were caught off guard because Otis had \"explosively intensified\" by 110mph (177km/h) within 24 hours — a leap from tropical storm to category five that, according to the National Hurricane Center, has no parallel on record for that part of Mexico.",
+    "Such rapid intensification, defined as a gain of at least 35 knots (40mph/65km/h) in 24 hours, may become more common as climate change warms the oceans; a 2022 study by researchers at the University of Reading found rising sea temperatures are driving faster transformations into powerful hurricanes.",
+    "That's why NOAA has partnered with Saildrone, a US company that builds wind-propelled seafaring drones fitted with solar-powered sensors.",
+    "The vessels — 23ft, 33ft, or 65ft long — can ride out hurricanes and measure everything from atmospheric conditions to ocean currents, building what Julia Paxton of Saildrone describes as a complete picture of the air and water column, from 30,000ft above sea level to several 1,000ft below the surface.",
+    "Before this project, says NOAA scientist Greg Foltz, there were no platforms that could be steered into a hurricane's path to measure the exchange of heat and momentum between ocean and atmosphere.",
+    "The mission isn't about predicting this season's storms but improving future models, so communities receive reliable intensity forecasts — critical because evacuating millions of people is expensive and shouldn't happen unless a major impact seems likely.",
+    "The approach has already produced results: in 2021 a saildrone sailed through the eye wall of Hurricane Sam, recording winds around 90mph near the ocean surface, and in 2023 twelve drones beamed real-time data from the western Atlantic, Caribbean, and Gulf of Mexico.",
+    "MIT's Kerry Emanuel calls the program fantastic, noting that satellites reveal where storms form but not necessarily how strong they are."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Hurricane Otis's winds in only 24 hours?",
+      "options": [
+        "They increased by 110mph (177km/h).",
+        "They decreased by 110mph (177km/h).",
+        "They stayed at 165mph (270km/h).",
+        "They changed from category five to tropical storm."
+      ],
+      "answer": "They increased by 110mph (177km/h)."
+    },
+    {
+      "question": "Why are scientists concerned that climate change may make rapid intensification more common?",
+      "options": [
+        "Because colder oceans make storms move more slowly.",
+        "Because rising ocean temperatures feed these storms.",
+        "Because power outages make hurricanes intensify.",
+        "Because evacuations cause storms to change direction."
+      ],
+      "answer": "Because rising ocean temperatures feed these storms."
+    },
+    {
+      "question": "According to the advanced summary, what is the main purpose of NOAA's partnership with Saildrone?",
+      "options": [
+        "To collect detailed air-and-water data that improves future hurricane intensity models.",
+        "To predict every storm in the current hurricane season.",
+        "To evacuate millions of people directly before each hurricane.",
+        "To replace satellites as the only way to observe where storms form."
+      ],
+      "answer": "To collect detailed air-and-water data that improves future hurricane intensity models."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231026-the-mystery-of-why-hurricanes-suddenly-intensify"
+}

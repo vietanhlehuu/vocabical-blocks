@@ -1,0 +1,53 @@
+{
+  "title": "The mystery of why leaves change colour in the autumn",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The chemistry of autumn color has long been settled: yellows were always there, hidden beneath chlorophyll that breaks down as trees reabsorb nutrients for winter, while reds and purples require the production of anthocyanins. What remains genuinely contested is why deciduous trees evolved these displays at all — a lively academic argument that has run for decades. The photoprotection theory holds that anthocyanins act as sunscreen during senescence, when unshielded light can trigger reactive oxygen damage to cells. Supporting this, an analysis of 2,368 temperate deciduous species found 290 turn red and 378 turn yellow, with red evolving independently at least 25 times and yellow 28 times — suggesting a real benefit. Red-leafed species cluster in eastern North America (at least 89) and East Asia (152), while Northern Europe has just 24; some research suggests solar radiation runs higher in North America and East Asia than in Europe. Susanne Renner's work links brighter American autumns to intense light, abrupt temperature swings, and shorter growing seasons. The rival insect co-evolution theory, proposed posthumously by WD Hamilton, argues red warns off aphids — yet aphids lack receptors for red, seeing it as dull gray or black, which has led to a 'camouflage' reinterpretation. Renner dismisses co-evolution; Amanda Gallinat finds its supporting evidence still reasonable; David Wilkinson thinks both mechanisms could operate together. There are smaller ideas too — one holds that anthocyanins help break down carbohydrates rather than block light. Humans may even have shaped the palette by felling drab trees and planting vivid ones. And everyone agrees climate change is shifting the timing and brightness of the show: drought-stressed shallow-rooted trees in Maine browned early this fall, and Gallinat notes those are precisely the species that produce the most brilliant colors.",
+  "sentences": [
+    "The chemistry of autumn color has long been settled: yellows were always there, hidden beneath chlorophyll that breaks down as trees reabsorb nutrients for winter, while reds and purples require the production of anthocyanins.",
+    "What remains genuinely contested is why deciduous trees evolved these displays at all — a lively academic argument that has run for decades.",
+    "The photoprotection theory holds that anthocyanins act as sunscreen during senescence, when unshielded light can trigger reactive oxygen damage to cells.",
+    "Supporting this, an analysis of 2,368 temperate deciduous species found 290 turn red and 378 turn yellow, with red evolving independently at least 25 times and yellow 28 times — suggesting a real benefit.",
+    "Red-leafed species cluster in eastern North America (at least 89) and East Asia (152), while Northern Europe has just 24; some research suggests solar radiation runs higher in North America and East Asia than in Europe.",
+    "Susanne Renner's work links brighter American autumns to intense light, abrupt temperature swings, and shorter growing seasons.",
+    "The rival insect co-evolution theory, proposed posthumously by WD Hamilton, argues red warns off aphids — yet aphids lack receptors for red, seeing it as dull gray or black, which has led to a 'camouflage' reinterpretation.",
+    "Renner dismisses co-evolution; Amanda Gallinat finds its supporting evidence still reasonable; David Wilkinson thinks both mechanisms could operate together.",
+    "There are smaller ideas too — one holds that anthocyanins help break down carbohydrates rather than block light.",
+    "Humans may even have shaped the palette by felling drab trees and planting vivid ones.",
+    "And everyone agrees climate change is shifting the timing and brightness of the show: drought-stressed shallow-rooted trees in Maine browned early this fall, and Gallinat notes those are precisely the species that produce the most brilliant colors."
+  ],
+  "questions": [
+    {
+      "question": "Why do yellow leaves become visible in autumn?",
+      "options": [
+        "The leaf makes a new yellow pigment in autumn.",
+        "The green pigment breaks down and reveals the yellow pigment.",
+        "Sunlight changes the leaf directly from green to yellow.",
+        "Insects add yellow coloring to the leaf."
+      ],
+      "answer": "The green pigment breaks down and reveals the yellow pigment."
+    },
+    {
+      "question": "What does the photoprotection theory suggest that red pigments do while a tree reabsorbs nutrients from its leaves?",
+      "options": [
+        "They act like sunscreen and protect the leaves.",
+        "They attract aphids so the insects will leave other leaves alone.",
+        "They help the tree produce chlorophyll more quickly.",
+        "They make the leaves colder by reflecting all sunlight."
+      ],
+      "answer": "They act like sunscreen and protect the leaves."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary’s evidence about why autumn leaves evolved red colors?",
+      "options": [
+        "The evidence supports photoprotection, but the evolutionary explanation remains debated and may involve more than one mechanism.",
+        "The evidence proves that aphids can see red and that insect warning is the only explanation.",
+        "The regional pattern proves that climate change alone created red leaves in North America and East Asia.",
+        "The chemistry is still unknown, so scientists cannot compare photoprotection with insect co-evolution."
+      ],
+      "answer": "The evidence supports photoprotection, but the evolutionary explanation remains debated and may involve more than one mechanism."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251031-the-mystery-of-why-leaves-change-colour-in-the-autumn"
+}

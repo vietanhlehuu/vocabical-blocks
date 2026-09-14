@@ -1,0 +1,53 @@
+{
+  "title": "Why the health risks of overheating go unnoticed",
+  "introduction": null,
+  "language": "en",
+  "main_content": "By the end of the century, as much as three-quarters of humanity could be exposed to potentially deadly heat, up from the 30% currently at risk of dangerous heat exposure for more than 20 days a year — yet heat remains strangely invisible as a threat. Because it is a slow-moving disaster, its toll is undercounted: heat is rarely cited on death certificates, so coroners can't grasp its full scale, and some places still treat extreme temperatures as a badge of honor rather than a hazard. Japan's cities compete to be crowned \"hottest city in Japan\", even though more than 1,000 people died there in a single 2018 heatwave. The disconnect runs deep. The elderly are the most vulnerable group, but a French study found just 4% of respondents aged 65 and over considered themselves at high risk; medications, cognitive impairment, and symptoms that overlap with conditions like Covid-19 all blur the warning signs. Policymakers, meanwhile, tend to favor cold management or dramatic events like floods. Still, fixes exist. Urban greening matters — an analysis of extreme heat in Baltimore found that boosting tree cover by 10% averts 83 deaths a year, though experts like Edith de Guzman of the Los Angeles Urban Cooling Collaborative stress choosing \"what we plant where\" carefully, since poor neighborhoods typically have sparser canopy. Design helps too: reflective paint, cross-ventilation, shaded walkways, and better windows in care homes. And despite air conditioning's climate costs, Vivek Shandas of Portland State University insists that in the short term it prevents heat deaths more than anything else. Ultimately, though, behavior change — from warning systems people actually trust to neighbors checking on one another — may be the real challenge.",
+  "sentences": [
+    "By the end of the century, as much as three-quarters of humanity could be exposed to potentially deadly heat, up from the 30% currently at risk of dangerous heat exposure for more than 20 days a year — yet heat remains strangely invisible as a threat.",
+    "Because it is a slow-moving disaster, its toll is undercounted: heat is rarely cited on death certificates, so coroners can't grasp its full scale, and some places still treat extreme temperatures as a badge of honor rather than a hazard.",
+    "Japan's cities compete to be crowned \"hottest city in Japan\", even though more than 1,000 people died there in a single 2018 heatwave.",
+    "The disconnect runs deep.",
+    "The elderly are the most vulnerable group, but a French study found just 4% of respondents aged 65 and over considered themselves at high risk; medications, cognitive impairment, and symptoms that overlap with conditions like Covid-19 all blur the warning signs.",
+    "Policymakers, meanwhile, tend to favor cold management or dramatic events like floods.",
+    "Still, fixes exist.",
+    "Urban greening matters — an analysis of extreme heat in Baltimore found that boosting tree cover by 10% averts 83 deaths a year, though experts like Edith de Guzman of the Los Angeles Urban Cooling Collaborative stress choosing \"what we plant where\" carefully, since poor neighborhoods typically have sparser canopy.",
+    "Design helps too: reflective paint, cross-ventilation, shaded walkways, and better windows in care homes.",
+    "And despite air conditioning's climate costs, Vivek Shandas of Portland State University insists that in the short term it prevents heat deaths more than anything else.",
+    "Ultimately, though, behavior change — from warning systems people actually trust to neighbors checking on one another — may be the real challenge."
+  ],
+  "questions": [
+    {
+      "question": "What can make city streets cooler during hot weather?",
+      "options": [
+        "More trees",
+        "Fewer windows",
+        "More traffic",
+        "Darker roads"
+      ],
+      "answer": "More trees"
+    },
+    {
+      "question": "Why is it difficult to know the true cost of heatwaves?",
+      "options": [
+        "Heatwaves happen only in a few countries.",
+        "Heat is often not listed on death certificates.",
+        "Doctors usually count heat deaths twice.",
+        "Most people die before a heatwave begins."
+      ],
+      "answer": "Heat is often not listed on death certificates."
+    },
+    {
+      "question": "Despite air conditioning's contribution to greenhouse gas emissions, what does Vivek Shandas argue about its short-term effect during extreme heat?",
+      "options": [
+        "It increases heat deaths more than any other factor.",
+        "It has no meaningful effect on heat-related deaths.",
+        "It prevents heat deaths more than anything else.",
+        "It should be replaced immediately by tree planting."
+      ],
+      "answer": "It prevents heat deaths more than anything else."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210825-why-the-health-risks-of-overheating-go-unnoticed"
+}

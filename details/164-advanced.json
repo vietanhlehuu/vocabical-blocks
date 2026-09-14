@@ -1,0 +1,54 @@
+{
+  "title": "The number one sign you're watching an AI video",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the past six months, AI video generators have become good enough that our trust in what we see online is under real pressure. For now, though, there's still one giveaway worth watching: bad picture quality. Grainy, blurry footage should raise alarm bells, according to Hany Farid, a computer-science professor at the University of California, Berkeley and founder of the deepfake detection company GetReal Security. The logic is counterintuitive: top tools like Google's Veo and OpenAI's Sora can produce polished clips, but they still leave subtle errors — uncannily smooth skin, shifting patterns in hair and clothing, background objects moving impossibly — and a clear image makes those easier to catch. Low quality hides them, which is exactly why fakers downgrade their work on purpose, reducing resolution and adding compression. Recent viral fakes followed this pattern: a video of bunnies on a trampoline drew over 240 million views on TikTok while posing as cheap nighttime security footage, and a fake New York subway couple and an invented leftist preacher were similarly pixelated. Length helps too — Farid says most videos he's asked to verify run six, eight, or 10 seconds, since longer generations cost more and invite mistakes. None of this counts as proof, as Matthew Stamm of Drexel University cautions; low quality alone doesn't mean anything nefarious. And Stamm expects the obvious visual cues to vanish within two years, much as they already have from AI images. He sees statistical \"fingerprints\" in generated video as one emerging detection tool, alongside new standards that would let cameras embed information in their files to show what's real. Digital literacy expert Mike Caulfield argues the durable fix is treating video like text: provenance, not surface features, is what matters. Stamm calls it perhaps the greatest information security challenge of the 21st Century — but isn't prepared to give up hope.",
+  "sentences": [
+    "In the past six months, AI video generators have become good enough that our trust in what we see online is under real pressure.",
+    "For now, though, there's still one giveaway worth watching: bad picture quality.",
+    "Grainy, blurry footage should raise alarm bells, according to Hany Farid, a computer-science professor at the University of California, Berkeley and founder of the deepfake detection company GetReal Security.",
+    "The logic is counterintuitive: top tools like Google's Veo and OpenAI's Sora can produce polished clips, but they still leave subtle errors — uncannily smooth skin, shifting patterns in hair and clothing, background objects moving impossibly — and a clear image makes those easier to catch.",
+    "Low quality hides them, which is exactly why fakers downgrade their work on purpose, reducing resolution and adding compression.",
+    "Recent viral fakes followed this pattern: a video of bunnies on a trampoline drew over 240 million views on TikTok while posing as cheap nighttime security footage, and a fake New York subway couple and an invented leftist preacher were similarly pixelated.",
+    "Length helps too — Farid says most videos he's asked to verify run six, eight, or 10 seconds, since longer generations cost more and invite mistakes.",
+    "None of this counts as proof, as Matthew Stamm of Drexel University cautions; low quality alone doesn't mean anything nefarious.",
+    "And Stamm expects the obvious visual cues to vanish within two years, much as they already have from AI images.",
+    "He sees statistical \"fingerprints\" in generated video as one emerging detection tool, alongside new standards that would let cameras embed information in their files to show what's real.",
+    "Digital literacy expert Mike Caulfield argues the durable fix is treating video like text: provenance, not surface features, is what matters.",
+    "Stamm calls it perhaps the greatest information security challenge of the 21st Century — but isn't prepared to give up hope."
+  ],
+  "questions": [
+    {
+      "question": "What is one easy way to spot a fake AI video?",
+      "options": [
+        "Look for blurry or unclear picture quality.",
+        "Check whether the video has millions of views.",
+        "Look for a video that lasts several minutes.",
+        "Check whether the video shows animals."
+      ],
+      "answer": "Look for blurry or unclear picture quality."
+    },
+    {
+      "question": "Why can poor picture quality make mistakes in an AI-generated video harder to notice?",
+      "options": [
+        "It hides small errors in details such as skin and background movement.",
+        "It makes viewers believe that every video is recorded indoors.",
+        "It gives AI more time to correct mistakes before the video ends.",
+        "It proves that the video came from an old security camera."
+      ],
+      "answer": "It hides small errors in details such as skin and background movement."
+    },
+    {
+      "question": "Which statement best describes both the current value and the future limitation of poor picture quality as a clue to AI-generated video?",
+      "options": [
+        "It is a useful warning sign for now, but it is not proof and may disappear as a clue within two years.",
+        "It is reliable proof that a video is fake, and it will become even more useful as AI improves.",
+        "It is already useless because modern AI videos always have clear picture quality.",
+        "It matters only for videos longer than 10 seconds and is unrelated to where a video came from."
+      ],
+      "answer": "It is a useful warning sign for now, but it is not proof and may disappear as a clue within two years."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251031-the-number-one-sign-you-might-be-watching-ai-video"
+}

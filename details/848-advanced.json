@@ -1,0 +1,55 @@
+{
+  "title": "How to rehabilitate old oil supertankers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Roughly 10,420 oil tankers haul about 3.8 billion barrels of crude across the oceans at any moment — enough to fuel around 420,000 transatlantic flights — yet as renewables shrink demand for oil, hundreds of these giants reach the end of their service lives every year. Scrapping is dirty, dangerous and poorly paid: in 2018 a record of more than 100 vessels were demolished, most on beaches in Bangladesh, India and Pakistan, where workers' life expectancy is estimated to be 20 years lower than the general population and pollutants leach into the shore. Andrew Deaner of ShipEco Marine offers an alternative: convert tankers into mobile \"waveships.\" Drawing on the moon pools used in diving support vessels, engineer Florent Trarieux tested the concept at Cranfield University — seawater surging in bottomless hull chambers acts like a giant piston, driving air through turbines. A tanker could generate 10 to 30 megawatts, and a very large one could accommodate up to 35 moon pools, each 20 meters in diameter. Unlike moored wave devices tethered to coastal grids, a ship could roam out to low-pressure weather systems, where unimpeded winds make far larger waves — \"fishing for energy,\" as Trarieux puts it. The technology isn't fanciful: Japan built an air-turbine buoy in the 1970s (though its performance was disappointing), and Siemens has since developed a more efficient hydroair turbine. The UK government funded feasibility studies showing the hull modifications wouldn't compromise strength or stability. Deaner envisions onboard factories making 18,000 to 36,000 tonnes of fresh water a day, hydrogen, or even manufactured goods. Skeptics remain: Stephen Salter, inventor of Salter's Duck, warns air turbines may struggle with variable flow speeds and that cutting a round hole raises hull stress by a factor of three. Other proposals abound — EnviroNor's waste-water treatment plants serving cities of 250,000 people, floating villages from Chris Collaris Design, and artificial reefs. At least 40 tankers have been deliberately sunk to become reefs, though Dalia Conde, director of science at Species360, notes little work has been done to monitor these sites. The MT Haven is a different case: it spilled 40,000 tons of oil off Italy in an accidental 1991 explosion, yet its wreck now hosts a wide array of marine animals.",
+  "sentences": [
+    "Roughly 10,420 oil tankers haul about 3.8 billion barrels of crude across the oceans at any moment — enough to fuel around 420,000 transatlantic flights — yet as renewables shrink demand for oil, hundreds of these giants reach the end of their service lives every year.",
+    "Scrapping is dirty, dangerous and poorly paid: in 2018 a record of more than 100 vessels were demolished, most on beaches in Bangladesh, India and Pakistan, where workers' life expectancy is estimated to be 20 years lower than the general population and pollutants leach into the shore.",
+    "Andrew Deaner of ShipEco Marine offers an alternative: convert tankers into mobile \"waveships.\"",
+    "Drawing on the moon pools used in diving support vessels, engineer Florent Trarieux tested the concept at Cranfield University — seawater surging in bottomless hull chambers acts like a giant piston, driving air through turbines.",
+    "A tanker could generate 10 to 30 megawatts, and a very large one could accommodate up to 35 moon pools, each 20 meters in diameter.",
+    "Unlike moored wave devices tethered to coastal grids, a ship could roam out to low-pressure weather systems, where unimpeded winds make far larger waves — \"fishing for energy,\" as Trarieux puts it.",
+    "The technology isn't fanciful: Japan built an air-turbine buoy in the 1970s (though its performance was disappointing), and Siemens has since developed a more efficient hydroair turbine.",
+    "The UK government funded feasibility studies showing the hull modifications wouldn't compromise strength or stability.",
+    "Deaner envisions onboard factories making 18,000 to 36,000 tonnes of fresh water a day, hydrogen, or even manufactured goods.",
+    "Skeptics remain: Stephen Salter, inventor of Salter's Duck, warns air turbines may struggle with variable flow speeds and that cutting a round hole raises hull stress by a factor of three.",
+    "Other proposals abound — EnviroNor's waste-water treatment plants serving cities of 250,000 people, floating villages from Chris Collaris Design, and artificial reefs.",
+    "At least 40 tankers have been deliberately sunk to become reefs, though Dalia Conde, director of science at Species360, notes little work has been done to monitor these sites.",
+    "The MT Haven is a different case: it spilled 40,000 tons of oil off Italy in an accidental 1991 explosion, yet its wreck now hosts a wide array of marine animals."
+  ],
+  "questions": [
+    {
+      "question": "What can the turbines make from ocean waves?",
+      "options": [
+        "Electricity",
+        "Crude oil",
+        "Fresh food",
+        "Steel parts"
+      ],
+      "answer": "Electricity"
+    },
+    {
+      "question": "Why could a waveship move toward storms instead of staying near the shore?",
+      "options": [
+        "Storms can have waves that carry more energy than waves near the shore.",
+        "Storms make the ship use less water in its moon pools.",
+        "The shore has no turbines that can produce electricity.",
+        "Moving toward storms protects the hull from all stress."
+      ],
+      "answer": "Storms can have waves that carry more energy than waves near the shore."
+    },
+    {
+      "question": "Why might mobile waveships have an advantage over fixed coastal wave devices, even though engineers still face safety and performance concerns?",
+      "options": [
+        "They could travel to storm systems with larger waves, but variable turbine flow and increased hull stress remain concerns.",
+        "They would avoid all engineering problems because storms make the hull stronger and the water flow constant.",
+        "They could remain permanently near the shore, where waves are always larger and the hull needs no changes.",
+        "They would replace every scrapping yard because the technology has already proved completely safe and reliable."
+      ],
+      "answer": "They could travel to storm systems with larger waves, but variable turbine flow and increased hull stress remain concerns."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190627-turning-oil-supertankers-into-green-power-stations"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Why wild venison is a climate-friendly swap for beef",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wild deer populations in Scotland have grown out of control. The Scottish Government estimates there could be around one million deer, up from half a million in 1990, partly because people wiped out their predators long ago. Deer are culled every year to protect the landscape, and their meat, venison, can be a low-carbon food when it comes from truly wild animals rather than farms. Beef, by contrast, is a high-carbon food linked to about 5% of global emissions. Producing 100 grams of beef protein releases about 25 kg of CO2e on average, while peas release only 0.4 kg. Wild venison sits at 11.9 kg per 100 grams of protein, though over 90% of that comes from methane the deer produce themselves. Experts argue over whether that methane should even count, since these deer would exist anyway. Another catch: hunters who drive long distances probably lose most of the climate savings. And even so, there simply isn't enough venison to feed a whole country's appetite for meat.",
+  "sentences": [
+    "Wild deer populations in Scotland have grown out of control.",
+    "The Scottish Government estimates there could be around one million deer, up from half a million in 1990, partly because people wiped out their predators long ago.",
+    "Deer are culled every year to protect the landscape, and their meat, venison, can be a low-carbon food when it comes from truly wild animals rather than farms.",
+    "Beef, by contrast, is a high-carbon food linked to about 5% of global emissions.",
+    "Producing 100 grams of beef protein releases about 25 kg of CO2e on average, while peas release only 0.4 kg.",
+    "Wild venison sits at 11.9 kg per 100 grams of protein, though over 90% of that comes from methane the deer produce themselves.",
+    "Experts argue over whether that methane should even count, since these deer would exist anyway.",
+    "Another catch: hunters who drive long distances probably lose most of the climate savings.",
+    "And even so, there simply isn't enough venison to feed a whole country's appetite for meat."
+  ],
+  "questions": [
+    {
+      "question": "What is venison?",
+      "options": [
+        "Meat from wild deer",
+        "Meat from farmed cows",
+        "A type of greenhouse gas",
+        "A way to protect young trees"
+      ],
+      "answer": "Meat from wild deer"
+    },
+    {
+      "question": "Why do some experts argue that the methane produced by wild deer should not be counted in venison's climate footprint?",
+      "options": [
+        "The deer would exist and produce methane even without culling",
+        "Wild deer produce less methane than farmed peas",
+        "The methane comes mainly from hunters' vehicles",
+        "The Scottish Government has stopped measuring deer emissions"
+      ],
+      "answer": "The deer would exist and produce methane even without culling"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250903-why-wild-venison-is-a-climate-friendly-swap-for-beef"
+}

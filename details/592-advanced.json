@@ -1,0 +1,56 @@
+{
+  "title": "The search for what causes SIDS",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sudden infant death syndrome remains one of medicine's most frustrating puzzles: thousands of seemingly healthy babies die in their sleep every year, and no one knows why. In the US, SIDS is the leading cause of death for infants between one month and one year old, killing an estimated 1,389 babies in 2020, alongside 1,062 deaths from unknown causes and 905 ruled accidental suffocation or strangulation. Safe sleep advice has helped — the US rate fell from 155 sudden sleep-related deaths per 100,000 live births in 1990 to 94 by 2000 — but it has plateaued at 93 since, and risk reduction isn't prevention. One review of 4,929 SUDI cases found almost three-quarters occurred with at least one risk factor, meaning more than one in four apparently followed the guidelines exactly. Carmel Harrington, an Australian scientist whose son Damien died in 1991, spent decades studying why some infants can't rouse themselves. In December 2021 she reported that in a sample of about 700 babies, including 26 who died of SIDS, those infants showed decreased activity of butyrylcholinesterase (BChE), an enzyme involved in breathing and sleep, measured in newborn blood spots. Headlines oversold it as finding the \"cause\" of SIDS; Harrington herself insists it's only a biomarker showing vulnerability, still awaiting independent validation, and its ranges overlap between groups. Other leads exist: serotonin levels were 26% lower in SIDS autopsies, interleukin-6 was elevated in half the cases Torleiv Ole Rognum studied, and known disease genes may explain 11% to 20% of cases. Screening has already prevented some deaths — up to 5% of former SIDS deaths were fatty-acid-oxidation disorders like MCADD, now caught at birth. The leading explanation is the triple risk model: a vulnerable developmental period, a genetic predisposition, and a trigger such as infection or prone sleeping, which together raise risk as much as 29-fold. But researchers stress this describes rather than explains SIDS — it's unclear why some babies are born vulnerable or how to turn biomarkers into clinical screening without terrifying parents whose children will mostly be fine. Richard Goldstein of Boston Children's Hospital also pushes back on the innuendo of neglect around these deaths, noting that only about 18% have evidence supporting suffocation and that England's safeguarding review found no parent intended harm in any of the 14 cases reviewed. For Harrington, the hope is newborn screening. \"This finding has made me more hopeful,\" she says.",
+  "sentences": [
+    "Sudden infant death syndrome remains one of medicine's most frustrating puzzles: thousands of seemingly healthy babies die in their sleep every year, and no one knows why.",
+    "In the US, SIDS is the leading cause of death for infants between one month and one year old, killing an estimated 1,389 babies in 2020, alongside 1,062 deaths from unknown causes and 905 ruled accidental suffocation or strangulation.",
+    "Safe sleep advice has helped — the US rate fell from 155 sudden sleep-related deaths per 100,000 live births in 1990 to 94 by 2000 — but it has plateaued at 93 since, and risk reduction isn't prevention.",
+    "One review of 4,929 SUDI cases found almost three-quarters occurred with at least one risk factor, meaning more than one in four apparently followed the guidelines exactly.",
+    "Carmel Harrington, an Australian scientist whose son Damien died in 1991, spent decades studying why some infants can't rouse themselves.",
+    "In December 2021 she reported that in a sample of about 700 babies, including 26 who died of SIDS, those infants showed decreased activity of butyrylcholinesterase (BChE), an enzyme involved in breathing and sleep, measured in newborn blood spots.",
+    "Headlines oversold it as finding the \"cause\" of SIDS; Harrington herself insists it's only a biomarker showing vulnerability, still awaiting independent validation, and its ranges overlap between groups.",
+    "Other leads exist: serotonin levels were 26% lower in SIDS autopsies, interleukin-6 was elevated in half the cases Torleiv Ole Rognum studied, and known disease genes may explain 11% to 20% of cases.",
+    "Screening has already prevented some deaths — up to 5% of former SIDS deaths were fatty-acid-oxidation disorders like MCADD, now caught at birth.",
+    "The leading explanation is the triple risk model: a vulnerable developmental period, a genetic predisposition, and a trigger such as infection or prone sleeping, which together raise risk as much as 29-fold.",
+    "But researchers stress this describes rather than explains SIDS — it's unclear why some babies are born vulnerable or how to turn biomarkers into clinical screening without terrifying parents whose children will mostly be fine.",
+    "Richard Goldstein of Boston Children's Hospital also pushes back on the innuendo of neglect around these deaths, noting that only about 18% have evidence supporting suffocation and that England's safeguarding review found no parent intended harm in any of the 14 cases reviewed.",
+    "For Harrington, the hope is newborn screening.",
+    "\"This finding has made me more hopeful,\" she says."
+  ],
+  "questions": [
+    {
+      "question": "What can parents do to lower the risk of SIDS?",
+      "options": [
+        "Put babies on their backs, keep their faces clear, and do not smoke.",
+        "Give babies a special enzyme medicine every night.",
+        "Keep babies awake during the night.",
+        "Wait for doctors to find the exact cause before taking action."
+      ],
+      "answer": "Put babies on their backs, keep their faces clear, and do not smoke."
+    },
+    {
+      "question": "Why did headlines wrongly say that Carmel Harrington had found the cause of SIDS?",
+      "options": [
+        "She proved that every baby with low BChE activity would die.",
+        "She found that infections were the only trigger involved.",
+        "Her study found lower average BChE activity in babies who died, but this did not prove causation.",
+        "Her research showed that safe sleep campaigns had stopped saving lives."
+      ],
+      "answer": "Her study found lower average BChE activity in babies who died, but this did not prove causation."
+    },
+    {
+      "question": "Which statement best reflects the article's current understanding of SIDS and the limits of existing research?",
+      "options": [
+        "The triple risk model fully explains SIDS, so biomarkers can already be used to screen every newborn.",
+        "Several factors may combine to raise risk, but the model describes rather than explains SIDS, and possible biomarkers still need validation before reliable screening.",
+        "Safe sleep advice prevents nearly all SIDS deaths, while genetic factors explain the remaining cases.",
+        "Lower BChE activity is a confirmed cause of SIDS, even though its levels never overlap with those in other babies."
+      ],
+      "answer": "Several factors may combine to raise risk, but the model describes rather than explains SIDS, and possible biomarkers still need validation before reliable screening."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221024-the-search-for-what-causes-sids"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How traffic noise hurts children's brains",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Traffic noise can harm children's health, sleep, and learning. In Manhattan, a subway train passed Public School 98 on raised tracks about 15 times a day, and one teacher had to scream to be heard. In 1975, psychologist Arline Bronzaft found that students on the noisy side of the school lagged three to four months behind in reading compared with students on the quiet side. The city responded by adding rubber pads to the tracks and sound-absorbing materials to classrooms. Noise pollution is now a global problem. The UN calls it a \"global public health menace\", linked to 12,000 premature deaths a year in the European Union and affecting an estimated 100 million Americans. A 2022 study of 2,700 children aged seven to 10 in 38 Barcelona schools found that road traffic noise slowed their working memory and attention. Sudden noises, such as honks or engine revving, were especially distracting, even below average noise levels. The World Health Organization recommends under 35 decibels in classrooms, but over half of Barcelona's population hears more than 65 decibels between 8am and 10pm. Barcelona is responding with \"superblocks\" — neighborhoods closed to through traffic with green spaces. The San Antoni superblock lowered daytime noise by 3.5 decibels, a 5.2% reduction, and the city plans 503 superblocks by 2030.",
+  "sentences": [
+    "Traffic noise can harm children's health, sleep, and learning.",
+    "In Manhattan, a subway train passed Public School 98 on raised tracks about 15 times a day, and one teacher had to scream to be heard.",
+    "In 1975, psychologist Arline Bronzaft found that students on the noisy side of the school lagged three to four months behind in reading compared with students on the quiet side.",
+    "The city responded by adding rubber pads to the tracks and sound-absorbing materials to classrooms.",
+    "Noise pollution is now a global problem.",
+    "The UN calls it a \"global public health menace\", linked to 12,000 premature deaths a year in the European Union and affecting an estimated 100 million Americans.",
+    "A 2022 study of 2,700 children aged seven to 10 in 38 Barcelona schools found that road traffic noise slowed their working memory and attention.",
+    "Sudden noises, such as honks or engine revving, were especially distracting, even below average noise levels.",
+    "The World Health Organization recommends under 35 decibels in classrooms, but over half of Barcelona's population hears more than 65 decibels between 8am and 10pm.",
+    "Barcelona is responding with \"superblocks\" — neighborhoods closed to through traffic with green spaces.",
+    "The San Antoni superblock lowered daytime noise by 3.5 decibels, a 5.2% reduction, and the city plans 503 superblocks by 2030."
+  ],
+  "questions": [
+    {
+      "question": "How far behind were students on the noisy side in reading?",
+      "options": [
+        "Three to four months",
+        "About one week",
+        "One full year",
+        "They were not behind"
+      ],
+      "answer": "Three to four months"
+    },
+    {
+      "question": "According to the Barcelona study, what effect did sudden noises, such as honks and engine revving, have on children?",
+      "options": [
+        "They were especially distracting, even when overall noise levels were below average",
+        "They improved working memory when traffic was heavy",
+        "They affected sleep but did not affect attention",
+        "They were less distracting than steady background noise"
+      ],
+      "answer": "They were especially distracting, even when overall noise levels were below average"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240621-how-traffic-noise-pollution-harms-childrens-health-and-development"
+}

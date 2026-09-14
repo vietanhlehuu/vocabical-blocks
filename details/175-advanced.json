@@ -1,0 +1,56 @@
+{
+  "title": "The epic hunt for a planet just like Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On October 6, 1995, at a scientific meeting in Florence, Italy, Swiss astronomers Michel Mayor and Didier Queloz announced they had detected the first known planet orbiting a Sun-like star. Using the Elodie spectrograph in France, they saw the barcode-like spectrum of 51 Pegasi, about 50 light years away, slide back and forth every 4.23 days — the wobble caused by a gas giant at least half of Jupiter's mass whipping around in a furnace-like orbit with temperatures topping 1,000C (1,830F). Scientists stayed skeptical for almost three years, because no known mechanism explained how such a planet could form so close to its star. The finding won the pair the 2019 Nobel Prize and opened the floodgates: more than 6,000 exoplanets and candidates have now been cataloged, from ultra-hot Jupiters to chains of small rocky worlds. The question of other planets is ancient. Epicurus argued in a letter to Herodotus that an infinite number of worlds must exist, while Aristotle insisted there \"cannot be more worlds than one\". As late as 1916, James Jeans's tidal hypothesis made planets seem vanishingly rare. That consensus collapsed in the 1940s, when his theory failed scrutiny and planet formation came to be seen as a natural byproduct of star formation. Today's hunters, including Christopher Watson and Annelies Mortier, rely on radial velocity and transit methods. Radial velocity is extraordinarily demanding — Earth shifts the Sun's speed by a mere 9cm (3.5in) per second — but it measures a planet's mass, while transits reveal its radius. Watson's team helped measure Kepler-78b, whose most likely mass of 1.86 Earths gave it nearly Earth's density, though its 8.5-hour year makes it a molten inferno. After three decades, no system truly resembles our Solar System. The authors warn against concluding we are unique; our ability to detect Earth-like planets remains fairly limited in a vast Universe. Harps3, being installed on La Palma, may finally find an Earth twin within a decade of data.",
+  "sentences": [
+    "On October 6, 1995, at a scientific meeting in Florence, Italy, Swiss astronomers Michel Mayor and Didier Queloz announced they had detected the first known planet orbiting a Sun-like star.",
+    "Using the Elodie spectrograph in France, they saw the barcode-like spectrum of 51 Pegasi, about 50 light years away, slide back and forth every 4.23 days — the wobble caused by a gas giant at least half of Jupiter's mass whipping around in a furnace-like orbit with temperatures topping 1,000C (1,830F).",
+    "Scientists stayed skeptical for almost three years, because no known mechanism explained how such a planet could form so close to its star.",
+    "The finding won the pair the 2019 Nobel Prize and opened the floodgates: more than 6,000 exoplanets and candidates have now been cataloged, from ultra-hot Jupiters to chains of small rocky worlds.",
+    "The question of other planets is ancient.",
+    "Epicurus argued in a letter to Herodotus that an infinite number of worlds must exist, while Aristotle insisted there \"cannot be more worlds than one\".",
+    "As late as 1916, James Jeans's tidal hypothesis made planets seem vanishingly rare.",
+    "That consensus collapsed in the 1940s, when his theory failed scrutiny and planet formation came to be seen as a natural byproduct of star formation.",
+    "Today's hunters, including Christopher Watson and Annelies Mortier, rely on radial velocity and transit methods.",
+    "Radial velocity is extraordinarily demanding — Earth shifts the Sun's speed by a mere 9cm (3.5in) per second — but it measures a planet's mass, while transits reveal its radius.",
+    "Watson's team helped measure Kepler-78b, whose most likely mass of 1.86 Earths gave it nearly Earth's density, though its 8.5-hour year makes it a molten inferno.",
+    "After three decades, no system truly resembles our Solar System.",
+    "The authors warn against concluding we are unique; our ability to detect Earth-like planets remains fairly limited in a vast Universe.",
+    "Harps3, being installed on La Palma, may finally find an Earth twin within a decade of data."
+  ],
+  "questions": [
+    {
+      "question": "What is 51 Pegasi b?",
+      "options": [
+        "A huge gas planet orbiting a star",
+        "A small rocky planet like Earth",
+        "A special tool for watching stars",
+        "A star in our Solar System"
+      ],
+      "answer": "A huge gas planet orbiting a star"
+    },
+    {
+      "question": "Why did scientists call 51 Pegasi b a \"hot Jupiter\"?",
+      "options": [
+        "It is a gas giant with a very short orbit and temperatures above 1,000C",
+        "It is a rocky planet with nearly Earth's density and an Earth-like year",
+        "It is larger than Jupiter and takes many years to orbit its star",
+        "It is the first planet discovered inside our Solar System"
+      ],
+      "answer": "It is a gas giant with a very short orbit and temperatures above 1,000C"
+    },
+    {
+      "question": "What conclusion do the authors support about the search for an Earth twin?",
+      "options": [
+        "No system resembles ours yet, but limited detection ability means we cannot conclude that Earth is unique",
+        "Because no similar system has been found, Earth is certainly the only habitable planet",
+        "Current instruments can already detect every Earth-like planet in the Universe",
+        "The discovery of 51 Pegasi b proved that planetary systems always resemble our own"
+      ],
+      "answer": "No system resembles ours yet, but limited detection ability means we cannot conclude that Earth is unique"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251003-the-epic-hunt-for-a-planet-just-like-earth"
+}

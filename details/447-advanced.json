@@ -1,0 +1,53 @@
+{
+  "title": "Microplastics are everywhere: Is it possible to reduce our exposure?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Microplastics have turned up in every corner of the planet — buried in Antarctic sea ice, inside creatures living in the deepest ocean trenches, and in drinking water worldwide. Now a study from Columbia and Rutgers universities suggests the problem may be worse than anyone realized: an average liter of bottled water contains roughly a quarter of a million nanoplastic fragments, with levels ranging from 110,000 to 400,000 per liter across five samples of three common brands. Much of that plastic appears to shed from the bottle itself. Whether ingesting it actually endangers health remains an open question. A sweeping WHO review in 2019 and 2020 found the evidence too thin to draw conclusions, though it did caution that fragments smaller than 10 micrometers are likely taken up biologically, and the organization has called for cutting plastic pollution to reduce exposure. The contamination extends well beyond water. Sewage sludge spread as crop fertilizer has tainted almost 20 million acres (80,937 square kilometers) of American farmland with microplastics and PFAS \"forever chemicals,\" while Cardiff University researchers estimate that 86 trillion to 710 trillion microplastic particles reach European farmland each year. Plants absorb these particles unevenly — plastics tend to accumulate in roots, so carrots, radishes, and turnips may carry more than leafy greens like lettuce — and the particles have been detected in human bloodstreams. Swapping plastic packaging isn't a clean fix either: University of Plymouth research showed \"biodegradable\" bags can persist for years and mostly crumble into smaller pieces rather than decomposing fully, while glass carries a heavier environmental footprint because mining silica can cause land deterioration and biodiversity loss. Even tap water isn't pristine; Sherri Mason's work at Pennsylvania State University found fibers there, plus microplastics in sea salt and beer. There's some hope, though: fungi and bacteria that digest plastic, polystyrene-eating beetle larvae, filtration techniques, and chemical treatments all show promise.",
+  "sentences": [
+    "Microplastics have turned up in every corner of the planet — buried in Antarctic sea ice, inside creatures living in the deepest ocean trenches, and in drinking water worldwide.",
+    "Now a study from Columbia and Rutgers universities suggests the problem may be worse than anyone realized: an average liter of bottled water contains roughly a quarter of a million nanoplastic fragments, with levels ranging from 110,000 to 400,000 per liter across five samples of three common brands.",
+    "Much of that plastic appears to shed from the bottle itself.",
+    "Whether ingesting it actually endangers health remains an open question.",
+    "A sweeping WHO review in 2019 and 2020 found the evidence too thin to draw conclusions, though it did caution that fragments smaller than 10 micrometers are likely taken up biologically, and the organization has called for cutting plastic pollution to reduce exposure.",
+    "The contamination extends well beyond water.",
+    "Sewage sludge spread as crop fertilizer has tainted almost 20 million acres (80,937 square kilometers) of American farmland with microplastics and PFAS \"forever chemicals,\" while Cardiff University researchers estimate that 86 trillion to 710 trillion microplastic particles reach European farmland each year.",
+    "Plants absorb these particles unevenly — plastics tend to accumulate in roots, so carrots, radishes, and turnips may carry more than leafy greens like lettuce — and the particles have been detected in human bloodstreams.",
+    "Swapping plastic packaging isn't a clean fix either: University of Plymouth research showed \"biodegradable\" bags can persist for years and mostly crumble into smaller pieces rather than decomposing fully, while glass carries a heavier environmental footprint because mining silica can cause land deterioration and biodiversity loss.",
+    "Even tap water isn't pristine; Sherri Mason's work at Pennsylvania State University found fibers there, plus microplastics in sea salt and beer.",
+    "There's some hope, though: fungi and bacteria that digest plastic, polystyrene-eating beetle larvae, filtration techniques, and chemical treatments all show promise."
+  ],
+  "questions": [
+    {
+      "question": "About how many tiny plastic pieces can one liter of bottled water contain?",
+      "options": [
+        "About 2,400",
+        "About 24,000",
+        "About 240,000",
+        "About 2,400,000"
+      ],
+      "answer": "About 240,000"
+    },
+    {
+      "question": "What does the study suggest is a major source of the plastic found in bottled water?",
+      "options": [
+        "The bottle itself",
+        "The ocean air",
+        "The farms where water is collected",
+        "The glass used for storage"
+      ],
+      "answer": "The bottle itself"
+    },
+    {
+      "question": "Why is replacing plastic packaging not a simple environmental solution?",
+      "options": [
+        "Biodegradable bags can persist for years, while glass production can damage land and biodiversity.",
+        "All replacement materials contain more plastic than the original packaging.",
+        "Glass and biodegradable bags cannot be used to package food or drinks.",
+        "Replacing packaging would increase the amount of plastic entering European farmland."
+      ],
+      "answer": "Biodegradable bags can persist for years, while glass production can damage land and biodiversity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240110-microplastics-are-everywhere-is-it-possible-to-reduce-our-exposure"
+}

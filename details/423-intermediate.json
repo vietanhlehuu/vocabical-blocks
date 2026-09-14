@@ -1,0 +1,41 @@
+{
+  "title": "Odysseus: The Moon mission to prevent 'spaceship sandblasting'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A private US company called Intuitive Machines, based in Houston, Texas, has become the first commercial business to land successfully on the Moon. Its tall lander, named Odysseus, launched on a SpaceX Falcon 9 rocket on 15 February and touched down near the lunar south pole on 22 February. It was the first American Moon landing in more than 50 years, since the crewed Apollo 17 mission in December 1972. The lander flew under Nasa's CLPS program, which supports the Artemis plan to send astronauts back to the Moon. One job of the lander is to study how rocket exhaust blows up Moon dust during a landing. A former Nasa scientist, Phil Metzger, says the smallest dust particles can reach speeds of about three or four kilometers per second, like five times the speed of a bullet. With no air to slow them down, the particles travel far and fast, and they can even sandblast spacecraft in orbit around the Moon. Odysseus also carries a tiny laser reflector that could help future spacecraft find their exact position, similar to GPS on Earth. If the mission succeeds, it could help make future Moon landings safer.",
+  "sentences": [
+    "A private US company called Intuitive Machines, based in Houston, Texas, has become the first commercial business to land successfully on the Moon.",
+    "Its tall lander, named Odysseus, launched on a SpaceX Falcon 9 rocket on 15 February and touched down near the lunar south pole on 22 February.",
+    "It was the first American Moon landing in more than 50 years, since the crewed Apollo 17 mission in December 1972.",
+    "The lander flew under Nasa's CLPS program, which supports the Artemis plan to send astronauts back to the Moon.",
+    "One job of the lander is to study how rocket exhaust blows up Moon dust during a landing.",
+    "A former Nasa scientist, Phil Metzger, says the smallest dust particles can reach speeds of about three or four kilometers per second, like five times the speed of a bullet.",
+    "With no air to slow them down, the particles travel far and fast, and they can even sandblast spacecraft in orbit around the Moon.",
+    "Odysseus also carries a tiny laser reflector that could help future spacecraft find their exact position, similar to GPS on Earth.",
+    "If the mission succeeds, it could help make future Moon landings safer."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the lander that landed on the Moon?",
+      "options": [
+        "Odysseus",
+        "Apollo 17",
+        "Falcon 9",
+        "Surveyor 3"
+      ],
+      "answer": "Odysseus"
+    },
+    {
+      "question": "What does the summary say allows Moon-dust particles to travel far and damage spacecraft orbiting the Moon?",
+      "options": [
+        "They move very fast, and the Moon has no air to slow them down",
+        "The Moon's atmosphere pushes them upward",
+        "Orbiting spacecraft attract all Moon dust",
+        "The particles move more slowly than a bullet"
+      ],
+      "answer": "They move very fast, and the Moon has no air to slow them down"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240222-how-odysseus-will-help-future-moon-missions"
+}

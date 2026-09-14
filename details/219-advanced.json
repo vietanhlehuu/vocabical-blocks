@@ -1,0 +1,56 @@
+{
+  "title": "Sourdough v white sliced: Which breads should we be eating?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The story of modern bread begins in the late 1950s, when scientists at the Chorleywood factory in the UK devised a way to produce dough far faster than before, mixing in hard fats, additional yeast, enzymes, oxidants, and emulsifiers at high speed. The method made bread cheap using low-protein British wheat and extended shelf life — which is why roughly 80% of loaves eaten today still rely on it. Ironically, though it was meant to help small bakers compete with industrial bakeries, it backfired and put many smaller shops out of business. The catch is that most mass-produced loaves now qualify as ultra-processed foods: in the UK, a 2020 study put UPFs at about 54% of calories consumed, and mass-produced bread alone accounts for roughly 11% of a typical diet. Diets high in UPFs have been linked to a range of health conditions, though researchers caution that the UPF category lumps many foods together and shouldn't be used to vilify all supermarket bread. Sourdough sits at the other end of the spectrum. Its slow fermentation breaks down proteins and hard-to-digest sugars called fodmaps, feeds gut microbes with fiber and polyphenols, may ease blood sugar management, and seems to keep people fuller longer — although some studies found no difference in hunger. Commercially yeasted breads aren't all bad either; they're often fortified with vitamins and minerals. Beyond fermentation, grain choice matters. Wholegrain flour keeps the germ and bran, which white flour strips away, retaining polyphenols, vitamin E, folate, magnesium, and fiber. Swapping white for wholegrain could lower heart disease risk, improve the gut microbiome, and — in one study — people eating three portions of wholegrain daily had lower BMI and less belly fat. Watch out, though: some \"seeded\" brown-looking loaves aren't wholegrain at all. At Aberystwyth University, Catherine Howarth's team is engineering a wholegrain loaf that mimics white bread's taste and texture by adding peas, beans, teff, sorghum, millet, and quinoa — a \"delicate balancing act,\" she said in 2024, likely two years from shelves. Until then, checking ingredient lists remains the practical move.",
+  "sentences": [
+    "The story of modern bread begins in the late 1950s, when scientists at the Chorleywood factory in the UK devised a way to produce dough far faster than before, mixing in hard fats, additional yeast, enzymes, oxidants, and emulsifiers at high speed.",
+    "The method made bread cheap using low-protein British wheat and extended shelf life — which is why roughly 80% of loaves eaten today still rely on it.",
+    "Ironically, though it was meant to help small bakers compete with industrial bakeries, it backfired and put many smaller shops out of business.",
+    "The catch is that most mass-produced loaves now qualify as ultra-processed foods: in the UK, a 2020 study put UPFs at about 54% of calories consumed, and mass-produced bread alone accounts for roughly 11% of a typical diet.",
+    "Diets high in UPFs have been linked to a range of health conditions, though researchers caution that the UPF category lumps many foods together and shouldn't be used to vilify all supermarket bread.",
+    "Sourdough sits at the other end of the spectrum.",
+    "Its slow fermentation breaks down proteins and hard-to-digest sugars called fodmaps, feeds gut microbes with fiber and polyphenols, may ease blood sugar management, and seems to keep people fuller longer — although some studies found no difference in hunger.",
+    "Commercially yeasted breads aren't all bad either; they're often fortified with vitamins and minerals.",
+    "Beyond fermentation, grain choice matters.",
+    "Wholegrain flour keeps the germ and bran, which white flour strips away, retaining polyphenols, vitamin E, folate, magnesium, and fiber.",
+    "Swapping white for wholegrain could lower heart disease risk, improve the gut microbiome, and — in one study — people eating three portions of wholegrain daily had lower BMI and less belly fat.",
+    "Watch out, though: some \"seeded\" brown-looking loaves aren't wholegrain at all.",
+    "At Aberystwyth University, Catherine Howarth's team is engineering a wholegrain loaf that mimics white bread's taste and texture by adding peas, beans, teff, sorghum, millet, and quinoa — a \"delicate balancing act,\" she said in 2024, likely two years from shelves.",
+    "Until then, checking ingredient lists remains the practical move."
+  ],
+  "questions": [
+    {
+      "question": "About what percentage of loaves today use the fast bread-making method?",
+      "options": [
+        "About 80%",
+        "About 54%",
+        "About 36%",
+        "About 11%"
+      ],
+      "answer": "About 80%"
+    },
+    {
+      "question": "Why did the Chorleywood method become widely used for making supermarket bread?",
+      "options": [
+        "It made bread quicker and cheaper to produce.",
+        "It made sourdough rise naturally without fermentation.",
+        "It removed the need to add vitamins and minerals.",
+        "It made wholegrain bread taste exactly like white bread."
+      ],
+      "answer": "It made bread quicker and cheaper to produce."
+    },
+    {
+      "question": "What important qualification does the advanced summary make about classifying most mass-produced bread as ultra-processed food?",
+      "options": [
+        "The category combines many different foods, so it should not be used to condemn all supermarket bread.",
+        "The category includes only breads made with wholegrain flour and seeds.",
+        "The category proves that every supermarket loaf causes a specific health condition.",
+        "The category applies only to sourdough because it ferments slowly."
+      ],
+      "answer": "The category combines many different foods, so it should not be used to condemn all supermarket bread."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250704-sourdough-vs-white-sliced-which-breads-should-we-be-eating"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Google's AI is being manipulated. The search giant is quietly fighting back",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A BBC investigation found that people can easily manipulate AI chatbots like ChatGPT, Gemini, and Google's AI Overviews. When these tools search the web for an answer, they often pull information from a single web page or social media post. That makes them easy targets. The reporter proved it by publishing one fake article on his personal website. In about 20 minutes, he got ChatGPT and Google to call him a world-champion competitive hot-dog eater. Worse, companies have used the same trick to dismiss health concerns about medical supplements and influence financial advice. This matters because more than a billion people use AI chatbots regularly, and 2.5 billion people see Google's AI Overviews each month. Last week, Google officially updated its spam policies to say that manipulating AI responses breaks its rules, and rule-breakers could be removed from or downranked in search results. Still, experts like Lily Ray warn that the same techniques keep working, so users should stay skeptical.",
+  "sentences": [
+    "A BBC investigation found that people can easily manipulate AI chatbots like ChatGPT, Gemini, and Google's AI Overviews.",
+    "When these tools search the web for an answer, they often pull information from a single web page or social media post.",
+    "That makes them easy targets.",
+    "The reporter proved it by publishing one fake article on his personal website.",
+    "In about 20 minutes, he got ChatGPT and Google to call him a world-champion competitive hot-dog eater.",
+    "Worse, companies have used the same trick to dismiss health concerns about medical supplements and influence financial advice.",
+    "This matters because more than a billion people use AI chatbots regularly, and 2.5 billion people see Google's AI Overviews each month.",
+    "Last week, Google officially updated its spam policies to say that manipulating AI responses breaks its rules, and rule-breakers could be removed from or downranked in search results.",
+    "Still, experts like Lily Ray warn that the same techniques keep working, so users should stay skeptical."
+  ],
+  "questions": [
+    {
+      "question": "What did the reporter make ChatGPT and Google say about him?",
+      "options": [
+        "He was a world-champion competitive hot-dog eater.",
+        "He was a famous medical expert.",
+        "He was the owner of a large technology company.",
+        "He was a professional financial adviser."
+      ],
+      "answer": "He was a world-champion competitive hot-dog eater."
+    },
+    {
+      "question": "Why are AI chatbots easy targets when they search the web for answers?",
+      "options": [
+        "They often rely on information from just one web page or social media post.",
+        "They refuse to use any information from the internet.",
+        "They compare every answer with all books ever published.",
+        "They only accept information written by government officials."
+      ],
+      "answer": "They often rely on information from just one web page or social media post."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260519-google-tackles-attempts-to-hack-its-ai-results"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "The tree cutting emissions from Brazilian beef",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cows produce methane, a greenhouse gas that traps heat far more effectively than CO2. A typical cow gives off 70-120kg of it every year, and the world now produces around 72 million tonnes of beef annually. Brazil, the largest exporter with almost 20% of global exports, has been trying to clean up this industry. In 2020, researchers at Embrapa introduced a certified Carbon Neutral Beef brand. Instead of buying offsets, they plant eucalyptus trees directly on cattle pasture. Farms use about 250-350 trees per hectare, which produces 25 cubic meters of wood a year and stores up to five tonnes of carbon, equal to the emissions of roughly 12 adult cattle. The trees improve the grass too: shaded pasture becomes more nutritious, so land can support up to twice as many cattle, and cows reach 250kg in two years, about 30% better productivity than traditional systems. Experts note that this approach may not work everywhere, since each region has its own climate and soil.",
+  "sentences": [
+    "Cows produce methane, a greenhouse gas that traps heat far more effectively than CO2.",
+    "A typical cow gives off 70-120kg of it every year, and the world now produces around 72 million tonnes of beef annually.",
+    "Brazil, the largest exporter with almost 20% of global exports, has been trying to clean up this industry.",
+    "In 2020, researchers at Embrapa introduced a certified Carbon Neutral Beef brand.",
+    "Instead of buying offsets, they plant eucalyptus trees directly on cattle pasture.",
+    "Farms use about 250-350 trees per hectare, which produces 25 cubic meters of wood a year and stores up to five tonnes of carbon, equal to the emissions of roughly 12 adult cattle.",
+    "The trees improve the grass too: shaded pasture becomes more nutritious, so land can support up to twice as many cattle, and cows reach 250kg in two years, about 30% better productivity than traditional systems.",
+    "Experts note that this approach may not work everywhere, since each region has its own climate and soil."
+  ],
+  "questions": [
+    {
+      "question": "What gas do cows make that warms the planet?",
+      "options": [
+        "Methane",
+        "Oxygen",
+        "Nitrogen",
+        "Water vapor"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Why can planting eucalyptus trees on cattle pasture help farms produce beef more efficiently?",
+      "options": [
+        "The trees improve the grass, so more cattle can grow faster.",
+        "The trees stop cows from producing methane completely.",
+        "The trees replace cattle and provide all the farm's food.",
+        "The trees allow farms to avoid planting anything on the pasture."
+      ],
+      "answer": "The trees improve the grass, so more cattle can grow faster."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210629-the-australian-tree-cutting-brazilian-beefs-emissions"
+}

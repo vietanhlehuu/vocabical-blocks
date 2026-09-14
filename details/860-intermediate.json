@@ -1,0 +1,40 @@
+{
+  "title": "How accurate are our first impressions?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Research shows we form an opinion about someone's face in less than 1/10th of a second, and we rarely change our minds even with more time. From a face alone, people infer three qualities: attractiveness, trustworthiness, and dominance. Professor Alexander Todorov of Princeton University warns that these snap judgments are superficial and often misleading — for example, masculine-looking women are judged negatively while men with the same traits get positive ratings. Dating apps add more problems: the angle of a photo changes how dominant someone looks, and a \"sequence effect\" means the faces shown before yours influence your rating. In a study of online dating messages, researchers including Liesel Sharabi of West Virginia University described 18 subcategories of dating strategy. Opening lines like \"Hey\" made no difference to the final outcome, and while men still mostly approach women first, gender differences in strategy were surprisingly small. Talking openly about partner preferences beat showing off wealth or status for getting a second date; discussing dates with other people worked worst. According to Todorov, there is only one real way to check compatibility: people have to talk.",
+  "sentences": [
+    "Research shows we form an opinion about someone's face in less than 1/10th of a second, and we rarely change our minds even with more time.",
+    "From a face alone, people infer three qualities: attractiveness, trustworthiness, and dominance.",
+    "Professor Alexander Todorov of Princeton University warns that these snap judgments are superficial and often misleading — for example, masculine-looking women are judged negatively while men with the same traits get positive ratings.",
+    "Dating apps add more problems: the angle of a photo changes how dominant someone looks, and a \"sequence effect\" means the faces shown before yours influence your rating.",
+    "In a study of online dating messages, researchers including Liesel Sharabi of West Virginia University described 18 subcategories of dating strategy.",
+    "Opening lines like \"Hey\" made no difference to the final outcome, and while men still mostly approach women first, gender differences in strategy were surprisingly small.",
+    "Talking openly about partner preferences beat showing off wealth or status for getting a second date; discussing dates with other people worked worst.",
+    "According to Todorov, there is only one real way to check compatibility: people have to talk."
+  ],
+  "questions": [
+    {
+      "question": "How quickly do people form an opinion about a new face?",
+      "options": [
+        "Less than 1/10th of a second",
+        "About one second",
+        "Several minutes",
+        "Only after talking to the person"
+      ],
+      "answer": "Less than 1/10th of a second"
+    },
+    {
+      "question": "According to the online dating study, which approach was more successful than showing wealth or status in getting a second date?",
+      "options": [
+        "Talking openly about partner preferences",
+        "Discussing dates with other people",
+        "Starting with the message \"Hey\"",
+        "Waiting for women to approach men first"
+      ],
+      "answer": "Talking openly about partner preferences"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190401-is-there-such-a-thing-as-love-at-first-sight"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "The sperm whale 'phonetic alphabet' revealed by AI",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sperm whales spend most of their lives hunting in deep, dark water where sunlight cannot reach. They can dive more than 3km (10,000ft) down and hold their breath for up to two hours. Yet many things about them remain a mystery — including how slow-swimming whales catch fast squid. Marine scientist Kirsten Young of the University of Exeter notes that sperm whales move at only about 3 knots (5.5 km/h or 3.5mph). A research group called Ceti has now used AI to study whale sounds. Shane Gero started The Dominica Sperm Whale Project in 2005 to follow around 400 whales in the Eastern Caribbean. After almost 20 years of observation, the team analyzed nearly 9,000 recordings. Scientists once thought the whales had just 21 coda types — rhythmic patterns of clicks. In fact, there are 156 distinct codas. Each coda holds between three and 40 rapid-fire clicks. The whales vary the overall tempo, speed up and slow down mid-coda, or add an extra click at the end, a bit like musical ornamentation. Pratyusha Sharma, the study's lead author from MIT, compares it to saying 'what' versus 'whaaaat!?' — same word, different weight. The researchers stress that none of this proves whales have human-style language yet. Sperm whales are listed as 'vulnerable' by the IUCN and are still recovering from commercial whaling in the 19th and 20th Centuries. They now face climate change, ocean noise, and ship strikes — and better understanding, Young says, could show us how to protect them.",
+  "sentences": [
+    "Sperm whales spend most of their lives hunting in deep, dark water where sunlight cannot reach.",
+    "They can dive more than 3km (10,000ft) down and hold their breath for up to two hours.",
+    "Yet many things about them remain a mystery — including how slow-swimming whales catch fast squid.",
+    "Marine scientist Kirsten Young of the University of Exeter notes that sperm whales move at only about 3 knots (5.5 km/h or 3.5mph).",
+    "A research group called Ceti has now used AI to study whale sounds.",
+    "Shane Gero started The Dominica Sperm Whale Project in 2005 to follow around 400 whales in the Eastern Caribbean.",
+    "After almost 20 years of observation, the team analyzed nearly 9,000 recordings.",
+    "Scientists once thought the whales had just 21 coda types — rhythmic patterns of clicks.",
+    "In fact, there are 156 distinct codas.",
+    "Each coda holds between three and 40 rapid-fire clicks.",
+    "The whales vary the overall tempo, speed up and slow down mid-coda, or add an extra click at the end, a bit like musical ornamentation.",
+    "Pratyusha Sharma, the study's lead author from MIT, compares it to saying 'what' versus 'whaaaat!?' — same word, different weight.",
+    "The researchers stress that none of this proves whales have human-style language yet.",
+    "Sperm whales are listed as 'vulnerable' by the IUCN and are still recovering from commercial whaling in the 19th and 20th Centuries.",
+    "They now face climate change, ocean noise, and ship strikes — and better understanding, Young says, could show us how to protect them."
+  ],
+  "questions": [
+    {
+      "question": "How many different kinds of sperm whale codas did the scientists find?",
+      "options": [
+        "21",
+        "156",
+        "400",
+        "9,000"
+      ],
+      "answer": "156"
+    },
+    {
+      "question": "Why is it still a mystery how sperm whales catch squid?",
+      "options": [
+        "The whales swim slowly, while the squid are fast.",
+        "The whales can only hunt when sunlight reaches the water.",
+        "The whales spend most of their time eating plants.",
+        "The squid make clicking sounds that confuse the scientists."
+      ],
+      "answer": "The whales swim slowly, while the squid are fast."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240709-the-sperm-whale-phonetic-alphabet-revealed-by-ai"
+}

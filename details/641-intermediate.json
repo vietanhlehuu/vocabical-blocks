@@ -1,0 +1,42 @@
+{
+  "title": "Are homemade shampoos better for the climate?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The main ingredient in most shampoos is water, followed by cleaning chemicals like sodium laureth sulfate, which can be made from palm or coconut oil. A BBC Future writer wanted to know whether homemade soaps and shampoos would be better for the planet. Researchers Hanna Kröhnert and Matthias Stucki, from the Zurich University of Applied Sciences, studied the emissions from washing your hair. One wash with a plant-based shampoo created greenhouse gases equal to 161g CO2 — about the same as driving a gas-powered car half a mile. But heating the shower water caused 62% of those emissions, far more than manufacturing the shampoo (19%) or producing its ingredients (5%). Their math assumed 15 liters of water at 38C (100F). Propanediol, an ingredient that can be made from petrochemicals or corn, caused the most water pollution and toxicity, and plant-based shampoos probably use more land than petrochemical ones. Solid shampoo bars skip the extra water and much of the packaging. Making your own can also save money — the writer's soaps cost 30-40p (40-50 cents) each — but palm oil farming drives serious deforestation. The simplest fix is still turning down the water temperature.",
+  "sentences": [
+    "The main ingredient in most shampoos is water, followed by cleaning chemicals like sodium laureth sulfate, which can be made from palm or coconut oil.",
+    "A BBC Future writer wanted to know whether homemade soaps and shampoos would be better for the planet.",
+    "Researchers Hanna Kröhnert and Matthias Stucki, from the Zurich University of Applied Sciences, studied the emissions from washing your hair.",
+    "One wash with a plant-based shampoo created greenhouse gases equal to 161g CO2 — about the same as driving a gas-powered car half a mile.",
+    "But heating the shower water caused 62% of those emissions, far more than manufacturing the shampoo (19%) or producing its ingredients (5%).",
+    "Their math assumed 15 liters of water at 38C (100F).",
+    "Propanediol, an ingredient that can be made from petrochemicals or corn, caused the most water pollution and toxicity, and plant-based shampoos probably use more land than petrochemical ones.",
+    "Solid shampoo bars skip the extra water and much of the packaging.",
+    "Making your own can also save money — the writer's soaps cost 30-40p (40-50 cents) each — but palm oil farming drives serious deforestation.",
+    "The simplest fix is still turning down the water temperature."
+  ],
+  "questions": [
+    {
+      "question": "What caused most of the greenhouse gas emissions from one hair wash?",
+      "options": [
+        "Heating the shower water",
+        "Making the shampoo",
+        "Producing the shampoo ingredients",
+        "Transporting the shampoo to stores"
+      ],
+      "answer": "Heating the shower water"
+    },
+    {
+      "question": "Compared with petrochemical shampoos, what environmental disadvantage did plant-based shampoos probably have?",
+      "options": [
+        "They probably used more land",
+        "They always needed hotter shower water",
+        "They produced no packaging waste",
+        "They cost more than every homemade soap bar"
+      ],
+      "answer": "They probably used more land"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220407-are-homemade-shampoos-better-for-the-climate"
+}

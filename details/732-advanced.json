@@ -1,0 +1,57 @@
+{
+  "title": "Is the Western way of raising kids weird?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Western parenting can look strange from the outside. Babies sleeping in separate rooms, scheduled naps, sleep training, even state-funded residential sleep schools in Australia — practices that feel standard are far from universal. A 2016 review found that more than 70% of parents bedshare in India and Indonesia and over 80% in Sri Lanka and Vietnam, and research from Africa suggests near-universal bedsharing where data exists. Debmita Dutta, a doctor and parenting consultant in Bangalore, says the tradition remains strong in India even in households with a bedroom per person: \"you would find both the children in the parent's bed.\" She sees co-sleeping as building independence rather than dependence — children separate on their own when ready. Safety debates complicate the picture. The American Academy of Pediatrics recommends room-sharing to reduce the risk of sudden infant death syndrome (SIDS) while warning against bedsharing. But Rashmi Das of the All India Institute of Medical Sciences, Bhubaneswar, argues that poor-quality research — mostly from high-income countries — makes it hard to pin added risk on bedsharing apart from smoking, alcohol, or obesity. Low-income countries where bedsharing is traditional report some of the world's lowest SIDS rates, and families of Pakistani origin in the UK carry lower risk than white British families despite common bedsharing. Anthropologist Helen Ball credits cultural practices: higher breastfeeding rates and less smoking and drinking. The science of infant sleep itself has a Western bias, Ball notes. The idea that babies \"should\" sleep through the night traces to 1950s London research on 160 babies, in which 70% stopped disturbing their parents between midnight and 5am by three months — yet 30% hadn't, and half later regressed. Night waking, she stresses, is biologically normal for at least the first year, and disturbed parental sleep has been linked to postpartum depression; she argues support for parents matters more than \"fixing\" the baby's sleep. Kumi Kuroda's research shows carrying and rhythmic motion calm infants fastest, while pram rides or holding without moving work more slowly; either way, babies' bodies still expect close contact. As Kuroda puts it, parent and baby adapt to each other: \"It's like a tango.\"",
+  "sentences": [
+    "Western parenting can look strange from the outside.",
+    "Babies sleeping in separate rooms, scheduled naps, sleep training, even state-funded residential sleep schools in Australia — practices that feel standard are far from universal.",
+    "A 2016 review found that more than 70% of parents bedshare in India and Indonesia and over 80% in Sri Lanka and Vietnam, and research from Africa suggests near-universal bedsharing where data exists.",
+    "Debmita Dutta, a doctor and parenting consultant in Bangalore, says the tradition remains strong in India even in households with a bedroom per person: \"you would find both the children in the parent's bed.\"",
+    "She sees co-sleeping as building independence rather than dependence — children separate on their own when ready.",
+    "Safety debates complicate the picture.",
+    "The American Academy of Pediatrics recommends room-sharing to reduce the risk of sudden infant death syndrome (SIDS) while warning against bedsharing.",
+    "But Rashmi Das of the All India Institute of Medical Sciences, Bhubaneswar, argues that poor-quality research — mostly from high-income countries — makes it hard to pin added risk on bedsharing apart from smoking, alcohol, or obesity.",
+    "Low-income countries where bedsharing is traditional report some of the world's lowest SIDS rates, and families of Pakistani origin in the UK carry lower risk than white British families despite common bedsharing.",
+    "Anthropologist Helen Ball credits cultural practices: higher breastfeeding rates and less smoking and drinking.",
+    "The science of infant sleep itself has a Western bias, Ball notes.",
+    "The idea that babies \"should\" sleep through the night traces to 1950s London research on 160 babies, in which 70% stopped disturbing their parents between midnight and 5am by three months — yet 30% hadn't, and half later regressed.",
+    "Night waking, she stresses, is biologically normal for at least the first year, and disturbed parental sleep has been linked to postpartum depression; she argues support for parents matters more than \"fixing\" the baby's sleep.",
+    "Kumi Kuroda's research shows carrying and rhythmic motion calm infants fastest, while pram rides or holding without moving work more slowly; either way, babies' bodies still expect close contact.",
+    "As Kuroda puts it, parent and baby adapt to each other: \"It's like a tango.\""
+  ],
+  "questions": [
+    {
+      "question": "Where do babies sleep in much of the world?",
+      "options": [
+        "Near their parents, often in the same room",
+        "In a separate room from their parents",
+        "Only in a hospital near medical staff",
+        "Outside the family home with other families"
+      ],
+      "answer": "Near their parents, often in the same room"
+    },
+    {
+      "question": "What different advice does the American Academy of Pediatrics give about room-sharing and bedsharing?",
+      "options": [
+        "It recommends room-sharing to lower SIDS risk but warns parents not to bedshare.",
+        "It recommends bedsharing to lower SIDS risk but warns parents to use separate rooms.",
+        "It recommends sleep training instead of both room-sharing and bedsharing.",
+        "It says room-sharing and bedsharing carry exactly the same safety risk."
+      ],
+      "answer": "It recommends room-sharing to lower SIDS risk but warns parents not to bedshare."
+    },
+    {
+      "question": "Why does the article suggest that the safety risk of bedsharing cannot be judged simply from the fact that families share a bed?",
+      "options": [
+        "Research is limited, may mix bedsharing with smoking, alcohol, or obesity, and some bedsharing cultures report low SIDS rates.",
+        "Research is strong and clearly shows bedsharing itself causes the added risk in every setting.",
+        "Low SIDS rates in some bedsharing cultures show that bedsharing is always safe, regardless of other factors.",
+        "Cultural practices are irrelevant because the same safety risks occur wherever families share beds."
+      ],
+      "answer": "Research is limited, may mix bedsharing with smoking, alcohol, or obesity, and some bedsharing cultures report low SIDS rates."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210222-the-unusual-ways-western-parents-raise-children"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "How much sunshine do we really need?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our relationship with sunshine has changed a lot over the past hundred years. In the early 1900s, doctors actually used sunlight to treat diseases like rickets and tuberculosis. Today, we know that too much sun raises the risk of skin cancer, but moderate exposure has real benefits. It helps the body produce vitamin D, lowers blood pressure, improves sleep and mood, and may even reduce the risk of dementia. A landmark study of 29,518 Swedish women over 20 years found that women who avoided the Sun had double the mortality rate of those with the highest sun exposure. However, sunbed use was linked to higher mortality, and one 2011 study found a 90% increase in all-cause mortality among women who used a sunbed monthly for a decade. Experts recommend short, frequent bursts of sunshine around midday. People with light skin may only need a few minutes, while those with dark brown skin in the UK needed about 25 minutes to make adequate vitamin D. Everyone should avoid long, unprotected exposure between 10:00 and 16:00.",
+  "sentences": [
+    "Our relationship with sunshine has changed a lot over the past hundred years.",
+    "In the early 1900s, doctors actually used sunlight to treat diseases like rickets and tuberculosis.",
+    "Today, we know that too much sun raises the risk of skin cancer, but moderate exposure has real benefits.",
+    "It helps the body produce vitamin D, lowers blood pressure, improves sleep and mood, and may even reduce the risk of dementia.",
+    "A landmark study of 29,518 Swedish women over 20 years found that women who avoided the Sun had double the mortality rate of those with the highest sun exposure.",
+    "However, sunbed use was linked to higher mortality, and one 2011 study found a 90% increase in all-cause mortality among women who used a sunbed monthly for a decade.",
+    "Experts recommend short, frequent bursts of sunshine around midday.",
+    "People with light skin may only need a few minutes, while those with dark brown skin in the UK needed about 25 minutes to make adequate vitamin D.",
+    "Everyone should avoid long, unprotected exposure between 10:00 and 16:00."
+  ],
+  "questions": [
+    {
+      "question": "What does sunshine help the body make?",
+      "options": [
+        "Vitamin D",
+        "Skin cancer",
+        "Blood pressure",
+        "Melatonin"
+      ],
+      "answer": "Vitamin D"
+    },
+    {
+      "question": "According to the summary, which people in the UK needed about 25 minutes of sunshine at midday to make enough vitamin D?",
+      "options": [
+        "People with dark brown skin",
+        "People with light skin",
+        "Swedish women who avoided the Sun",
+        "Women who used a sunbed monthly"
+      ],
+      "answer": "People with dark brown skin"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260807-how-much-sunshine-do-we-really-need"
+}

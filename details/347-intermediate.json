@@ -1,0 +1,40 @@
+{
+  "title": "Elite athletes face appalling online abuse. This Games, the Paris Olympics is trying to shield them from it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The 2024 Summer Olympics could bring more than half a billion social media posts, according to the International Olympic Committee (IOC). More than 15,000 athletes and 2,000 officials will face huge attention, and some of it will be hate, harassment, and even threats of violence. To fight back, the IOC is using an AI system called Threat Matrix during the Paris Games. It scans posts in over 35 languages together with Facebook, Instagram, TikTok and X, sorts different kinds of abuse, and flags them for human reviewers. A rapid response team then offers support to victims, asks for takedowns, or contacts police about serious threats — often before the athlete sees the content. Online abuse is not new in sport. American tennis player Sloane Stephens got more than 2,000 abusive messages after one match, and Chinese figure skater Zhu Yi faced abuse after falling at the 2022 Games. Experts warn AI isn't a cure-all; researcher Emily Hayday found many sports organizations still lack systems to handle abuse, so support from coaches and organizations matters too.",
+  "sentences": [
+    "The 2024 Summer Olympics could bring more than half a billion social media posts, according to the International Olympic Committee (IOC).",
+    "More than 15,000 athletes and 2,000 officials will face huge attention, and some of it will be hate, harassment, and even threats of violence.",
+    "To fight back, the IOC is using an AI system called Threat Matrix during the Paris Games.",
+    "It scans posts in over 35 languages together with Facebook, Instagram, TikTok and X, sorts different kinds of abuse, and flags them for human reviewers.",
+    "A rapid response team then offers support to victims, asks for takedowns, or contacts police about serious threats — often before the athlete sees the content.",
+    "Online abuse is not new in sport.",
+    "American tennis player Sloane Stephens got more than 2,000 abusive messages after one match, and Chinese figure skater Zhu Yi faced abuse after falling at the 2022 Games.",
+    "Experts warn AI isn't a cure-all; researcher Emily Hayday found many sports organizations still lack systems to handle abuse, so support from coaches and organizations matters too."
+  ],
+  "questions": [
+    {
+      "question": "What does Threat Matrix do when it finds a bad post?",
+      "options": [
+        "The IOC ignores the post.",
+        "People check the post.",
+        "The athlete must answer the post.",
+        "The system sends every post to the police."
+      ],
+      "answer": "People check the post."
+    },
+    {
+      "question": "Why does the IOC work with human reviewers after Threat Matrix flags abusive posts?",
+      "options": [
+        "To check the posts and decide what help or action is needed.",
+        "To translate every post into English for all athletes.",
+        "To stop athletes from using social media during the Games.",
+        "To replace the rapid response team with an AI system."
+      ],
+      "answer": "To check the posts and decide what help or action is needed."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240731-the-ai-tool-protecting-olympians-from-cyberbullies"
+}

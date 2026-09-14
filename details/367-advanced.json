@@ -1,0 +1,50 @@
+{
+  "title": "Einstein and his peers were 'irrationally resistant' to black holes. This illustrated story explores why",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ben Platts-Mills traces a curious chapter in science: black holes were hiding inside physics for half a century before anyone would admit it. The theoretical groundwork came early — Einstein's general relativity appeared in October 1915, and Karl Schwarzschild, an artillery lieutenant on the Eastern Front, supplied solutions to Einstein's equations that same November, hinting at a \"singularity\" where the known laws of physics break down. Schwarzschild dismissed it as a mathematical artifact and died in 1916; Einstein spent years resisting the implication, proposing wormholes with Nathan Rosen in 1935 and concluding in 1939 that singularities \"do not exist in physical reality.\" Eddington, relativity's champion after his 1919 eclipse expedition to Principe, publicly attacked 19-year-old Subrahmanyan Chandrasekhar's 1930 boat-trip calculations showing that massive stars would have to collapse, wishing for \"a law of Nature\" against such absurdity. Both men, Platts-Mills argues, fell back on quasi-religious convictions about a rational, harmonious universe — Spinoza's God for Einstein, Quaker mysticism for Eddington — that made singularities feel repugnant rather than merely unlikely. Robert Oppenheimer's overlooked September 1939 paper treated collapsing stars as real phenomena before wartime work pulled him away. Chandrasekhar, by contrast, spoke of \"shuddering before the beautiful,\" a sentiment echoed today by astronomer Christian Wolf, whose team identified an object around 500 trillion times brighter than the Sun — a black hole with an accretion disk seven light years across, consuming the equivalent of a solar mass every day. Even now, the article notes, whether singularities truly exist inside observed black holes remains untestable; Einstein could conceivably have been right all along.",
+  "sentences": [
+    "Ben Platts-Mills traces a curious chapter in science: black holes were hiding inside physics for half a century before anyone would admit it.",
+    "The theoretical groundwork came early — Einstein's general relativity appeared in October 1915, and Karl Schwarzschild, an artillery lieutenant on the Eastern Front, supplied solutions to Einstein's equations that same November, hinting at a \"singularity\" where the known laws of physics break down.",
+    "Schwarzschild dismissed it as a mathematical artifact and died in 1916; Einstein spent years resisting the implication, proposing wormholes with Nathan Rosen in 1935 and concluding in 1939 that singularities \"do not exist in physical reality.\"",
+    "Eddington, relativity's champion after his 1919 eclipse expedition to Principe, publicly attacked 19-year-old Subrahmanyan Chandrasekhar's 1930 boat-trip calculations showing that massive stars would have to collapse, wishing for \"a law of Nature\" against such absurdity.",
+    "Both men, Platts-Mills argues, fell back on quasi-religious convictions about a rational, harmonious universe — Spinoza's God for Einstein, Quaker mysticism for Eddington — that made singularities feel repugnant rather than merely unlikely.",
+    "Robert Oppenheimer's overlooked September 1939 paper treated collapsing stars as real phenomena before wartime work pulled him away.",
+    "Chandrasekhar, by contrast, spoke of \"shuddering before the beautiful,\" a sentiment echoed today by astronomer Christian Wolf, whose team identified an object around 500 trillion times brighter than the Sun — a black hole with an accretion disk seven light years across, consuming the equivalent of a solar mass every day.",
+    "Even now, the article notes, whether singularities truly exist inside observed black holes remains untestable; Einstein could conceivably have been right all along."
+  ],
+  "questions": [
+    {
+      "question": "What did Albert Einstein's work from 1915 help show?",
+      "options": [
+        "Black holes were possible.",
+        "Telescopes had photographed black holes.",
+        "Dying stars could never collapse.",
+        "Schwarzschild had won a Nobel Prize."
+      ],
+      "answer": "Black holes were possible."
+    },
+    {
+      "question": "According to the summary, why did respected scientists reject the idea of black holes even though the evidence itself had no problem?",
+      "options": [
+        "They had not yet seen any mathematical clues.",
+        "They believed telescopes could not show objects in space.",
+        "The ideas seemed ugly and irrational and threatened their faith in a harmonious universe.",
+        "They wanted Chandrasekhar to receive the Nobel Prize first."
+      ],
+      "answer": "The ideas seemed ugly and irrational and threatened their faith in a harmonious universe."
+    },
+    {
+      "question": "Which statement best reflects the article's qualification about singularities inside observed black holes?",
+      "options": [
+        "Their existence has been directly tested and completely confirmed.",
+        "Their existence inside observed black holes remains untestable, so Einstein might still have been right.",
+        "They were ruled out when Oppenheimer began wartime work.",
+        "They are visible because every black hole has an accretion disk seven light years across."
+      ],
+      "answer": "Their existence inside observed black holes remains untestable, so Einstein might still have been right."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240619-why-albert-einstein-rejected-black-holes-singularities-illustrated-story"
+}

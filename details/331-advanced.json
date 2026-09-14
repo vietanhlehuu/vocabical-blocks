@@ -1,0 +1,51 @@
+{
+  "title": "Oropouche: The mysterious 'sloth virus' with no treatment",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Oropouche virus, an obscure disease long confined to the Amazon basin, is spreading across the Americas after what researchers believe was a genetic reshuffling that lets it replicate far more efficiently inside infected cells. Between January 1 and July 20, 2024, the World Health Organization recorded 8,078 cases — 7,284 in Brazil, plus Bolivia with 356, Peru with 290, Colombia with 74, and Cuba with 74 — and outbreaks have surfaced in ten Brazilian states outside the Amazon region as well as among European travelers. On July 25, 2024, Brazilian authorities recorded the first known deaths from Oropouche fever: two women, aged 21 and 24, neither with pre-existing health conditions. The Brazilian Ministry of Health has also suggested the virus could pass from pregnant women to their fetuses, reporting one fetal death, a miscarriage, and four newborns with microcephaly — but officials stress these effects remain unproven and are still being investigated. The virus, spread mainly by the pinhead-sized midge Culicoides paraensis rather than person-to-person, uses a \"Trojan-horse\" strategy, hiding inside immune cells called phagocytes to slip around the body undetected, and there are some signs it may resist immunity from earlier infections. Researchers estimate more than 500,000 cases have been diagnosed since 1955, when the virus was first isolated from a forest worker near Vega de Oropouche, Trinidad and Tobago — though that number may be an underestimate because symptoms mimic dengue, chikungunya, Zika, and malaria. Relapses occur in up to 60% of patients, and it isn't clear whether they reflect re-emerging infection or reinfection. The Lancet Microbe calls Oropouche \"an emerging threat to global health,\" and researchers warn of an urgent need for effective vaccines; candidates are in animal testing but none exist for humans. For now, care is symptomatic — rest, fluids, and painkillers — while fine mesh nets (standard mosquito nets work less well against the tiny midge), covered clothing, and insect repellent offer the best defense.",
+  "sentences": [
+    "Oropouche virus, an obscure disease long confined to the Amazon basin, is spreading across the Americas after what researchers believe was a genetic reshuffling that lets it replicate far more efficiently inside infected cells.",
+    "Between January 1 and July 20, 2024, the World Health Organization recorded 8,078 cases — 7,284 in Brazil, plus Bolivia with 356, Peru with 290, Colombia with 74, and Cuba with 74 — and outbreaks have surfaced in ten Brazilian states outside the Amazon region as well as among European travelers.",
+    "On July 25, 2024, Brazilian authorities recorded the first known deaths from Oropouche fever: two women, aged 21 and 24, neither with pre-existing health conditions.",
+    "The Brazilian Ministry of Health has also suggested the virus could pass from pregnant women to their fetuses, reporting one fetal death, a miscarriage, and four newborns with microcephaly — but officials stress these effects remain unproven and are still being investigated.",
+    "The virus, spread mainly by the pinhead-sized midge Culicoides paraensis rather than person-to-person, uses a \"Trojan-horse\" strategy, hiding inside immune cells called phagocytes to slip around the body undetected, and there are some signs it may resist immunity from earlier infections.",
+    "Researchers estimate more than 500,000 cases have been diagnosed since 1955, when the virus was first isolated from a forest worker near Vega de Oropouche, Trinidad and Tobago — though that number may be an underestimate because symptoms mimic dengue, chikungunya, Zika, and malaria.",
+    "Relapses occur in up to 60% of patients, and it isn't clear whether they reflect re-emerging infection or reinfection.",
+    "The Lancet Microbe calls Oropouche \"an emerging threat to global health,\" and researchers warn of an urgent need for effective vaccines; candidates are in animal testing but none exist for humans.",
+    "For now, care is symptomatic — rest, fluids, and painkillers — while fine mesh nets (standard mosquito nets work less well against the tiny midge), covered clothing, and insect repellent offer the best defense."
+  ],
+  "questions": [
+    {
+      "question": "What do doctors advise people with Oropouche to do?",
+      "options": [
+        "Rest, drink fluids, and take painkillers",
+        "Take a special antiviral medicine and avoid all food",
+        "Get a vaccine and stay in hospital for three weeks",
+        "Exercise heavily and use antibiotics"
+      ],
+      "answer": "Rest, drink fluids, and take painkillers"
+    },
+    {
+      "question": "Why are officials studying whether Oropouche can pass from pregnant women to their unborn children?",
+      "options": [
+        "Because possible effects on unborn children remain unproven",
+        "Because the virus has already been proven to infect every fetus",
+        "Because pregnant women are the only people who can catch the virus",
+        "Because the virus spreads mainly through direct contact between people"
+      ],
+      "answer": "Because possible effects on unborn children remain unproven"
+    },
+    {
+      "question": "Which statement best reflects the uncertainty described about Oropouche’s possible effects on fetuses and its relapses?",
+      "options": [
+        "Possible fetal effects remain unproven, and it is unclear whether relapses are re-emerging infections or reinfections",
+        "Fetal effects are proven, and every relapse is known to be a new infection",
+        "Neither fetal effects nor relapses have been reported in connection with the virus",
+        "Fetal effects are ruled out, while all relapses are definitely caused by the original infection"
+      ],
+      "answer": "Possible fetal effects remain unproven, and it is unclear whether relapses are re-emerging infections or reinfections"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240829-oropouche-the-mysterious-sloth-virus-with-no-treatment"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Artemis: The return to the Moon that will set new space records",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Half a century after Apollo, Nasa is going back to the Moon — this time with an international coalition rather than a Cold War rival driving it. Artemis I, an uncrewed test flight delayed by hydrogen leaks, finally lifted off on November 16, 2022 and spent nearly 26 days in a distant orbit around the Moon. Its Orion capsule flew 270,000 miles (434,500km) from Earth, surpassing the record set by Apollo 13 in 1970, while a sensor-laden mannequin measured the radiation and stresses that real crews will face. Nasa's Jim Free calls the Space Launch System \"the most powerful rocket built,\" generating 8.8 million pounds of thrust, and the agency eventually plans to keep four astronauts on the lunar surface for 30 days — a huge step up from the just-over-three days Apollo 17 managed in 1972. The goals have shifted too. As science chief Thomas Zurbuchen puts it, \"science is the cake\" now, not decoration: Artemis I released 10 cubesats, including BioSentinel, a shoebox-sized craft carrying yeast for the first long-duration biology experiment in deep space. Europe supplies the Service Module that powers and propels Orion; Canada and Japan are partners as well. Artemis II should send four astronauts looping around the Moon in May 2024, though they won't quite beat Apollo 13's record of 248,655 miles (400,171km) from Earth. Artemis III will make history by landing the first woman and the first astronaut from an ethnic minority near the South Pole, where scientists believe substantial water ice could sustain crews and even be split into rocket fuel. Orion's computer, meanwhile, runs 20,000 times faster than Apollo-era machines, with 128,000 times more memory, and Nasa hopes to add the Gateway station and LunaNet communications to follow.",
+  "sentences": [
+    "Half a century after Apollo, Nasa is going back to the Moon — this time with an international coalition rather than a Cold War rival driving it.",
+    "Artemis I, an uncrewed test flight delayed by hydrogen leaks, finally lifted off on November 16, 2022 and spent nearly 26 days in a distant orbit around the Moon.",
+    "Its Orion capsule flew 270,000 miles (434,500km) from Earth, surpassing the record set by Apollo 13 in 1970, while a sensor-laden mannequin measured the radiation and stresses that real crews will face.",
+    "Nasa's Jim Free calls the Space Launch System \"the most powerful rocket built,\" generating 8.8 million pounds of thrust, and the agency eventually plans to keep four astronauts on the lunar surface for 30 days — a huge step up from the just-over-three days Apollo 17 managed in 1972.",
+    "The goals have shifted too.",
+    "As science chief Thomas Zurbuchen puts it, \"science is the cake\" now, not decoration: Artemis I released 10 cubesats, including BioSentinel, a shoebox-sized craft carrying yeast for the first long-duration biology experiment in deep space.",
+    "Europe supplies the Service Module that powers and propels Orion; Canada and Japan are partners as well.",
+    "Artemis II should send four astronauts looping around the Moon in May 2024, though they won't quite beat Apollo 13's record of 248,655 miles (400,171km) from Earth.",
+    "Artemis III will make history by landing the first woman and the first astronaut from an ethnic minority near the South Pole, where scientists believe substantial water ice could sustain crews and even be split into rocket fuel.",
+    "Orion's computer, meanwhile, runs 20,000 times faster than Apollo-era machines, with 128,000 times more memory, and Nasa hopes to add the Gateway station and LunaNet communications to follow."
+  ],
+  "questions": [
+    {
+      "question": "What did Artemis I carry instead of people?",
+      "options": [
+        "A mannequin with sensors",
+        "Four astronauts",
+        "The first woman to land on the Moon",
+        "A large supply of water ice"
+      ],
+      "answer": "A mannequin with sensors"
+    },
+    {
+      "question": "Why was the launch of Artemis I delayed before it finally lifted off on November 16, 2022?",
+      "options": [
+        "Technical problems and hydrogen fuel leaks",
+        "A shortage of astronauts",
+        "A failure to find water ice near the Moon’s South Pole",
+        "A decision to replace Orion with Apollo 13"
+      ],
+      "answer": "Technical problems and hydrogen fuel leaks"
+    },
+    {
+      "question": "Which statement best captures the main way Artemis represents a change from Apollo, according to the advanced summary?",
+      "options": [
+        "Artemis is an international, science-focused effort that aims for much longer stays on the Moon.",
+        "Artemis is mainly a Cold War rivalry, with science serving only as decoration.",
+        "Artemis plans shorter lunar missions and avoids cooperation with other countries.",
+        "Artemis repeats Apollo’s goals without adding new experiments or long-term plans."
+      ],
+      "answer": "Artemis is an international, science-focused effort that aims for much longer stays on the Moon."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220927-artemis-i-a-giant-rocket-to-set-new-space-records"
+}

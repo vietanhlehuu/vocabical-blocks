@@ -1,0 +1,55 @@
+{
+  "title": "What's really inside babies' first foods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Breast milk is widely seen as the ideal first food. The World Health Organization advises exclusive breastfeeding for the first six months, and the milk itself is remarkably dynamic: it's fattier in the afternoon than in the morning, shifts from watery, lactose-rich foremilk to creamy hindmilk during a feed, and carries hormones, stem cells, microRNAs, and maternal antibodies that no factory has managed to reproduce. Mary Fewtrell, a professor of pediatric nutrition at University College London, notes that breastfeeding is sometimes described as \"personalized nutrition\" — a fluid that may even transmit information about the mother's experiences and environment to her baby. In the US, more than 80 percent of babies start out breastfed, according to the CDC, yet that falls to 58 percent at six months, so formula remains the only safe alternative for many families. Formula has come a long way since its commercial debut in 1865, when it blended just four ingredients — cows' milk, wheat and malt flour, and potassium bicarbonate. Back in the early 1900s, up to 80 percent of bottle-fed babies in orphanages died within their first year. Today's versions combine multiple fat sources, lactose or corn syrup, whey and casein proteins, and vitamins; DHA, an omega-3 fat, is now mandatory in the EU. But contamination worries persist on both sides. In 2017, the Clean Label Project detected arsenic in nearly 80 percent of 86 formula samples and found seven times more cadmium in soy-based ones. A follow-up study of 91 formulas showed 22 percent exceeded California's lead limit and 23 percent its cadmium limit, concluding that low-level heavy metal contamination is widespread — though a Swedish study noted children's cadmium exposure stayed within WHO and FAO limits. The FDA points to its monitoring work and Closer to Zero plan, though a House Oversight Committee report criticized it for not doing enough. Because heavy metals occur naturally in soil, Jackie Bowen of the Clean Label Project argues the real fix starts with clean farms, not finished products. Companies such as BioMilq, Turtle Tree Labs, and Helaina are working on lab-grown alternatives — BioMilq grows human breast cells that secrete milk components, while Turtle Tree cultures cells from various mammals and Helaina programs yeast to make human milk proteins — though Fewtrell doubts anyone will ever mimic the non-nutrient components of this constantly changing fluid.",
+  "sentences": [
+    "Breast milk is widely seen as the ideal first food.",
+    "The World Health Organization advises exclusive breastfeeding for the first six months, and the milk itself is remarkably dynamic: it's fattier in the afternoon than in the morning, shifts from watery, lactose-rich foremilk to creamy hindmilk during a feed, and carries hormones, stem cells, microRNAs, and maternal antibodies that no factory has managed to reproduce.",
+    "Mary Fewtrell, a professor of pediatric nutrition at University College London, notes that breastfeeding is sometimes described as \"personalized nutrition\" — a fluid that may even transmit information about the mother's experiences and environment to her baby.",
+    "In the US, more than 80 percent of babies start out breastfed, according to the CDC, yet that falls to 58 percent at six months, so formula remains the only safe alternative for many families.",
+    "Formula has come a long way since its commercial debut in 1865, when it blended just four ingredients — cows' milk, wheat and malt flour, and potassium bicarbonate.",
+    "Back in the early 1900s, up to 80 percent of bottle-fed babies in orphanages died within their first year.",
+    "Today's versions combine multiple fat sources, lactose or corn syrup, whey and casein proteins, and vitamins; DHA, an omega-3 fat, is now mandatory in the EU.",
+    "But contamination worries persist on both sides.",
+    "In 2017, the Clean Label Project detected arsenic in nearly 80 percent of 86 formula samples and found seven times more cadmium in soy-based ones.",
+    "A follow-up study of 91 formulas showed 22 percent exceeded California's lead limit and 23 percent its cadmium limit, concluding that low-level heavy metal contamination is widespread — though a Swedish study noted children's cadmium exposure stayed within WHO and FAO limits.",
+    "The FDA points to its monitoring work and Closer to Zero plan, though a House Oversight Committee report criticized it for not doing enough.",
+    "Because heavy metals occur naturally in soil, Jackie Bowen of the Clean Label Project argues the real fix starts with clean farms, not finished products.",
+    "Companies such as BioMilq, Turtle Tree Labs, and Helaina are working on lab-grown alternatives — BioMilq grows human breast cells that secrete milk components, while Turtle Tree cultures cells from various mammals and Helaina programs yeast to make human milk proteins — though Fewtrell doubts anyone will ever mimic the non-nutrient components of this constantly changing fluid."
+  ],
+  "questions": [
+    {
+      "question": "What does the World Health Organization recommend for babies during their first six months?",
+      "options": [
+        "Only breast milk",
+        "Only baby formula",
+        "Breast milk and solid food",
+        "Water and fruit juice"
+      ],
+      "answer": "Only breast milk"
+    },
+    {
+      "question": "How does human milk change during a feeding, according to the intermediate summary?",
+      "options": [
+        "It changes from thin milk that quenches thirst to creamier milk that fills the baby up",
+        "It changes from creamy milk that fills the baby up to thin milk that quenches thirst",
+        "It stays equally thin from the beginning to the end of the feeding",
+        "It becomes solid food as the feeding continues"
+      ],
+      "answer": "It changes from thin milk that quenches thirst to creamier milk that fills the baby up"
+    },
+    {
+      "question": "What does the advanced summary suggest about why formula remains important for many families in the US, despite breast milk's unique and constantly changing components?",
+      "options": [
+        "Because breastfeeding falls to 58 percent at six months, making formula the only safe alternative for many families",
+        "Because formula can reproduce all the non-nutrient components of breast milk",
+        "Because most US babies are not breastfed at birth",
+        "Because the World Health Organization advises families to switch to formula after birth"
+      ],
+      "answer": "Because breastfeeding falls to 58 percent at six months, making formula the only safe alternative for many families"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220622-whats-really-inside-babies-first-foods"
+}

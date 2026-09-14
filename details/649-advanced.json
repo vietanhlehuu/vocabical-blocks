@@ -1,0 +1,53 @@
+{
+  "title": "What happened to the world's ozone hole?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1985, meteorologist Jonathan Shanklin and colleagues Joe Farman and Brian Gardiner at the British Antarctic Survey confirmed that the ozone layer over Antarctica's Halley Bay had lost one-third of its thickness by 1984, and they linked the thinning to chlorofluorocarbons (CFCs) — chemicals once thought harmless, used everywhere as refrigerants, aerosol propellants, and cleaning agents. Their work vindicated Mario Molina and F. Sherry Rowland, who had theorized back in 1974 that CFCs could destroy stratospheric ozone and were attacked by industry for it; the pair later won the 1995 Nobel Prize in chemistry. Susan Solomon's 1986 research at McMurdo Base showed the trigger was chlorine from CFCs combining with polar stratospheric clouds. Satellite data revealed depletion spanning 7.7 million square miles, and fears of rising skin cancer, cataracts, crop damage, and harm to marine food chains galvanized governments into unprecedented cooperation. The 1987 Montreal Protocol phased out these chemicals with staggered schedules and a fund helping developing countries comply; by 2009, 98% of controlled substances had been eliminated. Its side benefits were striking: emissions cuts in 2010 equaled roughly five to six times the Kyoto Protocol's target, and the 2016 Kigali Amendment may avoid up to 0.5C of warming by 2100. Models suggest it prevents up to two million skin cancer cases yearly, and Susan Solomon argues that without the ban, ozone-hole conditions could have made the planet uninhabitable by 2050. Recovery is underway but slow — some molecules persist for 50 to 150 years — with the layer expected to return to pre-1980 levels around mid-century. Setbacks like the 2018 discovery of illegal CFC-11 production in Chinese factories underline Shanklin's point about long-term monitoring. Risks remain: nitrous oxide from fertilizer is uncontrolled by the treaty and growing, and effects of rocket launches and sulfate geo-engineering are poorly understood. Yet the article cautions against easy comparisons with climate change — CFCs were easily replaceable, while fossil fuels pervade modern life, a contrast Shanklin finds sad given politicians' stalled action.",
+  "sentences": [
+    "In 1985, meteorologist Jonathan Shanklin and colleagues Joe Farman and Brian Gardiner at the British Antarctic Survey confirmed that the ozone layer over Antarctica's Halley Bay had lost one-third of its thickness by 1984, and they linked the thinning to chlorofluorocarbons (CFCs) — chemicals once thought harmless, used everywhere as refrigerants, aerosol propellants, and cleaning agents.",
+    "Their work vindicated Mario Molina and F. Sherry Rowland, who had theorized back in 1974 that CFCs could destroy stratospheric ozone and were attacked by industry for it; the pair later won the 1995 Nobel Prize in chemistry.",
+    "Susan Solomon's 1986 research at McMurdo Base showed the trigger was chlorine from CFCs combining with polar stratospheric clouds.",
+    "Satellite data revealed depletion spanning 7.7 million square miles, and fears of rising skin cancer, cataracts, crop damage, and harm to marine food chains galvanized governments into unprecedented cooperation.",
+    "The 1987 Montreal Protocol phased out these chemicals with staggered schedules and a fund helping developing countries comply; by 2009, 98% of controlled substances had been eliminated.",
+    "Its side benefits were striking: emissions cuts in 2010 equaled roughly five to six times the Kyoto Protocol's target, and the 2016 Kigali Amendment may avoid up to 0.5C of warming by 2100.",
+    "Models suggest it prevents up to two million skin cancer cases yearly, and Susan Solomon argues that without the ban, ozone-hole conditions could have made the planet uninhabitable by 2050.",
+    "Recovery is underway but slow — some molecules persist for 50 to 150 years — with the layer expected to return to pre-1980 levels around mid-century.",
+    "Setbacks like the 2018 discovery of illegal CFC-11 production in Chinese factories underline Shanklin's point about long-term monitoring.",
+    "Risks remain: nitrous oxide from fertilizer is uncontrolled by the treaty and growing, and effects of rocket launches and sulfate geo-engineering are poorly understood.",
+    "Yet the article cautions against easy comparisons with climate change — CFCs were easily replaceable, while fossil fuels pervade modern life, a contrast Shanklin finds sad given politicians' stalled action."
+  ],
+  "questions": [
+    {
+      "question": "What did the Montreal Protocol do?",
+      "options": [
+        "It stopped countries from using CFCs.",
+        "It created the hole over Antarctica.",
+        "It made the ozone layer disappear.",
+        "It increased the use of chemicals in spray cans."
+      ],
+      "answer": "It stopped countries from using CFCs."
+    },
+    {
+      "question": "Why did the discovery of the damaged ozone layer shock the world?",
+      "options": [
+        "Because the ozone layer protects people from harmful UV radiation, and its loss could cause serious harm.",
+        "Because scientists discovered that Antarctica had no research stations.",
+        "Because CFCs had already disappeared from every country on Earth.",
+        "Because the ozone layer was found to be thicker than expected everywhere."
+      ],
+      "answer": "Because the ozone layer protects people from harmful UV radiation, and its loss could cause serious harm."
+    },
+    {
+      "question": "Why does the article caution against making easy comparisons between the Montreal Protocol's success and efforts to address climate change?",
+      "options": [
+        "Because the ozone problem was caused only by natural changes, while climate change is entirely harmless.",
+        "Because the Montreal Protocol focused on the oceans, while climate agreements focus only on crops.",
+        "Because CFCs could be replaced relatively easily, while fossil fuels are deeply woven into modern life.",
+        "Because countries refused to cooperate on the ozone layer but fully agreed on climate policy."
+      ],
+      "answer": "Because CFCs could be replaced relatively easily, while fossil fuels are deeply woven into modern life."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220321-what-happened-to-the-worlds-ozone-hole"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Why vitamin pills don't work, and may be bad for you",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Linus Pauling was a giant of 20th-century science — his work on chemical bonds earned him a Nobel Prize in Chemistry in 1954 and helped Watson and Crick decode DNA in 1953. But his reputation unraveled after 1964, when, at 65, he began stirring vitamin C into his morning orange juice. He eventually consumed 18,000 milligrams a day, 50 times the recommended daily allowance, and claimed it could cure the common cold, flu, and even cancer. When Time Magazine put \"The Real Power of Vitamins\" on its cover in 1992, supplement sales boomed while his academic standing sank. The theory behind the craze seemed tidy: free radicals, unstable molecules produced when mitochondria convert food into energy, damage DNA and drive aging, so antioxidants should neutralize them. But experiments refused to cooperate. Mouse studies showed no lifespan benefit, and human trials turned alarming. A 1994 study of 29,133 Finnish smokers found 16% more lung cancer among those given beta-carotene; women taking folic acid for 10 years saw breast cancer risk climb 20%; and a 1996 trial of heavy smokers was terminated nearly two years early after lung cancer rose 28% and deaths 17% — roughly 20 extra deaths per year. A 2012 review of 27 clinical trials counted just seven showing any benefit, ten none, and ten worse outcomes. Worse still, free radicals turn out to be useful: cells employ them as messengers, and immune cells rely on them to tear apart bacteria. Vitamin C itself becomes a free radical after accepting an electron, though normally an enzyme recycles it. For healthy people, excess antioxidants simply filter out into urine anyway. Unless a doctor identifies a genuine deficiency, researchers say, the best source is food itself — fruits and vegetables, whose benefits may come from compounds scientists don't yet fully understand. Decades of research and millions spent on clinical trials boil down to classroom wisdom: eat your fruits and vegetables.",
+  "sentences": [
+    "Linus Pauling was a giant of 20th-century science — his work on chemical bonds earned him a Nobel Prize in Chemistry in 1954 and helped Watson and Crick decode DNA in 1953.",
+    "But his reputation unraveled after 1964, when, at 65, he began stirring vitamin C into his morning orange juice.",
+    "He eventually consumed 18,000 milligrams a day, 50 times the recommended daily allowance, and claimed it could cure the common cold, flu, and even cancer.",
+    "When Time Magazine put \"The Real Power of Vitamins\" on its cover in 1992, supplement sales boomed while his academic standing sank.",
+    "The theory behind the craze seemed tidy: free radicals, unstable molecules produced when mitochondria convert food into energy, damage DNA and drive aging, so antioxidants should neutralize them.",
+    "But experiments refused to cooperate.",
+    "Mouse studies showed no lifespan benefit, and human trials turned alarming.",
+    "A 1994 study of 29,133 Finnish smokers found 16% more lung cancer among those given beta-carotene; women taking folic acid for 10 years saw breast cancer risk climb 20%; and a 1996 trial of heavy smokers was terminated nearly two years early after lung cancer rose 28% and deaths 17% — roughly 20 extra deaths per year.",
+    "A 2012 review of 27 clinical trials counted just seven showing any benefit, ten none, and ten worse outcomes.",
+    "Worse still, free radicals turn out to be useful: cells employ them as messengers, and immune cells rely on them to tear apart bacteria.",
+    "Vitamin C itself becomes a free radical after accepting an electron, though normally an enzyme recycles it.",
+    "For healthy people, excess antioxidants simply filter out into urine anyway.",
+    "Unless a doctor identifies a genuine deficiency, researchers say, the best source is food itself — fruits and vegetables, whose benefits may come from compounds scientists don't yet fully understand.",
+    "Decades of research and millions spent on clinical trials boil down to classroom wisdom: eat your fruits and vegetables."
+  ],
+  "questions": [
+    {
+      "question": "What did Linus Pauling begin adding to his orange juice in 1964?",
+      "options": [
+        "Vitamin C",
+        "Beta-carotene",
+        "Folic acid",
+        "Iron"
+      ],
+      "answer": "Vitamin C"
+    },
+    {
+      "question": "Why was the 1996 study of heavy smokers stopped almost two years early?",
+      "options": [
+        "The study showed a sharp rise in lung cancer and deaths among participants taking the vitamin.",
+        "The researchers could not find enough smokers to continue.",
+        "The participants stopped taking vitamins after one year.",
+        "The study found that vitamins completely prevented cancer."
+      ],
+      "answer": "The study showed a sharp rise in lung cancer and deaths among participants taking the vitamin."
+    },
+    {
+      "question": "Which conclusion best explains why researchers recommend fruits and vegetables rather than antioxidant pills for healthy people without a diagnosed deficiency?",
+      "options": [
+        "Extra antioxidants may be harmful or simply leave the body, while whole foods contain other helpful compounds.",
+        "Pills are useful only because they contain more calories than fruits and vegetables.",
+        "Free radicals always damage the body, so vegetables remove all of them more effectively than pills.",
+        "Doctors believe that every healthy person has a serious vitamin deficiency."
+      ],
+      "answer": "Extra antioxidants may be harmful or simply leave the body, while whole foods contain other helpful compounds."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20161208-why-vitamin-supplements-could-kill-you"
+}

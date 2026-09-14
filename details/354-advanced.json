@@ -1,0 +1,52 @@
+{
+  "title": "Want to live a long life? Start prioritising your friends",
+  "introduction": null,
+  "language": "en",
+  "main_content": "David Robson argues that the strength of our social relationships can shape our longevity as powerfully as any gym routine. The trail begins with Lester Breslow's research from the early 1960s, which followed nearly 7,000 residents of Alameda County, California, and produced the classic \"Alameda 7\" health habits — don't smoke, drink moderately, sleep seven to eight hours, exercise, skip snacks, keep a moderate weight, eat breakfast. In 1979, Lisa Berkman and S Leonard Syme added an eighth: social connection. People with the densest networks were roughly half as likely to die as those with sparse ones, a result that survived controls for socioeconomic status, baseline health, cigarettes, exercise, and diet. Sheldon Cohen later quarantined 276 volunteers and exposed them to rhinovirus; the least connected came down with colds at three to four times the rate of the well-connected, and the effect dwarfed what vitamin supplements deliver. Loneliness is linked to hypertension and raises the risk of heart attack, angina, or stroke by about 30%, and a study of 4,000 participants in the English Longitudinal Study of Ageing tied higher UCLA Loneliness Scale scores to type 2 diabetes over the following decade. Julianne Holt-Lunstad's 2010 synthesis of 148 studies covering 300,000 people found that social connection equaled or beat almost every other lifestyle factor except smoking. Critics note that no randomized experiment could ethically assign people to loneliness, but Holt-Lunstad counters that the Bradford Hill guidelines — temporality, dose–response patterns, and consistency across populations and methods — support causation, with parallel findings even in dolphins, chacma baboons, and rhesus macaques. Evolution may explain why: for early humans, isolation meant danger, so the brain responds with cortisol, inflammation, fibrinogen, and blood clotting — useful short-term, but corrosive over decades. The hopeful news is that social skills work like muscles; even introverts can build them.",
+  "sentences": [
+    "David Robson argues that the strength of our social relationships can shape our longevity as powerfully as any gym routine.",
+    "The trail begins with Lester Breslow's research from the early 1960s, which followed nearly 7,000 residents of Alameda County, California, and produced the classic \"Alameda 7\" health habits — don't smoke, drink moderately, sleep seven to eight hours, exercise, skip snacks, keep a moderate weight, eat breakfast.",
+    "In 1979, Lisa Berkman and S Leonard Syme added an eighth: social connection.",
+    "People with the densest networks were roughly half as likely to die as those with sparse ones, a result that survived controls for socioeconomic status, baseline health, cigarettes, exercise, and diet.",
+    "Sheldon Cohen later quarantined 276 volunteers and exposed them to rhinovirus; the least connected came down with colds at three to four times the rate of the well-connected, and the effect dwarfed what vitamin supplements deliver.",
+    "Loneliness is linked to hypertension and raises the risk of heart attack, angina, or stroke by about 30%, and a study of 4,000 participants in the English Longitudinal Study of Ageing tied higher UCLA Loneliness Scale scores to type 2 diabetes over the following decade.",
+    "Julianne Holt-Lunstad's 2010 synthesis of 148 studies covering 300,000 people found that social connection equaled or beat almost every other lifestyle factor except smoking.",
+    "Critics note that no randomized experiment could ethically assign people to loneliness, but Holt-Lunstad counters that the Bradford Hill guidelines — temporality, dose–response patterns, and consistency across populations and methods — support causation, with parallel findings even in dolphins, chacma baboons, and rhesus macaques.",
+    "Evolution may explain why: for early humans, isolation meant danger, so the brain responds with cortisol, inflammation, fibrinogen, and blood clotting — useful short-term, but corrosive over decades.",
+    "The hopeful news is that social skills work like muscles; even introverts can build them."
+  ],
+  "questions": [
+    {
+      "question": "What healthy habit did scientists add in 1979?",
+      "options": [
+        "Spending time with friends",
+        "Eating breakfast",
+        "Drinking more water",
+        "Taking vitamin supplements"
+      ],
+      "answer": "Spending time with friends"
+    },
+    {
+      "question": "In the quarantine experiment with 276 volunteers, how did people with the fewest social connections compare with those who had rich networks?",
+      "options": [
+        "They became ill at three to four times the rate.",
+        "They became ill at about half the rate.",
+        "They had the same rate of illness.",
+        "They did not receive the cold virus."
+      ],
+      "answer": "They became ill at three to four times the rate."
+    },
+    {
+      "question": "Which statement best captures both the evidence for a causal role of social connection and the main limitation acknowledged by critics?",
+      "options": [
+        "Several lines of evidence support causation, although no ethical randomized experiment can directly assign people to loneliness.",
+        "Only one observational study supports causation, and critics say randomized experiments would be easy to conduct.",
+        "The evidence rules out causation because social connection matters only for people who exercise regularly.",
+        "Randomized experiments prove causation, while critics mainly question whether loneliness is related to health at all."
+      ],
+      "answer": "Several lines of evidence support causation, although no ethical randomized experiment can directly assign people to loneliness."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240722-why-your-friends-make-you-live-longer"
+}

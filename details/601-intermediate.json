@@ -1,0 +1,41 @@
+{
+  "title": "Italy's plan to save Venice from sinking",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Venice, a city built on about 120 islands in Italy, is in danger from rising seas and sinking ground. In November 2019, the city had its second-worst flood since records began. The water reached 187cm above sea level, more than 80% of the city was underwater, and the damage was estimated at €1bn. To fight the floods, engineers built the Mose project: 78 mobile gates that lie under the water and rise up when the tide reaches 110cm. The project started in 2003 and was meant to finish by 2011, but it only worked for the first time in 2020, and costs could reach €8bn. It also cannot protect low places like Saint Mark's Basilica, which floods at around 90cm. Venice has sunk about 15cm over the past century, and boat wakes damage 60% of the buildings along the Grand Canal. About 5.5 million tourists visited in 2019, while only 55,000 people live there, and many educated people leave for better jobs elsewhere. From 2023, Venice plans to charge day visitors a €5 fee to discourage short trips.",
+  "sentences": [
+    "Venice, a city built on about 120 islands in Italy, is in danger from rising seas and sinking ground.",
+    "In November 2019, the city had its second-worst flood since records began.",
+    "The water reached 187cm above sea level, more than 80% of the city was underwater, and the damage was estimated at €1bn.",
+    "To fight the floods, engineers built the Mose project: 78 mobile gates that lie under the water and rise up when the tide reaches 110cm.",
+    "The project started in 2003 and was meant to finish by 2011, but it only worked for the first time in 2020, and costs could reach €8bn.",
+    "It also cannot protect low places like Saint Mark's Basilica, which floods at around 90cm.",
+    "Venice has sunk about 15cm over the past century, and boat wakes damage 60% of the buildings along the Grand Canal.",
+    "About 5.5 million tourists visited in 2019, while only 55,000 people live there, and many educated people leave for better jobs elsewhere.",
+    "From 2023, Venice plans to charge day visitors a €5 fee to discourage short trips."
+  ],
+  "questions": [
+    {
+      "question": "What happens when the water gets too high in Venice?",
+      "options": [
+        "The gates rise up.",
+        "The tourists leave the city.",
+        "The city stops sinking.",
+        "The canals become dry."
+      ],
+      "answer": "The gates rise up."
+    },
+    {
+      "question": "Why can Mose not fully protect places such as Saint Mark's Basilica?",
+      "options": [
+        "They flood at water levels below the gates' trigger level.",
+        "They are located on islands outside Venice.",
+        "They are damaged by tourists before the gates rise.",
+        "They cannot be reached by boats during high tides."
+      ],
+      "answer": "They flood at water levels below the gates' trigger level."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220927-italys-plan-to-save-venice-from-sinking"
+}

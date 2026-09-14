@@ -1,0 +1,43 @@
+{
+  "title": "Delhi's inventive answer to the electric car",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Delhi's streets are full of rickshaws — small three-wheeled vehicles that carry up to four people. While Europe and China focus on electric cars, India's electric revolution is happening on three wheels. There are thought to be more than 1.5 million e-rickshaws on Indian streets already. The reason is urgent: the State of Global Air report estimates that in 2017 alone, air pollution contributed to 1.2 million premature deaths in India, and toxic air will shorten the life of a child born today by an average of two years and six months. Energy security matters too — researcher Akshima Ghate says India cannot afford to keep relying on oil imports. Electric vehicles still draw power from India's grid, which runs largely on fossil fuels, though they are usually cleaner than conventional engines over their lifetime. E-rickshaws cover the \"last mile\" — the short trip between stations and people's final destinations. For many poor urban families, they are an important source of employment. Start-ups rent them out for as low as 15 rupees (16p) a day, and one company paid drivers 800 rupees (£8.49) daily — about double the average urban wage — to encourage them to join its scheme. At the company SmartE, charging takes four to five hours, and the charging point grew from 20 to 140 vehicles. Still, high upfront costs and long charging times remain real challenges.",
+  "sentences": [
+    "Delhi's streets are full of rickshaws — small three-wheeled vehicles that carry up to four people.",
+    "While Europe and China focus on electric cars, India's electric revolution is happening on three wheels.",
+    "There are thought to be more than 1.5 million e-rickshaws on Indian streets already.",
+    "The reason is urgent: the State of Global Air report estimates that in 2017 alone, air pollution contributed to 1.2 million premature deaths in India, and toxic air will shorten the life of a child born today by an average of two years and six months.",
+    "Energy security matters too — researcher Akshima Ghate says India cannot afford to keep relying on oil imports.",
+    "Electric vehicles still draw power from India's grid, which runs largely on fossil fuels, though they are usually cleaner than conventional engines over their lifetime.",
+    "E-rickshaws cover the \"last mile\" — the short trip between stations and people's final destinations.",
+    "For many poor urban families, they are an important source of employment.",
+    "Start-ups rent them out for as low as 15 rupees (16p) a day, and one company paid drivers 800 rupees (£8.49) daily — about double the average urban wage — to encourage them to join its scheme.",
+    "At the company SmartE, charging takes four to five hours, and the charging point grew from 20 to 140 vehicles.",
+    "Still, high upfront costs and long charging times remain real challenges."
+  ],
+  "questions": [
+    {
+      "question": "What do electric rickshaws use instead of gasoline?",
+      "options": [
+        "Electricity",
+        "Diesel",
+        "Solar panels",
+        "Coal"
+      ],
+      "answer": "Electricity"
+    },
+    {
+      "question": "Why are electric rickshaws an important source of employment for many poor urban families?",
+      "options": [
+        "They provide work for drivers and can be rented cheaply.",
+        "They give every family a free vehicle.",
+        "They replace all jobs in India's oil industry.",
+        "They allow poor families to avoid working in cities."
+      ],
+      "answer": "They provide work for drivers and can be rented cheaply."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200304-the-electric-vehicles-cutting-delhis-air-pollution-problem"
+}

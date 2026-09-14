@@ -1,0 +1,40 @@
+{
+  "title": "The race to build climate-resilient coral reefs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Coral reefs around the world are struggling as oceans warm, and scientists are testing new ways to restore them faster. In Western Australia, coral scientist Taryn Foster founded Coral Maker after seeing a bleaching event kill about 90% of the corals on reefs she studied. Her company works with the software firm Autodesk to run an assembly line where robots and artificial intelligence attach nursery-grown coral fragments to skeletons made from recycled construction rubble. Foster says current programs restore roughly 2.5 acres a year, while her system could eventually handle about 250 acres. In Florida, home to the world's third-largest reef, the Coral Restoration Foundation grows the endangered staghorn and elkhorn corals — down 97% since the 1970s — on floating PVC trees; its Tavernier nursery can produce 40,000 reef-ready corals a year. Yet a July 2023 heat wave pushed some water temperatures above 100F, past the roughly 87F bleaching threshold, and CRF lost about 50% of its stock despite moving corals into land-based tanks. Researchers in Australia are breeding heat-tolerant corals, and the pet food brand Sheba funds the Hope Reef project in Indonesia. Still, experts like Erika Woolsey point out that reefs can recover naturally over much larger areas, and lasting progress means fighting climate change itself.",
+  "sentences": [
+    "Coral reefs around the world are struggling as oceans warm, and scientists are testing new ways to restore them faster.",
+    "In Western Australia, coral scientist Taryn Foster founded Coral Maker after seeing a bleaching event kill about 90% of the corals on reefs she studied.",
+    "Her company works with the software firm Autodesk to run an assembly line where robots and artificial intelligence attach nursery-grown coral fragments to skeletons made from recycled construction rubble.",
+    "Foster says current programs restore roughly 2.5 acres a year, while her system could eventually handle about 250 acres.",
+    "In Florida, home to the world's third-largest reef, the Coral Restoration Foundation grows the endangered staghorn and elkhorn corals — down 97% since the 1970s — on floating PVC trees; its Tavernier nursery can produce 40,000 reef-ready corals a year.",
+    "Yet a July 2023 heat wave pushed some water temperatures above 100F, past the roughly 87F bleaching threshold, and CRF lost about 50% of its stock despite moving corals into land-based tanks.",
+    "Researchers in Australia are breeding heat-tolerant corals, and the pet food brand Sheba funds the Hope Reef project in Indonesia.",
+    "Still, experts like Erika Woolsey point out that reefs can recover naturally over much larger areas, and lasting progress means fighting climate change itself."
+  ],
+  "questions": [
+    {
+      "question": "What do Coral Maker's robots do?",
+      "options": [
+        "Attach small coral pieces to human-made shapes.",
+        "Move coral from Florida to Australia.",
+        "Heat the ocean to help coral grow.",
+        "Build floating PVC trees for young coral."
+      ],
+      "answer": "Attach small coral pieces to human-made shapes."
+    },
+    {
+      "question": "Compared with current programs, how much area could Coral Maker's fully operational system restore each year?",
+      "options": [
+        "About 250 acres.",
+        "About 2.5 acres.",
+        "About 40,000 acres.",
+        "About half an acre."
+      ],
+      "answer": "About 250 acres."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240123-the-race-to-build-climate-resilient-coral-reefs"
+}

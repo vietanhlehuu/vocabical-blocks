@@ -1,0 +1,42 @@
+{
+  "title": "The race to reclaim the dark",
+  "introduction": null,
+  "language": "en",
+  "main_content": "About 200 places around the world now hold Dark Sky status, an award for very low light pollution. The International Dark-Sky Association (IDA), founded by two astronomers in Arizona in 1988, gives this title. Since it named Flagstaff, Arizona, the first International Dark Sky Place in 2001, it has recognized more than 190 sites across 49 countries, protecting over 110,000 square kilometers of dark land. Meanwhile, light pollution has grown by at least 49% over 25 years. In Cornwall, England, resident Kevin Hughes spent seven years earning the title for West Penwith in December 2021. His group measured the darkness of the 135-square-kilometer area and persuaded residents to use shielded lights with a color temperature no higher than 3,000K. Dark skies may also help health and wildlife. Research suggests artificial light at night may disrupt sleep, and new evidence has linked it to coronary heart disease, diabetes, and certain cancers. For animals, light pollution reduces loggerhead turtles' nesting success by 20%, and up to a billion birds die from building collisions each year in the US. There is some good news: the UK's 2021 Star Count found severe light pollution fell by about 10%, partly because of Covid-19 lockdowns.",
+  "sentences": [
+    "About 200 places around the world now hold Dark Sky status, an award for very low light pollution.",
+    "The International Dark-Sky Association (IDA), founded by two astronomers in Arizona in 1988, gives this title.",
+    "Since it named Flagstaff, Arizona, the first International Dark Sky Place in 2001, it has recognized more than 190 sites across 49 countries, protecting over 110,000 square kilometers of dark land.",
+    "Meanwhile, light pollution has grown by at least 49% over 25 years.",
+    "In Cornwall, England, resident Kevin Hughes spent seven years earning the title for West Penwith in December 2021.",
+    "His group measured the darkness of the 135-square-kilometer area and persuaded residents to use shielded lights with a color temperature no higher than 3,000K.",
+    "Dark skies may also help health and wildlife.",
+    "Research suggests artificial light at night may disrupt sleep, and new evidence has linked it to coronary heart disease, diabetes, and certain cancers.",
+    "For animals, light pollution reduces loggerhead turtles' nesting success by 20%, and up to a billion birds die from building collisions each year in the US.",
+    "There is some good news: the UK's 2021 Star Count found severe light pollution fell by about 10%, partly because of Covid-19 lockdowns."
+  ],
+  "questions": [
+    {
+      "question": "Why can people see fewer stars when there is too much light at night?",
+      "options": [
+        "Street and house lights make the sky bright.",
+        "The stars move closer to the Earth.",
+        "People stop looking at the sky.",
+        "The night becomes shorter."
+      ],
+      "answer": "Street and house lights make the sky bright."
+    },
+    {
+      "question": "What did Kevin Hughes's group do to help West Penwith receive Dark Sky status?",
+      "options": [
+        "They measured the area's darkness and persuaded residents to use shielded lights.",
+        "They built a large observatory and invited astronomers from Arizona.",
+        "They closed the area to all visitors for seven years.",
+        "They replaced every light with a blue-colored LED."
+      ],
+      "answer": "They measured the area's darkness and persuaded residents to use shielded lights."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220614-the-crusade-for-darker-night-skies"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "The place where no humans will tread for 100,000 years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Finland is building the world's first permanent storage site for spent nuclear fuel. It is called Onkalo, and it sits 450m (1,480ft) below the ground on Olkiluoto island in southwest Finland. Spent fuel from power stations is usually kept in temporary storage around the world, but starting in two or three years Finland plans to bury its waste deep in the bedrock for good. The fuel rods will be sealed in cast-iron and copper cylinders and wrapped in bentonite clay. A reporter visited Onkalo with guides from Posiva, the company running the site. She watched a safety video, put on a helmet with a tracking device, and drove 15 minutes down a 4.5km-long (2.8-mile) tunnel to a service station 437m (1,430ft) underground. There she saw workers, heavy machinery, and a demonstration tunnel where canisters will one day be lowered and moved by robotic vehicles into vertical holes, their final resting places. From 2025, no human should set foot in those tunnels for 100,000 years.",
+  "sentences": [
+    "Finland is building the world's first permanent storage site for spent nuclear fuel.",
+    "It is called Onkalo, and it sits 450m (1,480ft) below the ground on Olkiluoto island in southwest Finland.",
+    "Spent fuel from power stations is usually kept in temporary storage around the world, but starting in two or three years Finland plans to bury its waste deep in the bedrock for good.",
+    "The fuel rods will be sealed in cast-iron and copper cylinders and wrapped in bentonite clay.",
+    "A reporter visited Onkalo with guides from Posiva, the company running the site.",
+    "She watched a safety video, put on a helmet with a tracking device, and drove 15 minutes down a 4.5km-long (2.8-mile) tunnel to a service station 437m (1,430ft) underground.",
+    "There she saw workers, heavy machinery, and a demonstration tunnel where canisters will one day be lowered and moved by robotic vehicles into vertical holes, their final resting places.",
+    "From 2025, no human should set foot in those tunnels for 100,000 years."
+  ],
+  "questions": [
+    {
+      "question": "What is Onkalo being built for?",
+      "options": [
+        "To store used nuclear fuel permanently",
+        "To produce electricity for Olkiluoto island",
+        "To provide a temporary home for workers",
+        "To train robots to work underground"
+      ],
+      "answer": "To store used nuclear fuel permanently"
+    },
+    {
+      "question": "Why does Finland plan to bury spent nuclear fuel deep in bedrock instead of keeping it in temporary storage?",
+      "options": [
+        "To store the waste permanently",
+        "To make the fuel rods easier to transport",
+        "To cool the fuel before using it again",
+        "To allow people to work in the tunnels from 2025"
+      ],
+      "answer": "To store the waste permanently"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230824-the-descent-to-the-worlds-first-waste-nuclear-fuel-storage-site"
+}

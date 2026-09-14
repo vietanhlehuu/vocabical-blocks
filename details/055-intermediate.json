@@ -1,0 +1,43 @@
+{
+  "title": "Russia's secret 'language of thieves' was invented in Stalin's Gulags. Now it's being used by cybercriminals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Fenya is the secret slang of Russia's criminal world. Thieves have used it for centuries to puzzle outsiders, but it exploded into everyday life because of the Soviet prison system. After the Bolsheviks created the USSR in 1922, they experimented with larger prison camps, where people from every background mixed with professional criminals and picked up Fenya. When Stalin took power, millions more people were jailed, and the language was formalized into the thieves' code, or \"vorovskoy zakon.\" After Stalin's death in 1953, a mass amnesty released more than a million prisoners, who carried Fenya home. \"Thieves' songs\" spread across the country, and attempts to ban them only made them more popular. By 1991, when the Soviet Union fell apart, Fenya had entered ordinary culture, and years later even officials around Vladimir Putin used it in public. Now the language has moved online. Cyber-criminals use Fenya-style slang to hide what they are doing on dark-web forums. When chat logs from the gang Conti leaked in 2022, security researchers found that machine translation failed on phrases that were really about avoiding email blacklists. Investigators now have to learn this jargon, and even artificial intelligence struggles with its constantly changing meanings.",
+  "sentences": [
+    "Fenya is the secret slang of Russia's criminal world.",
+    "Thieves have used it for centuries to puzzle outsiders, but it exploded into everyday life because of the Soviet prison system.",
+    "After the Bolsheviks created the USSR in 1922, they experimented with larger prison camps, where people from every background mixed with professional criminals and picked up Fenya.",
+    "When Stalin took power, millions more people were jailed, and the language was formalized into the thieves' code, or \"vorovskoy zakon.\"",
+    "After Stalin's death in 1953, a mass amnesty released more than a million prisoners, who carried Fenya home.",
+    "\"Thieves' songs\" spread across the country, and attempts to ban them only made them more popular.",
+    "By 1991, when the Soviet Union fell apart, Fenya had entered ordinary culture, and years later even officials around Vladimir Putin used it in public.",
+    "Now the language has moved online.",
+    "Cyber-criminals use Fenya-style slang to hide what they are doing on dark-web forums.",
+    "When chat logs from the gang Conti leaked in 2022, security researchers found that machine translation failed on phrases that were really about avoiding email blacklists.",
+    "Investigators now have to learn this jargon, and even artificial intelligence struggles with its constantly changing meanings."
+  ],
+  "questions": [
+    {
+      "question": "What did the prisoners released in 1953 help do?",
+      "options": [
+        "They spread Fenya across the country.",
+        "They created the first Soviet prison camps.",
+        "They taught police officers to understand Fenya.",
+        "They stopped criminals from using secret language."
+      ],
+      "answer": "They spread Fenya across the country."
+    },
+    {
+      "question": "Why had Fenya become part of everyday culture by 1991?",
+      "options": [
+        "Released prisoners carried it home, and thieves' songs helped spread it.",
+        "The Soviet government made Fenya the country's official language.",
+        "Machine translation made Fenya easy for ordinary people to learn.",
+        "Police officers introduced it to the public to explain criminal cases."
+      ],
+      "answer": "Released prisoners carried it home, and thieves' songs helped spread it."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260611-fenya-how-cyber-criminals-adopted-russias-secret-language-of-thieves"
+}

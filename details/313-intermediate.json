@@ -1,0 +1,42 @@
+{
+  "title": "Need a good night's sleep? Try changing how you think about it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "If you sleep badly, you may expect to feel tired the next day. But researchers say your mindset about sleep can shape how tired you actually feel. Some people believe they slept poorly, yet objective tests like polysomnography (a lab sleep test) show their sleep was normal — a puzzle called \"paradoxical insomnia\". A systematic review found it affects between 8% and 66% of insomnia patients. Evolutionary anthropologist David Samson of the University of Toronto found that people in hunter-gatherer societies in Namibia and Bolivia sleep only 5.7 to 7.1 hours a night, and fewer than 3% report sleep trouble, versus up to 30% in industrial societies. He argues the Western story that we're more sleep-deprived than ever is \"total rubbish\". Experts warn that rigid beliefs, like needing exactly seven hours, raise anxiety and make sleep harder. Even sleep trackers can backfire: in one study, people told they had slept badly, using fake data, reported feeling more fatigued than those told they slept well. Researchers suggest relaxation, a regular bedtime, enjoyable morning activities, and not canceling plans after a bad night. Nicole Tang of the University of Warwick says sleep still matters, but unrealistic expectations cause guilt and disappointment.",
+  "sentences": [
+    "If you sleep badly, you may expect to feel tired the next day.",
+    "But researchers say your mindset about sleep can shape how tired you actually feel.",
+    "Some people believe they slept poorly, yet objective tests like polysomnography (a lab sleep test) show their sleep was normal — a puzzle called \"paradoxical insomnia\".",
+    "A systematic review found it affects between 8% and 66% of insomnia patients.",
+    "Evolutionary anthropologist David Samson of the University of Toronto found that people in hunter-gatherer societies in Namibia and Bolivia sleep only 5.7 to 7.1 hours a night, and fewer than 3% report sleep trouble, versus up to 30% in industrial societies.",
+    "He argues the Western story that we're more sleep-deprived than ever is \"total rubbish\".",
+    "Experts warn that rigid beliefs, like needing exactly seven hours, raise anxiety and make sleep harder.",
+    "Even sleep trackers can backfire: in one study, people told they had slept badly, using fake data, reported feeling more fatigued than those told they slept well.",
+    "Researchers suggest relaxation, a regular bedtime, enjoyable morning activities, and not canceling plans after a bad night.",
+    "Nicole Tang of the University of Warwick says sleep still matters, but unrealistic expectations cause guilt and disappointment."
+  ],
+  "questions": [
+    {
+      "question": "What does paradoxical insomnia mean?",
+      "options": [
+        "You think you slept badly, but tests show you slept enough",
+        "You sleep for many hours but cannot remember your dreams",
+        "You sleep normally but wake up at exactly the same time every day",
+        "You feel tired because you choose to stay awake all night"
+      ],
+      "answer": "You think you slept badly, but tests show you slept enough"
+    },
+    {
+      "question": "What comparison did David Samson make between hunter-gatherer societies and industrial societies?",
+      "options": [
+        "Hunter-gatherers slept less but reported much less sleep trouble",
+        "Hunter-gatherers slept more and reported more sleep trouble",
+        "Both groups slept the same amount and reported the same level of sleep trouble",
+        "Industrial societies slept less but reported much less sleep trouble"
+      ],
+      "answer": "Hunter-gatherers slept less but reported much less sleep trouble"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241014-need-a-good-nights-sleep-trying-changing-how-you-think-about-it"
+}

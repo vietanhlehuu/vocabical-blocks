@@ -1,0 +1,54 @@
+{
+  "title": "Why noise pollution is bad for your heart",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Germany's Frankfurt Airport opened its fourth runway in 2011, protests followed for years — and the new flight paths passed directly over the home of Thomas Münzel, a cardiologist at the University Medical Center of Mainz. The picture has since sharpened: traffic noise is now flagged as a major physiological stressor, second only to air pollution and on roughly equal footing with second-hand smoke and radon. Roughly a third of people in Europe and the US are regularly exposed to unhealthy noise, typically defined as starting around 70 to 80 decibels — conversation runs about 60 dB, cars and trucks 70 to 90 dB, sirens and airplanes 120 dB or more. The stakes show up in the data: a 2018 study of more than one million people found residents near Frankfurt Airport faced up to a 7% higher risk of stroke than those in similar but quieter neighborhoods, and an analysis of nearly 25,000 cardiovascular deaths between 2000 and 2015 near Zurich Airport saw significant increases in nighttime mortality after flyovers, especially among women. Scientists are zeroing in on the mechanism: changes to the endothelium, the inner lining of arteries and blood vessels. Loud sound activates the auditory cortex and the amygdala, which triggers the fight-or-flight response — especially during sleep, even when we don't notice. Adrenaline and cortisol flood the body, arteries constrict, blood pressure rises, and inflammation damages vessel linings, feeding into high blood pressure, plaque build-up, obesity, and diabetes. Healthy young adults who heard train recordings overnight showed impaired vessel function almost immediately — a surprise to Münzel, who assumed such damage took years. Caveats remain: sleep experiments are hard to run, and noise often travels with air pollution, muddying cause and effect. Andreas Xyrichis of King's College London says perception of sound matters as much as raw decibel levels. Still, the WHO reported in 2018 that western Europeans lose more than 1.6 million years of healthy life yearly to traffic noise — a figure likely to grow as urban populations climb from 55% in 2018 toward nearly 70% by 2050. Night flight bans, quieter technology, earplugs, and retrofitted windows all help; as Mathias Basner of the University of Pennsylvania warns, getting used to noise doesn't make it harmless.",
+  "sentences": [
+    "When Germany's Frankfurt Airport opened its fourth runway in 2011, protests followed for years — and the new flight paths passed directly over the home of Thomas Münzel, a cardiologist at the University Medical Center of Mainz.",
+    "The picture has since sharpened: traffic noise is now flagged as a major physiological stressor, second only to air pollution and on roughly equal footing with second-hand smoke and radon.",
+    "Roughly a third of people in Europe and the US are regularly exposed to unhealthy noise, typically defined as starting around 70 to 80 decibels — conversation runs about 60 dB, cars and trucks 70 to 90 dB, sirens and airplanes 120 dB or more.",
+    "The stakes show up in the data: a 2018 study of more than one million people found residents near Frankfurt Airport faced up to a 7% higher risk of stroke than those in similar but quieter neighborhoods, and an analysis of nearly 25,000 cardiovascular deaths between 2000 and 2015 near Zurich Airport saw significant increases in nighttime mortality after flyovers, especially among women.",
+    "Scientists are zeroing in on the mechanism: changes to the endothelium, the inner lining of arteries and blood vessels.",
+    "Loud sound activates the auditory cortex and the amygdala, which triggers the fight-or-flight response — especially during sleep, even when we don't notice.",
+    "Adrenaline and cortisol flood the body, arteries constrict, blood pressure rises, and inflammation damages vessel linings, feeding into high blood pressure, plaque build-up, obesity, and diabetes.",
+    "Healthy young adults who heard train recordings overnight showed impaired vessel function almost immediately — a surprise to Münzel, who assumed such damage took years.",
+    "Caveats remain: sleep experiments are hard to run, and noise often travels with air pollution, muddying cause and effect.",
+    "Andreas Xyrichis of King's College London says perception of sound matters as much as raw decibel levels.",
+    "Still, the WHO reported in 2018 that western Europeans lose more than 1.6 million years of healthy life yearly to traffic noise — a figure likely to grow as urban populations climb from 55% in 2018 toward nearly 70% by 2050.",
+    "Night flight bans, quieter technology, earplugs, and retrofitted windows all help; as Mathias Basner of the University of Pennsylvania warns, getting used to noise doesn't make it harmless."
+  ],
+  "questions": [
+    {
+      "question": "What can loud noise from traffic and airplanes hurt?",
+      "options": [
+        "The heart",
+        "The stomach",
+        "The eyes",
+        "The skin"
+      ],
+      "answer": "The heart"
+    },
+    {
+      "question": "Why can loud sounds harm blood vessels even when people are asleep?",
+      "options": [
+        "They activate the amygdala and trigger the body's fight-or-flight response.",
+        "They stop the brain from producing any stress hormones.",
+        "They make people breathe more slowly and lower their blood pressure.",
+        "They prevent the heart from sending blood to the brain."
+      ],
+      "answer": "They activate the amygdala and trigger the body's fight-or-flight response."
+    },
+    {
+      "question": "Which statement best combines the evidence that traffic noise can harm cardiovascular health with an important limitation on interpreting that evidence?",
+      "options": [
+        "Noise is linked to stress-related damage to blood vessels, but air pollution often occurs alongside it, making cause and effect difficult to separate.",
+        "Noise appears harmless to blood vessels, because researchers found no cardiovascular changes in healthy young adults.",
+        "Noise directly causes every cardiovascular disease, and air pollution has no role in the research findings.",
+        "Noise affects only people who notice it, so nighttime exposure cannot influence cardiovascular health."
+      ],
+      "answer": "Noise is linked to stress-related damage to blood vessels, but air pollution often occurs alongside it, making cause and effect difficult to separate."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210315-why-noise-pollution-is-bad-for-your-heart"
+}

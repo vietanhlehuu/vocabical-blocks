@@ -1,0 +1,51 @@
+{
+  "title": "What happens to a mountainside after an avalanche?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The same force that makes avalanches deadly also makes them quietly essential to Alpine ecology. The human toll is stark: roughly 100 people die in snow avalanches in Europe each year, while the US averages 24 deaths annually, so managing them remains a constant challenge in mountain regions worldwide. Yet research led by Karel Cerny, an Innsbruck-based zoologist and entomologist, with colleagues in North Tyrol, Austria, found that natural avalanche tracks — the well-worn paths avalanches carve down a mountainside — are particularly rich in butterfly species, with the best tracks on sunny, south-facing slopes. Separate Swiss research echoes the pattern for flora, showing greater plant diversity along avalanche tracks than in undisturbed ground. The ecological mechanism is straightforward: by scraping slopes free of bushes and trees, avalanches create species-rich grasslands and, crucially, corridors that connect habitats up and down the mountain — a lifeline for butterflies eking out a living in the Alps' nutrient-poor soils. The question is whether that benefit can survive modern protection. Cerny considers classic snow bridges — barriers meant to halt avalanches outright, and commonplace across many regions — suboptimal: plant and animal biodiversity collapses soon around these barriers. His alternative is to work with the phenomenon rather than against it — building galleries and, where feasible, using dams to steer avalanches down safe routes so they retain at least some ecological function. He is careful to frame it not as biodiversity versus human safety, but as a search for interventions that could protect both.",
+  "sentences": [
+    "The same force that makes avalanches deadly also makes them quietly essential to Alpine ecology.",
+    "The human toll is stark: roughly 100 people die in snow avalanches in Europe each year, while the US averages 24 deaths annually, so managing them remains a constant challenge in mountain regions worldwide.",
+    "Yet research led by Karel Cerny, an Innsbruck-based zoologist and entomologist, with colleagues in North Tyrol, Austria, found that natural avalanche tracks — the well-worn paths avalanches carve down a mountainside — are particularly rich in butterfly species, with the best tracks on sunny, south-facing slopes.",
+    "Separate Swiss research echoes the pattern for flora, showing greater plant diversity along avalanche tracks than in undisturbed ground.",
+    "The ecological mechanism is straightforward: by scraping slopes free of bushes and trees, avalanches create species-rich grasslands and, crucially, corridors that connect habitats up and down the mountain — a lifeline for butterflies eking out a living in the Alps' nutrient-poor soils.",
+    "The question is whether that benefit can survive modern protection.",
+    "Cerny considers classic snow bridges — barriers meant to halt avalanches outright, and commonplace across many regions — suboptimal: plant and animal biodiversity collapses soon around these barriers.",
+    "His alternative is to work with the phenomenon rather than against it — building galleries and, where feasible, using dams to steer avalanches down safe routes so they retain at least some ecological function.",
+    "He is careful to frame it not as biodiversity versus human safety, but as a search for interventions that could protect both."
+  ],
+  "questions": [
+    {
+      "question": "How do avalanches help butterflies?",
+      "options": [
+        "They create open places.",
+        "They build snow barriers.",
+        "They remove all plants.",
+        "They make butterflies leave the mountains."
+      ],
+      "answer": "They create open places."
+    },
+    {
+      "question": "Why does Cerny consider snow bridges suboptimal for mountain life?",
+      "options": [
+        "They stop avalanches completely, causing plant and animal life to collapse near the barriers.",
+        "They make avalanches move faster through open grasslands.",
+        "They connect habitats but prevent people from reaching safe routes.",
+        "They increase the number of bushes and trees along avalanche paths."
+      ],
+      "answer": "They stop avalanches completely, causing plant and animal life to collapse near the barriers."
+    },
+    {
+      "question": "Which statement best captures Cerny's proposed balance between human safety and Alpine biodiversity?",
+      "options": [
+        "Guide avalanches along safe routes so they can still retain some ecological function.",
+        "Stop every avalanche with barriers, even if biodiversity disappears nearby.",
+        "Protect biodiversity by allowing avalanches to move through populated areas.",
+        "Choose biodiversity over human safety whenever the two goals conflict."
+      ],
+      "answer": "Guide avalanches along safe routes so they can still retain some ecological function."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230405-how-avalanche-management-could-help-wildlife-in-the-alps"
+}

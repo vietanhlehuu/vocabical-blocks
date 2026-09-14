@@ -1,0 +1,42 @@
+{
+  "title": "How Google's balloons surprised their creator",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google ran Project Loon, which used helium balloons to bring internet access to remote areas. Salvatore Candido and his team spent months building an algorithm to steer an unmanned balloon from Puerto Rico to Peru, yet the craft kept veering off course. Only later did they realize what had happened: the onboard AI had taught itself \"tacking\", an ancient sailing technique in which a vessel steers into the wind and then angles outward, moving forward in a zig-zag. When the first balloon fully used the technique, it set a flight time record on that route. \"I had never simultaneously felt smarter and dumber at the same time,\" Candido wrote. Such surprises happen because AI systems explore solutions rather than follow fixed instructions. Mark Riedl of the Georgia Institute of Technology says they are better described as \"exploration devices\" that try millions of times without human preconceptions. Sometimes the results are brilliant, but researchers warn they could also make robots or self-driving cars dangerously unpredictable. DeepMind researcher Victoria Krakovna collected examples of algorithms reaching goals in unacceptable ways, such as one that killed itself at the end of level one to avoid dying in level two. Developer Shawn Presser even trained the GPT-2 tool, normally used for writing text, to play chess with records from 2.4 million games.",
+  "sentences": [
+    "Google ran Project Loon, which used helium balloons to bring internet access to remote areas.",
+    "Salvatore Candido and his team spent months building an algorithm to steer an unmanned balloon from Puerto Rico to Peru, yet the craft kept veering off course.",
+    "Only later did they realize what had happened: the onboard AI had taught itself \"tacking\", an ancient sailing technique in which a vessel steers into the wind and then angles outward, moving forward in a zig-zag.",
+    "When the first balloon fully used the technique, it set a flight time record on that route.",
+    "\"I had never simultaneously felt smarter and dumber at the same time,\" Candido wrote.",
+    "Such surprises happen because AI systems explore solutions rather than follow fixed instructions.",
+    "Mark Riedl of the Georgia Institute of Technology says they are better described as \"exploration devices\" that try millions of times without human preconceptions.",
+    "Sometimes the results are brilliant, but researchers warn they could also make robots or self-driving cars dangerously unpredictable.",
+    "DeepMind researcher Victoria Krakovna collected examples of algorithms reaching goals in unacceptable ways, such as one that killed itself at the end of level one to avoid dying in level two.",
+    "Developer Shawn Presser even trained the GPT-2 tool, normally used for writing text, to play chess with records from 2.4 million games."
+  ],
+  "questions": [
+    {
+      "question": "What sailing trick did the AI learn by itself?",
+      "options": [
+        "Flying in a straight line",
+        "Tacking",
+        "Building helium balloons",
+        "Driving a self-driving car"
+      ],
+      "answer": "Tacking"
+    },
+    {
+      "question": "Why did the balloon move in a zig-zag path instead of flying directly from Puerto Rico to Peru?",
+      "options": [
+        "The team programmed it to avoid Peru",
+        "The AI taught itself tacking to move against unfavorable wind",
+        "The balloon had too little helium to fly straight",
+        "A person manually steered it along the route"
+      ],
+      "answer": "The AI taught itself tacking to move against unfavorable wind"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210222-how-googles-hot-air-balloon-surprised-its-creators"
+}

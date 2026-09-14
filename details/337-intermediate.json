@@ -1,0 +1,43 @@
+{
+  "title": "Why earthquakes make Los Angeles shake like a bowl of jelly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Los Angeles gets shaken by earthquakes all the time, and the ground under the city makes them feel worse. In March 2025, a magnitude 3.9 earthquake hit North Hollywood right after the Oscars, and no damage was reported. Southern California is the second-most seismically active part of the United States behind Alaska, with an earthquake on average every three minutes. In August 2024, a magnitude 5.2 earthquake struck about 17 miles south of Bakersfield, and people felt shaking nearly 90 miles away in Los Angeles and San Diego. Days later, a magnitude 4.4 quake hit near downtown LA. The reason for the uneven shaking lies in the geology. The city sits on a bowl-shaped basin up to five miles (8km) deep, filled with soft sediment like gravel, sand, and clay. Seismic waves slow down in this soft material, so their amplitude grows, and the waves can bounce around inside the basin, making shaking sometimes last longer than the fault rupture itself. A study of the 1992 Landers earthquake found waves inside the basin were three to four times larger than outside it. Other cities built on basins, such as Mexico City and Tehran, face similar risks. Scientists say stronger building codes help, and seismologist Lucy Jones wants buildings designed for easy repair, at about 1% extra cost.",
+  "sentences": [
+    "Los Angeles gets shaken by earthquakes all the time, and the ground under the city makes them feel worse.",
+    "In March 2025, a magnitude 3.9 earthquake hit North Hollywood right after the Oscars, and no damage was reported.",
+    "Southern California is the second-most seismically active part of the United States behind Alaska, with an earthquake on average every three minutes.",
+    "In August 2024, a magnitude 5.2 earthquake struck about 17 miles south of Bakersfield, and people felt shaking nearly 90 miles away in Los Angeles and San Diego.",
+    "Days later, a magnitude 4.4 quake hit near downtown LA.",
+    "The reason for the uneven shaking lies in the geology.",
+    "The city sits on a bowl-shaped basin up to five miles (8km) deep, filled with soft sediment like gravel, sand, and clay.",
+    "Seismic waves slow down in this soft material, so their amplitude grows, and the waves can bounce around inside the basin, making shaking sometimes last longer than the fault rupture itself.",
+    "A study of the 1992 Landers earthquake found waves inside the basin were three to four times larger than outside it.",
+    "Other cities built on basins, such as Mexico City and Tehran, face similar risks.",
+    "Scientists say stronger building codes help, and seismologist Lucy Jones wants buildings designed for easy repair, at about 1% extra cost."
+  ],
+  "questions": [
+    {
+      "question": "What was reported after the magnitude 3.9 earthquake hit North Hollywood in March 2025?",
+      "options": [
+        "No damage was reported.",
+        "Many buildings were destroyed.",
+        "People felt shaking 90 miles away.",
+        "The earthquake lasted three minutes."
+      ],
+      "answer": "No damage was reported."
+    },
+    {
+      "question": "Why can an earthquake cause stronger and longer-lasting shaking in Los Angeles's basin than outside the basin?",
+      "options": [
+        "Soft sediment slows seismic waves, increasing their amplitude and allowing them to bounce around.",
+        "Hard bedrock absorbs all the wave energy and sends it back into the city.",
+        "The basin is shallow, so seismic waves reach the surface almost immediately.",
+        "Earthquakes in Los Angeles always release more energy than earthquakes elsewhere."
+      ],
+      "answer": "Soft sediment slows seismic waves, increasing their amplitude and allowing them to bounce around."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240816-california-earthquakes-why-the-los-angeles-basin-is-like-a-bowl-of-jelly"
+}

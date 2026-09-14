@@ -1,0 +1,44 @@
+{
+  "title": "How gut bacteria are controlling your brain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Trillions of bacteria and other microbes live in your gut, and scientists believe they may influence how you think and feel. The story began in 1822, when a trader named Alexis St Martin was shot in the side on Mackinac Island in Michigan. An army surgeon named William Beaumont saved his life but could not close a hole in his stomach. Through that opening, Beaumont studied digestion and noticed that emotions like anger changed it. This was an early sign of the \"gut-brain axis,\" the idea that the gut and brain affect each other. Modern research mostly uses animals. Germ-free mice are more anxious and less social than normal ones. And a bacterium called Lactobacillus rhamnosus JB1 appears to improve the mood of anxious mice; when signals along the vagus nerve were blocked, the effect disappeared, suggesting the nerve acts as the communication path. Human evidence is still limited. In one 2019 study of 71 people with mild to moderate depression, those who took a probiotic with 14 bacterial species for four weeks reported feeling less depressed than the placebo group. Researchers call this idea \"psychobiotics.\" Experts urge caution: no one knows for sure whether changed bacteria cause low mood or result from it, and much larger human studies are needed.",
+  "sentences": [
+    "Trillions of bacteria and other microbes live in your gut, and scientists believe they may influence how you think and feel.",
+    "The story began in 1822, when a trader named Alexis St Martin was shot in the side on Mackinac Island in Michigan.",
+    "An army surgeon named William Beaumont saved his life but could not close a hole in his stomach.",
+    "Through that opening, Beaumont studied digestion and noticed that emotions like anger changed it.",
+    "This was an early sign of the \"gut-brain axis,\" the idea that the gut and brain affect each other.",
+    "Modern research mostly uses animals.",
+    "Germ-free mice are more anxious and less social than normal ones.",
+    "And a bacterium called Lactobacillus rhamnosus JB1 appears to improve the mood of anxious mice; when signals along the vagus nerve were blocked, the effect disappeared, suggesting the nerve acts as the communication path.",
+    "Human evidence is still limited.",
+    "In one 2019 study of 71 people with mild to moderate depression, those who took a probiotic with 14 bacterial species for four weeks reported feeling less depressed than the placebo group.",
+    "Researchers call this idea \"psychobiotics.\"",
+    "Experts urge caution: no one knows for sure whether changed bacteria cause low mood or result from it, and much larger human studies are needed."
+  ],
+  "questions": [
+    {
+      "question": "In the small study, who felt less sad?",
+      "options": [
+        "The people who got bacteria pills",
+        "The people who got fake pills",
+        "The doctors who studied the people",
+        "The mice without bacteria"
+      ],
+      "answer": "The people who got bacteria pills"
+    },
+    {
+      "question": "What happened when researchers blocked signals along the vagus nerve in anxious mice?",
+      "options": [
+        "The bacteria's mood-improving effect disappeared",
+        "The mice became more social than normal mice",
+        "The mice learned to digest food more quickly",
+        "The bacteria began to produce more species"
+      ],
+      "answer": "The bacteria's mood-improving effect disappeared"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230120-how-gut-bacteria-are-controlling-your-brain"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Why Julius Caesar's Year of Confusion was the longest year in history",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the 1st Century BC, Rome's calendar had drifted far from the real world. Harvest festivals were arriving in the middle of spring, because the early calendar had only 10 months and just 304 days. Around 731BC, the second King of Rome, Numa Pompilius, added 51 days to create January and February, bringing the year to 355 days — one more than the 354-day lunar year, because Romans thought even numbers were unlucky. Even so, it was about 11 days short of the solar year of about 365 days. Priests tried adding an extra month called Mercedonius, but they often did it for political reasons rather than to fix the seasons. So in 46BC, Julius Caesar took his advisor Sosigenes' advice and added two more months, one with 33 days and one with 34. The result was a 445-day year with 15 months — the longest in history. Caesar also invented the leap year, though a strange way of counting years meant the rule was only fixed under Emperor Augustus.",
+  "sentences": [
+    "In the 1st Century BC, Rome's calendar had drifted far from the real world.",
+    "Harvest festivals were arriving in the middle of spring, because the early calendar had only 10 months and just 304 days.",
+    "Around 731BC, the second King of Rome, Numa Pompilius, added 51 days to create January and February, bringing the year to 355 days — one more than the 354-day lunar year, because Romans thought even numbers were unlucky.",
+    "Even so, it was about 11 days short of the solar year of about 365 days.",
+    "Priests tried adding an extra month called Mercedonius, but they often did it for political reasons rather than to fix the seasons.",
+    "So in 46BC, Julius Caesar took his advisor Sosigenes' advice and added two more months, one with 33 days and one with 34.",
+    "The result was a 445-day year with 15 months — the longest in history.",
+    "Caesar also invented the leap year, though a strange way of counting years meant the rule was only fixed under Emperor Augustus."
+  ],
+  "questions": [
+    {
+      "question": "What did King Numa Pompilius add to the Roman calendar?",
+      "options": [
+        "51 days and the months of January and February",
+        "Two months with 33 and 34 days",
+        "A leap day every four years",
+        "The century-skipping rules"
+      ],
+      "answer": "51 days and the months of January and February"
+    },
+    {
+      "question": "Why did Numa Pompilius make the new Roman year 355 days long, one day longer than the lunar year?",
+      "options": [
+        "Romans believed even numbers were unlucky",
+        "Priests wanted more time to gain political favor",
+        "The solar year was exactly 355 days long",
+        "Harvest festivals had to take place in spring"
+      ],
+      "answer": "Romans believed even numbers were unlucky"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240227-how-julius-caesar-made-the-longest-year-in-history-and-brought-us-leap-years"
+}

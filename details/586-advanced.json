@@ -1,0 +1,54 @@
+{
+  "title": "How Australia became the world's greatest lithium supplier",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Australia's rise as the world's leading lithium supplier began, oddly enough, with tin. The mine at Greenbushes, south of Perth in Western Australia, opened in 1888, and when lithium was discovered there in 1980 nobody thought much of it — the soft silvery metal seemed a geological oddity useful mostly for glass and ceramics. That changed once governments began planning to replace an estimated 1.45 billion petrol cars with electric vehicles. By 2021, Greenbushes had become the largest lithium mine in the world, accounting for more than a fifth of global production, while Australia supplied roughly half the world's lithium. Prices show the frenzy: spodumene climbed more than tenfold, from $415 (£360) a tonne in January 2021 to $4,994 (£4,300) in October 2022, and the International Energy Agency expects demand to grow more than 40 times current levels by 2040 if Paris Agreement goals are to be met. Whether all this can be done sustainably is still an open question. Gavin Mudd of RMIT University says hard-rock mining's environmental impact is much like any comparable mining operation, while Chilean brine extraction — which uses roughly 1.9 million liters of water per tonne of lithium, all lost to evaporation — is radically different. Refining carries risks too: roasting spodumene takes significant energy and large quantities of sulfuric acid, and slag waste must be monitored to avoid pollution. Near Darwin, environmentalists including Kirsty Howey of the Northern Territory Environment Centre point out that sediment from the Finniss project may have contaminated a nearby creek, and that tropical cyclones and heavy rains could carry metals into waterways. Core Lithium didn't respond to those claims. Mudd argues the real problem lies in how mining is regulated, not in lithium itself — and since Australia moves five to eight billion tonnes of waste rock a year just to dig coal, phasing coal out could mean less mining overall. Recycling offers another lever: a levy scheme run by the Battery Stewardship Council lifted small-battery recovery rates from under 8% to over 16% in six months, and recovering this lost value could be worth up to $3.1bn.",
+  "sentences": [
+    "Australia's rise as the world's leading lithium supplier began, oddly enough, with tin.",
+    "The mine at Greenbushes, south of Perth in Western Australia, opened in 1888, and when lithium was discovered there in 1980 nobody thought much of it — the soft silvery metal seemed a geological oddity useful mostly for glass and ceramics.",
+    "That changed once governments began planning to replace an estimated 1.45 billion petrol cars with electric vehicles.",
+    "By 2021, Greenbushes had become the largest lithium mine in the world, accounting for more than a fifth of global production, while Australia supplied roughly half the world's lithium.",
+    "Prices show the frenzy: spodumene climbed more than tenfold, from $415 (£360) a tonne in January 2021 to $4,994 (£4,300) in October 2022, and the International Energy Agency expects demand to grow more than 40 times current levels by 2040 if Paris Agreement goals are to be met.",
+    "Whether all this can be done sustainably is still an open question.",
+    "Gavin Mudd of RMIT University says hard-rock mining's environmental impact is much like any comparable mining operation, while Chilean brine extraction — which uses roughly 1.9 million liters of water per tonne of lithium, all lost to evaporation — is radically different.",
+    "Refining carries risks too: roasting spodumene takes significant energy and large quantities of sulfuric acid, and slag waste must be monitored to avoid pollution.",
+    "Near Darwin, environmentalists including Kirsty Howey of the Northern Territory Environment Centre point out that sediment from the Finniss project may have contaminated a nearby creek, and that tropical cyclones and heavy rains could carry metals into waterways.",
+    "Core Lithium didn't respond to those claims.",
+    "Mudd argues the real problem lies in how mining is regulated, not in lithium itself — and since Australia moves five to eight billion tonnes of waste rock a year just to dig coal, phasing coal out could mean less mining overall.",
+    "Recycling offers another lever: a levy scheme run by the Battery Stewardship Council lifted small-battery recovery rates from under 8% to over 16% in six months, and recovering this lost value could be worth up to $3.1bn."
+  ],
+  "questions": [
+    {
+      "question": "What does the Greenbushes mine produce more than a fifth of today?",
+      "options": [
+        "The world's lithium",
+        "The world's tin",
+        "The world's electric cars",
+        "The world's phone batteries"
+      ],
+      "answer": "The world's lithium"
+    },
+    {
+      "question": "How did the price of spodumene change between January 2021 and October 2022?",
+      "options": [
+        "It fell from $4,994 to $415 a tonne.",
+        "It rose from $415 to $4,994 a tonne.",
+        "It stayed at about $415 a tonne.",
+        "It rose from $4,994 to more than $40,000 a tonne."
+      ],
+      "answer": "It rose from $415 to $4,994 a tonne."
+    },
+    {
+      "question": "Which statement best expresses the article's overall view of Australia's lithium boom and its environmental future?",
+      "options": [
+        "Australia's lithium growth is substantial, but its sustainability remains uncertain and depends partly on regulation, cleaner practices and better recycling.",
+        "Because lithium is cleaner than coal, expanding its mining will not create serious environmental risks.",
+        "Australia should stop all lithium mining immediately because recycling cannot reduce the damage.",
+        "The main environmental problem is lithium itself, while mining rules and waste management have little effect."
+      ],
+      "answer": "Australia's lithium growth is substantial, but its sustainability remains uncertain and depends partly on regulation, cleaner practices and better recycling."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221110-how-australia-became-the-worlds-greatest-lithium-supplier"
+}

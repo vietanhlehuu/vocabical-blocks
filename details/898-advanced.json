@@ -1,0 +1,51 @@
+{
+  "title": "The age you feel means more than your actual birthdate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The number of years since your birth never changes, but how old you feel inside — your 'subjective age' — varies widely, and researchers increasingly believe it matters for health. Studies have linked it to depression risk, dementia risk, hospitalization, and even mortality. Yannick Stephan at the University of Montpellier examined data from three longitudinal studies tracking more than 17,000 middle-aged and elderly participants; most felt about eight years younger than their chronological age, but feeling 8 to 13 years older came with an 18-25% greater risk of death over the study periods and greater disease burden, even controlling for demographic factors like education, race, and marital status. Now in press in Psychosomatic Medicine, it's the largest study of subjective age and mortality to date, and Stephan argues its associations rival or exceed those of chronological age itself — enough that he thinks doctors should ask patients about it to identify who is most at risk. The mechanisms almost certainly run both ways: feeling younger seems tied to personality changes that keep people conscientious yet energetic, open to activities like travel and new hobbies, while depression or physical vulnerability can push felt age upward, feeding a vicious cycle. Brian Nosek and Nicole Lindner at the University of Virginia found the gap flips around 25 — by 30, roughly 70% of people feel younger than they are, a discrepancy that only grows ('Subjective ageing appears to occur on Mars, where one Earth decade equals only 5.3 Martian years'). Desired age follows the same pattern: 60% of 20-year-olds want to be older, but by 26, 70% prefer to be younger. Anna Kornadt at Bielefeld University found subjective ages drop precisely where negative age stereotypes are most prevalent — work, health, finance — suggesting feeling young is a form of self-defense that could partly explain the health benefits. Future interventions might try to reduce people's subjective age directly; in one of the few existing studies, elderly fitness participants gained more strength when praised relative to peers their age.",
+  "sentences": [
+    "The number of years since your birth never changes, but how old you feel inside — your 'subjective age' — varies widely, and researchers increasingly believe it matters for health.",
+    "Studies have linked it to depression risk, dementia risk, hospitalization, and even mortality.",
+    "Yannick Stephan at the University of Montpellier examined data from three longitudinal studies tracking more than 17,000 middle-aged and elderly participants; most felt about eight years younger than their chronological age, but feeling 8 to 13 years older came with an 18-25% greater risk of death over the study periods and greater disease burden, even controlling for demographic factors like education, race, and marital status.",
+    "Now in press in Psychosomatic Medicine, it's the largest study of subjective age and mortality to date, and Stephan argues its associations rival or exceed those of chronological age itself — enough that he thinks doctors should ask patients about it to identify who is most at risk.",
+    "The mechanisms almost certainly run both ways: feeling younger seems tied to personality changes that keep people conscientious yet energetic, open to activities like travel and new hobbies, while depression or physical vulnerability can push felt age upward, feeding a vicious cycle.",
+    "Brian Nosek and Nicole Lindner at the University of Virginia found the gap flips around 25 — by 30, roughly 70% of people feel younger than they are, a discrepancy that only grows ('Subjective ageing appears to occur on Mars, where one Earth decade equals only 5.3 Martian years').",
+    "Desired age follows the same pattern: 60% of 20-year-olds want to be older, but by 26, 70% prefer to be younger.",
+    "Anna Kornadt at Bielefeld University found subjective ages drop precisely where negative age stereotypes are most prevalent — work, health, finance — suggesting feeling young is a form of self-defense that could partly explain the health benefits.",
+    "Future interventions might try to reduce people's subjective age directly; in one of the few existing studies, elderly fitness participants gained more strength when praised relative to peers their age."
+  ],
+  "questions": [
+    {
+      "question": "What happened to people who felt older than their real age?",
+      "options": [
+        "They had an 18-25% higher risk of death during the study.",
+        "They all became younger than their real age.",
+        "They had no health problems during the study.",
+        "They were more likely to feel eight years younger."
+      ],
+      "answer": "They had an 18-25% higher risk of death during the study."
+    },
+    {
+      "question": "Why might feeling older and having poor health create a vicious cycle?",
+      "options": [
+        "Poor health can make people feel older, while feeling older may reduce activity and worsen health.",
+        "Feeling older always improves health by encouraging people to rest.",
+        "Poor health makes people feel younger, so they exercise more often.",
+        "Feeling older changes a person's real age and removes all disease risk."
+      ],
+      "answer": "Poor health can make people feel older, while feeling older may reduce activity and worsen health."
+    },
+    {
+      "question": "What does Anna Kornadt's research suggest about why feeling younger may be linked to health benefits?",
+      "options": [
+        "It may defend people against negative age stereotypes, which could partly explain the health benefits.",
+        "It proves that negative age stereotypes directly cause every disease in older people.",
+        "It shows that feeling younger matters only because it changes a person's chronological age.",
+        "It suggests that health benefits come entirely from wanting to be older at age 20."
+      ],
+      "answer": "It may defend people against negative age stereotypes, which could partly explain the health benefits."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180712-the-age-you-feel-means-more-than-your-actual-birthdate"
+}

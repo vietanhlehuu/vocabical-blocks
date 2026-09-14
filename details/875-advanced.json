@@ -1,0 +1,51 @@
+{
+  "title": "How do you bring wildlife back to the city?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Urban rewilding is tempting species back into some of the world's densest cities, often with surprisingly little effort. London's West End now hosts the black redstart — one of the UK's rarest birds, down to an estimated 20-40 breeding pairs nationwide — along with moths, butterflies, woodpeckers, and serotine bats more at home in rural pastures. The Wild West End project, backed by six of London's largest landowners, aims to weave in 100 square meters (330 sq ft) of green space every 100m, retrofitting buildings with green walls and roofs. Emily Woodason of Arup says wholesale redesign isn't necessary: pockets of greenery at regular intervals, including rock and log piles that draw insects, do much of the work. In Manhattan, Mitchell Joachim of Terreform has planned an eight-story transparent vertical meadow as a breeding sanctuary for monarch butterflies, which have been vanishing since the 1980s as milkweed disappeared — though he stresses one building won't be enough; restoring habitat along the migration route to Mexico matters more. Peregrine falcons tell another story: after DDT, widely used from the 1940s and banned by the EPA in 1972, decimated their numbers, the Peregrine Fund released captive-bred birds into cities — and they flourished, nesting on ledges and feeding on pigeons. Erin Katzner notes they now appear in nearly every US city, including multiple pairs in Manhattan. The benefits stack up in layers: greener cities ease water drainage problems and help prevent flooding, and people simply feel more connected with the natural world. The long-term goal isn't just to bolt green compromises onto existing neighborhoods but to change what development looks like altogether — prioritizing plants and animals first, and letting the benefits to human health and wellbeing follow.",
+  "sentences": [
+    "Urban rewilding is tempting species back into some of the world's densest cities, often with surprisingly little effort.",
+    "London's West End now hosts the black redstart — one of the UK's rarest birds, down to an estimated 20-40 breeding pairs nationwide — along with moths, butterflies, woodpeckers, and serotine bats more at home in rural pastures.",
+    "The Wild West End project, backed by six of London's largest landowners, aims to weave in 100 square meters (330 sq ft) of green space every 100m, retrofitting buildings with green walls and roofs.",
+    "Emily Woodason of Arup says wholesale redesign isn't necessary: pockets of greenery at regular intervals, including rock and log piles that draw insects, do much of the work.",
+    "In Manhattan, Mitchell Joachim of Terreform has planned an eight-story transparent vertical meadow as a breeding sanctuary for monarch butterflies, which have been vanishing since the 1980s as milkweed disappeared — though he stresses one building won't be enough; restoring habitat along the migration route to Mexico matters more.",
+    "Peregrine falcons tell another story: after DDT, widely used from the 1940s and banned by the EPA in 1972, decimated their numbers, the Peregrine Fund released captive-bred birds into cities — and they flourished, nesting on ledges and feeding on pigeons.",
+    "Erin Katzner notes they now appear in nearly every US city, including multiple pairs in Manhattan.",
+    "The benefits stack up in layers: greener cities ease water drainage problems and help prevent flooding, and people simply feel more connected with the natural world.",
+    "The long-term goal isn't just to bolt green compromises onto existing neighborhoods but to change what development looks like altogether — prioritizing plants and animals first, and letting the benefits to human health and wellbeing follow."
+  ],
+  "questions": [
+    {
+      "question": "What rare bird now lives in central London?",
+      "options": [
+        "The black redstart",
+        "The peregrine falcon",
+        "The monarch butterfly",
+        "The serotine bat"
+      ],
+      "answer": "The black redstart"
+    },
+    {
+      "question": "What helped peregrine falcons return to cities after DDT had severely reduced their numbers?",
+      "options": [
+        "Scientists bred the birds and released them into cities after DDT was banned.",
+        "Green roofs gave every bird a new breeding site.",
+        "The birds moved to cities because the streets became quieter.",
+        "Landowners brought the birds from London to New York."
+      ],
+      "answer": "Scientists bred the birds and released them into cities after DDT was banned."
+    },
+    {
+      "question": "What qualification does the proposed transparent vertical meadow for monarch butterflies include?",
+      "options": [
+        "One building alone will not be enough; habitat must also be restored along the migration route.",
+        "The building will replace all milkweed along the route to Mexico.",
+        "The project will help only peregrine falcons, not monarch butterflies.",
+        "A single building can solve the butterflies' decline if it is tall enough."
+      ],
+      "answer": "One building alone will not be enough; habitat must also be restored along the migration route."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190118-how-do-you-bring-wildlife-back-to-the-city"
+}

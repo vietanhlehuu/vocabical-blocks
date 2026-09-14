@@ -1,0 +1,40 @@
+{
+  "title": "What's the best way to learn a new language?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Journalist Krupa Padhy set out to discover how adults really learn a foreign language. She teamed up with two researchers at Lancaster University's Language Learning Lab, Patrick Rebuschat and Padraic Monaghan, who designed tasks that copy real-world learning, like being dropped into a country where nobody speaks your language. For six days, she spent just 30 minutes daily on Portuguese and Mandarin exercises without any feedback until the end. The tasks trained her brain's natural statistical learning: spotting patterns by tracking how often words appear. Her Portuguese accuracy reached 90-100% by day three, helped by her French and Hindi. In Mandarin, she matched made-up words based on tones to pictures, hitting 75% accuracy, then 80%. But speaking the tones aloud was much harder: her scores went from 38% to 55%. The experts concluded that apps and quick methods are useful extras, yet real fluency needs months or years of exposure, feedback, and human conversation.",
+  "sentences": [
+    "Journalist Krupa Padhy set out to discover how adults really learn a foreign language.",
+    "She teamed up with two researchers at Lancaster University's Language Learning Lab, Patrick Rebuschat and Padraic Monaghan, who designed tasks that copy real-world learning, like being dropped into a country where nobody speaks your language.",
+    "For six days, she spent just 30 minutes daily on Portuguese and Mandarin exercises without any feedback until the end.",
+    "The tasks trained her brain's natural statistical learning: spotting patterns by tracking how often words appear.",
+    "Her Portuguese accuracy reached 90-100% by day three, helped by her French and Hindi.",
+    "In Mandarin, she matched made-up words based on tones to pictures, hitting 75% accuracy, then 80%.",
+    "But speaking the tones aloud was much harder: her scores went from 38% to 55%.",
+    "The experts concluded that apps and quick methods are useful extras, yet real fluency needs months or years of exposure, feedback, and human conversation."
+  ],
+  "questions": [
+    {
+      "question": "How long did Krupa study Portuguese and Mandarin each day?",
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "One hour",
+        "Two hours"
+      ],
+      "answer": "30 minutes"
+    },
+    {
+      "question": "What helped Krupa reach very high accuracy in Portuguese by the third day?",
+      "options": [
+        "Her previous knowledge of French and Hindi",
+        "Daily feedback from the researchers",
+        "Several years of living in Portugal",
+        "Memorizing a complete Portuguese dictionary"
+      ],
+      "answer": "Her previous knowledge of French and Hindi"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260220-whats-the-best-way-to-learn-a-new-language"
+}

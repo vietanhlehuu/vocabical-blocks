@@ -1,0 +1,54 @@
+{
+  "title": "The tree cutting emissions from Brazilian beef",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Beef is a climate problem: cattle emit 70-120kg of methane apiece each year, a greenhouse gas far more potent than CO2, yet global production keeps climbing to around 72 million tonnes annually. Brazil, the world's largest beef exporter at nearly 20% of exports, is also home to a third of the world's tropical deforestation for commercial use, much of it for grazing. Rather than relying on offsets, researchers at the state-owned Embrapa spent years developing an in-farm fix, culminating in a certified Carbon Neutral Beef brand in 2020. The scheme plants eucalyptus trees across roughly 10-15% of pasture, some 250-350 per hectare in rows spaced 14-22m apart. These trees store up to five tonnes of carbon, equal to the emissions of about 12 adult cattle, and yield 25 cubic meters of harvestable wood per hectare yearly. Shading actually improves pasture quality: grass responds to lower light by producing more chloroplasts, raising nitrogen and protein content. Tree-dotted fields support up to twice the stocking rate, and cattle reach slaughter weight faster — 250kg in two years, about 30% above traditional expectations — leaving less time to emit methane. Professor Richard Eckard notes that if harvested trees become construction timber, at least two-thirds of their carbon stays out of the atmosphere for hundreds of years. But caveats remain. Each region's climate and soil demand its own recipe, farmers invested in monocultures resist change, upfront costs deter risk-averse producers, and scale is daunting — Brazil's herd numbers around 200 million animals. While only a small fraction of integrated farms approach carbon neutrality, interest has grown rapidly over the past decade, helped by savings on feed and fertilizer. Ultimately, Eckard argues, stopping deforestation itself comes down to government policy, pointing to Australia's legislated ban in Queensland.",
+  "sentences": [
+    "Beef is a climate problem: cattle emit 70-120kg of methane apiece each year, a greenhouse gas far more potent than CO2, yet global production keeps climbing to around 72 million tonnes annually.",
+    "Brazil, the world's largest beef exporter at nearly 20% of exports, is also home to a third of the world's tropical deforestation for commercial use, much of it for grazing.",
+    "Rather than relying on offsets, researchers at the state-owned Embrapa spent years developing an in-farm fix, culminating in a certified Carbon Neutral Beef brand in 2020.",
+    "The scheme plants eucalyptus trees across roughly 10-15% of pasture, some 250-350 per hectare in rows spaced 14-22m apart.",
+    "These trees store up to five tonnes of carbon, equal to the emissions of about 12 adult cattle, and yield 25 cubic meters of harvestable wood per hectare yearly.",
+    "Shading actually improves pasture quality: grass responds to lower light by producing more chloroplasts, raising nitrogen and protein content.",
+    "Tree-dotted fields support up to twice the stocking rate, and cattle reach slaughter weight faster — 250kg in two years, about 30% above traditional expectations — leaving less time to emit methane.",
+    "Professor Richard Eckard notes that if harvested trees become construction timber, at least two-thirds of their carbon stays out of the atmosphere for hundreds of years.",
+    "But caveats remain.",
+    "Each region's climate and soil demand its own recipe, farmers invested in monocultures resist change, upfront costs deter risk-averse producers, and scale is daunting — Brazil's herd numbers around 200 million animals.",
+    "While only a small fraction of integrated farms approach carbon neutrality, interest has grown rapidly over the past decade, helped by savings on feed and fertilizer.",
+    "Ultimately, Eckard argues, stopping deforestation itself comes down to government policy, pointing to Australia's legislated ban in Queensland."
+  ],
+  "questions": [
+    {
+      "question": "What gas do cows make that warms the planet?",
+      "options": [
+        "Methane",
+        "Oxygen",
+        "Nitrogen",
+        "Water vapor"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Why can planting eucalyptus trees on cattle pasture help farms produce beef more efficiently?",
+      "options": [
+        "The trees improve the grass, so more cattle can grow faster.",
+        "The trees stop cows from producing methane completely.",
+        "The trees replace cattle and provide all the farm's food.",
+        "The trees allow farms to avoid planting anything on the pasture."
+      ],
+      "answer": "The trees improve the grass, so more cattle can grow faster."
+    },
+    {
+      "question": "Which statement best captures both the climate benefit of Embrapa's system and an important limitation of applying it widely?",
+      "options": [
+        "Trees can store carbon and improve pasture, but each region needs a suitable approach and large-scale adoption remains difficult.",
+        "Trees eliminate all climate impacts from beef, so the system can be used in every region without changes.",
+        "Trees mainly reduce methane by replacing cattle, but they cannot store carbon or improve the quality of grass.",
+        "Trees make beef production less productive, although government policy guarantees that every farm will adopt the system."
+      ],
+      "answer": "Trees can store carbon and improve pasture, but each region needs a suitable approach and large-scale adoption remains difficult."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210629-the-australian-tree-cutting-brazilian-beefs-emissions"
+}

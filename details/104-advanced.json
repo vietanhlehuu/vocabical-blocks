@@ -1,0 +1,51 @@
+{
+  "title": "Isometric exercise: The most efficient fitness regime?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Isometric exercise — holding a static pose such as a wall squat, handgrip squeeze, or leg extension rather than moving through repetitions — has quietly become one of the best-supported ways to lower blood pressure. A 2023 meta-analysis pooling trials from 1990 to 2023, covering nearly 16,000 people, found that isometric holds beat cardio, weight training, combined training, and HIIT. The standard protocol was four two-minute bouts with brief recovery, roughly 14 minutes a session, three days a week. The reduction was 8.24/4.00 mmHg, compared with just 4.49/2.53 mmHg from aerobic exercise and only slightly below typical blood pressure medications, which cut readings by about 9/4.00 mmHg. Researchers believe the mechanism involves compressed blood vessels during the hold; when the contraction ends, vessels reopen and blood pressure temporarily drops, an effect that compounds over time. The benefits extend further: less arterial stiffening, better heart function, and greater strength, since static holds recruit motor units in the brain and spinal cord. Experts like Melanie Rees-Roberts point to how accessible it is — no equipment, no gym, nothing more than a corner of the living room — while Jim Wiles notes it's especially useful for people with joint or mobility issues, though he cautions that already-active people shouldn't ditch their current routines, since cardio remains far better for weight loss and stamina. Open questions abound — whether other poses like planks work equally well (a small 2025 trial of 12 adults suggests they might), how shorter holds perform, and the long-term effects for people on medication. A large randomized controlled trial with over 700 participants, followed for six months at home, is now underway to answer some of them.",
+  "sentences": [
+    "Isometric exercise — holding a static pose such as a wall squat, handgrip squeeze, or leg extension rather than moving through repetitions — has quietly become one of the best-supported ways to lower blood pressure.",
+    "A 2023 meta-analysis pooling trials from 1990 to 2023, covering nearly 16,000 people, found that isometric holds beat cardio, weight training, combined training, and HIIT.",
+    "The standard protocol was four two-minute bouts with brief recovery, roughly 14 minutes a session, three days a week.",
+    "The reduction was 8.24/4.00 mmHg, compared with just 4.49/2.53 mmHg from aerobic exercise and only slightly below typical blood pressure medications, which cut readings by about 9/4.00 mmHg.",
+    "Researchers believe the mechanism involves compressed blood vessels during the hold; when the contraction ends, vessels reopen and blood pressure temporarily drops, an effect that compounds over time.",
+    "The benefits extend further: less arterial stiffening, better heart function, and greater strength, since static holds recruit motor units in the brain and spinal cord.",
+    "Experts like Melanie Rees-Roberts point to how accessible it is — no equipment, no gym, nothing more than a corner of the living room — while Jim Wiles notes it's especially useful for people with joint or mobility issues, though he cautions that already-active people shouldn't ditch their current routines, since cardio remains far better for weight loss and stamina.",
+    "Open questions abound — whether other poses like planks work equally well (a small 2025 trial of 12 adults suggests they might), how shorter holds perform, and the long-term effects for people on medication.",
+    "A large randomized controlled trial with over 700 participants, followed for six months at home, is now underway to answer some of them."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2023 study find about isometric exercises?",
+      "options": [
+        "They lowered blood pressure more than several other types of exercise.",
+        "They required special equipment at a gym.",
+        "They were useful only for professional athletes.",
+        "They increased blood pressure after every session."
+      ],
+      "answer": "They lowered blood pressure more than several other types of exercise."
+    },
+    {
+      "question": "Which limitation of the research is mentioned in the intermediate summary?",
+      "options": [
+        "The research only covered three specific exercises.",
+        "The participants trained only once a month.",
+        "The studies included only professional athletes.",
+        "The researchers tested more than twenty different exercises."
+      ],
+      "answer": "The research only covered three specific exercises."
+    },
+    {
+      "question": "According to the advanced summary, why might repeated isometric holds lower blood pressure over time?",
+      "options": [
+        "The muscles stay relaxed, so the heart does not need to work.",
+        "Blood vessels are compressed during the hold and reopen afterward, creating an effect that builds over time.",
+        "The exercises permanently stop blood from reaching the muscles.",
+        "Each hold replaces the need for cardio, weight training, and stamina work."
+      ],
+      "answer": "Blood vessels are compressed during the hold and reopen afterward, creating an effect that builds over time."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260319-isometric-exercise-the-most-efficient-fitness-regime"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "What happens when astronauts get stuck in space",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa astronauts Sunita Williams and Butch Wilmore are more than two months into what was supposed to be an eight-day mission to the International Space Station. Their ride home, Boeing's new Starliner, had leaks in its propulsion system, and several thrusters powered down. Despite extensive testing on the ground, engineers still don't understand the physics behind the failure — and the fact that testing in orbit shows the thrusters now performing well only adds to the confusion. Senior officials laid out the thruster problems at a media briefing on 7 August, and Nasa's director of space operations, Ken Bowersox, admitted the chances of an uncrewed return had increased. If Starliner flies back empty, a SpaceX Crew Dragon would launch with just two astronauts aboard, and Williams and Wilmore would stay on the station until February 2025, leaving four astronauts and three Russian cosmonauts once the other crew members come home in September. Nobody is panicking. The station is well stocked — Victor Glover, who spent six months there in 2020-21, called it a \"seven-bedroom, three-bathroom ensuite\" — and the pair have been folded into the daily schedule: science experiments, spacesuit repairs, deep cleaning, even Olympic training. There's one wrinkle: a fault in the system that normally recycles sweat and urine into drinking water means the crew must store urine instead. Being stuck in orbit is not without precedent. Soviet cosmonaut Sergei Krikalev launched to Mir in May 1991 expecting a few months away; while he was up there, the Soviet Union collapsed, and he stayed nearly a year before returning to Russia, which had to negotiate with Kazakhstan to keep its space program running. Nasa's final decision on Starliner is still likely weeks away, and similar situations will almost certainly arise again — next year Glover pilots Artemis II, the first mission to leave Earth's orbit since 1972. When we fly the tenth Starliner mission, Glover says, it will be \"just as complicated and complex.\"",
+  "sentences": [
+    "Nasa astronauts Sunita Williams and Butch Wilmore are more than two months into what was supposed to be an eight-day mission to the International Space Station.",
+    "Their ride home, Boeing's new Starliner, had leaks in its propulsion system, and several thrusters powered down.",
+    "Despite extensive testing on the ground, engineers still don't understand the physics behind the failure — and the fact that testing in orbit shows the thrusters now performing well only adds to the confusion.",
+    "Senior officials laid out the thruster problems at a media briefing on 7 August, and Nasa's director of space operations, Ken Bowersox, admitted the chances of an uncrewed return had increased.",
+    "If Starliner flies back empty, a SpaceX Crew Dragon would launch with just two astronauts aboard, and Williams and Wilmore would stay on the station until February 2025, leaving four astronauts and three Russian cosmonauts once the other crew members come home in September.",
+    "Nobody is panicking.",
+    "The station is well stocked — Victor Glover, who spent six months there in 2020-21, called it a \"seven-bedroom, three-bathroom ensuite\" — and the pair have been folded into the daily schedule: science experiments, spacesuit repairs, deep cleaning, even Olympic training.",
+    "There's one wrinkle: a fault in the system that normally recycles sweat and urine into drinking water means the crew must store urine instead.",
+    "Being stuck in orbit is not without precedent.",
+    "Soviet cosmonaut Sergei Krikalev launched to Mir in May 1991 expecting a few months away; while he was up there, the Soviet Union collapsed, and he stayed nearly a year before returning to Russia, which had to negotiate with Kazakhstan to keep its space program running.",
+    "Nasa's final decision on Starliner is still likely weeks away, and similar situations will almost certainly arise again — next year Glover pilots Artemis II, the first mission to leave Earth's orbit since 1972.",
+    "When we fly the tenth Starliner mission, Glover says, it will be \"just as complicated and complex.\""
+  ],
+  "questions": [
+    {
+      "question": "Why might Nasa send Starliner back to Earth without the astronauts?",
+      "options": [
+        "The astronauts wanted to stay longer.",
+        "The spacecraft might not bring them home safely.",
+        "The space station had no more food.",
+        "The astronauts needed to train for the Olympics."
+      ],
+      "answer": "The spacecraft might not bring them home safely."
+    },
+    {
+      "question": "Why is the Starliner problem especially confusing for engineers?",
+      "options": [
+        "The thrusters work well in orbit even though ground tests have not explained the problem.",
+        "The thrusters stopped working because the station had too much food.",
+        "Engineers have never tested any part of the spacecraft on the ground.",
+        "The spacecraft has no propulsion system to test in orbit."
+      ],
+      "answer": "The thrusters work well in orbit even though ground tests have not explained the problem."
+    },
+    {
+      "question": "If Starliner returns without a crew, what plan and later crew arrangement at the station does the summary describe?",
+      "options": [
+        "A Crew Dragon would carry four astronauts, and the station would then have only Russian cosmonauts.",
+        "Starliner would return empty, but Williams and Wilmore would immediately return on a second Starliner.",
+        "A Crew Dragon would launch with two astronauts, while Williams and Wilmore would stay until February 2025; after the other crew members leave, four astronauts and three Russian cosmonauts would remain.",
+        "Nasa would cancel all future missions and keep the entire current crew on the station indefinitely."
+      ],
+      "answer": "A Crew Dragon would launch with two astronauts, while Williams and Wilmore would stay until February 2025; after the other crew members leave, four astronauts and three Russian cosmonauts would remain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240809-what-happens-when-astronauts-get-stuck-in-space"
+}

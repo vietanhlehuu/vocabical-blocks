@@ -1,0 +1,52 @@
+{
+  "title": "How climate change is rewriting the rules of extreme storms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The world's most powerful storms are behaving in ways scientists have not seen before, and researchers are racing to understand how. Fueled by record-breaking ocean heat, hurricanes are intensifying faster and reaching higher peaks. Kossin's 2020 study found storm intensity rose about 6% per decade between 1979 and 2017, and storms are now 25% more likely than 40 years ago to hit major-hurricane strength of 111 mph (180 km/h) — though the IPCC only says the share of category-three-plus cyclones is likely increasing. Some storms defy expectations entirely: Hurricane Lee rapidly intensified into a category five in September 2023 despite El Niño wind shear that usually kills Atlantic storms, possibly because extraordinary ocean warmth overwhelmed the shear, though Willoughby admits it isn't clear why. Perhaps most dangerous is the slowdown. Hurricanes near the US have slowed about 17% since the early 20th century, and western North Pacific storms by up to 20%, because a warming Arctic is weakening the winds that steer them. A stalling storm drenches one spot for days — Hurricane Debby was forecast to dump as much as 30in (76cm) of rain in 2024 — and longer-lasting winds do more structural damage. Storms are also migrating poleward, about one degree of latitude per decade, raising risk for places like Japan while slightly easing it for the Philippines. Even the wind-shear pattern that has shielded the US coast appears to be eroding, and cutting industrial air pollution since the 1970s may have unmasked extra Atlantic warming, though experts debate how big that effect was. With storm surge area up 80% since 1979 in the Caribbean, Mexico, and the US, scientists stress adaptation — smarter coastal development, early-warning systems, natural defenses — because, as Kossin puts it, there's an inertia to the system we can't get past.",
+  "sentences": [
+    "The world's most powerful storms are behaving in ways scientists have not seen before, and researchers are racing to understand how.",
+    "Fueled by record-breaking ocean heat, hurricanes are intensifying faster and reaching higher peaks.",
+    "Kossin's 2020 study found storm intensity rose about 6% per decade between 1979 and 2017, and storms are now 25% more likely than 40 years ago to hit major-hurricane strength of 111 mph (180 km/h) — though the IPCC only says the share of category-three-plus cyclones is likely increasing.",
+    "Some storms defy expectations entirely: Hurricane Lee rapidly intensified into a category five in September 2023 despite El Niño wind shear that usually kills Atlantic storms, possibly because extraordinary ocean warmth overwhelmed the shear, though Willoughby admits it isn't clear why.",
+    "Perhaps most dangerous is the slowdown.",
+    "Hurricanes near the US have slowed about 17% since the early 20th century, and western North Pacific storms by up to 20%, because a warming Arctic is weakening the winds that steer them.",
+    "A stalling storm drenches one spot for days — Hurricane Debby was forecast to dump as much as 30in (76cm) of rain in 2024 — and longer-lasting winds do more structural damage.",
+    "Storms are also migrating poleward, about one degree of latitude per decade, raising risk for places like Japan while slightly easing it for the Philippines.",
+    "Even the wind-shear pattern that has shielded the US coast appears to be eroding, and cutting industrial air pollution since the 1970s may have unmasked extra Atlantic warming, though experts debate how big that effect was.",
+    "With storm surge area up 80% since 1979 in the Caribbean, Mexico, and the US, scientists stress adaptation — smarter coastal development, early-warning systems, natural defenses — because, as Kossin puts it, there's an inertia to the system we can't get past."
+  ],
+  "questions": [
+    {
+      "question": "What gives hurricanes their power?",
+      "options": [
+        "Warm ocean water",
+        "Cooler air",
+        "Weaker winds",
+        "Fewer warnings"
+      ],
+      "answer": "Warm ocean water"
+    },
+    {
+      "question": "Why can slow-moving hurricanes cause especially bad flooding?",
+      "options": [
+        "They drop more rain on one place",
+        "They move farther into the tropics",
+        "They make the ocean water cooler",
+        "They stop carrying rain"
+      ],
+      "answer": "They drop more rain on one place"
+    },
+    {
+      "question": "Which statement best captures both the growing danger from changing storms and the uncertainty that remains about some of the causes?",
+      "options": [
+        "Storms are intensifying and slowing, increasing rainfall and damage, while scientists are still unsure why some changes happen and how large some influences are",
+        "Storms are becoming weaker and faster, and scientists now agree on all of their causes",
+        "Storms are changing only because of wind shear, with no important effect on rainfall or flooding",
+        "Storms are moving toward the poles, so the danger is decreasing everywhere"
+      ],
+      "answer": "Storms are intensifying and slowing, increasing rainfall and damage, while scientists are still unsure why some changes happen and how large some influences are"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240712-modern-hurricanes-are-rewriting-the-rules-of-extreme-storms"
+}

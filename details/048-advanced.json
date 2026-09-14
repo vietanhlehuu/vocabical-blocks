@@ -1,0 +1,53 @@
+{
+  "title": "Why the tech industry wants to take away your screen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "According to Bloomberg, Apple is gearing up to release AirPods with cameras embedded in them, possibly as soon as next year. The cameras wouldn't take pictures; they'd feed information about your surroundings to Siri, opening up new ways to interact with devices without looking at them. Apple hasn't confirmed the report, but it comes from a journalist with a strong track record on the company's secrets, and it fits a broader shift: after roughly 60 years of screens dominating how we use computers, big tech firms are building smart glasses and wearables that could push screens into the background. Snap just unveiled its AI-powered Specs at £1,995 in the UK and $2,195 in the US — notably larger and heavier than rivals, though usable independently of a phone. Meta leads the market with a reported seven million pairs sold and recently announced cheaper models. Yet privacy worries loom large: creators harass and covertly film strangers with Meta's camera glasses, and the small alert light, many argue, isn't enough. CNBC's Brandy Zadrozny described how jarring it was to encounter a parks worker wearing them mid-run. Apple's rumored product could sidestep this by processing visual data on-device, but the writer cautions he isn't saying we should set concerns aside. The optimistic view: hands-free information, recipe ideas from your fridge's contents, gesture controls. The grimmer one: screenless tech becomes just another way to keep us plugged in. Analyst Ben Wood of FDM CSS Insight thinks smartphones aren't going anywhere — 'it's part of the fabric of society' — but there's a real desire, in the industry and among some users, to lift our heads.",
+  "sentences": [
+    "According to Bloomberg, Apple is gearing up to release AirPods with cameras embedded in them, possibly as soon as next year.",
+    "The cameras wouldn't take pictures; they'd feed information about your surroundings to Siri, opening up new ways to interact with devices without looking at them.",
+    "Apple hasn't confirmed the report, but it comes from a journalist with a strong track record on the company's secrets, and it fits a broader shift: after roughly 60 years of screens dominating how we use computers, big tech firms are building smart glasses and wearables that could push screens into the background.",
+    "Snap just unveiled its AI-powered Specs at £1,995 in the UK and $2,195 in the US — notably larger and heavier than rivals, though usable independently of a phone.",
+    "Meta leads the market with a reported seven million pairs sold and recently announced cheaper models.",
+    "Yet privacy worries loom large: creators harass and covertly film strangers with Meta's camera glasses, and the small alert light, many argue, isn't enough.",
+    "CNBC's Brandy Zadrozny described how jarring it was to encounter a parks worker wearing them mid-run.",
+    "Apple's rumored product could sidestep this by processing visual data on-device, but the writer cautions he isn't saying we should set concerns aside.",
+    "The optimistic view: hands-free information, recipe ideas from your fridge's contents, gesture controls.",
+    "The grimmer one: screenless tech becomes just another way to keep us plugged in.",
+    "Analyst Ben Wood of FDM CSS Insight thinks smartphones aren't going anywhere — 'it's part of the fabric of society' — but there's a real desire, in the industry and among some users, to lift our heads."
+  ],
+  "questions": [
+    {
+      "question": "What would the cameras in Apple's possible AirPods help Siri do?",
+      "options": [
+        "Take pictures of people nearby",
+        "Know what is around the user",
+        "Make the phone battery last longer",
+        "Translate every conversation automatically"
+      ],
+      "answer": "Know what is around the user"
+    },
+    {
+      "question": "Why might Apple's AirPods cameras avoid some of the privacy problems linked to Meta's glasses?",
+      "options": [
+        "They would be sold at a much lower price",
+        "They could process visual information on the phone without saving it",
+        "They would have a larger warning light for strangers",
+        "They could work only when the user was indoors"
+      ],
+      "answer": "They could process visual information on the phone without saving it"
+    },
+    {
+      "question": "Which statement best captures the article's broader view of new screenless devices?",
+      "options": [
+        "They are expected to replace smartphones completely because screens are no longer useful",
+        "They could offer hands-free benefits yet keep people plugged in, while smartphones remain important",
+        "Their main purpose is to secretly record strangers, and privacy concerns are solved by alert lights",
+        "They are likely to succeed because users prefer heavier independent glasses to phone-connected devices"
+      ],
+      "answer": "They could offer hands-free benefits yet keep people plugged in, while smartphones remain important"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260624-why-tech-companies-want-to-take-away-your-screen"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The underdog's surprising appeal",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We often root for the person or team least likely to win, whether in sports or politics. Donald Trump called himself the underdog in the 2016 US election, and Kamala Harris used the same word in her 2024 campaign. Joseph Vandello, a researcher at the University of South Florida, tested this \"underdog effect\" in the mid-2000s. Before the 2004 Olympics, he showed US students five countries' all-time medal counts, from Sweden's 469 down to Slovenia's 6. No matter which two countries he paired, about 75% of the students preferred the one with fewer medals. Other experiments showed why: people believe underdogs try extra hard, so they seem more likable. But the effect depends on a sense of injustice. When students learned an underdog team was rich, their sympathy almost disappeared. Young children actually prefer stronger characters; they only begin to favor underdogs after learning moral values like fairness. Researchers say this deep empathy could even shape our views on justice and politics — which may explain why Harris embraced the label at her first fundraising event on 27 July.",
+  "sentences": [
+    "We often root for the person or team least likely to win, whether in sports or politics.",
+    "Donald Trump called himself the underdog in the 2016 US election, and Kamala Harris used the same word in her 2024 campaign.",
+    "Joseph Vandello, a researcher at the University of South Florida, tested this \"underdog effect\" in the mid-2000s.",
+    "Before the 2004 Olympics, he showed US students five countries' all-time medal counts, from Sweden's 469 down to Slovenia's 6.",
+    "No matter which two countries he paired, about 75% of the students preferred the one with fewer medals.",
+    "Other experiments showed why: people believe underdogs try extra hard, so they seem more likable.",
+    "But the effect depends on a sense of injustice.",
+    "When students learned an underdog team was rich, their sympathy almost disappeared.",
+    "Young children actually prefer stronger characters; they only begin to favor underdogs after learning moral values like fairness.",
+    "Researchers say this deep empathy could even shape our views on justice and politics — which may explain why Harris embraced the label at her first fundraising event on 27 July."
+  ],
+  "questions": [
+    {
+      "question": "Which country had won only 6 medals before the 2004 Games?",
+      "options": [
+        "Sweden",
+        "Slovenia",
+        "Bulgaria",
+        "Mexico"
+      ],
+      "answer": "Slovenia"
+    },
+    {
+      "question": "Why did students generally prefer the country with fewer medals in Vandello's study?",
+      "options": [
+        "They believed underdogs try harder.",
+        "They wanted to support the richest country.",
+        "They thought strong countries were unfair.",
+        "They had already visited those countries."
+      ],
+      "answer": "They believed underdogs try harder."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240802-why-do-underdogs-in-sports-and-politics-gain-support"
+}

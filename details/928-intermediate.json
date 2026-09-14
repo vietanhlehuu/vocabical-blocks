@@ -1,0 +1,43 @@
+{
+  "title": "Why vitamin pills don't work, and may be bad for you",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Linus Pauling was one of the greatest scientists of the 20th century, winning a Nobel Prize in Chemistry in 1954. But in 1964, at age 65, he began taking huge doses of vitamin C. He claimed it could cure colds, flu, and even cancer, swallowing 18,000 milligrams a day — about 50 times the recommended amount. Vitamin sales boomed. Yet science did not back him up. A 1994 trial of 29,133 Finnish smokers found 16% more lung cancer among those taking beta-carotene. Postmenopausal American women who took folic acid for 10 years saw breast cancer risk rise by 20%. And a 1996 study of heavy smokers was stopped almost two years early after a 28% jump in lung cancer and 17% more deaths. A 2012 review of 27 trials found only seven showing any benefit. Scientists now understand that free radicals actually help the body — immune cells use them to kill bacteria — and extra antioxidants simply leave through urine. The advice is simple: eat fruits and vegetables instead of taking pills, unless a doctor finds a real deficiency.",
+  "sentences": [
+    "Linus Pauling was one of the greatest scientists of the 20th century, winning a Nobel Prize in Chemistry in 1954.",
+    "But in 1964, at age 65, he began taking huge doses of vitamin C.",
+    "He claimed it could cure colds, flu, and even cancer, swallowing 18,000 milligrams a day — about 50 times the recommended amount.",
+    "Vitamin sales boomed.",
+    "Yet science did not back him up.",
+    "A 1994 trial of 29,133 Finnish smokers found 16% more lung cancer among those taking beta-carotene.",
+    "Postmenopausal American women who took folic acid for 10 years saw breast cancer risk rise by 20%.",
+    "And a 1996 study of heavy smokers was stopped almost two years early after a 28% jump in lung cancer and 17% more deaths.",
+    "A 2012 review of 27 trials found only seven showing any benefit.",
+    "Scientists now understand that free radicals actually help the body — immune cells use them to kill bacteria — and extra antioxidants simply leave through urine.",
+    "The advice is simple: eat fruits and vegetables instead of taking pills, unless a doctor finds a real deficiency."
+  ],
+  "questions": [
+    {
+      "question": "What did Linus Pauling begin adding to his orange juice in 1964?",
+      "options": [
+        "Vitamin C",
+        "Beta-carotene",
+        "Folic acid",
+        "Iron"
+      ],
+      "answer": "Vitamin C"
+    },
+    {
+      "question": "Why was the 1996 study of heavy smokers stopped almost two years early?",
+      "options": [
+        "The study showed a sharp rise in lung cancer and deaths among participants taking the vitamin.",
+        "The researchers could not find enough smokers to continue.",
+        "The participants stopped taking vitamins after one year.",
+        "The study found that vitamins completely prevented cancer."
+      ],
+      "answer": "The study showed a sharp rise in lung cancer and deaths among participants taking the vitamin."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20161208-why-vitamin-supplements-could-kill-you"
+}

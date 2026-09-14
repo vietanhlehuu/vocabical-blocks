@@ -1,0 +1,56 @@
+{
+  "title": "How to calculate your dog's real age",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many dog owners have used a simple conversion: one dog year equals seven human years. The figure comes from dividing human life expectancy of around 77 by canine life expectancy of around 11, and it assumes dogs age at a constant rate. New research says they don't. The milestones give it away: most breeds reach sexual maturity between six and 12 months, which the factor-of-seven rule would put at a human age of seven, and some dogs live past 20 years — an implausible 140 in human terms. Life expectancy also varies sharply by breed; smaller dogs tend to live significantly longer, suggesting they age more slowly than larger ones. Researchers propose measuring biological age instead, using \"epigenetic clocks\" — changes to the packaging of DNA that accumulate in all mammals. Methylation, the addition of methyl groups to DNA, appears to track age closely across species, since markers like tooth development occur at similar methylation levels in different animals. Matching methylation levels between Labrador retrievers and humans produced a formula: human equivalent age = 16 x ln(dog's chronological age) + 31, where ln is the natural logarithm — the same non-linear function behind the Richter scale and decibels. The curve rises steeply early on and then flattens, meaning dogs mature extremely fast and then settle into a long middle age. A handy shortcut captures it: the first dog year counts for 31 human years, and every doubling of a dog's chronological age adds 11 more. Eight calendar years contain three doublings, giving 64 human-equivalent years. The old factor-of-seven line looks increasingly unrealistic at higher ages, though a refined version — 12 human years for each of the first two dog years, then four per year after that — tracks the new law better. In practice, dogs move into middle age even faster than most owners suspect. When Rex seems reluctant to chase the ball like he once did, he probably has more miles on the clock than you've been giving him credit for.",
+  "sentences": [
+    "Many dog owners have used a simple conversion: one dog year equals seven human years.",
+    "The figure comes from dividing human life expectancy of around 77 by canine life expectancy of around 11, and it assumes dogs age at a constant rate.",
+    "New research says they don't.",
+    "The milestones give it away: most breeds reach sexual maturity between six and 12 months, which the factor-of-seven rule would put at a human age of seven, and some dogs live past 20 years — an implausible 140 in human terms.",
+    "Life expectancy also varies sharply by breed; smaller dogs tend to live significantly longer, suggesting they age more slowly than larger ones.",
+    "Researchers propose measuring biological age instead, using \"epigenetic clocks\" — changes to the packaging of DNA that accumulate in all mammals.",
+    "Methylation, the addition of methyl groups to DNA, appears to track age closely across species, since markers like tooth development occur at similar methylation levels in different animals.",
+    "Matching methylation levels between Labrador retrievers and humans produced a formula: human equivalent age = 16 x ln(dog's chronological age) + 31, where ln is the natural logarithm — the same non-linear function behind the Richter scale and decibels.",
+    "The curve rises steeply early on and then flattens, meaning dogs mature extremely fast and then settle into a long middle age.",
+    "A handy shortcut captures it: the first dog year counts for 31 human years, and every doubling of a dog's chronological age adds 11 more.",
+    "Eight calendar years contain three doublings, giving 64 human-equivalent years.",
+    "The old factor-of-seven line looks increasingly unrealistic at higher ages, though a refined version — 12 human years for each of the first two dog years, then four per year after that — tracks the new law better.",
+    "In practice, dogs move into middle age even faster than most owners suspect.",
+    "When Rex seems reluctant to chase the ball like he once did, he probably has more miles on the clock than you've been giving him credit for."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find about a one-year-old dog?",
+      "options": [
+        "It is like a 31-year-old person.",
+        "It is like a seven-year-old child.",
+        "It is like an 11-year-old person.",
+        "It is like a 64-year-old person."
+      ],
+      "answer": "It is like a 31-year-old person."
+    },
+    {
+      "question": "What does the fact that most dogs reach sexual maturity at six to 12 months show about the old seven-years-per-dog-year rule?",
+      "options": [
+        "It would make a sexually mature dog seem like a seven-year-old human child.",
+        "It would make a sexually mature dog seem like a 31-year-old human adult.",
+        "It would show that dogs mature at exactly the same rate as humans.",
+        "It would show that sexual maturity usually begins after a dog is eight years old."
+      ],
+      "answer": "It would make a sexually mature dog seem like a seven-year-old human child."
+    },
+    {
+      "question": "What does the non-linear formula based on methylation imply about how dogs age compared with the constant factor-of-seven rule?",
+      "options": [
+        "Dogs mature very quickly at first, then age more slowly through a longer middle age.",
+        "Dogs age at exactly the same speed throughout their lives.",
+        "Dogs mature slowly at first, then suddenly become much older after eight years.",
+        "Dogs age seven times faster than humans at every stage of life."
+      ],
+      "answer": "Dogs mature very quickly at first, then age more slowly through a longer middle age."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200106-how-to-calculate-your-dogs-real-age"
+}

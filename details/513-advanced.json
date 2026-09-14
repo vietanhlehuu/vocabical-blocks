@@ -1,0 +1,53 @@
+{
+  "title": "What if we stopped all fishing?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Stanford marine biologist Stephen Palumbi dove at Bikini Atoll in 2016, he found something uncanny: a reef bursting with plump parrotfish, towering corals, and so many sharks that \"you couldn't look in any direction without seeing one or two\" — all protected by nothing but the area's own toxicity. The US had blasted Bikini and a neighboring atoll with 67 nuclear weapons over 12 years in the 1940s and 50s, equivalent to 210 megatonnes of TNT, and the displaced islanders have never been able to return. Yet nearly seven decades without fishing created what is essentially a control group for an experiment humanity has never run: abandoning the oceans entirely. The answer, it turns out, is abundance — and fast. In the Papahānaumokuākea Marine National Monument, created by George W Bush in 2006 as the world's largest marine conservation area, effects showed up after roughly a year and a half, with heavily harvested species like yellowfin and bigeye tuna recovering first. World War Two produced an accidental trial: six years of near-empty North Sea waters let fish populations explode. Sharks — whose numbers off Europe fell by 96 to 99.99% since the early 19th Century, for the species with data — would likely rebound and rebalance ecosystems, perhaps even slightly raising already-low numbers of shark bites on people. There'd be fringe benefits, too: over three quarters of large debris in the North Pacific Garbage Patch comes from ghost fishing gear, and trawling emits carbon on the scale of aviation. Still, Palumbi cautions that hundreds of millions of people rely on small-scale subsistence fisheries, so total abandonment is neither realistic nor painless. Aquaculture, which already supplies over half of seafood consumed, plus sustainable practices that could add 16 million tons of catches — feeding 75 million more people — point toward recovery without absence. And unlike cheetahs, tuna can release up to 30 million eggs at once, giving depleted species remarkable potential to bounce back.",
+  "sentences": [
+    "When Stanford marine biologist Stephen Palumbi dove at Bikini Atoll in 2016, he found something uncanny: a reef bursting with plump parrotfish, towering corals, and so many sharks that \"you couldn't look in any direction without seeing one or two\" — all protected by nothing but the area's own toxicity.",
+    "The US had blasted Bikini and a neighboring atoll with 67 nuclear weapons over 12 years in the 1940s and 50s, equivalent to 210 megatonnes of TNT, and the displaced islanders have never been able to return.",
+    "Yet nearly seven decades without fishing created what is essentially a control group for an experiment humanity has never run: abandoning the oceans entirely.",
+    "The answer, it turns out, is abundance — and fast.",
+    "In the Papahānaumokuākea Marine National Monument, created by George W Bush in 2006 as the world's largest marine conservation area, effects showed up after roughly a year and a half, with heavily harvested species like yellowfin and bigeye tuna recovering first.",
+    "World War Two produced an accidental trial: six years of near-empty North Sea waters let fish populations explode.",
+    "Sharks — whose numbers off Europe fell by 96 to 99.99% since the early 19th Century, for the species with data — would likely rebound and rebalance ecosystems, perhaps even slightly raising already-low numbers of shark bites on people.",
+    "There'd be fringe benefits, too: over three quarters of large debris in the North Pacific Garbage Patch comes from ghost fishing gear, and trawling emits carbon on the scale of aviation.",
+    "Still, Palumbi cautions that hundreds of millions of people rely on small-scale subsistence fisheries, so total abandonment is neither realistic nor painless.",
+    "Aquaculture, which already supplies over half of seafood consumed, plus sustainable practices that could add 16 million tons of catches — feeding 75 million more people — point toward recovery without absence.",
+    "And unlike cheetahs, tuna can release up to 30 million eggs at once, giving depleted species remarkable potential to bounce back."
+  ],
+  "questions": [
+    {
+      "question": "What did Stephen Palumbi see at Bikini Atoll?",
+      "options": [
+        "Many big fish and many sharks",
+        "A reef with no fish or coral",
+        "A fishing boat full of seafood",
+        "Only small fish near the shore"
+      ],
+      "answer": "Many big fish and many sharks"
+    },
+    {
+      "question": "Why did Palumbi find giant fish and sharks at Bikini Atoll?",
+      "options": [
+        "The reef had been protected from nuclear tests.",
+        "No one had fished there for almost 70 years.",
+        "Scientists had added new fish to the reef.",
+        "The area had received more fishing boats than usual."
+      ],
+      "answer": "No one had fished there for almost 70 years."
+    },
+    {
+      "question": "Why does the article suggest that ocean recovery does not require ending all fishing everywhere?",
+      "options": [
+        "Because fishing has no effect on ocean ecosystems.",
+        "Because sharks and tuna cannot recover after fishing stops.",
+        "Because aquaculture and sustainable practices can support people while depleted species recover.",
+        "Because total fishing bans always reduce the number of fish."
+      ],
+      "answer": "Because aquaculture and sustainable practices can support people while depleted species recover."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230721-what-would-happen-if-we-stopped-fishing"
+}

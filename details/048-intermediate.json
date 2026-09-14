@@ -1,0 +1,45 @@
+{
+  "title": "Why the tech industry wants to take away your screen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A report from Bloomberg says Apple could release AirPods with built-in cameras as soon as next year. The cameras would not be for taking pictures. Instead, they would feed information about your surroundings to Siri, so you could do more without looking at a screen. Apple has not confirmed the news, but it fits a bigger trend. For about 60 years, screens have been the main way we use computers. Now companies are building smart glasses and other wearable devices that could change that. Last week, Snap unveiled AI-powered glasses called Specs, priced at £1,995 in the UK and $2,195 in the US. Meta's glasses remain the most popular, with a reported seven million pairs sold. But privacy is a serious concern. Some people use the cameras in Meta's glasses to record strangers, and a small warning light may not be enough. CNBC reporter Brandy Zadrozny said it felt jarring when she met a worker wearing them on her morning run. Apple might avoid these problems if its AirPods cameras process everything on your phone without saving it. Still, analyst Ben Wood believes the smartphone is going nowhere; some people simply want to lift their heads.",
+  "sentences": [
+    "A report from Bloomberg says Apple could release AirPods with built-in cameras as soon as next year.",
+    "The cameras would not be for taking pictures.",
+    "Instead, they would feed information about your surroundings to Siri, so you could do more without looking at a screen.",
+    "Apple has not confirmed the news, but it fits a bigger trend.",
+    "For about 60 years, screens have been the main way we use computers.",
+    "Now companies are building smart glasses and other wearable devices that could change that.",
+    "Last week, Snap unveiled AI-powered glasses called Specs, priced at £1,995 in the UK and $2,195 in the US.",
+    "Meta's glasses remain the most popular, with a reported seven million pairs sold.",
+    "But privacy is a serious concern.",
+    "Some people use the cameras in Meta's glasses to record strangers, and a small warning light may not be enough.",
+    "CNBC reporter Brandy Zadrozny said it felt jarring when she met a worker wearing them on her morning run.",
+    "Apple might avoid these problems if its AirPods cameras process everything on your phone without saving it.",
+    "Still, analyst Ben Wood believes the smartphone is going nowhere; some people simply want to lift their heads."
+  ],
+  "questions": [
+    {
+      "question": "What would the cameras in Apple's possible AirPods help Siri do?",
+      "options": [
+        "Take pictures of people nearby",
+        "Know what is around the user",
+        "Make the phone battery last longer",
+        "Translate every conversation automatically"
+      ],
+      "answer": "Know what is around the user"
+    },
+    {
+      "question": "Why might Apple's AirPods cameras avoid some of the privacy problems linked to Meta's glasses?",
+      "options": [
+        "They would be sold at a much lower price",
+        "They could process visual information on the phone without saving it",
+        "They would have a larger warning light for strangers",
+        "They could work only when the user was indoors"
+      ],
+      "answer": "They could process visual information on the phone without saving it"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260624-why-tech-companies-want-to-take-away-your-screen"
+}

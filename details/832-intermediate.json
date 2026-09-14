@@ -1,0 +1,42 @@
+{
+  "title": "What life might be like in alien oceans",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The European Space Agency has launched a spacecraft to study whether Jupiter's icy moons could support life, and several other big missions are planned over the next decade. Astrobiologists now think these moons are the most promising places to find alien life in our Solar System, because unlike nearby planets, some of them hold huge amounts of liquid water under thick ice. Europa may contain more liquid water than all of Earth's oceans combined. Nasa's Clipper mission is expected to take off on 14 October and will take six years to reach the moon. There is evidence for oceans on Europa, Enceladus, Callisto and Ganymede. These oceans are heated from inside, not by the Sun, and they are salty, like Earth's oceans. Cassini found molecules in Enceladus' plumes that hint at hydrothermal vents, which teem with life in Earth's deep oceans. Still, most scientists expect only microbes: Andrew Knoll of Harvard notes that for about 90% of Earth's history, life here was microbial. Titan is stranger — its seas are liquid methane at around -180C (-292F), so any life there would need a completely different biochemistry. Nasa's Dragonfly mission will launch in 2026 and arrive on Titan in 2034.",
+  "sentences": [
+    "The European Space Agency has launched a spacecraft to study whether Jupiter's icy moons could support life, and several other big missions are planned over the next decade.",
+    "Astrobiologists now think these moons are the most promising places to find alien life in our Solar System, because unlike nearby planets, some of them hold huge amounts of liquid water under thick ice.",
+    "Europa may contain more liquid water than all of Earth's oceans combined.",
+    "Nasa's Clipper mission is expected to take off on 14 October and will take six years to reach the moon.",
+    "There is evidence for oceans on Europa, Enceladus, Callisto and Ganymede.",
+    "These oceans are heated from inside, not by the Sun, and they are salty, like Earth's oceans.",
+    "Cassini found molecules in Enceladus' plumes that hint at hydrothermal vents, which teem with life in Earth's deep oceans.",
+    "Still, most scientists expect only microbes: Andrew Knoll of Harvard notes that for about 90% of Earth's history, life here was microbial.",
+    "Titan is stranger — its seas are liquid methane at around -180C (-292F), so any life there would need a completely different biochemistry.",
+    "Nasa's Dragonfly mission will launch in 2026 and arrive on Titan in 2034."
+  ],
+  "questions": [
+    {
+      "question": "Which moon has seas of liquid methane instead of water?",
+      "options": [
+        "Europa",
+        "Enceladus",
+        "Titan",
+        "Ganymede"
+      ],
+      "answer": "Titan"
+    },
+    {
+      "question": "Why do astrobiologists consider some icy moons more promising places to find life than nearby planets?",
+      "options": [
+        "They receive more sunlight than the nearby planets.",
+        "They contain huge amounts of liquid water beneath thick ice.",
+        "They have warmer surfaces and thinner atmospheres.",
+        "They are closer to Earth and easier to reach."
+      ],
+      "answer": "They contain huge amounts of liquid water beneath thick ice."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190926-what-life-might-be-like-in-the-alien-oceans"
+}

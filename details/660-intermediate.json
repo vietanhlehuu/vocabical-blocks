@@ -1,0 +1,42 @@
+{
+  "title": "Why Nasa is exploring the deepest oceans on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa is sending robots into the deepest parts of Earth's oceans, and the space agency hopes this will help it explore other worlds. The deepest zone, called the hadal zone, reaches 11km (6.8 miles) down and is named after Hades, the Greek god of the underworld. In 2014, an older robot called Nereus imploded about 10km (6.2 miles) down in the Kermadec Trench, most likely from the huge pressure. Now engineers at Nasa's Jet Propulsion Laboratory are building a smaller, lighter robot named Orpheus. It weighs around 550 pounds (250kg) and uses camera technology similar to the Perseverance Mars Rover to make 3D maps of the sea floor. Life down there surprised scientists for years. In 1977, a research vehicle sent 8,000ft (2,440m) into the Pacific found whole ecosystems around hydrothermal vents, where animals live off chemicals instead of sunlight. Creatures like snailfish survive the crushing pressure - about 15,000 pounds per square inch - with special enzymes called piezolytes. Jupiter's moon Europa has a salt-water ocean thought to be 40 to 100 miles deep, so the deep sea is a good practice ground. Nasa's Subsea program started in 2017, and its lessons now feed into the Viper rover, which will look for water-ice at the Moon's south pole.",
+  "sentences": [
+    "Nasa is sending robots into the deepest parts of Earth's oceans, and the space agency hopes this will help it explore other worlds.",
+    "The deepest zone, called the hadal zone, reaches 11km (6.8 miles) down and is named after Hades, the Greek god of the underworld.",
+    "In 2014, an older robot called Nereus imploded about 10km (6.2 miles) down in the Kermadec Trench, most likely from the huge pressure.",
+    "Now engineers at Nasa's Jet Propulsion Laboratory are building a smaller, lighter robot named Orpheus.",
+    "It weighs around 550 pounds (250kg) and uses camera technology similar to the Perseverance Mars Rover to make 3D maps of the sea floor.",
+    "Life down there surprised scientists for years.",
+    "In 1977, a research vehicle sent 8,000ft (2,440m) into the Pacific found whole ecosystems around hydrothermal vents, where animals live off chemicals instead of sunlight.",
+    "Creatures like snailfish survive the crushing pressure - about 15,000 pounds per square inch - with special enzymes called piezolytes.",
+    "Jupiter's moon Europa has a salt-water ocean thought to be 40 to 100 miles deep, so the deep sea is a good practice ground.",
+    "Nasa's Subsea program started in 2017, and its lessons now feed into the Viper rover, which will look for water-ice at the Moon's south pole."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of NASA's small deep-ocean robot?",
+      "options": [
+        "Orpheus",
+        "Nereus",
+        "Perseverance",
+        "Viper"
+      ],
+      "answer": "Orpheus"
+    },
+    {
+      "question": "Why is Earth's deep sea a useful practice ground for exploring Europa?",
+      "options": [
+        "Europa is thought to have a deep salt-water ocean.",
+        "Europa has no ocean and is covered only by rock.",
+        "Nereus successfully explored Europa in 2014.",
+        "The deep sea has the same temperature as Europa's surface."
+      ],
+      "answer": "Europa is thought to have a deep salt-water ocean."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220111-why-nasa-is-exploring-the-deepest-oceans-on-earth"
+}

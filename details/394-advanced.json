@@ -1,0 +1,54 @@
+{
+  "title": "The scientists learning to speak whale",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Frederick Sound, Alaska, in 2021, a Seti research team of six scientists achieved what they believe was the first intentional human-whale interaction in humpback 'language'. After broadcasting several sounds with no luck, Brenda McCowan played a contact call recorded the day before from the same population. A 38-year-old humpback named Twain approached, circled the boat for 20 minutes, and echoed the call back. McCowan then matched the latency of each exchange — if Twain waited 10 seconds, so did she — and the pair matched each other 36 times over 20 minutes. Since the recording was from Twain's family group, researchers suggest it might indicate recognition, possibly even self-recognition. The Seti team hopes that decoding whale communication could one day help us understand extraterrestrials, though McCowan stresses our understanding is still in its infancy. Whales rely on hearing rather than sight, singing songs that cross entire ocean basins, and their young babble like human infants. Some 5,000 miles away, the Cetacean Translation Initiative (Ceti), led by David Gruber, has been recording around 400 sperm whales off Dominica since 2020 using buoys, robotic fish and tags. Sperm whales, which have the largest brains of any animal, communicate in Morse code-like click sequences called codas; this pod identifies itself with a 1+1+3 coda. Machine-learning results are due in 2024, and Gruber believes we could possibly decode whale conversation. Others urge restraint: Samantha Blakeman of the National Oceanography Centre warns against anthropomorphism and says we should probably do more listening and less talking, noting sonar has been used to hunt whales. Whales matter ecologically — their iron-rich feces fertilize the ocean and their bodies lock carbon away when they die — yet more than a quarter of cetacean species are threatened, largely by human activity.",
+  "sentences": [
+    "In Frederick Sound, Alaska, in 2021, a Seti research team of six scientists achieved what they believe was the first intentional human-whale interaction in humpback 'language'.",
+    "After broadcasting several sounds with no luck, Brenda McCowan played a contact call recorded the day before from the same population.",
+    "A 38-year-old humpback named Twain approached, circled the boat for 20 minutes, and echoed the call back.",
+    "McCowan then matched the latency of each exchange — if Twain waited 10 seconds, so did she — and the pair matched each other 36 times over 20 minutes.",
+    "Since the recording was from Twain's family group, researchers suggest it might indicate recognition, possibly even self-recognition.",
+    "The Seti team hopes that decoding whale communication could one day help us understand extraterrestrials, though McCowan stresses our understanding is still in its infancy.",
+    "Whales rely on hearing rather than sight, singing songs that cross entire ocean basins, and their young babble like human infants.",
+    "Some 5,000 miles away, the Cetacean Translation Initiative (Ceti), led by David Gruber, has been recording around 400 sperm whales off Dominica since 2020 using buoys, robotic fish and tags.",
+    "Sperm whales, which have the largest brains of any animal, communicate in Morse code-like click sequences called codas; this pod identifies itself with a 1+1+3 coda.",
+    "Machine-learning results are due in 2024, and Gruber believes we could possibly decode whale conversation.",
+    "Others urge restraint: Samantha Blakeman of the National Oceanography Centre warns against anthropomorphism and says we should probably do more listening and less talking, noting sonar has been used to hunt whales.",
+    "Whales matter ecologically — their iron-rich feces fertilize the ocean and their bodies lock carbon away when they die — yet more than a quarter of cetacean species are threatened, largely by human activity."
+  ],
+  "questions": [
+    {
+      "question": "What did Twain do after she swam to the boat?",
+      "options": [
+        "She circled the boat for 20 minutes.",
+        "She sang a long song with the scientists.",
+        "She followed the scientists to Alaska.",
+        "She left before hearing the whale sound."
+      ],
+      "answer": "She circled the boat for 20 minutes."
+    },
+    {
+      "question": "Why might scientists think that Twain recognized the recorded call?",
+      "options": [
+        "The recording came from her own family group.",
+        "The scientists had taught her the call before 2021.",
+        "The call was the same sound used by every whale.",
+        "Twain had already lived with the scientists for 38 years."
+      ],
+      "answer": "The recording came from her own family group."
+    },
+    {
+      "question": "What best describes the balance between the teams' attempts to decode whale communication and the caution expressed by Samantha Blakeman?",
+      "options": [
+        "New technology may reveal how whales communicate, but researchers should avoid assuming whale behavior is human-like and should listen carefully.",
+        "Scientists have already fully translated whale language, so further listening is unnecessary and potentially harmful.",
+        "Because sonar has helped hunters, researchers should stop studying whales and focus only on protecting the ocean.",
+        "Whale communication cannot be studied scientifically, because whales rely on hearing rather than sight."
+      ],
+      "answer": "New technology may reveal how whales communicate, but researchers should avoid assuming whale behavior is human-like and should listen carefully."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240409-the-scientists-learning-to-speak-whale"
+}

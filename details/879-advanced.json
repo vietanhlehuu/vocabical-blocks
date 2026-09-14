@@ -1,0 +1,54 @@
+{
+  "title": "The rise of the urban cable car",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For decades, cable cars were dismissed as tourist attractions; today they've become a serious answer to some of urban transport's hardest problems. The shift began in 2004, when Medellin — long synonymous with violent crime — became the first city anywhere to fully integrate cable cars into its existing metro network. Built along a steep-sided valley, with poorer neighborhoods stranded on slopes far from the center, the city had effectively excluded many inhabitants from jobs simply because getting to work took so much time and effort. Its MetroCable system has been widely credited as helping cut crime rates, and since then cities from Caracas to Constantine, New York to Nizhny Novgorod have taken notice. The appeal isn't hard to see: gondolas traverse topography that defeats ordinary transit, run quietly, emit no direct air pollution, and cost significantly less than new railways, tunnels, or bridges — a real option for less wealthy cities that can't afford light rail and where buses are slow on congested roads. A World Bank study puts the average journey at 2.7km with stations every 800 meters or so; typical systems hit 10-20km/h (6.2 to 12.4mph) and carry up to 2,000 people per hour each way, with single lines moving upwards of 20,000 passengers daily. La Paz's Mi Teleférico — the world's longest at over 16km, with 25 stations and six lines — sells a one-way ticket for just 3 Bolivianos (about £0.33/$0.42), and one line there moves up to 65,000 riders every 24 hours. The technology itself is elegantly simple: one long steel cable rotating between pulleys, with cars attached by detachable grips that release in stations. It's not all success stories, though. Rio de Janeiro's 2012 system, which cost around 210m reals (£44m/$54m), drew criticism as a vanity project built without consulting the favela residents it served — many would rather have seen the money go to sanitation and basic services. Meanwhile, tourism has become an unexpected bonus, and interest keeps spreading: Tasmania, Gothenburg, Jerusalem, Mombasa, and Chicago are all exploring or building systems. Not every ride is relaxing, either — some glass-floored cabins on South Korea's Yeosu Cable Car are decidedly not for the faint of heart.",
+  "sentences": [
+    "For decades, cable cars were dismissed as tourist attractions; today they've become a serious answer to some of urban transport's hardest problems.",
+    "The shift began in 2004, when Medellin — long synonymous with violent crime — became the first city anywhere to fully integrate cable cars into its existing metro network.",
+    "Built along a steep-sided valley, with poorer neighborhoods stranded on slopes far from the center, the city had effectively excluded many inhabitants from jobs simply because getting to work took so much time and effort.",
+    "Its MetroCable system has been widely credited as helping cut crime rates, and since then cities from Caracas to Constantine, New York to Nizhny Novgorod have taken notice.",
+    "The appeal isn't hard to see: gondolas traverse topography that defeats ordinary transit, run quietly, emit no direct air pollution, and cost significantly less than new railways, tunnels, or bridges — a real option for less wealthy cities that can't afford light rail and where buses are slow on congested roads.",
+    "A World Bank study puts the average journey at 2.7km with stations every 800 meters or so; typical systems hit 10-20km/h (6.2 to 12.4mph) and carry up to 2,000 people per hour each way, with single lines moving upwards of 20,000 passengers daily.",
+    "La Paz's Mi Teleférico — the world's longest at over 16km, with 25 stations and six lines — sells a one-way ticket for just 3 Bolivianos (about £0.33/$0.42), and one line there moves up to 65,000 riders every 24 hours.",
+    "The technology itself is elegantly simple: one long steel cable rotating between pulleys, with cars attached by detachable grips that release in stations.",
+    "It's not all success stories, though.",
+    "Rio de Janeiro's 2012 system, which cost around 210m reals (£44m/$54m), drew criticism as a vanity project built without consulting the favela residents it served — many would rather have seen the money go to sanitation and basic services.",
+    "Meanwhile, tourism has become an unexpected bonus, and interest keeps spreading: Tasmania, Gothenburg, Jerusalem, Mombasa, and Chicago are all exploring or building systems.",
+    "Not every ride is relaxing, either — some glass-floored cabins on South Korea's Yeosu Cable Car are decidedly not for the faint of heart."
+  ],
+  "questions": [
+    {
+      "question": "What did Medellin connect to its cable cars in 2004?",
+      "options": [
+        "Its metro system",
+        "A network of bridges",
+        "The city's airport",
+        "A railway tunnel"
+      ],
+      "answer": "Its metro system"
+    },
+    {
+      "question": "Why can cable cars be a useful transport option for poorer cities that cannot afford light rail?",
+      "options": [
+        "They can cross difficult landscapes and cost less to build than many alternatives.",
+        "They carry more passengers per hour than every railway system.",
+        "They are designed mainly to attract tourists and increase ticket prices.",
+        "They require large tunnels before they can reach hill neighborhoods."
+      ],
+      "answer": "They can cross difficult landscapes and cost less to build than many alternatives."
+    },
+    {
+      "question": "What does the criticism of Rio de Janeiro's cable-car system show about why a transport project may not be seen as a success by the community it serves?",
+      "options": [
+        "A project can be criticized when local residents are not consulted about their priorities.",
+        "Projects serving poor neighborhoods are always more expensive than railways.",
+        "Cable cars cannot operate safely in cities built on steep hillsides.",
+        "Local residents generally oppose any improvement to public transport."
+      ],
+      "answer": "A project can be criticized when local residents are not consulted about their priorities."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190103-the-rise-of-the-urban-cable-car"
+}

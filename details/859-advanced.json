@@ -1,0 +1,56 @@
+{
+  "title": "How much water should you drink a day?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our obsession with carrying water bottles everywhere might be making us drink more than our bodies need. The \"8x8 rule\" — eight 240ml glasses a day, just under two liters on top of other drinks — isn't supported by scientific findings, nor by UK or EU guidelines. It seems to stem from misinterpretations of older advice: the US Food and Nutrition Board's 1945 recommendation of one milliliter of liquid per calorie of food (two liters for women on a 2,000-calorie diet) covered all drinks as well as fruits and vegetables, which can contain up to 98% water; and the 1974 book Nutrition for Good Health suggested six to eight glasses daily but explicitly counted coffee, soft drinks, even beer. Hydration matters, of course. Water makes up around two-thirds of body weight, carries nutrients and waste, regulates temperature, and cushions joints. Dehydration symptoms appear when we lose just 1-2% of our body's water, and even that mild deficit can affect mood, energy, and brain function. But experts largely agree thirst is a reliable signal. Irwin Rosenburg of Tufts University calls hydration control among evolution's most sophisticated achievements, and Courtney Kipps dismisses the claim that thirst signals danger too late as a myth. Beyond avoiding dehydration, evidence for extra benefits is thin: Barbara Rolls of Pennsylvania State University argues any weight-loss effect likely comes from substituting water for sugary drinks rather than filling up beforehand, and claims about better skin lack a credible mechanism. Overhydration, by contrast, can kill: diluting blood sodium causes brain and lung swelling, and Kipps has tracked at least 15 athlete deaths from it over the past decade. Johanna Pakenham suffered hyponatremia running the record-hot 2018 London Marathon, had a fit, her heart stopped, and she remained unconscious until Tuesday; she says a few electrolyte tablets would have saved her. Nor is thirst constant across life — sensitivity fades after 60, so older adults should watch their fluid habits more closely. In 2022, University of Aberdeen researchers working across 23 countries estimated true needs at 1.5 to 1.8 liters a day, with heat, altitude, athletic training, pregnancy, and breastfeeding raising requirements — energy expenditure being the biggest predictor. One-size-fits-all targets don't hold up; listening to your own thirst does.",
+  "sentences": [
+    "Our obsession with carrying water bottles everywhere might be making us drink more than our bodies need.",
+    "The \"8x8 rule\" — eight 240ml glasses a day, just under two liters on top of other drinks — isn't supported by scientific findings, nor by UK or EU guidelines.",
+    "It seems to stem from misinterpretations of older advice: the US Food and Nutrition Board's 1945 recommendation of one milliliter of liquid per calorie of food (two liters for women on a 2,000-calorie diet) covered all drinks as well as fruits and vegetables, which can contain up to 98% water; and the 1974 book Nutrition for Good Health suggested six to eight glasses daily but explicitly counted coffee, soft drinks, even beer.",
+    "Hydration matters, of course.",
+    "Water makes up around two-thirds of body weight, carries nutrients and waste, regulates temperature, and cushions joints.",
+    "Dehydration symptoms appear when we lose just 1-2% of our body's water, and even that mild deficit can affect mood, energy, and brain function.",
+    "But experts largely agree thirst is a reliable signal.",
+    "Irwin Rosenburg of Tufts University calls hydration control among evolution's most sophisticated achievements, and Courtney Kipps dismisses the claim that thirst signals danger too late as a myth.",
+    "Beyond avoiding dehydration, evidence for extra benefits is thin: Barbara Rolls of Pennsylvania State University argues any weight-loss effect likely comes from substituting water for sugary drinks rather than filling up beforehand, and claims about better skin lack a credible mechanism.",
+    "Overhydration, by contrast, can kill: diluting blood sodium causes brain and lung swelling, and Kipps has tracked at least 15 athlete deaths from it over the past decade.",
+    "Johanna Pakenham suffered hyponatremia running the record-hot 2018 London Marathon, had a fit, her heart stopped, and she remained unconscious until Tuesday; she says a few electrolyte tablets would have saved her.",
+    "Nor is thirst constant across life — sensitivity fades after 60, so older adults should watch their fluid habits more closely.",
+    "In 2022, University of Aberdeen researchers working across 23 countries estimated true needs at 1.5 to 1.8 liters a day, with heat, altitude, athletic training, pregnancy, and breastfeeding raising requirements — energy expenditure being the biggest predictor.",
+    "One-size-fits-all targets don't hold up; listening to your own thirst does."
+  ],
+  "questions": [
+    {
+      "question": "What does science say about the 8x8 water rule?",
+      "options": [
+        "It is strongly supported by science.",
+        "It is not backed by science.",
+        "It is required only for athletes.",
+        "It was created by the University of Aberdeen."
+      ],
+      "answer": "It is not backed by science."
+    },
+    {
+      "question": "Why may the 1945 water recommendation have been misunderstood?",
+      "options": [
+        "It counted only plain water and excluded all food.",
+        "It applied only to professional athletes in hot weather.",
+        "It included all drinks, as well as water from fruits and vegetables.",
+        "It said that people should drink eight 240ml glasses every day."
+      ],
+      "answer": "It included all drinks, as well as water from fruits and vegetables."
+    },
+    {
+      "question": "Why does the advanced summary reject a single water target for everyone while still treating thirst as useful guidance?",
+      "options": [
+        "Because individual needs change with conditions such as heat and activity, while thirst is generally reliable, although older adults may need extra attention.",
+        "Because thirst is unreliable for everyone, so people should follow the same two-liter target instead.",
+        "Because heat and exercise do not affect water needs, but older adults must always drink exactly eight glasses.",
+        "Because researchers found that extra water benefits everyone equally, regardless of age or activity."
+      ],
+      "answer": "Because individual needs change with conditions such as heat and activity, while thirst is generally reliable, although older adults may need extra attention."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190403-how-much-water-should-you-drink-a-day"
+}

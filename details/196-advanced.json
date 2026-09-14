@@ -1,0 +1,53 @@
+{
+  "title": "My quest for a climate-friendly family diet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When her three-year-old son asked where ham comes from, BBC climate journalist Graihagh Jackson started wondering whether his diet should lean toward plants, like her own — she eats roughly 75% plants, following the EAT-Lancet \"Food for the Anthropocene\" report. The climate case is well established: farm animals produce about 14% of the world's planet-warming gases, and if livestock were a country it would emit as much as the US does every year. Ximena Schmidt, a lifecycle sustainability expert at Brunel University in London, explains that cows, sheep, and goats belch methane, which depending on evaluation methods could be 34-35 times worse than CO2 over a 100-year time frame; raising livestock also drives tropical deforestation. The IPCC's 2022 report endorses diets high in coarse grains, pulses, fruits, vegetables, nuts, and seeds, low in energy-intensive animal-sourced foods, with beef, dairy, lamb, and goat carrying the heaviest footprint. Yet going fully plant-based isn't straightforward for the very young. Mary Fewtrell, professor of pediatric nutrition at University College London, notes that vegan diets can be risky for infants and young children: without supplements, vegan and vegetarian children risk deficiencies in vitamin B12, iodine, and iron, and B12 deficiency \"can have quite devastating effects on brain development\" — sometimes irreversible ones. There are counterweights on the other side, too: high red-meat consumption in adolescence may increase breast cancer risk, and high childhood dairy intake is associated with colorectal cancer. Eating more plants, whichever camp you're in, seems like the safe middle path. The remaining challenge is persuading a toddler whose menu is eggs, fish fingers, and pancakes. Her friend MC involves her kids in cooking, invents food games, and serves many vegetables across the week. For Elizabeth Cripps, a political theorist at the University of Edinburgh and author of Parenting on Earth, these small family choices matter because they shape the kind of life our children will have on a warming planet.",
+  "sentences": [
+    "When her three-year-old son asked where ham comes from, BBC climate journalist Graihagh Jackson started wondering whether his diet should lean toward plants, like her own — she eats roughly 75% plants, following the EAT-Lancet \"Food for the Anthropocene\" report.",
+    "The climate case is well established: farm animals produce about 14% of the world's planet-warming gases, and if livestock were a country it would emit as much as the US does every year.",
+    "Ximena Schmidt, a lifecycle sustainability expert at Brunel University in London, explains that cows, sheep, and goats belch methane, which depending on evaluation methods could be 34-35 times worse than CO2 over a 100-year time frame; raising livestock also drives tropical deforestation.",
+    "The IPCC's 2022 report endorses diets high in coarse grains, pulses, fruits, vegetables, nuts, and seeds, low in energy-intensive animal-sourced foods, with beef, dairy, lamb, and goat carrying the heaviest footprint.",
+    "Yet going fully plant-based isn't straightforward for the very young.",
+    "Mary Fewtrell, professor of pediatric nutrition at University College London, notes that vegan diets can be risky for infants and young children: without supplements, vegan and vegetarian children risk deficiencies in vitamin B12, iodine, and iron, and B12 deficiency \"can have quite devastating effects on brain development\" — sometimes irreversible ones.",
+    "There are counterweights on the other side, too: high red-meat consumption in adolescence may increase breast cancer risk, and high childhood dairy intake is associated with colorectal cancer.",
+    "Eating more plants, whichever camp you're in, seems like the safe middle path.",
+    "The remaining challenge is persuading a toddler whose menu is eggs, fish fingers, and pancakes.",
+    "Her friend MC involves her kids in cooking, invents food games, and serves many vegetables across the week.",
+    "For Elizabeth Cripps, a political theorist at the University of Edinburgh and author of Parenting on Earth, these small family choices matter because they shape the kind of life our children will have on a warming planet."
+  ],
+  "questions": [
+    {
+      "question": "Why does Jackson not make her young son vegan?",
+      "options": [
+        "Young children may need nutrients from animal foods.",
+        "Her son refuses to eat any vegetables.",
+        "Plant-based foods are too expensive for her family.",
+        "The UN report says that children should eat mostly beef."
+      ],
+      "answer": "Young children may need nutrients from animal foods."
+    },
+    {
+      "question": "According to the intermediate summary, why is methane from livestock especially important in the climate discussion?",
+      "options": [
+        "It can be 34–35 times worse than CO2 over 100 years.",
+        "It is the only gas released by farm animals.",
+        "It comes mainly from tropical forests rather than animals.",
+        "It makes livestock farming less damaging than growing plants."
+      ],
+      "answer": "It can be 34–35 times worse than CO2 over 100 years."
+    },
+    {
+      "question": "What broader point does Cripps's comment support about involving children in small food choices?",
+      "options": [
+        "Everyday family choices can help shape the kind of life children will have on a warming planet.",
+        "Children should make all family food decisions without adult guidance.",
+        "Small food choices matter only when they completely eliminate animal products.",
+        "A child's future is determined more by cooking games than by climate change."
+      ],
+      "answer": "Everyday family choices can help shape the kind of life children will have on a warming planet."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250813-my-quest-for-a-climate-friendly-family-diet"
+}

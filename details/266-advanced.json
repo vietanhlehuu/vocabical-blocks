@@ -1,0 +1,54 @@
+{
+  "title": "The hidden world beneath the shadows of YouTube's algorithm",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The hidden majority of YouTube looks nothing like the celebrity-driven platform the company promotes. Of its estimated 14.8 billion videos, most have barely been seen: researchers estimate the median video has been watched just 41 times, and anything above 130 views already sits in the top third. To find this out, Ryan McGrady and Ethan Zuckerman of the Initiative for Digital Public Infrastructure at the University of Massachusetts Amherst built a scraper that dialed videos at random, testing more than 18 trillion potential URLs before gathering a sample fit for scientific analysis. What it revealed was less a broadcast network than a digital attic. People upload falling snow out a bedroom window, a sister drawing a fake tattoo inside her sibling's lip, dashcam footage from a parking lot — content made for family and friends, not for clicks. Zuckerman's lab estimates that over 70% of YouTube videos are in languages other than English, and gaming footage alone may make up almost 20% of the platform. A standout uploader is Bill \"The WoofDriver\" Hellman, a 58-year-old real estate worker near Baltimore who has spent 14 years posting more than 2,400 videos of his four huskies hauling over 50 homemade vehicles, often earning views in the low double digits — and he wouldn't have it any other way. McGrady argues YouTube is essential infrastructure that regulators overlook because they fixate on viral content. But the picture isn't all rosy. Research suggests the algorithm amplifies negativity, reinforces stereotypes, and offers users little control, while hate speech and misinformation remain a serious problem even if they're rare relative to the whole. YouTube points to progress: its \"violative view rate\" fell from 63-72 per 10,000 views in 2017 to eight or nine today. McGrady's takeaway mixes concern with hope — the internet is deeply troubled, yet most of what people actually upload still feels like the early internet: expression, communication, connection.",
+  "sentences": [
+    "The hidden majority of YouTube looks nothing like the celebrity-driven platform the company promotes.",
+    "Of its estimated 14.8 billion videos, most have barely been seen: researchers estimate the median video has been watched just 41 times, and anything above 130 views already sits in the top third.",
+    "To find this out, Ryan McGrady and Ethan Zuckerman of the Initiative for Digital Public Infrastructure at the University of Massachusetts Amherst built a scraper that dialed videos at random, testing more than 18 trillion potential URLs before gathering a sample fit for scientific analysis.",
+    "What it revealed was less a broadcast network than a digital attic.",
+    "People upload falling snow out a bedroom window, a sister drawing a fake tattoo inside her sibling's lip, dashcam footage from a parking lot — content made for family and friends, not for clicks.",
+    "Zuckerman's lab estimates that over 70% of YouTube videos are in languages other than English, and gaming footage alone may make up almost 20% of the platform.",
+    "A standout uploader is Bill \"The WoofDriver\" Hellman, a 58-year-old real estate worker near Baltimore who has spent 14 years posting more than 2,400 videos of his four huskies hauling over 50 homemade vehicles, often earning views in the low double digits — and he wouldn't have it any other way.",
+    "McGrady argues YouTube is essential infrastructure that regulators overlook because they fixate on viral content.",
+    "But the picture isn't all rosy.",
+    "Research suggests the algorithm amplifies negativity, reinforces stereotypes, and offers users little control, while hate speech and misinformation remain a serious problem even if they're rare relative to the whole.",
+    "YouTube points to progress: its \"violative view rate\" fell from 63-72 per 10,000 views in 2017 to eight or nine today.",
+    "McGrady's takeaway mixes concern with hope — the internet is deeply troubled, yet most of what people actually upload still feels like the early internet: expression, communication, connection."
+  ],
+  "questions": [
+    {
+      "question": "For many people, what is YouTube like?",
+      "options": [
+        "A television studio for professional creators",
+        "A digital attic for keeping memories",
+        "A library of the world's most popular films",
+        "A classroom for learning new skills"
+      ],
+      "answer": "A digital attic for keeping memories"
+    },
+    {
+      "question": "Why did the researchers dial random YouTube video URLs?",
+      "options": [
+        "To find videos made only by famous creators",
+        "To collect a scientific sample of ordinary YouTube videos",
+        "To remove videos that had very few views",
+        "To compare YouTube with other video platforms"
+      ],
+      "answer": "To collect a scientific sample of ordinary YouTube videos"
+    },
+    {
+      "question": "Which statement best captures McGrady's overall takeaway about YouTube?",
+      "options": [
+        "YouTube is mostly a safe and well-controlled platform with few serious problems",
+        "YouTube has become mainly a broadcast network built around viral celebrity content",
+        "YouTube has serious problems, but most uploads still represent personal expression, communication, and connection",
+        "YouTube should focus on viral content because ordinary personal videos have little social value"
+      ],
+      "answer": "YouTube has serious problems, but most uploads still represent personal expression, communication, and connection"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250306-inside-youtubes-hidden-world-of-forgotten-videos"
+}

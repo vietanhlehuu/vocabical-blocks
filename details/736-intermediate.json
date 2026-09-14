@@ -1,0 +1,45 @@
+{
+  "title": "What would a truly wild Ireland look like?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Eleven years ago, Eoghan Daltun sold his house in Dublin and moved to an old farm on the Beara Peninsula in County Cork. He protected a 32-acre patch of native woodland by pulling out non-native plants and fencing out sheep and deer. Life came back quickly: flowers, birds, and insects filled what he calls his temperate rainforest. The rest of Ireland tells a harder story. Native trees once covered 80% of the land; today that number is just 1%, the lowest forest cover in Europe. A 2019 report found that 85% of Ireland's habitats had \"unfavorable\" conservation status. Rewilding — returning land to a more natural state — is one answer, and projects are spreading across the island. But big ideas divide people. The Green Party has called for bringing back wolves after 250 years of absence, though there are no official plans. Wolves might reduce deer grazing and store more carbon, but no one knows for sure if that would happen, and others worry about danger to people and livestock. There are smaller successes to learn from too. Golden eagles were reintroduced in 2001, yet only 25 pairs survive instead of the predicted 50 to 60, partly because there is not enough prey. Experts say restoring habitats should come first before bringing back animals.",
+  "sentences": [
+    "Eleven years ago, Eoghan Daltun sold his house in Dublin and moved to an old farm on the Beara Peninsula in County Cork.",
+    "He protected a 32-acre patch of native woodland by pulling out non-native plants and fencing out sheep and deer.",
+    "Life came back quickly: flowers, birds, and insects filled what he calls his temperate rainforest.",
+    "The rest of Ireland tells a harder story.",
+    "Native trees once covered 80% of the land; today that number is just 1%, the lowest forest cover in Europe.",
+    "A 2019 report found that 85% of Ireland's habitats had \"unfavorable\" conservation status.",
+    "Rewilding — returning land to a more natural state — is one answer, and projects are spreading across the island.",
+    "But big ideas divide people.",
+    "The Green Party has called for bringing back wolves after 250 years of absence, though there are no official plans.",
+    "Wolves might reduce deer grazing and store more carbon, but no one knows for sure if that would happen, and others worry about danger to people and livestock.",
+    "There are smaller successes to learn from too.",
+    "Golden eagles were reintroduced in 2001, yet only 25 pairs survive instead of the predicted 50 to 60, partly because there is not enough prey.",
+    "Experts say restoring habitats should come first before bringing back animals."
+  ],
+  "questions": [
+    {
+      "question": "What did Eoghan Daltun do after he moved to the old farm?",
+      "options": [
+        "He removed foreign plants and built a fence.",
+        "He planted only foreign trees and removed the fence.",
+        "He brought wolves to the farm.",
+        "He sold the farm and stayed in Dublin."
+      ],
+      "answer": "He removed foreign plants and built a fence."
+    },
+    {
+      "question": "Why do experts say that restoring habitats should come before bringing back animals?",
+      "options": [
+        "Animals may not survive if the habitat does not provide enough food.",
+        "Restored habitats always prevent animals from moving freely.",
+        "People have already agreed that all animal reintroductions are dangerous.",
+        "Animal reintroductions are more expensive than planting trees."
+      ],
+      "answer": "Animals may not survive if the habitat does not provide enough food."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210211-rewilding-can-ireland-regrow-its-wilderness"
+}

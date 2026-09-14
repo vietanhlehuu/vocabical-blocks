@@ -1,0 +1,39 @@
+{
+  "title": "The language that doesn't use 'no'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Kusunda is a language in Nepal that linguists cannot connect to any other language in the world. It has strange features: no words for \"yes\" or \"no\", no standard way to make a negative sentence, and no absolute direction words like \"left\" or \"right\". According to Nepal's 2011 census, only 273 Kusunda people remain, and just one of them, 48-year-old Kamala Khatri, is fluent. Since 2019, the Language Commission of Nepal has run Kusunda classes, and children like 18-year-old Hima board at Mahindra High School in Dang, sometimes a 10-hour drive from home, where they learn the language. The Kusunda once lived as hunter-gatherers in the jungles of west Nepal, but in the 1950s the government nationalized the forests and forced them to settle. Most then married into neighboring ethnic groups, and nearly all stopped speaking Kusunda. Khatri now teaches 10 community members in Ghorahi, and researchers hope new technology, including a virtual reality documentary by NowHere Media, can help preserve it.",
+  "sentences": [
+    "Kusunda is a language in Nepal that linguists cannot connect to any other language in the world.",
+    "It has strange features: no words for \"yes\" or \"no\", no standard way to make a negative sentence, and no absolute direction words like \"left\" or \"right\".",
+    "According to Nepal's 2011 census, only 273 Kusunda people remain, and just one of them, 48-year-old Kamala Khatri, is fluent.",
+    "Since 2019, the Language Commission of Nepal has run Kusunda classes, and children like 18-year-old Hima board at Mahindra High School in Dang, sometimes a 10-hour drive from home, where they learn the language.",
+    "The Kusunda once lived as hunter-gatherers in the jungles of west Nepal, but in the 1950s the government nationalized the forests and forced them to settle.",
+    "Most then married into neighboring ethnic groups, and nearly all stopped speaking Kusunda.",
+    "Khatri now teaches 10 community members in Ghorahi, and researchers hope new technology, including a virtual reality documentary by NowHere Media, can help preserve it."
+  ],
+  "questions": [
+    {
+      "question": "Where do the Kusunda people live?",
+      "options": [
+        "Nepal",
+        "India",
+        "Pakistan",
+        "Bangladesh"
+      ],
+      "answer": "Nepal"
+    },
+    {
+      "question": "Why did most Kusunda people stop speaking their language after the 1950s?",
+      "options": [
+        "They were forced to settle, married into neighboring groups, and nearly all stopped using Kusunda.",
+        "They moved to another country and were forbidden to return to Nepal.",
+        "They decided that Kusunda was too difficult to use in schools.",
+        "They lost the language because no one in Nepal could write it down."
+      ],
+      "answer": "They were forced to settle, married into neighboring groups, and nearly all stopped using Kusunda."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220804-kusunda-the-language-isolate-with-no-word-for-no"
+}

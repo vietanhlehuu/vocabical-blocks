@@ -1,0 +1,36 @@
+{
+  "title": "The battery invented 120 years before its time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "About 120 years ago, Thomas Edison made a new battery. It was called the nickel-iron battery. He put it in his electric car in the early 1900s. The battery was strong and charged fast. But it was big and cost a lot. When it charged, it let out hydrogen gas. The gas was a problem. Also, gasoline cars could drive much farther. So Edison's battery did not become popular. Today, scientists in the Netherlands study it again. They work at Delft University of Technology. They found it can store energy and also make clean hydrogen fuel. This could help wind and solar power work better. Some of these batteries last more than 40 years.",
+  "sentences": [
+    "About 120 years ago, Thomas Edison made a new battery.",
+    "It was called the nickel-iron battery.",
+    "He put it in his electric car in the early 1900s.",
+    "The battery was strong and charged fast.",
+    "But it was big and cost a lot.",
+    "When it charged, it let out hydrogen gas.",
+    "The gas was a problem.",
+    "Also, gasoline cars could drive much farther.",
+    "So Edison's battery did not become popular.",
+    "Today, scientists in the Netherlands study it again.",
+    "They work at Delft University of Technology.",
+    "They found it can store energy and also make clean hydrogen fuel.",
+    "This could help wind and solar power work better.",
+    "Some of these batteries last more than 40 years."
+  ],
+  "questions": [
+    {
+      "question": "Why did Edison's nickel-iron battery not become popular?",
+      "options": [
+        "It was too small and charged too slowly.",
+        "It was large and expensive, and it released hydrogen gas.",
+        "It could work only in gasoline cars.",
+        "It stopped storing energy after one year."
+      ],
+      "answer": "It was large and expensive, and it released hydrogen gas."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20210223-the-battery-invented-120-years-too-soon"
+}

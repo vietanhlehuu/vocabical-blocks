@@ -1,0 +1,40 @@
+{
+  "title": "Alien aurora: The other-worldly light shows teaching us about the Earth's Northern Lights",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Researchers at the University of Leicester in the UK have found an infrared aurora on Uranus for the first time, using the Keck Observatory in Hawaii. Emma Thomas, the study's lead author, says they analyzed the planet for six hours and saw peaks of intense brightness that suggested auroral emissions. The display is invisible to human eyes because hydrogen and helium dominate the atmosphere there, so it shines outside visible light. Nasa's Voyager 2 spacecraft had already spotted ultraviolet and radio auroras on Uranus in 1986. In fact, all eight major planets in our Solar System have some kind of aurora. On Earth, charged particles from the Sun get trapped by our magnetic field and crash into the atmosphere; nitrogen glows mostly blue, oxygen green, and altitude changes the color. The new finding may explain why Uranus's upper atmosphere is far hotter than expected, around 220-420C (440-800F). Scientists also hope Uranus, which orbits on its side, offers clues about Earth's magnetic field, which appears to flip its polarity every so often.",
+  "sentences": [
+    "Researchers at the University of Leicester in the UK have found an infrared aurora on Uranus for the first time, using the Keck Observatory in Hawaii.",
+    "Emma Thomas, the study's lead author, says they analyzed the planet for six hours and saw peaks of intense brightness that suggested auroral emissions.",
+    "The display is invisible to human eyes because hydrogen and helium dominate the atmosphere there, so it shines outside visible light.",
+    "Nasa's Voyager 2 spacecraft had already spotted ultraviolet and radio auroras on Uranus in 1986.",
+    "In fact, all eight major planets in our Solar System have some kind of aurora.",
+    "On Earth, charged particles from the Sun get trapped by our magnetic field and crash into the atmosphere; nitrogen glows mostly blue, oxygen green, and altitude changes the color.",
+    "The new finding may explain why Uranus's upper atmosphere is far hotter than expected, around 220-420C (440-800F).",
+    "Scientists also hope Uranus, which orbits on its side, offers clues about Earth's magnetic field, which appears to flip its polarity every so often."
+  ],
+  "questions": [
+    {
+      "question": "What did the scientists use to watch Uranus?",
+      "options": [
+        "A big telescope in Hawaii",
+        "A spacecraft sent to Uranus in 1986",
+        "Their eyes from Earth",
+        "A tool that measured Earth's magnetic field"
+      ],
+      "answer": "A big telescope in Hawaii"
+    },
+    {
+      "question": "Why can people not see the aurora on Uranus with their eyes?",
+      "options": [
+        "The planet has no atmosphere",
+        "Its hydrogen-and-helium atmosphere makes light outside the visible range",
+        "The aurora only appears during Uranus's winter",
+        "The Keck Observatory can detect only radio waves"
+      ],
+      "answer": "Its hydrogen-and-helium atmosphere makes light outside the visible range"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231214-alien-aurora-the-other-worldly-lightshows-teaching-us-about-the-earths-northern-lights"
+}

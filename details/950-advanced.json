@@ -1,0 +1,54 @@
+{
+  "title": "The Cold War nuke that fried satellites",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 13 July 1962, transmissions from Ariel-1 ceased without warning. The UK's first satellite, a joint venture with the United States launched that April to study the upper atmosphere and X-ray radiation from the Sun, had performed faultlessly until then. The cause held no mystery for Nasa, though Britain was kept embarrassingly in the dark: four days earlier, the US had detonated a 1.4 megaton warhead 400 kilometers (250 miles) above the Pacific Ocean in Starfish Prime, the world's most powerful high-altitude nuclear test. The explosion generated an electromagnetic pulse (EMP) strong enough to disrupt global radio communications and blow out streetlights in Hawaii, plus a temporary radiation belt that finished off Ariel-1. The story surfaced only when a secret 1962 memo from science minister Lord Hailsham to Prime Minister Harold Macmillan, typed in florid Shakespearean prose (\"Although badly wounded in his solar paddles, he is not quite dead\"), was unlocked after 50 years. Hailsham urged a test ban treaty, which the US, UK, and Soviet Union signed in 1963. Starfish Prime has also been blamed for the premature failure of Telstar, the world's first TV communications satellite, and its effects caught the eye of military strategists wondering whether EMP weapons could knock out enemy spacecraft or power grids. Elizabeth Quintana of the Royal United Services Institute says such weapons are \"in current military inventories,\" though their effects are hard to pin down, and she calls fears of space-based EMP proliferation \"a largely overblown threat\" because modern satellites are hardened against radiation; an aggressive solar storm worries her more. There are cheaper options anyway: a $20 GPS jammer can block weak navigation signals, and jammers have caused serious problems for pilots on final approach at airports. Iran has blocked BBC Persia TV signals by jamming, there is evidence China has developed a ground-based laser system that could dazzle spy satellites, and in 2007 China destroyed a weather satellite with a ballistic missile, creating dangerous orbital debris. Even debris-removal technology could be turned into a weapon, since a satellite built to drag old craft out of orbit could fry a live one instead. That such attacks are relatively straightforward is of growing concern to the world's spacefaring nations, given how much daily life depends on satellites.",
+  "sentences": [
+    "On 13 July 1962, transmissions from Ariel-1 ceased without warning.",
+    "The UK's first satellite, a joint venture with the United States launched that April to study the upper atmosphere and X-ray radiation from the Sun, had performed faultlessly until then.",
+    "The cause held no mystery for Nasa, though Britain was kept embarrassingly in the dark: four days earlier, the US had detonated a 1.4 megaton warhead 400 kilometers (250 miles) above the Pacific Ocean in Starfish Prime, the world's most powerful high-altitude nuclear test.",
+    "The explosion generated an electromagnetic pulse (EMP) strong enough to disrupt global radio communications and blow out streetlights in Hawaii, plus a temporary radiation belt that finished off Ariel-1.",
+    "The story surfaced only when a secret 1962 memo from science minister Lord Hailsham to Prime Minister Harold Macmillan, typed in florid Shakespearean prose (\"Although badly wounded in his solar paddles, he is not quite dead\"), was unlocked after 50 years.",
+    "Hailsham urged a test ban treaty, which the US, UK, and Soviet Union signed in 1963.",
+    "Starfish Prime has also been blamed for the premature failure of Telstar, the world's first TV communications satellite, and its effects caught the eye of military strategists wondering whether EMP weapons could knock out enemy spacecraft or power grids.",
+    "Elizabeth Quintana of the Royal United Services Institute says such weapons are \"in current military inventories,\" though their effects are hard to pin down, and she calls fears of space-based EMP proliferation \"a largely overblown threat\" because modern satellites are hardened against radiation; an aggressive solar storm worries her more.",
+    "There are cheaper options anyway: a $20 GPS jammer can block weak navigation signals, and jammers have caused serious problems for pilots on final approach at airports.",
+    "Iran has blocked BBC Persia TV signals by jamming, there is evidence China has developed a ground-based laser system that could dazzle spy satellites, and in 2007 China destroyed a weather satellite with a ballistic missile, creating dangerous orbital debris.",
+    "Even debris-removal technology could be turned into a weapon, since a satellite built to drag old craft out of orbit could fry a live one instead.",
+    "That such attacks are relatively straightforward is of growing concern to the world's spacefaring nations, given how much daily life depends on satellites."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Ariel-1 on 13 July?",
+      "options": [
+        "It suddenly stopped sending signals.",
+        "It began sending signals from Mars.",
+        "It was moved to a higher orbit.",
+        "It started studying the oceans."
+      ],
+      "answer": "It suddenly stopped sending signals."
+    },
+    {
+      "question": "Why was Ariel-1 damaged shortly after the Starfish Prime test?",
+      "options": [
+        "The satellite ran out of fuel during its first flight.",
+        "The test created radiation that damaged the satellite.",
+        "The UK deliberately switched off the satellite.",
+        "The satellite was hit by a missile over the Pacific Ocean."
+      ],
+      "answer": "The test created radiation that damaged the satellite."
+    },
+    {
+      "question": "Which statement best summarizes Elizabeth Quintana's assessment of threats to modern satellite systems?",
+      "options": [
+        "A repeat of Starfish Prime would destroy all modern satellites, so it is the greatest current danger.",
+        "Modern satellites are hardened against radiation, so space-based EMP fears are largely overblown, while other threats still deserve attention.",
+        "Modern satellites are safe from every kind of attack because satellite technology has fully solved the problem.",
+        "The main danger comes from expensive nuclear weapons, since cheaper tools cannot disrupt space systems."
+      ],
+      "answer": "Modern satellites are hardened against radiation, so space-based EMP fears are largely overblown, while other threats still deserve attention."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150910-the-nuke-that-fried-satellites-with-terrifying-results"
+}

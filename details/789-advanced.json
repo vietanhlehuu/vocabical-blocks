@@ -1,0 +1,61 @@
+{
+  "title": "The chicken drumsticks made from cauliflower",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For many older adults, eating well gets harder every year. Dental problems, trouble swallowing, and a declining number of odor receptors in the nose can blunt both appetite and nutrition. In a German nursing home, residents tucked into what looked, smelled, and loosely tasted like a golden roasted chicken drumstick — except it was vegetable paste, printed into shape by a 3D printer. The European project behind it, called Performance and led by the company Biozoon, targeted dysphagia, difficulty swallowing food. Each drumstick was tweaked to an individual diner's needs: fresh broccoli, cauliflower, and potato puree blended with vitamins, calcium, carbohydrate, and protein, then combined with a gelling agent so the print would solidify. Biozoon chief executive Matthias Kück said the trial improved appetites. Participants gained an average of 1.7kg (3.7lb), and over half gave thumbs up to the texture. The stakes are rising. UN figures released in 2019 suggest that by 2050 one in six people worldwide will be over age 65, while the number of people aged 80 or over could triple from 143 million to 426 million. Nutritional trouble follows: food consumption among people aged 70 and older can fall by as much as 25%, and up to 60% of adults in nursing homes may be malnourished. Experts such as Mariane Lutz of the University of Valparaiso point to diets rich in protein, B complex and D vitamins, calcium, omega-three fatty acids, fiber, and plant-based foods. Similar experiments are underway elsewhere. Sweden's research institute Rise prints shape-stable purees of broccoli, chicken, and bread that diners can cut with a knife and fork, while Singapore Polytechnic and SIT-Massey University created 3D-printed chicken rice, reduced-sugar durians, and a chilli crab dish. Yet the technology remains early in development. Kück's team struggled because printers performed differently in varying room temperatures, and printing all the meals took too long; the effort instead spun off a chocolate-printing company. Mechanical engineer Jeffrey Lipton says producing food at large scale and speed remains the biggest hurdle. Simpler fixes exist too: adding monosodium glutamate to boost salivary flow, making textures softer and moister, and easy-open packaging. In New South Wales hospitals, more than 80% of elderly patients had trouble opening packages. In some Swedish nursing homes, staff even bake cinnamon buns so the smell stirs appetite and good memories.",
+  "sentences": [
+    "For many older adults, eating well gets harder every year.",
+    "Dental problems, trouble swallowing, and a declining number of odor receptors in the nose can blunt both appetite and nutrition.",
+    "In a German nursing home, residents tucked into what looked, smelled, and loosely tasted like a golden roasted chicken drumstick — except it was vegetable paste, printed into shape by a 3D printer.",
+    "The European project behind it, called Performance and led by the company Biozoon, targeted dysphagia, difficulty swallowing food.",
+    "Each drumstick was tweaked to an individual diner's needs: fresh broccoli, cauliflower, and potato puree blended with vitamins, calcium, carbohydrate, and protein, then combined with a gelling agent so the print would solidify.",
+    "Biozoon chief executive Matthias Kück said the trial improved appetites.",
+    "Participants gained an average of 1.7kg (3.7lb), and over half gave thumbs up to the texture.",
+    "The stakes are rising.",
+    "UN figures released in 2019 suggest that by 2050 one in six people worldwide will be over age 65, while the number of people aged 80 or over could triple from 143 million to 426 million.",
+    "Nutritional trouble follows: food consumption among people aged 70 and older can fall by as much as 25%, and up to 60% of adults in nursing homes may be malnourished.",
+    "Experts such as Mariane Lutz of the University of Valparaiso point to diets rich in protein, B complex and D vitamins, calcium, omega-three fatty acids, fiber, and plant-based foods.",
+    "Similar experiments are underway elsewhere.",
+    "Sweden's research institute Rise prints shape-stable purees of broccoli, chicken, and bread that diners can cut with a knife and fork, while Singapore Polytechnic and SIT-Massey University created 3D-printed chicken rice, reduced-sugar durians, and a chilli crab dish.",
+    "Yet the technology remains early in development.",
+    "Kück's team struggled because printers performed differently in varying room temperatures, and printing all the meals took too long; the effort instead spun off a chocolate-printing company.",
+    "Mechanical engineer Jeffrey Lipton says producing food at large scale and speed remains the biggest hurdle.",
+    "Simpler fixes exist too: adding monosodium glutamate to boost salivary flow, making textures softer and moister, and easy-open packaging.",
+    "In New South Wales hospitals, more than 80% of elderly patients had trouble opening packages.",
+    "In some Swedish nursing homes, staff even bake cinnamon buns so the smell stirs appetite and good memories."
+  ],
+  "questions": [
+    {
+      "question": "What did the 3D printer make the soft vegetable paste look like?",
+      "options": [
+        "A chicken drumstick",
+        "A bowl of soup",
+        "A slice of bread",
+        "A piece of fruit"
+      ],
+      "answer": "A chicken drumstick"
+    },
+    {
+      "question": "Why did workers add a gelling agent to the puree before printing it?",
+      "options": [
+        "To make the puree taste sweeter",
+        "To help the printed shape hold together",
+        "To add more vegetables to the meal",
+        "To make the printer work at a higher speed"
+      ],
+      "answer": "To help the printed shape hold together"
+    },
+    {
+      "question": "Which statement best explains both the promise and the main limitation of Biozoon’s 3D-printed meals?",
+      "options": [
+        "They mainly improved taste, but could not be adjusted to individual nutritional needs.",
+        "They replaced the need for simpler solutions such as softer textures and easy-open packaging.",
+        "They offered personalized nutrition and a more appealing form, but varying temperatures and slow production limited wider use.",
+        "They were already fast and reliable enough to produce all nursing-home meals on a large scale."
+      ],
+      "answer": "They offered personalized nutrition and a more appealing form, but varying temperatures and slow production limited wider use."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200414-food-for-the-old-the-chicken-made-from-cauliflower"
+}

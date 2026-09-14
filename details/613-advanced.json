@@ -1,0 +1,52 @@
+{
+  "title": "The mysterious inner life of the octopus",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Inky, a common New Zealand octopus, found his tank lid left ajar one night at the National Aquarium in Napier, he seized the moment: he hauled himself out, crossed the floor, and slipped down a drain to the Pacific Ocean. The escapade is a vivid reminder that octopuses are enterprising problem-solvers, and it opens onto a harder question — what is it like to be one? Philosophers such as Thomas Nagel have long argued that imagining another animal's inner experience is nearly impossible from a human standpoint, and octopuses make the challenge extreme. They're invertebrates with no skeleton, moving by hydrostatic pressure; their suckers taste everything they touch, so their arms, as Peter Godfrey-Smith puts it, are more like lips or tongues than hands. Each arm carries its own miniature brain; Godfrey-Smith thinks there is still just one self per octopus, though perhaps with a kind of partial fragmentation or looseness. Our last common ancestor lived 600 million years ago. The question has grown urgent because Nueva Pescanova is seeking licenses for the world's first commercial octopus farm in the Canary Islands, drawing objections from animal welfare activists; the firm says its conditions will mimic the animals' natural habitat and improve welfare. At the London School of Economics, Heather Browning's team reviewed more than 300 scientific papers and distilled eight criteria suggesting an animal feels pain; octopuses met all but one with high or very high confidence, scoring above even cuttlefish — though Browning cautions that far less research exists on cuttlefish and other cephalopods, which affects their scores. That report informed a UK amendment recognizing cephalopods and decapod crustaceans as sentient. Yet uncertainty remains: Marta Halina of Cambridge notes that science works from the third-person view, while subjective experience is the famous \"hard problem\" — and studying such \"conscious exotica\" may ultimately tell us as much about ourselves as about octopuses.",
+  "sentences": [
+    "When Inky, a common New Zealand octopus, found his tank lid left ajar one night at the National Aquarium in Napier, he seized the moment: he hauled himself out, crossed the floor, and slipped down a drain to the Pacific Ocean.",
+    "The escapade is a vivid reminder that octopuses are enterprising problem-solvers, and it opens onto a harder question — what is it like to be one?",
+    "Philosophers such as Thomas Nagel have long argued that imagining another animal's inner experience is nearly impossible from a human standpoint, and octopuses make the challenge extreme.",
+    "They're invertebrates with no skeleton, moving by hydrostatic pressure; their suckers taste everything they touch, so their arms, as Peter Godfrey-Smith puts it, are more like lips or tongues than hands.",
+    "Each arm carries its own miniature brain; Godfrey-Smith thinks there is still just one self per octopus, though perhaps with a kind of partial fragmentation or looseness.",
+    "Our last common ancestor lived 600 million years ago.",
+    "The question has grown urgent because Nueva Pescanova is seeking licenses for the world's first commercial octopus farm in the Canary Islands, drawing objections from animal welfare activists; the firm says its conditions will mimic the animals' natural habitat and improve welfare.",
+    "At the London School of Economics, Heather Browning's team reviewed more than 300 scientific papers and distilled eight criteria suggesting an animal feels pain; octopuses met all but one with high or very high confidence, scoring above even cuttlefish — though Browning cautions that far less research exists on cuttlefish and other cephalopods, which affects their scores.",
+    "That report informed a UK amendment recognizing cephalopods and decapod crustaceans as sentient.",
+    "Yet uncertainty remains: Marta Halina of Cambridge notes that science works from the third-person view, while subjective experience is the famous \"hard problem\" — and studying such \"conscious exotica\" may ultimately tell us as much about ourselves as about octopuses."
+  ],
+  "questions": [
+    {
+      "question": "What did Inky do one night?",
+      "options": [
+        "He escaped from his tank and went to the ocean.",
+        "He learned to speak to the scientists.",
+        "He built a new tank for other octopuses.",
+        "He stayed in his tank and watched the visitors."
+      ],
+      "answer": "He escaped from his tank and went to the ocean."
+    },
+    {
+      "question": "Why did Heather Browning’s team conclude that there was little doubt octopuses can feel pain?",
+      "options": [
+        "They observed one octopus escaping from its tank.",
+        "Octopuses met all eight pain criteria, mostly with high or very high confidence.",
+        "They found that octopuses have the same body structure as humans.",
+        "A seafood company promised to improve conditions on its farm."
+      ],
+      "answer": "Octopuses met all eight pain criteria, mostly with high or very high confidence."
+    },
+    {
+      "question": "Which statement best captures the advanced summary’s overall view of what scientists know—and still cannot know with certainty—about octopus pain and consciousness?",
+      "options": [
+        "The evidence strongly supports octopus sentience, but subjective experience remains difficult to establish and the research is uneven across species.",
+        "Scientists have proved exactly what octopuses experience, so no important uncertainty remains.",
+        "Because octopuses are invertebrates, scientists have found no reliable evidence that they feel pain.",
+        "The evidence is too weak to affect laws or decisions about commercial octopus farming."
+      ],
+      "answer": "The evidence strongly supports octopus sentience, but subjective experience remains difficult to establish and the research is uneven across species."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220720-do-octopuses-feel-pain"
+}

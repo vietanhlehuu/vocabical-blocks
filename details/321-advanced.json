@@ -1,0 +1,57 @@
+{
+  "title": "Why you might want to change your bedclothes more often",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our beds feel like heaven to us, but they're just as appealing to unwanted guests: millions of bacteria, fungi, dust mites, and viruses that feed on sweat, saliva, dead skin cells, and food particles. We shed 500 million skin cells a day, an all-you-can-eat buffet for dust mites, whose droppings can trigger allergies, asthma, and eczema. Hospitals show how serious dirty linen can get. In 2013, researchers at the Institut Pasteur de Lille found hospital sheets brimming with Staphylococcus; S. aureus can cause skin infections, acne, even pneumonia in patients with weakened immune systems. Microbiologist Manal Mohammed notes these bacteria are typically harmless unless they enter through open wounds, which are more common in hospitals. In 2018, Nigerian scientists found E. coli and other pathogens in unwashed hospital bedclothes, and in 2022, changing the linen of mpox patients released viral particles into the air - one UK healthcare worker was thought to have developed the disease this way in 2018. Hospital laundry runs at very high temperatures, killing most bacteria, though C. difficile spores are hard to destroy; even washing eliminates only up to half of those bacteria. At home, risks are lower for healthy people, but they aren't zero. Amerisleep claimed a week-old pillowcase held about three million bacteria per square inch, roughly 17,000 times more than a toilet seat. David Denning of the University of Manchester collected six pillows aged 18 months to 20 years; all carried fungi, mainly Aspergillus fumigatus - \"billions or trillions\" of particles per pillow, thriving on moisture, warmth, and mite droppings. Laundering may not help: fungi survive up to 50C (122F), and wet pillows can actually encourage growth. That matters most for people with respiratory disease - up to half of severe asthma patients are allergic to A. fumigatus, and in immunocompromised people the fungus can cause life-threatening invasive aspergillosis. For healthy sleepers, Denning suggests replacing pillows every two years, but every three to six months for those with asthma or sinus conditions. Denning's practical advice: wash bed covers weekly, and ironing helps reduce bacteria. Shower before bed, keep pets off the bed, and think twice about snacks - because, as he admits, if you eat in bed, weekly washing might not be quite enough.",
+  "sentences": [
+    "Our beds feel like heaven to us, but they're just as appealing to unwanted guests: millions of bacteria, fungi, dust mites, and viruses that feed on sweat, saliva, dead skin cells, and food particles.",
+    "We shed 500 million skin cells a day, an all-you-can-eat buffet for dust mites, whose droppings can trigger allergies, asthma, and eczema.",
+    "Hospitals show how serious dirty linen can get.",
+    "In 2013, researchers at the Institut Pasteur de Lille found hospital sheets brimming with Staphylococcus; S. aureus can cause skin infections, acne, even pneumonia in patients with weakened immune systems.",
+    "Microbiologist Manal Mohammed notes these bacteria are typically harmless unless they enter through open wounds, which are more common in hospitals.",
+    "In 2018, Nigerian scientists found E. coli and other pathogens in unwashed hospital bedclothes, and in 2022, changing the linen of mpox patients released viral particles into the air - one UK healthcare worker was thought to have developed the disease this way in 2018.",
+    "Hospital laundry runs at very high temperatures, killing most bacteria, though C. difficile spores are hard to destroy; even washing eliminates only up to half of those bacteria.",
+    "At home, risks are lower for healthy people, but they aren't zero.",
+    "Amerisleep claimed a week-old pillowcase held about three million bacteria per square inch, roughly 17,000 times more than a toilet seat.",
+    "David Denning of the University of Manchester collected six pillows aged 18 months to 20 years; all carried fungi, mainly Aspergillus fumigatus - \"billions or trillions\" of particles per pillow, thriving on moisture, warmth, and mite droppings.",
+    "Laundering may not help: fungi survive up to 50C (122F), and wet pillows can actually encourage growth.",
+    "That matters most for people with respiratory disease - up to half of severe asthma patients are allergic to A. fumigatus, and in immunocompromised people the fungus can cause life-threatening invasive aspergillosis.",
+    "For healthy sleepers, Denning suggests replacing pillows every two years, but every three to six months for those with asthma or sinus conditions.",
+    "Denning's practical advice: wash bed covers weekly, and ironing helps reduce bacteria.",
+    "Shower before bed, keep pets off the bed, and think twice about snacks - because, as he admits, if you eat in bed, weekly washing might not be quite enough."
+  ],
+  "questions": [
+    {
+      "question": "What do dust mites eat?",
+      "options": [
+        "Dead skin cells",
+        "Bacteria",
+        "Pillow feathers",
+        "Food scraps"
+      ],
+      "answer": "Dead skin cells"
+    },
+    {
+      "question": "Why can dirty hospital sheets be especially dangerous for some patients?",
+      "options": [
+        "They make patients spend more time in bed",
+        "Some bacteria on them can cause infections or pneumonia in people with weak immune systems",
+        "They contain more dust mites than every pillow at home",
+        "Washing hospital sheets makes all fungi grow faster"
+      ],
+      "answer": "Some bacteria on them can cause infections or pneumonia in people with weak immune systems"
+    },
+    {
+      "question": "Which statement best captures the article’s comparison between hospital and home bed-linen risks?",
+      "options": [
+        "Hospital bed linen is always dangerous, while home bed linen is completely safe",
+        "Home bed linen carries greater risks than hospital bed linen because it is washed less often",
+        "Hospital bed linen can expose vulnerable patients to more serious dangers, while home risks are lower but not zero and depend partly on a person’s health",
+        "The risks are identical in hospitals and homes because the same fungi grow in every bed"
+      ],
+      "answer": "Hospital bed linen can expose vulnerable patients to more serious dangers, while home risks are lower but not zero and depend partly on a person’s health"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240926-how-often-should-you-wash-your-sheets-and-pillows"
+}

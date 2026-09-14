@@ -1,0 +1,40 @@
+{
+  "title": "How the Moon is making days longer on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Moon is slowly drifting away from Earth, and that is making our days longer. By bouncing lasers off reflectors left by Apollo astronauts, scientists have measured the retreat precisely: the Moon edges about 1.5 inches (3.8cm) farther away every year. The cause is tides. As Earth spins, the Moon's gravity pulls the oceans into a bulge, but friction drags that bulge slightly ahead of the Moon. The Moon then pulls it backward, which slows Earth's rotation while the Moon gains energy and rises into a higher orbit. In the long term, the average day has grown by about 1.09 milliseconds per century since the late 1600s; other estimates using ancient eclipse records put it at 1.78 milliseconds. Around 3.2 billion years ago, the Moon sat roughly 270,000km away, only about 70% of its current distance of 384,400km, so a fast-spinning Earth saw two sunrises and two sunsets in one day. Melting ice from climate change may lengthen days even more, though scientists say the effect is hard to predict.",
+  "sentences": [
+    "The Moon is slowly drifting away from Earth, and that is making our days longer.",
+    "By bouncing lasers off reflectors left by Apollo astronauts, scientists have measured the retreat precisely: the Moon edges about 1.5 inches (3.8cm) farther away every year.",
+    "The cause is tides.",
+    "As Earth spins, the Moon's gravity pulls the oceans into a bulge, but friction drags that bulge slightly ahead of the Moon.",
+    "The Moon then pulls it backward, which slows Earth's rotation while the Moon gains energy and rises into a higher orbit.",
+    "In the long term, the average day has grown by about 1.09 milliseconds per century since the late 1600s; other estimates using ancient eclipse records put it at 1.78 milliseconds.",
+    "Around 3.2 billion years ago, the Moon sat roughly 270,000km away, only about 70% of its current distance of 384,400km, so a fast-spinning Earth saw two sunrises and two sunsets in one day.",
+    "Melting ice from climate change may lengthen days even more, though scientists say the effect is hard to predict."
+  ],
+  "questions": [
+    {
+      "question": "What makes Earth's days slightly longer?",
+      "options": [
+        "The tides slow Earth's spin.",
+        "The Moon is moving closer to Earth.",
+        "The Sun pulls the oceans faster.",
+        "Earth is spinning faster."
+      ],
+      "answer": "The tides slow Earth's spin."
+    },
+    {
+      "question": "Why does the Moon move into a higher orbit as Earth's rotation slows?",
+      "options": [
+        "The Moon loses energy to the oceans.",
+        "The Moon gains energy from the tidal interaction.",
+        "The Sun pushes the Moon farther away.",
+        "Earth's faster rotation pulls the Moon downward."
+      ],
+      "answer": "The Moon gains energy from the tidal interaction."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230303-how-the-moon-is-making-days-longer-on-earth"
+}

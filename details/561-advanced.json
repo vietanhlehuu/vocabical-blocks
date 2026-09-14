@@ -1,0 +1,53 @@
+{
+  "title": "How dyslexia changes in other languages",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Alex was 13, he was diagnosed with dyslexia, and his English reading tested at the level of a six-year-old — despite growing up with native English-speaking parents in Japan. Three years later, his Japanese literacy proved excellent: Taeko Wydell, a cognitive neuroscience professor at Brunel University London who studied his case in the late 1990s and early 2000s, found he often matched, and sometimes outperformed, 20-year-old university students. The explanation lies in how differently writing systems tax the brain. English spelling is notoriously chaotic — pronunciation drifted over centuries while spelling stayed put, and the language happily absorbs foreign words along with their original spelling — so the same sound appears in multiple guises (\"ite\" in light and kite) while identical letters shift sounds (the \"ea\" in steak, meat, learn, bread). Children without strong phonological awareness, which dyslexic readers typically lack, hit massive difficulties. Transparent orthographies such as Finnish, Spanish, Czech, and German match letters to sounds consistently, so even dyslexic German children can read accurately, if slowly. Danish is similarly inconsistent; French sits somewhere between. Japanese, though structurally complex with three scripts, lets readers recognize Kanji meanings before sounding anything out, and its syllabic Hiragana is so consistent that 95% of children read and write it by the end of their first term. Wydell cautions that Japanese instead demands strong visual-spatial skills, and a study of Cantonese-speaking children with dyslexia found some read English more fluently than Chinese. Research by Marie Lallier on bilingual children in the Basque region suggests a second language could genuinely help: Welsh-English bilingual adults with dyslexia decoded new words better than monolinguals. Alex still leans on spell-checkers and finds English more tiring, but having Japanese gave him the confidence — and self-esteem — to tackle the struggle.",
+  "sentences": [
+    "When Alex was 13, he was diagnosed with dyslexia, and his English reading tested at the level of a six-year-old — despite growing up with native English-speaking parents in Japan.",
+    "Three years later, his Japanese literacy proved excellent: Taeko Wydell, a cognitive neuroscience professor at Brunel University London who studied his case in the late 1990s and early 2000s, found he often matched, and sometimes outperformed, 20-year-old university students.",
+    "The explanation lies in how differently writing systems tax the brain.",
+    "English spelling is notoriously chaotic — pronunciation drifted over centuries while spelling stayed put, and the language happily absorbs foreign words along with their original spelling — so the same sound appears in multiple guises (\"ite\" in light and kite) while identical letters shift sounds (the \"ea\" in steak, meat, learn, bread).",
+    "Children without strong phonological awareness, which dyslexic readers typically lack, hit massive difficulties.",
+    "Transparent orthographies such as Finnish, Spanish, Czech, and German match letters to sounds consistently, so even dyslexic German children can read accurately, if slowly.",
+    "Danish is similarly inconsistent; French sits somewhere between.",
+    "Japanese, though structurally complex with three scripts, lets readers recognize Kanji meanings before sounding anything out, and its syllabic Hiragana is so consistent that 95% of children read and write it by the end of their first term.",
+    "Wydell cautions that Japanese instead demands strong visual-spatial skills, and a study of Cantonese-speaking children with dyslexia found some read English more fluently than Chinese.",
+    "Research by Marie Lallier on bilingual children in the Basque region suggests a second language could genuinely help: Welsh-English bilingual adults with dyslexia decoded new words better than monolinguals.",
+    "Alex still leans on spell-checkers and finds English more tiring, but having Japanese gave him the confidence — and self-esteem — to tackle the struggle."
+  ],
+  "questions": [
+    {
+      "question": "What happened when Alex was 16?",
+      "options": [
+        "His Japanese reading tested as well as a 20-year-old student's.",
+        "He first spoke Japanese at home.",
+        "His English reading became as strong as his Japanese reading.",
+        "He stopped reading books in both languages."
+      ],
+      "answer": "His Japanese reading tested as well as a 20-year-old student's."
+    },
+    {
+      "question": "Why was Japanese reading easier for Alex than English reading?",
+      "options": [
+        "Japanese writing uses more consistent sounds, while English spelling is inconsistent.",
+        "Alex studied Japanese only after he had finished school.",
+        "English has no letters that represent speech sounds.",
+        "Japanese children do not need to learn how to read."
+      ],
+      "answer": "Japanese writing uses more consistent sounds, while English spelling is inconsistent."
+    },
+    {
+      "question": "What broader conclusion is best supported by Alex's case and the research described?",
+      "options": [
+        "Dyslexia can affect reading differently across writing systems, and a second language may sometimes support reading and confidence.",
+        "Dyslexia affects every language in exactly the same way, regardless of its writing system.",
+        "Japanese completely removes the reading difficulties caused by dyslexia.",
+        "Learning a second language helps only children who already read English well."
+      ],
+      "answer": "Dyslexia can affect reading differently across writing systems, and a second language may sometimes support reading and confidence."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230302-can-dyslexia-change-in-other-languages"
+}

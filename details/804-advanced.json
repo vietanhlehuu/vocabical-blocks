@@ -1,0 +1,54 @@
+{
+  "title": "Delhi's inventive answer to the electric car",
+  "introduction": null,
+  "language": "en",
+  "main_content": "India's electric revolution isn't a car story at all. With car ownership at around 20 cars per 1,000 people — compared with more than 800 per 1,000 in the United States — electrification there has grown around the humble three-wheeler. E-rickshaws are still a relatively rare sight, yet there are thought to be more than 1.5 million on Indian streets, ferrying passengers short \"last mile\" distances between mass-transit stops and their final destinations for as little as 20 rupees (21p). The appeal is easy to see. Air pollution contributed to 1.2 million premature deaths in India in 2017 alone, according to the State of Global Air report, and children born today face lives an average of two years and six months shorter because of toxic air. Akshima Ghate of the Rocky Mountain Institute adds that energy security weighs heavily too: India cannot afford to stay reliant on oil imports, and falling technology costs are making electric mobility feasible where only rich countries could once afford it. Even though India's grid still runs largely on fossil fuels, electric vehicles are typically more carbon-efficient over their lifetime. On the ground, though, it's mostly a business opportunity. Start-ups rent e-rickshaws for as low as 15 rupees (16p) a day, and one company paid drivers a generous 800 rupees (£8.49) — roughly double the average urban wage — for a limited period to recruit them. At SmartE, whose vehicles need four to five hours to charge, the charging point grew from 20 to 140 vehicles. Entrepreneurs are working on the remaining obstacles: Three Wheels United provides loans so drivers can own their autos and come close to doubling their income; SUN Mobility designs swappable batteries, and one swapping station can serve more than 150 vehicles a day; researchers have even proposed solar-assisted rickshaw models. Anup Bandivadekar of the International Council on Clean Transportation believes what happens in India may show the path for other developing countries across South-East Asia and Africa, where rickshaws often known as Bajaj are already widespread.",
+  "sentences": [
+    "India's electric revolution isn't a car story at all.",
+    "With car ownership at around 20 cars per 1,000 people — compared with more than 800 per 1,000 in the United States — electrification there has grown around the humble three-wheeler.",
+    "E-rickshaws are still a relatively rare sight, yet there are thought to be more than 1.5 million on Indian streets, ferrying passengers short \"last mile\" distances between mass-transit stops and their final destinations for as little as 20 rupees (21p).",
+    "The appeal is easy to see.",
+    "Air pollution contributed to 1.2 million premature deaths in India in 2017 alone, according to the State of Global Air report, and children born today face lives an average of two years and six months shorter because of toxic air.",
+    "Akshima Ghate of the Rocky Mountain Institute adds that energy security weighs heavily too: India cannot afford to stay reliant on oil imports, and falling technology costs are making electric mobility feasible where only rich countries could once afford it.",
+    "Even though India's grid still runs largely on fossil fuels, electric vehicles are typically more carbon-efficient over their lifetime.",
+    "On the ground, though, it's mostly a business opportunity.",
+    "Start-ups rent e-rickshaws for as low as 15 rupees (16p) a day, and one company paid drivers a generous 800 rupees (£8.49) — roughly double the average urban wage — for a limited period to recruit them.",
+    "At SmartE, whose vehicles need four to five hours to charge, the charging point grew from 20 to 140 vehicles.",
+    "Entrepreneurs are working on the remaining obstacles: Three Wheels United provides loans so drivers can own their autos and come close to doubling their income; SUN Mobility designs swappable batteries, and one swapping station can serve more than 150 vehicles a day; researchers have even proposed solar-assisted rickshaw models.",
+    "Anup Bandivadekar of the International Council on Clean Transportation believes what happens in India may show the path for other developing countries across South-East Asia and Africa, where rickshaws often known as Bajaj are already widespread."
+  ],
+  "questions": [
+    {
+      "question": "What do electric rickshaws use instead of gasoline?",
+      "options": [
+        "Electricity",
+        "Diesel",
+        "Solar panels",
+        "Coal"
+      ],
+      "answer": "Electricity"
+    },
+    {
+      "question": "Why are electric rickshaws an important source of employment for many poor urban families?",
+      "options": [
+        "They provide work for drivers and can be rented cheaply.",
+        "They give every family a free vehicle.",
+        "They replace all jobs in India's oil industry.",
+        "They allow poor families to avoid working in cities."
+      ],
+      "answer": "They provide work for drivers and can be rented cheaply."
+    },
+    {
+      "question": "Why might India's development of electric rickshaws provide a model for other developing countries?",
+      "options": [
+        "Because India has already replaced every car with an electric rickshaw.",
+        "Because rickshaws are widely used in parts of South-East Asia and Africa, where similar solutions may fit local transport needs.",
+        "Because other developing countries have no air pollution or energy problems.",
+        "Because India plans to export all of its rickshaws to Europe and China."
+      ],
+      "answer": "Because rickshaws are widely used in parts of South-East Asia and Africa, where similar solutions may fit local transport needs."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200304-the-electric-vehicles-cutting-delhis-air-pollution-problem"
+}

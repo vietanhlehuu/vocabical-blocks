@@ -1,0 +1,42 @@
+{
+  "title": "Apollo: How Moon missions changed the modern world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1969, astronauts Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon. Mike Massimino was six years old. He says watching them made him want a career in space, and he later joined Nasa, where he spent more than 30 hours spacewalking to repair the Hubble Space Telescope. The Apollo program cost about $25.8 billion, or around $257 billion in today's money. One concrete payoff was smaller computers. The Apollo Guidance Computer had only about 74KB of read-only memory (and just 4KB of RAM), yet it guided the spacecraft roughly 380,000km (236,000 miles) from Earth to the Moon and down to a precise spot on the lunar surface. That success helped build fly-by-wire flight controls (aircraft systems run by computers), and it pushed forward personal computers and smartphones. The program employed hundreds of thousands of people and around 20,000 companies and universities; at one point it took over 4% of the federal budget. Still, inspiration alone probably could not justify such a huge cost. But Massimino, who retired from Nasa in 2014, still calls Apollo the most important event of his lifetime.",
+  "sentences": [
+    "In 1969, astronauts Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon.",
+    "Mike Massimino was six years old.",
+    "He says watching them made him want a career in space, and he later joined Nasa, where he spent more than 30 hours spacewalking to repair the Hubble Space Telescope.",
+    "The Apollo program cost about $25.8 billion, or around $257 billion in today's money.",
+    "One concrete payoff was smaller computers.",
+    "The Apollo Guidance Computer had only about 74KB of read-only memory (and just 4KB of RAM), yet it guided the spacecraft roughly 380,000km (236,000 miles) from Earth to the Moon and down to a precise spot on the lunar surface.",
+    "That success helped build fly-by-wire flight controls (aircraft systems run by computers), and it pushed forward personal computers and smartphones.",
+    "The program employed hundreds of thousands of people and around 20,000 companies and universities; at one point it took over 4% of the federal budget.",
+    "Still, inspiration alone probably could not justify such a huge cost.",
+    "But Massimino, who retired from Nasa in 2014, still calls Apollo the most important event of his lifetime."
+  ],
+  "questions": [
+    {
+      "question": "Who were the first two men to walk on the Moon?",
+      "options": [
+        "Neil Armstrong and Buzz Aldrin",
+        "Mike Massimino and Neil Armstrong",
+        "Buzz Aldrin and David Mindell",
+        "Neil Armstrong and Lyndon Johnson"
+      ],
+      "answer": "Neil Armstrong and Buzz Aldrin"
+    },
+    {
+      "question": "What was one important concrete payoff of the Apollo program?",
+      "options": [
+        "It helped make computers smaller.",
+        "It reduced the federal budget.",
+        "It ended the need for aircraft pilots.",
+        "It made space travel inexpensive."
+      ],
+      "answer": "It helped make computers smaller."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230516-apollo-how-moon-missions-changed-the-modern-world"
+}

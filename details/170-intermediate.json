@@ -1,0 +1,41 @@
+{
+  "title": "The liquid air alternative to fossil fuels",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Near the village of Carrington in north-west England, a company called Highview Power is building the world's largest liquid air energy storage facility, and it plans to start it up in 2026. The idea is simple: when there is extra renewable electricity, the plant takes in air, squeezes it under high pressure, and cools it until it becomes liquid. When the grid needs power, the liquid air evaporates back into a gas and drives turbines to make electricity. The plant will store 300 megawatt-hours, enough to cover a short gap in supply for as many as 480,000 homes. In August 2026 its turbine will begin stabilizing the grid instead of gas plants; full storage should follow in 2027. A chemical engineer at MIT, Shaylin Cetegen, studied whether such projects could make money across 18 US regions. Under only the most aggressive decarbonization scenario were they viable, and just in Florida and Texas. She says government support, like subsidizing initial capital costs, could help. Liquid air also has low costs: as little as $45 per megawatt-hour, compared with $120 for pumped hydro and $175 for lithium-ion batteries.",
+  "sentences": [
+    "Near the village of Carrington in north-west England, a company called Highview Power is building the world's largest liquid air energy storage facility, and it plans to start it up in 2026.",
+    "The idea is simple: when there is extra renewable electricity, the plant takes in air, squeezes it under high pressure, and cools it until it becomes liquid.",
+    "When the grid needs power, the liquid air evaporates back into a gas and drives turbines to make electricity.",
+    "The plant will store 300 megawatt-hours, enough to cover a short gap in supply for as many as 480,000 homes.",
+    "In August 2026 its turbine will begin stabilizing the grid instead of gas plants; full storage should follow in 2027.",
+    "A chemical engineer at MIT, Shaylin Cetegen, studied whether such projects could make money across 18 US regions.",
+    "Under only the most aggressive decarbonization scenario were they viable, and just in Florida and Texas.",
+    "She says government support, like subsidizing initial capital costs, could help.",
+    "Liquid air also has low costs: as little as $45 per megawatt-hour, compared with $120 for pumped hydro and $175 for lithium-ion batteries."
+  ],
+  "questions": [
+    {
+      "question": "What will Highview Power's new plant store?",
+      "options": [
+        "Energy in air",
+        "Natural gas in underground tanks",
+        "Water in large reservoirs",
+        "Coal for power stations"
+      ],
+      "answer": "Energy in air"
+    },
+    {
+      "question": "How does the Carrington facility produce electricity when the grid needs more power?",
+      "options": [
+        "It evaporates liquid air into gas to drive turbines.",
+        "It burns extra renewable electricity in gas plants.",
+        "It pumps stored water through underground tunnels.",
+        "It heats compressed air to produce coal power."
+      ],
+      "answer": "It evaporates liquid air into gas to drive turbines."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251009-the-liquid-air-alternative-to-fossil-fuels"
+}

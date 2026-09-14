@@ -1,0 +1,50 @@
+{
+  "title": "In Cleveland, mushrooms digest entire houses: How fungi can be used to clean up pollution",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cleveland's epidemic of abandoned houses, which number in the thousands and are riddled with lead and other toxins, has become an unlikely testing ground for mycoremediation, the use of fungi to break down pollutants. Chris Maurer, founder of Redhouse Studio, runs the Biocycler program there: demolition waste becomes substrate that mycelium digests, heavy metals end up captured in the mushrooms, and the remaining mass is compacted and heated into \"mycoblocks,\" which can be significantly stronger than concrete depending on manufacturing. Joanne Rodriguez, whose company Mycocycle diverts construction waste from landfills, notes that 11% of the world's carbon comes from materials in the built environment and anticipates reductions of close to 160,000 metric tons from her firm's work alone by 2027. Applications are multiplying: Europe's LIFE MySOIL project reduced Total Petroleum Hydrocarbons in soil by 90% across three pilot sites; in Delhi, fungi may help clean infamously polluted air; and CoRenewal applies fungal materials to post-wildfire sites along the US West Coast, testing five hotspots with results expected by early 2024. On the PFAS front, Texas A&M researchers showed in 2022 that white rot fungus can break down these \"forever chemicals\" — Susie Dai calls bioremediation more viable than energy-intensive thermal destruction at larger scales — while preliminary University of Minnesota research suggests certain species can even sever fluorine-carbon bonds, the strongest in the world. Researchers also note that cleanup could help ethnic minority communities, which studies show face disproportionate soil contamination and PFAS exposure. Yet caution remains: Jiwei Zhang warns introduced fungi might disrupt ecosystems and crowd out native species, and Dai stresses animal studies only suggest PFAS risks to growth, reproduction, thyroid, immune, and liver health. Maurer, meanwhile, has extended his work to Namibia, where he built what may be the first house made entirely of mycoremediated material.",
+  "sentences": [
+    "Cleveland's epidemic of abandoned houses, which number in the thousands and are riddled with lead and other toxins, has become an unlikely testing ground for mycoremediation, the use of fungi to break down pollutants.",
+    "Chris Maurer, founder of Redhouse Studio, runs the Biocycler program there: demolition waste becomes substrate that mycelium digests, heavy metals end up captured in the mushrooms, and the remaining mass is compacted and heated into \"mycoblocks,\" which can be significantly stronger than concrete depending on manufacturing.",
+    "Joanne Rodriguez, whose company Mycocycle diverts construction waste from landfills, notes that 11% of the world's carbon comes from materials in the built environment and anticipates reductions of close to 160,000 metric tons from her firm's work alone by 2027.",
+    "Applications are multiplying: Europe's LIFE MySOIL project reduced Total Petroleum Hydrocarbons in soil by 90% across three pilot sites; in Delhi, fungi may help clean infamously polluted air; and CoRenewal applies fungal materials to post-wildfire sites along the US West Coast, testing five hotspots with results expected by early 2024.",
+    "On the PFAS front, Texas A&M researchers showed in 2022 that white rot fungus can break down these \"forever chemicals\" — Susie Dai calls bioremediation more viable than energy-intensive thermal destruction at larger scales — while preliminary University of Minnesota research suggests certain species can even sever fluorine-carbon bonds, the strongest in the world.",
+    "Researchers also note that cleanup could help ethnic minority communities, which studies show face disproportionate soil contamination and PFAS exposure.",
+    "Yet caution remains: Jiwei Zhang warns introduced fungi might disrupt ecosystems and crowd out native species, and Dai stresses animal studies only suggest PFAS risks to growth, reproduction, thyroid, immune, and liver health.",
+    "Maurer, meanwhile, has extended his work to Namibia, where he built what may be the first house made entirely of mycoremediated material."
+  ],
+  "questions": [
+    {
+      "question": "What does Chris Maurer want to feed to fungus?",
+      "options": [
+        "Waste from old, broken houses",
+        "Dirty air from Delhi",
+        "Clean soil from Europe",
+        "Concrete blocks from new houses"
+      ],
+      "answer": "Waste from old, broken houses"
+    },
+    {
+      "question": "Why are the leftover materials from the fungus process compacted and heated?",
+      "options": [
+        "To make mycoblocks that may be stronger than concrete",
+        "To remove all pollution from Delhi's air immediately",
+        "To grow new mushrooms for corporate clients",
+        "To turn the material into ordinary household soil"
+      ],
+      "answer": "To make mycoblocks that may be stronger than concrete"
+    },
+    {
+      "question": "Which statement best captures both the potential and the remaining concerns about using fungi for environmental cleanup?",
+      "options": [
+        "Fungi could reduce pollution and waste while producing useful materials, but introduced species may disrupt ecosystems and some health evidence remains preliminary",
+        "Fungi can solve every pollution problem safely because all species behave in the same way",
+        "Fungal cleanup mainly creates stronger concrete and has no important connection to contaminated soil or chemicals",
+        "Researchers have rejected fungal cleanup because it cannot capture heavy metals or break down PFAS"
+      ],
+      "answer": "Fungi could reduce pollution and waste while producing useful materials, but introduced species may disrupt ecosystems and some health evidence remains preliminary"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240314-fungi-can-be-used-to-clean-pollution-and-combat-climate-change"
+}

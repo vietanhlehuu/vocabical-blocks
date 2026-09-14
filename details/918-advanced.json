@@ -1,0 +1,50 @@
+{
+  "title": "How we can stop antibiotic resistance",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The World Health Organization's Director-General warned the UN that the world risks sliding into a post-antibiotic era where routine infections kill again — a shift she warned would make organ transplants, joint replacements, cancer chemotherapy, and care of pre-term infants more difficult or even too dangerous to undertake. Resistance arises because bacteria mutate and share genes, even across species; researchers have found drug-resistant bacteria in seagulls in Lithuania and Argentina. The CDC estimates some 23,000 deaths a year in the US from resistant infections, and C. difficile resistance alone accounts for nearly 500,000 US infections annually and about 15,000 deaths — figures Amanda Jezek of the Infectious Diseases Society of America calls conservative. A 2015 Nature study found global antibiotic consumption jumped 30% between 2000 and 2010, and if unchecked, resistance could cause 10 million deaths worldwide by 2050, costing roughly £66 trillion. Humanity overused these drugs for decades — prescribing them freely and feeding them to livestock as growth promoters — yet no new antibiotic has reached market in almost 30 years, partly because profits are thin and any new drug would face resistance within about two years at current usage. The response is gathering pace: WHO members adopted a Global Action Plan, 95% of the world's population now lives in a country with a national plan, the G20 signed a declaration, and the FDA removed growth promotion from US antibiotic labels this January. Surveillance systems like NARMS track resistant strains, Emory University's Antibiotic Resistance Center unites scientists and clinicians, England cut prescriptions by 5.3% between 2014 and 2015, and CARB-X is distributing $48 million for early-stage drug discovery. But as Jezek cautions, even appropriate use fuels resistance — humanity can slow it, never fully stop it.",
+  "sentences": [
+    "The World Health Organization's Director-General warned the UN that the world risks sliding into a post-antibiotic era where routine infections kill again — a shift she warned would make organ transplants, joint replacements, cancer chemotherapy, and care of pre-term infants more difficult or even too dangerous to undertake.",
+    "Resistance arises because bacteria mutate and share genes, even across species; researchers have found drug-resistant bacteria in seagulls in Lithuania and Argentina.",
+    "The CDC estimates some 23,000 deaths a year in the US from resistant infections, and C. difficile resistance alone accounts for nearly 500,000 US infections annually and about 15,000 deaths — figures Amanda Jezek of the Infectious Diseases Society of America calls conservative.",
+    "A 2015 Nature study found global antibiotic consumption jumped 30% between 2000 and 2010, and if unchecked, resistance could cause 10 million deaths worldwide by 2050, costing roughly £66 trillion.",
+    "Humanity overused these drugs for decades — prescribing them freely and feeding them to livestock as growth promoters — yet no new antibiotic has reached market in almost 30 years, partly because profits are thin and any new drug would face resistance within about two years at current usage.",
+    "The response is gathering pace: WHO members adopted a Global Action Plan, 95% of the world's population now lives in a country with a national plan, the G20 signed a declaration, and the FDA removed growth promotion from US antibiotic labels this January.",
+    "Surveillance systems like NARMS track resistant strains, Emory University's Antibiotic Resistance Center unites scientists and clinicians, England cut prescriptions by 5.3% between 2014 and 2015, and CARB-X is distributing $48 million for early-stage drug discovery.",
+    "But as Jezek cautions, even appropriate use fuels resistance — humanity can slow it, never fully stop it."
+  ],
+  "questions": [
+    {
+      "question": "What is antibiotic resistance?",
+      "options": [
+        "Bacteria change so antibiotic drugs can no longer kill them",
+        "Doctors discover that antibiotics always make people sick",
+        "Farmers stop giving all medicines to their animals",
+        "Scientists create a test that finds every infection"
+      ],
+      "answer": "Bacteria change so antibiotic drugs can no longer kill them"
+    },
+    {
+      "question": "Why has the development of new antibiotics stalled, according to the summary?",
+      "options": [
+        "It costs a lot of money but brings in little profit",
+        "Bacteria have stopped changing their DNA",
+        "Governments have banned research into all new medicines",
+        "Hospitals already have enough antibiotics for every infection"
+      ],
+      "answer": "It costs a lot of money but brings in little profit"
+    },
+    {
+      "question": "What does the advanced summary imply about the long-term goal of responding to antibiotic resistance?",
+      "options": [
+        "Humanity can slow resistance down, but cannot stop it completely",
+        "Humanity can end resistance permanently by using antibiotics correctly",
+        "Resistance will disappear once one powerful new antibiotic reaches the market",
+        "Surveillance systems can prevent bacteria from sharing genes across species"
+      ],
+      "answer": "Humanity can slow resistance down, but cannot stop it completely"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170607-how-we-can-stop-antibiotic-resistance"
+}

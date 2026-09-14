@@ -1,0 +1,54 @@
+{
+  "title": "What will the next footprints on the Moon look like?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The shallow lozenge pressed into the lunar soil by Buzz Aldrin's boot remains one of the most enduring images of the Apollo era, but it is only one of hundreds left by the 12 astronauts who walked on the Moon between 1969 and 1972. With no wind or rain to erode them, those prints will last millions of years. Nasa's Artemis missions now aim to put a new generation of explorers at the Moon's South Pole, and two crew members on Artemis IV, expected to launch in 2028, will face conditions their Apollo predecessors never encountered. Unlike the relatively flat equatorial landing sites, the South Pole holds areas permanently in shadow that haven't seen sunlight for thousands of years, where temperatures can fall to 48 degrees Kelvin (-373F/-225C) or lower, while sunlit ground climbs north of 150F (65C). Since a spacewalk runs four to eight hours, boots must handle huge temperature swings. Nasa has tested designs in a cold chamber reaching -223C (-370F), and engineers considered adding \"active heating\" elements, though Fester notes a trade-off: batteries and cabling would add weight to the load astronauts carry, which matters if crews eventually help build a permanent base. Axiom Space, which revealed the overall Artemis suit design in March 2023, says its AxEMU boot uses novel fluoropolymers, insulation, and coatings that didn't exist during Apollo. Lunar dust complicates everything: the particles are sharp, abrasive, electrically charged, and notorious for gumming up Velcro and moving parts, so Axiom favors an almost seamless design using materials that resist the dust sticking. Sizing brings new challenges, too — Artemis will see the first woman walk on the Moon, so select sizes tuned with padding inserts and tightening mechanisms replace the near-uniform fits given to the all-male Apollo crews. During Apollo, astronauts strapped stiff overboots over inner shoes and abandoned them on the surface to save mass coming home; whether Artemis repeats that hasn't been decided. Prototype outsoles show chevron shapes and hiking-style treads, and Ralston hints the final tread may incorporate imagery symbolizing the return to the Moon. With the Moon set to become a staging post for exploration of the Solar System, including Mars, Fester admits feeling the weight of responsibility for what the next iconic print will look like.",
+  "sentences": [
+    "The shallow lozenge pressed into the lunar soil by Buzz Aldrin's boot remains one of the most enduring images of the Apollo era, but it is only one of hundreds left by the 12 astronauts who walked on the Moon between 1969 and 1972.",
+    "With no wind or rain to erode them, those prints will last millions of years.",
+    "Nasa's Artemis missions now aim to put a new generation of explorers at the Moon's South Pole, and two crew members on Artemis IV, expected to launch in 2028, will face conditions their Apollo predecessors never encountered.",
+    "Unlike the relatively flat equatorial landing sites, the South Pole holds areas permanently in shadow that haven't seen sunlight for thousands of years, where temperatures can fall to 48 degrees Kelvin (-373F/-225C) or lower, while sunlit ground climbs north of 150F (65C).",
+    "Since a spacewalk runs four to eight hours, boots must handle huge temperature swings.",
+    "Nasa has tested designs in a cold chamber reaching -223C (-370F), and engineers considered adding \"active heating\" elements, though Fester notes a trade-off: batteries and cabling would add weight to the load astronauts carry, which matters if crews eventually help build a permanent base.",
+    "Axiom Space, which revealed the overall Artemis suit design in March 2023, says its AxEMU boot uses novel fluoropolymers, insulation, and coatings that didn't exist during Apollo.",
+    "Lunar dust complicates everything: the particles are sharp, abrasive, electrically charged, and notorious for gumming up Velcro and moving parts, so Axiom favors an almost seamless design using materials that resist the dust sticking.",
+    "Sizing brings new challenges, too — Artemis will see the first woman walk on the Moon, so select sizes tuned with padding inserts and tightening mechanisms replace the near-uniform fits given to the all-male Apollo crews.",
+    "During Apollo, astronauts strapped stiff overboots over inner shoes and abandoned them on the surface to save mass coming home; whether Artemis repeats that hasn't been decided.",
+    "Prototype outsoles show chevron shapes and hiking-style treads, and Ralston hints the final tread may incorporate imagery symbolizing the return to the Moon.",
+    "With the Moon set to become a staging post for exploration of the Solar System, including Mars, Fester admits feeling the weight of responsibility for what the next iconic print will look like."
+  ],
+  "questions": [
+    {
+      "question": "When will two astronauts on Artemis IV walk on the Moon?",
+      "options": [
+        "In 1969",
+        "Between 1969 and 1972",
+        "In 2028",
+        "After millions of years"
+      ],
+      "answer": "In 2028"
+    },
+    {
+      "question": "Why are the footprints left by Apollo astronauts still on the Moon today?",
+      "options": [
+        "The Moon has strong winds that preserve them.",
+        "There is no wind or rain to wear them away.",
+        "Apollo astronauts returned to repair them.",
+        "The footprints are protected by moonboots left by NASA."
+      ],
+      "answer": "There is no wind or rain to wear them away."
+    },
+    {
+      "question": "What trade-off did Fester identify when considering active heating for Artemis boots?",
+      "options": [
+        "Active heating would make the boots colder but much lighter.",
+        "Batteries and cabling would add weight, which could matter for building a permanent base.",
+        "Active heating would remove the need for insulation and coatings.",
+        "The system would work only during the short Apollo missions."
+      ],
+      "answer": "Batteries and cabling would add weight, which could matter for building a permanent base."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230705-what-will-the-next-footprints-on-the-moon-look-like"
+}

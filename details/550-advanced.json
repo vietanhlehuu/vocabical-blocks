@@ -1,0 +1,54 @@
+{
+  "title": "Why the Alps are a haven for rare butterflies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The European Alps have been called a butterfly diversity hotspot, hosting more than 250 species, including threatened ones such as the apollo, hermit and damon blue, and endemics like the zephyr blue. Part of the credit goes to a varied landscape of tightly packed ecological niches; part goes to centuries of traditional land use. Unfertilized Alpine meadows grazed or mowed by farmers hold more than three times as many plant species as intensively managed ones. The large blue (Phengaris arion) shows why small changes can matter so much: it is \"as good as extinct\" in Europe's lowlands according to biologist Johanna Propstmeier, who spotted one in South Tyrol in 2021 during a monitoring project led by the University of Innsbruck. Its caterpillar must fool one specific ant, Myrmica sabuleti, into carrying it into the nest, where it feeds on ant grubs for about 10 months — a life cycle that small changes can break. Fertilizer crowds out thyme; ungrazed grass grows long, cooling the soil below what the ants tolerate. In the UK the species died out that way before being reintroduced after habitat restoration. A South Tyrol study co-authored by Elia Guariento of Eurac Research found 100 butterfly species overall, from 32 in traditional pastures down to just one in apple orchards. Yet traditional meadows are now a minority, squeezed by expanding orchards and vineyards — helped along by climate warming — while butterflies also push toward cooler heights, where there may not be enough suitable land for them. The decline mirrors broader trends: UK butterfly abundance has roughly halved since 1976, and in north Belgium 19 of 64 native species had gone extinct by the early 2000s. Guariento sees promise in EU farm subsidies paying farmers to keep old practices going, though zoologist Karel Cerny doubts traditional agriculture remains financially viable at scale. Other fixes range from avalanche-track management and volunteer shrub-clearing to citizen-science projects, plus new income models like herb farming combined with tourism.",
+  "sentences": [
+    "The European Alps have been called a butterfly diversity hotspot, hosting more than 250 species, including threatened ones such as the apollo, hermit and damon blue, and endemics like the zephyr blue.",
+    "Part of the credit goes to a varied landscape of tightly packed ecological niches; part goes to centuries of traditional land use.",
+    "Unfertilized Alpine meadows grazed or mowed by farmers hold more than three times as many plant species as intensively managed ones.",
+    "The large blue (Phengaris arion) shows why small changes can matter so much: it is \"as good as extinct\" in Europe's lowlands according to biologist Johanna Propstmeier, who spotted one in South Tyrol in 2021 during a monitoring project led by the University of Innsbruck.",
+    "Its caterpillar must fool one specific ant, Myrmica sabuleti, into carrying it into the nest, where it feeds on ant grubs for about 10 months — a life cycle that small changes can break.",
+    "Fertilizer crowds out thyme; ungrazed grass grows long, cooling the soil below what the ants tolerate.",
+    "In the UK the species died out that way before being reintroduced after habitat restoration.",
+    "A South Tyrol study co-authored by Elia Guariento of Eurac Research found 100 butterfly species overall, from 32 in traditional pastures down to just one in apple orchards.",
+    "Yet traditional meadows are now a minority, squeezed by expanding orchards and vineyards — helped along by climate warming — while butterflies also push toward cooler heights, where there may not be enough suitable land for them.",
+    "The decline mirrors broader trends: UK butterfly abundance has roughly halved since 1976, and in north Belgium 19 of 64 native species had gone extinct by the early 2000s.",
+    "Guariento sees promise in EU farm subsidies paying farmers to keep old practices going, though zoologist Karel Cerny doubts traditional agriculture remains financially viable at scale.",
+    "Other fixes range from avalanche-track management and volunteer shrub-clearing to citizen-science projects, plus new income models like herb farming combined with tourism."
+  ],
+  "questions": [
+    {
+      "question": "How do ants help the young large blue butterflies?",
+      "options": [
+        "They teach them to fly.",
+        "They raise them in their nest.",
+        "They protect them from farmers.",
+        "They feed them wild thyme."
+      ],
+      "answer": "They raise them in their nest."
+    },
+    {
+      "question": "Why is the large blue butterfly especially sensitive to changes in its habitat?",
+      "options": [
+        "It can live only in warm apple orchards.",
+        "It needs many different ant species to survive.",
+        "It depends on wild herbs and one exact ant species.",
+        "It cannot survive at high mountain elevations."
+      ],
+      "answer": "It depends on wild herbs and one exact ant species."
+    },
+    {
+      "question": "What does the contrast between traditional pastures and apple orchards, together with the large blue's life cycle, suggest about conserving Alpine butterflies?",
+      "options": [
+        "Protecting butterflies mainly requires replacing traditional meadows with intensive orchards.",
+        "Because butterflies can move to cooler heights, habitat management is no longer necessary.",
+        "A single conservation method should work everywhere, regardless of farming practices.",
+        "Maintaining traditional habitats is important because specialized relationships can make butterflies vulnerable to small environmental changes."
+      ],
+      "answer": "Maintaining traditional habitats is important because specialized relationships can make butterflies vulnerable to small environmental changes."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230404-why-the-alps-are-a-haven-for-rare-butterflies"
+}

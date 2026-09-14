@@ -1,0 +1,42 @@
+{
+  "title": "The UK's rivers are riddled with sewage pollution – new wetlands could help clean them up",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The UK has a serious sewage pollution problem. Raw sewage spilled into England's rivers and seas for 3.6 million hours in 2023, double the 1.75 million hours the year before, according to the Environment Agency. Only 14% of England's rivers meet a \"good ecological status\" standard. But even legal, treated water can cause harm. It often contains phosphates from human waste and detergents, which feed algal blooms that block sunlight and suck oxygen out of the water, killing fish. On the River Mun in Norfolk, where fish were dying, the Norfolk Rivers Trust built the Frogshall Wetland in 2014 next to a sewage treatment works. Water passes through three shallow ponds filled with plants before reaching the river. In 2024, monitoring showed the wetland removed 70-90% of phosphate and ammonia, and bird species there rose from 10 to 26. The trust built three more wetlands, and companies like Wessex and Yorkshire Water are copying the idea. Volunteers also help by mapping outfalls and testing water quality.",
+  "sentences": [
+    "The UK has a serious sewage pollution problem.",
+    "Raw sewage spilled into England's rivers and seas for 3.6 million hours in 2023, double the 1.75 million hours the year before, according to the Environment Agency.",
+    "Only 14% of England's rivers meet a \"good ecological status\" standard.",
+    "But even legal, treated water can cause harm.",
+    "It often contains phosphates from human waste and detergents, which feed algal blooms that block sunlight and suck oxygen out of the water, killing fish.",
+    "On the River Mun in Norfolk, where fish were dying, the Norfolk Rivers Trust built the Frogshall Wetland in 2014 next to a sewage treatment works.",
+    "Water passes through three shallow ponds filled with plants before reaching the river.",
+    "In 2024, monitoring showed the wetland removed 70-90% of phosphate and ammonia, and bird species there rose from 10 to 26.",
+    "The trust built three more wetlands, and companies like Wessex and Yorkshire Water are copying the idea.",
+    "Volunteers also help by mapping outfalls and testing water quality."
+  ],
+  "questions": [
+    {
+      "question": "How much of the bad chemicals did the wetland remove?",
+      "options": [
+        "10-20% of the bad chemicals",
+        "30-40% of the bad chemicals",
+        "50-60% of the bad chemicals",
+        "70-90% of the bad chemicals"
+      ],
+      "answer": "70-90% of the bad chemicals"
+    },
+    {
+      "question": "Why can legally treated water from sewage plants still harm rivers?",
+      "options": [
+        "It contains phosphates that can feed algal blooms, reducing light and oxygen.",
+        "It contains salt that makes river water too cold for fish.",
+        "It contains plants that cover the river and stop fish from swimming.",
+        "It contains clean water that washes all insects out of the river."
+      ],
+      "answer": "It contains phosphates that can feed algal blooms, reducing light and oxygen."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240704-the-wetlands-cleaning-up-the-uks-sewage-pollution"
+}

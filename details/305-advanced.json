@@ -1,0 +1,52 @@
+{
+  "title": "Fake step counts and point farms: How 'addicted' gamers are cheating a Chinese app designed to help the climate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ant Forest, a carbon-tracking game embedded in Alipay, has won international praise for turning green behavior into play: users earn \"green energy points\" for any of 54 low-carbon activities, from paperless billing to subway rides worth 52g per trip, and Ant Group claims each point represents a gram of CO2 avoided, with some 38 million tonnes of points generated. The company says a matching fund has planted at least 548 million trees and established 34 conservation areas since 2016, more than 90% of them within the government's Three-North Shelterbelt Project. Yet the BBC documented a thriving cheating economy. Sellers on Xianyu, an Alibaba-run marketplace, hawk \"monthly watering services\" for 26 yuan a month and tree certificates — one shop sold certificates for 14 trees at 45 yuan, and another account drew over 12,000 orders. Organized co-planting groups like Zhishanlin, which claims roughly 150,000 members and demands up to 1,000 points a day, openly share cheating tips. Even Li Yulan, a 64-year-old retiree, confessed to using three phones and a phone-swinging device to log over 18,000 steps, calling herself \"addicted.\" Ant Forest's head, Wang Xiaoying, says the company has blocked 26,000 accounts and identified 70 cheat plugins, but concedes misuse is hard to eliminate at the scale of 700 million players. Critics raise further doubts: researchers like Zeng Zhen argue the game deepens dependence on Alibaba's platform and suggests consumption can be offset by tree-planting, while a 2023 Eleme study found a 648% rise in cutlery-free orders came mainly from changing the default, not the points. Economist Guojun He doubts such games produce lasting change, and former players like Mei have simply drifted away. Still, management professor Qingyu Zhang believes the positive effect outweighs the negative.",
+  "sentences": [
+    "Ant Forest, a carbon-tracking game embedded in Alipay, has won international praise for turning green behavior into play: users earn \"green energy points\" for any of 54 low-carbon activities, from paperless billing to subway rides worth 52g per trip, and Ant Group claims each point represents a gram of CO2 avoided, with some 38 million tonnes of points generated.",
+    "The company says a matching fund has planted at least 548 million trees and established 34 conservation areas since 2016, more than 90% of them within the government's Three-North Shelterbelt Project.",
+    "Yet the BBC documented a thriving cheating economy.",
+    "Sellers on Xianyu, an Alibaba-run marketplace, hawk \"monthly watering services\" for 26 yuan a month and tree certificates — one shop sold certificates for 14 trees at 45 yuan, and another account drew over 12,000 orders.",
+    "Organized co-planting groups like Zhishanlin, which claims roughly 150,000 members and demands up to 1,000 points a day, openly share cheating tips.",
+    "Even Li Yulan, a 64-year-old retiree, confessed to using three phones and a phone-swinging device to log over 18,000 steps, calling herself \"addicted.\"",
+    "Ant Forest's head, Wang Xiaoying, says the company has blocked 26,000 accounts and identified 70 cheat plugins, but concedes misuse is hard to eliminate at the scale of 700 million players.",
+    "Critics raise further doubts: researchers like Zeng Zhen argue the game deepens dependence on Alibaba's platform and suggests consumption can be offset by tree-planting, while a 2023 Eleme study found a 648% rise in cutlery-free orders came mainly from changing the default, not the points.",
+    "Economist Guojun He doubts such games produce lasting change, and former players like Mei have simply drifted away.",
+    "Still, management professor Qingyu Zhang believes the positive effect outweighs the negative."
+  ],
+  "questions": [
+    {
+      "question": "What do players' green points help grow?",
+      "options": [
+        "Digital trees",
+        "Real forests directly",
+        "Payment accounts",
+        "Cheating machines"
+      ],
+      "answer": "Digital trees"
+    },
+    {
+      "question": "What did sellers on Xianyu offer for 26 yuan a month?",
+      "options": [
+        "Monthly watering services",
+        "Subway rides",
+        "Tree certificates only",
+        "Conservation areas"
+      ],
+      "answer": "Monthly watering services"
+    },
+    {
+      "question": "What did the 2023 Eleme study suggest about the 648% rise in cutlery-free orders?",
+      "options": [
+        "It came mainly from changing the default setting, not from the points.",
+        "It came entirely from players earning more green points.",
+        "It resulted from a ban on all disposable cutlery.",
+        "It showed that tree planting always creates lasting behavior change."
+      ],
+      "answer": "It came mainly from changing the default setting, not from the points."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241120-chinas-ant-forest-users-cheat-in-game-that-helps-the-climate"
+}

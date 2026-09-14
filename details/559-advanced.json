@@ -1,0 +1,56 @@
+{
+  "title": "Is SpaceX's Starship the loudest ever rocket?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Apollo astronauts left for the Moon atop Nasa's Saturn V, crowds stood more than 3.2 miles (5.1km) away, and the noise was still extraordinary: Nasa's measurements captured 204 decibels at launch. A popular myth held that the soundwaves melted concrete on the pad and set fire to grass a mile away — both false, though a jet airliner's takeoff, at 120 to 160 decibels, is considered dangerous to hearing after just 30 seconds. Last year, a Brigham Young University team calculated Saturn V at 203 decibels, closely matching those old recordings. Kent Gee, the study's lead author, put the scale in perspective: 170 decibels is like 10 aircraft engines, while 200 equals 10,000, because every 10 decibels is an order-of-magnitude increase. Whether Saturn V was the loudest ever is doubtful, at least judged by thrust. The Soviet N1 produced 45MN, and the 33 engines on SpaceX's Super Heavy booster generate more than 74MN — over twice Saturn V's 35MN. Gee's team placed microphones at eight sites around Boca Chica during Starship's fifth test flight in October 2024, when the booster also landed back on the pad for the first time. The launch exceeded 120dB more than 6.5 miles (10.5km) away, and the returning booster's sonic boom hit almost 140dB there — comparable to standing 200ft (61m) from a 747. Car alarms rang in towns up to 10 miles (16km) out. Rockets this powerful can damage themselves with their own soundwaves, which is why Nasa's engineers, including SLS chief engineer John Blevins, have long studied launch acoustics; water-filled fire trenches muffle some of the roar, and those famous boiling clouds around Shuttle launches were steam, not smoke. Blevins notes that weather matters too: under a low, cloudy sky, noise can bounce across Florida, letting people in Tampa — hours away — hear a launch. A study of the Artemis 1 launch found the SLS, which has 15% more thrust than Saturn V, was louder than models predicted: 136 decibels at 0.9 miles, 129 at 3.2 miles. Mathematician Whitney Coyle described its crackle as 40 million times greater than a bowl of Rice Krispies. Louder still may be coming: Super Heavy can reportedly produce nearly 76MN of thrust, though engineers must first explain why Starship suffered an \"unscheduled disassembly\" shortly after its maiden flight on 20 April 2023.",
+  "sentences": [
+    "When Apollo astronauts left for the Moon atop Nasa's Saturn V, crowds stood more than 3.2 miles (5.1km) away, and the noise was still extraordinary: Nasa's measurements captured 204 decibels at launch.",
+    "A popular myth held that the soundwaves melted concrete on the pad and set fire to grass a mile away — both false, though a jet airliner's takeoff, at 120 to 160 decibels, is considered dangerous to hearing after just 30 seconds.",
+    "Last year, a Brigham Young University team calculated Saturn V at 203 decibels, closely matching those old recordings.",
+    "Kent Gee, the study's lead author, put the scale in perspective: 170 decibels is like 10 aircraft engines, while 200 equals 10,000, because every 10 decibels is an order-of-magnitude increase.",
+    "Whether Saturn V was the loudest ever is doubtful, at least judged by thrust.",
+    "The Soviet N1 produced 45MN, and the 33 engines on SpaceX's Super Heavy booster generate more than 74MN — over twice Saturn V's 35MN.",
+    "Gee's team placed microphones at eight sites around Boca Chica during Starship's fifth test flight in October 2024, when the booster also landed back on the pad for the first time.",
+    "The launch exceeded 120dB more than 6.5 miles (10.5km) away, and the returning booster's sonic boom hit almost 140dB there — comparable to standing 200ft (61m) from a 747.",
+    "Car alarms rang in towns up to 10 miles (16km) out.",
+    "Rockets this powerful can damage themselves with their own soundwaves, which is why Nasa's engineers, including SLS chief engineer John Blevins, have long studied launch acoustics; water-filled fire trenches muffle some of the roar, and those famous boiling clouds around Shuttle launches were steam, not smoke.",
+    "Blevins notes that weather matters too: under a low, cloudy sky, noise can bounce across Florida, letting people in Tampa — hours away — hear a launch.",
+    "A study of the Artemis 1 launch found the SLS, which has 15% more thrust than Saturn V, was louder than models predicted: 136 decibels at 0.9 miles, 129 at 3.2 miles.",
+    "Mathematician Whitney Coyle described its crackle as 40 million times greater than a bowl of Rice Krispies.",
+    "Louder still may be coming: Super Heavy can reportedly produce nearly 76MN of thrust, though engineers must first explain why Starship suffered an \"unscheduled disassembly\" shortly after its maiden flight on 20 April 2023."
+  ],
+  "questions": [
+    {
+      "question": "What did the noise from Starship's test do?",
+      "options": [
+        "It set off car alarms up to 10 miles away.",
+        "It carried astronauts to the Moon.",
+        "It reached only 120 decibels.",
+        "It made less power than Saturn V."
+      ],
+      "answer": "It set off car alarms up to 10 miles away."
+    },
+    {
+      "question": "Why is Starship probably not the loudest rocket ever if loudness is judged by thrust?",
+      "options": [
+        "The N1 and Super Heavy produced more thrust, and sound levels do not follow thrust simply.",
+        "Saturn V produced more thrust, and sound levels always follow thrust exactly.",
+        "Starship was tested only in space, where sound cannot travel.",
+        "The N1 and Super Heavy were quieter because they had fewer engines."
+      ],
+      "answer": "The N1 and Super Heavy produced more thrust, and sound levels do not follow thrust simply."
+    },
+    {
+      "question": "What does the comparison of Saturn V’s sound measurements with the thrust of newer rockets suggest about the claim that Saturn V was the loudest rocket ever?",
+      "options": [
+        "Although Saturn V reached 204 decibels, it cannot be judged the loudest by thrust alone because newer rockets produce more thrust and sound does not simply follow thrust.",
+        "Saturn V was certainly the loudest because its 204-decibel measurement was higher than every possible rocket noise.",
+        "The newer rockets were certainly quieter because greater thrust always produces less sound.",
+        "The measurements prove that Saturn V’s sound melted concrete and set fire to grass far away."
+      ],
+      "answer": "Although Saturn V reached 204 decibels, it cannot be judged the loudest by thrust alone because newer rockets produce more thrust and sound does not simply follow thrust."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230306-just-how-loud-is-a-rocket-launch"
+}

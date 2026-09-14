@@ -1,0 +1,40 @@
+{
+  "title": "How we can stop antibiotic resistance",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Antibiotics are losing their power. Bacteria can change their DNA so the drugs no longer kill them, and they pass these changes to other bacteria. The US Centers for Disease Control and Prevention estimates that about 23,000 Americans die each year from antibiotic-resistant infections, while resistance to the drugs that treat C. difficile causes almost 500,000 infections in the US every year, leading to about 15,000 deaths. A 2015 study found global antibiotic use rose 30% between 2000 and 2010. One reason is overuse: doctors long prescribed antibiotics to anyone who asked, and farmers fed them to livestock to speed up growth. Developing new antibiotics has stalled because it costs a lot but earns little profit. Still, there's hope: WHO member states agreed on a Global Action Plan, the UN discussed the issue, and programs like CARB-X are putting $48 million into new drug research. Experts say we may only slow resistance down, not stop it completely.",
+  "sentences": [
+    "Antibiotics are losing their power.",
+    "Bacteria can change their DNA so the drugs no longer kill them, and they pass these changes to other bacteria.",
+    "The US Centers for Disease Control and Prevention estimates that about 23,000 Americans die each year from antibiotic-resistant infections, while resistance to the drugs that treat C. difficile causes almost 500,000 infections in the US every year, leading to about 15,000 deaths.",
+    "A 2015 study found global antibiotic use rose 30% between 2000 and 2010.",
+    "One reason is overuse: doctors long prescribed antibiotics to anyone who asked, and farmers fed them to livestock to speed up growth.",
+    "Developing new antibiotics has stalled because it costs a lot but earns little profit.",
+    "Still, there's hope: WHO member states agreed on a Global Action Plan, the UN discussed the issue, and programs like CARB-X are putting $48 million into new drug research.",
+    "Experts say we may only slow resistance down, not stop it completely."
+  ],
+  "questions": [
+    {
+      "question": "What is antibiotic resistance?",
+      "options": [
+        "Bacteria change so antibiotic drugs can no longer kill them",
+        "Doctors discover that antibiotics always make people sick",
+        "Farmers stop giving all medicines to their animals",
+        "Scientists create a test that finds every infection"
+      ],
+      "answer": "Bacteria change so antibiotic drugs can no longer kill them"
+    },
+    {
+      "question": "Why has the development of new antibiotics stalled, according to the summary?",
+      "options": [
+        "It costs a lot of money but brings in little profit",
+        "Bacteria have stopped changing their DNA",
+        "Governments have banned research into all new medicines",
+        "Hospitals already have enough antibiotics for every infection"
+      ],
+      "answer": "It costs a lot of money but brings in little profit"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170607-how-we-can-stop-antibiotic-resistance"
+}

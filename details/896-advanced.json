@@ -1,0 +1,57 @@
+{
+  "title": "Heatwaves: What you should try – and not try – to stay cool",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every summer, the same heatwave advice circulates, but one BBC Future investigation finds that some of the most trusted tips don't survive contact with the evidence. Consider the claim that you should always drink cold beverages. A hot drink, it turns out, may cool you faster: it warms you from within, triggering extra sweat, and evaporation carries heat away. Ollie Jay, associate professor in thermoregulatory physiology at the University of Ottawa, notes that earlier studies favoring cold drinks used rectal thermometers, so cold liquid arriving near the sensor made readings drop. When his team instead took measurements from eight thermometers placed around the body, hot drinks won. The catch: if humidity is extreme, or heavy clothing traps sweat, evaporation fails — then reach for something cold. Fans are murkier. They don't cool the air; they boost convection and sweat evaporation. Cochrane reviewers found mostly observational studies in 2012, some helpful, some suggesting that above about 35C (95F) — some studies say 37C (98.6F) — moving hot air could increase convective heat gain. In a 1999 Cincinnati heatwave, 17 people died and 10 had fans switched on, though confounders remain. Nor are the elderly alone at risk: most deaths happen within the first 24 hours, since thermoregulation strains the heart. The European heatwave of 2003 was estimated to have killed at least 30,000 people, possibly as many as 70,000; of the 15,000 who died in France, 1,321 were under 64. On windows, daytime opening backfires — shut them while it's hotter outside than in, and ventilate at night. As for beer, small studies (including one from 1985 and a Spanish trial after 40 minutes on a treadmill) suggest one or two beers hydrate better than expected, though not as well as water or sports drinks — and none measured body temperature directly, so there's no proof beer cools you. Randomized trials on fans remain impractical, leaving honest uncertainty.",
+  "sentences": [
+    "Every summer, the same heatwave advice circulates, but one BBC Future investigation finds that some of the most trusted tips don't survive contact with the evidence.",
+    "Consider the claim that you should always drink cold beverages.",
+    "A hot drink, it turns out, may cool you faster: it warms you from within, triggering extra sweat, and evaporation carries heat away.",
+    "Ollie Jay, associate professor in thermoregulatory physiology at the University of Ottawa, notes that earlier studies favoring cold drinks used rectal thermometers, so cold liquid arriving near the sensor made readings drop.",
+    "When his team instead took measurements from eight thermometers placed around the body, hot drinks won.",
+    "The catch: if humidity is extreme, or heavy clothing traps sweat, evaporation fails — then reach for something cold.",
+    "Fans are murkier.",
+    "They don't cool the air; they boost convection and sweat evaporation.",
+    "Cochrane reviewers found mostly observational studies in 2012, some helpful, some suggesting that above about 35C (95F) — some studies say 37C (98.6F) — moving hot air could increase convective heat gain.",
+    "In a 1999 Cincinnati heatwave, 17 people died and 10 had fans switched on, though confounders remain.",
+    "Nor are the elderly alone at risk: most deaths happen within the first 24 hours, since thermoregulation strains the heart.",
+    "The European heatwave of 2003 was estimated to have killed at least 30,000 people, possibly as many as 70,000; of the 15,000 who died in France, 1,321 were under 64.",
+    "On windows, daytime opening backfires — shut them while it's hotter outside than in, and ventilate at night.",
+    "As for beer, small studies (including one from 1985 and a Spanish trial after 40 minutes on a treadmill) suggest one or two beers hydrate better than expected, though not as well as water or sports drinks — and none measured body temperature directly, so there's no proof beer cools you.",
+    "Randomized trials on fans remain impractical, leaving honest uncertainty."
+  ],
+  "questions": [
+    {
+      "question": "Why can a hot drink help cool the body?",
+      "options": [
+        "It makes the body sweat, and sweat cools the body.",
+        "It makes the air outside colder.",
+        "It stops the body from losing water.",
+        "It keeps the windows closed all night."
+      ],
+      "answer": "It makes the body sweat, and sweat cools the body."
+    },
+    {
+      "question": "What did Ollie Jay's team find when they measured people with eight thermometers across the body?",
+      "options": [
+        "Hot drinks cooled people more than ice-cold drinks.",
+        "Ice-cold drinks always cooled people more than hot drinks.",
+        "Neither type of drink changed people's body temperature.",
+        "Hot drinks only worked when the air was very humid."
+      ],
+      "answer": "Hot drinks cooled people more than ice-cold drinks."
+    },
+    {
+      "question": "Which qualification best explains when the usual advice to choose a hot drink for cooling may not apply?",
+      "options": [
+        "In extreme humidity or when heavy clothing traps sweat, evaporation can fail, so something cold may be better.",
+        "Whenever a drink is hot, sweating stops and the body cannot lose heat.",
+        "Hot drinks work only for older people because younger people cannot sweat enough.",
+        "Cold drinks are always better because evaporation cannot cool the body."
+      ],
+      "answer": "In extreme humidity or when heavy clothing traps sweat, evaporation can fail, so something cold may be better."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180801-what-you-should-and-shouldnt-do-in-a-heatwave"
+}

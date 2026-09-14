@@ -1,0 +1,51 @@
+{
+  "title": "The promise of batteries that come from trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As electric vehicles multiply, the hunt is on for battery materials that don't carry the environmental baggage of today's lithium ion technology. Stora Enso, the Finnish forest giant that calls itself one of the largest private forest owners in the world, thinks it has an answer growing in its own backyard: lignin, the polymer that acts as a glue holding cellulose fibers together and makes trees stiff. Roughly 30% of a tree is lignin, and since it's rich in carbon, it can be heat-treated into an anode material — without the punishing temperatures of up to 3,000C (5,432F) required for weeks to make synthetic graphite, which Wood Mackenzie notes often relies on coal-fired power in China. The stakes are high; McKinsey projects global battery demand will jump from a few hundred additional GWh per year in 2015 to a few thousand by 2030. Stora Enso's Lignode team, led by Lauri Lehtonen, says its amorphous carbon structure gives ions more freedom to move, enabling charges in as little as eight minutes, and the company is partnering with Northvolt to manufacture batteries as early as 2025. Independent researchers lend support: Magda Titirici's group at Imperial College London found oxygen-rich defects in lignin-derived carbon mats appear to boost reactivity and shorten charging, while Wyatt Tenhaeff at the University of Rochester made self-supporting anodes needing no glue or copper collector — though he remains skeptical they offer enough cost or performance gains to displace entrenched graphite. Sustainability hinges on sourcing: Chelsea Baldino of the International Council on Clean Transportation notes that lignin taken as a pulping byproduct doesn't drive extra tree-felling, and Stora Enso says all its lignin is a side stream of pulp-making, with 100% of its wood from sustainable sources per its 2021 annual report — though Pestana cautions that if the pulp industry isn't sustainable, neither is the material. There's another frontier too: Gianmarco Griffini's team in Milan has developed a lignin-based gel polymer electrolyte for an experimental potassium battery, after earlier attempts to use lignin in solar cells fell short because its brown color absorbed light. Whether any of this proves commercially viable is still an open question.",
+  "sentences": [
+    "As electric vehicles multiply, the hunt is on for battery materials that don't carry the environmental baggage of today's lithium ion technology.",
+    "Stora Enso, the Finnish forest giant that calls itself one of the largest private forest owners in the world, thinks it has an answer growing in its own backyard: lignin, the polymer that acts as a glue holding cellulose fibers together and makes trees stiff.",
+    "Roughly 30% of a tree is lignin, and since it's rich in carbon, it can be heat-treated into an anode material — without the punishing temperatures of up to 3,000C (5,432F) required for weeks to make synthetic graphite, which Wood Mackenzie notes often relies on coal-fired power in China.",
+    "The stakes are high; McKinsey projects global battery demand will jump from a few hundred additional GWh per year in 2015 to a few thousand by 2030.",
+    "Stora Enso's Lignode team, led by Lauri Lehtonen, says its amorphous carbon structure gives ions more freedom to move, enabling charges in as little as eight minutes, and the company is partnering with Northvolt to manufacture batteries as early as 2025.",
+    "Independent researchers lend support: Magda Titirici's group at Imperial College London found oxygen-rich defects in lignin-derived carbon mats appear to boost reactivity and shorten charging, while Wyatt Tenhaeff at the University of Rochester made self-supporting anodes needing no glue or copper collector — though he remains skeptical they offer enough cost or performance gains to displace entrenched graphite.",
+    "Sustainability hinges on sourcing: Chelsea Baldino of the International Council on Clean Transportation notes that lignin taken as a pulping byproduct doesn't drive extra tree-felling, and Stora Enso says all its lignin is a side stream of pulp-making, with 100% of its wood from sustainable sources per its 2021 annual report — though Pestana cautions that if the pulp industry isn't sustainable, neither is the material.",
+    "There's another frontier too: Gianmarco Griffini's team in Milan has developed a lignin-based gel polymer electrolyte for an experimental potassium battery, after earlier attempts to use lignin in solar cells fell short because its brown color absorbed light.",
+    "Whether any of this proves commercially viable is still an open question."
+  ],
+  "questions": [
+    {
+      "question": "Where does Stora Enso get the lignin for its planned batteries?",
+      "options": [
+        "From waste paper pulp",
+        "From newly cut trees",
+        "From recycled graphite",
+        "From electric car batteries"
+      ],
+      "answer": "From waste paper pulp"
+    },
+    {
+      "question": "Why does Stora Enso say its amorphous carbon could allow batteries to charge quickly?",
+      "options": [
+        "Its structure lets ions move easily",
+        "It contains no carbon at all",
+        "It is heated for weeks at 3,000C",
+        "It replaces the battery's positive part"
+      ],
+      "answer": "Its structure lets ions move easily"
+    },
+    {
+      "question": "What qualification do experts add to Stora Enso's claim that lignin-based batteries are sustainable because they use a pulping byproduct?",
+      "options": [
+        "The pulp industry itself must also be sustainable",
+        "The batteries must use newly felled trees",
+        "The material is sustainable only if graphite is unavailable",
+        "The company has already proved the batteries are commercially viable"
+      ],
+      "answer": "The pulp industry itself must also be sustainable"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221215-the-batteries-made-from-wood"
+}

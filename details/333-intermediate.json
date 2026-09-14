@@ -1,0 +1,42 @@
+{
+  "title": "Why air pollution bamboozles pollinating bees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Air pollution does not just harm people — it also confuses bees and other pollinating insects. In 2018 and 2019, ecologist James Ryalls and his team studied black mustard plants in a field near Reading, England. Some plots received normal air, while others were surrounded by ozone and nitrogen oxides, gases that come from power plants and conventional cars. The results surprised the scientists: plots with pollution got up to 70% fewer insect visits overall, and their flowers received 90% fewer visits. And the pollution levels were actually below what US regulators consider safe. The reason seems to be smell. Polluting gases react quickly with the chemicals in floral scents, so the smells fade faster and change shape before they reach insects. In one test, only 10% of honeybees reacted to a scent plume sampled 12m (39.6ft) from its source. Pollution can also hurt memory: after exposure to diesel exhaust, 44% fewer honeybees could recall a trained scent after 72 hours. Scientists say more research is needed, especially in the Global South.",
+  "sentences": [
+    "Air pollution does not just harm people — it also confuses bees and other pollinating insects.",
+    "In 2018 and 2019, ecologist James Ryalls and his team studied black mustard plants in a field near Reading, England.",
+    "Some plots received normal air, while others were surrounded by ozone and nitrogen oxides, gases that come from power plants and conventional cars.",
+    "The results surprised the scientists: plots with pollution got up to 70% fewer insect visits overall, and their flowers received 90% fewer visits.",
+    "And the pollution levels were actually below what US regulators consider safe.",
+    "The reason seems to be smell.",
+    "Polluting gases react quickly with the chemicals in floral scents, so the smells fade faster and change shape before they reach insects.",
+    "In one test, only 10% of honeybees reacted to a scent plume sampled 12m (39.6ft) from its source.",
+    "Pollution can also hurt memory: after exposure to diesel exhaust, 44% fewer honeybees could recall a trained scent after 72 hours.",
+    "Scientists say more research is needed, especially in the Global South."
+  ],
+  "questions": [
+    {
+      "question": "What happened in the fields with dirty air?",
+      "options": [
+        "They had up to 70% fewer insect visits.",
+        "Their flowers received 90% more visits.",
+        "Bees found the flowers more easily.",
+        "The plants made more seeds and fruits."
+      ],
+      "answer": "They had up to 70% fewer insect visits."
+    },
+    {
+      "question": "Why did pollution make it harder for bees and other insects to find flowers?",
+      "options": [
+        "Polluting gases reacted with floral scent chemicals, changing the smells before they reached insects.",
+        "Pollution made the flowers stop producing any scent during the day.",
+        "The insects moved farther away because polluted fields had too many flowers.",
+        "Power plants and cars made the flowers change from yellow to darker colors."
+      ],
+      "answer": "Polluting gases reacted with floral scent chemicals, changing the smells before they reached insects."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240826-why-air-pollution-is-bad-news-for-bees"
+}

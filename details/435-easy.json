@@ -1,0 +1,34 @@
+{
+  "title": "TV channels are using AI-generated presenters to read the news. The question is, will we trust them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A company called Channel 1 wants to use AI to make TV news anchors. Its video showed many news anchors, but none of them were real people. Channel 1 is in Los Angeles. It was started by Adam Mosam and Scott Zabielski. They want to start an AI news channel on streaming TV (TV shows sent over the internet) this year. Other countries already have AI anchors. Kuwait has one named Fedha. Greece had one named Hermes in May 2023. South Korea's SBS used one named Zae-In for five months. But will people trust AI news? A survey by Ipsos found only 42% of people in the UK trust TV newsreaders. One expert says a human connection will still be very important for news programmes.",
+  "sentences": [
+    "A company called Channel 1 wants to use AI to make TV news anchors.",
+    "Its video showed many news anchors, but none of them were real people.",
+    "Channel 1 is in Los Angeles.",
+    "It was started by Adam Mosam and Scott Zabielski.",
+    "They want to start an AI news channel on streaming TV (TV shows sent over the internet) this year.",
+    "Other countries already have AI anchors.",
+    "Kuwait has one named Fedha.",
+    "Greece had one named Hermes in May 2023.",
+    "South Korea's SBS used one named Zae-In for five months.",
+    "But will people trust AI news?",
+    "A survey by Ipsos found only 42% of people in the UK trust TV newsreaders.",
+    "One expert says a human connection will still be very important for news programmes."
+  ],
+  "questions": [
+    {
+      "question": "Where is Channel 1 based?",
+      "options": [
+        "Los Angeles",
+        "Kuwait",
+        "Greece",
+        "South Korea"
+      ],
+      "answer": "Los Angeles"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240126-ai-news-anchors-why-audiences-might-find-digitally-generated-tv-presenters-hard-to-trust"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Harnessing the superpowers of the most resilient life form on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tardigrades — the eight-legged micro-animals also known as water bears or moss piglets — may be the most resilient life forms on Earth, and scientists are racing to turn their survival tricks to human use. Of the roughly 1,500 known species, many endure extremes no other animal could: radiation up to 1,000 times the lethal human dose, heating to 150C (302F), freezing to just above absolute zero, and even the vacuum of space, which many survived in 2007 aboard a satellite. Their signature move is the tun state: drying out, retracting their head and legs, and slowing their metabolism to 0.01% of normal, sometimes for decades. Since 2017, researchers have traced this toughness to tardigrade-specific intrinsically disordered proteins (TDPs), which form a gel-like web inside cells as they dry; mixing TDPs with the blood-clotting drug Factor VIII keeps it stable at room temperature, removing the need for frozen storage. A separate protein, Dsup, discovered by Takekazu Kunieda's team in 2016, wraps around DNA like a shield against radiation. At MIT, Brigham and Women's Hospital, and the University of Iowa, mice injected with messenger RNA for Dsup produced the protein themselves: radiation destroyed cancer cells while nearby healthy tissue survived, though immune-response questions remain before human trials. NASA is interested too, eyeing tardigrade chemistry to protect food and medicine on long space missions. Yet the animals have real limits — Møbjerg's research found some species die above 37C (99F) if they cannot form tuns first, hinting that climate change could threaten them and, with them, the soil ecosystems they support.",
+  "sentences": [
+    "Tardigrades — the eight-legged micro-animals also known as water bears or moss piglets — may be the most resilient life forms on Earth, and scientists are racing to turn their survival tricks to human use.",
+    "Of the roughly 1,500 known species, many endure extremes no other animal could: radiation up to 1,000 times the lethal human dose, heating to 150C (302F), freezing to just above absolute zero, and even the vacuum of space, which many survived in 2007 aboard a satellite.",
+    "Their signature move is the tun state: drying out, retracting their head and legs, and slowing their metabolism to 0.01% of normal, sometimes for decades.",
+    "Since 2017, researchers have traced this toughness to tardigrade-specific intrinsically disordered proteins (TDPs), which form a gel-like web inside cells as they dry; mixing TDPs with the blood-clotting drug Factor VIII keeps it stable at room temperature, removing the need for frozen storage.",
+    "A separate protein, Dsup, discovered by Takekazu Kunieda's team in 2016, wraps around DNA like a shield against radiation.",
+    "At MIT, Brigham and Women's Hospital, and the University of Iowa, mice injected with messenger RNA for Dsup produced the protein themselves: radiation destroyed cancer cells while nearby healthy tissue survived, though immune-response questions remain before human trials.",
+    "NASA is interested too, eyeing tardigrade chemistry to protect food and medicine on long space missions.",
+    "Yet the animals have real limits — Møbjerg's research found some species die above 37C (99F) if they cannot form tuns first, hinting that climate change could threaten them and, with them, the soil ecosystems they support."
+  ],
+  "questions": [
+    {
+      "question": "Where have tardigrades been found?",
+      "options": [
+        "Only in warm forests",
+        "On mountains, in the ocean, and in Antarctica",
+        "Only in rivers and lakes",
+        "On farms and in deserts"
+      ],
+      "answer": "On mountains, in the ocean, and in Antarctica"
+    },
+    {
+      "question": "What happens to a tardigrade's metabolism when it dries out and enters the tun state?",
+      "options": [
+        "It speeds up to twice its normal rate",
+        "It slows to 0.01% of its normal rate",
+        "It stops permanently",
+        "It changes only when the animal enters space"
+      ],
+      "answer": "It slows to 0.01% of its normal rate"
+    },
+    {
+      "question": "What is one practical result of mixing tardigrade-specific proteins (TDPs) with the blood-clotting drug Factor VIII?",
+      "options": [
+        "The drug remains stable at room temperature, so frozen storage is unnecessary",
+        "The drug becomes effective only inside tardigrades",
+        "The drug must be kept at a lower temperature than before",
+        "The drug destroys radiation-damaged DNA in every human cell"
+      ],
+      "answer": "The drug remains stable at room temperature, so frozen storage is unnecessary"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250917-harnessing-the-superpowers-of-the-most-resilient-life-form-on-earth"
+}

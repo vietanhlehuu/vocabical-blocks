@@ -1,0 +1,54 @@
+{
+  "title": "The epic quest to build a permanent Moon base",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ever since Gene Cernan left the final footstep in 1972, human presence on the Moon has amounted to little more than flags, three rovers, a dozen cameras and 96 bags of waste. Nasa's Artemis program aims to end that pattern of \"flags and footprints.\" The first uncrewed mission returned to Earth in December 2022 after almost four weeks in space; Artemis II is due to carry astronauts to lunar orbit in 2024; and during Artemis III, two astronauts will land near the lunar south pole for about a week — a sharp contrast with the 75 hours Cernan and Harrison Schmitt spent on the surface. Their SpaceX lander, based on Starship, should even offer beds, a kitchen and a toilet. Longer stays multiply the dangers, though. Aidan Cowley of Esa points to three major challenges: radiation, temperature extremes ranging from 100C to -180C, and constant micrometeorite impacts that slowly damage anything left exposed. Rather than shipping bulky habitats, he favors living off the land — a philosophy Rachel Klima of Johns Hopkins Applied Physics Lab echoes when she urges making the most of every resource brought or extracted. Cowley's Cologne team has spent a decade turning regolith into bricks with focused sunlight, solar ovens and microwaves, and sees no showstoppers. A robotic brick factory could one day encase inflatable modules or repurpose old landers. Contracts already signed with industry cover satellites to provide communications and navigation services around the Moon, while plans are only now being devised for extracting water from lunar ice and generating solar power there. China or private ventures may pursue their own plans. Merancy won't promise a village within ten years, but she expects permanent infrastructure and missions that could recur annually within the decade.",
+  "sentences": [
+    "Ever since Gene Cernan left the final footstep in 1972, human presence on the Moon has amounted to little more than flags, three rovers, a dozen cameras and 96 bags of waste.",
+    "Nasa's Artemis program aims to end that pattern of \"flags and footprints.\"",
+    "The first uncrewed mission returned to Earth in December 2022 after almost four weeks in space; Artemis II is due to carry astronauts to lunar orbit in 2024; and during Artemis III, two astronauts will land near the lunar south pole for about a week — a sharp contrast with the 75 hours Cernan and Harrison Schmitt spent on the surface.",
+    "Their SpaceX lander, based on Starship, should even offer beds, a kitchen and a toilet.",
+    "Longer stays multiply the dangers, though.",
+    "Aidan Cowley of Esa points to three major challenges: radiation, temperature extremes ranging from 100C to -180C, and constant micrometeorite impacts that slowly damage anything left exposed.",
+    "Rather than shipping bulky habitats, he favors living off the land — a philosophy Rachel Klima of Johns Hopkins Applied Physics Lab echoes when she urges making the most of every resource brought or extracted.",
+    "Cowley's Cologne team has spent a decade turning regolith into bricks with focused sunlight, solar ovens and microwaves, and sees no showstoppers.",
+    "A robotic brick factory could one day encase inflatable modules or repurpose old landers.",
+    "Contracts already signed with industry cover satellites to provide communications and navigation services around the Moon, while plans are only now being devised for extracting water from lunar ice and generating solar power there.",
+    "China or private ventures may pursue their own plans.",
+    "Merancy won't promise a village within ten years, but she expects permanent infrastructure and missions that could recur annually within the decade."
+  ],
+  "questions": [
+    {
+      "question": "When did people last walk on the Moon?",
+      "options": [
+        "In 1969",
+        "In 1972",
+        "In 2022",
+        "In the next 10 years"
+      ],
+      "answer": "In 1972"
+    },
+    {
+      "question": "How would the planned Artemis III stay near the Moon's south pole compare with the longest Apollo stay on the lunar surface?",
+      "options": [
+        "It would last around a week, compared with Apollo's 75 hours.",
+        "It would last only a few days, compared with Apollo's several weeks.",
+        "It would last around four weeks, compared with Apollo's 75 hours.",
+        "It would last around a year, compared with Apollo's few days."
+      ],
+      "answer": "It would last around a week, compared with Apollo's 75 hours."
+    },
+    {
+      "question": "What is the main reason researchers favor living off the land for a future Moon base?",
+      "options": [
+        "It would reduce the need to ship bulky habitats and other materials from Earth.",
+        "It would remove all dangers from radiation and extreme temperatures.",
+        "It would allow astronauts to avoid using robots for construction.",
+        "It would guarantee that a Moon village would be built within ten years."
+      ],
+      "answer": "It would reduce the need to ship bulky habitats and other materials from Earth."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230317-the-epic-quest-to-build-a-permanent-moon-base"
+}

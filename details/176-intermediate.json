@@ -1,0 +1,41 @@
+{
+  "title": "Why world records seem to be getting harder to beat - according to maths",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Armand \"Mondo\" Duplantis broke his 14th world record at the World Championships in Tokyo, jumping 6.3m to win his third straight world title in the pole vault. Records fall often in technical sports like this one, where better equipment and technique help athletes improve quickly. The long jump tells a different story: Mike Powell's 8.95m record from 1991 has stood ever since, suggesting the sport may have reached its peak. The women's record is even older: Galina Chistyakova jumped 7.52m back in 1988, and modern attempts haven't come close. Mathematicians call such a situation \"stationary,\" meaning average performance no longer changes. Even then, math shows records still fall, just more slowly — about five records per century in a stationary system. Scientists use the same idea for climate. By 2020, hot temperature records were being broken four times faster than expected, and the ratio reached 6.2 in 2024, while cold records fell only half as often as expected. This strongly points to a warming climate.",
+  "sentences": [
+    "Armand \"Mondo\" Duplantis broke his 14th world record at the World Championships in Tokyo, jumping 6.3m to win his third straight world title in the pole vault.",
+    "Records fall often in technical sports like this one, where better equipment and technique help athletes improve quickly.",
+    "The long jump tells a different story: Mike Powell's 8.95m record from 1991 has stood ever since, suggesting the sport may have reached its peak.",
+    "The women's record is even older: Galina Chistyakova jumped 7.52m back in 1988, and modern attempts haven't come close.",
+    "Mathematicians call such a situation \"stationary,\" meaning average performance no longer changes.",
+    "Even then, math shows records still fall, just more slowly — about five records per century in a stationary system.",
+    "Scientists use the same idea for climate.",
+    "By 2020, hot temperature records were being broken four times faster than expected, and the ratio reached 6.2 in 2024, while cold records fell only half as often as expected.",
+    "This strongly points to a warming climate."
+  ],
+  "questions": [
+    {
+      "question": "What record did Mike Powell set in 1991 that no one has beaten since then?",
+      "options": [
+        "The men's long jump record of 8.95m",
+        "The pole vault record of 6.3m",
+        "The women's long jump record of 7.52m",
+        "The record of 14 world titles"
+      ],
+      "answer": "The men's long jump record of 8.95m"
+    },
+    {
+      "question": "Why do records often fall in technical sports such as pole vault?",
+      "options": [
+        "Better equipment and technique help athletes improve quickly.",
+        "The records in these sports are usually very old.",
+        "Mathematicians change the rules after every competition.",
+        "Athletes in these sports do not need to train very much."
+      ],
+      "answer": "Better equipment and technique help athletes improve quickly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251003-the-maths-behind-world-records"
+}

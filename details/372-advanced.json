@@ -1,0 +1,53 @@
+{
+  "title": "As temperatures in India break records, ancient terracotta air coolers are helping fight extreme heat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "With India's summer heat breaking records, an old technology is getting a new life: terracotta, the baked-clay material behind the humble matka water pot. The principle is evaporative cooling — water seeps into the clay's pores and, as it escapes, pulls latent heat out of the pot, chilling what remains. Rural India has relied on it for centuries, with records stretching back more than 3,000 years to the Harappan civilization. The urgency is modern: a Delhi weather station tentatively logged 52.3C (126.1F), a record if confirmed, and between 2019 and 2023 air-conditioning demand drove average hourly power use up 28% on the hottest days. In 2014, Monish Siripurapu of CoolAnt, part of Ant Studios near New Delhi, applied that logic at architectural scale after a client's diesel generator was filling the space between two buildings with unbearable heat, causing headaches and nausea among employees. His Beehive design stacks roughly 800–900 handcrafted cones in a honeycomb around a steel frame; recycled water pumped through them cools passing air. CoolAnt has since built 35 such towers in schools, airports and public spaces, and reports temperature drops of up to 15C (27F) — though Siripurapu cautions the effect depends on wet bulb temperatures, since humid air limits evaporation. Engineering students in Maharashtra managed only a 1.5C (2.7F) drop with their prototype, while architectural firms claim reductions over 6C (10.8F). In Bengaluru, the firm A Threshold builds terracotta screens using the \"mutual shading principle\" seen in Rajasthan some 400 to 500 years ago, blocking intense midday sun while letting in light; its terracotta bricks, fired at just 600–700C (1,112 to 1,292F), have cooled buildings by 5–8C (9–14.4F). But experts flag real drawbacks: screens eat up space in crowded cities, mineral deposits clog the pores without careful maintenance, and factory-made tiles would be heavier, consume fertile soil, and require more energy for transportation. For most people, though, the simple matka still does the job.",
+  "sentences": [
+    "With India's summer heat breaking records, an old technology is getting a new life: terracotta, the baked-clay material behind the humble matka water pot.",
+    "The principle is evaporative cooling — water seeps into the clay's pores and, as it escapes, pulls latent heat out of the pot, chilling what remains.",
+    "Rural India has relied on it for centuries, with records stretching back more than 3,000 years to the Harappan civilization.",
+    "The urgency is modern: a Delhi weather station tentatively logged 52.3C (126.1F), a record if confirmed, and between 2019 and 2023 air-conditioning demand drove average hourly power use up 28% on the hottest days.",
+    "In 2014, Monish Siripurapu of CoolAnt, part of Ant Studios near New Delhi, applied that logic at architectural scale after a client's diesel generator was filling the space between two buildings with unbearable heat, causing headaches and nausea among employees.",
+    "His Beehive design stacks roughly 800–900 handcrafted cones in a honeycomb around a steel frame; recycled water pumped through them cools passing air.",
+    "CoolAnt has since built 35 such towers in schools, airports and public spaces, and reports temperature drops of up to 15C (27F) — though Siripurapu cautions the effect depends on wet bulb temperatures, since humid air limits evaporation.",
+    "Engineering students in Maharashtra managed only a 1.5C (2.7F) drop with their prototype, while architectural firms claim reductions over 6C (10.8F).",
+    "In Bengaluru, the firm A Threshold builds terracotta screens using the \"mutual shading principle\" seen in Rajasthan some 400 to 500 years ago, blocking intense midday sun while letting in light; its terracotta bricks, fired at just 600–700C (1,112 to 1,292F), have cooled buildings by 5–8C (9–14.4F).",
+    "But experts flag real drawbacks: screens eat up space in crowded cities, mineral deposits clog the pores without careful maintenance, and factory-made tiles would be heavier, consume fertile soil, and require more energy for transportation.",
+    "For most people, though, the simple matka still does the job."
+  ],
+  "questions": [
+    {
+      "question": "How does a matka keep water cool?",
+      "options": [
+        "Water evaporates through tiny holes and takes heat away.",
+        "The pot freezes the water inside it.",
+        "The pot heats the water until it becomes cooler.",
+        "The pot adds ice to the water."
+      ],
+      "answer": "Water evaporates through tiny holes and takes heat away."
+    },
+    {
+      "question": "Why did India's average hourly power use rise by 28% on very hot days from 2019 to 2023?",
+      "options": [
+        "Growing demand for air conditioning pushed it higher.",
+        "People stopped using air conditioning during heat waves.",
+        "The ancient matka method required more electricity.",
+        "Terracotta screens made buildings use more power."
+      ],
+      "answer": "Growing demand for air conditioning pushed it higher."
+    },
+    {
+      "question": "Why might CoolAnt's cooling towers produce different temperature reductions in different places, even though they use the same evaporative-cooling principle?",
+      "options": [
+        "Humidity affects evaporation, so moist air limits how much cooling can occur.",
+        "The towers work only when they are powered by diesel generators.",
+        "The cooling principle changes completely when the towers are used in schools.",
+        "The towers cool every place by exactly 15C (27F)."
+      ],
+      "answer": "Humidity affects evaporation, so moist air limits how much cooling can occur."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240530-how-ancient-knowledge-of-terracotta-is-cooling-modern-indian-buildings"
+}

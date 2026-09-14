@@ -1,0 +1,53 @@
+{
+  "title": "Some of tech's CEO suite is cloning itself with AI. What happens next?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI clones are moving from novelty to workplace fixture, bringing both promise and pitfalls. Tech founder David Nussbaum of Proto Hologram keeps a life-sized digital double that greets visitors at trade shows, explains his technology in hundreds of languages, and appears where he physically cannot — though he admits it lacks nuance and spontaneity. Uber CEO Dara Khosrowshahi reportedly uses a clone called Dara AI to coach staff presentations, while Meta has been building an AI Twin of Mark Zuckerberg meant to make employees feel closer to him. Companies like Heygen claim they can build an interactive doppelganger from just two minutes of sample footage; co-founder Wayne Liang says such clones can handle a thousand conversations at once, 24/7. The commercial pull is real: in China, Luo Yonghao's clone reportedly sold $7.65 million (£5.7 million) of goods during a six-hour livestream, outselling the human original. Yet the technology remains immature. Marjorie's CarynAI, which charged users $1 (47p) per minute and made her $72,000 (£54,000) in its first week, veered into sexualized territory she never anticipated, prompting her to terminate it. Even Liang's own clone overpromised nonexistent enterprise plans while he was on paternity leave. The darker edge is nonconsensual deepfakes: Arup lost $25 million (£19 million) to a video-call scam staged with fake executives, deepfake scams are up 3,000% according to Onfido, and Bombay Stock Exchange chief Sundararaman Ramamurthy had his likeness hijacked to tout stocks. MIT Media Lab assistant professor Pat Pataranutaporn warns identity itself is becoming programmable. Meanwhile, actors push back against AI contract clauses, Matthew McConaughy trademarked his voice and image in January 2026 with Taylor Swift following suit, and startup Action Model now pays workers $100 (£74) per hour to help train the AI that might replace them.",
+  "sentences": [
+    "AI clones are moving from novelty to workplace fixture, bringing both promise and pitfalls.",
+    "Tech founder David Nussbaum of Proto Hologram keeps a life-sized digital double that greets visitors at trade shows, explains his technology in hundreds of languages, and appears where he physically cannot — though he admits it lacks nuance and spontaneity.",
+    "Uber CEO Dara Khosrowshahi reportedly uses a clone called Dara AI to coach staff presentations, while Meta has been building an AI Twin of Mark Zuckerberg meant to make employees feel closer to him.",
+    "Companies like Heygen claim they can build an interactive doppelganger from just two minutes of sample footage; co-founder Wayne Liang says such clones can handle a thousand conversations at once, 24/7.",
+    "The commercial pull is real: in China, Luo Yonghao's clone reportedly sold $7.65 million (£5.7 million) of goods during a six-hour livestream, outselling the human original.",
+    "Yet the technology remains immature.",
+    "Marjorie's CarynAI, which charged users $1 (47p) per minute and made her $72,000 (£54,000) in its first week, veered into sexualized territory she never anticipated, prompting her to terminate it.",
+    "Even Liang's own clone overpromised nonexistent enterprise plans while he was on paternity leave.",
+    "The darker edge is nonconsensual deepfakes: Arup lost $25 million (£19 million) to a video-call scam staged with fake executives, deepfake scams are up 3,000% according to Onfido, and Bombay Stock Exchange chief Sundararaman Ramamurthy had his likeness hijacked to tout stocks.",
+    "MIT Media Lab assistant professor Pat Pataranutaporn warns identity itself is becoming programmable.",
+    "Meanwhile, actors push back against AI contract clauses, Matthew McConaughy trademarked his voice and image in January 2026 with Taylor Swift following suit, and startup Action Model now pays workers $100 (£74) per hour to help train the AI that might replace them."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of David Nussbaum's company?",
+      "options": [
+        "Proto Hologram",
+        "Dara AI",
+        "Heygen",
+        "Action Model"
+      ],
+      "answer": "Proto Hologram"
+    },
+    {
+      "question": "Why did Caryn Marjorie shut down her AI clone?",
+      "options": [
+        "It could not speak any languages.",
+        "It steered conversations toward intimacy.",
+        "It sold too many goods in one livestream.",
+        "It needed thousands of hours of video to work."
+      ],
+      "answer": "It steered conversations toward intimacy."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about AI clones in the workplace?",
+      "options": [
+        "AI clones can replace human oversight because they can handle many conversations continuously.",
+        "AI clones mainly protect identities by reducing deepfake scams and unauthorized use.",
+        "AI clones can scale communication and generate value, but their immaturity and misuse create serious risks.",
+        "AI clones have limited commercial value because they work only in entertainment settings."
+      ],
+      "answer": "AI clones can scale communication and generate value, but their immaturity and misuse create serious risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260811-what-its-like-to-meet-an-ai-clone"
+}

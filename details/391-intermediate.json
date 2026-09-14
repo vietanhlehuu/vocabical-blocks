@@ -1,0 +1,41 @@
+{
+  "title": "These are the neighbourhoods in most urgent need of trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every weekend, volunteers plant up to 50 trees in Soundview Park, a 205-acre park along the Bronx River in New York City. Across the river, the neighborhoods of Hunts Point and Longwood tell a different story. There, 94% of the roughly 160,000 residents are people of color, and up to 13,000 diesel trucks pass through daily on the way to Hunts Point Terminal Market, the largest food distribution center in the world. The air pollution is some of the worst in the city, and the area has little vegetation, so it gets extremely hot. Research from The Nature Conservancy found that planting trees in neighborhoods that historically lacked them, mostly communities of color, would pay for itself. Across the US, minority neighborhoods have 11% less tree canopy than majority-white neighborhoods. In New York City, only 17% of the city's seven million trees are in areas where mostly people of color live, and those neighborhoods warm by an average of 0.95C more in summer. New money is helping: in 2022, the Inflation Reduction Act set aside $1.5 billion for urban forestry, and in 2023 New York planted a record 13,000 saplings. But advocates warn that parks often get cut when budgets get tight.",
+  "sentences": [
+    "Every weekend, volunteers plant up to 50 trees in Soundview Park, a 205-acre park along the Bronx River in New York City.",
+    "Across the river, the neighborhoods of Hunts Point and Longwood tell a different story.",
+    "There, 94% of the roughly 160,000 residents are people of color, and up to 13,000 diesel trucks pass through daily on the way to Hunts Point Terminal Market, the largest food distribution center in the world.",
+    "The air pollution is some of the worst in the city, and the area has little vegetation, so it gets extremely hot.",
+    "Research from The Nature Conservancy found that planting trees in neighborhoods that historically lacked them, mostly communities of color, would pay for itself.",
+    "Across the US, minority neighborhoods have 11% less tree canopy than majority-white neighborhoods.",
+    "In New York City, only 17% of the city's seven million trees are in areas where mostly people of color live, and those neighborhoods warm by an average of 0.95C more in summer.",
+    "New money is helping: in 2022, the Inflation Reduction Act set aside $1.5 billion for urban forestry, and in 2023 New York planted a record 13,000 saplings.",
+    "But advocates warn that parks often get cut when budgets get tight."
+  ],
+  "questions": [
+    {
+      "question": "Where do volunteers plant trees every weekend?",
+      "options": [
+        "Soundview Park",
+        "Hunts Point Terminal Market",
+        "Longwood",
+        "The Bronx River"
+      ],
+      "answer": "Soundview Park"
+    },
+    {
+      "question": "Why does the area across the Bronx River get extremely hot?",
+      "options": [
+        "Because it has little vegetation to cool the area.",
+        "Because volunteers plant too many trees there.",
+        "Because the Bronx River is unusually warm.",
+        "Because most residents leave the area in summer."
+      ],
+      "answer": "Because it has little vegetation to cool the area."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240415-why-cities-should-plant-trees-with-racial-equity-in-mind"
+}

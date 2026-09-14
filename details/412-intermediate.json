@@ -1,0 +1,45 @@
+{
+  "title": "Methane: the tricky hunt for hidden emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new satellite called MethaneSat will soon measure methane emissions around the world. Scientists describe it as about the size of a washing machine, able to sweep across the Earth's surface like a push-broom. Methane is a powerful greenhouse gas: it drives about 30% of the heating the planet has experienced, and over 20 years it is roughly 80 times stronger than CO2, even though it breaks down in only 12 years. About 60% of methane now comes from human activities. Most attention goes to oil and gas first, because fixing leaks there is easier: fewer actors are involved, and the resources exist to do it. The energy sector produces around 37%. But agriculture is actually the largest human source, at almost 40% according to the International Energy Agency. Within farming, cattle belches and manure are the biggest contributors, and flooded rice fields add another 8%. In California, researchers found one cattle feedlot produced more methane than the state's biggest oil and gas fields. Mario Herrero, a professor at Cornell University, warns that without cutting food-system emissions, the 1.5C target cannot be met. Satellites may soon measure farm emissions too, since MethaneSat can map methane with a precision of 2 ppb. Still, there are limits: clouds hide rice paddies, small groups of animals are hard to see, and sheep may be difficult to track. Herrero says we should act anyway, even with imperfect knowledge.",
+  "sentences": [
+    "A new satellite called MethaneSat will soon measure methane emissions around the world.",
+    "Scientists describe it as about the size of a washing machine, able to sweep across the Earth's surface like a push-broom.",
+    "Methane is a powerful greenhouse gas: it drives about 30% of the heating the planet has experienced, and over 20 years it is roughly 80 times stronger than CO2, even though it breaks down in only 12 years.",
+    "About 60% of methane now comes from human activities.",
+    "Most attention goes to oil and gas first, because fixing leaks there is easier: fewer actors are involved, and the resources exist to do it.",
+    "The energy sector produces around 37%.",
+    "But agriculture is actually the largest human source, at almost 40% according to the International Energy Agency.",
+    "Within farming, cattle belches and manure are the biggest contributors, and flooded rice fields add another 8%.",
+    "In California, researchers found one cattle feedlot produced more methane than the state's biggest oil and gas fields.",
+    "Mario Herrero, a professor at Cornell University, warns that without cutting food-system emissions, the 1.5C target cannot be met.",
+    "Satellites may soon measure farm emissions too, since MethaneSat can map methane with a precision of 2 ppb.",
+    "Still, there are limits: clouds hide rice paddies, small groups of animals are hard to see, and sheep may be difficult to track.",
+    "Herrero says we should act anyway, even with imperfect knowledge."
+  ],
+  "questions": [
+    {
+      "question": "What will MethaneSat measure from space?",
+      "options": [
+        "Methane emissions",
+        "Ocean temperatures",
+        "The size of farms",
+        "The amount of oxygen in the air"
+      ],
+      "answer": "Methane emissions"
+    },
+    {
+      "question": "Why does the summary say most attention goes to oil and gas leaks first, even though agriculture produces slightly more methane?",
+      "options": [
+        "Oil and gas leaks are easier to fix because fewer actors are involved and the resources already exist.",
+        "Oil and gas are the only human sources of methane.",
+        "Agricultural methane cannot be measured by satellites.",
+        "Oil and gas produce nearly all of the world's methane."
+      ],
+      "answer": "Oil and gas leaks are easier to fix because fewer actors are involved and the resources already exist."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240306-agricultural-methane-is-a-climate-action-blind-spot"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Weather makers: How microbes living in the clouds affect our lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Clouds are floating islands of life. Trillions of bacteria, fungi, viruses, and other single-celled organisms travel through the sky, and scientists say they play a real role in weather and even in our health. People were slow to accept this idea. The French chemist Louis Pasteur showed that germs float in the air back in 1860, but many people refused to believe him. Today, researchers collect cloud samples on Puy de Dôme, a mountain in France where clouds often cover the peak. Pierre Amato's team found up to 100,000 cells in each millimeter of cloud water, including more than 28,000 species of bacteria and over 2,600 species of fungi. Some microbes actually grow inside clouds, using sunlight to feed on organic carbon — by one estimate, they break down a million tons of it worldwide every year. Certain bacteria, like Pseudomonas, are very good at helping ice form in clouds, which triggers rain. But clouds also spread something worrying: antibiotic resistance genes. Infections from resistant bacteria killed 700,000 people worldwide in 2014, rising to 1.27 million five years later. Amato's team estimates that 2.2 trillion trillion resistance genes shower down from the clouds every year.",
+  "sentences": [
+    "Clouds are floating islands of life.",
+    "Trillions of bacteria, fungi, viruses, and other single-celled organisms travel through the sky, and scientists say they play a real role in weather and even in our health.",
+    "People were slow to accept this idea.",
+    "The French chemist Louis Pasteur showed that germs float in the air back in 1860, but many people refused to believe him.",
+    "Today, researchers collect cloud samples on Puy de Dôme, a mountain in France where clouds often cover the peak.",
+    "Pierre Amato's team found up to 100,000 cells in each millimeter of cloud water, including more than 28,000 species of bacteria and over 2,600 species of fungi.",
+    "Some microbes actually grow inside clouds, using sunlight to feed on organic carbon — by one estimate, they break down a million tons of it worldwide every year.",
+    "Certain bacteria, like Pseudomonas, are very good at helping ice form in clouds, which triggers rain.",
+    "But clouds also spread something worrying: antibiotic resistance genes.",
+    "Infections from resistant bacteria killed 700,000 people worldwide in 2014, rising to 1.27 million five years later.",
+    "Amato's team estimates that 2.2 trillion trillion resistance genes shower down from the clouds every year."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in clouds?",
+      "options": [
+        "Over 28,000 kinds of bacteria",
+        "Exactly 2.2 trillion trillion fungi",
+        "No living things",
+        "Only one kind of microbe"
+      ],
+      "answer": "Over 28,000 kinds of bacteria"
+    },
+    {
+      "question": "Why can some cloud bacteria help cause rain?",
+      "options": [
+        "They help ice form in clouds, which triggers rain.",
+        "They absorb all the sunlight above the clouds.",
+        "They turn every cloud directly into falling snow.",
+        "They remove the organic carbon that stops storms."
+      ],
+      "answer": "They help ice form in clouds, which triggers rain."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250610-the-microbes-that-thrive-in-the-clouds"
+}

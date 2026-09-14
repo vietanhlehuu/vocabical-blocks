@@ -1,0 +1,51 @@
+{
+  "title": "How electric scooters are driving China's salt battery push",
+  "introduction": null,
+  "language": "en",
+  "main_content": "China has taken an early lead in bringing sodium-ion batteries to market, and it is starting with two-wheelers rather than cars. At a January 2025 event in Hangzhou, manufacturer Yadea unveiled Vespa-like mopeds priced at £300 to £500 ($400 to $660), alongside fast-charging pillars that can take a battery from 0% to 80% in 15 minutes. Sodium, extractable from sea salt, is roughly 400 times more abundant than lithium, whose refining is concentrated in China (which holds nearly 60% of global capacity) — so sodium could ease dependence on choke points in supply chains. The economics hinge on scale: some 55 million electric two-wheelers were sold in China in 2023, nearly six times all pure, hybrid and fuel-cell electric cars combined. Yadea piloted 30-second battery swaps with 150,000 couriers in Shenzhen, which aims for 50,000 charging or swapping pods by 2027. Yet sodium-ion's low energy density — at least 30% below lithium per a 2020 study — explains why sodium cars remain tiny \"microcars\" with weak sales, and analysts like Chen Shan of Rystad Energy say the cells cannot yet match lithium on price or performance in four-wheelers. Enthusiasm also cooled after lithium prices plunged from their 2022 peak. Even so, sodium batteries may be safer than lithium-ion ones, though some researchers say it is too early to be certain, and they handle sub-zero cold better; Tang Wei's team developed a liquid letting them keep over 80% of room-temperature capacity at −40C (-40F). Storage stations may be the bigger prize: China switched on its first sodium-ion storage plant in Guangxi in May 2024, holding 10 megawatt-hours, and Wood Mackenzie projects China will supply over 90% of planned global sodium capacity exceeding 500 GWh by 2033.",
+  "sentences": [
+    "China has taken an early lead in bringing sodium-ion batteries to market, and it is starting with two-wheelers rather than cars.",
+    "At a January 2025 event in Hangzhou, manufacturer Yadea unveiled Vespa-like mopeds priced at £300 to £500 ($400 to $660), alongside fast-charging pillars that can take a battery from 0% to 80% in 15 minutes.",
+    "Sodium, extractable from sea salt, is roughly 400 times more abundant than lithium, whose refining is concentrated in China (which holds nearly 60% of global capacity) — so sodium could ease dependence on choke points in supply chains.",
+    "The economics hinge on scale: some 55 million electric two-wheelers were sold in China in 2023, nearly six times all pure, hybrid and fuel-cell electric cars combined.",
+    "Yadea piloted 30-second battery swaps with 150,000 couriers in Shenzhen, which aims for 50,000 charging or swapping pods by 2027.",
+    "Yet sodium-ion's low energy density — at least 30% below lithium per a 2020 study — explains why sodium cars remain tiny \"microcars\" with weak sales, and analysts like Chen Shan of Rystad Energy say the cells cannot yet match lithium on price or performance in four-wheelers.",
+    "Enthusiasm also cooled after lithium prices plunged from their 2022 peak.",
+    "Even so, sodium batteries may be safer than lithium-ion ones, though some researchers say it is too early to be certain, and they handle sub-zero cold better; Tang Wei's team developed a liquid letting them keep over 80% of room-temperature capacity at −40C (-40F).",
+    "Storage stations may be the bigger prize: China switched on its first sodium-ion storage plant in Guangxi in May 2024, holding 10 megawatt-hours, and Wood Mackenzie projects China will supply over 90% of planned global sodium capacity exceeding 500 GWh by 2033."
+  ],
+  "questions": [
+    {
+      "question": "What can a charger do in 15 minutes?",
+      "options": [
+        "Fill a battery to 80% power.",
+        "Make a battery last 80 years.",
+        "Change a sodium battery into a lithium battery.",
+        "Charge an electric car for a long journey."
+      ],
+      "answer": "Fill a battery to 80% power."
+    },
+    {
+      "question": "Why could using sodium instead of lithium help make batteries cheaper and reduce dependence on hard-to-get minerals?",
+      "options": [
+        "Sodium is abundant and can come from sea salt.",
+        "Sodium batteries store more energy than lithium batteries.",
+        "Lithium is only found in electric cars.",
+        "Sodium batteries do not need any minerals."
+      ],
+      "answer": "Sodium is abundant and can come from sea salt."
+    },
+    {
+      "question": "Why has China focused on sodium-ion two-wheelers before cars, according to the summary?",
+      "options": [
+        "The huge two-wheeler market can provide scale, while lower energy density limits sodium batteries in cars.",
+        "Two-wheelers need more energy than cars, so sodium batteries perform better in them.",
+        "Cars are not sold in China, so manufacturers can only develop two-wheelers.",
+        "Sodium batteries already match lithium batteries on price and performance in four-wheelers."
+      ],
+      "answer": "The huge two-wheeler market can provide scale, while lower energy density limits sodium batteries in cars."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250530-how-electric-scooters-are-driving-chinas-salt-battery-push"
+}

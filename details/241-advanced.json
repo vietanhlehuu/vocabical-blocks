@@ -1,0 +1,54 @@
+{
+  "title": "A new fully charged EV battery in five minutes: Are China's swap stations the future of electric cars?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At a station near Beijing's Olympic Sports Center, a Nio owner watches a machine slide a depleted battery out from under his car and load a charged one in — five minutes, done. China runs the world's most developed battery-swap network: Nio alone has built more than 3,300 stations, and in 2023 the country added roughly 1,600 new ones, for a total of about 3,570. The idea isn't new. Better Place, founded in Israel in 2007, raised almost $1bn (£760m) before going bankrupt in 2013; Tesla announced a 90-second swap service, then dropped it over low market acceptance. China's State Grid began researching swaps around 2006, when the country had almost no EVs — even a decade later it had only 500,000, versus 16 million pure electric and six million more hybrids by 2023. Yet swaps remain mostly a commercial-vehicle play. Fast charging is advancing fast: mainstream Chinese EVs will support fast charging of 800V and above this year, one report says, and BYD says its system can deliver 400km (250 miles) of range in five minutes. Private buyers also balk at surrendering their own battery, possibly receiving an older one, and carmakers resist the unified battery standard Fitch's Jing Yang says swaps would require. One Beijing Nio owner nearly missed a meeting when no charged batteries were available. For trucks, the economics work better — with the battery separated, Lulu Xue of the World Resources Institute notes, prices approach diesel trucks, helped by subsidies like Hainan's 15% equipment subsidy. Swap stations could even double as grid-scale energy storage: a hundred of them equal a 50MW storage station, though none are used that way yet. Yihao Xie of the ICCT argues swaps may matter most in countries where EVs are still rare — India, Kenya, and elsewhere, where Gogoro has announced a $2.5bn (£1.9bn) partnership and Ample works with Stellantis.",
+  "sentences": [
+    "At a station near Beijing's Olympic Sports Center, a Nio owner watches a machine slide a depleted battery out from under his car and load a charged one in — five minutes, done.",
+    "China runs the world's most developed battery-swap network: Nio alone has built more than 3,300 stations, and in 2023 the country added roughly 1,600 new ones, for a total of about 3,570.",
+    "The idea isn't new.",
+    "Better Place, founded in Israel in 2007, raised almost $1bn (£760m) before going bankrupt in 2013; Tesla announced a 90-second swap service, then dropped it over low market acceptance.",
+    "China's State Grid began researching swaps around 2006, when the country had almost no EVs — even a decade later it had only 500,000, versus 16 million pure electric and six million more hybrids by 2023.",
+    "Yet swaps remain mostly a commercial-vehicle play.",
+    "Fast charging is advancing fast: mainstream Chinese EVs will support fast charging of 800V and above this year, one report says, and BYD says its system can deliver 400km (250 miles) of range in five minutes.",
+    "Private buyers also balk at surrendering their own battery, possibly receiving an older one, and carmakers resist the unified battery standard Fitch's Jing Yang says swaps would require.",
+    "One Beijing Nio owner nearly missed a meeting when no charged batteries were available.",
+    "For trucks, the economics work better — with the battery separated, Lulu Xue of the World Resources Institute notes, prices approach diesel trucks, helped by subsidies like Hainan's 15% equipment subsidy.",
+    "Swap stations could even double as grid-scale energy storage: a hundred of them equal a 50MW storage station, though none are used that way yet.",
+    "Yihao Xie of the ICCT argues swaps may matter most in countries where EVs are still rare — India, Kenya, and elsewhere, where Gogoro has announced a $2.5bn (£1.9bn) partnership and Ample works with Stellantis."
+  ],
+  "questions": [
+    {
+      "question": "About how long can it take to replace an electric car's empty battery at a swap station in China?",
+      "options": [
+        "About five minutes",
+        "About fifteen minutes",
+        "About one hour",
+        "About one day"
+      ],
+      "answer": "About five minutes"
+    },
+    {
+      "question": "Why are battery swaps most common for taxis and heavy trucks, according to the intermediate summary?",
+      "options": [
+        "Their fixed routes make the service easy to plan",
+        "They do not need batteries to travel very far",
+        "They can always receive the newest battery",
+        "Their drivers never use fast charging"
+      ],
+      "answer": "Their fixed routes make the service easy to plan"
+    },
+    {
+      "question": "What additional use could swap stations have in the future, although the advanced summary says that none are used this way yet?",
+      "options": [
+        "They could store energy for the electricity grid",
+        "They could manufacture electric cars on site",
+        "They could guarantee every driver a new battery",
+        "They could replace all public charging stations"
+      ],
+      "answer": "They could store energy for the electricity grid"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250506-are-chinas-swap-stations-the-future-of-electric-cars"
+}

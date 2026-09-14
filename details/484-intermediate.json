@@ -1,0 +1,44 @@
+{
+  "title": "Could we find alien life via its pollution?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Alien civilizations might one day give themselves away through their own pollution, some scientists believe. About ten years ago, a colleague asked Gonzalo González Abad, an atmospheric scientist at the Harvard-Smithsonian Center for Astrophysics, how he would look for an advanced civilization far from Earth. His answer was CFCs - gases once used in fridges and aerosol cans that damaged Earth's ozone layer. Nature doesn't make them, and they can stay in a planet's atmosphere for tens of thousands of years. In a 2014 paper, researchers calculated that the James Webb Space Telescope, which became operational in 2022, might detect CFCs if a distant planet had about 10 times the concentration found on Earth, especially if it orbited a small white dwarf star. Scientists also study nitrogen dioxide, or NO2, which mostly comes from industrial activity. On Earth, about 65% of it comes from cars, ships, planes and power plants. Unlike CFCs, NO2 doesn't last long, but its levels rise and fall with industrial activity. During Covid-19 lockdowns, ground measurements showed NO2 dropped by around 30% in some countries with strict rules. Other possible clues include waste heat, the flashes of nuclear war, or clouds of space debris. There is a caveat: all proposed technosignatures so far come from human pollution, so Andrew Siemion of the Seti Institute warns we shouldn't assume aliens are like us. New telescopes, including one in Chile due in 2028 and Nasa's Luvoir planned for the 2030s, could improve the search.",
+  "sentences": [
+    "Alien civilizations might one day give themselves away through their own pollution, some scientists believe.",
+    "About ten years ago, a colleague asked Gonzalo González Abad, an atmospheric scientist at the Harvard-Smithsonian Center for Astrophysics, how he would look for an advanced civilization far from Earth.",
+    "His answer was CFCs - gases once used in fridges and aerosol cans that damaged Earth's ozone layer.",
+    "Nature doesn't make them, and they can stay in a planet's atmosphere for tens of thousands of years.",
+    "In a 2014 paper, researchers calculated that the James Webb Space Telescope, which became operational in 2022, might detect CFCs if a distant planet had about 10 times the concentration found on Earth, especially if it orbited a small white dwarf star.",
+    "Scientists also study nitrogen dioxide, or NO2, which mostly comes from industrial activity.",
+    "On Earth, about 65% of it comes from cars, ships, planes and power plants.",
+    "Unlike CFCs, NO2 doesn't last long, but its levels rise and fall with industrial activity.",
+    "During Covid-19 lockdowns, ground measurements showed NO2 dropped by around 30% in some countries with strict rules.",
+    "Other possible clues include waste heat, the flashes of nuclear war, or clouds of space debris.",
+    "There is a caveat: all proposed technosignatures so far come from human pollution, so Andrew Siemion of the Seti Institute warns we shouldn't assume aliens are like us.",
+    "New telescopes, including one in Chile due in 2028 and Nasa's Luvoir planned for the 2030s, could improve the search."
+  ],
+  "questions": [
+    {
+      "question": "Which gas, once used in fridges and spray cans, might scientists look for as a sign of alien pollution?",
+      "options": [
+        "CFCs",
+        "NO2",
+        "Oxygen",
+        "Water vapor"
+      ],
+      "answer": "CFCs"
+    },
+    {
+      "question": "Why could CFCs be useful signs of pollution from a distant alien civilization?",
+      "options": [
+        "They persist for a very long time and are not made by nature.",
+        "They are produced naturally by every planet's atmosphere.",
+        "They disappear quickly when industrial activity increases.",
+        "They are the main gases released by lightning and wildfires."
+      ],
+      "answer": "They persist for a very long time and are not made by nature."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231023-could-we-find-alien-life-via-their-pollution"
+}

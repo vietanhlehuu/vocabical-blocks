@@ -1,0 +1,34 @@
+{
+  "title": "The super-clocks that define what time it is",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A lab in London has very important clocks called hydrogen masers. They are atomic clocks (clocks that use atoms). About 400 of these clocks are around the world. They help everyone agree on the same time. Long ago, every town kept its own time. In the 1800s, the US had hundreds of different time standards. Two trains crashed head-on in New England because one watch was wrong. 14 people died. After that, the world started using one shared time from Greenwich in London. Earth does not spin perfectly. So scientists built better clocks that keep time with atoms. A group in Paris mixes all the clock readings into one official time.",
+  "sentences": [
+    "A lab in London has very important clocks called hydrogen masers.",
+    "They are atomic clocks (clocks that use atoms).",
+    "About 400 of these clocks are around the world.",
+    "They help everyone agree on the same time.",
+    "Long ago, every town kept its own time.",
+    "In the 1800s, the US had hundreds of different time standards.",
+    "Two trains crashed head-on in New England because one watch was wrong.",
+    "14 people died.",
+    "After that, the world started using one shared time from Greenwich in London.",
+    "Earth does not spin perfectly.",
+    "So scientists built better clocks that keep time with atoms.",
+    "A group in Paris mixes all the clock readings into one official time."
+  ],
+  "questions": [
+    {
+      "question": "What do hydrogen masers help people agree on?",
+      "options": [
+        "The same time",
+        "The number of trains",
+        "The speed of Earth's rotation",
+        "The location of every laboratory"
+      ],
+      "answer": "The same time"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20220721-the-super-clocks-that-define-what-time-it-is"
+}

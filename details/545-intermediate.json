@@ -1,0 +1,44 @@
+{
+  "title": "How an objective measure of pain could counter bias in medicine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "How much does it hurt? That question sounds simple, but medicine still has no good way to answer it. Today, doctors depend on patients describing their own pain, often using a scale from 0 to 10 or a chart of smiley faces. Carl Saab, who leads a pain research team at Cleveland Clinic in Ohio, says measuring pain accurately is the first step in treating it. Without an objective test, bias creeps into decisions. One 2016 study found that 50% of white medical students and residents in the US held false ideas about black people and pain. Black patients in the US are 40% less likely to have their pain treated than white patients, and Hispanic patients are 25% less likely. Gender matters too: in one study of 981 people, women coming to emergency care with pain waited 33% longer than men and were less likely to get any pain relief. Researchers are hunting for \"biomarkers\" — measurable signs in the body linked to pain. A team in Indiana developed a blood test that finds genes switched on by pain, while Saab's team found theta brain waves rise during pain and fall after painkillers. A Stanford group built an algorithm that searches knee X-rays for damage doctors might miss, which could help underserved patients get surgery more fairly. These tools need more work before clinics can use them.",
+  "sentences": [
+    "How much does it hurt?",
+    "That question sounds simple, but medicine still has no good way to answer it.",
+    "Today, doctors depend on patients describing their own pain, often using a scale from 0 to 10 or a chart of smiley faces.",
+    "Carl Saab, who leads a pain research team at Cleveland Clinic in Ohio, says measuring pain accurately is the first step in treating it.",
+    "Without an objective test, bias creeps into decisions.",
+    "One 2016 study found that 50% of white medical students and residents in the US held false ideas about black people and pain.",
+    "Black patients in the US are 40% less likely to have their pain treated than white patients, and Hispanic patients are 25% less likely.",
+    "Gender matters too: in one study of 981 people, women coming to emergency care with pain waited 33% longer than men and were less likely to get any pain relief.",
+    "Researchers are hunting for \"biomarkers\" — measurable signs in the body linked to pain.",
+    "A team in Indiana developed a blood test that finds genes switched on by pain, while Saab's team found theta brain waves rise during pain and fall after painkillers.",
+    "A Stanford group built an algorithm that searches knee X-rays for damage doctors might miss, which could help underserved patients get surgery more fairly.",
+    "These tools need more work before clinics can use them."
+  ],
+  "questions": [
+    {
+      "question": "In the US, which group is 40% less likely than white patients to have their pain treated?",
+      "options": [
+        "Black patients",
+        "Hispanic patients",
+        "Women",
+        "Children"
+      ],
+      "answer": "Black patients"
+    },
+    {
+      "question": "Why do researchers want to develop biomarkers and other objective tools for measuring pain?",
+      "options": [
+        "Because doctors' decisions can be affected by bias when there is no objective test",
+        "Because patients are not allowed to describe their own pain in clinics",
+        "Because blood tests can already measure pain perfectly in every patient",
+        "Because pain medicine is only needed for people with knee injuries"
+      ],
+      "answer": "Because doctors' decisions can be affected by bias when there is no objective test"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230414-the-search-for-an-objective-measure-of-pain"
+}

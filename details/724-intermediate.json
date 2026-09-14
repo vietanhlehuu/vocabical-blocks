@@ -1,0 +1,42 @@
+{
+  "title": "The mystery of how big our Universe really is",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Universe has been growing since the Big Bang, but scientists still don't know exactly how big or how old it is. The farthest visible parts are around 46 billion light years away, and the Universe began an estimated 13.8 billion years ago. To measure its growth, astronomers use a number called the Hubble Constant, which shows how fast the Universe is expanding today. Edwin Hubble first measured it in 1929 and got a value of 500km/s/Mpc. Today's estimates fall between 67 and 74 km/s/Mpc, but here is the trouble: different methods give different answers. Measuring nearby galaxies gives a higher value, while studying the cosmic microwave background — the first light after the Big Bang — gives a lower one. ESA's Planck satellite measured 67.4km/s/Mpc, about 9% less than the local measurements. Wendy Freedman of the University of Chicago used special stars called Cepheid variables and got 72km/s/Mpc in 2001; later teams got 74 and 73. If the local numbers are right, the Universe may be expanding faster than the Standard Model of Cosmology allows, which could mean that model needs updating. Freedman thinks scientists will solve this mystery within a few years.",
+  "sentences": [
+    "The Universe has been growing since the Big Bang, but scientists still don't know exactly how big or how old it is.",
+    "The farthest visible parts are around 46 billion light years away, and the Universe began an estimated 13.8 billion years ago.",
+    "To measure its growth, astronomers use a number called the Hubble Constant, which shows how fast the Universe is expanding today.",
+    "Edwin Hubble first measured it in 1929 and got a value of 500km/s/Mpc.",
+    "Today's estimates fall between 67 and 74 km/s/Mpc, but here is the trouble: different methods give different answers.",
+    "Measuring nearby galaxies gives a higher value, while studying the cosmic microwave background — the first light after the Big Bang — gives a lower one.",
+    "ESA's Planck satellite measured 67.4km/s/Mpc, about 9% less than the local measurements.",
+    "Wendy Freedman of the University of Chicago used special stars called Cepheid variables and got 72km/s/Mpc in 2001; later teams got 74 and 73.",
+    "If the local numbers are right, the Universe may be expanding faster than the Standard Model of Cosmology allows, which could mean that model needs updating.",
+    "Freedman thinks scientists will solve this mystery within a few years."
+  ],
+  "questions": [
+    {
+      "question": "What does the Hubble Constant measure?",
+      "options": [
+        "How fast the Universe is expanding",
+        "How old the Universe is",
+        "How far the visible Universe reaches",
+        "How bright the stars are"
+      ],
+      "answer": "How fast the Universe is expanding"
+    },
+    {
+      "question": "Why do scientists currently get different values for the Hubble Constant?",
+      "options": [
+        "Different measurement methods give different answers",
+        "The Universe expands at different speeds every day",
+        "The farthest visible regions are at different distances",
+        "Scientists use different names for the same measurement"
+      ],
+      "answer": "Different measurement methods give different answers"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210326-the-mystery-of-our-expanding-universe"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Your old phone is full of untapped precious metals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every smartphone is essentially a pocket-sized vault: a typical iPhone is estimated to contain around 0.034g of gold, 0.34g of silver, 0.015g of palladium, and under one-thousandth of a gram of platinum, along with 25g of aluminum and roughly 15g of copper — plus hard-to-extract rare earth elements like yttrium, neodymium, and terbium. Individually these are trivial amounts, but with more than two billion smartphone users worldwide, scale changes everything. A metric ton of iPhones yields 300 times more gold than a ton of gold ore and 6.5 times more silver than a ton of silver ore; one million handsets could deliver nearly 16 metric tons of copper, 350kg of silver, 34kg of gold, and 15kg of palladium. Yet users upgrade roughly every 11 months, and barely 10% of discarded phones get recycled. Much e-waste is exported to countries like China, where poorly paid workers and children dismantle devices with dangerous chemicals. Guiyu, a town in southeastern China, has become the world's largest e-waste site, its residents suffering health problems as mercury, arsenic, chromium, and lead pollute soil, rivers, and air. Even domestic recycling relies on costly industrial smelting. Materials scientist Veena Sahajwalla of the University of New South Wales proposes \"micro-factories\" — shipping-container-sized operations for every community — where high-voltage currents smash phones apart, robotic arms feed circuit boards into a precisely controlled furnace, and toxic leftovers are incinerated safely, all while keeping human hands away from the nastiest materials. Sahajwalla, who will present at BBC Future's World Changing Ideas Summit in Sydney in November, sees this as the way forward: the thinking goes that changing consumer habits is probably the least viable option — which is exactly why recovering what we already have matters so much.",
+  "sentences": [
+    "Every smartphone is essentially a pocket-sized vault: a typical iPhone is estimated to contain around 0.034g of gold, 0.34g of silver, 0.015g of palladium, and under one-thousandth of a gram of platinum, along with 25g of aluminum and roughly 15g of copper — plus hard-to-extract rare earth elements like yttrium, neodymium, and terbium.",
+    "Individually these are trivial amounts, but with more than two billion smartphone users worldwide, scale changes everything.",
+    "A metric ton of iPhones yields 300 times more gold than a ton of gold ore and 6.5 times more silver than a ton of silver ore; one million handsets could deliver nearly 16 metric tons of copper, 350kg of silver, 34kg of gold, and 15kg of palladium.",
+    "Yet users upgrade roughly every 11 months, and barely 10% of discarded phones get recycled.",
+    "Much e-waste is exported to countries like China, where poorly paid workers and children dismantle devices with dangerous chemicals.",
+    "Guiyu, a town in southeastern China, has become the world's largest e-waste site, its residents suffering health problems as mercury, arsenic, chromium, and lead pollute soil, rivers, and air.",
+    "Even domestic recycling relies on costly industrial smelting.",
+    "Materials scientist Veena Sahajwalla of the University of New South Wales proposes \"micro-factories\" — shipping-container-sized operations for every community — where high-voltage currents smash phones apart, robotic arms feed circuit boards into a precisely controlled furnace, and toxic leftovers are incinerated safely, all while keeping human hands away from the nastiest materials.",
+    "Sahajwalla, who will present at BBC Future's World Changing Ideas Summit in Sydney in November, sees this as the way forward: the thinking goes that changing consumer habits is probably the least viable option — which is exactly why recovering what we already have matters so much."
+  ],
+  "questions": [
+    {
+      "question": "What does Veena Sahajwalla want to build?",
+      "options": [
+        "Small factories that safely recover metals from old phones",
+        "A new phone every 11 months",
+        "A shipping company for e-waste",
+        "A factory that makes more aluminum"
+      ],
+      "answer": "Small factories that safely recover metals from old phones"
+    },
+    {
+      "question": "Why can the small amounts of precious metals in individual smartphones become valuable when considered across all smartphones?",
+      "options": [
+        "Because more than two billion smartphones make the total amount add up quickly",
+        "Because each smartphone contains a full kilogram of gold",
+        "Because users keep their phones for many years before replacing them",
+        "Because recycling centers add precious metals to old phones"
+      ],
+      "answer": "Because more than two billion smartphones make the total amount add up quickly"
+    },
+    {
+      "question": "What does Sahajwalla's proposal imply about the relationship between changing consumer behavior and recovering metals from discarded phones?",
+      "options": [
+        "Since changing consumer habits may be the least viable option, recovering existing metals becomes especially important",
+        "Changing consumer habits is unnecessary because discarded phones contain no valuable materials",
+        "Recovering metals will work only if consumers replace their phones more often",
+        "Consumer behavior is more important than any safe method for processing e-waste"
+      ],
+      "answer": "Since changing consumer habits may be the least viable option, recovering existing metals becomes especially important"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20161017-your-old-phone-is-full-of-precious-metals"
+}

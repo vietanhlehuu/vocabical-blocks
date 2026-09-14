@@ -1,0 +1,55 @@
+{
+  "title": "Mercury: The planet that shouldn't exist",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mercury has baffled astronomers for decades because it defies much of what we know about planet formation — as far as scientists can tell, it shouldn't exist. The planet is 20 times less massive than Earth and barely wider than Australia, yet it's the second denseest world in the Solar System after Earth, with a metallic core accounting for about 85% of its radius. Orbiting just 36 million miles (60 million km) from the Sun, its days reach 430C (800F) while nights plunge to -180C (-290F) — yet Nasa's Messenger mission, which orbited between 2011 and 2015, found volatile elements like potassium and radioactive thorium that should have boiled away ages ago, plus water ice hiding in shadowed polar craters. The leading idea is that proto-Mercury was once nearly the size of Mars and a giant collision stripped off its rocky mantle. But such an impact would require speeds above 224,000mph (100km/s), which most researchers consider unlikely since early Solar System objects moved in similar directions, like cars on a roundabout. Other scenarios cast Mercury as the hit-and-run impactor rather than the victim, or have it form from iron-rich material close to the young Sun, or imagine the inner planets migrating outward and leaving low-mass Mercury behind. None quite explains everything. Complicating matters, \"Super Mercuries\" — larger iron-rich exoplanets — may make up perhaps 10 to 20% of all planets out there, and nobody knows how they form either. BepiColombo, a joint European and Japanese mission launched in 2018, enters orbit in November 2026 after a thruster problem delayed its journey. Its two spacecraft will map the surface composition, study gravity and the weak magnetic field, and search for evidence of an ancient magma ocean left behind if a stripping impact occurred. Early flyby images showed cratered ground, ancient lava flows from about 3.7 billion years ago, and wrinkles revealing that the planet has contracted dramatically as it cooled. Scientists also want to know why the surface is so dark — possibly a layer of graphite — and dream of samples one day. Meanwhile, Camille Cartier's team is studying meteorites called aubrites, collected from about 20 different specimens, that might be pieces of proto-Mercury, though Alessandro Morbidelli calls that idea \"wild speculation\".",
+  "sentences": [
+    "Mercury has baffled astronomers for decades because it defies much of what we know about planet formation — as far as scientists can tell, it shouldn't exist.",
+    "The planet is 20 times less massive than Earth and barely wider than Australia, yet it's the second denseest world in the Solar System after Earth, with a metallic core accounting for about 85% of its radius.",
+    "Orbiting just 36 million miles (60 million km) from the Sun, its days reach 430C (800F) while nights plunge to -180C (-290F) — yet Nasa's Messenger mission, which orbited between 2011 and 2015, found volatile elements like potassium and radioactive thorium that should have boiled away ages ago, plus water ice hiding in shadowed polar craters.",
+    "The leading idea is that proto-Mercury was once nearly the size of Mars and a giant collision stripped off its rocky mantle.",
+    "But such an impact would require speeds above 224,000mph (100km/s), which most researchers consider unlikely since early Solar System objects moved in similar directions, like cars on a roundabout.",
+    "Other scenarios cast Mercury as the hit-and-run impactor rather than the victim, or have it form from iron-rich material close to the young Sun, or imagine the inner planets migrating outward and leaving low-mass Mercury behind.",
+    "None quite explains everything.",
+    "Complicating matters, \"Super Mercuries\" — larger iron-rich exoplanets — may make up perhaps 10 to 20% of all planets out there, and nobody knows how they form either.",
+    "BepiColombo, a joint European and Japanese mission launched in 2018, enters orbit in November 2026 after a thruster problem delayed its journey.",
+    "Its two spacecraft will map the surface composition, study gravity and the weak magnetic field, and search for evidence of an ancient magma ocean left behind if a stripping impact occurred.",
+    "Early flyby images showed cratered ground, ancient lava flows from about 3.7 billion years ago, and wrinkles revealing that the planet has contracted dramatically as it cooled.",
+    "Scientists also want to know why the surface is so dark — possibly a layer of graphite — and dream of samples one day.",
+    "Meanwhile, Camille Cartier's team is studying meteorites called aubrites, collected from about 20 different specimens, that might be pieces of proto-Mercury, though Alessandro Morbidelli calls that idea \"wild speculation\"."
+  ],
+  "questions": [
+    {
+      "question": "When will BepiColombo arrive at Mercury?",
+      "options": [
+        "In 2011",
+        "In 2018",
+        "In November 2026",
+        "In 2028"
+      ],
+      "answer": "In November 2026"
+    },
+    {
+      "question": "Why did the discovery of potassium on Mercury's surface make the planet seem even stranger?",
+      "options": [
+        "Potassium is the heaviest material on Mercury.",
+        "It should have boiled away near the Sun long ago.",
+        "It makes Mercury much larger than Earth.",
+        "It keeps Mercury's nights very hot."
+      ],
+      "answer": "It should have boiled away near the Sun long ago."
+    },
+    {
+      "question": "According to the advanced summary, why do most researchers consider the giant-collision explanation for Mercury's formation unlikely?",
+      "options": [
+        "Mercury has no metal core to support the idea.",
+        "The collision would have happened far from the young Sun.",
+        "The impact could not have removed Mercury's rocky mantle.",
+        "The required impact speed was extremely high, while early Solar System objects moved in similar directions."
+      ],
+      "answer": "The required impact speed was extremely high, while early Solar System objects moved in similar directions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251223-mercury-the-planet-that-shouldnt-exist"
+}

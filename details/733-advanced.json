@@ -1,0 +1,55 @@
+{
+  "title": "The moments that could have accidentally ended humanity",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Twice in the past century, tiny groups of people held the fate of the species in their hands and accepted a small-but-real chance of ending everything. Before Apollo 11 returned from the Moon, Nasa weighed \"back contamination\": the fear that returning astronauts or probes might bring back alien life that could outcompete Earth organisms, or worse. Few thought the Moon harbored life, but one influential scientist argued that even if it was sure to 99% that Apollo 11 would not bring back lunar organisms, \"that 1% of uncertainty is too large to be complacent about.\" Under pressure from the US Public Health Service, which could have refused the astronauts border entry, Nasa installed a costly quarantine facility aboard the Pacific recovery ship plus three weeks of isolation. Yet there was a gap, according to Duke University law scholar Jonathan Wiener: worried about the men sweltering in the stuffy capsule, officials opened the hatch at sea, letting its air flood into the ocean. No deadly life came back — but the decision had favored short-term comfort over a catastrophic worst case. The parallel with nuclear weapons is starker. Manhattan Project scientists calculated that the heat of the first fission explosion might trigger runaway fusion, igniting the atmosphere and burning away the oceans. Later work suggested that was most likely impossible, yet the team re-checked until Trinity — 05:29 on 16 July 1945 — and proceeded with no sign the calculations were peer-reviewed by a disinterested party or that any elected representative, let alone other governments, was told. Toby Ord of Oxford University marks that moment as the start of an era of self-destruction, noting that in 1954 scientists got another calculation staggeringly wrong: they expected a 6 megatonne explosion and got 15. He estimates 20th-century extinction risk at around one in 100, and puts this century's at roughly one in six — \"Russian roulette\" — now that nuclear arsenals are large and powerful enough, carbon emissions skyrocket, AI emerges, and viruses can be engineered deadlier. Wiener calls our failure to grasp such rare catastrophes \"tragedies of the uncommons\": they're unavailable to memory, large death tolls numb us, and there's no accountability if the world ends. As Eliezer Yudkowsky wrote, if Earth is destroyed, it will probably be by mistake.",
+  "sentences": [
+    "Twice in the past century, tiny groups of people held the fate of the species in their hands and accepted a small-but-real chance of ending everything.",
+    "Before Apollo 11 returned from the Moon, Nasa weighed \"back contamination\": the fear that returning astronauts or probes might bring back alien life that could outcompete Earth organisms, or worse.",
+    "Few thought the Moon harbored life, but one influential scientist argued that even if it was sure to 99% that Apollo 11 would not bring back lunar organisms, \"that 1% of uncertainty is too large to be complacent about.\"",
+    "Under pressure from the US Public Health Service, which could have refused the astronauts border entry, Nasa installed a costly quarantine facility aboard the Pacific recovery ship plus three weeks of isolation.",
+    "Yet there was a gap, according to Duke University law scholar Jonathan Wiener: worried about the men sweltering in the stuffy capsule, officials opened the hatch at sea, letting its air flood into the ocean.",
+    "No deadly life came back — but the decision had favored short-term comfort over a catastrophic worst case.",
+    "The parallel with nuclear weapons is starker.",
+    "Manhattan Project scientists calculated that the heat of the first fission explosion might trigger runaway fusion, igniting the atmosphere and burning away the oceans.",
+    "Later work suggested that was most likely impossible, yet the team re-checked until Trinity — 05:29 on 16 July 1945 — and proceeded with no sign the calculations were peer-reviewed by a disinterested party or that any elected representative, let alone other governments, was told.",
+    "Toby Ord of Oxford University marks that moment as the start of an era of self-destruction, noting that in 1954 scientists got another calculation staggeringly wrong: they expected a 6 megatonne explosion and got 15.",
+    "He estimates 20th-century extinction risk at around one in 100, and puts this century's at roughly one in six — \"Russian roulette\" — now that nuclear arsenals are large and powerful enough, carbon emissions skyrocket, AI emerges, and viruses can be engineered deadlier.",
+    "Wiener calls our failure to grasp such rare catastrophes \"tragedies of the uncommons\": they're unavailable to memory, large death tolls numb us, and there's no accountability if the world ends.",
+    "As Eliezer Yudkowsky wrote, if Earth is destroyed, it will probably be by mistake."
+  ],
+  "questions": [
+    {
+      "question": "What happened when Nasa opened the astronauts' capsule door?",
+      "options": [
+        "Air rushed out into the sea.",
+        "Dangerous life came back to Earth.",
+        "The capsule landed on the Moon again.",
+        "The astronauts stayed inside for three weeks."
+      ],
+      "answer": "Air rushed out into the sea."
+    },
+    {
+      "question": "Why did officials agree to quarantine the Apollo 11 astronauts even though one scientist was 99% sure they had not brought back lunar organisms?",
+      "options": [
+        "The remaining 1% uncertainty was considered too large to ignore.",
+        "The astronauts had already shown signs of a serious illness.",
+        "Nasa wanted to test whether the Moon's air could harm Earth.",
+        "The recovery ship could not return to shore for three weeks."
+      ],
+      "answer": "The remaining 1% uncertainty was considered too large to ignore."
+    },
+    {
+      "question": "What important similarity between the Apollo hatch decision and the Trinity test is emphasized by the advanced summary?",
+      "options": [
+        "Both involved small groups accepting a real, potentially catastrophic risk with consequences for humanity.",
+        "Both were carefully approved by elected representatives from many governments.",
+        "Both risks were proven impossible before the decisions were made.",
+        "Both decisions were mainly attempts to protect people from ordinary short-term discomfort."
+      ],
+      "answer": "Both involved small groups accepting a real, potentially catastrophic risk with consequences for humanity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210217-the-moments-that-we-could-have-destroyed-humanity"
+}

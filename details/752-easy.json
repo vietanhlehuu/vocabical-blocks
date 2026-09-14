@@ -1,0 +1,33 @@
+{
+  "title": "Should astronauts abandon the space station?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People have lived on the International Space Station for 20 years. The first part went up in November 1998. The station cost about $150bn. People from 19 countries have visited it. It has held around 3,000 science tests. But some people think the money should go to robot ships instead. One scientist says the station is not worth the money. Other experts say people should stay on Earth. They do not want people to move to Mars. Mars has no air and no food. Astronauts say the best thing about space is looking down at Earth.",
+  "sentences": [
+    "People have lived on the International Space Station for 20 years.",
+    "The first part went up in November 1998.",
+    "The station cost about $150bn.",
+    "People from 19 countries have visited it.",
+    "It has held around 3,000 science tests.",
+    "But some people think the money should go to robot ships instead.",
+    "One scientist says the station is not worth the money.",
+    "Other experts say people should stay on Earth.",
+    "They do not want people to move to Mars.",
+    "Mars has no air and no food.",
+    "Astronauts say the best thing about space is looking down at Earth."
+  ],
+  "questions": [
+    {
+      "question": "What do astronauts say is the best thing about space?",
+      "options": [
+        "Looking down at Earth",
+        "Moving to Mars",
+        "Eating food in space",
+        "Building robot ships"
+      ],
+      "answer": "Looking down at Earth"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20201030-should-astronauts-abandon-the-space-station"
+}

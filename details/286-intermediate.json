@@ -1,0 +1,40 @@
+{
+  "title": "How wildlife survives after wildfires",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wildfires threaten animals directly through smoke and heat, but research shows most deaths happen after the fire ends, when food, water, and shelter are gone. One study of 31 papers from 1984 to 2020 found that 65% reported no animal deaths directly caused by fires. Many species are adapted to burning landscapes, and some depend on it. In Australia, echidnas enter a state called torpor during bushfires, and giant sequoias need intense heat to release their seeds. The black-backed woodpecker feeds on insects in dead trees after a blaze, and the holes it digs give shelter to other animals that help burned forests grow back. But climate change is making fires larger and fiercer. A study found that California's megafires of 2020 and 2021 affected more than 500 vertebrate species, with the long-toed salamander hit across 14% of its range. Experts say controlled burns could help restore the balance that frequent, milder fires once kept in nature.",
+  "sentences": [
+    "Wildfires threaten animals directly through smoke and heat, but research shows most deaths happen after the fire ends, when food, water, and shelter are gone.",
+    "One study of 31 papers from 1984 to 2020 found that 65% reported no animal deaths directly caused by fires.",
+    "Many species are adapted to burning landscapes, and some depend on it.",
+    "In Australia, echidnas enter a state called torpor during bushfires, and giant sequoias need intense heat to release their seeds.",
+    "The black-backed woodpecker feeds on insects in dead trees after a blaze, and the holes it digs give shelter to other animals that help burned forests grow back.",
+    "But climate change is making fires larger and fiercer.",
+    "A study found that California's megafires of 2020 and 2021 affected more than 500 vertebrate species, with the long-toed salamander hit across 14% of its range.",
+    "Experts say controlled burns could help restore the balance that frequent, milder fires once kept in nature."
+  ],
+  "questions": [
+    {
+      "question": "According to the summary, when is the hardest time for animals after a wildfire?",
+      "options": [
+        "While the fire is burning",
+        "Just before the fire starts",
+        "After the fire, when food, water, and shelter are scarce",
+        "Only many years after the fire"
+      ],
+      "answer": "After the fire, when food, water, and shelter are scarce"
+    },
+    {
+      "question": "Why can the black-backed woodpecker help burned forests recover?",
+      "options": [
+        "It carries water to the burned trees",
+        "It eats insects in dead trees and makes holes that shelter other animals",
+        "It prevents all fires from spreading",
+        "It moves burned trees to safer forests"
+      ],
+      "answer": "It eats insects in dead trees and makes holes that shelter other animals"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250128-how-wildlife-survives-after-wildfires"
+}

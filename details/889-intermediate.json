@@ -1,0 +1,42 @@
+{
+  "title": "Should everyone be taking vitamin D?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every winter, worries about low vitamin D return, and many people reach for supplements. Vitamin D is not actually a vitamin but a hormone that helps the body absorb calcium. Aside from oily fish, it is hard to get from food, so our skin makes it when sunlight hits it. One study estimates that around 20% of the UK population has a profound deficiency, and Public Health England advises every adult to take a 10-microgram supplement in autumn and winter. Low levels are linked to fatigue, muscle weakness, and bone problems. But experts disagree about whether healthy people need extra vitamin D at all. Research on fractures, respiratory infections, cancer, and depression has produced mixed results. One meta-analysis found no clear reduction in fracture risk for healthy people, and a later study found no link between supplements and fewer respiratory infections. There are also risks: high monthly doses raised the risk of falls among older adults by 20-30%, and in rare cases too much vitamin D can cause nausea and vomiting. Most experts agree that people with very low levels benefit most from supplements, while those with healthy levels likely see little or no gain.",
+  "sentences": [
+    "Every winter, worries about low vitamin D return, and many people reach for supplements.",
+    "Vitamin D is not actually a vitamin but a hormone that helps the body absorb calcium.",
+    "Aside from oily fish, it is hard to get from food, so our skin makes it when sunlight hits it.",
+    "One study estimates that around 20% of the UK population has a profound deficiency, and Public Health England advises every adult to take a 10-microgram supplement in autumn and winter.",
+    "Low levels are linked to fatigue, muscle weakness, and bone problems.",
+    "But experts disagree about whether healthy people need extra vitamin D at all.",
+    "Research on fractures, respiratory infections, cancer, and depression has produced mixed results.",
+    "One meta-analysis found no clear reduction in fracture risk for healthy people, and a later study found no link between supplements and fewer respiratory infections.",
+    "There are also risks: high monthly doses raised the risk of falls among older adults by 20-30%, and in rare cases too much vitamin D can cause nausea and vomiting.",
+    "Most experts agree that people with very low levels benefit most from supplements, while those with healthy levels likely see little or no gain."
+  ],
+  "questions": [
+    {
+      "question": "What does vitamin D help the body use?",
+      "options": [
+        "Calcium",
+        "Sunlight",
+        "Vitamin C",
+        "Protein"
+      ],
+      "answer": "Calcium"
+    },
+    {
+      "question": "Why do experts disagree about whether healthy people need extra vitamin D?",
+      "options": [
+        "Research has produced mixed results about its benefits for healthy people.",
+        "Healthy people cannot get vitamin D from sunlight.",
+        "Vitamin D supplements are always too expensive for patients.",
+        "Experts agree that low vitamin D never affects the body."
+      ],
+      "answer": "Research has produced mixed results about its benefits for healthy people."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181010-do-vitamin-d-supplements-work"
+}

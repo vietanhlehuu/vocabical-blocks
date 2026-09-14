@@ -1,0 +1,41 @@
+{
+  "title": "The floating solar panels that track the Sun",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On a lake in the southwest Netherlands, a circular island covered with 180 solar panels turns to follow the Sun across the sky. The project, called Proteus, was built by the Portuguese company SolarisFloat and produces 73 kilowatts of peak power. It is one of the first floating solar farms that can also track the Sun. Floating solar is growing quickly because it does not use farmland, which is becoming scarce in countries like Japan and Singapore. Water also cools the panels, so they produce up to 15% more electricity than hot panels on land. SolarisFloat says adding Sun-tracking could raise production by up to 40%. There are other benefits too: floating panels reduced evaporation by 42% in a study in Jordan, and they can limit toxic algae. But there are problems. Saltwater causes corrosion, installation on water is difficult, costs are high, and scientists say the effect on water life is still not fully understood.",
+  "sentences": [
+    "On a lake in the southwest Netherlands, a circular island covered with 180 solar panels turns to follow the Sun across the sky.",
+    "The project, called Proteus, was built by the Portuguese company SolarisFloat and produces 73 kilowatts of peak power.",
+    "It is one of the first floating solar farms that can also track the Sun.",
+    "Floating solar is growing quickly because it does not use farmland, which is becoming scarce in countries like Japan and Singapore.",
+    "Water also cools the panels, so they produce up to 15% more electricity than hot panels on land.",
+    "SolarisFloat says adding Sun-tracking could raise production by up to 40%.",
+    "There are other benefits too: floating panels reduced evaporation by 42% in a study in Jordan, and they can limit toxic algae.",
+    "But there are problems.",
+    "Saltwater causes corrosion, installation on water is difficult, costs are high, and scientists say the effect on water life is still not fully understood."
+  ],
+  "questions": [
+    {
+      "question": "What is Proteus?",
+      "options": [
+        "A round floating island with solar panels",
+        "A Portuguese solar power company",
+        "A way to measure solar power",
+        "A lake in the Netherlands"
+      ],
+      "answer": "A round floating island with solar panels"
+    },
+    {
+      "question": "Why is floating solar growing quickly in countries such as Japan and Singapore?",
+      "options": [
+        "Because farmland is becoming scarce",
+        "Because storms make land-based panels stop working",
+        "Because floating panels are cheaper to install than land-based panels",
+        "Because these countries have no lakes or reservoirs"
+      ],
+      "answer": "Because farmland is becoming scarce"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221116-the-floating-solar-panels-that-track-the-sun"
+}

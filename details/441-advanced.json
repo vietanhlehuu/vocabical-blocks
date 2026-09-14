@@ -1,0 +1,51 @@
+{
+  "title": "How safe are ski lifts?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Riding a cable car may feel precarious, but it's actually one of the safest ways to travel anywhere. An unpublished 2022 global analysis by Tüv Süd, a testing and certification company that draws on data from more than 20 members of ITTAB, found that cable cars are more than ten times safer than cars and even safer than planes. Per 100 million hours of travel, there are two fatalities from cable car accidents, against 25 for cars and 16 for flying — and most accidents stem from passenger behavior rather than failing machinery. That matters, because when things do go wrong the results can be catastrophic: 14 people died in Italy in 2021 after a snapped rope sent their cabin plunging, two ropes failed in Pakistan in 2023, and this year a gondola plummeted in Austria after a tree hit its rope. In the Dolomites, the sleek Helmjet lift — built in 2020 — carries riders up Mount Elmo, where Manuel Neunhäuserer, technical director at operator 3 Zinnen, explains that stops usually mean passengers need help, not that anything is broken. Operations manager Armin Joas describes daily safety checks covering brakes, pylons and rope tension, plus seasonal teardowns flown off by helicopter. Rope expert Ralf Eisinger of the University of Stuttgart explains magneto-inductive testing, done every three months to three years, and notes that modern ropes hold up to 300 wires, so the rope keeps working even when single wires break, and wear shows up in testing long before danger. The 2021 Italian crash shows why each step counts: investigators say a technician deactivated an emergency brake because he believed it was malfunctioning, and Leitner, whose team had inspected the rope, disputes charges as the trial of six people begins. Rescue plans rely on abseiling rather than helicopters, since bad weather often accompanies breakdowns.",
+  "sentences": [
+    "Riding a cable car may feel precarious, but it's actually one of the safest ways to travel anywhere.",
+    "An unpublished 2022 global analysis by Tüv Süd, a testing and certification company that draws on data from more than 20 members of ITTAB, found that cable cars are more than ten times safer than cars and even safer than planes.",
+    "Per 100 million hours of travel, there are two fatalities from cable car accidents, against 25 for cars and 16 for flying — and most accidents stem from passenger behavior rather than failing machinery.",
+    "That matters, because when things do go wrong the results can be catastrophic: 14 people died in Italy in 2021 after a snapped rope sent their cabin plunging, two ropes failed in Pakistan in 2023, and this year a gondola plummeted in Austria after a tree hit its rope.",
+    "In the Dolomites, the sleek Helmjet lift — built in 2020 — carries riders up Mount Elmo, where Manuel Neunhäuserer, technical director at operator 3 Zinnen, explains that stops usually mean passengers need help, not that anything is broken.",
+    "Operations manager Armin Joas describes daily safety checks covering brakes, pylons and rope tension, plus seasonal teardowns flown off by helicopter.",
+    "Rope expert Ralf Eisinger of the University of Stuttgart explains magneto-inductive testing, done every three months to three years, and notes that modern ropes hold up to 300 wires, so the rope keeps working even when single wires break, and wear shows up in testing long before danger.",
+    "The 2021 Italian crash shows why each step counts: investigators say a technician deactivated an emergency brake because he believed it was malfunctioning, and Leitner, whose team had inspected the rope, disputes charges as the trial of six people begins.",
+    "Rescue plans rely on abseiling rather than helicopters, since bad weather often accompanies breakdowns."
+  ],
+  "questions": [
+    {
+      "question": "What causes most cable car accidents?",
+      "options": [
+        "Passenger behavior",
+        "Sudden rope breaks",
+        "Strong winds every day",
+        "Old cable car designs"
+      ],
+      "answer": "Passenger behavior"
+    },
+    {
+      "question": "Why can some wires in a cable car rope break without creating immediate danger?",
+      "options": [
+        "The rope contains many separate wires",
+        "The lift stops before any wire can break",
+        "Helicopters hold the rope in place",
+        "Workers replace every wire each morning"
+      ],
+      "answer": "The rope contains many separate wires"
+    },
+    {
+      "question": "What does the article imply about the relationship between cable cars' strong safety record and the safety procedures used to operate them?",
+      "options": [
+        "Their robust equipment and continual inspections support a strong safety record, but rare failures can still be catastrophic",
+        "Their safety record proves that inspections are unnecessary once a lift has been built",
+        "Their safety depends mainly on helicopters being ready to rescue passengers in bad weather",
+        "Their modern ropes prevent all accidents, so passenger behavior is no longer an important risk"
+      ],
+      "answer": "Their robust equipment and continual inspections support a strong safety record, but rare failures can still be catastrophic"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240117-what-makes-cable-cars-safe"
+}

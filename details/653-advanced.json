@@ -1,0 +1,52 @@
+{
+  "title": "Why soil is a surprisingly noisy place",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When sound artist Marcus Maeder first pushed a homemade microphone into a mountain meadow, he was startled by what he heard: thrumming, chirring, scraping — a subterranean world far noisier than anyone guessed. Ecologists have long known soil teems with life; a cup of dirt can hold up to 100 million organisms across more than 5,000 taxa. A growing field called soil bioacoustics now eavesdrops on that world using piezoelectric sensors attached to nails pushed into the earth, revealing how creatures eat, hunt, and signal to one another. Some signals are deliberate: mole rats bang heads or feet against tunnel walls, leafcutter ants call for rescue when buried, and male mole crickets stridulate in horn-shaped burrows to court flying females while warning off rivals through the soil. Others are accidental but exploited — wood turtles stomp to mimic rain pattering and lure worms to the surface, and biologists think Namib Desert golden moles listen for prey through an enlarged middle-ear bone that researchers believe picks up ground-borne vibrations. Carolyn-Monika Görres discovered she could distinguish common cockchafer (Melolontha melolontha) from forest cockchafer (M. hippocastani) larvae by their cicada-like stridulation; three larvae sang 682 times in their first two-and-a-half hours together, which she suspects warns competitors away, since crowded larvae resort to cannibalism. Even plants seem to listen: Monica Gagliano's pea plants grew their roots toward the vibrations of flowing water they could not actually reach. Practically, bioacoustics could let managers pinpoint clustered pests instead of blanket-spraying pesticides — the grape root borer alone can cut yields by up to 47% — though Louise Roberts' Cornell study isn't finished yet. Yet the news isn't all good. Maeder hears distant highways and airplanes underground, and in intensely farmed fields the orchestra falls silent, hinting at degraded soil — consistent with an FAO finding that a third of the world's land is already at least moderately degraded.",
+  "sentences": [
+    "When sound artist Marcus Maeder first pushed a homemade microphone into a mountain meadow, he was startled by what he heard: thrumming, chirring, scraping — a subterranean world far noisier than anyone guessed.",
+    "Ecologists have long known soil teems with life; a cup of dirt can hold up to 100 million organisms across more than 5,000 taxa.",
+    "A growing field called soil bioacoustics now eavesdrops on that world using piezoelectric sensors attached to nails pushed into the earth, revealing how creatures eat, hunt, and signal to one another.",
+    "Some signals are deliberate: mole rats bang heads or feet against tunnel walls, leafcutter ants call for rescue when buried, and male mole crickets stridulate in horn-shaped burrows to court flying females while warning off rivals through the soil.",
+    "Others are accidental but exploited — wood turtles stomp to mimic rain pattering and lure worms to the surface, and biologists think Namib Desert golden moles listen for prey through an enlarged middle-ear bone that researchers believe picks up ground-borne vibrations.",
+    "Carolyn-Monika Görres discovered she could distinguish common cockchafer (Melolontha melolontha) from forest cockchafer (M. hippocastani) larvae by their cicada-like stridulation; three larvae sang 682 times in their first two-and-a-half hours together, which she suspects warns competitors away, since crowded larvae resort to cannibalism.",
+    "Even plants seem to listen: Monica Gagliano's pea plants grew their roots toward the vibrations of flowing water they could not actually reach.",
+    "Practically, bioacoustics could let managers pinpoint clustered pests instead of blanket-spraying pesticides — the grape root borer alone can cut yields by up to 47% — though Louise Roberts' Cornell study isn't finished yet.",
+    "Yet the news isn't all good.",
+    "Maeder hears distant highways and airplanes underground, and in intensely farmed fields the orchestra falls silent, hinting at degraded soil — consistent with an FAO finding that a third of the world's land is already at least moderately degraded."
+  ],
+  "questions": [
+    {
+      "question": "What may quiet soil mean?",
+      "options": [
+        "Fewer living things live there.",
+        "The soil has more kinds of insects.",
+        "Farmers have added more chemicals.",
+        "The worms have moved above the ground."
+      ],
+      "answer": "Fewer living things live there."
+    },
+    {
+      "question": "Why does Carolyn-Monika Görres think white grub larvae make buzzing calls?",
+      "options": [
+        "They may be warning other larvae to stay away when the soil is crowded.",
+        "They are copying the sound of rain to bring worms to the surface.",
+        "They are calling farmers to ask for more space in the soil.",
+        "They are using the sound to find roots that contain flowing water."
+      ],
+      "answer": "They may be warning other larvae to stay away when the soil is crowded."
+    },
+    {
+      "question": "What does the advanced summary suggest about the practical promise and present limits of soil bioacoustics?",
+      "options": [
+        "It may help target pest clusters instead of blanket-spraying, but some applications still await confirmation because research is unfinished.",
+        "It can already replace all pesticides because every underground sound identifies a harmful pest.",
+        "It mainly records natural sounds and cannot provide useful information about farming or soil degradation.",
+        "It proves that silent, heavily farmed fields contain more species than noisy natural habitats."
+      ],
+      "answer": "It may help target pest clusters instead of blanket-spraying, but some applications still await confirmation because research is unfinished."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220225-the-people-eavesdropping-on-life-underground"
+}

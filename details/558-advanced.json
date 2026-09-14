@@ -1,0 +1,53 @@
+{
+  "title": "How light pollution disrupts plants' senses",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Light pollution is quietly scrambling the seasonal senses of plants and unraveling their ancient partnership with pollinators. In 2014, biologists staked out lamp-lit suburbs near Wallingford, UK, and watched nocturnal moths: more than 70% were pulled up toward the lights and away from flowers, cutting pollination across over 28 plant species. The scale is growing — artificial light now covers roughly a quarter of the planet, increases about 6% annually, and has risen at least 49% in 25 years. Plants carry circadian clocks and read day length through photoreceptors (13 known, five tuned to moonlight and starlight's near-infrared, eight to UV). Artificially lengthened days throw off blooming and leaf drop: a 13-year dataset found budburst up to 7.5 days earlier in brighter areas, while trees under streetlights cling to costly leaves into autumn. Constant photosynthesis stresses plants, creating reactive oxygen that can kill them — Seymoure compares it to a bodybuilder who never stops working out. Pollinators suffer too: a 2017 study recorded 62% fewer nighttime plant-pollinator interactions in lit areas, and a review of 229 studies co-authored by Seymoure found about one-third of light-attracted bugs don't survive past morning, due to predation, exhaustion, or hunger. Seymoure calls the pull of the lights itself the \"trap effect\": insects arrive but are too busy flying around to pollinate. If US-native honeybees died out, the plants they pollinate could follow — some 80% of flowering plants, which the US Department of Agriculture estimates account for 25% of the food Americans eat — and ecologists fear a broader domino effect alongside climate change, chemical pollution, and habitat loss. Yet there are exceptions: some \"city moths\" have evolved to ignore lights, and a 2022 study found illuminated trees produced more fruit thanks to pollinating bats — though Seymoure worries such gains may be temporary. Alaasam suggests framing fixes as cost savings: dimming lights cuts energy bills, and eco-conscious communities are starting to lead.",
+  "sentences": [
+    "Light pollution is quietly scrambling the seasonal senses of plants and unraveling their ancient partnership with pollinators.",
+    "In 2014, biologists staked out lamp-lit suburbs near Wallingford, UK, and watched nocturnal moths: more than 70% were pulled up toward the lights and away from flowers, cutting pollination across over 28 plant species.",
+    "The scale is growing — artificial light now covers roughly a quarter of the planet, increases about 6% annually, and has risen at least 49% in 25 years.",
+    "Plants carry circadian clocks and read day length through photoreceptors (13 known, five tuned to moonlight and starlight's near-infrared, eight to UV).",
+    "Artificially lengthened days throw off blooming and leaf drop: a 13-year dataset found budburst up to 7.5 days earlier in brighter areas, while trees under streetlights cling to costly leaves into autumn.",
+    "Constant photosynthesis stresses plants, creating reactive oxygen that can kill them — Seymoure compares it to a bodybuilder who never stops working out.",
+    "Pollinators suffer too: a 2017 study recorded 62% fewer nighttime plant-pollinator interactions in lit areas, and a review of 229 studies co-authored by Seymoure found about one-third of light-attracted bugs don't survive past morning, due to predation, exhaustion, or hunger.",
+    "Seymoure calls the pull of the lights itself the \"trap effect\": insects arrive but are too busy flying around to pollinate.",
+    "If US-native honeybees died out, the plants they pollinate could follow — some 80% of flowering plants, which the US Department of Agriculture estimates account for 25% of the food Americans eat — and ecologists fear a broader domino effect alongside climate change, chemical pollution, and habitat loss.",
+    "Yet there are exceptions: some \"city moths\" have evolved to ignore lights, and a 2022 study found illuminated trees produced more fruit thanks to pollinating bats — though Seymoure worries such gains may be temporary.",
+    "Alaasam suggests framing fixes as cost savings: dimming lights cuts energy bills, and eco-conscious communities are starting to lead."
+  ],
+  "questions": [
+    {
+      "question": "What did more than 7 in 10 moths do at night in the 2014 UK study?",
+      "options": [
+        "They flew up to the streetlights.",
+        "They visited more flowers than usual.",
+        "They pollinated the plants themselves.",
+        "They stayed under the leaves all night."
+      ],
+      "answer": "They flew up to the streetlights."
+    },
+    {
+      "question": "Why did pollination drop in the 2014 UK study near Wallingford?",
+      "options": [
+        "Over 70% of moths flew toward the lights instead of visiting flowers.",
+        "The study found that daytime bees stopped visiting all plants.",
+        "More than 28 plant varieties produced flowers too early.",
+        "Streetlights made the soil too dry for plants to grow."
+      ],
+      "answer": "Over 70% of moths flew toward the lights instead of visiting flowers."
+    },
+    {
+      "question": "Which statement best reflects the qualification in the advanced summary that light pollution does not affect every species in exactly the same way?",
+      "options": [
+        "Some city moths have evolved to ignore lights, and bats helped illuminated trees produce more fruit, although the gains may be temporary.",
+        "All insects are harmed by artificial light, so no species can adapt or benefit in a lit environment.",
+        "Streetlights generally improve pollination because moths and bats are both attracted to them.",
+        "Trees in bright areas always produce more fruit, which completely offsets the loss of nighttime insect pollination."
+      ],
+      "answer": "Some city moths have evolved to ignore lights, and bats helped illuminated trees produce more fruit, although the gains may be temporary."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230308-how-light-pollution-disrupts-plants-senses"
+}

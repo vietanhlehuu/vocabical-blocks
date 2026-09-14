@@ -1,0 +1,52 @@
+{
+  "title": "How to improve your sense of direction",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some people navigate effortlessly — and research says the skill isn't fixed. Ralph Street, an international orienteer based in Oslo, credits a childhood of orienteering, but studies suggest it can be learned. Psychologist Nora Newcombe of Temple University notes that active, independent movement through varied environments matters far more than passive motion, since you don't pay attention when you're merely being carried. Adults who range widely, rather than shuttling between home and work, show better spatial skills too. The familiar gender gap appears to be largely cultural: in gender-egalitarian societies it shrinks or vanishes. Among the Mbendjele BaYaka of the Republic of Congo, who forage in rainforest without maps or compasses, a 2019 study found no differences between men and women in pointing accuracy — researchers attributed this to similar distances traveled by both sexes. In the brain, navigation relies on cognitive maps housed in the hippocampus, plus structures like the entorhinal region (the \"goal direction signal\") and the retrosplenial cortex, which handles stable landmarks; London cabbies who master \"The Knowledge\" show hippocampal growth. Yet there's no gold-standard test across cultures, and researcher Pablo Fernandez-Velasco warns standard tests favor Western, urban, visual wayfinding over smell- or sound-based traditions. As for improvement: notice environmental cues, tolerate occasional safe disorientation — anxiety itself can degrade navigation — keep north fixed on map apps while zooming in and out, and get around seven hours of sleep, which one global study linked to the best performance among participants aged 54 and older. The good news, the research suggests, is that navigation is less like a fixed gift and more like a muscle that a Norwegian orienteer and a Congolese forager alike can keep strengthening over a lifetime.",
+  "sentences": [
+    "Some people navigate effortlessly — and research says the skill isn't fixed.",
+    "Ralph Street, an international orienteer based in Oslo, credits a childhood of orienteering, but studies suggest it can be learned.",
+    "Psychologist Nora Newcombe of Temple University notes that active, independent movement through varied environments matters far more than passive motion, since you don't pay attention when you're merely being carried.",
+    "Adults who range widely, rather than shuttling between home and work, show better spatial skills too.",
+    "The familiar gender gap appears to be largely cultural: in gender-egalitarian societies it shrinks or vanishes.",
+    "Among the Mbendjele BaYaka of the Republic of Congo, who forage in rainforest without maps or compasses, a 2019 study found no differences between men and women in pointing accuracy — researchers attributed this to similar distances traveled by both sexes.",
+    "In the brain, navigation relies on cognitive maps housed in the hippocampus, plus structures like the entorhinal region (the \"goal direction signal\") and the retrosplenial cortex, which handles stable landmarks; London cabbies who master \"The Knowledge\" show hippocampal growth.",
+    "Yet there's no gold-standard test across cultures, and researcher Pablo Fernandez-Velasco warns standard tests favor Western, urban, visual wayfinding over smell- or sound-based traditions.",
+    "As for improvement: notice environmental cues, tolerate occasional safe disorientation — anxiety itself can degrade navigation — keep north fixed on map apps while zooming in and out, and get around seven hours of sleep, which one global study linked to the best performance among participants aged 54 and older.",
+    "The good news, the research suggests, is that navigation is less like a fixed gift and more like a muscle that a Norwegian orienteer and a Congolese forager alike can keep strengthening over a lifetime."
+  ],
+  "questions": [
+    {
+      "question": "What sport does Ralph Street race in?",
+      "options": [
+        "Orienteering",
+        "Swimming",
+        "Cycling",
+        "Ski jumping"
+      ],
+      "answer": "Orienteering"
+    },
+    {
+      "question": "Why do children who move independently through varied places tend to navigate better as adults?",
+      "options": [
+        "Active movement makes them pay attention to their surroundings.",
+        "Passive motion automatically creates stronger navigation skills.",
+        "Varied places prevent children from learning any fixed routes.",
+        "Children learn navigation mainly by memorizing city maps."
+      ],
+      "answer": "Active movement makes them pay attention to their surroundings."
+    },
+    {
+      "question": "What limitation of navigation tests does Pablo Fernandez-Velasco identify when comparing people from different cultures?",
+      "options": [
+        "They may favor Western, urban, visual ways of finding one's way.",
+        "They cannot measure any brain activity involved in navigation.",
+        "They assume that men and women travel different distances.",
+        "They are designed mainly for children who move independently."
+      ],
+      "answer": "They may favor Western, urban, visual ways of finding one's way."
+    }
+  ],
+  "level": "advanced",
+  "source_url": null
+}

@@ -1,0 +1,43 @@
+{
+  "title": "The odd way eclipses affect radio",
+  "introduction": null,
+  "language": "en",
+  "main_content": "During two American solar eclipses, hundreds of amateur \"ham\" radio operators will broadcast on purpose so scientists can study what happens to radio signals when the Moon blocks the Sun. An annular eclipse crosses the Americas on October 14, 2023, and a full eclipse follows in April 2024, visible from Newfoundland to Mexico. One volunteer is Todd Baker, a conveyor belt salesman from Indiana whose call-sign is W1TOD. The tower in his back yard south of Indianapolis stands 30m (100ft) tall on his 7.25 acre property. His signals bounce off the ionosphere, an upper layer of the atmosphere about 80-650km above the ground, and can reach places like New Zealand, 13,000km away. This \"skywave effect\" carried the first radio broadcast across the Atlantic Ocean in 1901. But the ionosphere is unstable, and scientists still don't fully understand it. It changes with sunlight, growing thicker by day and thinner at night. During an eclipse, unexpected things might happen, since the Moon's shadow moves fast across the Earth. Nathaniel Frissell of the University of Scranton leads the experiment through HamSCI, collecting data from volunteers, sensitive equipment, and online databases. This research matters for disaster communications, and because solar flares can expand the ionosphere, adding drag on satellites.",
+  "sentences": [
+    "During two American solar eclipses, hundreds of amateur \"ham\" radio operators will broadcast on purpose so scientists can study what happens to radio signals when the Moon blocks the Sun.",
+    "An annular eclipse crosses the Americas on October 14, 2023, and a full eclipse follows in April 2024, visible from Newfoundland to Mexico.",
+    "One volunteer is Todd Baker, a conveyor belt salesman from Indiana whose call-sign is W1TOD.",
+    "The tower in his back yard south of Indianapolis stands 30m (100ft) tall on his 7.25 acre property.",
+    "His signals bounce off the ionosphere, an upper layer of the atmosphere about 80-650km above the ground, and can reach places like New Zealand, 13,000km away.",
+    "This \"skywave effect\" carried the first radio broadcast across the Atlantic Ocean in 1901.",
+    "But the ionosphere is unstable, and scientists still don't fully understand it.",
+    "It changes with sunlight, growing thicker by day and thinner at night.",
+    "During an eclipse, unexpected things might happen, since the Moon's shadow moves fast across the Earth.",
+    "Nathaniel Frissell of the University of Scranton leads the experiment through HamSCI, collecting data from volunteers, sensitive equipment, and online databases.",
+    "This research matters for disaster communications, and because solar flares can expand the ionosphere, adding drag on satellites."
+  ],
+  "questions": [
+    {
+      "question": "What do scientists want to learn when the Moon blocks the Sun?",
+      "options": [
+        "How radio signals change",
+        "How the radio tower gets taller",
+        "Why all operators stop sending signals",
+        "Why the sky layer disappears completely"
+      ],
+      "answer": "How radio signals change"
+    },
+    {
+      "question": "According to the summary, what causes the ionosphere to become thicker during the day and thinner at night?",
+      "options": [
+        "The Moon's shadow moves quickly across Earth",
+        "Sunlight changes the ionosphere",
+        "Radio waves reach New Zealand",
+        "Scientists collect data online"
+      ],
+      "answer": "Sunlight changes the ionosphere"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231005-eclipses-do-odd-things-to-radio-waves-to-learn-more-an-army-of-american-amateurs-will-broadcast-during-the-next-ones"
+}

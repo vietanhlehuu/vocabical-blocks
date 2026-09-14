@@ -1,0 +1,51 @@
+{
+  "title": "People want 'dumbphones'. Will companies make them?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Seventeen years after the iPhone launched, a counter-movement is gathering steam: self-described neo-Luddites and the simply tech-stressed are hunting for dumbphones, stripped-down handsets that handle calls, texts, and little else. The buyers are a varied bunch — parents trying to shield kids from social media, seniors who want simplicity, rugged-handset users in construction and farming, and budget shoppers priced out of flagships costing up to $1,600 (£1,300). Manufacturers, however, see little upside. Feature phones held just 2% of the US market per Counterpoint Research's August 2023 data, with sales projected at 2.8 million; globally, Statista projects revenue this year at $10.6bn (£8.5bn), yet margins are precarious and tech giants earn far more from software and specialized hardware — Samsung alone makes billions from semiconductors. Analysts add a structural risk: if 2G and 3G networks vanish, dumbphones would stop working altogether. The viable path, argues Forrester's Thomas Husson, may be a niche premium brand. Light sells its e-ink Light Phone for $299 (£240) as an \"intentional\" rather than anti-technology device; Swiss brand Punkt debuted a $750 (£599) simplified smartphone, after a similar 2015 effort flopped; and Ghost Mode reprograms a Google Pixel 6a into a locked-down phone for $600 (£482). The author himself tested a $69 CAT-S22, only to learn its maker Bullitt folded the day before it arrived. After a week of sharper focus and one hour of daily web use, he returned to his Samsung Galaxy A32 running Minimalist Phone, keeping only essential apps — and doesn't miss the rest.",
+  "sentences": [
+    "Seventeen years after the iPhone launched, a counter-movement is gathering steam: self-described neo-Luddites and the simply tech-stressed are hunting for dumbphones, stripped-down handsets that handle calls, texts, and little else.",
+    "The buyers are a varied bunch — parents trying to shield kids from social media, seniors who want simplicity, rugged-handset users in construction and farming, and budget shoppers priced out of flagships costing up to $1,600 (£1,300).",
+    "Manufacturers, however, see little upside.",
+    "Feature phones held just 2% of the US market per Counterpoint Research's August 2023 data, with sales projected at 2.8 million; globally, Statista projects revenue this year at $10.6bn (£8.5bn), yet margins are precarious and tech giants earn far more from software and specialized hardware — Samsung alone makes billions from semiconductors.",
+    "Analysts add a structural risk: if 2G and 3G networks vanish, dumbphones would stop working altogether.",
+    "The viable path, argues Forrester's Thomas Husson, may be a niche premium brand.",
+    "Light sells its e-ink Light Phone for $299 (£240) as an \"intentional\" rather than anti-technology device; Swiss brand Punkt debuted a $750 (£599) simplified smartphone, after a similar 2015 effort flopped; and Ghost Mode reprograms a Google Pixel 6a into a locked-down phone for $600 (£482).",
+    "The author himself tested a $69 CAT-S22, only to learn its maker Bullitt folded the day before it arrived.",
+    "After a week of sharper focus and one hour of daily web use, he returned to his Samsung Galaxy A32 running Minimalist Phone, keeping only essential apps — and doesn't miss the rest."
+  ],
+  "questions": [
+    {
+      "question": "What can dumbphones do?",
+      "options": [
+        "They can only call, text, and set alarms.",
+        "They can browse social media and run every smartphone app.",
+        "They can make video calls and take professional photos.",
+        "They can connect only to farm and construction equipment."
+      ],
+      "answer": "They can only call, text, and set alarms."
+    },
+    {
+      "question": "Why do large companies have little incentive to make dumbphones, according to the intermediate summary?",
+      "options": [
+        "Feature phones make up only 2% of the market, and companies struggle to make money on them.",
+        "Parents are not allowed to buy them for their children.",
+        "They require more apps than smartphones do.",
+        "They cost more than flagship smartphones for most buyers."
+      ],
+      "answer": "Feature phones make up only 2% of the market, and companies struggle to make money on them."
+    },
+    {
+      "question": "Which business strategy does the advanced summary suggest could keep a small dumbphone market viable despite low sales, precarious margins, and the risk that network shutdowns could make some phones unusable?",
+      "options": [
+        "Build a niche premium brand around intentional, carefully designed phones.",
+        "Make every phone depend on 2G and 3G networks forever.",
+        "Compete with flagship phones by adding more social media apps.",
+        "Wait for major technology companies to stop selling software."
+      ],
+      "answer": "Build a niche premium brand around intentional, carefully designed phones."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240515-the-dumbphones-people-want-are-hard-to-find"
+}

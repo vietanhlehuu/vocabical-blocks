@@ -1,0 +1,44 @@
+{
+  "title": "What we've learned about cleaning up major oil spills since Deepwater Horizon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On April 20, 2010, an explosion on a BP drilling rig in the Gulf of Mexico killed eleven people. Over almost three months, about 4.9 million barrels of crude oil leaked into the sea — the largest marine oil spill in history. Up to a million seabirds died, and people in the area still feel the health and economic effects today. Crews tried booms, skimmer ships, controlled fires, and huge amounts of chemical dispersants. But these methods likely recovered or dispersed only around a third of the oil. Skimmers alone picked up an estimated 3%. Since then, scientists have tested new ideas: special sponges and gels that attract oil, and a roller system from the University of Texas at Austin that could collect oil ten times faster than current rates — though it has only been tested on a small spill in a lake. Noaa now uses drones and satellites to track spills, and underwater tools can pull oil from sunken ships. Air pollution was another danger — cleanup workers were 60% more likely to have asthma or asthma symptoms one to three years later. Dispersants may also harm the tiny ocean organisms that naturally eat oil. The disaster cost BP over $65 billion. Experts agree prevention is still the best answer, because big spills remain nearly impossible to clean up fully.",
+  "sentences": [
+    "On April 20, 2010, an explosion on a BP drilling rig in the Gulf of Mexico killed eleven people.",
+    "Over almost three months, about 4.9 million barrels of crude oil leaked into the sea — the largest marine oil spill in history.",
+    "Up to a million seabirds died, and people in the area still feel the health and economic effects today.",
+    "Crews tried booms, skimmer ships, controlled fires, and huge amounts of chemical dispersants.",
+    "But these methods likely recovered or dispersed only around a third of the oil.",
+    "Skimmers alone picked up an estimated 3%.",
+    "Since then, scientists have tested new ideas: special sponges and gels that attract oil, and a roller system from the University of Texas at Austin that could collect oil ten times faster than current rates — though it has only been tested on a small spill in a lake.",
+    "Noaa now uses drones and satellites to track spills, and underwater tools can pull oil from sunken ships.",
+    "Air pollution was another danger — cleanup workers were 60% more likely to have asthma or asthma symptoms one to three years later.",
+    "Dispersants may also harm the tiny ocean organisms that naturally eat oil.",
+    "The disaster cost BP over $65 billion.",
+    "Experts agree prevention is still the best answer, because big spills remain nearly impossible to clean up fully."
+  ],
+  "questions": [
+    {
+      "question": "About how much oil leaked into the sea?",
+      "options": [
+        "About 490,000 barrels",
+        "About 4.9 million barrels",
+        "About 49 million barrels",
+        "About 4.9 billion barrels"
+      ],
+      "answer": "About 4.9 million barrels"
+    },
+    {
+      "question": "What was an important limitation of the roller system developed at the University of Texas at Austin?",
+      "options": [
+        "It collected oil ten times more slowly than current methods.",
+        "It could only be used to track oil from satellites.",
+        "It had only been tested on a small spill in a lake.",
+        "It was designed to remove oil from sunken ships only."
+      ],
+      "answer": "It had only been tested on a small spill in a lake."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240905-have-we-improved-oil-spill-clean-ups-since-bp-deepwater-horizon"
+}

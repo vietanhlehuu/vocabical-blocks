@@ -1,0 +1,41 @@
+{
+  "title": "How do fish survive in the deep ocean?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Last week, scientists recorded the deepest fish ever caught on camera: an unknown type of snailfish from the genus Pseudoliparis, filmed by an autonomous camera at 8,336m (27,349ft) in the Izu-Ogasawara trench, southeast of Japan. Marine biologist Alan Jamieson identified it. The previous record holder was the Mariana snailfish, seen at 8,178m (26,831ft) in the Mariana Trench. The deepest ocean zone, called the hadal zone after the Greek god Hades, reaches from 6 to 11km down and has complete darkness, crushing pressure, and near-freezing temperatures. For a long time, scientists believed life down there was impossible. Then in 1977, a US team sent a vehicle to hydrothermal vents (openings in the sea floor where seawater meets magma) in the Pacific and found them full of life. Since then, researchers have discovered up to 600 new species around these vents. Animals survive the pressure with organic molecules called piezolytes, which keep their cells and proteins from being crushed; studies show these molecules increase with depth. Because no sunlight reaches the depths, creatures use chemosynthesis instead of photosynthesis, making sugars from chemical reactions around the vents.",
+  "sentences": [
+    "Last week, scientists recorded the deepest fish ever caught on camera: an unknown type of snailfish from the genus Pseudoliparis, filmed by an autonomous camera at 8,336m (27,349ft) in the Izu-Ogasawara trench, southeast of Japan.",
+    "Marine biologist Alan Jamieson identified it.",
+    "The previous record holder was the Mariana snailfish, seen at 8,178m (26,831ft) in the Mariana Trench.",
+    "The deepest ocean zone, called the hadal zone after the Greek god Hades, reaches from 6 to 11km down and has complete darkness, crushing pressure, and near-freezing temperatures.",
+    "For a long time, scientists believed life down there was impossible.",
+    "Then in 1977, a US team sent a vehicle to hydrothermal vents (openings in the sea floor where seawater meets magma) in the Pacific and found them full of life.",
+    "Since then, researchers have discovered up to 600 new species around these vents.",
+    "Animals survive the pressure with organic molecules called piezolytes, which keep their cells and proteins from being crushed; studies show these molecules increase with depth.",
+    "Because no sunlight reaches the depths, creatures use chemosynthesis instead of photosynthesis, making sugars from chemical reactions around the vents."
+  ],
+  "questions": [
+    {
+      "question": "What was the deepest fish ever recorded?",
+      "options": [
+        "An unknown snailfish",
+        "Another snailfish seen at 8,178m",
+        "One of the 600 new species",
+        "A scientist named Alan Jamieson"
+      ],
+      "answer": "An unknown snailfish"
+    },
+    {
+      "question": "Why do piezolyte molecules help deep-sea animals survive in the deepest ocean zone?",
+      "options": [
+        "They keep cells and proteins from being crushed.",
+        "They create sunlight for photosynthesis.",
+        "They make the ocean water warmer.",
+        "They help animals rise quickly to the surface."
+      ],
+      "answer": "They keep cells and proteins from being crushed."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230404-how-do-animals-survive-in-the-deep-ocean"
+}

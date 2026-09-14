@@ -1,0 +1,40 @@
+{
+  "title": "Human intelligence: it’s how your brain is wired rather than size that matters",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the early 1900s, the anatomist Arthur Keith argued that human thinking became possible only once brains passed a certain threshold — about 900 cubic cm (55 cubic inches) for our species. That idea now looks shaky. Two recent discoveries stand out: Homo floresiensis, the \"hobbits\" of Indonesia, described in 2004, stood about 1m (3ft) tall and had a brain of roughly 380 cubic cm (23 cubic inches), yet they made stone tools. And Homo naledi, found deep in a South African cave system, had a small brain too. Researcher Lee Berger claims they controlled fire and buried their dead, but other scientists harshly criticized his team's burial study, saying it \"does not meet the standards of our field\". Meanwhile, neuroscientists point to other factors: the brain's wiring diagram, or \"connectome\", changes in neuron shape and growth, and differences in which genes are turned on. Humans even show stronger connectivity in language-related regions than chimpanzees do. \"I think it's just one of many factors,\" says neurobiologist Debra Silver of brain size.",
+  "sentences": [
+    "In the early 1900s, the anatomist Arthur Keith argued that human thinking became possible only once brains passed a certain threshold — about 900 cubic cm (55 cubic inches) for our species.",
+    "That idea now looks shaky.",
+    "Two recent discoveries stand out: Homo floresiensis, the \"hobbits\" of Indonesia, described in 2004, stood about 1m (3ft) tall and had a brain of roughly 380 cubic cm (23 cubic inches), yet they made stone tools.",
+    "And Homo naledi, found deep in a South African cave system, had a small brain too.",
+    "Researcher Lee Berger claims they controlled fire and buried their dead, but other scientists harshly criticized his team's burial study, saying it \"does not meet the standards of our field\".",
+    "Meanwhile, neuroscientists point to other factors: the brain's wiring diagram, or \"connectome\", changes in neuron shape and growth, and differences in which genes are turned on.",
+    "Humans even show stronger connectivity in language-related regions than chimpanzees do.",
+    "\"I think it's just one of many factors,\" says neurobiologist Debra Silver of brain size."
+  ],
+  "questions": [
+    {
+      "question": "What did the small \"hobbits\" of Flores make?",
+      "options": [
+        "Stone tools",
+        "Large houses",
+        "Metal weapons",
+        "Written books"
+      ],
+      "answer": "Stone tools"
+    },
+    {
+      "question": "Why does the discovery of Homo floresiensis make Arthur Keith's brain-size threshold look shaky?",
+      "options": [
+        "It had a small brain but still made stone tools.",
+        "It had a large brain but could not use tools.",
+        "It lived only after humans developed modern language.",
+        "It was the first species found with a written language."
+      ],
+      "answer": "It had a small brain but still made stone tools."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231204-human-intelligence-its-how-your-brain-is-wired-rather-than-size-that-matters"
+}

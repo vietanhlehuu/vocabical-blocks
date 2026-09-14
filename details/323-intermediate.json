@@ -1,0 +1,42 @@
+{
+  "title": "The mosquito-bourne virus that's spreading without a cure",
+  "introduction": null,
+  "language": "en",
+  "main_content": "West Nile virus is spreading across the US and Europe, and there is still no vaccine or cure for humans. Anthony Fauci, the 83-year-old doctor who became the face of the US Covid-19 response, recently caught it from a mosquito in his backyard in Washington DC. The CDC says about 2,000 Americans fall ill every year, causing 1,200 life-threatening neurological illnesses and over 120 deaths. The virus reached the US in 1999, when an outbreak in New York City infected about 8,200 people. Since then there have been more than 59,000 cases and over 2,900 deaths. Birds carry the virus, and mosquitoes pass it to people after biting infected birds. Only about one in five infected people feels mild symptoms, but in around 1 in 150 cases the virus invades the brain. Kristy Murray, a researcher at Emory University, says severe patients often face lasting damage: about 10% die and 70-80% have long-term neurological problems. Safe vaccines have existed for horses for 20 years, but nine human vaccine trials between 2004 and 2016 never reached Phase 3, partly because outbreaks are unpredictable. Scientists now suggest targeted vaccines for older people or high-risk regions, and some experts believe steroid drugs might help treat brain inflammation.",
+  "sentences": [
+    "West Nile virus is spreading across the US and Europe, and there is still no vaccine or cure for humans.",
+    "Anthony Fauci, the 83-year-old doctor who became the face of the US Covid-19 response, recently caught it from a mosquito in his backyard in Washington DC.",
+    "The CDC says about 2,000 Americans fall ill every year, causing 1,200 life-threatening neurological illnesses and over 120 deaths.",
+    "The virus reached the US in 1999, when an outbreak in New York City infected about 8,200 people.",
+    "Since then there have been more than 59,000 cases and over 2,900 deaths.",
+    "Birds carry the virus, and mosquitoes pass it to people after biting infected birds.",
+    "Only about one in five infected people feels mild symptoms, but in around 1 in 150 cases the virus invades the brain.",
+    "Kristy Murray, a researcher at Emory University, says severe patients often face lasting damage: about 10% die and 70-80% have long-term neurological problems.",
+    "Safe vaccines have existed for horses for 20 years, but nine human vaccine trials between 2004 and 2016 never reached Phase 3, partly because outbreaks are unpredictable.",
+    "Scientists now suggest targeted vaccines for older people or high-risk regions, and some experts believe steroid drugs might help treat brain inflammation."
+  ],
+  "questions": [
+    {
+      "question": "What carries West Nile virus?",
+      "options": [
+        "Mosquitoes",
+        "Birds",
+        "Horses",
+        "Doctors"
+      ],
+      "answer": "Mosquitoes"
+    },
+    {
+      "question": "Why did the nine human West Nile vaccine trials between 2004 and 2016 not reach Phase 3?",
+      "options": [
+        "The vaccines were unsafe for horses.",
+        "West Nile outbreaks were too unpredictable to prove that the vaccines worked.",
+        "The trials included only people under 60.",
+        "A human vaccine was already available worldwide."
+      ],
+      "answer": "West Nile outbreaks were too unpredictable to prove that the vaccines worked."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240919-the-virus-spreading-without-a-cure"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The rise and fall of artificial gravity",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Weightlessness hurts astronauts' bodies. They lose bone density and muscle, and their vision can be affected, says Nasa biologist Sharmila Bhattacharya. Studies also point to trouble with balance, sleep, the cardiovascular system, and even the immune system. To study the problem, the European Space Agency ran bed rest studies in which volunteers stayed inactive for 21 days, and a year-long joint Nasa/Russian mission on the ISS will test fixes like improved exercise and nutrition plans. One older answer to the problem was artificial gravity: giant spinning wheels that push people toward the outer wall, creating a force that feels like gravity. The bigger the wheel and the faster it turns, the stronger the effect. Designers such as H E Ross imagined a spinning 'refueling station' back in 1949, and Nasa studies from the late 1960s assumed every future station would spin too. But Nasa dropped the idea in the 1970s after the Skylab missions showed that stations were mainly useful for microgravity research. Editor David Baker, a former Nasa engineer, now thinks those old designs might be worth revisiting. Cheaper ideas, like spinning a capsule on a tether or using a small spinning chair, are also being studied.",
+  "sentences": [
+    "Weightlessness hurts astronauts' bodies.",
+    "They lose bone density and muscle, and their vision can be affected, says Nasa biologist Sharmila Bhattacharya.",
+    "Studies also point to trouble with balance, sleep, the cardiovascular system, and even the immune system.",
+    "To study the problem, the European Space Agency ran bed rest studies in which volunteers stayed inactive for 21 days, and a year-long joint Nasa/Russian mission on the ISS will test fixes like improved exercise and nutrition plans.",
+    "One older answer to the problem was artificial gravity: giant spinning wheels that push people toward the outer wall, creating a force that feels like gravity.",
+    "The bigger the wheel and the faster it turns, the stronger the effect.",
+    "Designers such as H E Ross imagined a spinning 'refueling station' back in 1949, and Nasa studies from the late 1960s assumed every future station would spin too.",
+    "But Nasa dropped the idea in the 1970s after the Skylab missions showed that stations were mainly useful for microgravity research.",
+    "Editor David Baker, a former Nasa engineer, now thinks those old designs might be worth revisiting.",
+    "Cheaper ideas, like spinning a capsule on a tether or using a small spinning chair, are also being studied."
+  ],
+  "questions": [
+    {
+      "question": "What can happen to astronauts' bodies when they live in space?",
+      "options": [
+        "They can lose bone and muscle.",
+        "They become stronger and taller.",
+        "They stop needing sleep.",
+        "Their vision always becomes perfect."
+      ],
+      "answer": "They can lose bone and muscle."
+    },
+    {
+      "question": "According to the summary, how does changing the size and speed of a spinning wheel affect its artificial-gravity effect?",
+      "options": [
+        "A larger wheel and faster rotation produce a stronger effect.",
+        "A smaller wheel and slower rotation produce a stronger effect.",
+        "Only the wheel's color changes the strength of the effect.",
+        "The size and speed have no effect on artificial gravity."
+      ],
+      "answer": "A larger wheel and faster rotation produce a stronger effect."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20130121-worth-the-weight"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Anti-ageing: Is it possible, and would we want it?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Stopping aging has been a human dream for thousands of years, and science is starting to test the idea. In the 1850s, life expectancy in the US was only 40 years at birth; today the average American can expect to live until at least 78. Recent research offers more hope. Diabetic mice that took metformin, a drug first introduced in 1957, lived longer than non-diabetic mice that did not take it. In 2005 experiments, old mice given young blood became healthier, though blood transfusions carry real risks like lung injury and infections. Another compound, Foxo4-DRI, removed worn-out cells from mice, which then lived longer and stayed active at an age equal to about 100 human years. But experts see big social questions too. Population growth depends more on birth rates than on death rates, says Jane Falkingham of the University of Southampton. There is also a worry that only rich people could afford such treatments, since Foxo4-DRI costs about a few thousand euros for 10mg. Sarah Harper of the University of Oxford believes the goal should be helping everyone stay healthy longer rather than letting a few people live far into the future.",
+  "sentences": [
+    "Stopping aging has been a human dream for thousands of years, and science is starting to test the idea.",
+    "In the 1850s, life expectancy in the US was only 40 years at birth; today the average American can expect to live until at least 78.",
+    "Recent research offers more hope.",
+    "Diabetic mice that took metformin, a drug first introduced in 1957, lived longer than non-diabetic mice that did not take it.",
+    "In 2005 experiments, old mice given young blood became healthier, though blood transfusions carry real risks like lung injury and infections.",
+    "Another compound, Foxo4-DRI, removed worn-out cells from mice, which then lived longer and stayed active at an age equal to about 100 human years.",
+    "But experts see big social questions too.",
+    "Population growth depends more on birth rates than on death rates, says Jane Falkingham of the University of Southampton.",
+    "There is also a worry that only rich people could afford such treatments, since Foxo4-DRI costs about a few thousand euros for 10mg.",
+    "Sarah Harper of the University of Oxford believes the goal should be helping everyone stay healthy longer rather than letting a few people live far into the future."
+  ],
+  "questions": [
+    {
+      "question": "Which medicine helped mice live longer?",
+      "options": [
+        "Metformin",
+        "Foxo4-DRI",
+        "Young blood",
+        "A blood transfusion"
+      ],
+      "answer": "Metformin"
+    },
+    {
+      "question": "According to the intermediate summary, what health risks may blood transfusions involve when old mice are given young blood?",
+      "options": [
+        "Lung injury and infections",
+        "Memory loss and blindness",
+        "Diabetes and high blood pressure",
+        "Broken bones and muscle pain"
+      ],
+      "answer": "Lung injury and infections"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170928-anti-ageing-is-it-possible-and-would-we-want-it"
+}

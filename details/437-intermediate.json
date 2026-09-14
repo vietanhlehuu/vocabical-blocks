@@ -1,0 +1,41 @@
+{
+  "title": "Why do some people feel tired all the time?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Feeling tired even after a full night's sleep is surprisingly common. A 2023 meta-analysis of 91 studies found that one in five adults worldwide had general fatigue lasting up to six months, with no underlying medical condition. In the US, 44% of more than 1,000 adults surveyed by the National Sleep Foundation in 2019 said they felt sleepy two to four days a week, and in the UK, one in eight adults said they were tired \"all the time\". Scientists don't fully understand fatigue yet. It's different from sleepiness, and it can be physical, mental, or emotional. It's also a symptom of many conditions, from depression to long Covid, so doctors first rule out medical causes with blood tests. But those tests come back normal in 90% of primary care cases. Often the cause is stress, poor sleep quality, snoring or sleep apnea, dehydration, caffeine, or alcohol. Experts recommend seven to nine hours of good-quality sleep, synced with your body clock, along with exercise, balanced diet, and stress management.",
+  "sentences": [
+    "Feeling tired even after a full night's sleep is surprisingly common.",
+    "A 2023 meta-analysis of 91 studies found that one in five adults worldwide had general fatigue lasting up to six months, with no underlying medical condition.",
+    "In the US, 44% of more than 1,000 adults surveyed by the National Sleep Foundation in 2019 said they felt sleepy two to four days a week, and in the UK, one in eight adults said they were tired \"all the time\".",
+    "Scientists don't fully understand fatigue yet.",
+    "It's different from sleepiness, and it can be physical, mental, or emotional.",
+    "It's also a symptom of many conditions, from depression to long Covid, so doctors first rule out medical causes with blood tests.",
+    "But those tests come back normal in 90% of primary care cases.",
+    "Often the cause is stress, poor sleep quality, snoring or sleep apnea, dehydration, caffeine, or alcohol.",
+    "Experts recommend seven to nine hours of good-quality sleep, synced with your body clock, along with exercise, balanced diet, and stress management."
+  ],
+  "questions": [
+    {
+      "question": "What can make a person feel tired even after sleeping?",
+      "options": [
+        "Waking up many times during the night",
+        "Drinking enough water every day",
+        "Having normal blood test results",
+        "Going to bed at the same time"
+      ],
+      "answer": "Waking up many times during the night"
+    },
+    {
+      "question": "Why do doctors often order blood tests when a patient has ongoing fatigue?",
+      "options": [
+        "To rule out medical causes of the fatigue",
+        "To prove that the patient is sleeping for eight hours",
+        "To measure how many times the patient wakes up",
+        "To show that stress is the only possible cause"
+      ],
+      "answer": "To rule out medical causes of the fatigue"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240125-why-do-some-people-feel-tired-all-the-time"
+}

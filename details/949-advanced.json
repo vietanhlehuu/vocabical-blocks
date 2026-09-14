@@ -1,0 +1,51 @@
+{
+  "title": "To find aliens, we need to build a giant space parasol",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronomers have charted thousands of exoplanets over the past few years — roughly one planet per star, on average — which has turned the search for alien life into serious science. As Nick Siegler of Nasa's Exoplanet Exploration Program puts it, the field is shifting from asking whether planets exist to asking whether anything lives on them. The catch is that spotting signs of life from millions of miles away is extraordinarily hard: a Sun-like star outshines an Earth-sized planet by a factor of 10 billion, drowning out any signal. Sara Seager of MIT argues that a true Earth twin won't be found in the next decade or two without Starshade, a flower-shaped shield that would unfurl to a diameter of 34m (112ft), fly tens of thousands of kilometers from its telescope — the two craft could separate by up to 50,000 kilometers (31,250 miles) — and suppress diffraction so the starlight never reaches the camera. The goal is to read planetary atmospheres for biosignatures such as oxygen, which makes up 20% of Earth's air and would largely vanish without photosynthetic life. The transit method used by the James Webb Space Telescope, slated for launch in 2018, can probe atmospheres but only around small M dwarf stars, not Sun-like ones. Jeremy Kasdin of Princeton University has run desert experiments and lab tests with a miniature setup stretching 78m (257ft); he sees no technical impediment to flying Starshade in the 2020s, possibly by 2026 if funding comes through. A rival approach, the coronagraph flying aboard WFIRST, blocks starlight inside the telescope but remains fragile and vulnerable to heat and vibration. Siegler favors pursuing both: \"We want multiple approaches in case one doesn't work.\"",
+  "sentences": [
+    "Astronomers have charted thousands of exoplanets over the past few years — roughly one planet per star, on average — which has turned the search for alien life into serious science.",
+    "As Nick Siegler of Nasa's Exoplanet Exploration Program puts it, the field is shifting from asking whether planets exist to asking whether anything lives on them.",
+    "The catch is that spotting signs of life from millions of miles away is extraordinarily hard: a Sun-like star outshines an Earth-sized planet by a factor of 10 billion, drowning out any signal.",
+    "Sara Seager of MIT argues that a true Earth twin won't be found in the next decade or two without Starshade, a flower-shaped shield that would unfurl to a diameter of 34m (112ft), fly tens of thousands of kilometers from its telescope — the two craft could separate by up to 50,000 kilometers (31,250 miles) — and suppress diffraction so the starlight never reaches the camera.",
+    "The goal is to read planetary atmospheres for biosignatures such as oxygen, which makes up 20% of Earth's air and would largely vanish without photosynthetic life.",
+    "The transit method used by the James Webb Space Telescope, slated for launch in 2018, can probe atmospheres but only around small M dwarf stars, not Sun-like ones.",
+    "Jeremy Kasdin of Princeton University has run desert experiments and lab tests with a miniature setup stretching 78m (257ft); he sees no technical impediment to flying Starshade in the 2020s, possibly by 2026 if funding comes through.",
+    "A rival approach, the coronagraph flying aboard WFIRST, blocks starlight inside the telescope but remains fragile and vulnerable to heat and vibration.",
+    "Siegler favors pursuing both: \"We want multiple approaches in case one doesn't work.\""
+  ],
+  "questions": [
+    {
+      "question": "What is Starshade designed to do?",
+      "options": [
+        "To block a star's light so a telescope can see nearby planets",
+        "To make Earth-size planets brighter than their stars",
+        "To carry astronauts to planets around other stars",
+        "To measure how wide a star is in space"
+      ],
+      "answer": "To block a star's light so a telescope can see nearby planets"
+    },
+    {
+      "question": "Why do scientists hope to find gases such as oxygen in a planet's atmosphere?",
+      "options": [
+        "Because these gases make the planet easier to reach",
+        "Because oxygen is the brightest gas near a star",
+        "Because plants and photosynthetic bacteria make almost all of Earth's oxygen",
+        "Because every planet outside our Solar System contains oxygen"
+      ],
+      "answer": "Because plants and photosynthetic bacteria make almost all of Earth's oxygen"
+    },
+    {
+      "question": "Why does Siegler favor pursuing both Starshade and a coronagraph instead of relying on only one method?",
+      "options": [
+        "Because using multiple approaches provides a backup if one system fails",
+        "Because both systems must operate inside the same telescope",
+        "Because the coronagraph is already proven to be more reliable than Starshade",
+        "Because Starshade can only study planets around small M dwarf stars"
+      ],
+      "answer": "Because using multiple approaches provides a backup if one system fails"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20151115-to-find-aliens-we-need-to-build-a-giant-space-parasol"
+}

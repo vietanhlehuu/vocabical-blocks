@@ -1,0 +1,53 @@
+{
+  "title": "Need a good night's sleep? Try changing how you think about it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A growing body of research suggests that how refreshed you feel after a bad night may depend as much on your mindset as on the sleep itself. Nicole Tang, director of the Warwick Sleep and Pain Lab at the University of Warwick, says what we tell ourselves afterward — and how much we think it matters — shapes our perception of tiredness. One long-standing puzzle is \"paradoxical insomnia\": people who feel fatigued even though polysomnography shows their sleep is normal. It may be common; a systematic review put prevalence among insomnia patients between 8% and 66%. The obsession with strict sleep rules helps drive a $78bn (£58bn) and growing industry, yet experts note the relationship between sleep duration and long-term health remains unclear — studies generally show associations, not causes. Evolutionary anthropologist David Samson of the University of Toronto has found that hunter-gatherers in Namibia and Bolivia sleep just 5.7 to 7.1 hours a night, more fragmented than industrial sleep, yet fewer than 3% report trouble falling or staying asleep, against up to 30% in industrial societies. \"9.5 out of 10\" foragers he asked said they love their sleep, and neither group even has a word for insomnia. He calls the Western narrative that we've never been more sleep-deprived \"total rubbish\". Rigid beliefs — \"if I don't get seven hours, I'll feel terrible tomorrow\" — fuel arousal and a vicious cycle, and even tracking devices can backfire: in one study, insomniacs given fake smartwatch feedback that they'd slept badly reported more fatigue, less alertness, and worse moods than those told they'd slept well. Belief even shapes performance: in a small lab study, participants who slept five hours but believed they'd slept eight had faster reaction times than those told the truth. Researchers caution against \"toxic positivity\", but suggest good sleep hygiene, a beginner's mindset, mood-boosting morning activities, and not canceling plans after a rough night.",
+  "sentences": [
+    "A growing body of research suggests that how refreshed you feel after a bad night may depend as much on your mindset as on the sleep itself.",
+    "Nicole Tang, director of the Warwick Sleep and Pain Lab at the University of Warwick, says what we tell ourselves afterward — and how much we think it matters — shapes our perception of tiredness.",
+    "One long-standing puzzle is \"paradoxical insomnia\": people who feel fatigued even though polysomnography shows their sleep is normal.",
+    "It may be common; a systematic review put prevalence among insomnia patients between 8% and 66%.",
+    "The obsession with strict sleep rules helps drive a $78bn (£58bn) and growing industry, yet experts note the relationship between sleep duration and long-term health remains unclear — studies generally show associations, not causes.",
+    "Evolutionary anthropologist David Samson of the University of Toronto has found that hunter-gatherers in Namibia and Bolivia sleep just 5.7 to 7.1 hours a night, more fragmented than industrial sleep, yet fewer than 3% report trouble falling or staying asleep, against up to 30% in industrial societies.",
+    "\"9.5 out of 10\" foragers he asked said they love their sleep, and neither group even has a word for insomnia.",
+    "He calls the Western narrative that we've never been more sleep-deprived \"total rubbish\".",
+    "Rigid beliefs — \"if I don't get seven hours, I'll feel terrible tomorrow\" — fuel arousal and a vicious cycle, and even tracking devices can backfire: in one study, insomniacs given fake smartwatch feedback that they'd slept badly reported more fatigue, less alertness, and worse moods than those told they'd slept well.",
+    "Belief even shapes performance: in a small lab study, participants who slept five hours but believed they'd slept eight had faster reaction times than those told the truth.",
+    "Researchers caution against \"toxic positivity\", but suggest good sleep hygiene, a beginner's mindset, mood-boosting morning activities, and not canceling plans after a rough night."
+  ],
+  "questions": [
+    {
+      "question": "What does paradoxical insomnia mean?",
+      "options": [
+        "You think you slept badly, but tests show you slept enough",
+        "You sleep for many hours but cannot remember your dreams",
+        "You sleep normally but wake up at exactly the same time every day",
+        "You feel tired because you choose to stay awake all night"
+      ],
+      "answer": "You think you slept badly, but tests show you slept enough"
+    },
+    {
+      "question": "What comparison did David Samson make between hunter-gatherer societies and industrial societies?",
+      "options": [
+        "Hunter-gatherers slept less but reported much less sleep trouble",
+        "Hunter-gatherers slept more and reported more sleep trouble",
+        "Both groups slept the same amount and reported the same level of sleep trouble",
+        "Industrial societies slept less but reported much less sleep trouble"
+      ],
+      "answer": "Hunter-gatherers slept less but reported much less sleep trouble"
+    },
+    {
+      "question": "What does the research suggest about strict sleep rules and long-term health?",
+      "options": [
+        "Strict rules can increase anxiety, while the long-term health relationship remains unclear",
+        "Strict rules improve sleep, and research proves they directly cause better long-term health",
+        "Strict rules have no effect, while research proves that sleep duration causes long-term health problems",
+        "Strict rules are unnecessary because sleep has no connection with long-term health"
+      ],
+      "answer": "Strict rules can increase anxiety, while the long-term health relationship remains unclear"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241014-need-a-good-nights-sleep-trying-changing-how-you-think-about-it"
+}

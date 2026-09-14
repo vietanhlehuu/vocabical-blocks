@@ -1,0 +1,51 @@
+{
+  "title": "Human intelligence: it’s how your brain is wired rather than size that matters",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The idea that human intelligence required a big brain has an uncomfortable history. Arthur Keith, an early 20th-Century anatomist who promoted scientific racism and backed the Piltdown Man hoax, proposed the \"cerebral Rubicon\": a volume threshold below which human reasoning supposedly couldn't emerge — around 600-750 cubic cm (37-46 cubic inches) for the genus Homo, and 900 cubic cm (55 cubic inches) for Homo sapiens. Paleoanthropology has complicated that story. Homo floresiensis, first described in 2004, stood just 1m (3ft) tall, died out at least 50,000 years ago, and had a chimpanzee-sized brain of about 380 cubic cm (23 cubic inches) or perhaps 426 cubic cm (26 cubic inches) — yet made stone tools, though claims about their control of fire were later walked back. Homo naledi, found in South Africa's Rising Star cave system and dated to between 200,000 and 300,000 years ago, prompted Lee Berger to argue for fire use and deliberate burials. His announcement, including via a Netflix documentary before peer review, drew fierce criticism from colleagues. Meanwhile, neuroscience offers subtler explanations: humans have unusually strong connectivity between language regions, altered proportions of cell types such as von Economo neurons, uniquely activated microglial genes, slower neuronal maturation, and human-specific mutations — van den Heuvel's team traced 13.5 million of them across five million years, occurring in two bursts. Gene expression may even let cortical neurons make dopamine, which Sestan speculates could be \"a reward system for just thinking\" — though he stresses that remains speculation. \"I think it's just one of many factors,\" Silver says of brain size.",
+  "sentences": [
+    "The idea that human intelligence required a big brain has an uncomfortable history.",
+    "Arthur Keith, an early 20th-Century anatomist who promoted scientific racism and backed the Piltdown Man hoax, proposed the \"cerebral Rubicon\": a volume threshold below which human reasoning supposedly couldn't emerge — around 600-750 cubic cm (37-46 cubic inches) for the genus Homo, and 900 cubic cm (55 cubic inches) for Homo sapiens.",
+    "Paleoanthropology has complicated that story.",
+    "Homo floresiensis, first described in 2004, stood just 1m (3ft) tall, died out at least 50,000 years ago, and had a chimpanzee-sized brain of about 380 cubic cm (23 cubic inches) or perhaps 426 cubic cm (26 cubic inches) — yet made stone tools, though claims about their control of fire were later walked back.",
+    "Homo naledi, found in South Africa's Rising Star cave system and dated to between 200,000 and 300,000 years ago, prompted Lee Berger to argue for fire use and deliberate burials.",
+    "His announcement, including via a Netflix documentary before peer review, drew fierce criticism from colleagues.",
+    "Meanwhile, neuroscience offers subtler explanations: humans have unusually strong connectivity between language regions, altered proportions of cell types such as von Economo neurons, uniquely activated microglial genes, slower neuronal maturation, and human-specific mutations — van den Heuvel's team traced 13.5 million of them across five million years, occurring in two bursts.",
+    "Gene expression may even let cortical neurons make dopamine, which Sestan speculates could be \"a reward system for just thinking\" — though he stresses that remains speculation.",
+    "\"I think it's just one of many factors,\" Silver says of brain size."
+  ],
+  "questions": [
+    {
+      "question": "What did the small \"hobbits\" of Flores make?",
+      "options": [
+        "Stone tools",
+        "Large houses",
+        "Metal weapons",
+        "Written books"
+      ],
+      "answer": "Stone tools"
+    },
+    {
+      "question": "Why does the discovery of Homo floresiensis make Arthur Keith's brain-size threshold look shaky?",
+      "options": [
+        "It had a small brain but still made stone tools.",
+        "It had a large brain but could not use tools.",
+        "It lived only after humans developed modern language.",
+        "It was the first species found with a written language."
+      ],
+      "answer": "It had a small brain but still made stone tools."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's account of what may contribute to human intelligence?",
+      "options": [
+        "Brain size may matter, but intelligence likely also depends on connectivity, cell development, and gene activity.",
+        "Brain size is the only reliable explanation for intelligence, despite the evidence from small-brained hominins.",
+        "Human intelligence is fully explained by the ability to control fire and deliberately bury the dead.",
+        "Gene activity proves that thinking always creates a dopamine reward system in cortical neurons."
+      ],
+      "answer": "Brain size may matter, but intelligence likely also depends on connectivity, cell development, and gene activity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231204-human-intelligence-its-how-your-brain-is-wired-rather-than-size-that-matters"
+}

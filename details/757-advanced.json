@@ -1,0 +1,54 @@
+{
+  "title": "The African lake with explosive power",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lake Kivu doesn't behave like other deep lakes. Normally, cooling surface water sinks and warmer water rises, a process called convection that keeps deep lakes mixed. But Kivu, straddling the border between Rwanda and the Democratic Republic of the Congo along the East African Rift Valley, has hot springs feeding carbon dioxide and methane into its bottom layers, and its great depth — more than 460 meters (1,500 feet) — creates pressure strong enough to keep those gases dissolved. The result, according to limnologist Sergei Katsev of the University of Minnesota Duluth, is a stack of distinct water layers with sharply different densities that barely interact; aquatic physicist Alfred Wüest describes the deep mass as essentially sitting still for thousands of years. That trapped gas makes researchers nervous. In 1986, Cameroon's much smaller Lake Nyos released a deadly CO2 cloud that asphyxiated an estimated 1,800 people, and Katsev says Kivu \"has the potential for a major, catastrophic limnic eruption.\" More than two million people live nearby today, including roughly one million in Bukavu, and sediment cores hint at earlier eruptions some 3,500 to 5,000 years ago. Earthquakes, droughts, extreme rainfall, and volcanism are all possible triggers, though MacIntyre notes modeling suggests an underwater eruption wouldn't disrupt the lake enough. Monitoring continues — more than a dozen seismic stations watch the area in real time — but the gas itself is rising: between 1974 and 2004, CO2 concentrations climbed 10% and methane 15-20%. The twist is that this menace doubles as fuel. Rwanda launched a pilot methane program in 2008, and the KivuWatt project, online since 2015, pumps up deep water, extracts the methane to generate electricity, and returns the CO2 to the lake bottom. Once fully running, its 100 megawatts could matter enormously for Rwanda, where only 35% of the population has electricity — a partial answer, if not a cure, to the danger lurking below.",
+  "sentences": [
+    "Lake Kivu doesn't behave like other deep lakes.",
+    "Normally, cooling surface water sinks and warmer water rises, a process called convection that keeps deep lakes mixed.",
+    "But Kivu, straddling the border between Rwanda and the Democratic Republic of the Congo along the East African Rift Valley, has hot springs feeding carbon dioxide and methane into its bottom layers, and its great depth — more than 460 meters (1,500 feet) — creates pressure strong enough to keep those gases dissolved.",
+    "The result, according to limnologist Sergei Katsev of the University of Minnesota Duluth, is a stack of distinct water layers with sharply different densities that barely interact; aquatic physicist Alfred Wüest describes the deep mass as essentially sitting still for thousands of years.",
+    "That trapped gas makes researchers nervous.",
+    "In 1986, Cameroon's much smaller Lake Nyos released a deadly CO2 cloud that asphyxiated an estimated 1,800 people, and Katsev says Kivu \"has the potential for a major, catastrophic limnic eruption.\"",
+    "More than two million people live nearby today, including roughly one million in Bukavu, and sediment cores hint at earlier eruptions some 3,500 to 5,000 years ago.",
+    "Earthquakes, droughts, extreme rainfall, and volcanism are all possible triggers, though MacIntyre notes modeling suggests an underwater eruption wouldn't disrupt the lake enough.",
+    "Monitoring continues — more than a dozen seismic stations watch the area in real time — but the gas itself is rising: between 1974 and 2004, CO2 concentrations climbed 10% and methane 15-20%.",
+    "The twist is that this menace doubles as fuel.",
+    "Rwanda launched a pilot methane program in 2008, and the KivuWatt project, online since 2015, pumps up deep water, extracts the methane to generate electricity, and returns the CO2 to the lake bottom.",
+    "Once fully running, its 100 megawatts could matter enormously for Rwanda, where only 35% of the population has electricity — a partial answer, if not a cure, to the danger lurking below."
+  ],
+  "questions": [
+    {
+      "question": "What may lower the danger at Lake Kivu?",
+      "options": [
+        "The hot springs adding more gases",
+        "Taking methane from the lake and burning it to make electricity",
+        "The lake becoming deeper than 460 meters",
+        "Moving all nearby people to Cameroon"
+      ],
+      "answer": "Taking methane from the lake and burning it to make electricity"
+    },
+    {
+      "question": "Why do the carbon dioxide and methane in Lake Kivu stay dissolved instead of escaping?",
+      "options": [
+        "The lake is too shallow for the gases to rise",
+        "The gases are frozen inside the hot springs",
+        "The enormous pressure in the lake's deep layers holds the gases in the water",
+        "Heavy rain removes the gases before they can escape"
+      ],
+      "answer": "The enormous pressure in the lake's deep layers holds the gases in the water"
+    },
+    {
+      "question": "Why does the KivuWatt project represent only a partial answer to Lake Kivu's danger, even though it can provide important benefits for Rwanda?",
+      "options": [
+        "It produces electricity but increases both gases in the lake",
+        "It removes all the dissolved gases and completely eliminates the eruption risk",
+        "It extracts methane for electricity and returns carbon dioxide to the lake, reducing but not curing the danger",
+        "It mainly monitors earthquakes and does not use any gas from the lake"
+      ],
+      "answer": "It extracts methane for electricity and returns carbon dioxide to the lake, reducing but not curing the danger"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201009-lake-kivu-the-african-lake-that-could-explode-with-methane"
+}

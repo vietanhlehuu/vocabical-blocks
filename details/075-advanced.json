@@ -1,0 +1,54 @@
+{
+  "title": "Trillions of miles of data: Your car is spying on you, and it's only just the beginning",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cars used to symbolize freedom, but according to this report they've become some of the most aggressive data collectors around. Connected vehicles can log precise locations, who's in the car, your seatbelt and braking habits, and even weight, age, race, and facial expressions captured by interior cameras. McKinsey found that 50% of cars on the road in 2021 had internet connections and predicted that figure would hit 95% by 2030. The consequences are already financial. A 2023 Mozilla review of 25 car brands found every single one failed its privacy standards, and 19 companies said they might sell your data. General Motors was accused of selling location data without consent; after the FTC took action, GM is barred from selling vehicle data for five years, though it can resume with drivers' express consent. One driver discovered that data broker LexisNexis held 130 pages of detail on six months of his trips, and his insurance jumped 21% — though LexisNexis and GM did not respond to requests for comment. Privacy analyst Jen Caltrider warns companies use this data to build inferences about your psychology and politics, and law enforcement can buy it when they can't get a search warrant. A coming federal mandate for impaired-driving prevention technology could hand the industry what amounts to medical data with zero privacy provisions — NHTSA says it continues to address privacy concerns, but implementation may be delayed. In the US there's no national privacy law; Europe offers stronger protections but enforcement is inconsistent. Experts suggest opting out of telematics programs — in Maryland, only 31% of drivers saw rates drop, while 24% saw increases and 45% saw no change — and using opt-out and deletion rights where they exist. Caltrider argues the burden shouldn't fall on drivers at all.",
+  "sentences": [
+    "Cars used to symbolize freedom, but according to this report they've become some of the most aggressive data collectors around.",
+    "Connected vehicles can log precise locations, who's in the car, your seatbelt and braking habits, and even weight, age, race, and facial expressions captured by interior cameras.",
+    "McKinsey found that 50% of cars on the road in 2021 had internet connections and predicted that figure would hit 95% by 2030.",
+    "The consequences are already financial.",
+    "A 2023 Mozilla review of 25 car brands found every single one failed its privacy standards, and 19 companies said they might sell your data.",
+    "General Motors was accused of selling location data without consent; after the FTC took action, GM is barred from selling vehicle data for five years, though it can resume with drivers' express consent.",
+    "One driver discovered that data broker LexisNexis held 130 pages of detail on six months of his trips, and his insurance jumped 21% — though LexisNexis and GM did not respond to requests for comment.",
+    "Privacy analyst Jen Caltrider warns companies use this data to build inferences about your psychology and politics, and law enforcement can buy it when they can't get a search warrant.",
+    "A coming federal mandate for impaired-driving prevention technology could hand the industry what amounts to medical data with zero privacy provisions — NHTSA says it continues to address privacy concerns, but implementation may be delayed.",
+    "In the US there's no national privacy law; Europe offers stronger protections but enforcement is inconsistent.",
+    "Experts suggest opting out of telematics programs — in Maryland, only 31% of drivers saw rates drop, while 24% saw increases and 45% saw no change — and using opt-out and deletion rights where they exist.",
+    "Caltrider argues the burden shouldn't fall on drivers at all."
+  ],
+  "questions": [
+    {
+      "question": "What can most new cars do while you drive?",
+      "options": [
+        "Send data out",
+        "Stop recording all information",
+        "Work without any internet connection",
+        "Delete every record automatically"
+      ],
+      "answer": "Send data out"
+    },
+    {
+      "question": "Why can information collected by cars cost drivers money?",
+      "options": [
+        "Insurance companies buy the data, and sharing it can raise insurance costs.",
+        "Car companies use the data to give every driver a free insurance policy.",
+        "The data makes cars use more fuel whenever they connect to the internet.",
+        "Drivers must pay data brokers to keep their trips from being recorded."
+      ],
+      "answer": "Insurance companies buy the data, and sharing it can raise insurance costs."
+    },
+    {
+      "question": "What does the report suggest about making drivers responsible for protecting their vehicle data?",
+      "options": [
+        "Drivers can take some steps, but the report argues that the burden should not fall on them because protections are weak or incomplete.",
+        "Drivers have complete control over their data, so companies should not face privacy rules.",
+        "Drivers cannot protect their data in any way, because every country has the same privacy law.",
+        "Drivers should accept data collection because stronger privacy protections would make connected cars impossible."
+      ],
+      "answer": "Drivers can take some steps, but the report argues that the burden should not fall on them because protections are weak or incomplete."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260513-your-car-is-spying-on-you-its-about-to-get-worse"
+}

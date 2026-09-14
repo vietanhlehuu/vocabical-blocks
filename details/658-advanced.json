@@ -1,0 +1,52 @@
+{
+  "title": "Why climate change is inherently racist",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Climate change divides along racial lines, both between and within nations. Two American disasters open the story: Hurricane Katrina battered New Orleans' black neighborhoods in 2005, and twelve years later black districts of Houston absorbed Hurricane Harvey's full force. Globally, the pattern repeats at scale. Zambia's average carbon footprint is just 0.36 tons per person per year — under one-tenth of the UK's — yet drought left over a million Zambians needing food assistance in 2021, and the country ranked number one among the most under-reported humanitarian crises that year. Climate scientist Mulako Kabisa notes three decades of rising temperatures and shrinking rainfall have caused crop failures, livestock deaths, and GDP losses. Activist Veronica Mulenga says Africa was marginalized at COP26 in Glasgow, where vaccine shortages and funding gaps kept many delegates and activists — including herself — from taking part, a criticism the UK's COP26 team did not answer when contacted. Anthropologist Jason Hickel's study of fair shares of the planet's 'safe' CO2 boundary attributes 92% of excess global emissions to the Global North against just 8% from the Global South, a disparity he frames as colonial: communities there were hit first by colonization and now by climate breakdown. Asad Rehman of the charity War on Want goes further, blaming \"racialized capitalism\" for four decades of failed climate diplomacy, arguing its economic logic holds that some people can be sacrificed. Environmental justice also has deep American roots: in the early 1980s campaigners spotted landfill sites clustered near black neighborhoods, Robert Bullard wrote on the theme in his 1993 book, and research shows majority-black, Hispanic, or Native American districts face 50% greater wildfire vulnerability because of underfunded services, less fire-risk spending, and lower insurance rates. Whether wealthy nations accept loss-and-damage compensation and reparations will decide if climate change unites humanity or becomes another chapter of racial oppression alongside slavery, colonialism, and empire.",
+  "sentences": [
+    "Climate change divides along racial lines, both between and within nations.",
+    "Two American disasters open the story: Hurricane Katrina battered New Orleans' black neighborhoods in 2005, and twelve years later black districts of Houston absorbed Hurricane Harvey's full force.",
+    "Globally, the pattern repeats at scale.",
+    "Zambia's average carbon footprint is just 0.36 tons per person per year — under one-tenth of the UK's — yet drought left over a million Zambians needing food assistance in 2021, and the country ranked number one among the most under-reported humanitarian crises that year.",
+    "Climate scientist Mulako Kabisa notes three decades of rising temperatures and shrinking rainfall have caused crop failures, livestock deaths, and GDP losses.",
+    "Activist Veronica Mulenga says Africa was marginalized at COP26 in Glasgow, where vaccine shortages and funding gaps kept many delegates and activists — including herself — from taking part, a criticism the UK's COP26 team did not answer when contacted.",
+    "Anthropologist Jason Hickel's study of fair shares of the planet's 'safe' CO2 boundary attributes 92% of excess global emissions to the Global North against just 8% from the Global South, a disparity he frames as colonial: communities there were hit first by colonization and now by climate breakdown.",
+    "Asad Rehman of the charity War on Want goes further, blaming \"racialized capitalism\" for four decades of failed climate diplomacy, arguing its economic logic holds that some people can be sacrificed.",
+    "Environmental justice also has deep American roots: in the early 1980s campaigners spotted landfill sites clustered near black neighborhoods, Robert Bullard wrote on the theme in his 1993 book, and research shows majority-black, Hispanic, or Native American districts face 50% greater wildfire vulnerability because of underfunded services, less fire-risk spending, and lower insurance rates.",
+    "Whether wealthy nations accept loss-and-damage compensation and reparations will decide if climate change unites humanity or becomes another chapter of racial oppression alongside slavery, colonialism, and empire."
+  ],
+  "questions": [
+    {
+      "question": "How much carbon dioxide does each person in Zambia produce each year?",
+      "options": [
+        "0.36 tons",
+        "3.6 tons",
+        "36 tons",
+        "0.036 tons"
+      ],
+      "answer": "0.36 tons"
+    },
+    {
+      "question": "What combination of climate changes did Mulako Kabisa say had caused crop failures, livestock deaths, and GDP losses in Zambia?",
+      "options": [
+        "Three decades of higher temperatures and reduced rainfall",
+        "One year of record floods and falling temperatures",
+        "Three decades of lower temperatures and increased rainfall",
+        "A short period of mild weather and stable rainfall"
+      ],
+      "answer": "Three decades of higher temperatures and reduced rainfall"
+    },
+    {
+      "question": "What does Hickel's 92/8 finding, as presented in the article, imply about climate responsibility and justice?",
+      "options": [
+        "The Global North bears most responsibility for excess emissions, while the Global South suffers greater harm and may deserve compensation.",
+        "The Global South caused most excess emissions, so the Global North should receive compensation.",
+        "Emissions and climate harm are shared equally, so compensation claims are not supported.",
+        "The 92/8 difference proves that climate change affects only poorer countries and has no link to colonialism."
+      ],
+      "answer": "The Global North bears most responsibility for excess emissions, while the Global South suffers greater harm and may deserve compensation."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220125-why-climate-change-is-inherently-racist"
+}

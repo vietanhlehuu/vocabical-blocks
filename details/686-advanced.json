@@ -1,0 +1,53 @@
+{
+  "title": "The people who claim to hear the Northern Lights",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For centuries, observers have insisted the aurora borealis isn't silent. Witnesses across northern latitudes described a quiet crackling, whooshing, or whizzing during intense displays — one likened it to \"rustling silk,\" another to \"two planks meeting flat ways.\" In the early 1930s, testimonies flooded into The Shetland News, backed by similar accounts from northern Canada and Norway. Yet scientists dismissed these reports as folklore or auditory illusion, and with reason: measurements from the Second International Polar Year of 1932-33 placed aurorae typically 100km (62 miles) overhead, rarely below 80km (50 miles) — suggesting any audible sound could never reach the surface. Physicist Sir Oliver Lodge even suggested the noises might be psychological, much like the imagined whoosh of meteors. The explanation that eventually won out came from Canadian astronomer Clarence Chant in 1923. He proposed that the lights' motion disturbs Earth's magnetic field, electrifying the atmosphere even at a distance; when this charge meets objects near the ground — fir trees, clothing, spectacles — it crackles like static. Occasional reports of ozone's metallic smell fit neatly with the theory. His paper was largely ignored until two auroral physicists revived the evidence in the 1970s, and it's broadly accepted today, though the precise mechanism remains debated. A Finnish study recorded a sound apparently originating just 70m (230ft) above ground. Hearing it yourself takes luck and effort: the phenomenon appears in only 5% of violent displays, usually on mountaintops, though composer Ēriks Ešenvalds and a 2020 BBC Radio 3 program have brought the aurora's sound to audiences at home.",
+  "sentences": [
+    "For centuries, observers have insisted the aurora borealis isn't silent.",
+    "Witnesses across northern latitudes described a quiet crackling, whooshing, or whizzing during intense displays — one likened it to \"rustling silk,\" another to \"two planks meeting flat ways.\"",
+    "In the early 1930s, testimonies flooded into The Shetland News, backed by similar accounts from northern Canada and Norway.",
+    "Yet scientists dismissed these reports as folklore or auditory illusion, and with reason: measurements from the Second International Polar Year of 1932-33 placed aurorae typically 100km (62 miles) overhead, rarely below 80km (50 miles) — suggesting any audible sound could never reach the surface.",
+    "Physicist Sir Oliver Lodge even suggested the noises might be psychological, much like the imagined whoosh of meteors.",
+    "The explanation that eventually won out came from Canadian astronomer Clarence Chant in 1923.",
+    "He proposed that the lights' motion disturbs Earth's magnetic field, electrifying the atmosphere even at a distance; when this charge meets objects near the ground — fir trees, clothing, spectacles — it crackles like static.",
+    "Occasional reports of ozone's metallic smell fit neatly with the theory.",
+    "His paper was largely ignored until two auroral physicists revived the evidence in the 1970s, and it's broadly accepted today, though the precise mechanism remains debated.",
+    "A Finnish study recorded a sound apparently originating just 70m (230ft) above ground.",
+    "Hearing it yourself takes luck and effort: the phenomenon appears in only 5% of violent displays, usually on mountaintops, though composer Ēriks Ešenvalds and a 2020 BBC Radio 3 program have brought the aurora's sound to audiences at home."
+  ],
+  "questions": [
+    {
+      "question": "How often does the sound happen during very strong Northern Lights displays?",
+      "options": [
+        "5% of them",
+        "25% of them",
+        "50% of them",
+        "All of them"
+      ],
+      "answer": "5% of them"
+    },
+    {
+      "question": "Why did many scientists doubt reports that the Northern Lights made sounds?",
+      "options": [
+        "The auroras usually occurred too high for their sound to reach the ground.",
+        "The auroras could be seen only during the daytime.",
+        "The reported sounds were always louder than thunder.",
+        "Scientists had never observed an aurora themselves."
+      ],
+      "answer": "The auroras usually occurred too high for their sound to reach the ground."
+    },
+    {
+      "question": "Which statement best captures how the explanation for auroral sounds changed, while preserving the uncertainty that remains today?",
+      "options": [
+        "Reports were first rejected because the aurora was too high, but Chant's theory linked the sounds to changes in Earth's magnetic field that can create static-like sounds on objects near the ground; the theory is now broadly accepted despite debate over the exact mechanism.",
+        "Reports were accepted immediately because scientists proved that the aurora itself travels down to objects on the ground.",
+        "Reports remain dismissed because the aurora's height makes every physical explanation impossible, including Chant's theory.",
+        "Reports were explained mainly by the smell of ozone, and researchers now agree that psychological effects are the only cause."
+      ],
+      "answer": "Reports were first rejected because the aurora was too high, but Chant's theory linked the sounds to changes in Earth's magnetic field that can create static-like sounds on objects near the ground; the theory is now broadly accepted despite debate over the exact mechanism."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211001-the-people-who-claim-to-hear-the-northern-lights"
+}

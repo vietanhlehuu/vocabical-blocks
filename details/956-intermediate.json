@@ -1,0 +1,40 @@
+{
+  "title": "The secret sounds in movies and TV",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many of the sounds you hear in movies, TV shows, and sports broadcasts are not real at all. Sound artists create them after filming in a process called Foley, which was pioneered by Jack Foley during the silent film era of the early 20th Century. The sources are often surprising. In Star Trek, the sliding doors of the Enterprise were made from a piece of paper pulled out of an envelope. The Balrog in The Lord of the Rings came from dragging a breezeblock along a wooden floor, while the Ringwraith's cry started as plastic cups scraped together. For the 2014 remake of Godzilla, artists rubbed a balloon, squeaked an ironing board, and recorded a young donkey to make the Muto creatures' roars. Even live sports need help: since microphones can't cover a whole horse racing course, broadcasters play a slowed-down recording of a buffalo stampede over the race. Sometimes these fake sounds feel more real to us than the real thing would.",
+  "sentences": [
+    "Many of the sounds you hear in movies, TV shows, and sports broadcasts are not real at all.",
+    "Sound artists create them after filming in a process called Foley, which was pioneered by Jack Foley during the silent film era of the early 20th Century.",
+    "The sources are often surprising.",
+    "In Star Trek, the sliding doors of the Enterprise were made from a piece of paper pulled out of an envelope.",
+    "The Balrog in The Lord of the Rings came from dragging a breezeblock along a wooden floor, while the Ringwraith's cry started as plastic cups scraped together.",
+    "For the 2014 remake of Godzilla, artists rubbed a balloon, squeaked an ironing board, and recorded a young donkey to make the Muto creatures' roars.",
+    "Even live sports need help: since microphones can't cover a whole horse racing course, broadcasters play a slowed-down recording of a buffalo stampede over the race.",
+    "Sometimes these fake sounds feel more real to us than the real thing would."
+  ],
+  "questions": [
+    {
+      "question": "What makes the sliding-door sound in Star Trek?",
+      "options": [
+        "A baby elephant",
+        "A piece of paper pulled from an envelope",
+        "A recording of a buffalo stampede",
+        "A tiger and an alligator"
+      ],
+      "answer": "A piece of paper pulled from an envelope"
+    },
+    {
+      "question": "Why do broadcasters play a slowed-down recording of a buffalo stampede during a horse race?",
+      "options": [
+        "Real horses are too quiet to hear on television.",
+        "Microphones cannot cover the whole horse racing course.",
+        "Buffalo sounds are easier to record than horse sounds.",
+        "The recording makes the horses run faster."
+      ],
+      "answer": "Microphones cannot cover the whole horse racing course."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20150616-the-secret-sounds-in-movies-and-tv"
+}

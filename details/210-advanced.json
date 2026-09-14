@@ -1,0 +1,50 @@
+{
+  "title": "The mathematics of the perfect penalty shootout",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When England and Sweden couldn't be separated in their Euro 2025 quarter final, the shootout that followed became a lesson in randomness. Jennifer Falk saved three straight English kicks, consulting notes on her water bottle about each taker's preferred direction; England's Hannah Hampton kept pace by saving two Swedish attempts while two others sailed wide, leaving the sides level at two scored and four missed apiece. Lucy Bronze settled things by blasting her kick down the middle — she loves math, she said afterward, reasoning that a keeper can't afford to stand still — before teenager Smilla Holmberg skied Sweden's final kick. Bronze's instinct matches what game theorists call a mixed strategy: in a zero-sum contest between taker and keeper, no single placement is optimal, because predictability invites exploitation. The answer is to choose randomly each time — though true randomness is hard, since habits creep in, as Falk's notes proved. A 2002 study found takers in two top European leagues did mix randomly rather than favoring one side (alternating sides, notably, isn't random at all). The same logic governs tennis serves: pros win roughly two-thirds of service points — Carlos Alcaraz took 73% (121 of 165) in the recent Wimbledon final, Jannik Sinner 76% (116 of 152) — and Romain Gauriot of Deakin University, analyzing nearly half a million serves from over 3,000 matches, found professionals serve near-optimally randomly while juniors stay predictable. Beyond sport, the Naskapi people of eastern Canada have burned caribou bones for centuries to randomize hunting directions, and Richard Nixon's Madman Theory — arguably resurrected by Donald Trump in trade talks — weaponized unpredictability itself.",
+  "sentences": [
+    "When England and Sweden couldn't be separated in their Euro 2025 quarter final, the shootout that followed became a lesson in randomness.",
+    "Jennifer Falk saved three straight English kicks, consulting notes on her water bottle about each taker's preferred direction; England's Hannah Hampton kept pace by saving two Swedish attempts while two others sailed wide, leaving the sides level at two scored and four missed apiece.",
+    "Lucy Bronze settled things by blasting her kick down the middle — she loves math, she said afterward, reasoning that a keeper can't afford to stand still — before teenager Smilla Holmberg skied Sweden's final kick.",
+    "Bronze's instinct matches what game theorists call a mixed strategy: in a zero-sum contest between taker and keeper, no single placement is optimal, because predictability invites exploitation.",
+    "The answer is to choose randomly each time — though true randomness is hard, since habits creep in, as Falk's notes proved.",
+    "A 2002 study found takers in two top European leagues did mix randomly rather than favoring one side (alternating sides, notably, isn't random at all).",
+    "The same logic governs tennis serves: pros win roughly two-thirds of service points — Carlos Alcaraz took 73% (121 of 165) in the recent Wimbledon final, Jannik Sinner 76% (116 of 152) — and Romain Gauriot of Deakin University, analyzing nearly half a million serves from over 3,000 matches, found professionals serve near-optimally randomly while juniors stay predictable.",
+    "Beyond sport, the Naskapi people of eastern Canada have burned caribou bones for centuries to randomize hunting directions, and Richard Nixon's Madman Theory — arguably resurrected by Donald Trump in trade talks — weaponized unpredictability itself."
+  ],
+  "questions": [
+    {
+      "question": "What happened after the score was tied at two goals each?",
+      "options": [
+        "England won.",
+        "Sweden won.",
+        "The game ended without a winner.",
+        "The teams played the game again."
+      ],
+      "answer": "England won."
+    },
+    {
+      "question": "Why did Lucy Bronze choose to kick down the middle instead of to a side?",
+      "options": [
+        "She thought Falk dived early every time.",
+        "She wanted to follow Falk’s written notes.",
+        "She had already kicked to the middle six times.",
+        "She believed Sweden’s players could not see the center."
+      ],
+      "answer": "She thought Falk dived early every time."
+    },
+    {
+      "question": "According to the advanced summary, why is alternating between sides not considered a truly random penalty strategy?",
+      "options": [
+        "It creates a predictable pattern that the goalkeeper can exploit.",
+        "It makes every kick too difficult for the taker to control.",
+        "It forces the goalkeeper to stand still during every kick.",
+        "It is a strategy used only by junior players."
+      ],
+      "answer": "It creates a predictable pattern that the goalkeeper can exploit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250718-the-mathematics-of-the-perfect-penalty-shootout"
+}

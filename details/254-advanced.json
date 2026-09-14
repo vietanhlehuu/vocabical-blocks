@@ -1,0 +1,54 @@
+{
+  "title": "Sit-to-stand: The simple test that reveals how you're ageing",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Standing up from a chair sounds trivial, yet the sit-to-stand (STS) test — counting how many full stands you manage in 30 seconds — has become a revealing window into how well someone is aging. It's routine in GP surgeries as a screen for older patients, but requires nothing more than an armless chair and a stopwatch, so it works just as well at home. \"It tells us about their strength, their balance and their flexibility,\" says Jugdeep Dhesi, a consultant geriatrician at Guy's and St Thomas' NHS Foundation Trust in London, who notes studies suggest it can help indicate the risk of falls, cardiovascular problems, even death. The CDC publishes averages by age: for 60-64-year-olds it's 14 stands for men and 12 for women, dropping to eight for those aged 85-89 — though these figures ignore medical history such as recent surgery or injury. The test isn't only for the elderly. When Swiss researchers had almost 7,000 adults perform it, 20-24-year-old men averaged 50 repetitions per minute and women 47, with some participants hitting 72; another study of healthy volunteers averaging age 21 found a strong link between STS scores and aerobic capacity. Low scores are associated with poorer outcomes after surgery or cancer treatment and with possible heart and lung dysfunction that raises the risk of adverse cardiac events like myocardial infarction, stroke, and heart failure. The stakes are real: roughly 30% of people over 65 fall each year, climbing to about 50% past age 80, and fear of falling again can trap people in isolation. In the US, more than 300,000 people a year suffer hip fractures; the UK sees 70,000 a year, and Dhesi says around 30% of those patients die within a year. A 2012 study even found a variation of the test was a significant predictor of mortality among adults aged 51 to 80 — low scorers were five to six times more likely to die over six years than the highest scorers. Still, Dhesi cautions the test cannot predict lifespan; its value lies in prompting interventions that protect independence and quality of life. Dhesi's advice: stay active, start with seated exercises if needed, stand up five times every hour or two, keep using the stairs to avoid \"bungalow legs,\" join low-cost senior gym classes for the social contact, and fold movement into daily life — housework, gardening, playing with grandchildren on the floor.",
+  "sentences": [
+    "Standing up from a chair sounds trivial, yet the sit-to-stand (STS) test — counting how many full stands you manage in 30 seconds — has become a revealing window into how well someone is aging.",
+    "It's routine in GP surgeries as a screen for older patients, but requires nothing more than an armless chair and a stopwatch, so it works just as well at home.",
+    "\"It tells us about their strength, their balance and their flexibility,\" says Jugdeep Dhesi, a consultant geriatrician at Guy's and St Thomas' NHS Foundation Trust in London, who notes studies suggest it can help indicate the risk of falls, cardiovascular problems, even death.",
+    "The CDC publishes averages by age: for 60-64-year-olds it's 14 stands for men and 12 for women, dropping to eight for those aged 85-89 — though these figures ignore medical history such as recent surgery or injury.",
+    "The test isn't only for the elderly.",
+    "When Swiss researchers had almost 7,000 adults perform it, 20-24-year-old men averaged 50 repetitions per minute and women 47, with some participants hitting 72; another study of healthy volunteers averaging age 21 found a strong link between STS scores and aerobic capacity.",
+    "Low scores are associated with poorer outcomes after surgery or cancer treatment and with possible heart and lung dysfunction that raises the risk of adverse cardiac events like myocardial infarction, stroke, and heart failure.",
+    "The stakes are real: roughly 30% of people over 65 fall each year, climbing to about 50% past age 80, and fear of falling again can trap people in isolation.",
+    "In the US, more than 300,000 people a year suffer hip fractures; the UK sees 70,000 a year, and Dhesi says around 30% of those patients die within a year.",
+    "A 2012 study even found a variation of the test was a significant predictor of mortality among adults aged 51 to 80 — low scorers were five to six times more likely to die over six years than the highest scorers.",
+    "Still, Dhesi cautions the test cannot predict lifespan; its value lies in prompting interventions that protect independence and quality of life.",
+    "Dhesi's advice: stay active, start with seated exercises if needed, stand up five times every hour or two, keep using the stairs to avoid \"bungalow legs,\" join low-cost senior gym classes for the social contact, and fold movement into daily life — housework, gardening, playing with grandchildren on the floor."
+  ],
+  "questions": [
+    {
+      "question": "What can a low score on the sit-to-stand test point to?",
+      "options": [
+        "Health risks",
+        "Better eyesight",
+        "A longer memory",
+        "Faster walking speed"
+      ],
+      "answer": "Health risks"
+    },
+    {
+      "question": "According to the Swiss research, how did the average results for men aged 20–24 compare with those for women of the same age?",
+      "options": [
+        "Men averaged 50 stands per minute, while women averaged 47.",
+        "Men averaged 47 stands per minute, while women averaged 50.",
+        "Men and women both averaged 72 stands per minute.",
+        "Men and women both averaged 8 stands in 30 seconds."
+      ],
+      "answer": "Men averaged 50 stands per minute, while women averaged 47."
+    },
+    {
+      "question": "What best explains the value of the sit-to-stand test, given that Dhesi says it cannot predict how long someone will live?",
+      "options": [
+        "It can prompt actions that protect independence and quality of life.",
+        "It can determine a person's exact lifespan from one score.",
+        "It can replace medical history when doctors assess older people.",
+        "It can prove that everyone with a low score will die soon."
+      ],
+      "answer": "It can prompt actions that protect independence and quality of life."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250404-sit-to-stand-the-simple-test-that-reveals-how-youre-ageing"
+}

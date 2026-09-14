@@ -1,0 +1,56 @@
+{
+  "title": "The satellites using radar to peer at Earth in minute detail",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Roughly two-thirds of the planet sits under clouds at any given moment, which has always limited optical satellites. Synthetic aperture radar (SAR) gets around that by creating its own \"sunlight\": the satellite beams powerful microwaves at the ground and reads the echoes, producing detailed images day or night, through cloud and wildfire smoke alike. Once the preserve of a few large commercial spacecraft — satellites developed commercially in Europe and Canada cost $400m–$500m apiece, took four years to build, and needed two years of tuning in orbit — SAR is now being miniaturized into constellations of inexpensive nanosatellites by start-ups like Finland's Iceye and Capella Space. \"We're at a tipping point,\" says Iceye's Eric Jensen, whose company now builds satellites 100 times cheaper than 20 years ago and launches them four to five times faster. The uses keep expanding. In 2022, SAR revealed the scale of Russia's invasion of Ukraine as it happened; in 2023 it tracked the Hawaii wildfires almost in real-time, and this year it exposed the damage from the Baltimore Francis Scott Key Bridge incident. Nasa's Cathleen Jones monitors the California Aqueduct for centimeter-level sinking and hunts oil spills in the Gulf of Mexico after hurricanes, since damaged rigs can leak crude into wetlands. Because repeated passes catch changes down to the size of a fingernail, SAR also suits AI machine-learning applications, being unaffected by sun angles and shadows. Why now? Beau Legeer of Esri credits miniaturization, cheaper launches, and venture capital; Jones adds that Nasa and the European Space Agency made their data free, and the upcoming joint Nasa-ISRO Nisar satellite will be free to use too. Others are more skeptical. Author Bleddyn Bowen doubts \"revolution\" is the right word, noting the images aren't live video: in January 2022 everyone could see Russian forces massing on Ukraine's border, but nobody could read Vladimir Putin's intentions, and there was \"complete shutter control by the United States.\" Privacy, corporate espionage, and terrorism remain worries. Still, supporters argue better information means faster action during floods and wildfires — Holly George-Samuels of QinetiQ puts it simply: \"It's going to save lives.\"",
+  "sentences": [
+    "Roughly two-thirds of the planet sits under clouds at any given moment, which has always limited optical satellites.",
+    "Synthetic aperture radar (SAR) gets around that by creating its own \"sunlight\": the satellite beams powerful microwaves at the ground and reads the echoes, producing detailed images day or night, through cloud and wildfire smoke alike.",
+    "Once the preserve of a few large commercial spacecraft — satellites developed commercially in Europe and Canada cost $400m–$500m apiece, took four years to build, and needed two years of tuning in orbit — SAR is now being miniaturized into constellations of inexpensive nanosatellites by start-ups like Finland's Iceye and Capella Space.",
+    "\"We're at a tipping point,\" says Iceye's Eric Jensen, whose company now builds satellites 100 times cheaper than 20 years ago and launches them four to five times faster.",
+    "The uses keep expanding.",
+    "In 2022, SAR revealed the scale of Russia's invasion of Ukraine as it happened; in 2023 it tracked the Hawaii wildfires almost in real-time, and this year it exposed the damage from the Baltimore Francis Scott Key Bridge incident.",
+    "Nasa's Cathleen Jones monitors the California Aqueduct for centimeter-level sinking and hunts oil spills in the Gulf of Mexico after hurricanes, since damaged rigs can leak crude into wetlands.",
+    "Because repeated passes catch changes down to the size of a fingernail, SAR also suits AI machine-learning applications, being unaffected by sun angles and shadows.",
+    "Why now?",
+    "Beau Legeer of Esri credits miniaturization, cheaper launches, and venture capital; Jones adds that Nasa and the European Space Agency made their data free, and the upcoming joint Nasa-ISRO Nisar satellite will be free to use too.",
+    "Others are more skeptical.",
+    "Author Bleddyn Bowen doubts \"revolution\" is the right word, noting the images aren't live video: in January 2022 everyone could see Russian forces massing on Ukraine's border, but nobody could read Vladimir Putin's intentions, and there was \"complete shutter control by the United States.\"",
+    "Privacy, corporate espionage, and terrorism remain worries.",
+    "Still, supporters argue better information means faster action during floods and wildfires — Holly George-Samuels of QinetiQ puts it simply: \"It's going to save lives.\""
+  ],
+  "questions": [
+    {
+      "question": "In what conditions can synthetic aperture radar see the ground?",
+      "options": [
+        "Through clouds and at night",
+        "Only clear skies",
+        "Oceans and mountains",
+        "Buildings and roads"
+      ],
+      "answer": "Through clouds and at night"
+    },
+    {
+      "question": "Why does oil appear flatter and darker in a SAR image?",
+      "options": [
+        "Oil makes water look flatter and darker",
+        "Oil reflects all microwave signals brightly",
+        "Oil makes clouds block the satellite's view",
+        "Oil causes the satellite to stop measuring light"
+      ],
+      "answer": "Oil makes water look flatter and darker"
+    },
+    {
+      "question": "Which statement best explains both why SAR has become more widely used and why its impact should not be overstated?",
+      "options": [
+        "Miniaturization, cheaper launches, and free data expanded access, but the images are not live video and still require interpretation",
+        "Governments made SAR unnecessary by replacing it with optical satellites that work through clouds",
+        "SAR became widespread because it gives instant certainty about people's intentions and removes privacy risks",
+        "Venture capital made large satellites more expensive, so experts stopped using radar data"
+      ],
+      "answer": "Miniaturization, cheaper launches, and free data expanded access, but the images are not live video and still require interpretation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240524-the-satellites-using-radar-to-peer-at-earth-in-minute-detail"
+}

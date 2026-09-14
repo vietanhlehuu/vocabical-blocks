@@ -1,0 +1,56 @@
+{
+  "title": "How limitless green energy would change the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A world running on limitless, cheap renewable energy sounds like a dream: emissions-free heating, electrified transport, greener fertilizer, desalination to relieve water shortages, and machines that vacuum carbon dioxide out of the atmosphere. But the reality would be far messier. Electricity demand is set to grow by 40-60% in some regions within the next decade, while today's fossil-fuel generation is responsible for 30% of all greenhouse gas emissions — so the prize is real. But so are the obstacles. Building renewable infrastructure requires enormous capital, and manufacturing it depends on minerals like cobalt and lithium that are currently extracted with fossil fuels, meaning green energy could actually harm the environment in the short term. Variable renewables are notoriously unreliable: if Dublin has a gray, windless day, electricity might need to be channeled from as far away as Oslo. Keeping supply and demand balanced could mean subscription plans or pay-as-you-go pricing that, as Richard Green of Imperial College Business School puts it, would send prices \"through the roof\" whenever wind or sunlight runs short. Tech companies complicate the picture further; data centers at Amazon, Google, Facebook and Microsoft already consume dozens of terawatt hours a year, and AI will push that figure higher. Fusion remains promising but unproven — no one has yet created a self-sustaining reaction, notes engineer Joshua D Rhodes. Even aviation, responsible for 2.5% of annual CO2 emissions, could switch to synthetic methane or ammonia made with green electricity. To limit warming to 1.5C, Rhodes says the world needs net-zero emissions between 2050 and 2070, and \"clean energy is necessary, but not sufficient.\" The biggest barrier, Flatt argues, isn't money or technology but government policy: Europe has committed to 20% offshore wind, while in the United States any state can veto a power line. And abundance brings its own risks — cheap food produced an obesity crisis, cheap plastic choked the oceans, and nearly free energy might breed similar waste. As Flatt warns, \"it's not a Nirvana.\"",
+  "sentences": [
+    "A world running on limitless, cheap renewable energy sounds like a dream: emissions-free heating, electrified transport, greener fertilizer, desalination to relieve water shortages, and machines that vacuum carbon dioxide out of the atmosphere.",
+    "But the reality would be far messier.",
+    "Electricity demand is set to grow by 40-60% in some regions within the next decade, while today's fossil-fuel generation is responsible for 30% of all greenhouse gas emissions — so the prize is real.",
+    "But so are the obstacles.",
+    "Building renewable infrastructure requires enormous capital, and manufacturing it depends on minerals like cobalt and lithium that are currently extracted with fossil fuels, meaning green energy could actually harm the environment in the short term.",
+    "Variable renewables are notoriously unreliable: if Dublin has a gray, windless day, electricity might need to be channeled from as far away as Oslo.",
+    "Keeping supply and demand balanced could mean subscription plans or pay-as-you-go pricing that, as Richard Green of Imperial College Business School puts it, would send prices \"through the roof\" whenever wind or sunlight runs short.",
+    "Tech companies complicate the picture further; data centers at Amazon, Google, Facebook and Microsoft already consume dozens of terawatt hours a year, and AI will push that figure higher.",
+    "Fusion remains promising but unproven — no one has yet created a self-sustaining reaction, notes engineer Joshua D Rhodes.",
+    "Even aviation, responsible for 2.5% of annual CO2 emissions, could switch to synthetic methane or ammonia made with green electricity.",
+    "To limit warming to 1.5C, Rhodes says the world needs net-zero emissions between 2050 and 2070, and \"clean energy is necessary, but not sufficient.\"",
+    "The biggest barrier, Flatt argues, isn't money or technology but government policy: Europe has committed to 20% offshore wind, while in the United States any state can veto a power line.",
+    "And abundance brings its own risks — cheap food produced an obesity crisis, cheap plastic choked the oceans, and nearly free energy might breed similar waste.",
+    "As Flatt warns, \"it's not a Nirvana.\""
+  ],
+  "questions": [
+    {
+      "question": "What percentage of greenhouse gas emissions comes from making electricity?",
+      "options": [
+        "30%",
+        "20%",
+        "40-60%",
+        "2.5%"
+      ],
+      "answer": "30%"
+    },
+    {
+      "question": "Why would backup systems and flexible pricing be needed if renewable energy became cheap and abundant?",
+      "options": [
+        "Because sunlight and wind are not always available.",
+        "Because homes cannot be heated with electricity.",
+        "Because transport would still need to use more fossil fuels.",
+        "Because governments would stop making energy laws."
+      ],
+      "answer": "Because sunlight and wind are not always available."
+    },
+    {
+      "question": "What does the statement that clean energy is necessary but not sufficient imply about limiting warming to 1.5C?",
+      "options": [
+        "Clean energy must be combined with other changes to achieve the climate goal.",
+        "Clean energy alone will automatically stop all climate change.",
+        "The 1.5C target can be reached without reducing greenhouse gas emissions.",
+        "Government policy matters less than money or technology."
+      ],
+      "answer": "Clean energy must be combined with other changes to achieve the climate goal."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221006-what-would-happen-if-we-had-limitless-green-energy"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Life in a heat dome: The American West is figuring out how to keep cool",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A heat dome is pushing dangerously hot air over much of the western US, with extreme heat warnings from 11 to 13 July and temperatures of 100-106F (38-41C). About 80% of Americans live in cities, where the 'heat island' effect — dark roads and buildings that soak up the sun — can make areas up to 11C (20F) hotter than less-built-up areas nearby. The heat hurts elderly people, children and low-income communities the most. Scientists know how to cool cities down, but experts say action is slow. In 2022, researchers looked at 175 city plans from the 50 largest US cities; most mentioned heat, but few offered real strategies. Still, things are changing. Los Angeles became the first large US city to require cool roofs on new homes in 2013. Austin, Texas, requires 50% tree coverage by 2050, and Phoenix approved more than $1.4m (£1m) to plant up to 1,800 trees for shady paths. New York has painted over 10 million square feet of rooftops white, which cuts indoor temperatures by 30%, and a clean white roof stays about 31C (56F) cooler on a summer afternoon. But there are drawbacks: white sidewalks can reflect sunlight onto walkers, making them feel hotter, and special street paint costs $40,000 per mile and lasts only seven years. Las Vegas, the second fastest-warming city in the US, has opened cooling stations and plans to plant 60,000 trees by 2050.",
+  "sentences": [
+    "A heat dome is pushing dangerously hot air over much of the western US, with extreme heat warnings from 11 to 13 July and temperatures of 100-106F (38-41C).",
+    "About 80% of Americans live in cities, where the 'heat island' effect — dark roads and buildings that soak up the sun — can make areas up to 11C (20F) hotter than less-built-up areas nearby.",
+    "The heat hurts elderly people, children and low-income communities the most.",
+    "Scientists know how to cool cities down, but experts say action is slow.",
+    "In 2022, researchers looked at 175 city plans from the 50 largest US cities; most mentioned heat, but few offered real strategies.",
+    "Still, things are changing.",
+    "Los Angeles became the first large US city to require cool roofs on new homes in 2013.",
+    "Austin, Texas, requires 50% tree coverage by 2050, and Phoenix approved more than $1.4m (£1m) to plant up to 1,800 trees for shady paths.",
+    "New York has painted over 10 million square feet of rooftops white, which cuts indoor temperatures by 30%, and a clean white roof stays about 31C (56F) cooler on a summer afternoon.",
+    "But there are drawbacks: white sidewalks can reflect sunlight onto walkers, making them feel hotter, and special street paint costs $40,000 per mile and lasts only seven years.",
+    "Las Vegas, the second fastest-warming city in the US, has opened cooling stations and plans to plant 60,000 trees by 2050."
+  ],
+  "questions": [
+    {
+      "question": "Why do cities plant trees in hot areas?",
+      "options": [
+        "To give shade and make hot areas cooler",
+        "To reflect more sunlight onto walkers",
+        "To replace all city roofs with white paint",
+        "To make summer temperatures higher"
+      ],
+      "answer": "To give shade and make hot areas cooler"
+    },
+    {
+      "question": "How does the heat-island effect make cities hotter than nearby less-built-up areas?",
+      "options": [
+        "Dark roads and buildings soak up the sun’s heat",
+        "Trees in nearby areas release extra sunlight into cities",
+        "White roofs make all city air warmer",
+        "Cooling stations move hot air into less-built-up areas"
+      ],
+      "answer": "Dark roads and buildings soak up the sun’s heat"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240613-how-to-cool-down-urban-heat-islands-in-americas-heatwaves"
+}

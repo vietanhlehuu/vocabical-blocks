@@ -1,0 +1,51 @@
+{
+  "title": "The ancient reason there are 60 minutes in an hour",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The way we count time — 24 hours in a day, 60 minutes in an hour, 60 seconds in a minute — traces back to decisions made thousands of years ago. At the origin are the Sumerians, who lived in Mesopotamia (roughly modern-day Iraq) from around 5300-1940BC and built one of the first known writing systems, developed to keep records for the large farming operations supporting their cities. Their mathematics settled on a base-60, or sexagesimal, system. One speculative theory holds that counting the 12 finger joints on one hand, tracked with five fingers on the other, yields 60 — but as Martin Willis Monroe, a cuneiform expert at the University of New Brunswick, notes, \"There's not a tonne of evidence where 60 itself comes from.\" What's clear is its practicality: 60 divides evenly by 12 different numbers, while 10 divides by only four, which helped with accounting, taxes, and dividing fields. The Egyptians were the first known civilization to divide the day into hours, appearing in religious texts from around 2500BC, with star clocks on coffin lids from around 2100-1800BC marking the 12 hours of the night. The Babylonians, who adopted cuneiform and base 60 from the Sumerians, split their astronomical double-hours into 30 ush and then ninda — subdivisions of numbers, not of daily time, Monroe cautions. The French Republic's decimal experiment, launched in October 1793 with 10-hour days and 100-minute hours, collapsed after just 17 months; a 1795 speech by Claude-Antoine Prieur may have delivered the final blow, though France's decimal measurements of distance and currency did stick. Today, atomic clocks define the second through caesium-133 atoms, but our hours and minutes remain a deeply ingrained human inheritance.",
+  "sentences": [
+    "The way we count time — 24 hours in a day, 60 minutes in an hour, 60 seconds in a minute — traces back to decisions made thousands of years ago.",
+    "At the origin are the Sumerians, who lived in Mesopotamia (roughly modern-day Iraq) from around 5300-1940BC and built one of the first known writing systems, developed to keep records for the large farming operations supporting their cities.",
+    "Their mathematics settled on a base-60, or sexagesimal, system.",
+    "One speculative theory holds that counting the 12 finger joints on one hand, tracked with five fingers on the other, yields 60 — but as Martin Willis Monroe, a cuneiform expert at the University of New Brunswick, notes, \"There's not a tonne of evidence where 60 itself comes from.\"",
+    "What's clear is its practicality: 60 divides evenly by 12 different numbers, while 10 divides by only four, which helped with accounting, taxes, and dividing fields.",
+    "The Egyptians were the first known civilization to divide the day into hours, appearing in religious texts from around 2500BC, with star clocks on coffin lids from around 2100-1800BC marking the 12 hours of the night.",
+    "The Babylonians, who adopted cuneiform and base 60 from the Sumerians, split their astronomical double-hours into 30 ush and then ninda — subdivisions of numbers, not of daily time, Monroe cautions.",
+    "The French Republic's decimal experiment, launched in October 1793 with 10-hour days and 100-minute hours, collapsed after just 17 months; a 1795 speech by Claude-Antoine Prieur may have delivered the final blow, though France's decimal measurements of distance and currency did stick.",
+    "Today, atomic clocks define the second through caesium-133 atoms, but our hours and minutes remain a deeply ingrained human inheritance."
+  ],
+  "questions": [
+    {
+      "question": "Where did the Sumerians live?",
+      "options": [
+        "Egypt",
+        "Mesopotamia",
+        "France",
+        "Babylonia"
+      ],
+      "answer": "Mesopotamia"
+    },
+    {
+      "question": "Why was the Sumerian base-60 system useful for practical work?",
+      "options": [
+        "It could be divided evenly by many numbers.",
+        "It was based on the number of days in a year.",
+        "It always produced larger numbers than base 10.",
+        "It was easier to write than the first writing systems."
+      ],
+      "answer": "It could be divided evenly by many numbers."
+    },
+    {
+      "question": "What qualification does the article make about the Babylonian subdivisions called ush?",
+      "options": [
+        "They subdivided astronomical double-hours, not the hours of daily time.",
+        "They were the first names for our modern minutes and seconds.",
+        "They divided the daylight hours into twelve equal religious periods.",
+        "They were created in France during the decimal-time experiment."
+      ],
+      "answer": "They subdivided astronomical double-hours, not the hours of daily time."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260320-the-ancient-reason-there-are-60-minutes-in-an-hour-and-60-seconds-in-a-minute"
+}

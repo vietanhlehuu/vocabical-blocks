@@ -1,0 +1,45 @@
+{
+  "title": "What if cosmonauts were the first to walk on the Moon?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most people think the United States won the race to land on the Moon. But the Soviet Union got there first with robots. In February 1966, a Soviet probe called Luna 9 made the first controlled 'soft' landing on the Moon, touching down in the Ocean of Storms. It sent back nine images, which went out on a radio frequency anyone could pick up — apparently on purpose — so England's Jodrell Bank telescope received them and passed them around the world. The mission answered a big question: scientists feared deep dust might act like quicksand and sink any lander. Luna 9 proved the ground was solid, which helped both countries plan crewed flights. The Soviets hoped cosmonaut Alexei Leonov would walk on the Moon first. Their lander even had safety features Apollo lacked, such as a backup engine and a robotic rover that could serve as a beacon. But the giant N1 rocket never worked. It stood 105m (346ft) tall and its first stage carried 30 engines. After chief designer Sergei Korolev died, the project was rushed. All four launch attempts failed. America landed first in July 1969, though Soviet rovers kept exploring the Moon afterward.",
+  "sentences": [
+    "Most people think the United States won the race to land on the Moon.",
+    "But the Soviet Union got there first with robots.",
+    "In February 1966, a Soviet probe called Luna 9 made the first controlled 'soft' landing on the Moon, touching down in the Ocean of Storms.",
+    "It sent back nine images, which went out on a radio frequency anyone could pick up — apparently on purpose — so England's Jodrell Bank telescope received them and passed them around the world.",
+    "The mission answered a big question: scientists feared deep dust might act like quicksand and sink any lander.",
+    "Luna 9 proved the ground was solid, which helped both countries plan crewed flights.",
+    "The Soviets hoped cosmonaut Alexei Leonov would walk on the Moon first.",
+    "Their lander even had safety features Apollo lacked, such as a backup engine and a robotic rover that could serve as a beacon.",
+    "But the giant N1 rocket never worked.",
+    "It stood 105m (346ft) tall and its first stage carried 30 engines.",
+    "After chief designer Sergei Korolev died, the project was rushed.",
+    "All four launch attempts failed.",
+    "America landed first in July 1969, though Soviet rovers kept exploring the Moon afterward."
+  ],
+  "questions": [
+    {
+      "question": "What was Luna 9?",
+      "options": [
+        "A Soviet robot craft that landed on the Moon",
+        "An American rocket that carried astronauts to the Moon",
+        "A Soviet astronaut who trained to walk on the Moon",
+        "A robot car that explored Mars"
+      ],
+      "answer": "A Soviet robot craft that landed on the Moon"
+    },
+    {
+      "question": "What happened because Luna 9 sent its pictures on a radio frequency that anyone could receive?",
+      "options": [
+        "England's Jodrell Bank telescope received the images and shared them around the world",
+        "The Soviet Union stopped sending any more signals from the Moon",
+        "American astronauts used the pictures to land on the Moon in 1966",
+        "The images could be received only by Soviet scientists"
+      ],
+      "answer": "England's Jodrell Bank telescope received the images and shared them around the world"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160212-how-the-soviets-beat-america-to-the-moon"
+}

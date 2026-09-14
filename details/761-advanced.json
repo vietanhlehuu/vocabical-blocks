@@ -1,0 +1,57 @@
+{
+  "title": "What would the world do without GPS?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When satellite navigation was jammed at Israel's Ben Gurion airport last year, only the skill of the air traffic controllers prevented serious accidents — the interference apparently came accidentally from Russian forces fighting in Syria. That near-miss shows a wider fragility. GPS underpins far more than directions: emergency services locate people in distress with it, port cranes pick the right container by it, construction crews survey with it, and just-in-time logistics keep supermarket shelves stocked. GPS delivers time too. Its constellation of 30 satellites carries extremely precise atomic clocks that let receivers determine time to within 100 billionths of a second, and both mobile networks and financial institutions synchronize against them. The stakes are high. An assessment by the London School of Economics for the British Government found that losing satellite navigation for five days would cost the UK alone more than £5.1bn ($6.5bn), while the US economy would lose an estimated $1bn (£760m) a day — up to $1.5bn (£1.1bn) a day in April-May planting season. Outages are surprisingly common anyway: military jamming during exercises, government signal tests, technical glitches, cheap criminal jammers, and even the remote threat of a war's opening salvo or a solar storm like the Carrington Event of 1859. Several backups exist. eLoran — a modernized version of the World War Two ground-based system, using differential correction from reference stations — reportedly pinpoints locations to under 10m (32 feet), penetrates buildings and tunnels thanks to its lower frequency and higher power, and resists jamming, though Humphreys says it needs a commitment to set up and maintain it. Draper Laboratory's Skymark uses an automated telescope tracking satellites and orbiting junk for a claimed 15m (49ft) accuracy, though it requires clear sky. Inertial navigation already bridges short GPS gaps in tunnels but drifts over time; quantum sensors thousands of times more sensitive remain lab-bound. Optical systems like ImageNav, tested by the US Air Force, and Everdrone's GPS-free hospital drone delivery suggest camera-based navigation may arrive sooner. The UK's National Timing Centre program, operational in 2025, will distribute secure atomic clocks so no single point of failure knocks out timing. Ultimately, experts expect a mix-and-match of solutions rather than one replacement — but with self-driving cars, drones, and flying taxis coming within the decade, Curry warns things are moving at glacial speed, and one powerful jammer could knock out GPS across an area the size of London.",
+  "sentences": [
+    "When satellite navigation was jammed at Israel's Ben Gurion airport last year, only the skill of the air traffic controllers prevented serious accidents — the interference apparently came accidentally from Russian forces fighting in Syria.",
+    "That near-miss shows a wider fragility.",
+    "GPS underpins far more than directions: emergency services locate people in distress with it, port cranes pick the right container by it, construction crews survey with it, and just-in-time logistics keep supermarket shelves stocked.",
+    "GPS delivers time too.",
+    "Its constellation of 30 satellites carries extremely precise atomic clocks that let receivers determine time to within 100 billionths of a second, and both mobile networks and financial institutions synchronize against them.",
+    "The stakes are high.",
+    "An assessment by the London School of Economics for the British Government found that losing satellite navigation for five days would cost the UK alone more than £5.1bn ($6.5bn), while the US economy would lose an estimated $1bn (£760m) a day — up to $1.5bn (£1.1bn) a day in April-May planting season.",
+    "Outages are surprisingly common anyway: military jamming during exercises, government signal tests, technical glitches, cheap criminal jammers, and even the remote threat of a war's opening salvo or a solar storm like the Carrington Event of 1859.",
+    "Several backups exist.",
+    "eLoran — a modernized version of the World War Two ground-based system, using differential correction from reference stations — reportedly pinpoints locations to under 10m (32 feet), penetrates buildings and tunnels thanks to its lower frequency and higher power, and resists jamming, though Humphreys says it needs a commitment to set up and maintain it.",
+    "Draper Laboratory's Skymark uses an automated telescope tracking satellites and orbiting junk for a claimed 15m (49ft) accuracy, though it requires clear sky.",
+    "Inertial navigation already bridges short GPS gaps in tunnels but drifts over time; quantum sensors thousands of times more sensitive remain lab-bound.",
+    "Optical systems like ImageNav, tested by the US Air Force, and Everdrone's GPS-free hospital drone delivery suggest camera-based navigation may arrive sooner.",
+    "The UK's National Timing Centre program, operational in 2025, will distribute secure atomic clocks so no single point of failure knocks out timing.",
+    "Ultimately, experts expect a mix-and-match of solutions rather than one replacement — but with self-driving cars, drones, and flying taxis coming within the decade, Curry warns things are moving at glacial speed, and one powerful jammer could knock out GPS across an area the size of London."
+  ],
+  "questions": [
+    {
+      "question": "What can block GPS signals?",
+      "options": [
+        "Wars, space storms, and small jammers",
+        "Only heavy rain",
+        "Faster phone networks",
+        "Atomic clocks in banks"
+      ],
+      "answer": "Wars, space storms, and small jammers"
+    },
+    {
+      "question": "What does the summary say about the cost of a GPS failure for the US during the planting season?",
+      "options": [
+        "The US economy could lose up to $1.5bn a day then.",
+        "GPS satellites carry more atomic clocks then.",
+        "Banks stop using GPS timing during that season.",
+        "Criminals use all their cheap jammers then."
+      ],
+      "answer": "The US economy could lose up to $1.5bn a day then."
+    },
+    {
+      "question": "What does the article suggest about protecting society from a GPS outage as dependence on satellite navigation grows?",
+      "options": [
+        "A combination of backup systems is needed, but progress is too slow for rising risks.",
+        "One replacement system is ready and will soon remove every GPS risk.",
+        "Camera-based systems alone already provide a complete global replacement.",
+        "Society can safely depend on GPS because outages are extremely rare."
+      ],
+      "answer": "A combination of backup systems is needed, but progress is too slow for rising risks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201002-would-the-world-cope-without-gps-satellite-navigation"
+}

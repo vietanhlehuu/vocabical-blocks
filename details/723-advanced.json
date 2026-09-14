@@ -1,0 +1,56 @@
+{
+  "title": "The invasive weed that travelled the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lake Ossa, one of Cameroon's largest lakes, is in the grip of a \"conservation emergency,\" as the IUCN calls it. Salvinia molesta, a floating fern native to southern Brazil and northern Argentina, has invaded more than 40% of the lake's 4,000-hectare surface. Five years ago the lake teemed with freshwater turtles, crocodiles, more than 18 families of fish, and was a stronghold for African manatees, a species listed as vulnerable on the IUCN Red List; today it is eerily quiet. Fishermen and fish sellers report losing about 80% of their income, and some families have paid a heavier price: Dina Marie-Louise says seven of her 12 children dropped out of school because of the financial strain. Roland Ngolle recalls that more than 100 fishermen once visited the lake in a single morning; today fewer than five do. Aristide Takoukam Kamla, founder of AMMCO, blames human activity partly for the invasion: the weed hitchhikes on boats, and nutrient levels doubled from their 1985 value by 2016, fueling eutrophication that lets Salvinia thrive. The fern can double in size every 10 days, and manual removal has failed: over 200 tons were pulled out in 2019 and 2020 with no visible impact. Scientists caution against herbicides because they risk harming other organisms. Hope rests instead on the Salvinia weevil, a 2-3.5mm Brazilian beetle whose larvae burrow into the plant and kill it. Discovered by Wendy Forno during CSIRO surveys in South America between 1978 and 1982, the weevil was first released at Lake Moondarra, Australia, in 1980, where it went on to clear 50,000 tons of Salvinia; it later succeeded along the Senegal River and across South Africa since 1985. It has drawbacks: shaded sites resist it, and a parasitic alga called Helicosporidium curbs its reproduction. But experts like Julie Coetzee and Matthew Purcell call biological control the most sustainable option, with most control achieved within three years. A government task force has been formed, and AMMCO is rearing weevils in Dizangue, waiting only for a release permit. Kamla hopes that within two or three years the lake will overcome the weed, though locals like fisherman Jean Pierre Nga warn they are running out of patience.",
+  "sentences": [
+    "Lake Ossa, one of Cameroon's largest lakes, is in the grip of a \"conservation emergency,\" as the IUCN calls it.",
+    "Salvinia molesta, a floating fern native to southern Brazil and northern Argentina, has invaded more than 40% of the lake's 4,000-hectare surface.",
+    "Five years ago the lake teemed with freshwater turtles, crocodiles, more than 18 families of fish, and was a stronghold for African manatees, a species listed as vulnerable on the IUCN Red List; today it is eerily quiet.",
+    "Fishermen and fish sellers report losing about 80% of their income, and some families have paid a heavier price: Dina Marie-Louise says seven of her 12 children dropped out of school because of the financial strain.",
+    "Roland Ngolle recalls that more than 100 fishermen once visited the lake in a single morning; today fewer than five do.",
+    "Aristide Takoukam Kamla, founder of AMMCO, blames human activity partly for the invasion: the weed hitchhikes on boats, and nutrient levels doubled from their 1985 value by 2016, fueling eutrophication that lets Salvinia thrive.",
+    "The fern can double in size every 10 days, and manual removal has failed: over 200 tons were pulled out in 2019 and 2020 with no visible impact.",
+    "Scientists caution against herbicides because they risk harming other organisms.",
+    "Hope rests instead on the Salvinia weevil, a 2-3.5mm Brazilian beetle whose larvae burrow into the plant and kill it.",
+    "Discovered by Wendy Forno during CSIRO surveys in South America between 1978 and 1982, the weevil was first released at Lake Moondarra, Australia, in 1980, where it went on to clear 50,000 tons of Salvinia; it later succeeded along the Senegal River and across South Africa since 1985.",
+    "It has drawbacks: shaded sites resist it, and a parasitic alga called Helicosporidium curbs its reproduction.",
+    "But experts like Julie Coetzee and Matthew Purcell call biological control the most sustainable option, with most control achieved within three years.",
+    "A government task force has been formed, and AMMCO is rearing weevils in Dizangue, waiting only for a release permit.",
+    "Kamla hopes that within two or three years the lake will overcome the weed, though locals like fisherman Jean Pierre Nga warn they are running out of patience."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of Lake Ossa's surface is covered by Salvinia?",
+      "options": [
+        "More than 40%",
+        "About 4%",
+        "About 18%",
+        "About 80%"
+      ],
+      "answer": "More than 40%"
+    },
+    {
+      "question": "Why do scientists advise against using chemicals to remove Salvinia?",
+      "options": [
+        "They would make the plant grow faster.",
+        "They could harm other living things.",
+        "They would cause fishermen to lose their boats.",
+        "They would make the lake too deep."
+      ],
+      "answer": "They could harm other living things."
+    },
+    {
+      "question": "Despite its drawbacks, why do experts consider biological control the most sustainable option for Lake Ossa?",
+      "options": [
+        "Because it removes the weed immediately and poses no risk to other organisms.",
+        "Because the beetle works equally well in shaded and unshaded parts of the lake.",
+        "Because it has succeeded elsewhere and could control most of the weed within three years.",
+        "Because it can be used without government permission or preparation."
+      ],
+      "answer": "Because it has succeeded elsewhere and could control most of the weed within three years."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210329-the-humble-beetle-that-could-rescue-a-town"
+}

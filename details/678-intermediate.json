@@ -1,0 +1,41 @@
+{
+  "title": "Will Brazil really save the Amazon?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At the UN climate talks in Glasgow, Brazil joined more than 100 countries in signing a deal to halt deforestation. It also vowed to become carbon neutral by 2050. Yet the Amazon keeps shrinking: destruction has hit its highest level in a decade, and while most of the world reduced emissions during the Covid-19 slowdown last year, Brazil's carbon footprint grew by 9.6%. Destroying the Amazon makes up nearly half of Brazil's yearly emissions, and parts of the forest now emit more carbon than they capture. President Jair Bolsonaro has fired environmental officials and slashed enforcement budgets, so experts like Fabiana Alves of Greenpeace Brazil see his promises as little more than lip service. Still, Brazil has done this before: deforestation fell by 80% between 2004 and 2012, thanks to tougher policing plus incentives for communities. Fixing land titles matters too, since land-grabbers claimed about 18.6 million hectares through automatic claims that often go unchecked. Ranching could improve as well; researchers estimate that restoring 12 million hectares of degraded pasture could support 17.7 million cattle per year without clearing new forest. Small pilot projects, such as an eco-lodge on the Uatumã River, show that sustainable incomes are possible, but they need government support to grow.",
+  "sentences": [
+    "At the UN climate talks in Glasgow, Brazil joined more than 100 countries in signing a deal to halt deforestation.",
+    "It also vowed to become carbon neutral by 2050.",
+    "Yet the Amazon keeps shrinking: destruction has hit its highest level in a decade, and while most of the world reduced emissions during the Covid-19 slowdown last year, Brazil's carbon footprint grew by 9.6%.",
+    "Destroying the Amazon makes up nearly half of Brazil's yearly emissions, and parts of the forest now emit more carbon than they capture.",
+    "President Jair Bolsonaro has fired environmental officials and slashed enforcement budgets, so experts like Fabiana Alves of Greenpeace Brazil see his promises as little more than lip service.",
+    "Still, Brazil has done this before: deforestation fell by 80% between 2004 and 2012, thanks to tougher policing plus incentives for communities.",
+    "Fixing land titles matters too, since land-grabbers claimed about 18.6 million hectares through automatic claims that often go unchecked.",
+    "Ranching could improve as well; researchers estimate that restoring 12 million hectares of degraded pasture could support 17.7 million cattle per year without clearing new forest.",
+    "Small pilot projects, such as an eco-lodge on the Uatumã River, show that sustainable incomes are possible, but they need government support to grow."
+  ],
+  "questions": [
+    {
+      "question": "What level did Amazon deforestation reach in Brazil?",
+      "options": [
+        "It reached its highest rate in ten years.",
+        "It stopped completely.",
+        "It fell by 80%.",
+        "It stayed at the same level."
+      ],
+      "answer": "It reached its highest rate in ten years."
+    },
+    {
+      "question": "Why would stopping deforestation have a major effect on Brazil's emissions?",
+      "options": [
+        "Because Amazon destruction causes nearly half of Brazil's yearly emissions.",
+        "Because Brazil's factories produce nearly half of the world's emissions.",
+        "Because the Amazon is the only forest that captures carbon.",
+        "Because Brazil reduced emissions more than most countries during Covid-19."
+      ],
+      "answer": "Because Amazon destruction causes nearly half of Brazil's yearly emissions."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211028-how-much-action-is-brazil-taking-on-climate-change"
+}

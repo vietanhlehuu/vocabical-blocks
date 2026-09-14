@@ -1,0 +1,56 @@
+{
+  "title": "'They've probably been untouched for 49 million years': The New Mexico cave expanding our search for alien life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2018, microbial biologist Lars Behrendt, fresh from his PhD, invited cave biologist Hazel Barton of the University of Alabama on an expedition into Carlsbad Caverns National Park in southern New Mexico — a network of 119 caves carved out four to 11 million years ago by sulfuric acid dissolving limestone. While the show cave draws almost 350,000 visitors a year, the pair turned off the tourist trail into an alcove in total darkness. There, Behrendt's flashlight revealed a blanket of bright green microbes clinging to the wall: cyanobacteria, single-celled organisms that normally make food from sunlight through photosynthesis. The puzzle deepened as they went farther down, past the reach of visible light, yet still saw green pigment. The answer lies in special pigments, chlorophyll d and f, which harvest near-infrared light invisible to humans. Limestone barely absorbs near-infrared; to it, Barton says, the caves are \"pretty much a hall of mirrors.\" In the darkest recess, near-infrared levels measured 695 times higher than at the entrance. The team found photosynthesizing microbes in every other cave they tested — places Behrendt says they've probably been untouched for 49 million years. The findings echo earlier work: Sergei Nikolaevich Vinogradskii's 1890 discovery of chemosynthesis, Hideaki Miyashita's 1996 identification of Acaryochloris marina, and 2018 research at Imperial College London showing cyanobacteria switching from chlorophyll a to chlorophyll f under infrared LEDs. The implications stretch beyond Earth. G-type stars like our Sun make up just 8% of an estimated one billion trillion stars, while red dwarfs — M-type stars — dominate the galaxy, and many rocky exoplanets discovered so far orbit them. Barton points out that most stars put out near-infrared light, yet we barely know how photosynthesis could survive under such conditions. She and Behrendt have proposed research to Nasa to find the longest wavelength and lowest level of light at which photosynthesis works. That could shrink roughly 100 billion candidate stars down to perhaps 50 worth aiming the James Webb Space Telescope at, hunting for oxygen — \"a very, very strong marker for potential life.\"",
+  "sentences": [
+    "In 2018, microbial biologist Lars Behrendt, fresh from his PhD, invited cave biologist Hazel Barton of the University of Alabama on an expedition into Carlsbad Caverns National Park in southern New Mexico — a network of 119 caves carved out four to 11 million years ago by sulfuric acid dissolving limestone.",
+    "While the show cave draws almost 350,000 visitors a year, the pair turned off the tourist trail into an alcove in total darkness.",
+    "There, Behrendt's flashlight revealed a blanket of bright green microbes clinging to the wall: cyanobacteria, single-celled organisms that normally make food from sunlight through photosynthesis.",
+    "The puzzle deepened as they went farther down, past the reach of visible light, yet still saw green pigment.",
+    "The answer lies in special pigments, chlorophyll d and f, which harvest near-infrared light invisible to humans.",
+    "Limestone barely absorbs near-infrared; to it, Barton says, the caves are \"pretty much a hall of mirrors.\"",
+    "In the darkest recess, near-infrared levels measured 695 times higher than at the entrance.",
+    "The team found photosynthesizing microbes in every other cave they tested — places Behrendt says they've probably been untouched for 49 million years.",
+    "The findings echo earlier work: Sergei Nikolaevich Vinogradskii's 1890 discovery of chemosynthesis, Hideaki Miyashita's 1996 identification of Acaryochloris marina, and 2018 research at Imperial College London showing cyanobacteria switching from chlorophyll a to chlorophyll f under infrared LEDs.",
+    "The implications stretch beyond Earth.",
+    "G-type stars like our Sun make up just 8% of an estimated one billion trillion stars, while red dwarfs — M-type stars — dominate the galaxy, and many rocky exoplanets discovered so far orbit them.",
+    "Barton points out that most stars put out near-infrared light, yet we barely know how photosynthesis could survive under such conditions.",
+    "She and Behrendt have proposed research to Nasa to find the longest wavelength and lowest level of light at which photosynthesis works.",
+    "That could shrink roughly 100 billion candidate stars down to perhaps 50 worth aiming the James Webb Space Telescope at, hunting for oxygen — \"a very, very strong marker for potential life.\""
+  ],
+  "questions": [
+    {
+      "question": "How many caves are in the Carlsbad cave system?",
+      "options": [
+        "119",
+        "11",
+        "695",
+        "350,000"
+      ],
+      "answer": "119"
+    },
+    {
+      "question": "Why can the cave microbes make food deep inside the caves despite the lack of visible light?",
+      "options": [
+        "They use chlorophyll d and f to capture near-infrared light, which the limestone reflects deep into the caves.",
+        "They use chlorophyll a to turn sulfuric acid into food.",
+        "Tourists bring enough sunlight into the caves for photosynthesis.",
+        "The limestone absorbs visible light and sends it to the microbes."
+      ],
+      "answer": "They use chlorophyll d and f to capture near-infrared light, which the limestone reflects deep into the caves."
+    },
+    {
+      "question": "How could studying the cave microbes help scientists search for life on planets orbiting red dwarfs?",
+      "options": [
+        "It could identify the lowest light level needed for photosynthesis and help focus telescope searches on fewer targets.",
+        "It could prove that every rocky exoplanet around a red dwarf contains cyanobacteria.",
+        "It could show that red dwarfs produce only visible light, not near-infrared light.",
+        "It could replace the James Webb Space Telescope with a flashlight-based instrument."
+      ],
+      "answer": "It could identify the lowest light level needed for photosynthesis and help focus telescope searches on fewer targets."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260130-how-deep-caves-are-transforming-our-search-for-extraterrestrial-life"
+}

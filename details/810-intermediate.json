@@ -1,0 +1,42 @@
+{
+  "title": "Should we give up flying for the sake of the climate?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Flying makes up about 2.4% of global CO2 emissions, and around 5% of global warming when you count other gases and vapor trails. Only a small part of the world flies often; Dan Rutherford of the International Council on Clean Transportation estimates just 3% of people take regular flights. But for those who do fly, it's a big slice of their personal carbon footprint. A return flight from London to San Francisco emits about 5.5 tons of CO2e per person, more than twice what a family car produces in a year. Emissions rose 32% between 2013 and 2018, while passenger numbers are projected to double in the next 20 years. Trains and coaches are far cleaner: an intercity train releases about 41g of CO2 per passenger mile and a coach just 28g per passenger mile, while a domestic flight in Britain works out at 254g per kilometer. Even driving beats flying if you share the car. Staci Montori, who lives in Boston, went flight free after using a carbon calculator and took a month-long rail pass across the country with her daughter. Betsy Thagard cut her flights from four to two a year. If you have to fly, experts suggest picking newer planes, booking economy, packing light, and choosing direct flights.",
+  "sentences": [
+    "Flying makes up about 2.4% of global CO2 emissions, and around 5% of global warming when you count other gases and vapor trails.",
+    "Only a small part of the world flies often; Dan Rutherford of the International Council on Clean Transportation estimates just 3% of people take regular flights.",
+    "But for those who do fly, it's a big slice of their personal carbon footprint.",
+    "A return flight from London to San Francisco emits about 5.5 tons of CO2e per person, more than twice what a family car produces in a year.",
+    "Emissions rose 32% between 2013 and 2018, while passenger numbers are projected to double in the next 20 years.",
+    "Trains and coaches are far cleaner: an intercity train releases about 41g of CO2 per passenger mile and a coach just 28g per passenger mile, while a domestic flight in Britain works out at 254g per kilometer.",
+    "Even driving beats flying if you share the car.",
+    "Staci Montori, who lives in Boston, went flight free after using a carbon calculator and took a month-long rail pass across the country with her daughter.",
+    "Betsy Thagard cut her flights from four to two a year.",
+    "If you have to fly, experts suggest picking newer planes, booking economy, packing light, and choosing direct flights."
+  ],
+  "questions": [
+    {
+      "question": "How much CO2 does a flight from London to San Francisco emit?",
+      "options": [
+        "About 1 ton of CO2",
+        "About 2.4 tons of CO2",
+        "About 5.5 tons of CO2",
+        "About 10 tons of CO2"
+      ],
+      "answer": "About 5.5 tons of CO2"
+    },
+    {
+      "question": "Why can flying make up a large part of the personal carbon footprint of people who fly, even though only a small share of the world's population flies regularly?",
+      "options": [
+        "Because regular flyers take trains less often than other people.",
+        "Because each flight can produce a large amount of emissions per person.",
+        "Because most people fly every day for work.",
+        "Because flying is the only activity that creates personal emissions."
+      ],
+      "answer": "Because each flight can produce a large amount of emissions per person."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200218-climate-change-how-to-cut-your-carbon-emissions-when-flying"
+}

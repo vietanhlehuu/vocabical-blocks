@@ -1,0 +1,54 @@
+{
+  "title": "Why your internet habits are not as clean as you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our online lives carry a hidden carbon bill. Each search, email, and streamed video takes energy, not just on our devices but in the vast data centers that hold the content. With about 4.1 billion people, or 53.6% of humanity, now online, those scraps of energy pile up: digital technology accounts for roughly 3.7% of global greenhouse emissions, comparable to the entire airline industry, according to Mike Hazas of Lancaster University, and emissions are predicted to double by 2025. The numbers are contested, though. Experts disagree over whether manufacturing, company buildings, and offsets should count, which makes precise footprints hard to pin down. Still, the details are striking. Emails range from 0.3g of CO2e for spam to 50g with a hefty attachment, figures Mike Berners-Lee calculated a decade ago and which may have risen with bigger phones. Video makes up 60% of internet traffic and emits some 300m tonnes of CO2 yearly; Bitcoin alone adds about 22m tonnes. Individuals can trim this: keep devices longer (extending a computer's life from four to six years avoids 190kg), skip \"thank you\" replies, stream over wi-fi instead of mobile networks, lower video resolution, and stop clips auto-playing in open browsers. Texting is far lighter than emailing at 0.014g per message, and reading online beats paper: a weekend newspaper carries between 0.3kg and 4.1kg of CO2e. Even so, one study found video conferencing produced just 7% of the emissions of meeting in person, so context matters. But Elizabeth Jardim of Greenpeace cautions that personal changes only go so far; the real fix is pushing tech companies onto renewable energy as the IT industry heads toward 14% of global emissions by 2040.",
+  "sentences": [
+    "Our online lives carry a hidden carbon bill.",
+    "Each search, email, and streamed video takes energy, not just on our devices but in the vast data centers that hold the content.",
+    "With about 4.1 billion people, or 53.6% of humanity, now online, those scraps of energy pile up: digital technology accounts for roughly 3.7% of global greenhouse emissions, comparable to the entire airline industry, according to Mike Hazas of Lancaster University, and emissions are predicted to double by 2025.",
+    "The numbers are contested, though.",
+    "Experts disagree over whether manufacturing, company buildings, and offsets should count, which makes precise footprints hard to pin down.",
+    "Still, the details are striking.",
+    "Emails range from 0.3g of CO2e for spam to 50g with a hefty attachment, figures Mike Berners-Lee calculated a decade ago and which may have risen with bigger phones.",
+    "Video makes up 60% of internet traffic and emits some 300m tonnes of CO2 yearly; Bitcoin alone adds about 22m tonnes.",
+    "Individuals can trim this: keep devices longer (extending a computer's life from four to six years avoids 190kg), skip \"thank you\" replies, stream over wi-fi instead of mobile networks, lower video resolution, and stop clips auto-playing in open browsers.",
+    "Texting is far lighter than emailing at 0.014g per message, and reading online beats paper: a weekend newspaper carries between 0.3kg and 4.1kg of CO2e.",
+    "Even so, one study found video conferencing produced just 7% of the emissions of meeting in person, so context matters.",
+    "But Elizabeth Jardim of Greenpeace cautions that personal changes only go so far; the real fix is pushing tech companies onto renewable energy as the IT industry heads toward 14% of global emissions by 2040."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of people on Earth use the internet?",
+      "options": [
+        "53.6%",
+        "3.7%",
+        "4.1 billion",
+        "60%"
+      ],
+      "answer": "53.6%"
+    },
+    {
+      "question": "According to the summary, why do experts suggest streaming over wi-fi rather than mobile data?",
+      "options": [
+        "Because mobile networks require more energy than wi-fi to connect a phone.",
+        "Because a phone using a mobile network takes at least twice as much energy as one using wi-fi.",
+        "Because wi-fi sends videos through larger data centers.",
+        "Because mobile networks make online videos use 60% of internet traffic."
+      ],
+      "answer": "Because a phone using a mobile network takes at least twice as much energy as one using wi-fi."
+    },
+    {
+      "question": "Why is it difficult to pin down the precise carbon footprint of digital technology, despite the available estimates?",
+      "options": [
+        "Experts disagree about whether manufacturing, company buildings, and offsets should be included.",
+        "The internet is used by too few people to produce reliable measurements.",
+        "Digital technology produces emissions only when people watch videos.",
+        "The airline industry refuses to share its emissions data."
+      ],
+      "answer": "Experts disagree about whether manufacturing, company buildings, and offsets should be included."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200305-why-your-internet-habits-are-not-as-clean-as-you-think"
+}

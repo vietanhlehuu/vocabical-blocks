@@ -1,0 +1,42 @@
+{
+  "title": "How safe are ski lifts?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cable cars are among the safest kinds of transport in the world. An unpublished 2022 analysis by Tüv Süd, a testing company, found that riding one is more than ten times safer than traveling by car, and even safer than flying. Per 100 million hours of travel, there are just two deaths from cable cars, compared with 25 from car accidents and 16 from flying. Most cable car accidents come from passenger behavior, not broken machines. Switzerland, which has around 2,400 cable cars, has had between zero and three deaths a year for the past three decades. When accidents do happen, they can be catastrophic: 14 people died in Italy in 2021 after a rope snapped, and in 2023 two ropes broke in Pakistan, so passengers had to be rescued by helicopter. Experts say the basic design is more than 100 years old and very strong; it's careful care that keeps it safe. Workers test every lift each morning, watch the wind, and take parts apart for checks before each season. The ropes contain up to 300 wires, so some wires can break without danger, and regular tests show exactly when a rope must be replaced. If a lift stops, crews can lower riders down with ropes or send a helicopter.",
+  "sentences": [
+    "Cable cars are among the safest kinds of transport in the world.",
+    "An unpublished 2022 analysis by Tüv Süd, a testing company, found that riding one is more than ten times safer than traveling by car, and even safer than flying.",
+    "Per 100 million hours of travel, there are just two deaths from cable cars, compared with 25 from car accidents and 16 from flying.",
+    "Most cable car accidents come from passenger behavior, not broken machines.",
+    "Switzerland, which has around 2,400 cable cars, has had between zero and three deaths a year for the past three decades.",
+    "When accidents do happen, they can be catastrophic: 14 people died in Italy in 2021 after a rope snapped, and in 2023 two ropes broke in Pakistan, so passengers had to be rescued by helicopter.",
+    "Experts say the basic design is more than 100 years old and very strong; it's careful care that keeps it safe.",
+    "Workers test every lift each morning, watch the wind, and take parts apart for checks before each season.",
+    "The ropes contain up to 300 wires, so some wires can break without danger, and regular tests show exactly when a rope must be replaced.",
+    "If a lift stops, crews can lower riders down with ropes or send a helicopter."
+  ],
+  "questions": [
+    {
+      "question": "What causes most cable car accidents?",
+      "options": [
+        "Passenger behavior",
+        "Sudden rope breaks",
+        "Strong winds every day",
+        "Old cable car designs"
+      ],
+      "answer": "Passenger behavior"
+    },
+    {
+      "question": "Why can some wires in a cable car rope break without creating immediate danger?",
+      "options": [
+        "The rope contains many separate wires",
+        "The lift stops before any wire can break",
+        "Helicopters hold the rope in place",
+        "Workers replace every wire each morning"
+      ],
+      "answer": "The rope contains many separate wires"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240117-what-makes-cable-cars-safe"
+}

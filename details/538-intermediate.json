@@ -1,0 +1,45 @@
+{
+  "title": "The languages that make maths easier",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The words a language uses for numbers can change how easily children learn to count and work with fractions, according to research. English is not very regular. After ten come \"eleven\" and \"twelve\", then the teens, and some words even flip their order — \"fourteen\" says the four first, though it comes last in 14. Young learners sometimes guess forms like \"five-teen\". French changes its system after 60, using multiples of twenty: 71 is \"sixty-and-eleven\" and 99 is \"four-twenty-nineteen\". One study found French-speaking children did worse at converting words into digits above 60 than English-speaking children. Chinese, by contrast, is very transparent. Eleven is simply \"ten-one\", so once you know one through ten, you can build every other number. In the mid-1990s, researcher Kevin Miller compared four- and five-year-olds in the US and China. Both could count to 12 equally well, but Chinese children were about a year ahead at counting higher numbers. A test with Welsh children, who follow the same curriculum as English speakers but use transparent number words, showed a real advantage in reading two-digit numbers aloud — yet the effect was subtle and specific, not large. Korean also helps with fractions, since its term for 1/3 literally means \"of three parts, one\". Researchers don't want to rename numbers; they hope awareness will help teachers support struggling students.",
+  "sentences": [
+    "The words a language uses for numbers can change how easily children learn to count and work with fractions, according to research.",
+    "English is not very regular.",
+    "After ten come \"eleven\" and \"twelve\", then the teens, and some words even flip their order — \"fourteen\" says the four first, though it comes last in 14.",
+    "Young learners sometimes guess forms like \"five-teen\".",
+    "French changes its system after 60, using multiples of twenty: 71 is \"sixty-and-eleven\" and 99 is \"four-twenty-nineteen\".",
+    "One study found French-speaking children did worse at converting words into digits above 60 than English-speaking children.",
+    "Chinese, by contrast, is very transparent.",
+    "Eleven is simply \"ten-one\", so once you know one through ten, you can build every other number.",
+    "In the mid-1990s, researcher Kevin Miller compared four- and five-year-olds in the US and China.",
+    "Both could count to 12 equally well, but Chinese children were about a year ahead at counting higher numbers.",
+    "A test with Welsh children, who follow the same curriculum as English speakers but use transparent number words, showed a real advantage in reading two-digit numbers aloud — yet the effect was subtle and specific, not large.",
+    "Korean also helps with fractions, since its term for 1/3 literally means \"of three parts, one\".",
+    "Researchers don't want to rename numbers; they hope awareness will help teachers support struggling students."
+  ],
+  "questions": [
+    {
+      "question": "What could Chinese children do better than American children in one study?",
+      "options": [
+        "Count to higher numbers",
+        "Count to 12",
+        "Learn English number words",
+        "Solve every kind of math problem"
+      ],
+      "answer": "Count to higher numbers"
+    },
+    {
+      "question": "Why did Chinese number words make it easier for children to build higher numbers?",
+      "options": [
+        "Each number could be built from familiar smaller numbers",
+        "Chinese children were taught a different school curriculum",
+        "Chinese number words changed after 60",
+        "Chinese children did not need to learn numbers from one to ten"
+      ],
+      "answer": "Each number could be built from familiar smaller numbers"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230511-whats-the-best-language-for-learning-maths"
+}

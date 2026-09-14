@@ -1,0 +1,42 @@
+{
+  "title": "'A place of legend': The ancient engineering marvels of the world's tallest church",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Antoni Gaudí, known as \"God's architect\", died in 1926 after a streetcar hit him in Barcelona, Spain. He left the Sagrada Família unfinished, with few plans left behind, because his sketches were destroyed in the Spanish Civil War in 1936. Gaudí based his design on the catenary arch, a curve he borrowed from the ancient Arch of Taq-iKisra in present-day Iraq. An upside-down chain forms this shape, and it lets a structure support its own weight. Gaudí refused to use flying buttresses, which he called \"crutches\". The church's central tower, the Tower of Jesus Christ, now stands complete at 172.5 meters (566 feet), making the Sagrada Família the tallest church in the world. Engineers from the firm Arup helped solve a weight problem with the 138-meter (453-foot) Tower of the Virgin Mary. They suggested pre-stressed stone panels with steel tendons inside instead of a heavy steel frame. Pope Leo XIV visited for the 100-year anniversary of Gaudí's death. The Glory Façade is still unfinished, and the team now uses drones and AI to find cracks.",
+  "sentences": [
+    "Antoni Gaudí, known as \"God's architect\", died in 1926 after a streetcar hit him in Barcelona, Spain.",
+    "He left the Sagrada Família unfinished, with few plans left behind, because his sketches were destroyed in the Spanish Civil War in 1936.",
+    "Gaudí based his design on the catenary arch, a curve he borrowed from the ancient Arch of Taq-iKisra in present-day Iraq.",
+    "An upside-down chain forms this shape, and it lets a structure support its own weight.",
+    "Gaudí refused to use flying buttresses, which he called \"crutches\".",
+    "The church's central tower, the Tower of Jesus Christ, now stands complete at 172.5 meters (566 feet), making the Sagrada Família the tallest church in the world.",
+    "Engineers from the firm Arup helped solve a weight problem with the 138-meter (453-foot) Tower of the Virgin Mary.",
+    "They suggested pre-stressed stone panels with steel tendons inside instead of a heavy steel frame.",
+    "Pope Leo XIV visited for the 100-year anniversary of Gaudí's death.",
+    "The Glory Façade is still unfinished, and the team now uses drones and AI to find cracks."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Antoni Gaudí in June 1926?",
+      "options": [
+        "A streetcar hit him, and he died a few days later.",
+        "He finished the Sagrada Família and then retired.",
+        "He moved from Barcelona to Iraq to study an old arch.",
+        "Pope Leo XIV appointed him to design a new church."
+      ],
+      "answer": "A streetcar hit him, and he died a few days later."
+    },
+    {
+      "question": "Why does the catenary arch help a structure support its own weight?",
+      "options": [
+        "Its upside-down chain-shaped curve lets the structure support its own weight.",
+        "It uses flying buttresses to push the walls outward.",
+        "Its steel frame carries all the weight instead of the stone.",
+        "It makes the foundations wider by adding heavy concrete."
+      ],
+      "answer": "Its upside-down chain-shaped curve lets the structure support its own weight."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260608-sagrada-famlia-the-ancient-engineering-marvels-of-the-worlds-tallest-church"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "How to calculate your dog's real age",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The old rule says every dog year equals seven human years, but new research shows dogs do not age in a straight line. That rule came from dividing human life expectancy of around 77 by canine life expectancy of around 11. It does not fit what we see. Most breeds reach sexual maturity between six and 12 months old, which the old rule would put at a human age of about seven. Some dogs even live past 20 years, which would mean an impossible 140 human years. Smaller dogs also live longer than bigger ones, so they seem to age more slowly. Scientists now suggest measuring biological age through \"epigenetic clocks\" (changes to the packaging of DNA). These changes build up over time in all mammals. One of them, called methylation, seems to track age closely. By matching methylation levels in Labrador retrievers and humans, researchers built a formula for a dog's human-equivalent age. The first dog year counts for about 31 human years, and each time a dog's age doubles after that, add 11 more. So an eight-year-old dog is roughly 64 in human terms.",
+  "sentences": [
+    "The old rule says every dog year equals seven human years, but new research shows dogs do not age in a straight line.",
+    "That rule came from dividing human life expectancy of around 77 by canine life expectancy of around 11.",
+    "It does not fit what we see.",
+    "Most breeds reach sexual maturity between six and 12 months old, which the old rule would put at a human age of about seven.",
+    "Some dogs even live past 20 years, which would mean an impossible 140 human years.",
+    "Smaller dogs also live longer than bigger ones, so they seem to age more slowly.",
+    "Scientists now suggest measuring biological age through \"epigenetic clocks\" (changes to the packaging of DNA).",
+    "These changes build up over time in all mammals.",
+    "One of them, called methylation, seems to track age closely.",
+    "By matching methylation levels in Labrador retrievers and humans, researchers built a formula for a dog's human-equivalent age.",
+    "The first dog year counts for about 31 human years, and each time a dog's age doubles after that, add 11 more.",
+    "So an eight-year-old dog is roughly 64 in human terms."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find about a one-year-old dog?",
+      "options": [
+        "It is like a 31-year-old person.",
+        "It is like a seven-year-old child.",
+        "It is like an 11-year-old person.",
+        "It is like a 64-year-old person."
+      ],
+      "answer": "It is like a 31-year-old person."
+    },
+    {
+      "question": "What does the fact that most dogs reach sexual maturity at six to 12 months show about the old seven-years-per-dog-year rule?",
+      "options": [
+        "It would make a sexually mature dog seem like a seven-year-old human child.",
+        "It would make a sexually mature dog seem like a 31-year-old human adult.",
+        "It would show that dogs mature at exactly the same rate as humans.",
+        "It would show that sexual maturity usually begins after a dog is eight years old."
+      ],
+      "answer": "It would make a sexually mature dog seem like a seven-year-old human child."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200106-how-to-calculate-your-dogs-real-age"
+}

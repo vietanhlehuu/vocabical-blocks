@@ -1,0 +1,53 @@
+{
+  "title": "'The sound completely changes': To electrify boats, make them fly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The hydrofoil — a vessel whose underwater wings raise its hull clear of the water — began as a speed play and has returned as a tool for cleaner transport. Parisian inventor Emmanuel Denis Farcot patented the concept in 1869; Enrico Forlanini floated a working boat on Lake Maggiore in 1906, and Alexander Graham Bell's HD-4 broke the world watercraft speed record at more than 70 mph (113 km/h), holding it for a decade. What's driving today's resurgence, says KTH naval architecture professor Jakob Kuttenkeuler, is electrification. Because batteries store much less energy per unit of weight than fossil fuels, electric boats need every efficiency gain they can get — and lifting the hull out of the water cuts energy use by up to 80%. Gustav Hasselskog, who founded Candela in 2014 after realizing his summer boat burned roughly 15 times more fuel per kilometer than his car, chartered all-electric hydrofoil ferries in Stockholm this past summer. Modern advances — better batteries, lightweight carbon fiber and titanium builds, microcomputers that auto-balance the foils — have made it work, with racing circuits like the America's Cup and the 2024 Paris Olympics energizing interest. Limits remain: hydrofoils must stay small to keep their speed advantage, range tops out around 40 nautical miles, and charging takes time. Still, uptake is real. Candela has sold 11 ferries to JalVimana in Mumbai — expected to cut the airport commute from 1 hour 45 mins to 30 minutes starting in 2026 — plus eight to Saudi Arabia for the Line project, 14 to resorts in the Maldives and Belize, and four in Tahoe City, California. Outside Seattle, Kitsap Transit won federal and state grants — including $372,910 in 2021 and $1.2m from the Department of Commerce in 2024 — for a 150-passenger prototype on a route that should take 30 minutes instead of an hour. Hasselskog estimates the ferries could save Stockholm 40% in costs.",
+  "sentences": [
+    "The hydrofoil — a vessel whose underwater wings raise its hull clear of the water — began as a speed play and has returned as a tool for cleaner transport.",
+    "Parisian inventor Emmanuel Denis Farcot patented the concept in 1869; Enrico Forlanini floated a working boat on Lake Maggiore in 1906, and Alexander Graham Bell's HD-4 broke the world watercraft speed record at more than 70 mph (113 km/h), holding it for a decade.",
+    "What's driving today's resurgence, says KTH naval architecture professor Jakob Kuttenkeuler, is electrification.",
+    "Because batteries store much less energy per unit of weight than fossil fuels, electric boats need every efficiency gain they can get — and lifting the hull out of the water cuts energy use by up to 80%.",
+    "Gustav Hasselskog, who founded Candela in 2014 after realizing his summer boat burned roughly 15 times more fuel per kilometer than his car, chartered all-electric hydrofoil ferries in Stockholm this past summer.",
+    "Modern advances — better batteries, lightweight carbon fiber and titanium builds, microcomputers that auto-balance the foils — have made it work, with racing circuits like the America's Cup and the 2024 Paris Olympics energizing interest.",
+    "Limits remain: hydrofoils must stay small to keep their speed advantage, range tops out around 40 nautical miles, and charging takes time.",
+    "Still, uptake is real.",
+    "Candela has sold 11 ferries to JalVimana in Mumbai — expected to cut the airport commute from 1 hour 45 mins to 30 minutes starting in 2026 — plus eight to Saudi Arabia for the Line project, 14 to resorts in the Maldives and Belize, and four in Tahoe City, California.",
+    "Outside Seattle, Kitsap Transit won federal and state grants — including $372,910 in 2021 and $1.2m from the Department of Commerce in 2024 — for a 150-passenger prototype on a route that should take 30 minutes instead of an hour.",
+    "Hasselskog estimates the ferries could save Stockholm 40% in costs."
+  ],
+  "questions": [
+    {
+      "question": "What do the special wings under a hydrofoil do?",
+      "options": [
+        "They lift the boat out of the water.",
+        "They make the boat carry more gas.",
+        "They keep the boat from moving quickly.",
+        "They turn the boat into a submarine."
+      ],
+      "answer": "They lift the boat out of the water."
+    },
+    {
+      "question": "Why is hydrofoil technology especially helpful for electric boats?",
+      "options": [
+        "Electric boats need efficiency because their batteries store less energy than fossil fuels.",
+        "Electric boats can only move when their hulls stay deep in the water.",
+        "Hydrofoils give electric boats unlimited battery power and range.",
+        "Batteries are heavier than fossil fuels, so hydrofoils add more weight."
+      ],
+      "answer": "Electric boats need efficiency because their batteries store less energy than fossil fuels."
+    },
+    {
+      "question": "Which statement best explains why hydrofoils are attracting renewed interest today despite their remaining limits?",
+      "options": [
+        "Electrification and advances in batteries, materials, and control systems have made efficient hydrofoils practical, encouraging real-world adoption despite limits on size, range, and charging.",
+        "Hydrofoils have removed all transport limits because they can now be built at any size and travel without recharging.",
+        "Interest has returned mainly because hydrofoils use more fossil fuel than ordinary boats and can therefore travel farther.",
+        "The technology is attracting attention only for racing, while companies and public transport agencies have not adopted it."
+      ],
+      "answer": "Electrification and advances in batteries, materials, and control systems have made efficient hydrofoils practical, encouraging real-world adoption despite limits on size, range, and charging."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251023-how-hydrofoil-boats-could-cut-emissions-from-water-transport"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "The mysterious black fungus from Chernobyl that may eat radiation",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The story begins in May 1997, when scientist Nelli Zhdanova walked into the abandoned ruins of Chernobyl's exploded reactor and found black mold thriving across the ceilings, walls, and metal conduits shielding electrical cables. The plant had blown up on 26 April 1986 after errors in design and operation, spewing radionuclides across the landscape; a 30km (19-mile) exclusion zone keeps people out to this day. Yet wildlife such as wolves and wild boar had rebounded, and Zhdanova's surveys revealed something stranger still: the fungi were growing toward radioactive particles rather than away from them. She called this pull \"radiotropism\" — a paradox, since ionizing radiation shreds DNA like bullets through flesh. Her work also documented 36 other, distantly related fungal species around the site. The key to the mystery may be melanin, the pigment behind human skin and hair color. Darker frogs in Chernobyl's ponds survived and reproduced better, and in 2007 nuclear scientist Ekaterina Dadachova showed that melanized fungi grew 10% faster in radioactive cesium, apparently using the energy to drive their metabolism. She named this hypothesized process \"radiosynthesis,\" noting that ionizing radiation carries roughly one million times the energy of the white light used in photosynthesis. But the theory remains unproven — the exact mechanism hasn't been found. Only nine of 47 melanized species Zhdanova collected grew toward the radiation, and a 2022 study at Sandia National Laboratories found no growth difference under UV light and cesium-137 exposure. Space added a twist. In December 2018, samples of Cladosporium sphaerospermum spent 26 days aboard the International Space Station facing galactic cosmic radiation and grew an average 1.21 times faster than controls — though co-author Nils Averesch suspects microgravity could be responsible instead. A sensor beneath a sample recorded blocking increasing amounts of radiation as the mold grew, even as a thin smear in a petri dish. With China and the US both planning Moon bases in the coming decades, and Texas-based SpaceX aiming to launch its first Mars mission by the end of 2026, Nasa astrobiologist Lynn J Rothschild is developing \"myco-architecture\": fungal furniture and walls grown on site that could double as self-regenerating radiation shields.",
+  "sentences": [
+    "The story begins in May 1997, when scientist Nelli Zhdanova walked into the abandoned ruins of Chernobyl's exploded reactor and found black mold thriving across the ceilings, walls, and metal conduits shielding electrical cables.",
+    "The plant had blown up on 26 April 1986 after errors in design and operation, spewing radionuclides across the landscape; a 30km (19-mile) exclusion zone keeps people out to this day.",
+    "Yet wildlife such as wolves and wild boar had rebounded, and Zhdanova's surveys revealed something stranger still: the fungi were growing toward radioactive particles rather than away from them.",
+    "She called this pull \"radiotropism\" — a paradox, since ionizing radiation shreds DNA like bullets through flesh.",
+    "Her work also documented 36 other, distantly related fungal species around the site.",
+    "The key to the mystery may be melanin, the pigment behind human skin and hair color.",
+    "Darker frogs in Chernobyl's ponds survived and reproduced better, and in 2007 nuclear scientist Ekaterina Dadachova showed that melanized fungi grew 10% faster in radioactive cesium, apparently using the energy to drive their metabolism.",
+    "She named this hypothesized process \"radiosynthesis,\" noting that ionizing radiation carries roughly one million times the energy of the white light used in photosynthesis.",
+    "But the theory remains unproven — the exact mechanism hasn't been found.",
+    "Only nine of 47 melanized species Zhdanova collected grew toward the radiation, and a 2022 study at Sandia National Laboratories found no growth difference under UV light and cesium-137 exposure.",
+    "Space added a twist.",
+    "In December 2018, samples of Cladosporium sphaerospermum spent 26 days aboard the International Space Station facing galactic cosmic radiation and grew an average 1.21 times faster than controls — though co-author Nils Averesch suspects microgravity could be responsible instead.",
+    "A sensor beneath a sample recorded blocking increasing amounts of radiation as the mold grew, even as a thin smear in a petri dish.",
+    "With China and the US both planning Moon bases in the coming decades, and Texas-based SpaceX aiming to launch its first Mars mission by the end of 2026, Nasa astrobiologist Lynn J Rothschild is developing \"myco-architecture\": fungal furniture and walls grown on site that could double as self-regenerating radiation shields."
+  ],
+  "questions": [
+    {
+      "question": "What did Zhdanova find growing inside the old Chernobyl plant?",
+      "options": [
+        "Black mold",
+        "Green grass",
+        "Red flowers",
+        "Small trees"
+      ],
+      "answer": "Black mold"
+    },
+    {
+      "question": "Why is the fungus described as black in the Chernobyl ruins?",
+      "options": [
+        "Its cells contain a lot of melanin",
+        "Its cells contain radioactive cesium",
+        "It grows only in dark rooms",
+        "It absorbs the color of the metal conduits"
+      ],
+      "answer": "Its cells contain a lot of melanin"
+    },
+    {
+      "question": "Which qualification most directly shows why the evidence does not yet prove that melanized fungi use radiation for radiosynthesis?",
+      "options": [
+        "The fungi were found only in the abandoned reactor buildings",
+        "Radiation carries much more energy than the light used in photosynthesis",
+        "The exact mechanism remains unknown, and later tests did not consistently show faster growth under radiation",
+        "Scientists have already built fungal walls on the Moon and Mars"
+      ],
+      "answer": "The exact mechanism remains unknown, and later tests did not consistently show faster growth under radiation"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251125-the-mysterious-black-fungus-from-chernobyl-that-appears-to-eat-radiation"
+}

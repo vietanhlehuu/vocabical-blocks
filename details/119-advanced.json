@@ -1,0 +1,52 @@
+{
+  "title": "How ultra-processed foods affect our gut microbiome",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ultra-processed foods (UPFs) may be disrupting the trillions of microbes in our guts, and the additives that keep food fresh are increasingly suspected. A diverse microbiome supports everything from mood to metabolism, while low bacterial diversity is associated with sleep problems, inflammation, and poorer gut health. Emulsifiers, which let oils and water mix and give ice cream its texture and bread its sponginess, are everywhere: one analysis found 6,640 products in UK supermarkets contained them, roughly half of those analyzed. In mice, Benoit Chassaing at Institut Pasteur showed low doses of two widely used emulsifiers drove gut bacteria toward the gut wall, triggering inflammation; bacteria eroding the protective mucus layer may spark chronic inflammatory disease. Correlational studies point the same way in humans: a French study of more than 100,000 adults in 2024 linked emulsifiers to greater type 2 diabetes risk, another of more than 90,000 adults found a potential link to breast and prostate cancers, and a small trial showed a common thickener disrupted and reduced healthy microbes in healthy people. A clinical trial with Kevin Whelan found Crohn's disease patients on a restricted emulsifier diet were three times more likely to see reduced symptoms. Yet no public guidance exists, partly because scientists don't know how many additives are toxic or whether combinations, the so-called \"cocktail effect\", are the real problem. Emulsifiers were only ever tested for toxicity and DNA damage, never for their effect on the microbiome. Separately, Melissa Lane's randomized trial found a three-week high-UPF diet lowered gut microbe diversity and caused more constipation, even with comparable nutrients and weight loss, possibly due to differing fiber types. The experts' advice is pragmatic: cook from scratch when you can, don't demonize every additive, and focus on adding fresh produce rather than only cutting things out.",
+  "sentences": [
+    "Ultra-processed foods (UPFs) may be disrupting the trillions of microbes in our guts, and the additives that keep food fresh are increasingly suspected.",
+    "A diverse microbiome supports everything from mood to metabolism, while low bacterial diversity is associated with sleep problems, inflammation, and poorer gut health.",
+    "Emulsifiers, which let oils and water mix and give ice cream its texture and bread its sponginess, are everywhere: one analysis found 6,640 products in UK supermarkets contained them, roughly half of those analyzed.",
+    "In mice, Benoit Chassaing at Institut Pasteur showed low doses of two widely used emulsifiers drove gut bacteria toward the gut wall, triggering inflammation; bacteria eroding the protective mucus layer may spark chronic inflammatory disease.",
+    "Correlational studies point the same way in humans: a French study of more than 100,000 adults in 2024 linked emulsifiers to greater type 2 diabetes risk, another of more than 90,000 adults found a potential link to breast and prostate cancers, and a small trial showed a common thickener disrupted and reduced healthy microbes in healthy people.",
+    "A clinical trial with Kevin Whelan found Crohn's disease patients on a restricted emulsifier diet were three times more likely to see reduced symptoms.",
+    "Yet no public guidance exists, partly because scientists don't know how many additives are toxic or whether combinations, the so-called \"cocktail effect\", are the real problem.",
+    "Emulsifiers were only ever tested for toxicity and DNA damage, never for their effect on the microbiome.",
+    "Separately, Melissa Lane's randomized trial found a three-week high-UPF diet lowered gut microbe diversity and caused more constipation, even with comparable nutrients and weight loss, possibly due to differing fiber types.",
+    "The experts' advice is pragmatic: cook from scratch when you can, don't demonize every additive, and focus on adding fresh produce rather than only cutting things out."
+  ],
+  "questions": [
+    {
+      "question": "What did about half of the 6,640 UK supermarket food products contain?",
+      "options": [
+        "Emulsifiers",
+        "Fresh vegetables",
+        "Antibiotics",
+        "Natural sugars"
+      ],
+      "answer": "Emulsifiers"
+    },
+    {
+      "question": "What happened in mouse studies when low doses of two emulsifiers were used?",
+      "options": [
+        "Gut bacteria moved closer to the gut wall, causing inflammation.",
+        "Gut bacteria became more diverse and improved sleep.",
+        "The emulsifiers were quickly removed without any effect.",
+        "The mice lost weight because they ate fewer nutrients."
+      ],
+      "answer": "Gut bacteria moved closer to the gut wall, causing inflammation."
+    },
+    {
+      "question": "Which statement best explains why experts advise cooking from scratch without calling for all additives to be avoided?",
+      "options": [
+        "Evidence suggests some additives may harm the microbiome, but scientists do not yet know which additives or combinations are toxic.",
+        "All additives have been proven safe, so cooking from scratch is recommended only for better taste.",
+        "Only people with Crohn's disease can be affected, while healthy people face no possible risks.",
+        "Fresh food removes every possible health risk, so processed foods should always be completely eliminated."
+      ],
+      "answer": "Evidence suggests some additives may harm the microbiome, but scientists do not yet know which additives or combinations are toxic."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260220-how-ultra-processed-foods-influence-our-gut-microbiome"
+}

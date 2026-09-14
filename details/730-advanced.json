@@ -1,0 +1,58 @@
+{
+  "title": "The battery invented 120 years before its time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Around 1900, Thomas Edison fitted his electric car with a nickel-iron battery, refining an invention Swedish inventor Ernst Waldemar Jungner first patented in 1899. Edison claimed it could charge twice as fast as lead-acid batteries and even lined up a deal with Ford Motors, but the battery was bulkier, pricier, and released hydrogen during charging — considered a nuisance and potentially dangerous. Before he could perfect it, fossil-fuel cars had taken over, and the deal fell through. The battery survived only in niches like railroad signaling. Fast forward to the mid 2010s: researchers at Delft University of Technology, led by Fokko Mulder, realized that the charging reaction releases hydrogen and oxygen just as electrolysis does. To their surprise, the electrodes actually held more energy while producing hydrogen, and unlike conventional batteries, they didn't degrade under the strain. Mulder dubbed the hybrid device the \"battolyser,\" reaching 80-90% energy efficiency. The appeal for renewables is twofold. Wind and solar are intermittent — solar floods the grid on sunny afternoons but dwindles at night and in winter — and lithium batteries risk overheating when fully charged. The battolyser stays stable and simply switches to making hydrogen, adding multi-day and even inter-seasonal storage, as John Barton of Loughborough University points out. Nickel and iron are cheap and common compared with cobalt, and their mining doesn't create large quantities of water waste or significant environmental degradation. Because electricity prices swing with supply, owners can charge and make hydrogen when power is cheap, then discharge when prices spike; the hydrogen can even be converted into ammonia or methanol, which are easier to store and transport. Hans Vrijenhoef of Proton Ventures, an investor, argues such setups would let ammonia plants run constantly at lower operating cost. Today's largest battolyser is 15kW/15kWh — enough for about 1.5 households — and a 30kW/30kWh version is planned at the Magnum power station in Eemshaven, the Netherlands. Backers ultimately hope for gigawatt scale, roughly what 400 utility-scale wind turbines generate, though Barton sees smaller units serving remote mini-grids too. Hurdles remain: both researchers flag efficiency and capacity limits, and improving internal resistance is ongoing work.",
+  "sentences": [
+    "Around 1900, Thomas Edison fitted his electric car with a nickel-iron battery, refining an invention Swedish inventor Ernst Waldemar Jungner first patented in 1899.",
+    "Edison claimed it could charge twice as fast as lead-acid batteries and even lined up a deal with Ford Motors, but the battery was bulkier, pricier, and released hydrogen during charging — considered a nuisance and potentially dangerous.",
+    "Before he could perfect it, fossil-fuel cars had taken over, and the deal fell through.",
+    "The battery survived only in niches like railroad signaling.",
+    "Fast forward to the mid 2010s: researchers at Delft University of Technology, led by Fokko Mulder, realized that the charging reaction releases hydrogen and oxygen just as electrolysis does.",
+    "To their surprise, the electrodes actually held more energy while producing hydrogen, and unlike conventional batteries, they didn't degrade under the strain.",
+    "Mulder dubbed the hybrid device the \"battolyser,\" reaching 80-90% energy efficiency.",
+    "The appeal for renewables is twofold.",
+    "Wind and solar are intermittent — solar floods the grid on sunny afternoons but dwindles at night and in winter — and lithium batteries risk overheating when fully charged.",
+    "The battolyser stays stable and simply switches to making hydrogen, adding multi-day and even inter-seasonal storage, as John Barton of Loughborough University points out.",
+    "Nickel and iron are cheap and common compared with cobalt, and their mining doesn't create large quantities of water waste or significant environmental degradation.",
+    "Because electricity prices swing with supply, owners can charge and make hydrogen when power is cheap, then discharge when prices spike; the hydrogen can even be converted into ammonia or methanol, which are easier to store and transport.",
+    "Hans Vrijenhoef of Proton Ventures, an investor, argues such setups would let ammonia plants run constantly at lower operating cost.",
+    "Today's largest battolyser is 15kW/15kWh — enough for about 1.5 households — and a 30kW/30kWh version is planned at the Magnum power station in Eemshaven, the Netherlands.",
+    "Backers ultimately hope for gigawatt scale, roughly what 400 utility-scale wind turbines generate, though Barton sees smaller units serving remote mini-grids too.",
+    "Hurdles remain: both researchers flag efficiency and capacity limits, and improving internal resistance is ongoing work."
+  ],
+  "questions": [
+    {
+      "question": "Why did Edison's nickel-iron battery not become popular?",
+      "options": [
+        "It was too small and charged too slowly.",
+        "It was large and expensive, and it released hydrogen gas.",
+        "It could work only in gasoline cars.",
+        "It stopped storing energy after one year."
+      ],
+      "answer": "It was large and expensive, and it released hydrogen gas."
+    },
+    {
+      "question": "Why did Edison's deal with Ford Motors to build electric cars fall through?",
+      "options": [
+        "Edison refused to improve the battery.",
+        "The battery charged more slowly than lead-acid batteries.",
+        "Gasoline cars were becoming more successful before Edison could perfect the design.",
+        "Ford Motors decided to make hydrogen fuel instead of cars."
+      ],
+      "answer": "Gasoline cars were becoming more successful before Edison could perfect the design."
+    },
+    {
+      "question": "Which explanation best captures why the battolyser could be especially useful for renewable-energy systems even though researchers still face efficiency and capacity limitations?",
+      "options": [
+        "It replaces wind and solar power with gasoline whenever electricity prices rise.",
+        "It can store electricity during periods of low renewable supply, then switch to making hydrogen when fully charged, while using relatively cheap and common materials.",
+        "It avoids all efficiency and capacity problems because nickel and iron never degrade.",
+        "It is already large enough to supply power for hundreds of utility-scale wind turbines."
+      ],
+      "answer": "It can store electricity during periods of low renewable supply, then switch to making hydrogen when fully charged, while using relatively cheap and common materials."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210223-the-battery-invented-120-years-too-soon"
+}

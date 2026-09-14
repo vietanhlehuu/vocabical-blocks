@@ -1,0 +1,56 @@
+{
+  "title": "Are homemade shampoos better for the climate?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Flip almost any shampoo bottle and the first ingredient is water, followed by surfactants like sodium laureth sulfate, which can be derived from palm or coconut oil. That prompted a BBC Future writer to ask whether mixing up homemade soap bars would actually be kinder to the climate. To find out how dirty a hair wash really is, the writer turned to researchers Hanna Kröhnert and Matthias Stucki of the Zurich University of Applied Sciences, who calculated that a single wash with a plant-based shampoo generated emissions equivalent to 161g CO2 — roughly driving a gas-powered car half a mile. The catch is that Zurich heats largely with fossil fuels, and their figures assume 15 liters of water at 38C (100F). Either way, heating the shower water accounted for 62% of emissions, dwarfing manufacturing (19%), ingredient production (5%), packaging (4%) and distribution (8%). The ingredient propanediol — here made from corn — topped their shampoo for eutrophication and ecotoxicity, though heating water again did more damage overall, and plant-based formulas likely claim more land than petrochemical ones. Then there are microbeads: plastic particles from cosmetics that slip down drains, turn up in fish and were detected in human blood samples for the first time in a 2022 study. Solid shampoo bars cut out water weight and much of the packaging, and Stucki wonders most of all whether they might change showering habits — his proposed experiment. Homemade soap is nothing exotic: water, fat and lye, handled carefully because sodium hydroxide burns skin, eyes and lungs. The writer, who once helped a sister's soap company, made batches of 24 costing 30-40p (40-50 cents) per bar, using either the heated 'hot' process or the lower-energy 'cold' method. Still, homemade isn't automatically green. Over 90% of global palm oil comes from Borneo, Sumatra and the Malay Peninsula, where plantations have driven 50% deforestation in Malaysian Borneo and drained carbon-rich peatlands — which cover just 3% of Earth's surface yet store twice the carbon of its forests. Even essential oils, sometimes under 1% of a bar by mass, weigh heavily on land use. The honest conclusion: a cooler shower beats any recipe.",
+  "sentences": [
+    "Flip almost any shampoo bottle and the first ingredient is water, followed by surfactants like sodium laureth sulfate, which can be derived from palm or coconut oil.",
+    "That prompted a BBC Future writer to ask whether mixing up homemade soap bars would actually be kinder to the climate.",
+    "To find out how dirty a hair wash really is, the writer turned to researchers Hanna Kröhnert and Matthias Stucki of the Zurich University of Applied Sciences, who calculated that a single wash with a plant-based shampoo generated emissions equivalent to 161g CO2 — roughly driving a gas-powered car half a mile.",
+    "The catch is that Zurich heats largely with fossil fuels, and their figures assume 15 liters of water at 38C (100F).",
+    "Either way, heating the shower water accounted for 62% of emissions, dwarfing manufacturing (19%), ingredient production (5%), packaging (4%) and distribution (8%).",
+    "The ingredient propanediol — here made from corn — topped their shampoo for eutrophication and ecotoxicity, though heating water again did more damage overall, and plant-based formulas likely claim more land than petrochemical ones.",
+    "Then there are microbeads: plastic particles from cosmetics that slip down drains, turn up in fish and were detected in human blood samples for the first time in a 2022 study.",
+    "Solid shampoo bars cut out water weight and much of the packaging, and Stucki wonders most of all whether they might change showering habits — his proposed experiment.",
+    "Homemade soap is nothing exotic: water, fat and lye, handled carefully because sodium hydroxide burns skin, eyes and lungs.",
+    "The writer, who once helped a sister's soap company, made batches of 24 costing 30-40p (40-50 cents) per bar, using either the heated 'hot' process or the lower-energy 'cold' method.",
+    "Still, homemade isn't automatically green.",
+    "Over 90% of global palm oil comes from Borneo, Sumatra and the Malay Peninsula, where plantations have driven 50% deforestation in Malaysian Borneo and drained carbon-rich peatlands — which cover just 3% of Earth's surface yet store twice the carbon of its forests.",
+    "Even essential oils, sometimes under 1% of a bar by mass, weigh heavily on land use.",
+    "The honest conclusion: a cooler shower beats any recipe."
+  ],
+  "questions": [
+    {
+      "question": "What caused most of the greenhouse gas emissions from one hair wash?",
+      "options": [
+        "Heating the shower water",
+        "Making the shampoo",
+        "Producing the shampoo ingredients",
+        "Transporting the shampoo to stores"
+      ],
+      "answer": "Heating the shower water"
+    },
+    {
+      "question": "Compared with petrochemical shampoos, what environmental disadvantage did plant-based shampoos probably have?",
+      "options": [
+        "They probably used more land",
+        "They always needed hotter shower water",
+        "They produced no packaging waste",
+        "They cost more than every homemade soap bar"
+      ],
+      "answer": "They probably used more land"
+    },
+    {
+      "question": "Which conclusion best reflects the article's nuanced assessment of homemade soap and shampoo's environmental impact?",
+      "options": [
+        "Changing to a cooler shower may reduce more overall impact than choosing a homemade recipe",
+        "Homemade soap is always greener because it avoids all packaging and pollution",
+        "Plant-based shampoo removes the environmental problems caused by land use and water heating",
+        "Microbeads cause more total damage than heating shower water in every hair wash"
+      ],
+      "answer": "Changing to a cooler shower may reduce more overall impact than choosing a homemade recipe"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220407-are-homemade-shampoos-better-for-the-climate"
+}

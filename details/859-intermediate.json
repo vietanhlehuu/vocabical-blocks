@@ -1,0 +1,45 @@
+{
+  "title": "How much water should you drink a day?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many of us carry water bottles everywhere, but experts say we may be drinking more water than our bodies need. The popular \"8x8 rule\" — eight 240ml glasses a day — isn't backed by science, and UK or EU guidelines don't recommend it. The advice likely came from misread guidance: a 1945 US Food and Nutrition Board recommendation of one milliliter of liquid per calorie (about two liters for women on a 2,000-calorie diet) included all drinks, plus fruits and vegetables, which can be up to 98% water. In fact, your thirst works well. When you get dehydrated — losing 1-2% of your body's water — your brain makes you thirsty and your kidneys conserve water. Courtney Kipps, a professor of sports and exercise medicine, says the idea that thirst comes too late is a myth. Drinking enough does matter: studies link mild dehydration to worse mood, energy, and brain function. But too much water is dangerous. It dilutes sodium in the blood, causing swelling of the brain and lungs. Kipps knows of at least 15 athletes who died from overhydration at sporting events. Johanna Pakenham developed hyponatremia during the hot 2018 London Marathon and was unconscious until Tuesday. Researchers from the University of Aberdeen estimated in 2022 that most people need only 1.5 to 1.8 liters a day, since needs vary with age, body size, activity, and climate. The best guide is simply your own thirst.",
+  "sentences": [
+    "Many of us carry water bottles everywhere, but experts say we may be drinking more water than our bodies need.",
+    "The popular \"8x8 rule\" — eight 240ml glasses a day — isn't backed by science, and UK or EU guidelines don't recommend it.",
+    "The advice likely came from misread guidance: a 1945 US Food and Nutrition Board recommendation of one milliliter of liquid per calorie (about two liters for women on a 2,000-calorie diet) included all drinks, plus fruits and vegetables, which can be up to 98% water.",
+    "In fact, your thirst works well.",
+    "When you get dehydrated — losing 1-2% of your body's water — your brain makes you thirsty and your kidneys conserve water.",
+    "Courtney Kipps, a professor of sports and exercise medicine, says the idea that thirst comes too late is a myth.",
+    "Drinking enough does matter: studies link mild dehydration to worse mood, energy, and brain function.",
+    "But too much water is dangerous.",
+    "It dilutes sodium in the blood, causing swelling of the brain and lungs.",
+    "Kipps knows of at least 15 athletes who died from overhydration at sporting events.",
+    "Johanna Pakenham developed hyponatremia during the hot 2018 London Marathon and was unconscious until Tuesday.",
+    "Researchers from the University of Aberdeen estimated in 2022 that most people need only 1.5 to 1.8 liters a day, since needs vary with age, body size, activity, and climate.",
+    "The best guide is simply your own thirst."
+  ],
+  "questions": [
+    {
+      "question": "What does science say about the 8x8 water rule?",
+      "options": [
+        "It is strongly supported by science.",
+        "It is not backed by science.",
+        "It is required only for athletes.",
+        "It was created by the University of Aberdeen."
+      ],
+      "answer": "It is not backed by science."
+    },
+    {
+      "question": "Why may the 1945 water recommendation have been misunderstood?",
+      "options": [
+        "It counted only plain water and excluded all food.",
+        "It applied only to professional athletes in hot weather.",
+        "It included all drinks, as well as water from fruits and vegetables.",
+        "It said that people should drink eight 240ml glasses every day."
+      ],
+      "answer": "It included all drinks, as well as water from fruits and vegetables."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190403-how-much-water-should-you-drink-a-day"
+}

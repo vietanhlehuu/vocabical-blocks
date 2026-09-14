@@ -1,0 +1,56 @@
+{
+  "title": "Places around the world that opt out of daylight savings - and why",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every year, much of the United States and Europe, along with parts of Canada, Australia, Latin America, Brazil and the Caribbean, goes through the same ritual: clocks jump forward an hour in spring, then fall back. Yet the practice is quietly disappearing. According to a 2023 analysis by Pew Research Center, half of countries globally once observed seasonal clock changes; today only about one third still do. Over the past decade, Azerbaijan, Iran, Jordan, Namibia, Russia, Samoa, Syria, Turkey, Uruguay and most of Mexico have all dropped it. In the US, Hawaii and Arizona sit out, along with Puerto Rico, Guam and other territories. Donald Trump called daylight saving \"inconvenient\" and \"very costly\" in December 2024, but by March 2025 he was backing away, calling it a \"50-50 issue.\" The push to end it rests heavily on health research. After collecting data from cities in Spain between 1990 and 2014, researchers found a 30% increase in fatal traffic accidents on the day clocks sprang forward and 16% when they fell back. A 2009 study using Bureau of Labor Statistics data found nearly 6% more workplace injuries the Monday after the spring shift. Mayo Clinic researchers, examining voluntarily reported incidents from 2010 to 2017, documented almost 19% more safety-related medical incidents in the week after clocks moved forward — which they attributed to workers getting nearly 40 minutes less sleep on average. Italian researchers reviewing seven studies covering more than 80,000 heart attacks found increases ranging from 4% to 29% after the spring change, and Finnish researchers linked shifts to an 8% rise in ischemic stroke hospitalizations within two days. Experts like Jagdish Khubchandani, a public health professor at New Mexico State University, caution that some effects may be short-term and that longer-term studies are needed. The American Academy of Sleep Medicine argues for abolishing the shifts in favor of permanent year-round standard time — notably the opposite of Florida Senator Marco Rubio's Sunshine Protection Act, which would lock in permanent daylight saving but has stalled in the House. Public opinion leans against the status quo: 93% of respondents in a British Columbia survey wanted the shifts gone, as did 84% in a 2018 European Commission survey, though only 44% of Britons polled by YouGov want them to continue.",
+  "sentences": [
+    "Every year, much of the United States and Europe, along with parts of Canada, Australia, Latin America, Brazil and the Caribbean, goes through the same ritual: clocks jump forward an hour in spring, then fall back.",
+    "Yet the practice is quietly disappearing.",
+    "According to a 2023 analysis by Pew Research Center, half of countries globally once observed seasonal clock changes; today only about one third still do.",
+    "Over the past decade, Azerbaijan, Iran, Jordan, Namibia, Russia, Samoa, Syria, Turkey, Uruguay and most of Mexico have all dropped it.",
+    "In the US, Hawaii and Arizona sit out, along with Puerto Rico, Guam and other territories.",
+    "Donald Trump called daylight saving \"inconvenient\" and \"very costly\" in December 2024, but by March 2025 he was backing away, calling it a \"50-50 issue.\"",
+    "The push to end it rests heavily on health research.",
+    "After collecting data from cities in Spain between 1990 and 2014, researchers found a 30% increase in fatal traffic accidents on the day clocks sprang forward and 16% when they fell back.",
+    "A 2009 study using Bureau of Labor Statistics data found nearly 6% more workplace injuries the Monday after the spring shift.",
+    "Mayo Clinic researchers, examining voluntarily reported incidents from 2010 to 2017, documented almost 19% more safety-related medical incidents in the week after clocks moved forward — which they attributed to workers getting nearly 40 minutes less sleep on average.",
+    "Italian researchers reviewing seven studies covering more than 80,000 heart attacks found increases ranging from 4% to 29% after the spring change, and Finnish researchers linked shifts to an 8% rise in ischemic stroke hospitalizations within two days.",
+    "Experts like Jagdish Khubchandani, a public health professor at New Mexico State University, caution that some effects may be short-term and that longer-term studies are needed.",
+    "The American Academy of Sleep Medicine argues for abolishing the shifts in favor of permanent year-round standard time — notably the opposite of Florida Senator Marco Rubio's Sunshine Protection Act, which would lock in permanent daylight saving but has stalled in the House.",
+    "Public opinion leans against the status quo: 93% of respondents in a British Columbia survey wanted the shifts gone, as did 84% in a 2018 European Commission survey, though only 44% of Britons polled by YouGov want them to continue."
+  ],
+  "questions": [
+    {
+      "question": "What happens to clocks in spring?",
+      "options": [
+        "They move forward one hour.",
+        "They move back one hour.",
+        "They stop for one day.",
+        "They change by two hours."
+      ],
+      "answer": "They move forward one hour."
+    },
+    {
+      "question": "According to the 2023 Pew Research Center analysis, how did the share of countries observing seasonal clock changes change over time?",
+      "options": [
+        "It rose from about one third to half of all countries.",
+        "It fell from half of all countries to about one third.",
+        "It stayed at about half of all countries.",
+        "It fell from two thirds of all countries to one half."
+      ],
+      "answer": "It fell from half of all countries to about one third."
+    },
+    {
+      "question": "Which statement best captures both the health evidence about seasonal clock changes and the qualification made by some experts?",
+      "options": [
+        "The shifts are linked to several short-term health and safety increases, but longer-term studies are still needed.",
+        "The shifts cause permanent health damage, and all experts agree on the exact mechanism.",
+        "The shifts have no measurable health effects, so experts oppose changing the current system.",
+        "The evidence proves that permanent daylight saving time is healthier than permanent standard time."
+      ],
+      "answer": "The shifts are linked to several short-term health and safety increases, but longer-term studies are still needed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240308-daylight-savings-reasons-history-health-hazards-countries-that-abolished"
+}

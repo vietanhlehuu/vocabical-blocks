@@ -1,0 +1,44 @@
+{
+  "title": "Is SpaceX's Starship the loudest ever rocket?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "SpaceX's Starship is the largest rocket ever to successfully leave the launchpad, and the thrust needed to lift it creates enormous noise. But is it the loudest rocket ever? Probably not, if you measure by thrust. Nasa's Saturn V, which took astronauts to the Moon, produced 35 meganewtons of force, while the Soviet N1 produced 45MN. Starship's Super Heavy booster has 33 engines that produce more than 74MN. Sound levels don't follow thrust simply, though: every 10 decibels is roughly ten times more sound energy. Nasa recorded the Saturn V at 204 decibels at launch, and scientists at Brigham Young University later calculated 203 decibels, a very similar result. By comparison, a jet takeoff is 120 to 160 decibels, already dangerous after 30 seconds. During Starship's fifth test flight in October 2024, researchers measured more than 120dB over 6.5 miles (10.5km) away, and the booster's sonic boom reached almost 140dB at the same distance. Car alarms went off up to 10 miles (16km) away. To protect rockets from their own soundwaves, Nasa fills launchpad fire trenches with water to muffle the noise. Even so, anyone planning to watch a launch would be wise to bring earplugs.",
+  "sentences": [
+    "SpaceX's Starship is the largest rocket ever to successfully leave the launchpad, and the thrust needed to lift it creates enormous noise.",
+    "But is it the loudest rocket ever?",
+    "Probably not, if you measure by thrust.",
+    "Nasa's Saturn V, which took astronauts to the Moon, produced 35 meganewtons of force, while the Soviet N1 produced 45MN.",
+    "Starship's Super Heavy booster has 33 engines that produce more than 74MN.",
+    "Sound levels don't follow thrust simply, though: every 10 decibels is roughly ten times more sound energy.",
+    "Nasa recorded the Saturn V at 204 decibels at launch, and scientists at Brigham Young University later calculated 203 decibels, a very similar result.",
+    "By comparison, a jet takeoff is 120 to 160 decibels, already dangerous after 30 seconds.",
+    "During Starship's fifth test flight in October 2024, researchers measured more than 120dB over 6.5 miles (10.5km) away, and the booster's sonic boom reached almost 140dB at the same distance.",
+    "Car alarms went off up to 10 miles (16km) away.",
+    "To protect rockets from their own soundwaves, Nasa fills launchpad fire trenches with water to muffle the noise.",
+    "Even so, anyone planning to watch a launch would be wise to bring earplugs."
+  ],
+  "questions": [
+    {
+      "question": "What did the noise from Starship's test do?",
+      "options": [
+        "It set off car alarms up to 10 miles away.",
+        "It carried astronauts to the Moon.",
+        "It reached only 120 decibels.",
+        "It made less power than Saturn V."
+      ],
+      "answer": "It set off car alarms up to 10 miles away."
+    },
+    {
+      "question": "Why is Starship probably not the loudest rocket ever if loudness is judged by thrust?",
+      "options": [
+        "The N1 and Super Heavy produced more thrust, and sound levels do not follow thrust simply.",
+        "Saturn V produced more thrust, and sound levels always follow thrust exactly.",
+        "Starship was tested only in space, where sound cannot travel.",
+        "The N1 and Super Heavy were quieter because they had fewer engines."
+      ],
+      "answer": "The N1 and Super Heavy produced more thrust, and sound levels do not follow thrust simply."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230306-just-how-loud-is-a-rocket-launch"
+}

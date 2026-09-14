@@ -1,0 +1,43 @@
+{
+  "title": "Why noise pollution is bad for your heart",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Constant noise from traffic and airplanes does more than annoy people — it may harm the heart. Researchers have linked chronic noise exposure to higher risks of stroke, high blood pressure, and other cardiovascular problems. Roughly a third of people in Europe and the US are regularly exposed to unhealthy noise levels, usually defined as starting around 70 to 80 decibels — louder than normal conversation at about 60 dB. A 2018 study of health data from more than one million people found that people living near Frankfurt Airport had up to a 7% higher risk of stroke than those in quieter neighborhoods. Near Zurich Airport, an analysis of nearly 25,000 cardiovascular deaths between 2000 and 2015 found more nighttime deaths after airplane flyovers, especially among women. Scientists are starting to understand how this happens. Loud sounds activate the amygdala, the brain region that handles emotional responses, which triggers the body's fight-or-flight response — even during sleep, without a person noticing. Stress hormones like adrenaline narrow some arteries and raise blood pressure, damaging the lining of blood vessels over time. Studies show even healthy young adults had impaired vessel function after just one night of train noise. Still, scientists admit it's hard to separate noise's effects from air pollution, which often goes along with it. The WHO estimates western Europeans lose more than 1.6 million years of healthy life each year because of traffic noise.",
+  "sentences": [
+    "Constant noise from traffic and airplanes does more than annoy people — it may harm the heart.",
+    "Researchers have linked chronic noise exposure to higher risks of stroke, high blood pressure, and other cardiovascular problems.",
+    "Roughly a third of people in Europe and the US are regularly exposed to unhealthy noise levels, usually defined as starting around 70 to 80 decibels — louder than normal conversation at about 60 dB.",
+    "A 2018 study of health data from more than one million people found that people living near Frankfurt Airport had up to a 7% higher risk of stroke than those in quieter neighborhoods.",
+    "Near Zurich Airport, an analysis of nearly 25,000 cardiovascular deaths between 2000 and 2015 found more nighttime deaths after airplane flyovers, especially among women.",
+    "Scientists are starting to understand how this happens.",
+    "Loud sounds activate the amygdala, the brain region that handles emotional responses, which triggers the body's fight-or-flight response — even during sleep, without a person noticing.",
+    "Stress hormones like adrenaline narrow some arteries and raise blood pressure, damaging the lining of blood vessels over time.",
+    "Studies show even healthy young adults had impaired vessel function after just one night of train noise.",
+    "Still, scientists admit it's hard to separate noise's effects from air pollution, which often goes along with it.",
+    "The WHO estimates western Europeans lose more than 1.6 million years of healthy life each year because of traffic noise."
+  ],
+  "questions": [
+    {
+      "question": "What can loud noise from traffic and airplanes hurt?",
+      "options": [
+        "The heart",
+        "The stomach",
+        "The eyes",
+        "The skin"
+      ],
+      "answer": "The heart"
+    },
+    {
+      "question": "Why can loud sounds harm blood vessels even when people are asleep?",
+      "options": [
+        "They activate the amygdala and trigger the body's fight-or-flight response.",
+        "They stop the brain from producing any stress hormones.",
+        "They make people breathe more slowly and lower their blood pressure.",
+        "They prevent the heart from sending blood to the brain."
+      ],
+      "answer": "They activate the amygdala and trigger the body's fight-or-flight response."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210315-why-noise-pollution-is-bad-for-your-heart"
+}

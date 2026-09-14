@@ -1,0 +1,42 @@
+{
+  "title": "What's the lowest carbon alcohol?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A BBC writer looked into how much carbon her alcohol habits created, since alcohol rarely comes up in talks about sustainable food. The evidence is thin: a researcher named Megan Cook says estimates vary widely depending on what is counted. Still, studies suggest a real impact. A 2021 UK study found drinks such as tea, coffee, and alcohol contribute around 15% of diet emissions, while a 2018 Swedish study put alcohol alone at 3%. That study, using data from 50,000 people, found beer has roughly a third of the carbon footprint of wine or spirits per liter. By serving size, though, beer and wine are about equal: a standard 12oz beer is around 0.28kg CO2e, a 5oz glass of wine 0.32kg, and a small portion of spirits only 0.09kg. Packaging matters a lot, especially for wine and spirits, where it accounts for about a third of emissions. Glass is by far the worst, and average bottles now weigh 550g. Boxed wine is far lighter, though it suits only wine you will drink soon. Experts say the simplest fix is to drink less.",
+  "sentences": [
+    "A BBC writer looked into how much carbon her alcohol habits created, since alcohol rarely comes up in talks about sustainable food.",
+    "The evidence is thin: a researcher named Megan Cook says estimates vary widely depending on what is counted.",
+    "Still, studies suggest a real impact.",
+    "A 2021 UK study found drinks such as tea, coffee, and alcohol contribute around 15% of diet emissions, while a 2018 Swedish study put alcohol alone at 3%.",
+    "That study, using data from 50,000 people, found beer has roughly a third of the carbon footprint of wine or spirits per liter.",
+    "By serving size, though, beer and wine are about equal: a standard 12oz beer is around 0.28kg CO2e, a 5oz glass of wine 0.32kg, and a small portion of spirits only 0.09kg.",
+    "Packaging matters a lot, especially for wine and spirits, where it accounts for about a third of emissions.",
+    "Glass is by far the worst, and average bottles now weigh 550g.",
+    "Boxed wine is far lighter, though it suits only wine you will drink soon.",
+    "Experts say the simplest fix is to drink less."
+  ],
+  "questions": [
+    {
+      "question": "Which type of wine packaging is much lighter than a glass bottle?",
+      "options": [
+        "A glass bottle",
+        "A wine box",
+        "A metal can",
+        "A plastic jug"
+      ],
+      "answer": "A wine box"
+    },
+    {
+      "question": "What does the comparison of standard serving sizes show about beer and wine?",
+      "options": [
+        "Beer has about half the emissions of wine per serving.",
+        "Beer and wine have almost the same emissions per serving.",
+        "Wine has no emissions when served in a glass.",
+        "Wine has about three times the emissions of beer per serving."
+      ],
+      "answer": "Beer and wine have almost the same emissions per serving."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241212-whats-the-lowest-carbon-alcohol"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Snug with your bugs? How microbes control your sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Emerging evidence suggests the microbiota living in our guts and mouths may shape how we sleep, and scientists hope to turn that into new treatments. Research presented in May found that teenagers and young adults with greater microbial diversity in their mouths tended to sleep longer, while people with diagnosed insomnia showed lower gut bacterial diversity than normal sleepers. When 40 volunteers wore sleep trackers for a month, poorer sleep quality correlated with a less varied gut microbiome. Sarah Berry and her Zoe colleagues found nine microbe species more abundant and eight less abundant in people with social jetlag, yet diet appeared to account for changes in only four of them, hinting that microbes act through channels beyond what we eat. Jaime Tartar of Nova Southeastern University points to Firmicutes: among 40 men studied, 15 groups of these bacteria correlated with sleep metrics in varying ways. The most striking evidence comes from fecal transplants. Mice given gut microbes from jetlagged, insomniac humans developed insomnia-like behaviors. In another study, mice that received microbes during a jetlag phase gained weight and struggled to control their blood sugar. Small-scale Chinese studies hint that transplants could ease chronic insomnia in humans—though a psychological placebo effect can't be ruled out, and randomized double-blind trials remain necessary. Supporting this picture, a week-long high-fat, high-sugar diet altered 15 young men's deep-sleep brain patterns, and antibiotics reduced restorative non-REM sleep in a small trial. Gut microbes produce sleep-related chemicals like serotonin and butyrate, while inflammatory molecules, including certain bile acids, may disrupt circadian rhythms and even contribute to obstructive sleep apnea, as Jennifer Martin explains. Probiotics look promising: Lactobacillus casei Shirota beat a placebo in 94 stressed medical students, and Zoe's six-week BIOME study of 399 UK adults found more prebiotic-takers reported improved sleep, though by self-report and pending peer review. Martin urges caution about spending $30 (£22) on unproven supplements when CBT and medications work—but she'd love trials for the 20-30% of chronic insomnia patients who don't respond to therapy.",
+  "sentences": [
+    "Emerging evidence suggests the microbiota living in our guts and mouths may shape how we sleep, and scientists hope to turn that into new treatments.",
+    "Research presented in May found that teenagers and young adults with greater microbial diversity in their mouths tended to sleep longer, while people with diagnosed insomnia showed lower gut bacterial diversity than normal sleepers.",
+    "When 40 volunteers wore sleep trackers for a month, poorer sleep quality correlated with a less varied gut microbiome.",
+    "Sarah Berry and her Zoe colleagues found nine microbe species more abundant and eight less abundant in people with social jetlag, yet diet appeared to account for changes in only four of them, hinting that microbes act through channels beyond what we eat.",
+    "Jaime Tartar of Nova Southeastern University points to Firmicutes: among 40 men studied, 15 groups of these bacteria correlated with sleep metrics in varying ways.",
+    "The most striking evidence comes from fecal transplants.",
+    "Mice given gut microbes from jetlagged, insomniac humans developed insomnia-like behaviors.",
+    "In another study, mice that received microbes during a jetlag phase gained weight and struggled to control their blood sugar.",
+    "Small-scale Chinese studies hint that transplants could ease chronic insomnia in humans—though a psychological placebo effect can't be ruled out, and randomized double-blind trials remain necessary.",
+    "Supporting this picture, a week-long high-fat, high-sugar diet altered 15 young men's deep-sleep brain patterns, and antibiotics reduced restorative non-REM sleep in a small trial.",
+    "Gut microbes produce sleep-related chemicals like serotonin and butyrate, while inflammatory molecules, including certain bile acids, may disrupt circadian rhythms and even contribute to obstructive sleep apnea, as Jennifer Martin explains.",
+    "Probiotics look promising: Lactobacillus casei Shirota beat a placebo in 94 stressed medical students, and Zoe's six-week BIOME study of 399 UK adults found more prebiotic-takers reported improved sleep, though by self-report and pending peer review.",
+    "Martin urges caution about spending $30 (£22) on unproven supplements when CBT and medications work—but she'd love trials for the 20-30% of chronic insomnia patients who don't respond to therapy."
+  ],
+  "questions": [
+    {
+      "question": "What happened to mice that received germs from people with poor sleep?",
+      "options": [
+        "They developed sleep problems too.",
+        "They slept longer than usual.",
+        "They became free of all gut germs.",
+        "They immediately slept normally."
+      ],
+      "answer": "They developed sleep problems too."
+    },
+    {
+      "question": "What difference in microbes did researchers find between people with very different weekend and weekday sleep?",
+      "options": [
+        "Nine species were more common and eight were less common.",
+        "All species became more common on weekends.",
+        "Only one species changed between the two sleep patterns.",
+        "No species differed between the two groups."
+      ],
+      "answer": "Nine species were more common and eight were less common."
+    },
+    {
+      "question": "Because diet explained changes in only four of the 17 microbe species linked to social jetlag, what does this most strongly suggest?",
+      "options": [
+        "Microbes may affect sleep through pathways beyond what we eat.",
+        "Diet is the only cause of differences in sleep.",
+        "Social jetlag changes exactly four microbe species.",
+        "Microbes cannot be related to sleep patterns."
+      ],
+      "answer": "Microbes may affect sleep through pathways beyond what we eat."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250905-how-your-microbiome-affects-your-sleep"
+}

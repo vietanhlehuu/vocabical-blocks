@@ -1,0 +1,43 @@
+{
+  "title": "The deepest hole we have ever dug",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Kola Superdeep Borehole in Russia is the deepest hole humans have made. Soviet scientists began drilling it inside the Arctic Circle in 1970, and after almost 20 years they had gone down 40,230 feet (12.2 km). Even so, the drill was only about one-third of the way through the crust toward the mantle, the hot rock layer below it. In 1992 the temperature at the bottom reached 180C (356F), twice what scientists expected, so the work stopped. After the Soviet Union collapsed, money ran out and the site closed three years later. Kola was not alone. During the Cold War, the US and Germany raced the Soviets. America's Project Mohole started drilling into the Pacific seabed off Mexico in 1961, but Congress canceled it when costs exploded; the few meters of rock it raised cost around $40 million in today's money. Germany's borehole in Bavaria reached 5.6 miles (9 km). Now Japanese-led scientists plan a new project, M2M-MoHole to Mantle, to pull up living samples of mantle rocks from the seabed, where the crust is thinner. The effort may cost $1 billion, and the team has not yet chosen between three possible sites.",
+  "sentences": [
+    "The Kola Superdeep Borehole in Russia is the deepest hole humans have made.",
+    "Soviet scientists began drilling it inside the Arctic Circle in 1970, and after almost 20 years they had gone down 40,230 feet (12.2 km).",
+    "Even so, the drill was only about one-third of the way through the crust toward the mantle, the hot rock layer below it.",
+    "In 1992 the temperature at the bottom reached 180C (356F), twice what scientists expected, so the work stopped.",
+    "After the Soviet Union collapsed, money ran out and the site closed three years later.",
+    "Kola was not alone.",
+    "During the Cold War, the US and Germany raced the Soviets.",
+    "America's Project Mohole started drilling into the Pacific seabed off Mexico in 1961, but Congress canceled it when costs exploded; the few meters of rock it raised cost around $40 million in today's money.",
+    "Germany's borehole in Bavaria reached 5.6 miles (9 km).",
+    "Now Japanese-led scientists plan a new project, M2M-MoHole to Mantle, to pull up living samples of mantle rocks from the seabed, where the crust is thinner.",
+    "The effort may cost $1 billion, and the team has not yet chosen between three possible sites."
+  ],
+  "questions": [
+    {
+      "question": "What happened in 1992 at the Kola Superdeep Borehole?",
+      "options": [
+        "The drill reached the mantle.",
+        "The temperature at the bottom was twice what scientists expected.",
+        "Japan began drilling there.",
+        "The Soviet Union opened the site."
+      ],
+      "answer": "The temperature at the bottom was twice what scientists expected."
+    },
+    {
+      "question": "Why did drilling at the Kola Superdeep Borehole stop in 1992?",
+      "options": [
+        "The hole had already reached the mantle.",
+        "The crust became thinner than expected.",
+        "The temperature at the bottom was twice what scientists expected.",
+        "Congress canceled the project because its costs exploded."
+      ],
+      "answer": "The temperature at the bottom was twice what scientists expected."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug"
+}

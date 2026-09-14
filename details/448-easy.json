@@ -1,0 +1,36 @@
+{
+  "title": "What's the best time of the day to exercise?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When is the best time to exercise? Scientists say the time of day matters. One study looked at 144 medal-winning swimmers across four Olympic Games. They swam fastest in the early evening, around 5:12pm. Other studies looked at hard exercise like lifting weights. It usually works best between 4pm and 8pm. Our bodies have an inner clock that controls sleep and appetite. Exercise can train this clock. Mice that ran in the morning burned more fat. In one human study, morning exercise lowered blood pressure in women. For men, evening exercise helped lower blood pressure. Scientists say exercise is good at any time of day. But train at the same time each day. Then your body may work better then.",
+  "sentences": [
+    "When is the best time to exercise?",
+    "Scientists say the time of day matters.",
+    "One study looked at 144 medal-winning swimmers across four Olympic Games.",
+    "They swam fastest in the early evening, around 5:12pm.",
+    "Other studies looked at hard exercise like lifting weights.",
+    "It usually works best between 4pm and 8pm.",
+    "Our bodies have an inner clock that controls sleep and appetite.",
+    "Exercise can train this clock.",
+    "Mice that ran in the morning burned more fat.",
+    "In one human study, morning exercise lowered blood pressure in women.",
+    "For men, evening exercise helped lower blood pressure.",
+    "Scientists say exercise is good at any time of day.",
+    "But train at the same time each day.",
+    "Then your body may work better then."
+  ],
+  "questions": [
+    {
+      "question": "When did the medal-winning swimmers swim fastest?",
+      "options": [
+        "In the early morning",
+        "Around 12:00pm",
+        "Around 5:12pm",
+        "Between 8pm and 10pm"
+      ],
+      "answer": "Around 5:12pm"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240105-whats-the-best-time-of-the-day-to-exercise"
+}

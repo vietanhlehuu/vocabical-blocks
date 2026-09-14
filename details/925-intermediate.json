@@ -1,0 +1,43 @@
+{
+  "title": "The gaming tech that may help find alien life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The iconic Parkes radio telescope in New South Wales, Australia, has begun a major new search for extraterrestrial life. The 64-meter-wide dish has operated since 1961, and one of its computers - a Digital Equipment Corporation PDP 11 built long before modern Macs - has run without incident since 1982. \"If it's not broken, don't fix it,\" says operations scientist John Sarkissian of Csiro, the Australian national science agency. The new project is called Breakthrough Listen. Billionaire Yuri Milner backs it, Stephen Hawking supports it, and radio telescopes around the world are taking part. From early 2017, a quarter of the Parkes observation time will go to the search. The key technology is the Graphics Processing Unit, the same tech that lets gamers render images really quickly on screens. Scientists hope to catch signals not intended for us, like Earth's GPS signal, which doesn't pop out in a simple display and needs a lot of processing. The dish is also getting 13 new receivers so it can watch 13 directions at once, collecting many terabytes of data every day. Not every signal is real: strange spikes that appeared every lunchtime at Parkes turned out to come from microwave ovens, which have now been banned. Program director John Reynolds admits the chance of success is low, but says if we look hard enough we'll find it.",
+  "sentences": [
+    "The iconic Parkes radio telescope in New South Wales, Australia, has begun a major new search for extraterrestrial life.",
+    "The 64-meter-wide dish has operated since 1961, and one of its computers - a Digital Equipment Corporation PDP 11 built long before modern Macs - has run without incident since 1982.",
+    "\"If it's not broken, don't fix it,\" says operations scientist John Sarkissian of Csiro, the Australian national science agency.",
+    "The new project is called Breakthrough Listen.",
+    "Billionaire Yuri Milner backs it, Stephen Hawking supports it, and radio telescopes around the world are taking part.",
+    "From early 2017, a quarter of the Parkes observation time will go to the search.",
+    "The key technology is the Graphics Processing Unit, the same tech that lets gamers render images really quickly on screens.",
+    "Scientists hope to catch signals not intended for us, like Earth's GPS signal, which doesn't pop out in a simple display and needs a lot of processing.",
+    "The dish is also getting 13 new receivers so it can watch 13 directions at once, collecting many terabytes of data every day.",
+    "Not every signal is real: strange spikes that appeared every lunchtime at Parkes turned out to come from microwave ovens, which have now been banned.",
+    "Program director John Reynolds admits the chance of success is low, but says if we look hard enough we'll find it."
+  ],
+  "questions": [
+    {
+      "question": "What technology do the new computers use?",
+      "options": [
+        "Microwave oven technology",
+        "Gaming technology called a Graphics Processing Unit",
+        "Technology from the old PDP 11 computer",
+        "Technology that sends GPS signals"
+      ],
+      "answer": "Gaming technology called a Graphics Processing Unit"
+    },
+    {
+      "question": "Why do scientists need a lot of processing power to find some possible alien signals?",
+      "options": [
+        "The signals are too loud for a simple display.",
+        "The signals are not intended for Earth and need complex processing to be detected.",
+        "The signals come only from microwave ovens at lunchtime.",
+        "The signals can be seen clearly without any computer processing."
+      ],
+      "answer": "The signals are not intended for Earth and need complex processing to be detected."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170123-the-gaming-tech-that-may-help-find-alien-life"
+}

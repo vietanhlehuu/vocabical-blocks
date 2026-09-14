@@ -1,0 +1,56 @@
+{
+  "title": "How tall will Mount Everest get before it stops growing?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Everest's height has been contested almost since it was first measured. In 1852, Radhanath Sikdar, an Indian mathematician working on Britain's Great Trigonometrical Survey, calculated that \"Peak XV\" stood at 8,839.8m — astonishingly close to the current official figure of 8,848.86m (29,032ft), which China and Nepal jointly released in December 2020. Politics kept creeping in: China's 2005 measurement of 8,844.43m excluded the summit snow cap, while Nepal's included it. The mountain itself won't sit still. After Pangea cracked apart some 200 million years ago, India drifted north across the Tethys Ocean and slammed into Asia around 45 million years ago, buckling the crust upward. That collision continues — India creeps north 5cm a year, pushing Everest up about 4mm annually — even as erosion claws back. Rivers cut gorges at an estimated 4-8mm per year, and wind-blown debris battered one 2019 weather station with rocks the size of cricket balls. Permanent snow caps shield peaks from exactly that barrage, so global warming adds another threat: the National Geographic and Rolex expedition found warming had thinned Everest's snow and ice, exposing more bare rock. Erosion can help as well as hurt, though — a 2024 modeling study suggested changes in river networks might be speeding Everest's uplift, and glacial isostatic rebound could contribute 1-4mm a year in the Himalaya. Measurement remains hazardous: GNSS gear must sit perfectly still for hours in the death zone, where summer temperatures average -19C, and radar shows roughly 4m of snow and ice capping the rock. Could Everest ever rival Olympus Mons on Mars, which towers 21km high? Probably not. A 1980s estimate put Earth's theoretical maximum near 45km, but scientists believe plate tectonics will eventually stall as Earth's mantle cools, and weather erodes mountains long before that. Even Nanga Parbat, growing 7mm a year, could overtake Everest in 241,000 years if erosion rates held steady.",
+  "sentences": [
+    "Everest's height has been contested almost since it was first measured.",
+    "In 1852, Radhanath Sikdar, an Indian mathematician working on Britain's Great Trigonometrical Survey, calculated that \"Peak XV\" stood at 8,839.8m — astonishingly close to the current official figure of 8,848.86m (29,032ft), which China and Nepal jointly released in December 2020.",
+    "Politics kept creeping in: China's 2005 measurement of 8,844.43m excluded the summit snow cap, while Nepal's included it.",
+    "The mountain itself won't sit still.",
+    "After Pangea cracked apart some 200 million years ago, India drifted north across the Tethys Ocean and slammed into Asia around 45 million years ago, buckling the crust upward.",
+    "That collision continues — India creeps north 5cm a year, pushing Everest up about 4mm annually — even as erosion claws back.",
+    "Rivers cut gorges at an estimated 4-8mm per year, and wind-blown debris battered one 2019 weather station with rocks the size of cricket balls.",
+    "Permanent snow caps shield peaks from exactly that barrage, so global warming adds another threat: the National Geographic and Rolex expedition found warming had thinned Everest's snow and ice, exposing more bare rock.",
+    "Erosion can help as well as hurt, though — a 2024 modeling study suggested changes in river networks might be speeding Everest's uplift, and glacial isostatic rebound could contribute 1-4mm a year in the Himalaya.",
+    "Measurement remains hazardous: GNSS gear must sit perfectly still for hours in the death zone, where summer temperatures average -19C, and radar shows roughly 4m of snow and ice capping the rock.",
+    "Could Everest ever rival Olympus Mons on Mars, which towers 21km high?",
+    "Probably not.",
+    "A 1980s estimate put Earth's theoretical maximum near 45km, but scientists believe plate tectonics will eventually stall as Earth's mantle cools, and weather erodes mountains long before that.",
+    "Even Nanga Parbat, growing 7mm a year, could overtake Everest in 241,000 years if erosion rates held steady."
+  ],
+  "questions": [
+    {
+      "question": "What is Mount Everest's official height?",
+      "options": [
+        "8,848.86 meters",
+        "8,839.8 meters",
+        "8,844.43 meters",
+        "21,000 meters"
+      ],
+      "answer": "8,848.86 meters"
+    },
+    {
+      "question": "Why does Mount Everest grow by about 4 millimeters each year?",
+      "options": [
+        "India pushes north into Asia, lifting the Himalayas.",
+        "Rivers add new rock to the summit.",
+        "Wind and avalanches push the mountain upward.",
+        "Scientists add snow and ice during each survey."
+      ],
+      "answer": "India pushes north into Asia, lifting the Himalayas."
+    },
+    {
+      "question": "Why could global warming make Everest more vulnerable to erosion, even though permanent snow caps normally protect peaks from wind-blown debris?",
+      "options": [
+        "It has thinned the snow and ice, exposing more bare rock to the barrage.",
+        "It has made India move north much faster than before.",
+        "It has stopped rivers from cutting gorges around the mountain.",
+        "It has made summit measurements safer and more accurate."
+      ],
+      "answer": "It has thinned the snow and ice, exposing more bare rock to the barrage."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220407-how-tall-will-mount-everest-get-before-it-stops-growing"
+}

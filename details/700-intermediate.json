@@ -1,0 +1,44 @@
+{
+  "title": "The secrets of the Alps' strange red snow",
+  "introduction": null,
+  "language": "en",
+  "main_content": "High in the French Alps, hikers sometimes find patches of blood-red snow in late spring and early summer. The color comes from microscopic algae that live in the snow. They are usually green because they contain chlorophyll, which helps them absorb energy from sunlight. When they grow quickly under strong solar radiation, they produce red pigments called carotenoids (natural colors made by plants) that work like a sunshield. Red snow has been known for a long time; a book published in 1819 mentioned its discovery during an Arctic expedition in 1818. Recently, botanists at Charles University in Prague identified a new genus of these algae, which they named Sanguina. Red snow matters beyond its strange look: it is a marker of climate change. Professor Liane G Benning says global warming melts more snow, and liquid water makes the algae grow. The red pigment darkens the snow surface, so it reflects less heat back into space. One study estimated the blooms could reduce snow albedo by 13% over a single melt season, so the snow melts faster and the algae spread further. In the French Alps, the algae seem to grow only above 2,000 meters and do best around 2,400 meters. Scientists still cannot grow them on real snow in a lab, so researchers like Eric Maréchal collect samples at the Lautaret pass.",
+  "sentences": [
+    "High in the French Alps, hikers sometimes find patches of blood-red snow in late spring and early summer.",
+    "The color comes from microscopic algae that live in the snow.",
+    "They are usually green because they contain chlorophyll, which helps them absorb energy from sunlight.",
+    "When they grow quickly under strong solar radiation, they produce red pigments called carotenoids (natural colors made by plants) that work like a sunshield.",
+    "Red snow has been known for a long time; a book published in 1819 mentioned its discovery during an Arctic expedition in 1818.",
+    "Recently, botanists at Charles University in Prague identified a new genus of these algae, which they named Sanguina.",
+    "Red snow matters beyond its strange look: it is a marker of climate change.",
+    "Professor Liane G Benning says global warming melts more snow, and liquid water makes the algae grow.",
+    "The red pigment darkens the snow surface, so it reflects less heat back into space.",
+    "One study estimated the blooms could reduce snow albedo by 13% over a single melt season, so the snow melts faster and the algae spread further.",
+    "In the French Alps, the algae seem to grow only above 2,000 meters and do best around 2,400 meters.",
+    "Scientists still cannot grow them on real snow in a lab, so researchers like Eric Maréchal collect samples at the Lautaret pass."
+  ],
+  "questions": [
+    {
+      "question": "Why can snow in the French Alps turn red?",
+      "options": [
+        "Strong sunlight makes green algae produce red pigments.",
+        "Red dust from nearby mountains covers the snow.",
+        "Cold air changes the snow crystals into red ice.",
+        "Hikers add red paint to the snow."
+      ],
+      "answer": "Strong sunlight makes green algae produce red pigments."
+    },
+    {
+      "question": "How does the red pigment in the algae help create a cycle that makes the snow melt faster?",
+      "options": [
+        "It makes the snow reflect more heat, so the algae stop growing.",
+        "It darkens the snow, causing it to absorb more heat, melt faster, and support more algae growth.",
+        "It cools the snow surface, which turns the algae from red back to green.",
+        "It covers the snow with sand, preventing sunlight from reaching the algae."
+      ],
+      "answer": "It darkens the snow, causing it to absorb more heat, melt faster, and support more algae growth."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210729-why-snow-in-the-alps-is-turning-red"
+}

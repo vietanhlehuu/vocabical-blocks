@@ -1,0 +1,36 @@
+{
+  "title": "Can you kill coronavirus with UV light?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Can UV light kill the coronavirus? Mostly no. Sunlight has three kinds of UV: UVA, UVB, and UVC. Only UVC can kill viruses well. It has been used since 1878 to clean water and hospitals. But UVC is very dangerous. It can burn your skin in seconds. The World Health Organization says never use UV light on your skin. In China, some buses use UVC light at night. What about sunshine? Maybe it helps a little, but no one knows how long it takes. Scientists are not sure. Do not put your skin in the sun to kill the virus. UV light damages your skin.",
+  "sentences": [
+    "Can UV light kill the coronavirus?",
+    "Mostly no.",
+    "Sunlight has three kinds of UV: UVA, UVB, and UVC.",
+    "Only UVC can kill viruses well.",
+    "It has been used since 1878 to clean water and hospitals.",
+    "But UVC is very dangerous.",
+    "It can burn your skin in seconds.",
+    "The World Health Organization says never use UV light on your skin.",
+    "In China, some buses use UVC light at night.",
+    "What about sunshine?",
+    "Maybe it helps a little, but no one knows how long it takes.",
+    "Scientists are not sure.",
+    "Do not put your skin in the sun to kill the virus.",
+    "UV light damages your skin."
+  ],
+  "questions": [
+    {
+      "question": "Which type of UV light can kill viruses well?",
+      "options": [
+        "UVA",
+        "UVB",
+        "UVC",
+        "All three types equally"
+      ],
+      "answer": "UVC"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20200327-can-you-kill-coronavirus-with-uv-light"
+}

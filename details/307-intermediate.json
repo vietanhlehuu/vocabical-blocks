@@ -1,0 +1,41 @@
+{
+  "title": "'A bullet train for power': China's ultra-high-voltage electricity grid",
+  "introduction": null,
+  "language": "en",
+  "main_content": "China produces more clean energy than any other country, and it has built a huge network of ultra-high-voltage (UHV) power lines to move that electricity across the country. These lines are called the \"bullet trains for power\" because they send electricity very far with little loss: higher voltage means lower current and less heat loss. The Xiangjiaba-Shanghai line, finished in 2010, carries hydropower from the Jinsha River about 1,900km (1,200 miles) to Shanghai at up to 6.4 gigawatts, meeting as much as 40% of the city's demand. By April 2024, China had 38 UHV lines in operation, with a combined length of 48,000km (30,000 miles) by the end of 2020. Today these lines help bring wind and solar power from remote desert bases to cities. But there are drawbacks. They are extremely expensive — 1.6 trillion yuan (£173bn/$222bn) had been spent by August 2023 — so when renewable power is low, the lines send coal power instead. Overall, wind and solar averaged just 27.25% of what the lines carried, while hydropower pushed the 2022 renewable share to 56.2%. Some experts also argue it may be cheaper for cities to generate power locally.",
+  "sentences": [
+    "China produces more clean energy than any other country, and it has built a huge network of ultra-high-voltage (UHV) power lines to move that electricity across the country.",
+    "These lines are called the \"bullet trains for power\" because they send electricity very far with little loss: higher voltage means lower current and less heat loss.",
+    "The Xiangjiaba-Shanghai line, finished in 2010, carries hydropower from the Jinsha River about 1,900km (1,200 miles) to Shanghai at up to 6.4 gigawatts, meeting as much as 40% of the city's demand.",
+    "By April 2024, China had 38 UHV lines in operation, with a combined length of 48,000km (30,000 miles) by the end of 2020.",
+    "Today these lines help bring wind and solar power from remote desert bases to cities.",
+    "But there are drawbacks.",
+    "They are extremely expensive — 1.6 trillion yuan (£173bn/$222bn) had been spent by August 2023 — so when renewable power is low, the lines send coal power instead.",
+    "Overall, wind and solar averaged just 27.25% of what the lines carried, while hydropower pushed the 2022 renewable share to 56.2%.",
+    "Some experts also argue it may be cheaper for cities to generate power locally."
+  ],
+  "questions": [
+    {
+      "question": "What do China's ultra-high-voltage lines do?",
+      "options": [
+        "They move electricity fast over long distances.",
+        "They build wind and solar power stations near cities.",
+        "They make all electricity come from wind and solar power.",
+        "They send electricity only to small towns."
+      ],
+      "answer": "They move electricity fast over long distances."
+    },
+    {
+      "question": "Why are China's ultra-high-voltage lines called the \"bullet trains for power\"?",
+      "options": [
+        "Because they send electricity very far with little energy loss.",
+        "Because they travel on tracks beside China's railway lines.",
+        "Because they carry electricity only as fast as passenger trains.",
+        "Because they are mainly used to power electric trains."
+      ],
+      "answer": "Because they send electricity very far with little energy loss."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241113-will-chinas-ultra-high-voltage-grid-pay-off-for-renewable-power"
+}

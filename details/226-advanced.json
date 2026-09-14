@@ -1,0 +1,56 @@
+{
+  "title": "Is Google about to destroy the web?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google's new AI Mode, announced by CEO Sundar Pichai on 20 May 2025, may mark the end of the web as we know it. Unlike AI Overviews, which sit atop a list of links, AI Mode replaces traditional results entirely with a chatbot-written answer, rolling out first in the US. The stakes are enormous: an estimated 68% of internet activity starts on search engines, about 90% of searches happen on Google, and people search five trillion times a year. The web's business model depends on that traffic, and analyses suggest AI Overviews already cut click-through rates by 30% to 70%, while roughly 60% of searches now end without a click. BrightEdge found AI Overviews raised impressions 49% across the web while clicks fell 30%. \"If Google makes AI Mode the default in its current form, it's going to have a devastating impact on the internet,\" says Lily Ray of the agency Amsive. Google disputes the studies as methodologically flawed, insisting the web is thriving — content has grown 45% in two years, excluding spam, says executive Nick Fox — though it hasn't released data showing its AI features send traffic to \"a greater diversity of websites.\" Some publishers, like HouseFresh, report impressions rising while clicks fall. Compensation deals exist — Google pays Reddit $60m (£44m) a year, and The New York Times licenses content to Amazon — but Tom Critchlow of Raptive doubts such deals can scale to sustain the web. Cloudflare's Matthew Prince, whose company serves nearly a fifth of all websites, is pushing publishers to collectively block AI crawlers unless they're paid, noting bluntly: \"Robots don't click on ads.\" Others, like computer science professor Dame Wendy Hall, see evolution rather than apocalypse. Courts have found Google holds two illegal monopolies, and Apple's Eddy Cue testified that Google searches in Safari fell for the first time in 22 years. A survey found nearly 72% of Americans sometimes use AI tools instead of search engines. Whether the \"machine web\" proves healthier or flatter, nearly everyone agrees the current era is closing.",
+  "sentences": [
+    "Google's new AI Mode, announced by CEO Sundar Pichai on 20 May 2025, may mark the end of the web as we know it.",
+    "Unlike AI Overviews, which sit atop a list of links, AI Mode replaces traditional results entirely with a chatbot-written answer, rolling out first in the US.",
+    "The stakes are enormous: an estimated 68% of internet activity starts on search engines, about 90% of searches happen on Google, and people search five trillion times a year.",
+    "The web's business model depends on that traffic, and analyses suggest AI Overviews already cut click-through rates by 30% to 70%, while roughly 60% of searches now end without a click.",
+    "BrightEdge found AI Overviews raised impressions 49% across the web while clicks fell 30%.",
+    "\"If Google makes AI Mode the default in its current form, it's going to have a devastating impact on the internet,\" says Lily Ray of the agency Amsive.",
+    "Google disputes the studies as methodologically flawed, insisting the web is thriving — content has grown 45% in two years, excluding spam, says executive Nick Fox — though it hasn't released data showing its AI features send traffic to \"a greater diversity of websites.\"",
+    "Some publishers, like HouseFresh, report impressions rising while clicks fall.",
+    "Compensation deals exist — Google pays Reddit $60m (£44m) a year, and The New York Times licenses content to Amazon — but Tom Critchlow of Raptive doubts such deals can scale to sustain the web.",
+    "Cloudflare's Matthew Prince, whose company serves nearly a fifth of all websites, is pushing publishers to collectively block AI crawlers unless they're paid, noting bluntly: \"Robots don't click on ads.\"",
+    "Others, like computer science professor Dame Wendy Hall, see evolution rather than apocalypse.",
+    "Courts have found Google holds two illegal monopolies, and Apple's Eddy Cue testified that Google searches in Safari fell for the first time in 22 years.",
+    "A survey found nearly 72% of Americans sometimes use AI tools instead of search engines.",
+    "Whether the \"machine web\" proves healthier or flatter, nearly everyone agrees the current era is closing."
+  ],
+  "questions": [
+    {
+      "question": "What may happen after AI Mode writes an answer?",
+      "options": [
+        "You may click on more websites.",
+        "You may not click on websites.",
+        "You must buy something from Google.",
+        "You must stop using the internet."
+      ],
+      "answer": "You may not click on websites."
+    },
+    {
+      "question": "Why could changes to Google Search affect the whole internet?",
+      "options": [
+        "Google Search is used five trillion times a year, and about 90% of searches happen there.",
+        "Google Search is the only search engine that sells advertisements.",
+        "Most websites receive all their visitors from social media instead.",
+        "People use Google Search only when they want to buy products."
+      ],
+      "answer": "Google Search is used five trillion times a year, and about 90% of searches happen there."
+    },
+    {
+      "question": "Which conclusion best reflects the article's evidence about Google's AI features and the future of the web?",
+      "options": [
+        "Google's AI features clearly help all websites because higher impressions always produce more clicks.",
+        "Compensation deals have already solved the loss of website traffic for the entire web.",
+        "Evidence points to serious risks for website traffic, but disagreement and possible adaptation make the final outcome uncertain.",
+        "The web will definitely disappear because users will never use traditional search again."
+      ],
+      "answer": "Evidence points to serious risks for website traffic, but disagreement and possible adaptation make the final outcome uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250611-ai-mode-is-google-about-to-change-the-internet-forever"
+}

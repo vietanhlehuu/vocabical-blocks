@@ -1,0 +1,41 @@
+{
+  "title": "Does city life make animals smarter?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A few years ago, Toronto, Canada introduced new trash bins with locking lids, hoping to keep out raccoons, a familiar pest there. Before the bins went out, scientist Suzanne MacDonald at York University tested them with \"dozens and dozens\" of raccoons, and none broke in. So she was surprised when a reporter's video showed a raccoon tipping over a bin and turning the handle lock to reach the food. Two years later she said only a few raccoons had figured it out; they flipped the bins onto the latch to break it, which she called \"a fluke\". Raccoons are not social learners, so they did not teach others. Elsewhere, Japanese crows drop nuts into roads so cars crack them, and they wait near traffic lights to grab the nuts when traffic stops. In Laramie, Wyoming, researcher Lauren Stanton studies raccoons solving puzzle boxes that give dog food rewards when the right button is pressed. When the mechanism is flipped, the raccoons adapt and improve over time. Scientists say city life may be creating smarter urban wildlife, but proving it is hard.",
+  "sentences": [
+    "A few years ago, Toronto, Canada introduced new trash bins with locking lids, hoping to keep out raccoons, a familiar pest there.",
+    "Before the bins went out, scientist Suzanne MacDonald at York University tested them with \"dozens and dozens\" of raccoons, and none broke in.",
+    "So she was surprised when a reporter's video showed a raccoon tipping over a bin and turning the handle lock to reach the food.",
+    "Two years later she said only a few raccoons had figured it out; they flipped the bins onto the latch to break it, which she called \"a fluke\".",
+    "Raccoons are not social learners, so they did not teach others.",
+    "Elsewhere, Japanese crows drop nuts into roads so cars crack them, and they wait near traffic lights to grab the nuts when traffic stops.",
+    "In Laramie, Wyoming, researcher Lauren Stanton studies raccoons solving puzzle boxes that give dog food rewards when the right button is pressed.",
+    "When the mechanism is flipped, the raccoons adapt and improve over time.",
+    "Scientists say city life may be creating smarter urban wildlife, but proving it is hard."
+  ],
+  "questions": [
+    {
+      "question": "Why was Suzanne MacDonald surprised by the video?",
+      "options": [
+        "A raccoon opened a bin after many raccoons had failed.",
+        "A raccoon taught dozens of other raccoons the trick.",
+        "The new bins had no locks on them.",
+        "The scientist had never tested the bins before."
+      ],
+      "answer": "A raccoon opened a bin after many raccoons had failed."
+    },
+    {
+      "question": "How did the few raccoons in Toronto manage to get food from the locked bins?",
+      "options": [
+        "They tipped the bins onto the latch and broke it.",
+        "They waited for people to unlock the bins.",
+        "They pressed the correct button on the bins.",
+        "They learned the trick from older raccoons."
+      ],
+      "answer": "They tipped the bins onto the latch and broke it."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200416-how-city-life-can-breed-smarter-pests"
+}

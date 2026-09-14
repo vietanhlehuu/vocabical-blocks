@@ -1,0 +1,34 @@
+{
+  "title": "Why machines dream of spiders with 15 legs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Machines can now draw pictures that look real. A computer program called BigGan made these images. Researchers at DeepMind built it. The pictures look real at first. But look closely, and something is wrong. It drew spiders with too many legs. Real spiders have eight legs. It drew dogs with eyes in the wrong place. It does not know how to count. People learn from only a few examples. Machines need millions. One scientist said this work may help make smarter machines some day.",
+  "sentences": [
+    "Machines can now draw pictures that look real.",
+    "A computer program called BigGan made these images.",
+    "Researchers at DeepMind built it.",
+    "The pictures look real at first.",
+    "But look closely, and something is wrong.",
+    "It drew spiders with too many legs.",
+    "Real spiders have eight legs.",
+    "It drew dogs with eyes in the wrong place.",
+    "It does not know how to count.",
+    "People learn from only a few examples.",
+    "Machines need millions.",
+    "One scientist said this work may help make smarter machines some day."
+  ],
+  "questions": [
+    {
+      "question": "What was wrong with some of BigGan's spider pictures?",
+      "options": [
+        "They had too few legs.",
+        "They had too many legs.",
+        "They were all the same color.",
+        "They had no eyes."
+      ],
+      "answer": "They had too many legs."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20181127-the-weird-way-machines-with-ai-see-the-world"
+}

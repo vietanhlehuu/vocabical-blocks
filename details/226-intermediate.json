@@ -1,0 +1,43 @@
+{
+  "title": "Is Google about to destroy the web?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google is rolling out a new tool called AI Mode for its search engine. Google's CEO, Sundar Pichai, announced it on 20 May 2025 and called it \"a total reimagining of Search.\" Instead of showing a list of links, the AI writes an article-like answer to your question. People use Google Search five trillion times a year, and about 90% of searches happen on Google, so this change matters for the whole internet. Websites depend on visitors to make money from ads and sales. Studies suggest AI Overviews, an older AI feature, may cut the traffic Google sends to websites by 30% to 70%, and about 60% of searches now end without a single click. Critics like SEO expert Lily Ray say AI Mode could devastate publishers. Google disagrees. A spokesperson said the company sends billions of clicks to websites every day, and executive Nick Fox said web content has grown 45% in two years. Still, some sites, like the review site HouseFresh, report more impressions but fewer clicks. The next year or so will likely decide what the web looks like.",
+  "sentences": [
+    "Google is rolling out a new tool called AI Mode for its search engine.",
+    "Google's CEO, Sundar Pichai, announced it on 20 May 2025 and called it \"a total reimagining of Search.\"",
+    "Instead of showing a list of links, the AI writes an article-like answer to your question.",
+    "People use Google Search five trillion times a year, and about 90% of searches happen on Google, so this change matters for the whole internet.",
+    "Websites depend on visitors to make money from ads and sales.",
+    "Studies suggest AI Overviews, an older AI feature, may cut the traffic Google sends to websites by 30% to 70%, and about 60% of searches now end without a single click.",
+    "Critics like SEO expert Lily Ray say AI Mode could devastate publishers.",
+    "Google disagrees.",
+    "A spokesperson said the company sends billions of clicks to websites every day, and executive Nick Fox said web content has grown 45% in two years.",
+    "Still, some sites, like the review site HouseFresh, report more impressions but fewer clicks.",
+    "The next year or so will likely decide what the web looks like."
+  ],
+  "questions": [
+    {
+      "question": "What may happen after AI Mode writes an answer?",
+      "options": [
+        "You may click on more websites.",
+        "You may not click on websites.",
+        "You must buy something from Google.",
+        "You must stop using the internet."
+      ],
+      "answer": "You may not click on websites."
+    },
+    {
+      "question": "Why could changes to Google Search affect the whole internet?",
+      "options": [
+        "Google Search is used five trillion times a year, and about 90% of searches happen there.",
+        "Google Search is the only search engine that sells advertisements.",
+        "Most websites receive all their visitors from social media instead.",
+        "People use Google Search only when they want to buy products."
+      ],
+      "answer": "Google Search is used five trillion times a year, and about 90% of searches happen there."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250611-ai-mode-is-google-about-to-change-the-internet-forever"
+}

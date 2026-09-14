@@ -1,0 +1,53 @@
+{
+  "title": "A neglected protein-rich 'superfood'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "While the West remains unusually squeamish about eating insects, roughly 2,000 species are consumed worldwide, from deep-fried grasshoppers in Thailand to live wasp larvae in Japan. A survey by the European Consumer Organisation found only 10% of Europeans would swap meat for insects — which researchers like Virginia Emery of Beta Hatch call a missed opportunity, describing bugs as \"a really important missing piece of the food system.\" The environmental case is striking: rearing livestock accounts for 14.5% of global greenhouse gas emissions according to the FAO, while crickets produce up to 80% less methane than cows and 8-12 times less ammonia than pigs, per University of Wageningen researchers. Methane's warming impact over 20 years is 84 times that of CO2. A University of Edinburgh study estimated that replacing half the meat eaten worldwide with mealworms and crickets could cut farmland use by a third, freeing 1,680 million hectares — about 70 times the UK's area. Lead author Peter Alexander points out insect farming uses around an eighth of the land per unit of protein compared with beef, though he cautions a bean burger remains the more sustainable option since growing plants takes less energy. Tilly Collins of Imperial College counters that plant-based diets often carry substantial carbon mileage, and argues insects are especially valuable nutritionally in developing countries. Insects grow fast, convert feed into protein 12 to 25 times more efficiently than animals, thrive on agricultural waste, and their excrement can fertilize crops. The main obstacle is cultural — people associate insects with dirt and disgust rather than food. Still, attitudes shift slowly: Alexander likens it to lobster, once fed to prisoners so often that a law barred serving it more than twice a week. By 2027, the edible-insects market is projected to hit $4.63bn (£3.36bn), and experts like chef Andy Holcroft say grinding insects into processed foods is likelier to win acceptance than serving them whole.",
+  "sentences": [
+    "While the West remains unusually squeamish about eating insects, roughly 2,000 species are consumed worldwide, from deep-fried grasshoppers in Thailand to live wasp larvae in Japan.",
+    "A survey by the European Consumer Organisation found only 10% of Europeans would swap meat for insects — which researchers like Virginia Emery of Beta Hatch call a missed opportunity, describing bugs as \"a really important missing piece of the food system.\"",
+    "The environmental case is striking: rearing livestock accounts for 14.5% of global greenhouse gas emissions according to the FAO, while crickets produce up to 80% less methane than cows and 8-12 times less ammonia than pigs, per University of Wageningen researchers.",
+    "Methane's warming impact over 20 years is 84 times that of CO2.",
+    "A University of Edinburgh study estimated that replacing half the meat eaten worldwide with mealworms and crickets could cut farmland use by a third, freeing 1,680 million hectares — about 70 times the UK's area.",
+    "Lead author Peter Alexander points out insect farming uses around an eighth of the land per unit of protein compared with beef, though he cautions a bean burger remains the more sustainable option since growing plants takes less energy.",
+    "Tilly Collins of Imperial College counters that plant-based diets often carry substantial carbon mileage, and argues insects are especially valuable nutritionally in developing countries.",
+    "Insects grow fast, convert feed into protein 12 to 25 times more efficiently than animals, thrive on agricultural waste, and their excrement can fertilize crops.",
+    "The main obstacle is cultural — people associate insects with dirt and disgust rather than food.",
+    "Still, attitudes shift slowly: Alexander likens it to lobster, once fed to prisoners so often that a law barred serving it more than twice a week.",
+    "By 2027, the edible-insects market is projected to hit $4.63bn (£3.36bn), and experts like chef Andy Holcroft say grinding insects into processed foods is likelier to win acceptance than serving them whole."
+  ],
+  "questions": [
+    {
+      "question": "What do insects have a lot of?",
+      "options": [
+        "Protein",
+        "Methane",
+        "Water",
+        "Land"
+      ],
+      "answer": "Protein"
+    },
+    {
+      "question": "Why does researcher Peter Alexander say that a bean burger can be a more sustainable choice than insects?",
+      "options": [
+        "Plants take less energy to grow than insects.",
+        "Insects need more farmland than cattle.",
+        "Bean burgers produce more methane than crickets.",
+        "People in the West prefer the taste of insects."
+      ],
+      "answer": "Plants take less energy to grow than insects."
+    },
+    {
+      "question": "Which statement best captures both the potential of insect farming and the main reason it may still be difficult to replace conventional foods?",
+      "options": [
+        "Insects can efficiently turn feed or agricultural waste into protein and provide nutritional value, but cultural disgust may slow their acceptance as food.",
+        "Insects are less efficient than animals, and people reject them mainly because they produce too much greenhouse gas.",
+        "Insects are already widely accepted in the West, so the main challenge is making them grow more slowly for environmental reasons.",
+        "Insects can replace every plant-based food because they require more energy and land than crops."
+      ],
+      "answer": "Insects can efficiently turn feed or agricultural waste into protein and provide nutritional value, but cultural disgust may slow their acceptance as food."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210420-the-protein-rich-superfood-most-europeans-wont-eat"
+}

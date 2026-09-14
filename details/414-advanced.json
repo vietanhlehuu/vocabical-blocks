@@ -1,0 +1,57 @@
+{
+  "title": "Dune: The 'terraformed' Oregon dunes that inspired Frank Herbert's sci-fi epic",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Frank Herbert's Dune may be science fiction, but its central idea — remaking a desert world — came from real dunes on the Oregon coast. In the 1950s, Herbert, then a young journalist, traveled to Florence, Oregon, where shifting dunes threatened houses, roadways, railroad tracks, and farms. He watched ecologists from the US Soil Conservation Service plant beachgrass to pin the sand down, an effort he admired so much that he drafted an article titled \"They stopped the moving sands.\" It was never published, but the experience resurfaced in Dune, where the Fremen transform the planet Arrakis using tactics that closely mirror the Oregon project. The real-world terraforming largely worked. Between 1910 and 1916, the US Forest Service had overseen planting near the town, and by the time Herbert visited, the dunes were already stabilizing. Today coastal towns thrive behind foredunes anchored by European beachgrass. But success brought consequences nobody predicted. The grass spreads relentlessly, crowding out native species and imperiling animals like the snowy plover and the Siuslaw hairy-necked tiger beetle. Open sand itself is vanishing — \"We're losing about five feet [1.5m] of open sand every year,\" says Dina Pavlis of the Oregon Dunes Restoration Collaborative, which levels foredunes and pulls beachgrass by hand. Even restoration is tangled. The endangered Humboldt marten, listed in 2020, lives in deflation plains behind foredunes, so grading them would violate the Endangered Species Act. Foredunes also store carbon and shield against rising seas better than riprap. Ecologist Sally Hacker argues for a pragmatic middle path: partitioning the coast for different ecosystem services, since humans live in this habitat whether or not they should. As Herbert wrote, ecology is the understanding of consequences.",
+  "sentences": [
+    "Frank Herbert's Dune may be science fiction, but its central idea — remaking a desert world — came from real dunes on the Oregon coast.",
+    "In the 1950s, Herbert, then a young journalist, traveled to Florence, Oregon, where shifting dunes threatened houses, roadways, railroad tracks, and farms.",
+    "He watched ecologists from the US Soil Conservation Service plant beachgrass to pin the sand down, an effort he admired so much that he drafted an article titled \"They stopped the moving sands.\"",
+    "It was never published, but the experience resurfaced in Dune, where the Fremen transform the planet Arrakis using tactics that closely mirror the Oregon project.",
+    "The real-world terraforming largely worked.",
+    "Between 1910 and 1916, the US Forest Service had overseen planting near the town, and by the time Herbert visited, the dunes were already stabilizing.",
+    "Today coastal towns thrive behind foredunes anchored by European beachgrass.",
+    "But success brought consequences nobody predicted.",
+    "The grass spreads relentlessly, crowding out native species and imperiling animals like the snowy plover and the Siuslaw hairy-necked tiger beetle.",
+    "Open sand itself is vanishing — \"We're losing about five feet [1.5m] of open sand every year,\" says Dina Pavlis of the Oregon Dunes Restoration Collaborative, which levels foredunes and pulls beachgrass by hand.",
+    "Even restoration is tangled.",
+    "The endangered Humboldt marten, listed in 2020, lives in deflation plains behind foredunes, so grading them would violate the Endangered Species Act.",
+    "Foredunes also store carbon and shield against rising seas better than riprap.",
+    "Ecologist Sally Hacker argues for a pragmatic middle path: partitioning the coast for different ecosystem services, since humans live in this habitat whether or not they should.",
+    "As Herbert wrote, ecology is the understanding of consequences."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists plant to stop the sand from moving?",
+      "options": [
+        "Grass",
+        "Trees",
+        "Flowers",
+        "Corn"
+      ],
+      "answer": "Grass"
+    },
+    {
+      "question": "Why does restoring the dunes require a difficult balance?",
+      "options": [
+        "Removing foredunes can restore natural dunes, but towns may become unlivable without them.",
+        "The grass grows only where towns have already been abandoned.",
+        "Scientists have not yet found any way to change the dunes.",
+        "Towns are safe only when all native plants and animals are removed."
+      ],
+      "answer": "Removing foredunes can restore natural dunes, but towns may become unlivable without them."
+    },
+    {
+      "question": "Which conclusion best captures why managing the Oregon coast is difficult?",
+      "options": [
+        "Changing nature can solve one problem while creating others, so the coast must be managed for several ecosystem services.",
+        "The Oregon project failed completely because people could not alter the dunes.",
+        "Protecting towns is the only goal that matters in coastal restoration.",
+        "Removing every foredune is the safest way to protect wildlife and nearby communities."
+      ],
+      "answer": "Changing nature can solve one problem while creating others, so the coast must be managed for several ecosystem services."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240229-dune-part-two-the-oregon-sands-that-inspired-frank-herberts-arrakis"
+}

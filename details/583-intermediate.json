@@ -1,0 +1,42 @@
+{
+  "title": "The menu tweaks that lower diners' emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some restaurants now show the carbon footprint of their dishes right on the menu. Wahaca, a Mexican restaurant chain in the UK, added carbon labels after the government required large restaurants to print calorie counts on menus in April. Co-founder Thomasina Miers thought it was a good moment to start talking about climate instead. The labels were developed with a Swedish startup called Klimato. Dishes at or below 0.6kg of CO2e are labeled \"low carbon\"; dishes between 0.6kg and 1.6kg are \"medium\"; anything higher, like a steak burrito at 3.04kg, is \"high carbon\". Food production causes 35% of human-caused greenhouse gas emissions, and animal-based foods account for 57% of that while providing only 20% of the world's calories. Research supports labeling. In a German study, switching menu defaults to low-emission dishes cut CO2e by almost a third per dish, while carbon labels reduced it by 13.5%. A Carbon Trust survey of 10,000 people in eight European countries found that two-thirds support carbon labeling. But experts warn that plain numbers confuse many people, and with around 120 eco-labels already on the market, clear rules are needed so shoppers know which claims to trust.",
+  "sentences": [
+    "Some restaurants now show the carbon footprint of their dishes right on the menu.",
+    "Wahaca, a Mexican restaurant chain in the UK, added carbon labels after the government required large restaurants to print calorie counts on menus in April.",
+    "Co-founder Thomasina Miers thought it was a good moment to start talking about climate instead.",
+    "The labels were developed with a Swedish startup called Klimato.",
+    "Dishes at or below 0.6kg of CO2e are labeled \"low carbon\"; dishes between 0.6kg and 1.6kg are \"medium\"; anything higher, like a steak burrito at 3.04kg, is \"high carbon\".",
+    "Food production causes 35% of human-caused greenhouse gas emissions, and animal-based foods account for 57% of that while providing only 20% of the world's calories.",
+    "Research supports labeling.",
+    "In a German study, switching menu defaults to low-emission dishes cut CO2e by almost a third per dish, while carbon labels reduced it by 13.5%.",
+    "A Carbon Trust survey of 10,000 people in eight European countries found that two-thirds support carbon labeling.",
+    "But experts warn that plain numbers confuse many people, and with around 120 eco-labels already on the market, clear rules are needed so shoppers know which claims to trust."
+  ],
+  "questions": [
+    {
+      "question": "What happened when low-carbon dishes were the normal choice on some menus?",
+      "options": [
+        "Carbon pollution fell by almost one third.",
+        "Carbon pollution doubled.",
+        "The number of calories in each dish fell by one third.",
+        "People stopped ordering animal-based foods completely."
+      ],
+      "answer": "Carbon pollution fell by almost one third."
+    },
+    {
+      "question": "According to the carbon-label system used by Wahaca, how is a dish with between 0.6kg and 1.6kg of CO2e classified?",
+      "options": [
+        "Low carbon",
+        "Medium",
+        "High carbon",
+        "No carbon rating"
+      ],
+      "answer": "Medium"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221121-the-menu-tweaks-that-lower-diners-emissions"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Sky skimmers: The race to fly satellites in the lowest orbits yet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Space has always meant distance, but the next race is unfolding remarkably close to home. A growing group of companies wants to operate satellites in Very Low Earth Orbit (VLEO) — the band beneath the International Space Station running down to roughly 60 miles (100km), right where Earth's atmosphere begins. Of the approximately 10,000 satellites currently circling the planet at speeds of up to 17,000mph (27,000km/h), almost none linger there on purpose, because drag from the thin air robs spacecraft of momentum and pulls them down within months, weeks, or even days. Below about 60 miles, friction tears them apart at temperatures of thousands of degrees. The European Space Agency's GOCE satellite, launched in 2009 at around 155 miles (250km), showed that flying this low was possible using ion propulsion before it burned up in 2013. Now firms want to go further with Air-Breathing Electric Propulsion (ABEP), which scoops atmospheric molecules, ionizes them into plasma, and fires them out as thrust — theoretically letting a satellite fly forever. \"When you start describing it to people, it starts to sound like a perpetual motion machine,\" says Spence Wise of Redwire. Stellar Advanced Concepts in London, backed by a £390,000 ($510,000) British government grant from July 2024, hopes to launch a demonstration by 2027; Spain's Kreios Space targets 2026. The Pentagon's Otter program has committed more than $20m (£16m), and Redwire's fin-like SabreSat could fly for up to seven years — though under its Darpa contract it won't achieve limitless flight. The payoff is sharper imaging, better atmospheric science, and direct-to-cell internet, in a market Senar Tejedor expects to reach around $15bn (£11.5bn) in 2032. But it isn't a perfect environment. Debris can be flung upward — India's 2019 anti-satellite test sent fragments as high as 870 miles (1,400km), where some stayed in orbit for 18 months — and a 2022 geomagnetic storm increased drag by up to 50%, destroying 38 newly launched Starlink satellites.",
+  "sentences": [
+    "Space has always meant distance, but the next race is unfolding remarkably close to home.",
+    "A growing group of companies wants to operate satellites in Very Low Earth Orbit (VLEO) — the band beneath the International Space Station running down to roughly 60 miles (100km), right where Earth's atmosphere begins.",
+    "Of the approximately 10,000 satellites currently circling the planet at speeds of up to 17,000mph (27,000km/h), almost none linger there on purpose, because drag from the thin air robs spacecraft of momentum and pulls them down within months, weeks, or even days.",
+    "Below about 60 miles, friction tears them apart at temperatures of thousands of degrees.",
+    "The European Space Agency's GOCE satellite, launched in 2009 at around 155 miles (250km), showed that flying this low was possible using ion propulsion before it burned up in 2013.",
+    "Now firms want to go further with Air-Breathing Electric Propulsion (ABEP), which scoops atmospheric molecules, ionizes them into plasma, and fires them out as thrust — theoretically letting a satellite fly forever.",
+    "\"When you start describing it to people, it starts to sound like a perpetual motion machine,\" says Spence Wise of Redwire.",
+    "Stellar Advanced Concepts in London, backed by a £390,000 ($510,000) British government grant from July 2024, hopes to launch a demonstration by 2027; Spain's Kreios Space targets 2026.",
+    "The Pentagon's Otter program has committed more than $20m (£16m), and Redwire's fin-like SabreSat could fly for up to seven years — though under its Darpa contract it won't achieve limitless flight.",
+    "The payoff is sharper imaging, better atmospheric science, and direct-to-cell internet, in a market Senar Tejedor expects to reach around $15bn (£11.5bn) in 2032.",
+    "But it isn't a perfect environment.",
+    "Debris can be flung upward — India's 2019 anti-satellite test sent fragments as high as 870 miles (1,400km), where some stayed in orbit for 18 months — and a 2022 geomagnetic storm increased drag by up to 50%, destroying 38 newly launched Starlink satellites."
+  ],
+  "questions": [
+    {
+      "question": "What happens to most satellites that fly in VLEO?",
+      "options": [
+        "They fall back and burn up within months, weeks, or days.",
+        "They stay there for many years without engines.",
+        "They move to a higher orbit around the Moon.",
+        "They stop moving and remain above one place on Earth."
+      ],
+      "answer": "They fall back and burn up within months, weeks, or days."
+    },
+    {
+      "question": "Why are some companies developing air-breathing engines for VLEO satellites?",
+      "options": [
+        "They collect thin air and turn it into propellant to help keep satellites in orbit.",
+        "They use thick air to make satellites travel faster toward Earth.",
+        "They remove all air from VLEO so satellites can take clearer pictures.",
+        "They replace satellites with engines that send internet from the ground."
+      ],
+      "answer": "They collect thin air and turn it into propellant to help keep satellites in orbit."
+    },
+    {
+      "question": "What qualification does the article give to the claim that Redwire's SabreSat could fly in VLEO for up to seven years?",
+      "options": [
+        "It could fly for up to seven years, but its DARPA contract does not promise limitless flight.",
+        "It has already completed a limitless flight in VLEO.",
+        "It can fly for seven years only because it leaves VLEO for a higher orbit.",
+        "Its seven-year mission was cancelled after the 2022 geomagnetic storm."
+      ],
+      "answer": "It could fly for up to seven years, but its DARPA contract does not promise limitless flight."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250207-sky-skimmers-the-race-to-send-satellites-into-very-low-earth-orbits"
+}

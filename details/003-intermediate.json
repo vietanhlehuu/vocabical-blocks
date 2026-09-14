@@ -1,0 +1,41 @@
+{
+  "title": "Robots are asking for tips. But who actually gets the money?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Machines are asking customers to leave tips, and it's not clear who keeps that money. The author saw it at The Tipsy Robot bar in Las Vegas, where two robotic arms mix cocktails; a $17 drink came with a 10% \"service fee\". A robot barista in New York and a self-checkout machine at Newark airport did the same. The Tipsy Robot and Artly Coffee say their human staff split all the tips, but experts warn this may be the exception. Holona Ochs of Lehigh University believes some employers could be keeping robot tips for themselves, since no legal standard covers who owns them. In the US, workers who earn tips can legally be paid as little as $2.13 an hour, though the law stops companies from taking a cut of a human worker's tips. Katerina Berezina of the University of Mississippi argues the fees may simply cover robot labor and updates. In one study she co-authored, only about 11% of participants said they would tip a robot bartender, but about 42% changed their mind if humans got the money. Michael Lynn of Cornell University thinks robo-tipping is wildly unpopular and businesses will probably abandon it if customers push back.",
+  "sentences": [
+    "Machines are asking customers to leave tips, and it's not clear who keeps that money.",
+    "The author saw it at The Tipsy Robot bar in Las Vegas, where two robotic arms mix cocktails; a $17 drink came with a 10% \"service fee\".",
+    "A robot barista in New York and a self-checkout machine at Newark airport did the same.",
+    "The Tipsy Robot and Artly Coffee say their human staff split all the tips, but experts warn this may be the exception.",
+    "Holona Ochs of Lehigh University believes some employers could be keeping robot tips for themselves, since no legal standard covers who owns them.",
+    "In the US, workers who earn tips can legally be paid as little as $2.13 an hour, though the law stops companies from taking a cut of a human worker's tips.",
+    "Katerina Berezina of the University of Mississippi argues the fees may simply cover robot labor and updates.",
+    "In one study she co-authored, only about 11% of participants said they would tip a robot bartender, but about 42% changed their mind if humans got the money.",
+    "Michael Lynn of Cornell University thinks robo-tipping is wildly unpopular and businesses will probably abandon it if customers push back."
+  ],
+  "questions": [
+    {
+      "question": "Where do robot arms make drinks?",
+      "options": [
+        "At The Tipsy Robot bar in Las Vegas",
+        "At a coffee shop in New York",
+        "At an airport in Newark",
+        "At a restaurant in Chicago"
+      ],
+      "answer": "At The Tipsy Robot bar in Las Vegas"
+    },
+    {
+      "question": "What did the study suggest about people's willingness to tip a robot bartender?",
+      "options": [
+        "About 11% would tip, but about 42% would do so when humans received the money.",
+        "About 42% would tip, but only 11% would do so when humans received the money.",
+        "Almost everyone would tip a robot if the drink cost $17.",
+        "People were equally likely to tip robots and human bartenders."
+      ],
+      "answer": "About 11% would tip, but about 42% would do so when humans received the money."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260818-do-you-have-to-tip-the-robots"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Inside Nasa’s giant rocket factory",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It has been more than 40 years since America could send humans beyond Earth orbit — the last Saturn V carried Apollo astronauts to the Moon in 1972 — but Nasa is betting it can get back in the deep-space business. Its new launcher, the Space Launch System (SLS), will be taller than the Statue of Liberty, weigh more than seven-and-a-half fully loaded Boeing 747s, and produce more power than 13,400 locomotive engines. The elephant statistic Nasa trots out to convey its scale — 12 fully grown elephants into orbit — is purely hypothetical, but the underlying ambition is not. Systems engineer Dawn Stanley, based at Marshall Spaceflight Center behind the fences of Alabama's Redstone Arsenal, describes a deliberately versatile vehicle, fit for an asteroid retrieval mission one day and Mars the next: \"this rocket can get you there.\" The design leans heavily on proven hardware. The first four launchers will use spare Space Shuttle engines; the boosters are stretched Shuttle versions; the upper stage engine descends from a 1960s Saturn 5 design. Stanley makes no apologies for the recycling, arguing the core stage's new design and manufacturing techniques keep the rocket efficient and affordable. At Michoud, the vast New Orleans factory where workers commute by bicycle or Austin Powers-style electric buggies, aluminum sections are joined by friction stir welding: a computer-controlled spindle stirs the metal together without ever melting it, producing welds stronger than conventional ones. The final assembly hall houses the largest friction stir welding structure ever built. With a first launch due in 2018, the schedule is tight: engineers must build the core, test engines and boosters, and barge everything to Kennedy Space Center. The uncrewed debut mission would fly roughly 30,000 miles beyond the Apollo missions' distance, and Pat Whipps, who keeps photos of the Challenger and Columbia crews on his wall, stresses balancing safety with performance. Politicians still haven't settled on a destination — Moon, asteroid (the current favorite), or Mars — but whichever they choose, America will once again have the means to reach deep space.",
+  "sentences": [
+    "It has been more than 40 years since America could send humans beyond Earth orbit — the last Saturn V carried Apollo astronauts to the Moon in 1972 — but Nasa is betting it can get back in the deep-space business.",
+    "Its new launcher, the Space Launch System (SLS), will be taller than the Statue of Liberty, weigh more than seven-and-a-half fully loaded Boeing 747s, and produce more power than 13,400 locomotive engines.",
+    "The elephant statistic Nasa trots out to convey its scale — 12 fully grown elephants into orbit — is purely hypothetical, but the underlying ambition is not.",
+    "Systems engineer Dawn Stanley, based at Marshall Spaceflight Center behind the fences of Alabama's Redstone Arsenal, describes a deliberately versatile vehicle, fit for an asteroid retrieval mission one day and Mars the next: \"this rocket can get you there.\"",
+    "The design leans heavily on proven hardware.",
+    "The first four launchers will use spare Space Shuttle engines; the boosters are stretched Shuttle versions; the upper stage engine descends from a 1960s Saturn 5 design.",
+    "Stanley makes no apologies for the recycling, arguing the core stage's new design and manufacturing techniques keep the rocket efficient and affordable.",
+    "At Michoud, the vast New Orleans factory where workers commute by bicycle or Austin Powers-style electric buggies, aluminum sections are joined by friction stir welding: a computer-controlled spindle stirs the metal together without ever melting it, producing welds stronger than conventional ones.",
+    "The final assembly hall houses the largest friction stir welding structure ever built.",
+    "With a first launch due in 2018, the schedule is tight: engineers must build the core, test engines and boosters, and barge everything to Kennedy Space Center.",
+    "The uncrewed debut mission would fly roughly 30,000 miles beyond the Apollo missions' distance, and Pat Whipps, who keeps photos of the Challenger and Columbia crews on his wall, stresses balancing safety with performance.",
+    "Politicians still haven't settled on a destination — Moon, asteroid (the current favorite), or Mars — but whichever they choose, America will once again have the means to reach deep space."
+  ],
+  "questions": [
+    {
+      "question": "What does NASA want the new rocket to carry?",
+      "options": [
+        "People to the Moon and possibly Mars",
+        "Twelve real elephants into space",
+        "Bicycles to the factory near New Orleans",
+        "The Statue of Liberty to orbit"
+      ],
+      "answer": "People to the Moon and possibly Mars"
+    },
+    {
+      "question": "Why does NASA say that the SLS could carry 12 fully grown elephants into orbit?",
+      "options": [
+        "To give a vivid example of the rocket's power",
+        "To announce that elephants will join the first mission",
+        "To explain why the rocket must be built near New Orleans",
+        "To compare the rocket with the Apollo missions' distance"
+      ],
+      "answer": "To give a vivid example of the rocket's power"
+    },
+    {
+      "question": "What does NASA's decision to reuse proven Shuttle and Saturn 5 technology, while introducing new core-stage manufacturing methods, suggest about the SLS design?",
+      "options": [
+        "It combines reliable existing hardware with innovations intended to keep the rocket efficient and affordable",
+        "It avoids all previously used technology because older designs are considered unsafe",
+        "It focuses only on reducing construction time, even if performance and safety decline",
+        "It proves that the rocket's final destination has already been chosen as Mars"
+      ],
+      "answer": "It combines reliable existing hardware with innovations intended to keep the rocket efficient and affordable"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150310-inside-nasas-giant-rocket-lab"
+}

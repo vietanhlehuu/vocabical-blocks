@@ -1,0 +1,41 @@
+{
+  "title": "The device that reverses CO2 emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new technology called direct air capture (DAC) pulls carbon dioxide straight out of normal air, and some scientists think it may be needed to limit global warming to 1.5C by 2100. Carbon Engineering, a Canadian company, is finishing a test plant in Squamish, British Columbia, which will remove one tonne of CO2 per year. It is also planning a much larger plant in west Texas that would capture one million tonnes annually. The machines work like giant filters: fans push air past a chemical solution that absorbs the CO2, and the gas is then separated and stored. The challenge is enormous. Climate scientist Jane Zelikova says current models suggest removing 10 gigatonnes of CO2 per year by 2050, doubling to 20 gigatonnes by 2100, yet right now the world is removing almost none. Keeping pace with today's emissions of 36 gigatonnes per year could require about 30,000 large plants costing up to $500m each. Capturing a tonne of CO2 costs between $100 and $1,000 today, although Carbon Engineering's chief executive Steve Oldham believes it could fall as low as $94. Critics also worry that counting on future DAC might make countries cut emissions more slowly now, so experts say the world needs both: rapid emission cuts and serious development of DAC.",
+  "sentences": [
+    "A new technology called direct air capture (DAC) pulls carbon dioxide straight out of normal air, and some scientists think it may be needed to limit global warming to 1.5C by 2100.",
+    "Carbon Engineering, a Canadian company, is finishing a test plant in Squamish, British Columbia, which will remove one tonne of CO2 per year.",
+    "It is also planning a much larger plant in west Texas that would capture one million tonnes annually.",
+    "The machines work like giant filters: fans push air past a chemical solution that absorbs the CO2, and the gas is then separated and stored.",
+    "The challenge is enormous.",
+    "Climate scientist Jane Zelikova says current models suggest removing 10 gigatonnes of CO2 per year by 2050, doubling to 20 gigatonnes by 2100, yet right now the world is removing almost none.",
+    "Keeping pace with today's emissions of 36 gigatonnes per year could require about 30,000 large plants costing up to $500m each.",
+    "Capturing a tonne of CO2 costs between $100 and $1,000 today, although Carbon Engineering's chief executive Steve Oldham believes it could fall as low as $94.",
+    "Critics also worry that counting on future DAC might make countries cut emissions more slowly now, so experts say the world needs both: rapid emission cuts and serious development of DAC."
+  ],
+  "questions": [
+    {
+      "question": "What is Carbon Engineering building in Squamish?",
+      "options": [
+        "A small test machine",
+        "A plant that removes one million tonnes of CO2 each year",
+        "Around 30,000 large plants",
+        "A chemical solution that absorbs CO2"
+      ],
+      "answer": "A small test machine"
+    },
+    {
+      "question": "Why do experts say the world needs both rapid emission cuts and serious development of direct air capture?",
+      "options": [
+        "Because future DAC may help limit warming, but relying on it could slow emission cuts today",
+        "Because DAC already removes enough CO2 to match current global emissions",
+        "Because rapid emission cuts make DAC unnecessary by 2100",
+        "Because experts agree that DAC is cheap and easy to build everywhere"
+      ],
+      "answer": "Because future DAC may help limit warming, but relying on it could slow emission cuts today"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210310-the-trillion-dollar-plan-to-capture-co2"
+}

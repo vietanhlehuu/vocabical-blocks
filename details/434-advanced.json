@@ -1,0 +1,52 @@
+{
+  "title": "Wireless charging: The roads where electric vehicles never need to plug in",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Down 14th Street in Detroit's Corktown area, a quarter-mile (400m) strip of asphalt does something no other public US road can: it charges an electric vehicle as it moves. Coils laid beneath the surface and wired into the city grid generate an electromagnetic field that feeds a receiver mounted under the vehicle — inductive charging, the same principle as a wirelessly charged phone. The pitch is simple: if roads top up your battery, range anxiety fades, and maybe plug-in charging becomes optional. Electreon installed the coils in November with $1.9m (£1.5m) from the Michigan Department of Transit and plans to lengthen the pilot to a mile. The project fits Governor Gretchen Whitmer's push for carbon neutrality by 2050, including 100,000 chargers for two million EVs by 2030. The catch is price: nearly $2m (£1.6m) per mile, which Ashley Nunes, a behavioral economics researcher at Harvard Law School, calls quite impractical despite looking good on paper. Tongur predicts costs falling to around $1.2m (£0.9m) per mile and argues for strategic deployment — transit corridors used by buses and fleets on fixed routes, where three receivers deliver up to 100kW of dynamic charging. Swedish analysis suggests 155-186 miles (250-300km) of electric road could cut truck CO2 emissions by more than 200,000 tonnes, and Tel Aviv's Dan Bus Company runs a 200-bus fleet on Electreon's subscription model, roughly $800 (£630) to $1,000 (£790) monthly. Europe is moving faster still: France plans 5,500 miles (8,850km) of electrified roads by 2035, Germany's studies recommend 2,500 miles (4,000km), and Sweden estimates SEK30-40bn (£2.3-3bn/$2.9-3.8bn) for about 1,200 miles (2,000km). Carmakers are circling too — Toyota partners with Electreon, BMW and Ford with Witricity, Stellantis with Hevo Power — while the Biden Administration targets 500,000 public chargers by 2030.",
+  "sentences": [
+    "Down 14th Street in Detroit's Corktown area, a quarter-mile (400m) strip of asphalt does something no other public US road can: it charges an electric vehicle as it moves.",
+    "Coils laid beneath the surface and wired into the city grid generate an electromagnetic field that feeds a receiver mounted under the vehicle — inductive charging, the same principle as a wirelessly charged phone.",
+    "The pitch is simple: if roads top up your battery, range anxiety fades, and maybe plug-in charging becomes optional.",
+    "Electreon installed the coils in November with $1.9m (£1.5m) from the Michigan Department of Transit and plans to lengthen the pilot to a mile.",
+    "The project fits Governor Gretchen Whitmer's push for carbon neutrality by 2050, including 100,000 chargers for two million EVs by 2030.",
+    "The catch is price: nearly $2m (£1.6m) per mile, which Ashley Nunes, a behavioral economics researcher at Harvard Law School, calls quite impractical despite looking good on paper.",
+    "Tongur predicts costs falling to around $1.2m (£0.9m) per mile and argues for strategic deployment — transit corridors used by buses and fleets on fixed routes, where three receivers deliver up to 100kW of dynamic charging.",
+    "Swedish analysis suggests 155-186 miles (250-300km) of electric road could cut truck CO2 emissions by more than 200,000 tonnes, and Tel Aviv's Dan Bus Company runs a 200-bus fleet on Electreon's subscription model, roughly $800 (£630) to $1,000 (£790) monthly.",
+    "Europe is moving faster still: France plans 5,500 miles (8,850km) of electrified roads by 2035, Germany's studies recommend 2,500 miles (4,000km), and Sweden estimates SEK30-40bn (£2.3-3bn/$2.9-3.8bn) for about 1,200 miles (2,000km).",
+    "Carmakers are circling too — Toyota partners with Electreon, BMW and Ford with Witricity, Stellantis with Hevo Power — while the Biden Administration targets 500,000 public chargers by 2030."
+  ],
+  "questions": [
+    {
+      "question": "Where is the first wireless charging road in the US?",
+      "options": [
+        "Detroit",
+        "Chicago",
+        "New York",
+        "Los Angeles"
+      ],
+      "answer": "Detroit"
+    },
+    {
+      "question": "What problem is Detroit's wireless charging road mainly designed to address for people considering electric cars?",
+      "options": [
+        "Range anxiety about how far an electric car can travel",
+        "The high noise level of electric cars",
+        "The lack of electric buses in Michigan",
+        "The difficulty of building roads in Detroit"
+      ],
+      "answer": "Range anxiety about how far an electric car can travel"
+    },
+    {
+      "question": "What deployment strategy does Electreon's Stefan Tongur argue could make wireless road charging more practical despite its nearly $2m-per-mile cost?",
+      "options": [
+        "Deploy it on transit corridors used regularly by buses and fleets on fixed routes",
+        "Build it on every public road so all vehicles can charge everywhere",
+        "Limit it to private driveways where cars remain parked for long periods",
+        "Replace electric vehicles with gasoline trucks on the busiest routes"
+      ],
+      "answer": "Deploy it on transit corridors used regularly by buses and fleets on fixed routes"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240130-wireless-charging-the-roads-where-electric-vehicles-never-need-to-plug-in"
+}

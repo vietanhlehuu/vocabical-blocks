@@ -1,0 +1,44 @@
+{
+  "title": "Why category 1 hurricanes can be as damaging as the strongest storms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hurricane Ernesto was rated a category one storm, but it left 40% of Puerto Rico without power and caused flash flooding. Scientists warn that low-ranked hurricanes can be just as damaging as category five storms. Hurricanes are ranked from one to five on the Saffir-Simpson scale, which measures sustained wind speed. The problem is that the scale ignores other dangers, such as storm surge and heavy rain. Craig Fugate, a former director of FEMA, says focusing too much on categories can create a false sense of security. Water causes most hurricane damage. A storm surge can raise water levels by at least 30ft (9.1m). One study found that 49% of hurricane-related deaths in the US came from storm surge, 27% from rain flooding, and only 8% from wind. Category one storms have caused huge losses. Hurricane Debby killed five people, with early damage estimates between $12.3bn and $28bn (£9.5-22bn), and Hurricane Sandy caused $88.5bn (£68.2bn) in damages. Hurricane Katrina, which made landfall as a category three after weakening from a category five, killed more than 1,800 people. Experts urge residents to follow evacuation orders even for weaker storms, since better communication about storm surge could save lives.",
+  "sentences": [
+    "Hurricane Ernesto was rated a category one storm, but it left 40% of Puerto Rico without power and caused flash flooding.",
+    "Scientists warn that low-ranked hurricanes can be just as damaging as category five storms.",
+    "Hurricanes are ranked from one to five on the Saffir-Simpson scale, which measures sustained wind speed.",
+    "The problem is that the scale ignores other dangers, such as storm surge and heavy rain.",
+    "Craig Fugate, a former director of FEMA, says focusing too much on categories can create a false sense of security.",
+    "Water causes most hurricane damage.",
+    "A storm surge can raise water levels by at least 30ft (9.1m).",
+    "One study found that 49% of hurricane-related deaths in the US came from storm surge, 27% from rain flooding, and only 8% from wind.",
+    "Category one storms have caused huge losses.",
+    "Hurricane Debby killed five people, with early damage estimates between $12.3bn and $28bn (£9.5-22bn), and Hurricane Sandy caused $88.5bn (£68.2bn) in damages.",
+    "Hurricane Katrina, which made landfall as a category three after weakening from a category five, killed more than 1,800 people.",
+    "Experts urge residents to follow evacuation orders even for weaker storms, since better communication about storm surge could save lives."
+  ],
+  "questions": [
+    {
+      "question": "What happened after Hurricane Ernesto hit Puerto Rico?",
+      "options": [
+        "It left 40% of the island without power.",
+        "It became a category five storm.",
+        "It killed more than 1,800 people.",
+        "It caused no flooding."
+      ],
+      "answer": "It left 40% of the island without power."
+    },
+    {
+      "question": "Why can focusing too much on hurricane categories create a false sense of security?",
+      "options": [
+        "The scale measures wind speed but ignores dangers such as storm surge and heavy rain.",
+        "The scale ranks storms by the number of people they have already killed.",
+        "The scale measures flooding but ignores how fast the wind is blowing.",
+        "The scale gives every hurricane the same warning and evacuation instructions."
+      ],
+      "answer": "The scale measures wind speed but ignores dangers such as storm surge and heavy rain."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240820-why-category-1-hurricane-ernesto-is-still-dangerous"
+}

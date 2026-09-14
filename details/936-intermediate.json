@@ -1,0 +1,41 @@
+{
+  "title": "Maps have ‘north’ at the top, but it could’ve been different",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nearly every modern map puts north at the top, but map historian Jerry Brotton says there is no scientific reason for it. People have drawn maps for about 14,000 years, yet for most of that history mapmakers pointed them in many directions. North was rarely on top because it was seen as the place where darkness comes from. Early Chinese maps put the Emperor at the top since he lived in the north, while ancient Egyptian maps favored east, the direction of sunrise. Mercator's world map from 1569 was probably the moment that made north-up standard, yet even he did not care much about north. In space there is really no up or down — our solar system even sits off kilter by about 63 degrees compared to the Milky Way, as astrophysicist Daniel Mortlock explains. Psychology may explain why we like north anyway: Brian Meier found that people connect higher places with better things. In his studies, people chose to live in the north of an imaginary city and placed rich people there too. Simply turning the map upside down removed this bias.",
+  "sentences": [
+    "Nearly every modern map puts north at the top, but map historian Jerry Brotton says there is no scientific reason for it.",
+    "People have drawn maps for about 14,000 years, yet for most of that history mapmakers pointed them in many directions.",
+    "North was rarely on top because it was seen as the place where darkness comes from.",
+    "Early Chinese maps put the Emperor at the top since he lived in the north, while ancient Egyptian maps favored east, the direction of sunrise.",
+    "Mercator's world map from 1569 was probably the moment that made north-up standard, yet even he did not care much about north.",
+    "In space there is really no up or down — our solar system even sits off kilter by about 63 degrees compared to the Milky Way, as astrophysicist Daniel Mortlock explains.",
+    "Psychology may explain why we like north anyway: Brian Meier found that people connect higher places with better things.",
+    "In his studies, people chose to live in the north of an imaginary city and placed rich people there too.",
+    "Simply turning the map upside down removed this bias."
+  ],
+  "questions": [
+    {
+      "question": "What helped make north-up maps normal?",
+      "options": [
+        "A famous map from 1569",
+        "The invention of the compass",
+        "A law made by ancient emperors",
+        "A change in the Earth's shape"
+      ],
+      "answer": "A famous map from 1569"
+    },
+    {
+      "question": "Why did early Chinese maps put the Emperor at the top?",
+      "options": [
+        "Because north was the darkest direction",
+        "Because the Emperor wanted to show the map to sailors",
+        "Because he lived in the north of the country",
+        "Because east was the direction of sunrise"
+      ],
+      "answer": "Because he lived in the north of the country"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160614-maps-have-north-at-the-top-but-it-couldve-been-different"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "The reason why some people don't wash their hands",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2015, Fox News presenter Pete Hegseth said on air that he hadn't washed his hands in ten years (he later said he was joking), but non-hand-washers are no joke: one study estimated that year that just 26.2 percent of bathroom visits with potential fecal contact worldwide were followed by washing with soap. Even in high-income nations, only about half of people actually use the soap and water available to them — striking, given that hand washing helped push life expectancy from roughly 40 years in 1850 to around 80 today, and that regular washing cuts the risk of respiratory infections by between 6 and 44 percent. Robert Aunger of the London School of Hygiene and Tropical Medicine notes that even with coronavirus, symptoms appear five or six days after infection, so people rarely connect getting sick with skipping the sink. Several psychological forces are at work. The optimism bias — the universal belief that bad things happen to others, not ourselves — made students during the 2009 H1N1 pandemic less likely to plan on washing. Social norms exert pressure both ways: a French study asked 64,002 people across 63 countries and found fewer than half of respondents in China, Japan, South Korea, and the Netherlands wash automatically, while 97 percent of people in Saudi Arabia say they do; women consistently outperform men, and were twice as likely to wash at UK motorway service stations. Hospitals show the stakes — surgeons at an Australian hospital washed only 10 percent of the time before patient contact in 2007, and Quebec healthcare workers managed just 33 percent in 2019. Notably, doctors who decide intuitively wash more than rational thinkers, suggesting lectures don't persuade. Disgust might work better: after watching revolting videos, students cleaned their hands more than the other groups combined, and bathroom posters depicting feces on a bread roll beat educational ones. Whether such motivation becomes lasting habit remains unknown.",
+  "sentences": [
+    "In 2015, Fox News presenter Pete Hegseth said on air that he hadn't washed his hands in ten years (he later said he was joking), but non-hand-washers are no joke: one study estimated that year that just 26.2 percent of bathroom visits with potential fecal contact worldwide were followed by washing with soap.",
+    "Even in high-income nations, only about half of people actually use the soap and water available to them — striking, given that hand washing helped push life expectancy from roughly 40 years in 1850 to around 80 today, and that regular washing cuts the risk of respiratory infections by between 6 and 44 percent.",
+    "Robert Aunger of the London School of Hygiene and Tropical Medicine notes that even with coronavirus, symptoms appear five or six days after infection, so people rarely connect getting sick with skipping the sink.",
+    "Several psychological forces are at work.",
+    "The optimism bias — the universal belief that bad things happen to others, not ourselves — made students during the 2009 H1N1 pandemic less likely to plan on washing.",
+    "Social norms exert pressure both ways: a French study asked 64,002 people across 63 countries and found fewer than half of respondents in China, Japan, South Korea, and the Netherlands wash automatically, while 97 percent of people in Saudi Arabia say they do; women consistently outperform men, and were twice as likely to wash at UK motorway service stations.",
+    "Hospitals show the stakes — surgeons at an Australian hospital washed only 10 percent of the time before patient contact in 2007, and Quebec healthcare workers managed just 33 percent in 2019.",
+    "Notably, doctors who decide intuitively wash more than rational thinkers, suggesting lectures don't persuade.",
+    "Disgust might work better: after watching revolting videos, students cleaned their hands more than the other groups combined, and bathroom posters depicting feces on a bread roll beat educational ones.",
+    "Whether such motivation becomes lasting habit remains unknown."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of toilet visits ended with washing with soap?",
+      "options": [
+        "26.2 percent",
+        "50 percent",
+        "6 percent",
+        "44 percent"
+      ],
+      "answer": "26.2 percent"
+    },
+    {
+      "question": "Why might optimism bias make students wash their hands less during an outbreak?",
+      "options": [
+        "They believe bad things will not happen to them.",
+        "They cannot find soap in any bathroom.",
+        "They think washing hands causes breathing infections.",
+        "They copy doctors who never wash their hands."
+      ],
+      "answer": "They believe bad things will not happen to them."
+    },
+    {
+      "question": "What does the evidence suggest about disgust-based messages compared with lectures as a way to improve handwashing?",
+      "options": [
+        "Disgust-based messages may persuade better, but it is unknown whether the motivation becomes a lasting habit.",
+        "Lectures always create lasting handwashing habits, while disgust has no effect.",
+        "Both methods are equally effective, and researchers already know the motivation lasts for years.",
+        "Disgust-based messages work only because doctors use more rational thinking than other people."
+      ],
+      "answer": "Disgust-based messages may persuade better, but it is unknown whether the motivation becomes a lasting habit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200417-the-hidden-reasons-some-people-dont-wash-their-hands"
+}

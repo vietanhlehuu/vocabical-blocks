@@ -1,0 +1,56 @@
+{
+  "title": "The liquid air alternative to fossil fuels",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For nearly 50 years, liquid air energy storage has been an overlooked idea — the basic concept dates to 1977 — but it may finally be coming of age. Near Carrington in north-west England, Highview Power, which has spent 20 years developing the technology, is building what experts believe is the world's first commercial-scale liquid air storage facility. The three-stage process takes in ambient air, cleans and compresses it to very high pressure, then cools it into a liquid using a multi-stream heat exchanger. When demand rises, the liquid is pumped out, evaporated, and used to drive turbines before being released back into the atmosphere. Clever heat-recovery cycles lift efficiency from roughly 50% to over 60%, approaching 70%, according to Shaylin Cetegen, a chemical engineer at MIT. The Carrington plant will hold 300 megawatt-hours — enough to bridge short supply gaps for up to 480,000 homes — coming online in stages: a turbine for grid stabilization from August 2026, then storage in 2027. The economics remain tricky. Cetegen's March study of 18 US regions under eight decarbonization scenarios found viable projects only in Florida and Texas, under the most aggressive scenario — though her assumptions were deliberately conservative, and pumped hydro and batteries fared worse. Early-year projects struggle because sparse renewables limit price volatility; she argues subsidies or faster renewable uptake could fix this. Highview Power seems unconcerned. Two planned UK plants at Hunterston, Scotland, and Killingholme, Lincolnshire benefit from a \"cap and floor\" policy guaranteeing a minimum return. Chief executive Richard Butland says this shouldn't cost the government anything. Further plants are planned in the UK, Japan and Australia — the Scottish one nearly 10 times larger, at 2.5GWh versus Carrington's 300MWh. With a levelized cost as low as $45 (£34) per megawatt-hour against $120 (£89) for pumped hydro and $175 (£130) for lithium-ion, liquid air stands out as cost-effective, though Butland expects grids to rely on a mix of storage technologies as they're rebuilt worldwide.",
+  "sentences": [
+    "For nearly 50 years, liquid air energy storage has been an overlooked idea — the basic concept dates to 1977 — but it may finally be coming of age.",
+    "Near Carrington in north-west England, Highview Power, which has spent 20 years developing the technology, is building what experts believe is the world's first commercial-scale liquid air storage facility.",
+    "The three-stage process takes in ambient air, cleans and compresses it to very high pressure, then cools it into a liquid using a multi-stream heat exchanger.",
+    "When demand rises, the liquid is pumped out, evaporated, and used to drive turbines before being released back into the atmosphere.",
+    "Clever heat-recovery cycles lift efficiency from roughly 50% to over 60%, approaching 70%, according to Shaylin Cetegen, a chemical engineer at MIT.",
+    "The Carrington plant will hold 300 megawatt-hours — enough to bridge short supply gaps for up to 480,000 homes — coming online in stages: a turbine for grid stabilization from August 2026, then storage in 2027.",
+    "The economics remain tricky.",
+    "Cetegen's March study of 18 US regions under eight decarbonization scenarios found viable projects only in Florida and Texas, under the most aggressive scenario — though her assumptions were deliberately conservative, and pumped hydro and batteries fared worse.",
+    "Early-year projects struggle because sparse renewables limit price volatility; she argues subsidies or faster renewable uptake could fix this.",
+    "Highview Power seems unconcerned.",
+    "Two planned UK plants at Hunterston, Scotland, and Killingholme, Lincolnshire benefit from a \"cap and floor\" policy guaranteeing a minimum return.",
+    "Chief executive Richard Butland says this shouldn't cost the government anything.",
+    "Further plants are planned in the UK, Japan and Australia — the Scottish one nearly 10 times larger, at 2.5GWh versus Carrington's 300MWh.",
+    "With a levelized cost as low as $45 (£34) per megawatt-hour against $120 (£89) for pumped hydro and $175 (£130) for lithium-ion, liquid air stands out as cost-effective, though Butland expects grids to rely on a mix of storage technologies as they're rebuilt worldwide."
+  ],
+  "questions": [
+    {
+      "question": "What will Highview Power's new plant store?",
+      "options": [
+        "Energy in air",
+        "Natural gas in underground tanks",
+        "Water in large reservoirs",
+        "Coal for power stations"
+      ],
+      "answer": "Energy in air"
+    },
+    {
+      "question": "How does the Carrington facility produce electricity when the grid needs more power?",
+      "options": [
+        "It evaporates liquid air into gas to drive turbines.",
+        "It burns extra renewable electricity in gas plants.",
+        "It pumps stored water through underground tunnels.",
+        "It heats compressed air to produce coal power."
+      ],
+      "answer": "It evaporates liquid air into gas to drive turbines."
+    },
+    {
+      "question": "Which statement best explains how liquid air storage could become practical despite the study's finding that projects were initially viable only in Florida and Texas under the most aggressive decarbonization scenario?",
+      "options": [
+        "Subsidies or faster growth in renewable energy could improve its viability, while its low costs make it a useful part of a mix of storage technologies.",
+        "The projects are already profitable everywhere because liquid air storage costs more than batteries and pumped hydro.",
+        "The technology will replace every other storage method once the Carrington turbine starts in August 2026.",
+        "Early projects succeed mainly because sparse renewable supplies create large price changes in every US region."
+      ],
+      "answer": "Subsidies or faster growth in renewable energy could improve its viability, while its low costs make it a useful part of a mix of storage technologies."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251009-the-liquid-air-alternative-to-fossil-fuels"
+}

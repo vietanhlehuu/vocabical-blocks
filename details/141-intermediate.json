@@ -1,0 +1,41 @@
+{
+  "title": "The ultra-cold temperatures needed for epic nuclear science",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Large Hadron Collider (LHC), built by Cern on the border between France and Switzerland, smashes subatomic particles together so physicists can measure them precisely. If any measurement ever differs from the values predicted by the Standard Model, scientists would know there must be some new physics. The machine is getting an upgrade that will produce far more collisions by the 2030s, and cold technology plays a surprising role in it. Heat exchangers made by a company called Swep will help cool parts of the LHC's Atlas experiment down to -45C (-49F) to reduce electronics noise caused by radiation. Swep designed them so carbon dioxide can act as the refrigerant; although CO2 is a greenhouse gas, it is less harmful than the refrigerant used before, so the change improves sustainability. Elsewhere in the collider, more than 1,000 electromagnets are cooled to 1.9 Kelvin (-271C), among the coldest places on Earth. At those temperatures their wire coils become superconductors, letting electricity flow without resistance so they don't overheat. Reaching such lows takes weeks of slowly cooling liquid helium. Another technique, dilution refrigeration, uses two forms of helium and can get close to absolute zero; it is essential for quantum computers, where heat causes errors in qubits.",
+  "sentences": [
+    "The Large Hadron Collider (LHC), built by Cern on the border between France and Switzerland, smashes subatomic particles together so physicists can measure them precisely.",
+    "If any measurement ever differs from the values predicted by the Standard Model, scientists would know there must be some new physics.",
+    "The machine is getting an upgrade that will produce far more collisions by the 2030s, and cold technology plays a surprising role in it.",
+    "Heat exchangers made by a company called Swep will help cool parts of the LHC's Atlas experiment down to -45C (-49F) to reduce electronics noise caused by radiation.",
+    "Swep designed them so carbon dioxide can act as the refrigerant; although CO2 is a greenhouse gas, it is less harmful than the refrigerant used before, so the change improves sustainability.",
+    "Elsewhere in the collider, more than 1,000 electromagnets are cooled to 1.9 Kelvin (-271C), among the coldest places on Earth.",
+    "At those temperatures their wire coils become superconductors, letting electricity flow without resistance so they don't overheat.",
+    "Reaching such lows takes weeks of slowly cooling liquid helium.",
+    "Another technique, dilution refrigeration, uses two forms of helium and can get close to absolute zero; it is essential for quantum computers, where heat causes errors in qubits."
+  ],
+  "questions": [
+    {
+      "question": "Where is the Large Hadron Collider buried?",
+      "options": [
+        "Between France and Switzerland",
+        "Inside a quantum computer",
+        "Under the Boomerang Nebula",
+        "In the center of the Universe"
+      ],
+      "answer": "Between France and Switzerland"
+    },
+    {
+      "question": "Why will some parts of the Atlas experiment be cooled to -45C (-49F) after the LHC upgrade?",
+      "options": [
+        "To reduce electronics noise caused by radiation",
+        "To make the particle collisions happen more slowly",
+        "To turn the electromagnets into superconductors",
+        "To replace all helium with carbon dioxide"
+      ],
+      "answer": "To reduce electronics noise caused by radiation"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260112-the-ultra-cold-temperatures-needed-for-epic-nuclear-science"
+}

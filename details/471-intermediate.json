@@ -1,0 +1,41 @@
+{
+  "title": "Is time travel really possible? Here’s what physics says",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Time travel to the future is actually possible, according to physics, but traveling to the past looks extremely hard or impossible. Einstein's theories of relativity show that time is not constant: it can speed up or slow down. Time passes more slowly if you travel near the speed of light — the famous \"twin paradox,\" where an astronaut twin ages less than the twin who stays on Earth. Twins Scott and Mark Kelly tested a version of this when Scott spent months in space. Strong gravity has the same effect, which is why GPS satellite clocks must be readjusted constantly; otherwise Google Maps would be wrong about 10km (six miles) a day. Going backward is far harder. Physicist Barak Shoshany of Brock University says it \"may or may not be possible\" because our knowledge is insufficient. Proposed ideas include closed time-like curves, cosmic strings, and wormholes, but none have ever been detected, and real wormholes would be tiny and would collapse under their own gravity. Quantum ideas like retrocausality would not even let us send messages to the past.",
+  "sentences": [
+    "Time travel to the future is actually possible, according to physics, but traveling to the past looks extremely hard or impossible.",
+    "Einstein's theories of relativity show that time is not constant: it can speed up or slow down.",
+    "Time passes more slowly if you travel near the speed of light — the famous \"twin paradox,\" where an astronaut twin ages less than the twin who stays on Earth.",
+    "Twins Scott and Mark Kelly tested a version of this when Scott spent months in space.",
+    "Strong gravity has the same effect, which is why GPS satellite clocks must be readjusted constantly; otherwise Google Maps would be wrong about 10km (six miles) a day.",
+    "Going backward is far harder.",
+    "Physicist Barak Shoshany of Brock University says it \"may or may not be possible\" because our knowledge is insufficient.",
+    "Proposed ideas include closed time-like curves, cosmic strings, and wormholes, but none have ever been detected, and real wormholes would be tiny and would collapse under their own gravity.",
+    "Quantum ideas like retrocausality would not even let us send messages to the past."
+  ],
+  "questions": [
+    {
+      "question": "Why do GPS satellite clocks need fixes?",
+      "options": [
+        "Because their clocks run faster than clocks on Earth",
+        "Because satellites cannot measure distance",
+        "Because time stops in space",
+        "Because Google Maps changes the time every day"
+      ],
+      "answer": "Because their clocks run faster than clocks on Earth"
+    },
+    {
+      "question": "What happens in the twin paradox when one twin travels near the speed of light?",
+      "options": [
+        "The traveling twin ages less than the twin who stays on Earth",
+        "Both twins age at exactly the same rate",
+        "The traveling twin becomes older than the twin on Earth",
+        "Neither twin ages while the journey is happening"
+      ],
+      "answer": "The traveling twin ages less than the twin who stays on Earth"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231110-doctor-who-is-time-travel-really-possible-heres-what-physics-says"
+}

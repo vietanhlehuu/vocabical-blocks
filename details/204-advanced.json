@@ -1,0 +1,53 @@
+{
+  "title": "The 'heatwave first aid' helping Delhi's pregnant women as they face extreme temperatures",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Delhi, where temperatures hit 43.9C (111F) one June morning, pregnant house cleaner Baby Kumari fainted on her way to a routine check-up. Kalyani Karan, an Accredited Social Health Activist (ASHA) — part of India's million-strong network of female community health workers — cooled her with a wet scarf and a hand fan, then gave her oral rehydration solution. Doctors at a district hospital confirmed dehydration and heat exhaustion, conditions that could have escalated into life-threatening heat stroke without Karan's quick action. The stakes are high: research links heat exposure in pregnancy to hypertension, preeclampsia, cardiac events, gestational diabetes, miscarriage, stillbirth, and lower birth weight, and each 1C (1.8F) increase is associated with a 5% rise in preterm birth and stillbirth risk. Delhi logged 4,222 days above 35C over three decades — more than any of the world's 20 most populous capitals — and India may be among the first countries where heat exceeds safe limits by 2050, affecting 310 to 480 million people. Gynecologist Deepali Rana calls pregnancy in a warming world a \"double whammy,\" since elevated hormones make bodies generate extra heat. Still, researchers like Adithya Pradyumna note scientists don't fully understand the mechanisms involved, there's no universal danger threshold for pregnant women, and only 20% of 119 countries' climate pledges mention maternal health. Karan counsels about 24 women — 15 with high-risk pregnancies — advising lime water, buttermilk, and lassi, umbrellas, light clothing, and ORS, while adjusting advice to what women can realistically afford; Kumari earns just £85-90 ($114-121) monthly and can't stop working. Physician Ajay Chauhan values this \"hyper-localised intelligence,\" especially after his hospital opened a dedicated heat stroke unit in May 2024. But ASHAs themselves remain overworked: labeled volunteers, they receive only about 3,000 rupees ($35/£26) monthly plus task-based incentives, and say they've never been trained to protect themselves from heat. Kumari delivered her fifth child safely last December.",
+  "sentences": [
+    "In Delhi, where temperatures hit 43.9C (111F) one June morning, pregnant house cleaner Baby Kumari fainted on her way to a routine check-up.",
+    "Kalyani Karan, an Accredited Social Health Activist (ASHA) — part of India's million-strong network of female community health workers — cooled her with a wet scarf and a hand fan, then gave her oral rehydration solution.",
+    "Doctors at a district hospital confirmed dehydration and heat exhaustion, conditions that could have escalated into life-threatening heat stroke without Karan's quick action.",
+    "The stakes are high: research links heat exposure in pregnancy to hypertension, preeclampsia, cardiac events, gestational diabetes, miscarriage, stillbirth, and lower birth weight, and each 1C (1.8F) increase is associated with a 5% rise in preterm birth and stillbirth risk.",
+    "Delhi logged 4,222 days above 35C over three decades — more than any of the world's 20 most populous capitals — and India may be among the first countries where heat exceeds safe limits by 2050, affecting 310 to 480 million people.",
+    "Gynecologist Deepali Rana calls pregnancy in a warming world a \"double whammy,\" since elevated hormones make bodies generate extra heat.",
+    "Still, researchers like Adithya Pradyumna note scientists don't fully understand the mechanisms involved, there's no universal danger threshold for pregnant women, and only 20% of 119 countries' climate pledges mention maternal health.",
+    "Karan counsels about 24 women — 15 with high-risk pregnancies — advising lime water, buttermilk, and lassi, umbrellas, light clothing, and ORS, while adjusting advice to what women can realistically afford; Kumari earns just £85-90 ($114-121) monthly and can't stop working.",
+    "Physician Ajay Chauhan values this \"hyper-localised intelligence,\" especially after his hospital opened a dedicated heat stroke unit in May 2024.",
+    "But ASHAs themselves remain overworked: labeled volunteers, they receive only about 3,000 rupees ($35/£26) monthly plus task-based incentives, and say they've never been trained to protect themselves from heat.",
+    "Kumari delivered her fifth child safely last December."
+  ],
+  "questions": [
+    {
+      "question": "What did Kalyani Karan give Baby Kumari?",
+      "options": [
+        "A blanket and medicine",
+        "Water mixed with ORS",
+        "A bowl of hot soup",
+        "A phone and a fan"
+      ],
+      "answer": "Water mixed with ORS"
+    },
+    {
+      "question": "Why was Kalyani Karan's quick help important for Baby Kumari?",
+      "options": [
+        "It helped her avoid going to the health center.",
+        "It prevented the temperature from rising in Delhi.",
+        "It helped keep her heat exhaustion from becoming life-threatening heat stroke.",
+        "It allowed doctors to study pregnancy risks for the first time."
+      ],
+      "answer": "It helped keep her heat exhaustion from becoming life-threatening heat stroke."
+    },
+    {
+      "question": "Which statement best captures what the article says about heat exposure during pregnancy?",
+      "options": [
+        "Heat exposure is linked to serious pregnancy risks, but scientists still do not fully understand how it causes them or have a universal danger threshold.",
+        "Heat exposure is dangerous only when a pregnant woman has a high-risk pregnancy, and scientists have identified a universal safe limit.",
+        "Researchers have proved that heat directly causes every pregnancy complication, so no further study is needed.",
+        "Pregnant women face little additional danger from heat because higher hormones help their bodies cool down."
+      ],
+      "answer": "Heat exposure is linked to serious pregnancy risks, but scientists still do not fully understand how it causes them or have a universal danger threshold."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250728-health-workers-protecting-pregnant-women-from-dangerous-heat-in-delhi-india"
+}

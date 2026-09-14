@@ -1,0 +1,35 @@
+{
+  "title": "The world’s most nutritious foods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists looked at more than 1,000 foods. They gave each food a nutritional score (how healthy it is). The score shows how well a food meets your daily needs. No one perfect food exists, but eating many good foods together works well. Almonds came first with a score of 97. Cherimoya, a sweet fruit, was second with 96. Ocean perch was third. Many green plants did very well. Watercress got a score of 68. Even pork fat made the list. It was number 8, because it has good vitamins and minerals. Some fish may have mercury (a harmful metal). Pregnant women (women who will have a baby) must be careful.",
+  "sentences": [
+    "Scientists looked at more than 1,000 foods.",
+    "They gave each food a nutritional score (how healthy it is).",
+    "The score shows how well a food meets your daily needs.",
+    "No one perfect food exists, but eating many good foods together works well.",
+    "Almonds came first with a score of 97.",
+    "Cherimoya, a sweet fruit, was second with 96.",
+    "Ocean perch was third.",
+    "Many green plants did very well.",
+    "Watercress got a score of 68.",
+    "Even pork fat made the list.",
+    "It was number 8, because it has good vitamins and minerals.",
+    "Some fish may have mercury (a harmful metal).",
+    "Pregnant women (women who will have a baby) must be careful."
+  ],
+  "questions": [
+    {
+      "question": "Which food came first?",
+      "options": [
+        "Cherimoya",
+        "Almonds",
+        "Ocean perch",
+        "Watercress"
+      ],
+      "answer": "Almonds"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20180126-the-100-most-nutritious-foods"
+}

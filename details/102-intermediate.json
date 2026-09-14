@@ -1,0 +1,43 @@
+{
+  "title": "Counting calories doesn't work. Try eating smarter instead",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Counting calories sounds simple, but it misses something important: not all calories affect our bodies the same way. Sarah Berry, a professor of nutrition at King's College London, says this is a huge and growing area of research, because people metabolize the same food very differently. When we eat matters. In one study, overweight and obese women lost more weight when they ate most of their calories at breakfast instead of in the evening, even though they ate the same total amount. A small UK study found that adults who delayed their first meal by 1.5 hours and ate their last meal 90 minutes earlier saw a drop in body fat. Meal timing is linked to our circadian rhythms (the body's internal clock), a field called chrononutrition. Spanish researchers found that people who ate lunch before 15:00 kept a lower weight more easily. Snacking after 21:00 has been linked to high blood sugar and bad cholesterol, and about a quarter of daily energy in the US and UK comes from snacks. Eating slowly also helps: it releases gut hormones like GLP-1 that reduce hunger. Even a handful of almonds, with about 160-170 calories, gives some people fewer calories if it isn't chewed well. Gut microbes differ from person to person, so our responses to food vary widely.",
+  "sentences": [
+    "Counting calories sounds simple, but it misses something important: not all calories affect our bodies the same way.",
+    "Sarah Berry, a professor of nutrition at King's College London, says this is a huge and growing area of research, because people metabolize the same food very differently.",
+    "When we eat matters.",
+    "In one study, overweight and obese women lost more weight when they ate most of their calories at breakfast instead of in the evening, even though they ate the same total amount.",
+    "A small UK study found that adults who delayed their first meal by 1.5 hours and ate their last meal 90 minutes earlier saw a drop in body fat.",
+    "Meal timing is linked to our circadian rhythms (the body's internal clock), a field called chrononutrition.",
+    "Spanish researchers found that people who ate lunch before 15:00 kept a lower weight more easily.",
+    "Snacking after 21:00 has been linked to high blood sugar and bad cholesterol, and about a quarter of daily energy in the US and UK comes from snacks.",
+    "Eating slowly also helps: it releases gut hormones like GLP-1 that reduce hunger.",
+    "Even a handful of almonds, with about 160-170 calories, gives some people fewer calories if it isn't chewed well.",
+    "Gut microbes differ from person to person, so our responses to food vary widely."
+  ],
+  "questions": [
+    {
+      "question": "What did the study show about women who ate most of their food at breakfast?",
+      "options": [
+        "They lost more weight than women who ate most of their food at night.",
+        "They gained more weight than women who ate most of their food at night.",
+        "They ate fewer total calories than women who ate most of their food at night.",
+        "They had the same weight loss as women who ate most of their food at night."
+      ],
+      "answer": "They lost more weight than women who ate most of their food at night."
+    },
+    {
+      "question": "What happened when adults delayed their first meal by 1.5 hours and ate their last meal 90 minutes earlier?",
+      "options": [
+        "They experienced a drop in body fat.",
+        "They gained body fat despite eating less often.",
+        "They developed higher blood sugar and bad cholesterol.",
+        "They consumed more total food because they had longer eating hours."
+      ],
+      "answer": "They experienced a drop in body fat."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260320-counting-calories-doesnt-work-try-eating-smarter-instead"
+}

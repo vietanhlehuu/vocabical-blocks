@@ -1,0 +1,40 @@
+{
+  "title": "What is the three-body problem? The chaotic, cosmic mathematics behind the Netflix TV show",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Netflix's series 3 Body Problem is based on Liu Cixin's science-fiction trilogy, Remembrance of Earth's Past. The show follows the Oxford Five, five people who all studied under the same professor at the University of Oxford; among them are scientists, a school physics teacher, and a snack-food entrepreneur. An alien race called the Trisolarans, or San-Ti Ren, is traveling to Earth to colonize it and tries to frighten human scientists into slowing down technological progress. The aliens' home planet orbits three suns, which makes their solar system unstable and life there difficult. Earth is safer because it circles only one sun, giving it a regular year of roughly 365.24 days, while the Moon goes around Earth about every 27.3 days. Sir Isaac Newton's Universal Law of Gravitation, published in 1687, lets astronomers predict two-body systems well. But real systems have more than two bodies, and three or more bodies can behave chaotically: small differences at the start grow into hugely different outcomes over tens of millions of years. In the show, two of the Oxford Five play a virtual reality game to explain this chaos, and the aliens finally realize they must leave their home.",
+  "sentences": [
+    "Netflix's series 3 Body Problem is based on Liu Cixin's science-fiction trilogy, Remembrance of Earth's Past.",
+    "The show follows the Oxford Five, five people who all studied under the same professor at the University of Oxford; among them are scientists, a school physics teacher, and a snack-food entrepreneur.",
+    "An alien race called the Trisolarans, or San-Ti Ren, is traveling to Earth to colonize it and tries to frighten human scientists into slowing down technological progress.",
+    "The aliens' home planet orbits three suns, which makes their solar system unstable and life there difficult.",
+    "Earth is safer because it circles only one sun, giving it a regular year of roughly 365.24 days, while the Moon goes around Earth about every 27.3 days.",
+    "Sir Isaac Newton's Universal Law of Gravitation, published in 1687, lets astronomers predict two-body systems well.",
+    "But real systems have more than two bodies, and three or more bodies can behave chaotically: small differences at the start grow into hugely different outcomes over tens of millions of years.",
+    "In the show, two of the Oxford Five play a virtual reality game to explain this chaos, and the aliens finally realize they must leave their home."
+  ],
+  "questions": [
+    {
+      "question": "What makes life difficult on the Trisolaran home planet?",
+      "options": [
+        "Its path around three suns",
+        "Its lack of any sun",
+        "Its path around one moon",
+        "Its distance from Earth"
+      ],
+      "answer": "Its path around three suns"
+    },
+    {
+      "question": "Why is Earth safer than the Trisolarans' home planet according to the summary?",
+      "options": [
+        "Earth circles one sun, giving it a regular year",
+        "Earth circles three suns in a stable pattern",
+        "Earth has no moon to affect its movement",
+        "Earth is much closer to the Trisolaran planet"
+      ],
+      "answer": "Earth circles one sun, giving it a regular year"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240328-the-science-astronomy-and-mathematics-of-netflixs-3-body-problem-tv-show"
+}

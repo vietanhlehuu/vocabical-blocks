@@ -1,0 +1,42 @@
+{
+  "title": "What's the best time of the day to exercise?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The time of day you exercise may change how well you perform. Across four Olympic Games, researchers studied 144 medal-winning swimmers and found they recorded their fastest times in the early evening, specifically around 5:12pm. The effect isn't limited to elite athletes; recreational cyclists also complete faster time trials in the evening, and resistance exercise almost always peaks between 4pm and 8pm. These differences come from our circadian rhythms, the body's internal clock, based in a part of the brain called the hypothalamus, which regulates sleep and appetite over the 24-hour day. Clocks in muscles can be adjusted by habits like when we eat or exercise, so training regularly at a set time may tune them. Exercise physiologist Juleen Zierath of the Karolinska Institute found that mice exercising in the morning burn more fat, suggesting timing could help people with conditions such as type 2 diabetes. A human study showed morning workouts reduced abdominal fat and blood pressure in women, while evening sessions improved their muscular performance; for men, evening exercise lowered blood pressure and helped break down body fat. Still, some recent analyses call the evidence inconclusive, partly because individuals differ. Morning larks and night owls peak at different hours, since their body clocks run slightly under or over 24 hours. Researchers agree any exercise helps, but consistent training at your competition time might give you an extra edge.",
+  "sentences": [
+    "The time of day you exercise may change how well you perform.",
+    "Across four Olympic Games, researchers studied 144 medal-winning swimmers and found they recorded their fastest times in the early evening, specifically around 5:12pm.",
+    "The effect isn't limited to elite athletes; recreational cyclists also complete faster time trials in the evening, and resistance exercise almost always peaks between 4pm and 8pm.",
+    "These differences come from our circadian rhythms, the body's internal clock, based in a part of the brain called the hypothalamus, which regulates sleep and appetite over the 24-hour day.",
+    "Clocks in muscles can be adjusted by habits like when we eat or exercise, so training regularly at a set time may tune them.",
+    "Exercise physiologist Juleen Zierath of the Karolinska Institute found that mice exercising in the morning burn more fat, suggesting timing could help people with conditions such as type 2 diabetes.",
+    "A human study showed morning workouts reduced abdominal fat and blood pressure in women, while evening sessions improved their muscular performance; for men, evening exercise lowered blood pressure and helped break down body fat.",
+    "Still, some recent analyses call the evidence inconclusive, partly because individuals differ.",
+    "Morning larks and night owls peak at different hours, since their body clocks run slightly under or over 24 hours.",
+    "Researchers agree any exercise helps, but consistent training at your competition time might give you an extra edge."
+  ],
+  "questions": [
+    {
+      "question": "When did the medal-winning swimmers swim fastest?",
+      "options": [
+        "In the early morning",
+        "Around 12:00pm",
+        "Around 5:12pm",
+        "Between 8pm and 10pm"
+      ],
+      "answer": "Around 5:12pm"
+    },
+    {
+      "question": "Why might regular exercise at a set time improve performance?",
+      "options": [
+        "It can tune the body's internal clocks to that time.",
+        "It makes the hypothalamus stop regulating sleep.",
+        "It guarantees that everyone reaches peak performance in the evening.",
+        "It changes a person's body clock to exactly 24 hours."
+      ],
+      "answer": "It can tune the body's internal clocks to that time."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240105-whats-the-best-time-of-the-day-to-exercise"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The super-clocks that define what time it is",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep inside a London lab sits a box with a warning sign: do not touch the maser. That device is a hydrogen maser, an extremely accurate atomic clock. Together with about 400 similar clocks worldwide, it helps the world agree on time down to the nanosecond. This shared system is fairly new. In the 1800s, the US ran on hundreds of different local time standards, and mistakes could be deadly: two trains collided head-on in New England because one conductor's watch was off, killing 14 people. Greenwich Mean Time became the global standard, but it had a flaw, because it was based on Earth's rotation, which speeds up and slows down. In 1900, the planet spun almost 4 milliseconds slower than at the turn of the 21st Century. So scientists turned to atomic clocks. Labs like Britain's National Physical Laboratory steer their masers, send data to the International Bureau of Weights and Measures in Paris, and receive back an averaged official timescale each month. Even so, the second itself is only defined by agreement — since 1967, using cesium atoms — and metrologists may redefine it again in the 2030s.",
+  "sentences": [
+    "Deep inside a London lab sits a box with a warning sign: do not touch the maser.",
+    "That device is a hydrogen maser, an extremely accurate atomic clock.",
+    "Together with about 400 similar clocks worldwide, it helps the world agree on time down to the nanosecond.",
+    "This shared system is fairly new.",
+    "In the 1800s, the US ran on hundreds of different local time standards, and mistakes could be deadly: two trains collided head-on in New England because one conductor's watch was off, killing 14 people.",
+    "Greenwich Mean Time became the global standard, but it had a flaw, because it was based on Earth's rotation, which speeds up and slows down.",
+    "In 1900, the planet spun almost 4 milliseconds slower than at the turn of the 21st Century.",
+    "So scientists turned to atomic clocks.",
+    "Labs like Britain's National Physical Laboratory steer their masers, send data to the International Bureau of Weights and Measures in Paris, and receive back an averaged official timescale each month.",
+    "Even so, the second itself is only defined by agreement — since 1967, using cesium atoms — and metrologists may redefine it again in the 2030s."
+  ],
+  "questions": [
+    {
+      "question": "What do hydrogen masers help people agree on?",
+      "options": [
+        "The same time",
+        "The number of trains",
+        "The speed of Earth's rotation",
+        "The location of every laboratory"
+      ],
+      "answer": "The same time"
+    },
+    {
+      "question": "Why did Greenwich Mean Time have a flaw as a global standard?",
+      "options": [
+        "It was based on Earth's rotation, which changes speed.",
+        "It could only be measured in Paris.",
+        "It used watches that belonged to train conductors.",
+        "It was changed every month by local towns."
+      ],
+      "answer": "It was based on Earth's rotation, which changes speed."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220721-the-super-clocks-that-define-what-time-it-is"
+}

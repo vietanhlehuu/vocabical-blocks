@@ -1,0 +1,54 @@
+{
+  "title": "Where the sound of nature is too quiet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When a species vanishes, its sounds vanish too, and natural soundscapes grow quieter and more uniform. That loss has pushed conservationists toward a striking idea: playing recordings of nature's own noises to lure animals back to places they abandoned. Off Australia, marine ecologist Dominic McAfee of the University of Adelaide tested this on oyster reefs, which dredge fishing, over-harvesting, disease, and habitat degradation have devastated — at least 85% of reefs have been lost in the past 150 years. Because oyster larvae dive toward the sound of healthy reefs, particularly snapping shrimp, his team built cheap underwater speakers and laid down \"highways of sound.\" In the lab, larvae swam meters toward the source; in the ocean, they arrived in clumps, and hundreds of millions settled almost immediately. McAfee argues the method beats expensive hatchery techniques, though open questions remain, like whether lures might create \"habitat sinks\" for species such as fish. The approach is crossing oceans. In the Chesapeake Bay basin — 64,000 square miles across six eastern US states — the Chesapeake Oyster Alliance, founded by the Chesapeake Bay Foundation, aims to add 10 billion oysters by 2025, and Allison Colden sees soundscape playback as an enormous cost saving, while cautioning that recreational and shipping noise could make shallow waters difficult and that impacts on marine mammals must be avoided. Nearly 6,000 miles away on Palmyra Atoll, where rats fed on seabird young until they were removed by 2011, leaving eight seabird species missing, Alex Wegmann of The Nature Conservancy set up a \"seabird discotheque\" in 2020: solar-powered loudspeakers blasting calls around the clock. A gray-backed tern pair returned and produced a chick, the program's first success. Ecologist Elizabeth Znidersic goes further, proposing audio to attract whole communities after disasters like fires, since visiting animals carry seeds and microbes that kickstart recovery. As Cheryl Tipp of the British Library puts it, recording the planet's sounds has never mattered more.",
+  "sentences": [
+    "When a species vanishes, its sounds vanish too, and natural soundscapes grow quieter and more uniform.",
+    "That loss has pushed conservationists toward a striking idea: playing recordings of nature's own noises to lure animals back to places they abandoned.",
+    "Off Australia, marine ecologist Dominic McAfee of the University of Adelaide tested this on oyster reefs, which dredge fishing, over-harvesting, disease, and habitat degradation have devastated — at least 85% of reefs have been lost in the past 150 years.",
+    "Because oyster larvae dive toward the sound of healthy reefs, particularly snapping shrimp, his team built cheap underwater speakers and laid down \"highways of sound.\"",
+    "In the lab, larvae swam meters toward the source; in the ocean, they arrived in clumps, and hundreds of millions settled almost immediately.",
+    "McAfee argues the method beats expensive hatchery techniques, though open questions remain, like whether lures might create \"habitat sinks\" for species such as fish.",
+    "The approach is crossing oceans.",
+    "In the Chesapeake Bay basin — 64,000 square miles across six eastern US states — the Chesapeake Oyster Alliance, founded by the Chesapeake Bay Foundation, aims to add 10 billion oysters by 2025, and Allison Colden sees soundscape playback as an enormous cost saving, while cautioning that recreational and shipping noise could make shallow waters difficult and that impacts on marine mammals must be avoided.",
+    "Nearly 6,000 miles away on Palmyra Atoll, where rats fed on seabird young until they were removed by 2011, leaving eight seabird species missing, Alex Wegmann of The Nature Conservancy set up a \"seabird discotheque\" in 2020: solar-powered loudspeakers blasting calls around the clock.",
+    "A gray-backed tern pair returned and produced a chick, the program's first success.",
+    "Ecologist Elizabeth Znidersic goes further, proposing audio to attract whole communities after disasters like fires, since visiting animals carry seeds and microbes that kickstart recovery.",
+    "As Cheryl Tipp of the British Library puts it, recording the planet's sounds has never mattered more."
+  ],
+  "questions": [
+    {
+      "question": "What happened after scientists played healthy-reef sounds to baby oysters?",
+      "options": [
+        "Hundreds of millions settled on new reefs.",
+        "The oysters moved to a different country.",
+        "The speakers stopped working immediately.",
+        "The oysters became a new bird species."
+      ],
+      "answer": "Hundreds of millions settled on new reefs."
+    },
+    {
+      "question": "Why did McAfee's team create \"highways of sound\" for oyster larvae?",
+      "options": [
+        "The larvae swim toward the sounds of a healthy reef.",
+        "The larvae can only survive in completely silent water.",
+        "The sounds prevent snapping shrimp from living on reefs.",
+        "The team wanted to move oysters by transporting them in boats."
+      ],
+      "answer": "The larvae swim toward the sounds of a healthy reef."
+    },
+    {
+      "question": "Which statement best summarizes both the promise of sound playback for conservation and an important concern that remains?",
+      "options": [
+        "It may offer a cheaper alternative to hatcheries, but noise, habitat sinks, and effects on marine mammals still require caution.",
+        "It has already solved habitat loss everywhere, so no further environmental monitoring is needed.",
+        "It works only for oysters because birds and other animals cannot respond to recorded sounds.",
+        "It is mainly an expensive way to remove rats and does not attract animals back to damaged habitats."
+      ],
+      "answer": "It may offer a cheaper alternative to hatcheries, but noise, habitat sinks, and effects on marine mammals still require caution."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230519-the-sound-recordings-used-to-coax-back-species"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "How sea otters can fight climate change",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sea otters were once common along the North Pacific coast, but the fur trade nearly wiped them out. By the 1700s and 1800s, only about 2,000 animals were left, and some 2,500 miles (4,000km) of their historic coastline are still empty today. The otters' return matters because they are a \"keystone\" species: they eat huge amounts of sea urchins, which would otherwise chew through kelp forests and turn them into underwater deserts. Scientist James Estes saw this difference clearly in Alaska's Aleutian Islands in the 1970s. Kelp grows fast, up to 60cm (24 inches) a day, and pulls carbon from the atmosphere; when dead kelp sinks to the seafloor, its carbon may stay trapped for thousands of years. A 2012 study estimated that otters across a study area of 51,551 square kilometers could help store 4.4 to 8.7 million metric tons of carbon — more than a million passenger cars emit in a year. Otters also help seagrass: in California's Elkhorn Slough, eelgrass has grown more than sixfold since they returned. But reintroducing otters has costs, since their appetites can hurt commercial and Indigenous fisheries.",
+  "sentences": [
+    "Sea otters were once common along the North Pacific coast, but the fur trade nearly wiped them out.",
+    "By the 1700s and 1800s, only about 2,000 animals were left, and some 2,500 miles (4,000km) of their historic coastline are still empty today.",
+    "The otters' return matters because they are a \"keystone\" species: they eat huge amounts of sea urchins, which would otherwise chew through kelp forests and turn them into underwater deserts.",
+    "Scientist James Estes saw this difference clearly in Alaska's Aleutian Islands in the 1970s.",
+    "Kelp grows fast, up to 60cm (24 inches) a day, and pulls carbon from the atmosphere; when dead kelp sinks to the seafloor, its carbon may stay trapped for thousands of years.",
+    "A 2012 study estimated that otters across a study area of 51,551 square kilometers could help store 4.4 to 8.7 million metric tons of carbon — more than a million passenger cars emit in a year.",
+    "Otters also help seagrass: in California's Elkhorn Slough, eelgrass has grown more than sixfold since they returned.",
+    "But reintroducing otters has costs, since their appetites can hurt commercial and Indigenous fisheries."
+  ],
+  "questions": [
+    {
+      "question": "What animal did people hunt for its fur?",
+      "options": [
+        "Sea otters",
+        "Sea urchins",
+        "Eelgrass",
+        "Passenger cars"
+      ],
+      "answer": "Sea otters"
+    },
+    {
+      "question": "Why are sea otters called a \"keystone\" species?",
+      "options": [
+        "They eat sea urchins that would otherwise destroy kelp forests.",
+        "They grow kelp as fast as 60 centimeters every day.",
+        "They travel across the entire historic coastline each year.",
+        "They protect commercial and Indigenous fisheries from all losses."
+      ],
+      "answer": "They eat sea urchins that would otherwise destroy kelp forests."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210914-how-sea-otters-help-fight-climate-change"
+}

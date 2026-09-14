@@ -1,0 +1,42 @@
+{
+  "title": "The young people fighting the worst smog in Europe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Skopje, a city in North Macedonia, regularly tops lists of Europe's most polluted cities. In 2018, levels of PM10 — tiny harmful particles — went over EU limits for 202 days, and the World Health Organization estimates that around 4,000 premature deaths a year in the country may be linked to air pollution. A 16-year-old student, Kosta Barsov, checks an app called AirCare every winter day to see how bad the air is around his house. Green means reasonably clean; red means the air is over the limit and hazardous to health. Gorjan Jovanovski built the app by chance in 2015, when he was 22 and teaching himself to code. He found government pollution figures online and thought the numbers looked far too high. People shared screenshots on social media, and in December 2015 more than 1,000 protesters filled Skopje's main square. The causes are tied to poverty: the average monthly wage is €250, so many families burn wood or even plastic to stay warm, while cheap imported old cars and limited public transport add more fumes. Mountains trap the smog over the city. Activists like Eli Pesheva of the O2 Initiative want better transport, a pedestrianized center, and cleaner heating — but they say change needs political will.",
+  "sentences": [
+    "Skopje, a city in North Macedonia, regularly tops lists of Europe's most polluted cities.",
+    "In 2018, levels of PM10 — tiny harmful particles — went over EU limits for 202 days, and the World Health Organization estimates that around 4,000 premature deaths a year in the country may be linked to air pollution.",
+    "A 16-year-old student, Kosta Barsov, checks an app called AirCare every winter day to see how bad the air is around his house.",
+    "Green means reasonably clean; red means the air is over the limit and hazardous to health.",
+    "Gorjan Jovanovski built the app by chance in 2015, when he was 22 and teaching himself to code.",
+    "He found government pollution figures online and thought the numbers looked far too high.",
+    "People shared screenshots on social media, and in December 2015 more than 1,000 protesters filled Skopje's main square.",
+    "The causes are tied to poverty: the average monthly wage is €250, so many families burn wood or even plastic to stay warm, while cheap imported old cars and limited public transport add more fumes.",
+    "Mountains trap the smog over the city.",
+    "Activists like Eli Pesheva of the O2 Initiative want better transport, a pedestrianized center, and cleaner heating — but they say change needs political will."
+  ],
+  "questions": [
+    {
+      "question": "What does a red color mean on the AirCare app?",
+      "options": [
+        "The air is clean.",
+        "The air is bad.",
+        "The phone battery is low.",
+        "The weather is cold."
+      ],
+      "answer": "The air is bad."
+    },
+    {
+      "question": "Why do many families in Skopje burn wood or even plastic to heat their homes?",
+      "options": [
+        "Because these materials are cheap ways to stay warm.",
+        "Because the government gives them free fuel.",
+        "Because public transport is too crowded in winter.",
+        "Because factories require families to burn waste."
+      ],
+      "answer": "Because these materials are cheap ways to stay warm."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200701-skopje-north-macedonia-the-most-polluted-city-in-europe"
+}

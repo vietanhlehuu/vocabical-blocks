@@ -1,0 +1,39 @@
+{
+  "title": "The polar bears living in an abandoned Arctic weather station",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In September 2021, Russian wildlife photographer Dmitry Kokh was sailing near the Chukotka Peninsula in Russia when a heavy storm forced his small boat to shelter by Kolyuchin, an uninhabited island with an abandoned Soviet-era weather station. Through binoculars, his team saw maybe 15 or 20 polar bears moving around — surprising, because at that time of year they should already be on the sea ice near Wrangel Island. It was too dangerous to walk on the island, so Kokh flew a drone closer slowly and found bears inside some of the old houses. His photo \"House of Bears\" won the Wildlife Photographer of the Year award from the Natural History Museum in London. But scientist Tom Smith says there is a worrying trend behind the images: as sea ice melts, polar bears increasingly wander into towns to feed on open garbage dumps, which can lead to conflict with people. Attacks on humans are very rare — one study counted only 73 attacks from 1870 to 2014 — but hungry bears come closer as the ice shrinks. Smith and other researchers want governments to fund bear-proof bins and secure dumps, because unsecured garbage can get bears killed.",
+  "sentences": [
+    "In September 2021, Russian wildlife photographer Dmitry Kokh was sailing near the Chukotka Peninsula in Russia when a heavy storm forced his small boat to shelter by Kolyuchin, an uninhabited island with an abandoned Soviet-era weather station.",
+    "Through binoculars, his team saw maybe 15 or 20 polar bears moving around — surprising, because at that time of year they should already be on the sea ice near Wrangel Island.",
+    "It was too dangerous to walk on the island, so Kokh flew a drone closer slowly and found bears inside some of the old houses.",
+    "His photo \"House of Bears\" won the Wildlife Photographer of the Year award from the Natural History Museum in London.",
+    "But scientist Tom Smith says there is a worrying trend behind the images: as sea ice melts, polar bears increasingly wander into towns to feed on open garbage dumps, which can lead to conflict with people.",
+    "Attacks on humans are very rare — one study counted only 73 attacks from 1870 to 2014 — but hungry bears come closer as the ice shrinks.",
+    "Smith and other researchers want governments to fund bear-proof bins and secure dumps, because unsecured garbage can get bears killed."
+  ],
+  "questions": [
+    {
+      "question": "What did the photographer use to take pictures safely?",
+      "options": [
+        "A boat",
+        "A drone",
+        "Binoculars",
+        "A weather station"
+      ],
+      "answer": "A drone"
+    },
+    {
+      "question": "Why was the team surprised to see the polar bears on Kolyuchin Island in September 2021?",
+      "options": [
+        "The bears should already have been on the sea ice near Wrangel Island.",
+        "The island had never had a weather station before.",
+        "The storm had carried the bears from London to Russia.",
+        "The team expected to find seals inside the old houses."
+      ],
+      "answer": "The bears should already have been on the sea ice near Wrangel Island."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250407-the-polar-bears-living-in-an-abandoned-arctic-weather-station"
+}

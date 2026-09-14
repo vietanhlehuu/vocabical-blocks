@@ -1,0 +1,54 @@
+{
+  "title": "You might be ghosting the internet. Can it survive?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google search no longer begins with a list of blue links. For the past year, the first thing many users see is an AI-generated answer, which Google calls an AI Overview — sometimes genuinely helpful, other times famously wrong, like the ones telling people to eat rocks. The shift is reshaping how the web works. This year, 900 Americans let the Pew Research Center monitor their browsing, and the results were striking: searchers who saw an AI summary were almost two times less likely to click through to other sites, and 26% of the time they simply ended their browsing session. Given that people run five trillion Google searches a year, and that most online activity starts there, the stakes are enormous. Websites that live on advertising depend on that traffic, and Lily Ray, vice president of search engine optimization strategy and research at the agency Amsive, says many are seeing 20%, 30%, even 40% revenue declines, which she calls devastating, and she argues it removes the incentive to make high-quality content. Google rejects all of this, saying it directs billions of clicks to websites daily, has seen no significant aggregate traffic drops, and considers the Pew study's methodology flawed. Pew stands by the work, noting it matches independent analytics studies showing traffic losses of 30% to 70%. Ray accuses Google of spinning the data, and even Google's own Gemini chatbot, she notes, says AI Overviews hurt websites. She also argues the cost falls on users, who lose the chance to compare sources and reach their own conclusions. Google answers that people are gravitating to AI experiences and that clicks from AI answers are higher quality. The trade may be more convenience for less choice — and if websites go dark, it will be because we stopped clicking at all.",
+  "sentences": [
+    "Google search no longer begins with a list of blue links.",
+    "For the past year, the first thing many users see is an AI-generated answer, which Google calls an AI Overview — sometimes genuinely helpful, other times famously wrong, like the ones telling people to eat rocks.",
+    "The shift is reshaping how the web works.",
+    "This year, 900 Americans let the Pew Research Center monitor their browsing, and the results were striking: searchers who saw an AI summary were almost two times less likely to click through to other sites, and 26% of the time they simply ended their browsing session.",
+    "Given that people run five trillion Google searches a year, and that most online activity starts there, the stakes are enormous.",
+    "Websites that live on advertising depend on that traffic, and Lily Ray, vice president of search engine optimization strategy and research at the agency Amsive, says many are seeing 20%, 30%, even 40% revenue declines, which she calls devastating, and she argues it removes the incentive to make high-quality content.",
+    "Google rejects all of this, saying it directs billions of clicks to websites daily, has seen no significant aggregate traffic drops, and considers the Pew study's methodology flawed.",
+    "Pew stands by the work, noting it matches independent analytics studies showing traffic losses of 30% to 70%.",
+    "Ray accuses Google of spinning the data, and even Google's own Gemini chatbot, she notes, says AI Overviews hurt websites.",
+    "She also argues the cost falls on users, who lose the chance to compare sources and reach their own conclusions.",
+    "Google answers that people are gravitating to AI experiences and that clicks from AI answers are higher quality.",
+    "The trade may be more convenience for less choice — and if websites go dark, it will be because we stopped clicking at all."
+  ],
+  "questions": [
+    {
+      "question": "What did about 26% of Americans do when they saw an AI answer?",
+      "options": [
+        "They clicked many more links.",
+        "They searched for a different website.",
+        "They closed the browser.",
+        "They wrote a new AI answer."
+      ],
+      "answer": "They closed the browser."
+    },
+    {
+      "question": "Why can fewer clicks from Google be a serious problem for many websites?",
+      "options": [
+        "Many websites depend on that traffic to sell ads.",
+        "Google charges websites for every blue link.",
+        "Most websites can only be opened through an AI summary.",
+        "People stop using the internet after one search."
+      ],
+      "answer": "Many websites depend on that traffic to sell ads."
+    },
+    {
+      "question": "What broader trade-off does the summary suggest could result if users rely on AI answers instead of clicking through to websites?",
+      "options": [
+        "More convenience may mean less choice, and websites may disappear if people stop clicking.",
+        "More website traffic may give users more sources and higher-quality content.",
+        "Less convenient searches may make Google send fewer AI answers to users.",
+        "More clicks on AI answers may guarantee that every website earns more revenue."
+      ],
+      "answer": "More convenience may mean less choice, and websites may disappear if people stop clicking."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250728-you-might-be-ghosting-the-internet-can-it-survive"
+}

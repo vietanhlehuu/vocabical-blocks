@@ -1,0 +1,35 @@
+{
+  "title": "Time lords: The clocks that rule our world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The best clocks in the world almost never lose time. The best one loses only one second every 300 million years. These clocks are called atomic clocks. They help many things work, like GPS and TV signals. In 2013, a news agency sent trading data too early by mistake. It was only 15 milliseconds early. That is a very small part of a second. Robots then made $28 million of trades before other people could act. Very small time errors can cost a lot of money. Scientists are now building new clocks. They use light and a metal called strontium. They may be even better. The new clocks could also help find oil and gas under the ground.",
+  "sentences": [
+    "The best clocks in the world almost never lose time.",
+    "The best one loses only one second every 300 million years.",
+    "These clocks are called atomic clocks.",
+    "They help many things work, like GPS and TV signals.",
+    "In 2013, a news agency sent trading data too early by mistake.",
+    "It was only 15 milliseconds early.",
+    "That is a very small part of a second.",
+    "Robots then made $28 million of trades before other people could act.",
+    "Very small time errors can cost a lot of money.",
+    "Scientists are now building new clocks.",
+    "They use light and a metal called strontium.",
+    "They may be even better.",
+    "The new clocks could also help find oil and gas under the ground."
+  ],
+  "questions": [
+    {
+      "question": "What did robots do after trading data was sent 15 milliseconds early?",
+      "options": [
+        "They made $28 million of trades.",
+        "They delayed GPS signals.",
+        "They built new atomic clocks.",
+        "They found oil under the ground."
+      ],
+      "answer": "They made $28 million of trades."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20150218-the-clocks-that-rule-our-world"
+}

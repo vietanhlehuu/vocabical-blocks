@@ -1,0 +1,55 @@
+{
+  "title": "The lost nuclear bombs that no one can find",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1966, at the height of the Cold War, two US military aircraft collided over Palomares, a quiet village on Spain's Mediterranean coast. Four B28 thermonuclear bombs tumbled from the sky; the lost one carried a warhead with the explosive power of 1,100,000 tons of TNT. Three were quickly recovered on land, but the fourth vanished into the sea, triggering a salvage effort that paired an 18th-century technique, Bayesian inference, with the deep-diving submarine Alvin. On March 1, 1966, Alvin spotted the weapon lying 2,850 feet (869 meters) down, shrouded in its partially opened parachute. An improvised rig of nylon rope and a metal hook grabbed it, but the parachute worked just as well underwater: it dragged until the line snapped, sinking the bomb deeper still. A month later, crews used a robotic vehicle to haul it up, then drilled into the casing because it had shifted and could not be disarmed the usual way. Since 1950, the US has logged at least 32 \"broken arrow\" accidents, and three bombs have never been found: a Mark 15 near Tybee Island, Georgia, jettisoned in 1958 after a midair collision, now buried under 5-15 feet (1.5-4.6 meters) of silt; part of a weapon stuck under more than 50 feet of mud near Goldsboro, North Carolina, from a 1961 B-52 crash; and a B-43 bomb that slid off the USS Ticonderoga in 1965, under 16,000 feet of water near Japan. No broken arrow has ever detonated its nuclear components — likely thanks in part to safety features such as separate plutonium capsules and \"one point safety.\" At Goldsboro, though, three of four safeguards failed; the Defense Secretary said a nuclear explosion was averted \"by the slightest margin of chance, literally the failure of two wires to cross.\" Finding them would be brutally hard: they carry no locator beacons. Jeffrey Lewis, of the James Martin Center for Non-proliferation Studies in California, doubts they will ever be recovered; organizations handling nuclear weapons, he says, \"are like every other human organization. They make mistakes.\" Even at Palomares, where every bomb was recovered, the land stays contaminated, and veterans filed a class action suit in 2020 over cancers they believe are linked to the clean-up. Chrome Dome's airborne alerts ended in 1968, but submarines navigate blindly by inertia — in 2018 a British one nearly hit a ferry — so the era of lost nuclear weapons may not be over.",
+  "sentences": [
+    "In 1966, at the height of the Cold War, two US military aircraft collided over Palomares, a quiet village on Spain's Mediterranean coast.",
+    "Four B28 thermonuclear bombs tumbled from the sky; the lost one carried a warhead with the explosive power of 1,100,000 tons of TNT.",
+    "Three were quickly recovered on land, but the fourth vanished into the sea, triggering a salvage effort that paired an 18th-century technique, Bayesian inference, with the deep-diving submarine Alvin.",
+    "On March 1, 1966, Alvin spotted the weapon lying 2,850 feet (869 meters) down, shrouded in its partially opened parachute.",
+    "An improvised rig of nylon rope and a metal hook grabbed it, but the parachute worked just as well underwater: it dragged until the line snapped, sinking the bomb deeper still.",
+    "A month later, crews used a robotic vehicle to haul it up, then drilled into the casing because it had shifted and could not be disarmed the usual way.",
+    "Since 1950, the US has logged at least 32 \"broken arrow\" accidents, and three bombs have never been found: a Mark 15 near Tybee Island, Georgia, jettisoned in 1958 after a midair collision, now buried under 5-15 feet (1.5-4.6 meters) of silt; part of a weapon stuck under more than 50 feet of mud near Goldsboro, North Carolina, from a 1961 B-52 crash; and a B-43 bomb that slid off the USS Ticonderoga in 1965, under 16,000 feet of water near Japan.",
+    "No broken arrow has ever detonated its nuclear components — likely thanks in part to safety features such as separate plutonium capsules and \"one point safety.\"",
+    "At Goldsboro, though, three of four safeguards failed; the Defense Secretary said a nuclear explosion was averted \"by the slightest margin of chance, literally the failure of two wires to cross.\"",
+    "Finding them would be brutally hard: they carry no locator beacons.",
+    "Jeffrey Lewis, of the James Martin Center for Non-proliferation Studies in California, doubts they will ever be recovered; organizations handling nuclear weapons, he says, \"are like every other human organization. They make mistakes.\"",
+    "Even at Palomares, where every bomb was recovered, the land stays contaminated, and veterans filed a class action suit in 2020 over cancers they believe are linked to the clean-up.",
+    "Chrome Dome's airborne alerts ended in 1968, but submarines navigate blindly by inertia — in 2018 a British one nearly hit a ferry — so the era of lost nuclear weapons may not be over."
+  ],
+  "questions": [
+    {
+      "question": "Where is one of the three missing US nuclear bombs?",
+      "options": [
+        "Near Tybee Island, Georgia",
+        "Under a bridge in Spain",
+        "In a museum in Japan",
+        "Inside a submarine in North Carolina"
+      ],
+      "answer": "Near Tybee Island, Georgia"
+    },
+    {
+      "question": "Why did the first attempt to lift the bomb from the Mediterranean Sea fail?",
+      "options": [
+        "The parachute dragged so hard that the nylon line snapped",
+        "The submarine could not dive deep enough to reach the bomb",
+        "The bomb exploded when the hook touched its casing",
+        "The search team ran out of fuel before finding the bomb"
+      ],
+      "answer": "The parachute dragged so hard that the nylon line snapped"
+    },
+    {
+      "question": "Which combination of facts best explains why the three missing bombs are unlikely to be recovered?",
+      "options": [
+        "They are in difficult underwater or muddy locations and have no locator beacons",
+        "They were destroyed during recovery attempts and their locations were forgotten",
+        "They are protected by active nuclear explosions that prevent anyone from approaching",
+        "They were all moved to secret military bases after being found by search teams"
+      ],
+      "answer": "They are in difficult underwater or muddy locations and have no locator beacons"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220804-the-lost-nuclear-bombs-that-no-one-can-find"
+}

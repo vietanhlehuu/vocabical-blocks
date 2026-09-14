@@ -1,0 +1,45 @@
+{
+  "title": "The mysterious properties of the wax in your ear",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Earwax, which doctors call cerumen, is made only in the outer part of the ear canal by one to two thousand glands, mixed together with dead skin and tiny hairs. Its main job has long been thought to be keeping the ear well oiled — early lip balms were even made from it — and it may also keep insects out. Some scientists think it works like an antibiotic. In 1980, NIH researchers Tuu-Jyi Chai and Toby C Chai collected earwax from 12 people and found it killed 99% of several bacteria strains, including H. influenzae and a strain of E. coli called K-12. A 2011 German study found similar results. But a 2000 study at La Laguna University in the Canary Islands found the opposite: earwax often helped bacteria grow instead. One clue might explain the different results. The earlier studies used dry earwax, while the 2000 study used the wet kind. Which type you have depends on a single letter on one gene, ABCC11. Today, doctors may soften hard wax with almond oil or olive oil before washing it out. In the UK, about 2.3 million people see a doctor every year for earwax problems. Doctors warn against cotton swabs, which can push wax deeper or hurt your ear. Ear candling has no support at all, and hot wax could burn your eardrum.",
+  "sentences": [
+    "Earwax, which doctors call cerumen, is made only in the outer part of the ear canal by one to two thousand glands, mixed together with dead skin and tiny hairs.",
+    "Its main job has long been thought to be keeping the ear well oiled — early lip balms were even made from it — and it may also keep insects out.",
+    "Some scientists think it works like an antibiotic.",
+    "In 1980, NIH researchers Tuu-Jyi Chai and Toby C Chai collected earwax from 12 people and found it killed 99% of several bacteria strains, including H. influenzae and a strain of E. coli called K-12.",
+    "A 2011 German study found similar results.",
+    "But a 2000 study at La Laguna University in the Canary Islands found the opposite: earwax often helped bacteria grow instead.",
+    "One clue might explain the different results.",
+    "The earlier studies used dry earwax, while the 2000 study used the wet kind.",
+    "Which type you have depends on a single letter on one gene, ABCC11.",
+    "Today, doctors may soften hard wax with almond oil or olive oil before washing it out.",
+    "In the UK, about 2.3 million people see a doctor every year for earwax problems.",
+    "Doctors warn against cotton swabs, which can push wax deeper or hurt your ear.",
+    "Ear candling has no support at all, and hot wax could burn your eardrum."
+  ],
+  "questions": [
+    {
+      "question": "What is the main job of earwax?",
+      "options": [
+        "To keep the ear from getting too dry",
+        "To make the ear produce more bacteria",
+        "To pull hard wax out of the ear",
+        "To improve the sense of smell"
+      ],
+      "answer": "To keep the ear from getting too dry"
+    },
+    {
+      "question": "Why might some studies have found that earwax kills bacteria while another study found that it helps bacteria grow?",
+      "options": [
+        "The studies used different types of earwax: dry wax in the earlier studies and wet wax in the later study.",
+        "The studies tested earwax from people of different ages, and only older people have protective earwax.",
+        "The later study used cotton swabs, which changed the earwax into a harmful substance.",
+        "The earlier studies measured insects, while the later study measured bacteria."
+      ],
+      "answer": "The studies used different types of earwax: dry wax in the earlier studies and wet wax in the later study."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20160429-the-mysterious-properties-of-the-wax-in-your-ear"
+}

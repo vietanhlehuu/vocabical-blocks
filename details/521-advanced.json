@@ -1,0 +1,53 @@
+{
+  "title": "The new shark species emerging from the deep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "By the mid-1980s, science had settled on around 360 shark species, but that number has since jumped by nearly 40% — there are now more than 500 known species, with no sign of the discoveries slowing. This wave rivals past golden ages of exploration, and it draws as much on museum archives as on deep-ocean surveys. The tale of Apristurus ovicorrugatus, a new demon catshark, began in 1989 with ridged egg cases, or \"mermaid's purses,\" found off the Rowley Shoals in the East Timor Sea. The puzzle sat for more than 30 years until Will White at Australia's CSIRO and his colleagues realized that specimens sent to them in the 1980s came from the same survey, location, and day. Matching those eggs to a pregnant catshark caught at depths between 410m and 504m cracked the case — \"It took us, like, two days to work it out,\" White says — and the species appeared in the Journal of Fish Biology in April 2023. It is thought to dwell around 700m beneath the surface, laying ridged eggs over coral where sunlight can't penetrate; these catsharks are so elusive that researchers resort to comparing liver shapes and digestive tracts. Elsewhere, Simon Weigmann of the Elasmobranch Research Laboratory in Hamburg helped identify two new saw sharks off southeastern Africa — found only because Madagascan fishermen preserved the toothed rostra, and later because Andrew Temple reported another off Zanzibar that might even be a second new species. These sharks carry six gill slits rather than the usual five, an evolutionary echo of far older lineages. Weigmann is careful about what remains uncertain: the Zanzibar shark was caught less than 30m from the surface, but \"we do not know\" where it spends the day, which could make it more vulnerable to commercial fishing. He points to the blue skate as a cautionary example: once two species were recognized under one name, its collapsed populations' fisheries statistics became unusable. And bigger finds may await — three glowing deep-sea sharks were discovered in 2021, one reaching up to 1.8m, while the roughly 15-foot (4.5m) megamouth surfaced less than 50 years ago.",
+  "sentences": [
+    "By the mid-1980s, science had settled on around 360 shark species, but that number has since jumped by nearly 40% — there are now more than 500 known species, with no sign of the discoveries slowing.",
+    "This wave rivals past golden ages of exploration, and it draws as much on museum archives as on deep-ocean surveys.",
+    "The tale of Apristurus ovicorrugatus, a new demon catshark, began in 1989 with ridged egg cases, or \"mermaid's purses,\" found off the Rowley Shoals in the East Timor Sea.",
+    "The puzzle sat for more than 30 years until Will White at Australia's CSIRO and his colleagues realized that specimens sent to them in the 1980s came from the same survey, location, and day.",
+    "Matching those eggs to a pregnant catshark caught at depths between 410m and 504m cracked the case — \"It took us, like, two days to work it out,\" White says — and the species appeared in the Journal of Fish Biology in April 2023.",
+    "It is thought to dwell around 700m beneath the surface, laying ridged eggs over coral where sunlight can't penetrate; these catsharks are so elusive that researchers resort to comparing liver shapes and digestive tracts.",
+    "Elsewhere, Simon Weigmann of the Elasmobranch Research Laboratory in Hamburg helped identify two new saw sharks off southeastern Africa — found only because Madagascan fishermen preserved the toothed rostra, and later because Andrew Temple reported another off Zanzibar that might even be a second new species.",
+    "These sharks carry six gill slits rather than the usual five, an evolutionary echo of far older lineages.",
+    "Weigmann is careful about what remains uncertain: the Zanzibar shark was caught less than 30m from the surface, but \"we do not know\" where it spends the day, which could make it more vulnerable to commercial fishing.",
+    "He points to the blue skate as a cautionary example: once two species were recognized under one name, its collapsed populations' fisheries statistics became unusable.",
+    "And bigger finds may await — three glowing deep-sea sharks were discovered in 2021, one reaching up to 1.8m, while the roughly 15-foot (4.5m) megamouth surfaced less than 50 years ago."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists discover after studying the strange eggs?",
+      "options": [
+        "A brand-new shark",
+        "A new kind of whale",
+        "An old type of fish",
+        "A deep-sea plant"
+      ],
+      "answer": "A brand-new shark"
+    },
+    {
+      "question": "How did researchers at CSIRO finally connect the strange egg cases to the new shark species?",
+      "options": [
+        "They matched the ridged egg case to an embryo inside a pregnant catshark from their collection.",
+        "They watched the new shark lay eggs in shallow water.",
+        "They compared the eggs with fossils found in Africa.",
+        "They asked local fishermen to identify the adult shark."
+      ],
+      "answer": "They matched the ridged egg case to an embryo inside a pregnant catshark from their collection."
+    },
+    {
+      "question": "Why did Weigmann say that not knowing where the Zanzibar saw shark spends the day could be important?",
+      "options": [
+        "It may make the shark more vulnerable to commercial fishing.",
+        "It proves that the shark lives only in deep water.",
+        "It shows that the shark cannot survive near coral.",
+        "It means the shark is probably the same species as the blue skate."
+      ],
+      "answer": "It may make the shark more vulnerable to commercial fishing."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230711-why-we-keep-discovering-new-species-of-sharks"
+}

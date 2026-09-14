@@ -1,0 +1,50 @@
+{
+  "title": "Driving one of the world's largest vehicles",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Before Nasa's Space Launch System rocket lifts off on a 384,400 km voyage around the Moon, it has to travel seven kilometers from the assembly building to the launch pad — a journey that will take at least seven hours aboard one of the largest land vehicles ever constructed. The two crawler-transporters at Kennedy Space Center date from 1965, when they hauled the Saturn 5 rockets; they were adapted for the Space Shuttle in the seventies, and one has now been refurbished to handle the 98-meter-tall, multi-billion-dollar SLS. The fundamentals haven't changed: 2,700 tons of tracked steel, twin treads of 57 shoes in each corner, and a system of sensors and jacks keeping the platform level as its weight crushes and pulverizes the rock roadway. Driver Bob Myers, who took the controls in 1982, jokes that the crawlers were \"made with a slide rule,\" but he takes obvious pride in the work. The controls are surprisingly simple — a six-inch steering wheel, a speed dial, a brake pedal — yet the machine can dock within half an inch and creep an eighth of an inch on command. Project manager John Giles admits the responsibility is nerve-wracking at first, but the safety net is layered: drivers and back-up drivers, observers and back-up observers. Before the real thing, the strengthened crawler will be tested with concrete beams weighing as much as the rocket. After fifty years and some 3,000 kilometers of service, Nasa expects the machines to keep working for at least three more decades.",
+  "sentences": [
+    "Before Nasa's Space Launch System rocket lifts off on a 384,400 km voyage around the Moon, it has to travel seven kilometers from the assembly building to the launch pad — a journey that will take at least seven hours aboard one of the largest land vehicles ever constructed.",
+    "The two crawler-transporters at Kennedy Space Center date from 1965, when they hauled the Saturn 5 rockets; they were adapted for the Space Shuttle in the seventies, and one has now been refurbished to handle the 98-meter-tall, multi-billion-dollar SLS.",
+    "The fundamentals haven't changed: 2,700 tons of tracked steel, twin treads of 57 shoes in each corner, and a system of sensors and jacks keeping the platform level as its weight crushes and pulverizes the rock roadway.",
+    "Driver Bob Myers, who took the controls in 1982, jokes that the crawlers were \"made with a slide rule,\" but he takes obvious pride in the work.",
+    "The controls are surprisingly simple — a six-inch steering wheel, a speed dial, a brake pedal — yet the machine can dock within half an inch and creep an eighth of an inch on command.",
+    "Project manager John Giles admits the responsibility is nerve-wracking at first, but the safety net is layered: drivers and back-up drivers, observers and back-up observers.",
+    "Before the real thing, the strengthened crawler will be tested with concrete beams weighing as much as the rocket.",
+    "After fifty years and some 3,000 kilometers of service, Nasa expects the machines to keep working for at least three more decades."
+  ],
+  "questions": [
+    {
+      "question": "What machine carries the SLS rocket to the launch pad?",
+      "options": [
+        "A crawler",
+        "An airplane",
+        "A train",
+        "A ship"
+      ],
+      "answer": "A crawler"
+    },
+    {
+      "question": "Why does the crawler need at least seven hours to travel only seven kilometers to the launch pad?",
+      "options": [
+        "Because the launch pad is difficult to find",
+        "Because the crawler moves at less than one mile an hour",
+        "Because the rocket must stop for repairs every kilometer",
+        "Because the trip is longer than seven kilometers"
+      ],
+      "answer": "Because the crawler moves at less than one mile an hour"
+    },
+    {
+      "question": "What does the crawler's simple control system, together with its safety procedures, suggest about operating this machine?",
+      "options": [
+        "Simple controls make the machine easy to operate without special training or backup staff",
+        "The machine's age means that modern testing and safety procedures are no longer needed",
+        "Although the controls are simple, operating the machine requires precision, careful coordination, and layered safety measures",
+        "The machine can move quickly because its operators have very little responsibility"
+      ],
+      "answer": "Although the controls are simple, operating the machine requires precision, careful coordination, and layered safety measures"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180719-what-its-like-to-drive-nasas-giant-rocket-mover"
+}

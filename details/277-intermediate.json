@@ -1,0 +1,45 @@
+{
+  "title": "Pathfinder 1: The airship that could usher in a new age",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Pathfinder 1, an airship paid for by Google co-founder Sergey Brin, flew outside without ropes for the first time in October 2024 at Nasa's Moffett Field in California. It was the first rigid airship of that size to fly since the 1930s. Rigid airships have a metal frame and were popular between the world wars, but the Hindenburg crash in 1937, which killed 36 people, ended the era. The last giant rigid airship, the Graf Zeppelin II, flew for the final time in August 1939. LTA Research, Brin's company, took its time. Engineers used modern materials like carbon fiber and titanium, and they chose helium instead of flammable hydrogen. Helium is safer but gives less lift and is expensive. Pathfinder 1 is a proof-of-concept, not a copy of old airships. LTA wants to learn how to mass-produce large airships, and it plans to build production models in Akron, Ohio. Experts are hopeful. Alan Shrimpton, editor of the Airship Journal, says the flight gives confidence to the whole airship industry, which has struggled to find investors. But he warns that a crash would be a serious setback. Author John Geoghegan doubts there is a strong business case for big airships yet.",
+  "sentences": [
+    "Pathfinder 1, an airship paid for by Google co-founder Sergey Brin, flew outside without ropes for the first time in October 2024 at Nasa's Moffett Field in California.",
+    "It was the first rigid airship of that size to fly since the 1930s.",
+    "Rigid airships have a metal frame and were popular between the world wars, but the Hindenburg crash in 1937, which killed 36 people, ended the era.",
+    "The last giant rigid airship, the Graf Zeppelin II, flew for the final time in August 1939.",
+    "LTA Research, Brin's company, took its time.",
+    "Engineers used modern materials like carbon fiber and titanium, and they chose helium instead of flammable hydrogen.",
+    "Helium is safer but gives less lift and is expensive.",
+    "Pathfinder 1 is a proof-of-concept, not a copy of old airships.",
+    "LTA wants to learn how to mass-produce large airships, and it plans to build production models in Akron, Ohio.",
+    "Experts are hopeful.",
+    "Alan Shrimpton, editor of the Airship Journal, says the flight gives confidence to the whole airship industry, which has struggled to find investors.",
+    "But he warns that a crash would be a serious setback.",
+    "Author John Geoghegan doubts there is a strong business case for big airships yet."
+  ],
+  "questions": [
+    {
+      "question": "What gas does Pathfinder 1 use?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "answer": "Helium"
+    },
+    {
+      "question": "Why did the engineers choose helium instead of hydrogen for Pathfinder 1?",
+      "options": [
+        "Because helium is safer, even though it provides less lift and costs more.",
+        "Because hydrogen is safer and provides more lift.",
+        "Because helium was cheaper and easier to obtain than hydrogen.",
+        "Because the engineers wanted to copy the gas system of old airships."
+      ],
+      "answer": "Because helium is safer, even though it provides less lift and costs more."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250214-pathfinder-1-the-airship-that-could-usher-in-a-new-age"
+}

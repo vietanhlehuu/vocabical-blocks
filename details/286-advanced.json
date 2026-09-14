@@ -1,0 +1,52 @@
+{
+  "title": "How wildlife survives after wildfires",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Although images of animals fleeing flames dominate headlines, researchers consistently find that wildlife rarely dies in the fire itself — a review of 31 studies published between 1984 and 2020 found that 65% reported no direct fatalities. The real danger is the aftermath: without food, water, or shelter, displaced animals drift toward urban areas and into conflict with people. And fire isn't intrinsically harmful to biodiversity. Morgan Tingley of UCLA stresses that many ecosystems evolved with it: echidnas ride out Australian bushfires in torpor, giant sequoias require intense heat to release seeds, and pollinators flourish after moderate fires open gaps in the forest canopy. The black-backed woodpecker, the archetypal \"post-fire specialist,\" feeds on insects in dead trees and excavates nest hollows that later shelter seed-dispersing birds and pest-controlling species — an example of what scientists call pyrodiversity. Yet climate change is supercharging fires. UCLA researchers estimated climate change may have contributed a quarter of the extreme fuel moisture deficit behind the January 2025 Los Angeles fires, which are predicted to cost over $135bn (£109.7bn), while World Weather Attribution found warming made those hot, dry conditions about 35% more likely. Invasive grasses like buffelgrass, which fueled Arizona's 2020 Bighorn Fire, and decades of fire suppression compound the problem. Proposed remedies come with caveats: artificial shelters built in three Australian habitats failed to boost small-animal abundance, researcher Darcy Watchorn warns they can become \"ecological traps,\" and Claire Foster calls ecosystem engineers unlikely to be a silver bullet. Tingley instead advocates vastly expanding prescribed burning, echoing Indigenous land management, arguing that bringing controlled fire back would restore biodiversity.",
+  "sentences": [
+    "Although images of animals fleeing flames dominate headlines, researchers consistently find that wildlife rarely dies in the fire itself — a review of 31 studies published between 1984 and 2020 found that 65% reported no direct fatalities.",
+    "The real danger is the aftermath: without food, water, or shelter, displaced animals drift toward urban areas and into conflict with people.",
+    "And fire isn't intrinsically harmful to biodiversity.",
+    "Morgan Tingley of UCLA stresses that many ecosystems evolved with it: echidnas ride out Australian bushfires in torpor, giant sequoias require intense heat to release seeds, and pollinators flourish after moderate fires open gaps in the forest canopy.",
+    "The black-backed woodpecker, the archetypal \"post-fire specialist,\" feeds on insects in dead trees and excavates nest hollows that later shelter seed-dispersing birds and pest-controlling species — an example of what scientists call pyrodiversity.",
+    "Yet climate change is supercharging fires.",
+    "UCLA researchers estimated climate change may have contributed a quarter of the extreme fuel moisture deficit behind the January 2025 Los Angeles fires, which are predicted to cost over $135bn (£109.7bn), while World Weather Attribution found warming made those hot, dry conditions about 35% more likely.",
+    "Invasive grasses like buffelgrass, which fueled Arizona's 2020 Bighorn Fire, and decades of fire suppression compound the problem.",
+    "Proposed remedies come with caveats: artificial shelters built in three Australian habitats failed to boost small-animal abundance, researcher Darcy Watchorn warns they can become \"ecological traps,\" and Claire Foster calls ecosystem engineers unlikely to be a silver bullet.",
+    "Tingley instead advocates vastly expanding prescribed burning, echoing Indigenous land management, arguing that bringing controlled fire back would restore biodiversity."
+  ],
+  "questions": [
+    {
+      "question": "According to the summary, when is the hardest time for animals after a wildfire?",
+      "options": [
+        "While the fire is burning",
+        "Just before the fire starts",
+        "After the fire, when food, water, and shelter are scarce",
+        "Only many years after the fire"
+      ],
+      "answer": "After the fire, when food, water, and shelter are scarce"
+    },
+    {
+      "question": "Why can the black-backed woodpecker help burned forests recover?",
+      "options": [
+        "It carries water to the burned trees",
+        "It eats insects in dead trees and makes holes that shelter other animals",
+        "It prevents all fires from spreading",
+        "It moves burned trees to safer forests"
+      ],
+      "answer": "It eats insects in dead trees and makes holes that shelter other animals"
+    },
+    {
+      "question": "What does the advanced summary suggest about the best broad response to wildfire-related biodiversity loss?",
+      "options": [
+        "Rely mainly on artificial shelters, because they consistently increase small-animal populations",
+        "Expand prescribed burning, because controlled fire can restore biodiversity, while artificial shelters may become ecological traps",
+        "Stop all fires completely, because fire is intrinsically harmful to every ecosystem",
+        "Focus only on rescuing animals during flames, because the aftermath causes few ecological problems"
+      ],
+      "answer": "Expand prescribed burning, because controlled fire can restore biodiversity, while artificial shelters may become ecological traps"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250128-how-wildlife-survives-after-wildfires"
+}

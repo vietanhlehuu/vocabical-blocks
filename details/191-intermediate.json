@@ -1,0 +1,41 @@
+{
+  "title": "YouTube secretly used AI to edit people's videos. The results could bend reality",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In recent months, YouTube has quietly used AI to change some people's videos without asking permission or telling them. Rick Beato, who runs a music channel with over five million subscribers and nearly 2,000 videos, noticed his hair looked strange and his skin seemed different. His friend Rhett Shull found similar problems and made a video about it that got over 500,000 views. Complaints on social media go back to at least June. YouTube finally confirmed it was running an experiment on select Shorts, using what it calls \"traditional machine learning\" to unblur and sharpen clips during processing. The company would not say if users will get a choice. Expert Samuel Woolley of the University of Pittsburgh argues that \"machine learning\" is just a subfield of AI, and says the wording hides what is really happening. He worries that editing content without consent could make people trust online media even less. Still, Beato himself isn't bothered: \"YouTube changed my life,\" he says.",
+  "sentences": [
+    "In recent months, YouTube has quietly used AI to change some people's videos without asking permission or telling them.",
+    "Rick Beato, who runs a music channel with over five million subscribers and nearly 2,000 videos, noticed his hair looked strange and his skin seemed different.",
+    "His friend Rhett Shull found similar problems and made a video about it that got over 500,000 views.",
+    "Complaints on social media go back to at least June.",
+    "YouTube finally confirmed it was running an experiment on select Shorts, using what it calls \"traditional machine learning\" to unblur and sharpen clips during processing.",
+    "The company would not say if users will get a choice.",
+    "Expert Samuel Woolley of the University of Pittsburgh argues that \"machine learning\" is just a subfield of AI, and says the wording hides what is really happening.",
+    "He worries that editing content without consent could make people trust online media even less.",
+    "Still, Beato himself isn't bothered: \"YouTube changed my life,\" he says."
+  ],
+  "questions": [
+    {
+      "question": "What did YouTube say it was testing AI on?",
+      "options": [
+        "All videos on the platform",
+        "Some Shorts",
+        "Only music channels",
+        "Users' profile pictures"
+      ],
+      "answer": "Some Shorts"
+    },
+    {
+      "question": "Why does Samuel Woolley say the phrase \"machine learning\" hides what YouTube is really doing?",
+      "options": [
+        "Because machine learning is a subfield of AI, so the phrase hides what is happening.",
+        "Because machine learning means that every video is edited by a human employee.",
+        "Because machine learning is used only for users' profile pictures.",
+        "Because machine learning prevents YouTube from processing Shorts."
+      ],
+      "answer": "Because machine learning is a subfield of AI, so the phrase hides what is happening."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250822-youtube-is-using-ai-to-edit-videos-without-permission"
+}

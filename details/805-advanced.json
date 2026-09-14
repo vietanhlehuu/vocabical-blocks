@@ -1,0 +1,50 @@
+{
+  "title": "Coronavirus: What can we learn from the Spanish flu?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the aftermath of World War One, which had already claimed some 20 million lives, the world faced something worse: the Spanish flu, thought to have begun in cramped army training camps on the Western Front, where unsanitary trenches helped it incubate. By the time it burned out, somewhere between 50 million and 100 million people were dead — and no pandemic since, despite at least three serious flu outbreaks, has matched its reach. The parallels with Covid-19 are instructive but limited. Both diseases often kill through pneumonia, which sets in once the immune system has been weakened by fighting the virus, and both hit older people and those with compromised immune systems hardest — though Covid-19's death rate remains many times lower than Spanish flu's. The differences are striking too: Spanish flu was unusual in killing the young and healthy, overwhelming their immune systems with a cytokine storm that flooded the lungs with fluid; older people may have been protected because they'd survived a similar strain that spread in the 1830s. With the new coronavirus, deaths have been highest among those over 80. Geography mattered less than you might expect a century ago: although air travel was in its infancy and the virus moved by rail and steamer, few places escaped — yet a community on Alaska's Bristol Bay stayed almost unscathed by closing schools, banning gatherings, and cutting off road access, a low-tech forerunner of the restrictions later imposed in China's Hubei province and northern Italy. Perhaps the flu's most lasting legacy is public health itself: having watched pandemics spread faster than before, governments across the developed world built systems designed to mobilize resources as if at war — quarantining those showing symptoms, separating minor from serious illness, and limiting movement so the disease would burn out.",
+  "sentences": [
+    "In the aftermath of World War One, which had already claimed some 20 million lives, the world faced something worse: the Spanish flu, thought to have begun in cramped army training camps on the Western Front, where unsanitary trenches helped it incubate.",
+    "By the time it burned out, somewhere between 50 million and 100 million people were dead — and no pandemic since, despite at least three serious flu outbreaks, has matched its reach.",
+    "The parallels with Covid-19 are instructive but limited.",
+    "Both diseases often kill through pneumonia, which sets in once the immune system has been weakened by fighting the virus, and both hit older people and those with compromised immune systems hardest — though Covid-19's death rate remains many times lower than Spanish flu's.",
+    "The differences are striking too: Spanish flu was unusual in killing the young and healthy, overwhelming their immune systems with a cytokine storm that flooded the lungs with fluid; older people may have been protected because they'd survived a similar strain that spread in the 1830s.",
+    "With the new coronavirus, deaths have been highest among those over 80.",
+    "Geography mattered less than you might expect a century ago: although air travel was in its infancy and the virus moved by rail and steamer, few places escaped — yet a community on Alaska's Bristol Bay stayed almost unscathed by closing schools, banning gatherings, and cutting off road access, a low-tech forerunner of the restrictions later imposed in China's Hubei province and northern Italy.",
+    "Perhaps the flu's most lasting legacy is public health itself: having watched pandemics spread faster than before, governments across the developed world built systems designed to mobilize resources as if at war — quarantining those showing symptoms, separating minor from serious illness, and limiting movement so the disease would burn out."
+  ],
+  "questions": [
+    {
+      "question": "What did one village in Alaska do during the Spanish flu?",
+      "options": [
+        "It closed schools, stopped public meetings, and blocked the main road.",
+        "It opened schools and held more public meetings.",
+        "It sent all its people to another village.",
+        "It built a new hospital for every family."
+      ],
+      "answer": "It closed schools, stopped public meetings, and blocked the main road."
+    },
+    {
+      "question": "Why did the Spanish flu pandemic push governments to build public health systems?",
+      "options": [
+        "They wanted to treat every patient separately in smaller hospitals.",
+        "They believed fast-moving diseases could be stopped by treating soldiers only.",
+        "They saw that treating people one by one could not stop a disease that spread quickly.",
+        "They wanted to make travel between countries easier during future pandemics."
+      ],
+      "answer": "They saw that treating people one by one could not stop a disease that spread quickly."
+    },
+    {
+      "question": "According to the advanced summary, which statement best captures the comparison between Spanish flu and Covid-19?",
+      "options": [
+        "Both diseases often caused death through pneumonia, but Spanish flu was much deadlier and unusually killed many young, healthy people.",
+        "Both diseases mainly killed young, healthy people, and their death rates were about the same.",
+        "Covid-19 was deadlier than Spanish flu because it affected older people more severely.",
+        "Neither disease was strongly connected with the immune system or pneumonia."
+      ],
+      "answer": "Both diseases often caused death through pneumonia, but Spanish flu was much deadlier and unusually killed many young, healthy people."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200302-coronavirus-what-can-we-learn-from-the-spanish-flu"
+}

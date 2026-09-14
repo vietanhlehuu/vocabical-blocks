@@ -1,0 +1,36 @@
+{
+  "title": "The satellites using radar to peer at Earth in minute detail",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Clouds cover about two-thirds of the world at any one time. Normal satellites cannot see through them. But a technology called synthetic aperture radar (SAR) can. It can see the ground at night and through clouds. Companies like Iceye and Capella Space now build small radar satellites. In 2022, SAR showed the Russian invasion of Ukraine. The next year, it tracked wildfires in Hawaii. It also showed damage to the Baltimore Francis Scott Key Bridge. Scientists also use it in California. They watch a big water canal there. They also look for oil spills after hurricanes. The images are hard to read, so people need training to use them. Experts say this technology helps people act faster. One scientist says it is going to save lives.",
+  "sentences": [
+    "Clouds cover about two-thirds of the world at any one time.",
+    "Normal satellites cannot see through them.",
+    "But a technology called synthetic aperture radar (SAR) can.",
+    "It can see the ground at night and through clouds.",
+    "Companies like Iceye and Capella Space now build small radar satellites.",
+    "In 2022, SAR showed the Russian invasion of Ukraine.",
+    "The next year, it tracked wildfires in Hawaii.",
+    "It also showed damage to the Baltimore Francis Scott Key Bridge.",
+    "Scientists also use it in California.",
+    "They watch a big water canal there.",
+    "They also look for oil spills after hurricanes.",
+    "The images are hard to read, so people need training to use them.",
+    "Experts say this technology helps people act faster.",
+    "One scientist says it is going to save lives."
+  ],
+  "questions": [
+    {
+      "question": "In what conditions can synthetic aperture radar see the ground?",
+      "options": [
+        "Through clouds and at night",
+        "Only clear skies",
+        "Oceans and mountains",
+        "Buildings and roads"
+      ],
+      "answer": "Through clouds and at night"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240524-the-satellites-using-radar-to-peer-at-earth-in-minute-detail"
+}

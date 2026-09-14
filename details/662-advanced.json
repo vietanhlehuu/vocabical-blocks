@@ -1,0 +1,55 @@
+{
+  "title": "Is the UK poised to return to space launches?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The UK could regain the ability to launch spacecraft into orbit as early as summer 2022. On 24 May 2021, the government announced a network of comparatively modest spaceports across Great Britain — nothing on the scale of Kennedy Space Center. \"We're not building Cape Canaveral,\" stresses Scott Hammond of Shetland Space Centre. The largest rocket will stand about 30m (100ft) tall, a \"real minnow\" by Florida standards, and every site will focus on small satellites, for which demand \"far outstrips supply,\" according to Mick O'Connor of Prestwick Spaceport. The UK has been here before, sort of: in the late 1960s it launched Black Arrow rockets from Woomera, Australia, only to cancel the program after its first launch — Melissa Thorpe of Spaceport Cornwall notes it remains the only nation to build a launch capability and then scrap it. The economics have shifted since then. Geostationary satellites favor equatorial launches, where the Earth's spin adds free velocity — about 1,400ft-per-second at the Equator versus roughly 800ft-per-second in Scotland. But modern commercial satellites crowd low Earth orbits, from 200 to 2,000km up, and many fly polar paths where a lower spin rate is actually an advantage rather than an impediment. Northern sites such as Shetland and the north coast will offer vertical launches with minimal risk to population centers; western and southern airports will handle horizontal launches, with rockets carried to 10km strapped under a Boeing 747's wing before release. Ground launches bring their own engineering puzzles — jet efflux managed with metal stools set over water that turns the blast into steam, thin-skinned rockets vulnerable to atmospheric static — while balloon launches and space planes like Dream Chaser point further ahead. Prestwick even sketches a technology roadmap toward in-orbit services by 2030, with craft potentially reaching the other side of the planet in 90 minutes. Yet Nick Howes of BMT cautions that horizontal launch costs can run higher than SpaceX achieves with full reusability. The Scottish Environment Protection Agency has flagged concerns that peat at Unst could dry out and leach stored carbon, and noise worries persist, though a judge recently dismissed objections to the Sutherland site.",
+  "sentences": [
+    "The UK could regain the ability to launch spacecraft into orbit as early as summer 2022.",
+    "On 24 May 2021, the government announced a network of comparatively modest spaceports across Great Britain — nothing on the scale of Kennedy Space Center.",
+    "\"We're not building Cape Canaveral,\" stresses Scott Hammond of Shetland Space Centre.",
+    "The largest rocket will stand about 30m (100ft) tall, a \"real minnow\" by Florida standards, and every site will focus on small satellites, for which demand \"far outstrips supply,\" according to Mick O'Connor of Prestwick Spaceport.",
+    "The UK has been here before, sort of: in the late 1960s it launched Black Arrow rockets from Woomera, Australia, only to cancel the program after its first launch — Melissa Thorpe of Spaceport Cornwall notes it remains the only nation to build a launch capability and then scrap it.",
+    "The economics have shifted since then.",
+    "Geostationary satellites favor equatorial launches, where the Earth's spin adds free velocity — about 1,400ft-per-second at the Equator versus roughly 800ft-per-second in Scotland.",
+    "But modern commercial satellites crowd low Earth orbits, from 200 to 2,000km up, and many fly polar paths where a lower spin rate is actually an advantage rather than an impediment.",
+    "Northern sites such as Shetland and the north coast will offer vertical launches with minimal risk to population centers; western and southern airports will handle horizontal launches, with rockets carried to 10km strapped under a Boeing 747's wing before release.",
+    "Ground launches bring their own engineering puzzles — jet efflux managed with metal stools set over water that turns the blast into steam, thin-skinned rockets vulnerable to atmospheric static — while balloon launches and space planes like Dream Chaser point further ahead.",
+    "Prestwick even sketches a technology roadmap toward in-orbit services by 2030, with craft potentially reaching the other side of the planet in 90 minutes.",
+    "Yet Nick Howes of BMT cautions that horizontal launch costs can run higher than SpaceX achieves with full reusability.",
+    "The Scottish Environment Protection Agency has flagged concerns that peat at Unst could dry out and leach stored carbon, and noise worries persist, though a judge recently dismissed objections to the Sutherland site."
+  ],
+  "questions": [
+    {
+      "question": "What will the rockets carry?",
+      "options": [
+        "small spaceports",
+        "small satellites",
+        "planes",
+        "Black Arrow rockets"
+      ],
+      "answer": "small satellites"
+    },
+    {
+      "question": "Why does launching from Scotland help make north-to-south polar orbits easier to reach?",
+      "options": [
+        "Scotland is closer to the Equator than most launch sites.",
+        "Scotland has the longest runways in Great Britain.",
+        "Scotland's slower spin rate makes these orbits easier to reach.",
+        "Scotland's northern sites can launch every rocket vertically."
+      ],
+      "answer": "Scotland's slower spin rate makes these orbits easier to reach."
+    },
+    {
+      "question": "What best explains why the UK's new launch plans may fit modern commercial satellite needs better than its earlier programme?",
+      "options": [
+        "Many modern commercial satellites use low Earth or polar orbits, for which Scotland's lower spin rate can be an advantage.",
+        "Modern satellites are much larger, so the new spaceports will copy the scale of Kennedy Space Center.",
+        "The earlier programme was canceled because Black Arrow rockets could not launch from Australia.",
+        "Modern commercial satellites mainly use geostationary orbits, which always require launches from Scotland."
+      ],
+      "answer": "Many modern commercial satellites use low Earth or polar orbits, for which Scotland's lower spin rate can be an advantage."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220106-is-the-uk-poised-to-return-to-space-launches"
+}

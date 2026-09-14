@@ -1,0 +1,43 @@
+{
+  "title": "Brewed from old bread crusts, the world's oldest beer recipe is experiencing a revival",
+  "introduction": null,
+  "language": "en",
+  "main_content": "About 4,000 to 6,000 years ago, the Sumerians of Mesopotamia - in what is now southern Iraq - brewed a thick beer made partly from twice-baked barley bread. Their recipe survives as a poem on a clay tablet honoring Ninkasi, the goddess of beer. In 2016, environmental campaigner Tristram Stuart and sustainability expert Louisa Ziane revived it, founding Toast Brewing in London after seeing how much bread gets wasted. Globally, an estimated 900,000 tons of manufactured bread ends up in the trash each year - 24 million slices a day. Stuart got the idea after visiting a sandwich factory in 2013, where a dumpster held an estimated 13,000 thrown-away slices, and after tasting a bread-based beer at the Brussels Beer Project in Belgium. Toast replaces 25% of its grain with surplus bread, which also cuts 25% of the carbon, water, and land needed to grow that grain. Between 2016 and 2022, the company says this avoided 61 tons of CO2e. The result is a carbon footprint of 604g per liter, below a UK average of around 700g and a US average of 900g. There are limits, though. Packaging accounts for as much as 56% of Toast's footprint, so it's switching from glass bottles to cans, which it says halves packaging emissions. And expert Stefan Schaltegger cautions that feeding waste bread to people might cut even more CO2 than brewing with it.",
+  "sentences": [
+    "About 4,000 to 6,000 years ago, the Sumerians of Mesopotamia - in what is now southern Iraq - brewed a thick beer made partly from twice-baked barley bread.",
+    "Their recipe survives as a poem on a clay tablet honoring Ninkasi, the goddess of beer.",
+    "In 2016, environmental campaigner Tristram Stuart and sustainability expert Louisa Ziane revived it, founding Toast Brewing in London after seeing how much bread gets wasted.",
+    "Globally, an estimated 900,000 tons of manufactured bread ends up in the trash each year - 24 million slices a day.",
+    "Stuart got the idea after visiting a sandwich factory in 2013, where a dumpster held an estimated 13,000 thrown-away slices, and after tasting a bread-based beer at the Brussels Beer Project in Belgium.",
+    "Toast replaces 25% of its grain with surplus bread, which also cuts 25% of the carbon, water, and land needed to grow that grain.",
+    "Between 2016 and 2022, the company says this avoided 61 tons of CO2e.",
+    "The result is a carbon footprint of 604g per liter, below a UK average of around 700g and a US average of 900g.",
+    "There are limits, though.",
+    "Packaging accounts for as much as 56% of Toast's footprint, so it's switching from glass bottles to cans, which it says halves packaging emissions.",
+    "And expert Stefan Schaltegger cautions that feeding waste bread to people might cut even more CO2 than brewing with it."
+  ],
+  "questions": [
+    {
+      "question": "What did the Sumerians use to make beer?",
+      "options": [
+        "Bread",
+        "Grapes",
+        "Rice",
+        "Potatoes"
+      ],
+      "answer": "Bread"
+    },
+    {
+      "question": "Why does Toast Brewing replace 25% of its grain with surplus bread?",
+      "options": [
+        "It reduces the carbon, water, and land needed to grow that grain by 25%.",
+        "It makes the beer taste exactly like twice-baked barley beer.",
+        "It allows the company to stop using cans and glass bottles.",
+        "It increases the amount of grain used in every liter of beer."
+      ],
+      "answer": "It reduces the carbon, water, and land needed to grow that grain by 25%."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240412-the-ancient-sustainable-beer-recipe-made-using-bread"
+}

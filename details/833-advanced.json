@@ -1,0 +1,57 @@
+{
+  "title": "The desert soil that could save lives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Chile's Atacama Desert, long written off as a dead zone, is turning out to be a promising hunting ground for new antibiotics. Its hyper-arid core is thought to have seen virtually no rainfall for millions of years, and parts were once considered beyond the dry limit for life. So when Newcastle University microbiologist Michael Goodfellow received a soil sample from there in 2008, he admits nobody expected him to isolate anything. Instead, he grew a diverse population of bacteria, starting a decade of research into the desert's microbial life. The standout finds were actinobacteria, spore-producing microbes famous for secreting secondary metabolites — chemicals they use to fend off rival organisms. That family has a storied history: a compound from streptomyces, isolated by scientists at Rutgers University in 1944, became the first antibiotic treatment for tuberculosis. A 2018 review counted 46 new molecules from Atacama strains so far, many showing antibiotic, antiviral or anticancer properties, though Goodfellow cautions there are no solid drug leads yet. The stakes are high. Superbugs are already thought to cause hundreds of thousands of deaths worldwide each year, and the World Health Organization describes them as one of the biggest threats to global health, food security and development. Making things worse, the pipeline for developing new antibiotics slowed to a trickle at the end of the 20th century. Natural product chemist Marcel Jaspars of the University of Aberdeen argues for bioprospecting, noting that 70% to 75% of all antibiotics come from nature. Extreme environments look especially rich: barophilic bacteria brought back from the Mariana Trench in 1998 thrive at pressures 700 times greater than those at the surface, Antarctica's dry valleys hold more actinobacterial diversity than once believed, and deep-sea exploration produced a whole new class of chemicals called abyssomicins. Still, many extracted molecules will probably never become drugs — for every penicillin, scientists have found countless compounds that are too toxic or simply not effective enough. Chilean microbiologist Cristina Dorador sees other payoffs: the bacteria's tolerance of aridity, salinity and UV radiation might help plants grow in poor conditions, lead to skin protection in the cosmetics industry, or aid the Atacama's copper mining industry, which forms the backbone of the Chilean economy. Since only about 1% of the world's microorganisms have been isolated and cultivated so far, she says there really is a whole microbial universe left to discover in the Atacama.",
+  "sentences": [
+    "Chile's Atacama Desert, long written off as a dead zone, is turning out to be a promising hunting ground for new antibiotics.",
+    "Its hyper-arid core is thought to have seen virtually no rainfall for millions of years, and parts were once considered beyond the dry limit for life.",
+    "So when Newcastle University microbiologist Michael Goodfellow received a soil sample from there in 2008, he admits nobody expected him to isolate anything.",
+    "Instead, he grew a diverse population of bacteria, starting a decade of research into the desert's microbial life.",
+    "The standout finds were actinobacteria, spore-producing microbes famous for secreting secondary metabolites — chemicals they use to fend off rival organisms.",
+    "That family has a storied history: a compound from streptomyces, isolated by scientists at Rutgers University in 1944, became the first antibiotic treatment for tuberculosis.",
+    "A 2018 review counted 46 new molecules from Atacama strains so far, many showing antibiotic, antiviral or anticancer properties, though Goodfellow cautions there are no solid drug leads yet.",
+    "The stakes are high.",
+    "Superbugs are already thought to cause hundreds of thousands of deaths worldwide each year, and the World Health Organization describes them as one of the biggest threats to global health, food security and development.",
+    "Making things worse, the pipeline for developing new antibiotics slowed to a trickle at the end of the 20th century.",
+    "Natural product chemist Marcel Jaspars of the University of Aberdeen argues for bioprospecting, noting that 70% to 75% of all antibiotics come from nature.",
+    "Extreme environments look especially rich: barophilic bacteria brought back from the Mariana Trench in 1998 thrive at pressures 700 times greater than those at the surface, Antarctica's dry valleys hold more actinobacterial diversity than once believed, and deep-sea exploration produced a whole new class of chemicals called abyssomicins.",
+    "Still, many extracted molecules will probably never become drugs — for every penicillin, scientists have found countless compounds that are too toxic or simply not effective enough.",
+    "Chilean microbiologist Cristina Dorador sees other payoffs: the bacteria's tolerance of aridity, salinity and UV radiation might help plants grow in poor conditions, lead to skin protection in the cosmetics industry, or aid the Atacama's copper mining industry, which forms the backbone of the Chilean economy.",
+    "Since only about 1% of the world's microorganisms have been isolated and cultivated so far, she says there really is a whole microbial universe left to discover in the Atacama."
+  ],
+  "questions": [
+    {
+      "question": "What did Michael Goodfellow find in the Atacama soil?",
+      "options": [
+        "Many bacteria",
+        "A large amount of rainwater",
+        "The first tuberculosis patient",
+        "A new copper mine"
+      ],
+      "answer": "Many bacteria"
+    },
+    {
+      "question": "Why were the actinobacteria in the Atacama soil especially exciting to scientists?",
+      "options": [
+        "They could survive only in places with heavy rainfall.",
+        "They make chemicals that help them fight rival microbes.",
+        "They had already become effective medicines for superbugs.",
+        "They were the only living things ever found in a desert."
+      ],
+      "answer": "They make chemicals that help them fight rival microbes."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's view of the Atacama's microbial discoveries?",
+      "options": [
+        "Every molecule from the desert is expected to become a successful drug.",
+        "The desert's bacteria are valuable only because they can produce antibiotics.",
+        "The discoveries offer promising possibilities, but many molecules may not become drugs and could have other practical uses.",
+        "Because the Atacama has almost no rain, its microorganisms are unlikely to help humans."
+      ],
+      "answer": "The discoveries offer promising possibilities, but many molecules may not become drugs and could have other practical uses."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190912-the-desert-soil-that-could-fight-superbug-bacteria"
+}

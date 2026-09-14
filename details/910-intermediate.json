@@ -1,0 +1,46 @@
+{
+  "title": "Will we ever have satellites that can control the weather?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Movies often show satellites that can control the weather, but doing it for real is much harder than it looks. In the past, scientists tried to weaken hurricanes from airplanes. Between 1962 and 1983, the American government ran Project Stormfury, dropping silver iodide into tropical storms to freeze the water inside and disrupt their structure. It failed because storms don't hold enough supercooled water, and small planes are tiny compared with giant storms, as Chris Bell of the University of East Anglia points out. Today, researchers like Jean-Pierre Wolf at the University of Geneva study laser pulses that can form clouds or trigger lightning. But these lasers only create small clouds, so scale remains a problem. Putting weather-control equipment on satellites would make them very heavy and expensive to launch. Cloud-seeding satellites would also need regular resupply missions, which wouldn't pay off, and ejecting canisters would push them out of orbit. Laser satellites look more possible since lasers don't need supplies and solar panels can power them. Still, there are risks. A huge solar storm, like the Carrington Event of 1859, could knock out all satellites. And during the Vietnam War, the Americans secretly used cloud seeding in Operation Popeye to increase rainfall, which led to an international ban on weaponizing weather under the Environmental Modification Convention. For now, the experts say it's too costly. Bell thinks real weather control may come, but only after thousands of years.",
+  "sentences": [
+    "Movies often show satellites that can control the weather, but doing it for real is much harder than it looks.",
+    "In the past, scientists tried to weaken hurricanes from airplanes.",
+    "Between 1962 and 1983, the American government ran Project Stormfury, dropping silver iodide into tropical storms to freeze the water inside and disrupt their structure.",
+    "It failed because storms don't hold enough supercooled water, and small planes are tiny compared with giant storms, as Chris Bell of the University of East Anglia points out.",
+    "Today, researchers like Jean-Pierre Wolf at the University of Geneva study laser pulses that can form clouds or trigger lightning.",
+    "But these lasers only create small clouds, so scale remains a problem.",
+    "Putting weather-control equipment on satellites would make them very heavy and expensive to launch.",
+    "Cloud-seeding satellites would also need regular resupply missions, which wouldn't pay off, and ejecting canisters would push them out of orbit.",
+    "Laser satellites look more possible since lasers don't need supplies and solar panels can power them.",
+    "Still, there are risks.",
+    "A huge solar storm, like the Carrington Event of 1859, could knock out all satellites.",
+    "And during the Vietnam War, the Americans secretly used cloud seeding in Operation Popeye to increase rainfall, which led to an international ban on weaponizing weather under the Environmental Modification Convention.",
+    "For now, the experts say it's too costly.",
+    "Bell thinks real weather control may come, but only after thousands of years."
+  ],
+  "questions": [
+    {
+      "question": "Why did Project Stormfury not work well?",
+      "options": [
+        "The planes could not reach the storms.",
+        "The storms did not have enough supercooled water.",
+        "The chemical was too expensive to make.",
+        "The project only lasted for one year."
+      ],
+      "answer": "The storms did not have enough supercooled water."
+    },
+    {
+      "question": "Why do laser-equipped satellites seem more possible than cloud-seeding satellites?",
+      "options": [
+        "Lasers need no supplies, and solar panels can power them.",
+        "Cloud-seeding satellites are too small to carry lasers.",
+        "Lasers can immediately control storms across the whole planet.",
+        "Cloud-seeding satellites cannot be launched into orbit."
+      ],
+      "answer": "Lasers need no supplies, and solar panels can power them."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180122-will-we-ever-have-satellites-that-can-control-the-weather"
+}

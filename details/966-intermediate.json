@@ -1,0 +1,43 @@
+{
+  "title": "The alien brains living on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The octopus may be the closest thing to an alien living on Earth. Unlike humans, who keep most of their roughly 85 billion neurons in their heads, an octopus has more than half of its brain cells inside its eight arms. Scientists estimate the total at 100 to 500 million neurons, depending on the species. Each arm carries about 40 million receptors, which let the animal touch and taste at the same time. Its skin holds special cells called chromatophores that let it change color, something people noticed thousands of years ago. Researcher Nir Nesher found that a sucker automatically refuses to grip another octopus arm, which keeps the animal from tangling itself. But an octopus can override this rule when food is involved, and it can tell its own severed arms from another octopus's. That shows a basic kind of self-recognition. Octopuses also use rocks and coconut shells as tools, play in aquariums, form opinions about people, and hold grudges. All of this happens in animals that live only a few years, which makes their intelligence even stranger. One explanation says they evolved under the same pressures as fish, facing the same predators.",
+  "sentences": [
+    "The octopus may be the closest thing to an alien living on Earth.",
+    "Unlike humans, who keep most of their roughly 85 billion neurons in their heads, an octopus has more than half of its brain cells inside its eight arms.",
+    "Scientists estimate the total at 100 to 500 million neurons, depending on the species.",
+    "Each arm carries about 40 million receptors, which let the animal touch and taste at the same time.",
+    "Its skin holds special cells called chromatophores that let it change color, something people noticed thousands of years ago.",
+    "Researcher Nir Nesher found that a sucker automatically refuses to grip another octopus arm, which keeps the animal from tangling itself.",
+    "But an octopus can override this rule when food is involved, and it can tell its own severed arms from another octopus's.",
+    "That shows a basic kind of self-recognition.",
+    "Octopuses also use rocks and coconut shells as tools, play in aquariums, form opinions about people, and hold grudges.",
+    "All of this happens in animals that live only a few years, which makes their intelligence even stranger.",
+    "One explanation says they evolved under the same pressures as fish, facing the same predators."
+  ],
+  "questions": [
+    {
+      "question": "What can a cut-off octopus arm do for about an hour?",
+      "options": [
+        "It still moves for about an hour",
+        "It grows two new arms immediately",
+        "It changes color permanently",
+        "It cannot move at all"
+      ],
+      "answer": "It still moves for about an hour"
+    },
+    {
+      "question": "Why does an octopus's sucker normally refuse to grip another octopus's arm?",
+      "options": [
+        "To keep the animal from tangling itself",
+        "To help the animal swim faster",
+        "To prevent the arms from changing color",
+        "To save energy while searching for food"
+      ],
+      "answer": "To keep the animal from tangling itself"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20140626-the-alien-brains-living-on-earth"
+}

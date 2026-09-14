@@ -1,0 +1,34 @@
+{
+  "title": "Can technology save you from a shark attack?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sharks bite more people in Australia now than before. Scientists are testing small machines that may keep sharks away. One machine, the Shark Shield, makes an electric field. Sharks have special organs that feel electricity. In one test, it kept sharks away 90% of the time. But it only works up to 1m away. Other machines use magnets or sounds. These do not work well. A spray made from dead sharks may help. But it goes away fast in water. Experts say no machine can stop every shark. The best way to stay safe is to learn about sharks.",
+  "sentences": [
+    "Sharks bite more people in Australia now than before.",
+    "Scientists are testing small machines that may keep sharks away.",
+    "One machine, the Shark Shield, makes an electric field.",
+    "Sharks have special organs that feel electricity.",
+    "In one test, it kept sharks away 90% of the time.",
+    "But it only works up to 1m away.",
+    "Other machines use magnets or sounds.",
+    "These do not work well.",
+    "A spray made from dead sharks may help.",
+    "But it goes away fast in water.",
+    "Experts say no machine can stop every shark.",
+    "The best way to stay safe is to learn about sharks."
+  ],
+  "questions": [
+    {
+      "question": "What does the Shark Shield make?",
+      "options": [
+        "An electric field",
+        "A strong light",
+        "A chemical spray",
+        "A loud sound"
+      ],
+      "answer": "An electric field"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20180228-can-technology-save-us-from-shark-attacks"
+}

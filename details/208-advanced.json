@@ -1,0 +1,52 @@
+{
+  "title": "The precious 'white gold' fuel buried in the Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A modern-day gold rush is underway for naturally occurring \"white\" hydrogen — geologic gas formed when underground water reacts with iron-rich rock — as prospectors chase what could be a cheap, low-carbon fuel. The enthusiasm echoes Edwin Drake's 1859 oil strike in Titusville, Pennsylvania, which launched the petroleum age. Today's prize looks enormous: a 2024 USGS study estimated between one billion and 10 trillion tonnes of subsurface hydrogen, with a best guess of 5.6 trillion tonnes, and calculated that recovering just 2% could meet projected demand for roughly 200 years while holding twice the energy of all proven natural gas reserves. At least 60 companies are exploring, with investment estimated at $1bn (£740m), according to geochemist Eric Gaucher of the IEA's white hydrogen group. The sole working example is Mali's Bourakebougou village, electrified after a near-pure hydrogen strike in 1987. Yet serious caveats temper the hype. Green and blue alternatives still supply only about 1% of production; no commercially viable white hydrogen wells exist; the IEA rates the technology five out of nine on readiness; and Laurent Truche of Grenoble Alpes University warns that generation rates appear several orders of magnitude too slow for reservoirs to replenish. There are climate wrinkles, too: methane in reservoirs and escaped hydrogen (which prolongs methane's atmospheric life) mean emissions aren't zero — one estimate puts them at 0.4kg CO2e per kilogram in favorable wells versus green hydrogen's average 1.6kg. Start-up Mantle8, backed by Breakthrough Energy, aims to identify 10 million tonnes of reserves by 2030 and produce hydrogen at $0.80 per kg. But even optimists concede scale-up would take a decade, and Truche argues whether extractable, replenishing reservoirs exist remains unproven.",
+  "sentences": [
+    "A modern-day gold rush is underway for naturally occurring \"white\" hydrogen — geologic gas formed when underground water reacts with iron-rich rock — as prospectors chase what could be a cheap, low-carbon fuel.",
+    "The enthusiasm echoes Edwin Drake's 1859 oil strike in Titusville, Pennsylvania, which launched the petroleum age.",
+    "Today's prize looks enormous: a 2024 USGS study estimated between one billion and 10 trillion tonnes of subsurface hydrogen, with a best guess of 5.6 trillion tonnes, and calculated that recovering just 2% could meet projected demand for roughly 200 years while holding twice the energy of all proven natural gas reserves.",
+    "At least 60 companies are exploring, with investment estimated at $1bn (£740m), according to geochemist Eric Gaucher of the IEA's white hydrogen group.",
+    "The sole working example is Mali's Bourakebougou village, electrified after a near-pure hydrogen strike in 1987.",
+    "Yet serious caveats temper the hype.",
+    "Green and blue alternatives still supply only about 1% of production; no commercially viable white hydrogen wells exist; the IEA rates the technology five out of nine on readiness; and Laurent Truche of Grenoble Alpes University warns that generation rates appear several orders of magnitude too slow for reservoirs to replenish.",
+    "There are climate wrinkles, too: methane in reservoirs and escaped hydrogen (which prolongs methane's atmospheric life) mean emissions aren't zero — one estimate puts them at 0.4kg CO2e per kilogram in favorable wells versus green hydrogen's average 1.6kg.",
+    "Start-up Mantle8, backed by Breakthrough Energy, aims to identify 10 million tonnes of reserves by 2030 and produce hydrogen at $0.80 per kg.",
+    "But even optimists concede scale-up would take a decade, and Truche argues whether extractable, replenishing reservoirs exist remains unproven."
+  ],
+  "questions": [
+    {
+      "question": "What did workers find by accident in Mali in 1987?",
+      "options": [
+        "Hydrogen in a well",
+        "Oil under a village",
+        "Coal in a mine",
+        "A new source of methane"
+      ],
+      "answer": "Hydrogen in a well"
+    },
+    {
+      "question": "Why could recovering only 2% of Earth's natural hydrogen still supply global demand for about 200 years?",
+      "options": [
+        "The estimated total amount is extremely large, even though most of it is difficult to reach.",
+        "Natural hydrogen is produced again immediately after every well is used.",
+        "Global demand for hydrogen is expected to disappear within two years.",
+        "The 2% would be enough because natural hydrogen is more polluting than coal."
+      ],
+      "answer": "The estimated total amount is extremely large, even though most of it is difficult to reach."
+    },
+    {
+      "question": "Which statement best reflects the advanced summary's overall assessment of white hydrogen?",
+      "options": [
+        "It has major low-carbon potential, but commercial scale-up, reservoir replenishment, and truly zero emissions remain uncertain.",
+        "It is already a commercially successful fuel whose reservoirs reliably refill and produce no emissions.",
+        "It is less promising than all alternatives because scientists have found no natural hydrogen anywhere.",
+        "It can replace all other energy sources immediately because 2% of reserves has already been extracted."
+      ],
+      "answer": "It has major low-carbon potential, but commercial scale-up, reservoir replenishment, and truly zero emissions remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250723-the-worlds-race-to-drill-for-natural-white-hydrogen"
+}

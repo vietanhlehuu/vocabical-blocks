@@ -1,0 +1,42 @@
+{
+  "title": "Can you cool a house without air conditioning?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Air conditioning keeps buildings cool, but it uses huge amounts of electricity, and its refrigerants are the fastest-growing source of greenhouse gas emissions in every country on Earth. The number of AC units worldwide is expected to more than triple by 2050, so engineers are looking for other ways to cool buildings. The California Academy of Sciences in San Francisco is one of the largest passively ventilated spaces in the US. Its grassy roof domes direct wind into the building through automatic windows. Simpler ideas work too. Evaporative cooling, the same principle behind sweating, has been used since ancient Egypt; in Arabic architecture, mashrabiya lattices held water pots that cooled passing breezes. In Jaipur, India, where summer temperatures often top 40C, the Pearl Academy of Fashion uses a traditional stepwell filled with rainwater; the ground below stays around 25C, keeping interiors at about 29C. Iranian windcatchers in Yazd have cut indoor temperatures from 40C to 29.3C. Cities are joining in: Medellín built 30 green corridors that lowered temperatures by 2C, and Milan plans to plant three million trees by 2030. Experts say AC should still be a last resort, used only after passive design has done its work.",
+  "sentences": [
+    "Air conditioning keeps buildings cool, but it uses huge amounts of electricity, and its refrigerants are the fastest-growing source of greenhouse gas emissions in every country on Earth.",
+    "The number of AC units worldwide is expected to more than triple by 2050, so engineers are looking for other ways to cool buildings.",
+    "The California Academy of Sciences in San Francisco is one of the largest passively ventilated spaces in the US.",
+    "Its grassy roof domes direct wind into the building through automatic windows.",
+    "Simpler ideas work too.",
+    "Evaporative cooling, the same principle behind sweating, has been used since ancient Egypt; in Arabic architecture, mashrabiya lattices held water pots that cooled passing breezes.",
+    "In Jaipur, India, where summer temperatures often top 40C, the Pearl Academy of Fashion uses a traditional stepwell filled with rainwater; the ground below stays around 25C, keeping interiors at about 29C.",
+    "Iranian windcatchers in Yazd have cut indoor temperatures from 40C to 29.3C.",
+    "Cities are joining in: Medellín built 30 green corridors that lowered temperatures by 2C, and Milan plans to plant three million trees by 2030.",
+    "Experts say AC should still be a last resort, used only after passive design has done its work."
+  ],
+  "questions": [
+    {
+      "question": "What helped make Medellín 2C cooler?",
+      "options": [
+        "Green corridors (planted strips)",
+        "More air-conditioning units",
+        "A deep pool inside a school",
+        "Iranian windcatcher towers"
+      ],
+      "answer": "Green corridors (planted strips)"
+    },
+    {
+      "question": "Why did the Pearl Academy of Fashion in Jaipur keep its interiors at about 29C?",
+      "options": [
+        "A rainwater-filled stepwell and cool ground helped cool the building",
+        "Air conditioners worked continuously throughout the summer",
+        "Windcatcher towers brought cold air from the mountains",
+        "Trees around the city lowered the building's temperature by 5C"
+      ],
+      "answer": "A rainwater-filled stepwell and cool ground helped cool the building"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190822-are-there-alternatives-to-air-conditioning"
+}

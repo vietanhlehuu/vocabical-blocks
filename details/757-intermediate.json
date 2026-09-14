@@ -1,0 +1,41 @@
+{
+  "title": "The African lake with explosive power",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lake Kivu, which lies on the border between Rwanda and the Democratic Republic of the Congo, is one of Africa's strangest lakes. Hot springs under it feed carbon dioxide and methane into its deep layers, and the enormous pressure at depths of more than 460 meters (1,500 feet) keeps those gases dissolved instead of letting them escape. Scientists fear the lake could suffer a limnic eruption like the one at Lake Nyos in Cameroon on August 21, 1986, when a released cloud of CO2 asphyxiated an estimated 1,800 people. Kivu is far bigger than Nyos, and more than two million people live near it, including about one million in the city of Bukavu. Possible triggers include earthquakes, droughts that lower the water level, and heavy rain that washes stream sediment into the lake and mixes its layers; scientists think volcanic activity is a low risk. Gas levels keep rising: from 1974 to 2004, CO2 increased by 10% and methane rose 15-20%. But there may be a silver lining. Rwanda started taking methane from the lake in 2008, and the larger KivuWatt project came online in 2015. It could eventually produce 100 megawatts of power for Rwanda, where only 35% of people have electricity, while also reducing (though not removing) the eruption risk.",
+  "sentences": [
+    "Lake Kivu, which lies on the border between Rwanda and the Democratic Republic of the Congo, is one of Africa's strangest lakes.",
+    "Hot springs under it feed carbon dioxide and methane into its deep layers, and the enormous pressure at depths of more than 460 meters (1,500 feet) keeps those gases dissolved instead of letting them escape.",
+    "Scientists fear the lake could suffer a limnic eruption like the one at Lake Nyos in Cameroon on August 21, 1986, when a released cloud of CO2 asphyxiated an estimated 1,800 people.",
+    "Kivu is far bigger than Nyos, and more than two million people live near it, including about one million in the city of Bukavu.",
+    "Possible triggers include earthquakes, droughts that lower the water level, and heavy rain that washes stream sediment into the lake and mixes its layers; scientists think volcanic activity is a low risk.",
+    "Gas levels keep rising: from 1974 to 2004, CO2 increased by 10% and methane rose 15-20%.",
+    "But there may be a silver lining.",
+    "Rwanda started taking methane from the lake in 2008, and the larger KivuWatt project came online in 2015.",
+    "It could eventually produce 100 megawatts of power for Rwanda, where only 35% of people have electricity, while also reducing (though not removing) the eruption risk."
+  ],
+  "questions": [
+    {
+      "question": "What may lower the danger at Lake Kivu?",
+      "options": [
+        "The hot springs adding more gases",
+        "Taking methane from the lake and burning it to make electricity",
+        "The lake becoming deeper than 460 meters",
+        "Moving all nearby people to Cameroon"
+      ],
+      "answer": "Taking methane from the lake and burning it to make electricity"
+    },
+    {
+      "question": "Why do the carbon dioxide and methane in Lake Kivu stay dissolved instead of escaping?",
+      "options": [
+        "The lake is too shallow for the gases to rise",
+        "The gases are frozen inside the hot springs",
+        "The enormous pressure in the lake's deep layers holds the gases in the water",
+        "Heavy rain removes the gases before they can escape"
+      ],
+      "answer": "The enormous pressure in the lake's deep layers holds the gases in the water"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201009-lake-kivu-the-african-lake-that-could-explode-with-methane"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "What's the best time of the day to exercise?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "If a gold medal is on the line, elite swimmers may want to check the clock before settling into the starting blocks. Across four Olympic Games — Athens 2004, Beijing 2008, London 2012 and Rio 2016 — one study found that the swim times of 144 medal-winning swimmers were fastest in the early evening, specifically around 5:12pm. That result fits a growing body of evidence that physical performance tracks the time of day. Recreational cyclists post faster time trials in the evening, resistance exercise nearly always peaks between 4pm and 8pm, and timing even appears to affect men and women differently. The explanation lies in circadian rhythms: a central clock in the hypothalamus, known as the suprachiasmatic nucleus, syncs peripheral clocks in organs, muscle, and fat tissue, and those peripheral clocks respond to cues like meals and workouts. Juleen Zierath, an exercise physiologist at the Karolinska Institute in Sweden, found that mice exercising in the morning burn more fat, hinting that optimal timing could maximize benefits for people with metabolic diseases such as type 2 diabetes and obesity. Her findings echo a human study in which an hour of weekly morning resistance training, interval sprints, stretching, and endurance work reduced abdominal fat and blood pressure in women, while the same routine done in the evening enhanced their muscular performance; for men, evening exercise lowered blood pressure and stimulated body-fat breakdown. Yet the science remains unsettled. Recent analyses suggest the evidence for a timing advantage is somewhat inconclusive, likely because individuals vary. Physiologist Karyn Esser of the University of Florida in Gainesville notes that morning larks' clocks likely run slightly under 24 hours while night owls' clocks likely run slightly over. Her team also found, in research not yet peer-reviewed, that consistent morning endurance running shifted molecular clocks in mice's skeletal muscle and lung tissues to an earlier time of day; after six weeks of training, both morning- and afternoon-trained mice reached the same maximum endurance performance. If humans adapt similarly, athletes might recalibrate their internal muscle clocks — promising news too for shift workers and jet-lagged travelers, where preliminary evidence suggests exercise can help shift circadian rhythms. Routine seems key: Zierath advises timing training bouts to match race-day performance. Most researchers stress that exercising at any time is beneficial, but if you find a time that works and stick with it, your body may just reward you with an extra edge.",
+  "sentences": [
+    "If a gold medal is on the line, elite swimmers may want to check the clock before settling into the starting blocks.",
+    "Across four Olympic Games — Athens 2004, Beijing 2008, London 2012 and Rio 2016 — one study found that the swim times of 144 medal-winning swimmers were fastest in the early evening, specifically around 5:12pm.",
+    "That result fits a growing body of evidence that physical performance tracks the time of day.",
+    "Recreational cyclists post faster time trials in the evening, resistance exercise nearly always peaks between 4pm and 8pm, and timing even appears to affect men and women differently.",
+    "The explanation lies in circadian rhythms: a central clock in the hypothalamus, known as the suprachiasmatic nucleus, syncs peripheral clocks in organs, muscle, and fat tissue, and those peripheral clocks respond to cues like meals and workouts.",
+    "Juleen Zierath, an exercise physiologist at the Karolinska Institute in Sweden, found that mice exercising in the morning burn more fat, hinting that optimal timing could maximize benefits for people with metabolic diseases such as type 2 diabetes and obesity.",
+    "Her findings echo a human study in which an hour of weekly morning resistance training, interval sprints, stretching, and endurance work reduced abdominal fat and blood pressure in women, while the same routine done in the evening enhanced their muscular performance; for men, evening exercise lowered blood pressure and stimulated body-fat breakdown.",
+    "Yet the science remains unsettled.",
+    "Recent analyses suggest the evidence for a timing advantage is somewhat inconclusive, likely because individuals vary.",
+    "Physiologist Karyn Esser of the University of Florida in Gainesville notes that morning larks' clocks likely run slightly under 24 hours while night owls' clocks likely run slightly over.",
+    "Her team also found, in research not yet peer-reviewed, that consistent morning endurance running shifted molecular clocks in mice's skeletal muscle and lung tissues to an earlier time of day; after six weeks of training, both morning- and afternoon-trained mice reached the same maximum endurance performance.",
+    "If humans adapt similarly, athletes might recalibrate their internal muscle clocks — promising news too for shift workers and jet-lagged travelers, where preliminary evidence suggests exercise can help shift circadian rhythms.",
+    "Routine seems key: Zierath advises timing training bouts to match race-day performance.",
+    "Most researchers stress that exercising at any time is beneficial, but if you find a time that works and stick with it, your body may just reward you with an extra edge."
+  ],
+  "questions": [
+    {
+      "question": "When did the medal-winning swimmers swim fastest?",
+      "options": [
+        "In the early morning",
+        "Around 12:00pm",
+        "Around 5:12pm",
+        "Between 8pm and 10pm"
+      ],
+      "answer": "Around 5:12pm"
+    },
+    {
+      "question": "Why might regular exercise at a set time improve performance?",
+      "options": [
+        "It can tune the body's internal clocks to that time.",
+        "It makes the hypothalamus stop regulating sleep.",
+        "It guarantees that everyone reaches peak performance in the evening.",
+        "It changes a person's body clock to exactly 24 hours."
+      ],
+      "answer": "It can tune the body's internal clocks to that time."
+    },
+    {
+      "question": "Which conclusion best reflects the article's qualified view of exercise timing for athletes?",
+      "options": [
+        "Athletes should always train in the early evening because the timing advantage is proven.",
+        "Timing has no effect on performance, so athletes can train whenever they want.",
+        "The evidence for a timing advantage is not conclusive, but consistent training near race time may provide an extra edge.",
+        "Only morning endurance training can permanently reset every athlete's internal clock."
+      ],
+      "answer": "The evidence for a timing advantage is not conclusive, but consistent training near race time may provide an extra edge."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240105-whats-the-best-time-of-the-day-to-exercise"
+}

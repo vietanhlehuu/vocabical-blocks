@@ -1,0 +1,40 @@
+{
+  "title": "What we do and don’t know about gut health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Inside your gut live trillions of micro-organisms — bacteria, fungi, and viruses — mostly in the large intestine. You carry roughly as many of them as you have human cells, yet only 10% to 20% of your gut bacteria are shared with another person. Diet matters a lot: research links the Western diet, high in animal fat and protein and low in fiber, to cancer-causing compounds and inflammation, while the fiber-rich Mediterranean diet is tied to anti-inflammatory fatty acids. In one study, immunologist Eran Elinav gave 25 people either 11 strains of probiotics or placebos; some people's microbiomes accepted the probiotics, while others resisted them completely. The ongoing American Gut Study has found that people who eat more plant-based foods have a much more diverse microbiome. Birth matters too: babies delivered by Cesarean section get fewer of their mother's microbes at birth, which may raise allergy risk later in life. Still, scientists haven't defined what a healthy microbiome looks like. Their best advice so far: eat more fiber to increase gut diversity, which is often linked to good health.",
+  "sentences": [
+    "Inside your gut live trillions of micro-organisms — bacteria, fungi, and viruses — mostly in the large intestine.",
+    "You carry roughly as many of them as you have human cells, yet only 10% to 20% of your gut bacteria are shared with another person.",
+    "Diet matters a lot: research links the Western diet, high in animal fat and protein and low in fiber, to cancer-causing compounds and inflammation, while the fiber-rich Mediterranean diet is tied to anti-inflammatory fatty acids.",
+    "In one study, immunologist Eran Elinav gave 25 people either 11 strains of probiotics or placebos; some people's microbiomes accepted the probiotics, while others resisted them completely.",
+    "The ongoing American Gut Study has found that people who eat more plant-based foods have a much more diverse microbiome.",
+    "Birth matters too: babies delivered by Cesarean section get fewer of their mother's microbes at birth, which may raise allergy risk later in life.",
+    "Still, scientists haven't defined what a healthy microbiome looks like.",
+    "Their best advice so far: eat more fiber to increase gut diversity, which is often linked to good health."
+  ],
+  "questions": [
+    {
+      "question": "Where are most of the tiny living things in your gut found?",
+      "options": [
+        "In the large intestine",
+        "In the stomach",
+        "In the blood",
+        "In the small intestine"
+      ],
+      "answer": "In the large intestine"
+    },
+    {
+      "question": "How does the Western diet differ from the Mediterranean diet in its reported effects on the gut?",
+      "options": [
+        "The Western diet is linked to anti-inflammatory fatty acids, while the Mediterranean diet is linked to inflammation.",
+        "The Western diet is linked to cancer-causing compounds and inflammation, while the Mediterranean diet is tied to anti-inflammatory fatty acids.",
+        "Both diets are linked to exactly the same compounds and level of inflammation.",
+        "The Western diet increases fiber, while the Mediterranean diet is low in fiber."
+      ],
+      "answer": "The Western diet is linked to cancer-causing compounds and inflammation, while the Mediterranean diet is tied to anti-inflammatory fatty acids."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190121-what-we-do-and-dont-know-about-gut-health"
+}

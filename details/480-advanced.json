@@ -1,0 +1,58 @@
+{
+  "title": "The scientists looking for alien vegetation",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Astronomers have confirmed 5,528 exoplanets over the past three decades, and if any host life, one candidate keeps fascinating scientists: alien vegetation. The reasoning starts with physics. Living things need an energy source, and only three routes exist — trapping sunlight, using inorganic chemicals, or eating another organism. Since roughly 450 of Earth's 550 gigatonnes of carbon sit in vegetation, much life in the universe could plausibly be photosynthetic, raising an awkward question: have we been searching for fauna when we should have been looking for flora? The template comes from a clever 1990 experiment. Carl Sagan turned the Galileo spacecraft on Earth itself and asked whether a flyby could reveal life. It detected abundant oxygen and chlorophyll — but later research showed barren planets can sometimes carry oxygen too, so scientists now want corroborating signals. The strongest is the \"red edge,\" the sharp jump where plants absorb red light yet reflect near-infrared. Even that may not travel well: land plants have greened only about a ninth of Earth's history, and alien pigments might peak at other wavelengths. Early Earth may have been tinged purple by retinal-using halobacteria, like those coloring Western Australia's Lake Hillier. Kiang's Nasa team extrapolated what extraterrestrial flora might resemble: yellow, orange, or red under hotter blue-emitting stars, perhaps with waxy blue surfaces; black under dim red dwarfs, grabbing every photon. Detection is the bottleneck. Transits dim starlight, but direct views stay rare, and Kiang expects those limits for at least two more decades, until the Habitable Worlds Observatory. Workarounds include reading starlight filtered through planetary atmospheres — the method behind possible biosignatures on K2-18b, 1.1 quadrillion km away — though it cannot find pigments. The Extremely Large Telescope in Chile, expected ready by 2028, should capture some promising worlds, if not image Earth-like ones directly. Best bets include super-Earths, which might hold hydrogen atmospheres and even methane-based photosynthesis, and Trappist-1's seven rocky planets — though two Goldilocks-zone members there get too little light for productive photosynthesis and may lack detectable oxygen.",
+  "sentences": [
+    "Astronomers have confirmed 5,528 exoplanets over the past three decades, and if any host life, one candidate keeps fascinating scientists: alien vegetation.",
+    "The reasoning starts with physics.",
+    "Living things need an energy source, and only three routes exist — trapping sunlight, using inorganic chemicals, or eating another organism.",
+    "Since roughly 450 of Earth's 550 gigatonnes of carbon sit in vegetation, much life in the universe could plausibly be photosynthetic, raising an awkward question: have we been searching for fauna when we should have been looking for flora?",
+    "The template comes from a clever 1990 experiment.",
+    "Carl Sagan turned the Galileo spacecraft on Earth itself and asked whether a flyby could reveal life.",
+    "It detected abundant oxygen and chlorophyll — but later research showed barren planets can sometimes carry oxygen too, so scientists now want corroborating signals.",
+    "The strongest is the \"red edge,\" the sharp jump where plants absorb red light yet reflect near-infrared.",
+    "Even that may not travel well: land plants have greened only about a ninth of Earth's history, and alien pigments might peak at other wavelengths.",
+    "Early Earth may have been tinged purple by retinal-using halobacteria, like those coloring Western Australia's Lake Hillier.",
+    "Kiang's Nasa team extrapolated what extraterrestrial flora might resemble: yellow, orange, or red under hotter blue-emitting stars, perhaps with waxy blue surfaces; black under dim red dwarfs, grabbing every photon.",
+    "Detection is the bottleneck.",
+    "Transits dim starlight, but direct views stay rare, and Kiang expects those limits for at least two more decades, until the Habitable Worlds Observatory.",
+    "Workarounds include reading starlight filtered through planetary atmospheres — the method behind possible biosignatures on K2-18b, 1.1 quadrillion km away — though it cannot find pigments.",
+    "The Extremely Large Telescope in Chile, expected ready by 2028, should capture some promising worlds, if not image Earth-like ones directly.",
+    "Best bets include super-Earths, which might hold hydrogen atmospheres and even methane-based photosynthesis, and Trappist-1's seven rocky planets — though two Goldilocks-zone members there get too little light for productive photosynthesis and may lack detectable oxygen."
+  ],
+  "questions": [
+    {
+      "question": "Why is Lake Hillier pink?",
+      "options": [
+        "Tiny purple living things give the water its color.",
+        "The lake reflects light from a nearby red star.",
+        "Scientists added a special color to the water.",
+        "Black plants grow all around the lake."
+      ],
+      "answer": "Tiny purple living things give the water its color."
+    },
+    {
+      "question": "Why do scientists no longer consider oxygen alone to be definite proof of life on another planet?",
+      "options": [
+        "Barren planets can sometimes have oxygen too.",
+        "Plants never produce oxygen in space.",
+        "The Galileo spacecraft could not detect oxygen.",
+        "Oxygen exists only around red dwarf stars."
+      ],
+      "answer": "Barren planets can sometimes have oxygen too."
+    },
+    {
+      "question": "What does the discussion of the red edge imply about the search for alien plants?",
+      "options": [
+        "It may be a strong clue, but alien pigments could produce the signal at different wavelengths.",
+        "It proves that all alien plants must be green like Earth's plants.",
+        "It shows that oxygen is no longer needed when searching for life.",
+        "It means astronomers can directly photograph every plant on a distant planet."
+      ],
+      "answer": "It may be a strong clue, but alien pigments could produce the signal at different wavelengths."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231026-the-scientists-looking-for-alien-vegetation"
+}

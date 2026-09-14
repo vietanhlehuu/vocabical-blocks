@@ -1,0 +1,33 @@
+{
+  "title": "A red pixel in the snow: How AI solved the mystery of a missing mountaineer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A climber went missing in the mountains of Italy. Nicola Ivaldo was 66 years old. He did not tell anyone where he was going. More than fifty rescuers searched on foot for almost a week. They could not find him. The next summer, rescuers tried again. This time they used two drones and AI software. The drones took more than 2,600 photos in five hours. The AI found a red helmet in one photo. It led them to his body at about 3,150m (10,334ft). The AI can help find missing people faster.",
+  "sentences": [
+    "A climber went missing in the mountains of Italy.",
+    "Nicola Ivaldo was 66 years old.",
+    "He did not tell anyone where he was going.",
+    "More than fifty rescuers searched on foot for almost a week.",
+    "They could not find him.",
+    "The next summer, rescuers tried again.",
+    "This time they used two drones and AI software.",
+    "The drones took more than 2,600 photos in five hours.",
+    "The AI found a red helmet in one photo.",
+    "It led them to his body at about 3,150m (10,334ft).",
+    "The AI can help find missing people faster."
+  ],
+  "questions": [
+    {
+      "question": "What did the AI find in one of the drone photos?",
+      "options": [
+        "A red helmet",
+        "A rescue tent",
+        "A mountain car",
+        "A group of climbers"
+      ],
+      "answer": "A red helmet"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260108-how-ai-solved-the-mystery-of-a-missing-mountaineer"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How daylight saving time affects your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Around 70 countries change their clocks twice a year, and more than a quarter of the world's population does it. Daylight saving time started in the UK in 1916 during World War One to save energy. In the US, it began in 1966. Research suggests these clock changes can harm health. In 2014, US researchers found that hospital admissions for heart attacks jumped 24% on the Monday after the spring change. A review of many studies found heart attacks rise by about 4% after spring. Fatal car accidents also increase; one study put the rise at 6%, blaming lost sleep. The problem is our body's inner 24-hour clock, which sunlight controls. Extra evening light blocks melatonin, the chemical that makes us sleepy, so people can't fall asleep. The fall change is less harmful, but people sleep only 33 minutes more, and some studies link it to an 11% rise in depression in Denmark. An economist at LSE found the twice-yearly changes cost economies over €750 ($881, £655) per person each year.",
+  "sentences": [
+    "Around 70 countries change their clocks twice a year, and more than a quarter of the world's population does it.",
+    "Daylight saving time started in the UK in 1916 during World War One to save energy.",
+    "In the US, it began in 1966.",
+    "Research suggests these clock changes can harm health.",
+    "In 2014, US researchers found that hospital admissions for heart attacks jumped 24% on the Monday after the spring change.",
+    "A review of many studies found heart attacks rise by about 4% after spring.",
+    "Fatal car accidents also increase; one study put the rise at 6%, blaming lost sleep.",
+    "The problem is our body's inner 24-hour clock, which sunlight controls.",
+    "Extra evening light blocks melatonin, the chemical that makes us sleepy, so people can't fall asleep.",
+    "The fall change is less harmful, but people sleep only 33 minutes more, and some studies link it to an 11% rise in depression in Denmark.",
+    "An economist at LSE found the twice-yearly changes cost economies over €750 ($881, £655) per person each year."
+  ],
+  "questions": [
+    {
+      "question": "What happens to clocks in spring?",
+      "options": [
+        "They go forward.",
+        "They go back.",
+        "They stay the same.",
+        "They change every month."
+      ],
+      "answer": "They go forward."
+    },
+    {
+      "question": "Why can the spring clock change lead to more fatal car accidents, according to the summary?",
+      "options": [
+        "People lose sleep.",
+        "People get too much sunlight.",
+        "People drive longer distances.",
+        "People stop using their inner clocks."
+      ],
+      "answer": "People lose sleep."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251024-how-daylight-saving-time-affects-our-health"
+}

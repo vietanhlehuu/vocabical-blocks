@@ -1,0 +1,59 @@
+{
+  "title": "Can you tell when someone is lying?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Two wrongful convictions open this story: Marty Tankleff, judged too calm after finding his mother stabbed and his father mortally bludgeoned on Long Island, and Jeffrey Deskovic, judged too distraught after a classmate was strangled. One man wasn't upset enough, the other too upset — which is exactly the point. Psychologist Maria Hartwig of John Jay College calls both victims of a pervasive misconception: that behavior betrays liars. Decades of research have found little evidence for it. Bella DePaulo's 2003 review combed through 116 experiments assessing 102 possible nonverbal cues — averted gaze, blinking, posture shifts, even voice pitch — and none proved reliable. A follow-up with Charles Bond pooled 206 studies in which 24,483 observers judged 6,651 communications: they beat chance only marginally, distinguishing true from false statements no better than 54% of the time, with individual results ranging from 31 to 73% and wider swings in small samples. Timothy Luke suggests that apparent accuracy in some experiments likely boils down to luck. Police skeptics countered that lab volunteers face no consequences, but high-stakes tests undercut them. Samantha Mann's serial killer study found 65 English officers correct just 64% of the time, and those relying on 'liars fidget' stereotypes did worst; Dutch officers judging anguished press conferences by murderous relatives did no better than chance. Her ferry experiments went further: smugglers consciously masked their nerves, while scrutinized innocents looked guilty, and observers scored below chance at 39.2%. Researchers have largely abandoned nonverbal cues for verbal ones. Hartwig taught trainees to withhold evidence strategically, lifting accuracy to roughly 85% versus 55%; sketching interviews boosted truth-tellers' detail by 76%. Yet US practice lags. The TSA still screens passengers against a checklist of thoroughly debunked tells, trimmed from 94 to 36 indicators after a critical 2013 Government Accountability Office report. Passengers filed 2,251 profiling complaints between 2015 and 2018, and undercover investigators slipped fake explosives past security 95% of the time in 2015. Mann, Hartwig and 49 other researchers urge abandoning behavioral screening as fundamentally misguided pseudoscience, though TSA officials defend it. Mark Fallon and Hartwig are building a science-based training curriculum, hoping reforms spare others Deskovic's and Tankleff's fate — Tankleff, coached to show more feeling, won admittance to the New York bar in 2020.",
+  "sentences": [
+    "Two wrongful convictions open this story: Marty Tankleff, judged too calm after finding his mother stabbed and his father mortally bludgeoned on Long Island, and Jeffrey Deskovic, judged too distraught after a classmate was strangled.",
+    "One man wasn't upset enough, the other too upset — which is exactly the point.",
+    "Psychologist Maria Hartwig of John Jay College calls both victims of a pervasive misconception: that behavior betrays liars.",
+    "Decades of research have found little evidence for it.",
+    "Bella DePaulo's 2003 review combed through 116 experiments assessing 102 possible nonverbal cues — averted gaze, blinking, posture shifts, even voice pitch — and none proved reliable.",
+    "A follow-up with Charles Bond pooled 206 studies in which 24,483 observers judged 6,651 communications: they beat chance only marginally, distinguishing true from false statements no better than 54% of the time, with individual results ranging from 31 to 73% and wider swings in small samples.",
+    "Timothy Luke suggests that apparent accuracy in some experiments likely boils down to luck.",
+    "Police skeptics countered that lab volunteers face no consequences, but high-stakes tests undercut them.",
+    "Samantha Mann's serial killer study found 65 English officers correct just 64% of the time, and those relying on 'liars fidget' stereotypes did worst; Dutch officers judging anguished press conferences by murderous relatives did no better than chance.",
+    "Her ferry experiments went further: smugglers consciously masked their nerves, while scrutinized innocents looked guilty, and observers scored below chance at 39.2%.",
+    "Researchers have largely abandoned nonverbal cues for verbal ones.",
+    "Hartwig taught trainees to withhold evidence strategically, lifting accuracy to roughly 85% versus 55%; sketching interviews boosted truth-tellers' detail by 76%.",
+    "Yet US practice lags.",
+    "The TSA still screens passengers against a checklist of thoroughly debunked tells, trimmed from 94 to 36 indicators after a critical 2013 Government Accountability Office report.",
+    "Passengers filed 2,251 profiling complaints between 2015 and 2018, and undercover investigators slipped fake explosives past security 95% of the time in 2015.",
+    "Mann, Hartwig and 49 other researchers urge abandoning behavioral screening as fundamentally misguided pseudoscience, though TSA officials defend it.",
+    "Mark Fallon and Hartwig are building a science-based training curriculum, hoping reforms spare others Deskovic's and Tankleff's fate — Tankleff, coached to show more feeling, won admittance to the New York bar in 2020."
+  ],
+  "questions": [
+    {
+      "question": "What did research show about spotting lies by looking at people?",
+      "options": [
+        "People can spot lies very accurately by watching behavior.",
+        "People are only a little better than chance at spotting lies.",
+        "Only trained police officers can spot lies by watching behavior.",
+        "People cannot spot any lies, even when they study what is said."
+      ],
+      "answer": "People are only a little better than chance at spotting lies."
+    },
+    {
+      "question": "What change in interview training raised officers' accuracy from about 55% to about 85%?",
+      "options": [
+        "They were taught to watch eye contact more carefully.",
+        "They were taught to withhold evidence longer during interviews.",
+        "They were taught to decide guilt before asking questions.",
+        "They were taught to rely on passengers' nervous movements."
+      ],
+      "answer": "They were taught to withhold evidence longer during interviews."
+    },
+    {
+      "question": "What broader conclusion is best supported by Tankleff's and Deskovic's opposite reactions, the research findings, and the later success of verbal interviewing techniques?",
+      "options": [
+        "A person's emotional appearance is too unreliable to prove whether they are lying, so evidence-focused verbal methods are more promising.",
+        "People who show strong emotions are usually more deceptive than people who remain calm, so both reactions should be treated differently.",
+        "Behavioral cues are unreliable only in laboratory studies, while high-stakes police and airport settings make them dependable.",
+        "Because some observers perform below chance, emotional behavior proves that the person being questioned is telling the truth."
+      ],
+      "answer": "A person's emotional appearance is too unreliable to prove whether they are lying, so evidence-focused verbal methods are more promising."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210401-how-to-tell-when-someone-is-lying"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "The ancient Chinese way to cool homes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Before air-conditioning, homes across southern and eastern China were built around the tian jing — the skywell — a rectangular courtyard set at the core of the house, usually enclosed by rooms on three or four sides. Commonly found in Ming (1368-1644) and Qing (1644-1911) dynasty residences designed for extended families, skywells differ from northern courtyards by being smaller and less exposed to the elements. Their cooling works on several levels: wind entering the opening sinks down interior walls and displaces warmer air, which rises and escapes like a chimney; even without wind, the temperature difference between the top and bottom of a skywell keeps air circulating. In Lingnan, where summers run longer and hotter, skywells are smaller and deeper, buffering residents from outdoor heat. The biggest effect, though, comes from water — evaporative cooling. A 2021 study of skywell dwellings in two traditional Huizhou villages found that indoor temperatures averaged 2.6-4.3C lower than outside, with evaporation likely the main driver. That finding dovetails with policy: China's central government has pushed green buildings since 2013, and a 2019 instruction required 70% of buildings completed in 2022 to meet its \"green\" standard. Architects have taken note — CCDI Group's 18-story National Heavy Vehicle Engineering Technology Research Centre in Jinan has an interior skywell stretching from the fifth floor upward, cutting energy use, while the 68-story Dongguan TBA Tower channels natural airflow with internal \"windpipes\". Yet Wang Zhengfeng, a postdoctoral researcher at Leiden University, cautions that skywells resist being turned into a universal fix: their shapes always reflected local sun and rain, so modern applications must be site-specific, and genuine sustainability demands reflection on our dependence on artificial lighting, air conditioning, and piped water.",
+  "sentences": [
+    "Before air-conditioning, homes across southern and eastern China were built around the tian jing — the skywell — a rectangular courtyard set at the core of the house, usually enclosed by rooms on three or four sides.",
+    "Commonly found in Ming (1368-1644) and Qing (1644-1911) dynasty residences designed for extended families, skywells differ from northern courtyards by being smaller and less exposed to the elements.",
+    "Their cooling works on several levels: wind entering the opening sinks down interior walls and displaces warmer air, which rises and escapes like a chimney; even without wind, the temperature difference between the top and bottom of a skywell keeps air circulating.",
+    "In Lingnan, where summers run longer and hotter, skywells are smaller and deeper, buffering residents from outdoor heat.",
+    "The biggest effect, though, comes from water — evaporative cooling.",
+    "A 2021 study of skywell dwellings in two traditional Huizhou villages found that indoor temperatures averaged 2.6-4.3C lower than outside, with evaporation likely the main driver.",
+    "That finding dovetails with policy: China's central government has pushed green buildings since 2013, and a 2019 instruction required 70% of buildings completed in 2022 to meet its \"green\" standard.",
+    "Architects have taken note — CCDI Group's 18-story National Heavy Vehicle Engineering Technology Research Centre in Jinan has an interior skywell stretching from the fifth floor upward, cutting energy use, while the 68-story Dongguan TBA Tower channels natural airflow with internal \"windpipes\".",
+    "Yet Wang Zhengfeng, a postdoctoral researcher at Leiden University, cautions that skywells resist being turned into a universal fix: their shapes always reflected local sun and rain, so modern applications must be site-specific, and genuine sustainability demands reflection on our dependence on artificial lighting, air conditioning, and piped water."
+  ],
+  "questions": [
+    {
+      "question": "What does a skywell let into a house?",
+      "options": [
+        "Light and fresh air",
+        "Only warm air",
+        "Rainwater and smoke",
+        "Electricity and sunlight"
+      ],
+      "answer": "Light and fresh air"
+    },
+    {
+      "question": "Why does wind help cool a skywell house?",
+      "options": [
+        "It pushes warmer indoor air up and out.",
+        "It blocks all sunlight from entering.",
+        "It brings hot outdoor air into every room.",
+        "It makes the walls absorb more heat."
+      ],
+      "answer": "It pushes warmer indoor air up and out."
+    },
+    {
+      "question": "What does Wang Zhengfeng's warning suggest about using skywell ideas in modern buildings?",
+      "options": [
+        "They should be adapted to each site and paired with less dependence on artificial systems.",
+        "They work equally well everywhere and can replace all modern technology.",
+        "They are useful only in northern China, where courtyards are more exposed.",
+        "They reduce energy use only when buildings use more artificial lighting and air conditioning."
+      ],
+      "answer": "They should be adapted to each site and paired with less dependence on artificial systems."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230712-how-ancient-skywells-are-keeping-chinese-homes-cool"
+}

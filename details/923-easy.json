@@ -1,0 +1,35 @@
+{
+  "title": "Why do we feel hot and cold as pain?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Why do very hot and very cold things hurt us? Our skin has special proteins that feel temperature. One protein, TRPV1, turns on when something reaches 42C (107.6F). Then it sends a message to the brain: pain! Pain helps keep us safe. People who cannot feel pain can get badly hurt. Cold works in a similar way, with other proteins. Plants use this too. Hot peppers have a chemical called capsaicin (the stuff that makes peppers burn). It turns on the same protein as heat. Mint has menthol (a cooling chemical), which acts like cold. Scientists say plants may have made these chemicals so animals would not eat them. But people learned to love spicy food anyway.",
+  "sentences": [
+    "Why do very hot and very cold things hurt us?",
+    "Our skin has special proteins that feel temperature.",
+    "One protein, TRPV1, turns on when something reaches 42C (107.6F).",
+    "Then it sends a message to the brain: pain!",
+    "Pain helps keep us safe.",
+    "People who cannot feel pain can get badly hurt.",
+    "Cold works in a similar way, with other proteins.",
+    "Plants use this too.",
+    "Hot peppers have a chemical called capsaicin (the stuff that makes peppers burn).",
+    "It turns on the same protein as heat.",
+    "Mint has menthol (a cooling chemical), which acts like cold.",
+    "Scientists say plants may have made these chemicals so animals would not eat them.",
+    "But people learned to love spicy food anyway."
+  ],
+  "questions": [
+    {
+      "question": "What happens when something reaches 42C (107.6F)?",
+      "options": [
+        "It sends a pain message to the brain.",
+        "It makes the skin stop feeling temperature.",
+        "It tells the brain that the temperature is safe.",
+        "It changes cold into heat."
+      ],
+      "answer": "It sends a pain message to the brain."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20170206-why-do-we-feel-hot-and-cold-as-pain"
+}

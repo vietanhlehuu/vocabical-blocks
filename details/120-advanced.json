@@ -1,0 +1,53 @@
+{
+  "title": "What's the best way to learn a new language?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When journalist Krupa Padhy wondered whether her four years of degree-level French had become an outdated way to learn languages, she turned to Patrick Rebuschat and Padraic Monaghan of Lancaster University's Language Learning Lab. They designed an experiment mimicking immersion: over six days, spending 30 minutes daily on tasks without questions or feedback, she would begin learning Portuguese and Mandarin from scratch. The exercises targeted cross-situational learning (CSL), the brain's instinct for using statistics to work out word meanings and basic grammar from ambiguous input. \"People can learn very, very fast simply by keeping track of the statistics in the environment,\" Rebuschat explained. Drawing on Hindi and French, she reached 90-100% accuracy in Portuguese by day three, above the typical English-speaking learner. Mandarin proved tougher: matching pseudowords built on tones to invented objects, she scored 75%, rising to 80%, while producing tones aloud yielded only 38-55%, though well above chance. Both researchers judged her equipped with the right building blocks: a good ear, pattern recognition, and memory capacity, which the sentence-based Portuguese task loaded heavily. Yet they cautioned against promises of instant fluency. Even the US Defense Language Institute, with up to seven hours of daily instruction plus homework, needs around 64 weeks for basic professional proficiency. Monaghan noted that 70% of a language is just a few hundred words, but understanding the rarer ones people actually use requires sustained human interaction, cultural nuance, and things no app can replace. New technologies, Rebuschat argued, should complement teachers rather than threaten them.",
+  "sentences": [
+    "When journalist Krupa Padhy wondered whether her four years of degree-level French had become an outdated way to learn languages, she turned to Patrick Rebuschat and Padraic Monaghan of Lancaster University's Language Learning Lab.",
+    "They designed an experiment mimicking immersion: over six days, spending 30 minutes daily on tasks without questions or feedback, she would begin learning Portuguese and Mandarin from scratch.",
+    "The exercises targeted cross-situational learning (CSL), the brain's instinct for using statistics to work out word meanings and basic grammar from ambiguous input.",
+    "\"People can learn very, very fast simply by keeping track of the statistics in the environment,\" Rebuschat explained.",
+    "Drawing on Hindi and French, she reached 90-100% accuracy in Portuguese by day three, above the typical English-speaking learner.",
+    "Mandarin proved tougher: matching pseudowords built on tones to invented objects, she scored 75%, rising to 80%, while producing tones aloud yielded only 38-55%, though well above chance.",
+    "Both researchers judged her equipped with the right building blocks: a good ear, pattern recognition, and memory capacity, which the sentence-based Portuguese task loaded heavily.",
+    "Yet they cautioned against promises of instant fluency.",
+    "Even the US Defense Language Institute, with up to seven hours of daily instruction plus homework, needs around 64 weeks for basic professional proficiency.",
+    "Monaghan noted that 70% of a language is just a few hundred words, but understanding the rarer ones people actually use requires sustained human interaction, cultural nuance, and things no app can replace.",
+    "New technologies, Rebuschat argued, should complement teachers rather than threaten them."
+  ],
+  "questions": [
+    {
+      "question": "How long did Krupa study Portuguese and Mandarin each day?",
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "One hour",
+        "Two hours"
+      ],
+      "answer": "30 minutes"
+    },
+    {
+      "question": "What helped Krupa reach very high accuracy in Portuguese by the third day?",
+      "options": [
+        "Her previous knowledge of French and Hindi",
+        "Daily feedback from the researchers",
+        "Several years of living in Portugal",
+        "Memorizing a complete Portuguese dictionary"
+      ],
+      "answer": "Her previous knowledge of French and Hindi"
+    },
+    {
+      "question": "Which conclusion best captures the researchers' view of language-learning apps and the path to real fluency?",
+      "options": [
+        "Apps can provide useful building blocks, but they should complement teachers and sustained human interaction rather than promise instant fluency.",
+        "Apps are sufficient for most learners because statistical learning can replace teachers and cultural experience.",
+        "Apps are too limited to teach anything meaningful, so learners should avoid them and study only with teachers.",
+        "Apps can produce professional fluency in a few days when learners study intensively without feedback."
+      ],
+      "answer": "Apps can provide useful building blocks, but they should complement teachers and sustained human interaction rather than promise instant fluency."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260220-whats-the-best-way-to-learn-a-new-language"
+}

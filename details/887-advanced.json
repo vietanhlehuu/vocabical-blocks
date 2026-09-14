@@ -1,0 +1,51 @@
+{
+  "title": "What is the best age to learn a language?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The assumption that children are naturally superior language learners turns out to be far too simple. At the Spanish Nursery in north London, toddlers drift between Spanish and English with enviable ease — for many it's their third or fourth language — but director Carmen Rampersad's observation that children 'acquire' rather than learn masks a more nuanced picture. Each life stage offers its own advantages: babies can hear all 600 consonants and 200 vowels found across the world's languages, toddlers absorb native accents astonishingly quickly (even newborns cry with an accent), while adults bring longer attention spans, literacy, and sharper explicit learning. Developmental linguist Antonella Sorace of the Bilingualism Matters Centre notes that adults outperform children at rule-based study; an Israeli experiment found adults topped both 8- and 12-year-olds at applying an artificial language rule, echoing a long-term study of nearly 2,000 Catalan-Spanish bilinguals in which late starters acquired English faster. Implicit learning, children's real strength, demands heavy exposure — an internal report for the Scottish government found one weekly hour of Mandarin did little for five-year-olds, though an extra half-hour alongside a native speaker helped them grasp tones. Psycholinguist Danijela Trenkic cautions that age co-varies with circumstance: immigrant children often outpace parents because school immersion creates urgency and emotional bonds. Indeed, a 2013 study of British adults in an Italian beginners' course found perseverance hinged on bonding with classmates. An MIT quiz of nearly 670,000 people suggests starting by about 10 for native-like English grammar, yet we only fully master our own grammar by about 30 — and a separate earlier study found even native speakers learn almost one new word a day until middle age. Trenkic herself, a Serbian who became fluent only in her twenties, was classified by that same quiz as a native speaker.",
+  "sentences": [
+    "The assumption that children are naturally superior language learners turns out to be far too simple.",
+    "At the Spanish Nursery in north London, toddlers drift between Spanish and English with enviable ease — for many it's their third or fourth language — but director Carmen Rampersad's observation that children 'acquire' rather than learn masks a more nuanced picture.",
+    "Each life stage offers its own advantages: babies can hear all 600 consonants and 200 vowels found across the world's languages, toddlers absorb native accents astonishingly quickly (even newborns cry with an accent), while adults bring longer attention spans, literacy, and sharper explicit learning.",
+    "Developmental linguist Antonella Sorace of the Bilingualism Matters Centre notes that adults outperform children at rule-based study; an Israeli experiment found adults topped both 8- and 12-year-olds at applying an artificial language rule, echoing a long-term study of nearly 2,000 Catalan-Spanish bilinguals in which late starters acquired English faster.",
+    "Implicit learning, children's real strength, demands heavy exposure — an internal report for the Scottish government found one weekly hour of Mandarin did little for five-year-olds, though an extra half-hour alongside a native speaker helped them grasp tones.",
+    "Psycholinguist Danijela Trenkic cautions that age co-varies with circumstance: immigrant children often outpace parents because school immersion creates urgency and emotional bonds.",
+    "Indeed, a 2013 study of British adults in an Italian beginners' course found perseverance hinged on bonding with classmates.",
+    "An MIT quiz of nearly 670,000 people suggests starting by about 10 for native-like English grammar, yet we only fully master our own grammar by about 30 — and a separate earlier study found even native speakers learn almost one new word a day until middle age.",
+    "Trenkic herself, a Serbian who became fluent only in her twenties, was classified by that same quiz as a native speaker."
+  ],
+  "questions": [
+    {
+      "question": "What did the study in Israel find?",
+      "options": [
+        "Adults did better than both 8-year-olds and 12-year-olds.",
+        "Eight-year-olds did better than all the adults.",
+        "Twelve-year-olds did better than the adults and younger children.",
+        "All three age groups performed equally well."
+      ],
+      "answer": "Adults did better than both 8-year-olds and 12-year-olds."
+    },
+    {
+      "question": "Why did the extra half-hour of Mandarin practice help the five-year-olds when one hour a week did not?",
+      "options": [
+        "It included extra time with a native speaker.",
+        "It replaced speaking practice with grammar lessons.",
+        "It was given only to children who already spoke Mandarin.",
+        "It reduced the amount of time the children spent hearing Mandarin."
+      ],
+      "answer": "It included extra time with a native speaker."
+    },
+    {
+      "question": "What does Trenkic’s point that age co-varies with circumstance suggest about children who learn faster than their parents?",
+      "options": [
+        "Their advantage may come partly from school immersion, urgency, and emotional bonds, not from age alone.",
+        "Their advantage proves that children always learn languages better than adults.",
+        "Their advantage mainly comes from having longer attention spans than their parents.",
+        "Their advantage shows that emotional bonds have little effect on long-term learning."
+      ],
+      "answer": "Their advantage may come partly from school immersion, urgency, and emotional bonds, not from age alone."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181024-the-best-age-to-learn-a-foreign-language"
+}

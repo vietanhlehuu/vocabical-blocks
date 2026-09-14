@@ -1,0 +1,44 @@
+{
+  "title": "Can you kill coronavirus with UV light?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people online claim that UV light can kill the coronavirus, but the truth is complicated. Sunlight contains three types of UV. UVA reaches Earth most often and may cause up to 80% of skin aging. UVB damages the DNA in skin, causing sunburn and eventually skin cancer. UVC is the strongest type, and it destroys genetic material in viruses. People have used artificial UVC since 1878 to sterilize hospitals, planes, and drinking water. Studies show it works against other coronaviruses like Sars, though one experiment found Covid-19 needed very high exposure. In China, buses and hospital floors are cleaned with UVC light every night, and one UK supplier has run out of all its equipment. But there is a serious danger: UVC can burn skin in seconds and damage eyes, so it requires special training. The WHO warns people never to shine UV light on their skin. The US president even suggested putting UV light inside the body, which scientists say would be dangerous. Sunshine might help disinfect surfaces, but nobody knows how long it would take, so it is not reliable.",
+  "sentences": [
+    "Many people online claim that UV light can kill the coronavirus, but the truth is complicated.",
+    "Sunlight contains three types of UV.",
+    "UVA reaches Earth most often and may cause up to 80% of skin aging.",
+    "UVB damages the DNA in skin, causing sunburn and eventually skin cancer.",
+    "UVC is the strongest type, and it destroys genetic material in viruses.",
+    "People have used artificial UVC since 1878 to sterilize hospitals, planes, and drinking water.",
+    "Studies show it works against other coronaviruses like Sars, though one experiment found Covid-19 needed very high exposure.",
+    "In China, buses and hospital floors are cleaned with UVC light every night, and one UK supplier has run out of all its equipment.",
+    "But there is a serious danger: UVC can burn skin in seconds and damage eyes, so it requires special training.",
+    "The WHO warns people never to shine UV light on their skin.",
+    "The US president even suggested putting UV light inside the body, which scientists say would be dangerous.",
+    "Sunshine might help disinfect surfaces, but nobody knows how long it would take, so it is not reliable."
+  ],
+  "questions": [
+    {
+      "question": "Which type of UV light can kill viruses well?",
+      "options": [
+        "UVA",
+        "UVB",
+        "UVC",
+        "All three types equally"
+      ],
+      "answer": "UVC"
+    },
+    {
+      "question": "Why is UVC light dangerous to use without special training?",
+      "options": [
+        "It can burn skin in seconds and damage the eyes",
+        "It works only in complete darkness",
+        "It makes all viruses stronger",
+        "It cannot be used to sterilize hospitals"
+      ],
+      "answer": "It can burn skin in seconds and damage the eyes"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200327-can-you-kill-coronavirus-with-uv-light"
+}

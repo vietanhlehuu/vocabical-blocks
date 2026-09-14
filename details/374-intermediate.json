@@ -1,0 +1,43 @@
+{
+  "title": "Google just updated its algorithm. The Internet will never be the same",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google has made major changes to its search engine over the last two years, and many websites are suffering. In September 2023 and again in March 2024, Google updated the algorithm that decides which pages appear in search results. HouseFresh, a small site that tests air purifiers, went from thousands of daily visitors to just hundreds and had to lay off most of its team. Other sites were hit too. Data from the analytics tool Semrush suggests New York Magazine lost 32% of its Google traffic in six months, while OprahDaily.com fell nearly 58%. The big winner is Reddit, whose traffic from Google grew 126%. The company reported revenue of $243m (£191m), up 48% from the year before. Google also launched \"AI Overviews\", which writes its own answers to search questions. Website owners worry people will stop clicking their links, and some say the AI copies their work and gets facts wrong. Google says its updates remove spammy, unoriginal content and that AI Overviews actually send more traffic to websites, though it hasn't shared the data behind that claim. The company is also fighting a US Justice Department lawsuit that accuses it of running an illegal monopoly in search.",
+  "sentences": [
+    "Google has made major changes to its search engine over the last two years, and many websites are suffering.",
+    "In September 2023 and again in March 2024, Google updated the algorithm that decides which pages appear in search results.",
+    "HouseFresh, a small site that tests air purifiers, went from thousands of daily visitors to just hundreds and had to lay off most of its team.",
+    "Other sites were hit too.",
+    "Data from the analytics tool Semrush suggests New York Magazine lost 32% of its Google traffic in six months, while OprahDaily.com fell nearly 58%.",
+    "The big winner is Reddit, whose traffic from Google grew 126%.",
+    "The company reported revenue of $243m (£191m), up 48% from the year before.",
+    "Google also launched \"AI Overviews\", which writes its own answers to search questions.",
+    "Website owners worry people will stop clicking their links, and some say the AI copies their work and gets facts wrong.",
+    "Google says its updates remove spammy, unoriginal content and that AI Overviews actually send more traffic to websites, though it hasn't shared the data behind that claim.",
+    "The company is also fighting a US Justice Department lawsuit that accuses it of running an illegal monopoly in search."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Reddit's traffic from Google?",
+      "options": [
+        "It went up 126%.",
+        "It fell by 126%.",
+        "It stayed the same.",
+        "It disappeared completely."
+      ],
+      "answer": "It went up 126%."
+    },
+    {
+      "question": "According to Semrush's data, how did the changes in Google traffic compare for New York Magazine and OprahDaily.com?",
+      "options": [
+        "New York Magazine lost 32%, while OprahDaily.com lost nearly 58%.",
+        "New York Magazine lost nearly 58%, while OprahDaily.com lost 32%.",
+        "Both sites gained about 32% of their Google traffic.",
+        "New York Magazine lost 48%, while OprahDaily.com gained 58%."
+      ],
+      "answer": "New York Magazine lost 32%, while OprahDaily.com lost nearly 58%."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240524-how-googles-new-algorithm-will-shape-your-internet"
+}

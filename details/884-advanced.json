@@ -1,0 +1,51 @@
+{
+  "title": "Is breakfast really the most important meal of the day?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The claim that breakfast is the most important meal of the day has been repeated so often that many people accept it as fact, yet the research tells a messier story. Eating habits vary widely — roughly three-quarters of Americans regularly eat breakfast, while 94% of UK adults and 77% of UK adolescents do, and only two-thirds of Swiss adults. Much of the evidence linking breakfast-skipping to obesity comes from observational studies, which can't rule out reverse causation: skippers may simply start out less healthy or less informed about nutrition. When researchers ran a controlled trial with 52 obese women on a 12-week program with identical calorie intake, breakfast itself made no difference — habitual breakfast-eaters actually lost more weight (8.9kg) when they skipped it than when they ate it (6.2kg). Still, skipping breakfast has been associated with real risks: a 27% higher risk of heart disease, and a 21% (men) and 20% (women) higher risk of type 2 diabetes. Nutrition scientist Courtney Peterson argues that timing matters more than we think — our blood sugar control peaks early in the day, so skipping breakfast while eating dinner late sends the body's metabolic 'orchestra' conflicting signals and sharply raises disease risk. Meanwhile, intermittent fasting studies, including a small 2018 pilot where eight men with pre-diabetes ate between 9am and 3pm, show potential benefits, though more research is needed. What we eat counts too: a third of 120 cereals surveyed were high in sugar, and protein-rich breakfasts curb cravings better. The emerging consensus is refreshingly modest — no single meal deserves special status, and regular, balanced meals across the whole day are what keep blood sugar stable.",
+  "sentences": [
+    "The claim that breakfast is the most important meal of the day has been repeated so often that many people accept it as fact, yet the research tells a messier story.",
+    "Eating habits vary widely — roughly three-quarters of Americans regularly eat breakfast, while 94% of UK adults and 77% of UK adolescents do, and only two-thirds of Swiss adults.",
+    "Much of the evidence linking breakfast-skipping to obesity comes from observational studies, which can't rule out reverse causation: skippers may simply start out less healthy or less informed about nutrition.",
+    "When researchers ran a controlled trial with 52 obese women on a 12-week program with identical calorie intake, breakfast itself made no difference — habitual breakfast-eaters actually lost more weight (8.9kg) when they skipped it than when they ate it (6.2kg).",
+    "Still, skipping breakfast has been associated with real risks: a 27% higher risk of heart disease, and a 21% (men) and 20% (women) higher risk of type 2 diabetes.",
+    "Nutrition scientist Courtney Peterson argues that timing matters more than we think — our blood sugar control peaks early in the day, so skipping breakfast while eating dinner late sends the body's metabolic 'orchestra' conflicting signals and sharply raises disease risk.",
+    "Meanwhile, intermittent fasting studies, including a small 2018 pilot where eight men with pre-diabetes ate between 9am and 3pm, show potential benefits, though more research is needed.",
+    "What we eat counts too: a third of 120 cereals surveyed were high in sugar, and protein-rich breakfasts curb cravings better.",
+    "The emerging consensus is refreshingly modest — no single meal deserves special status, and regular, balanced meals across the whole day are what keep blood sugar stable."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the overweight women who stopped eating breakfast in the study?",
+      "options": [
+        "They lost more weight than the women who kept eating breakfast.",
+        "They gained weight because they ate fewer calories.",
+        "They lost the same amount of weight as the other women.",
+        "They became thinner because they ate more calories."
+      ],
+      "answer": "They lost more weight than the women who kept eating breakfast."
+    },
+    {
+      "question": "Why can't studies linking skipping breakfast with obesity prove that skipping breakfast causes obesity?",
+      "options": [
+        "People who skip breakfast may also have less healthy habits in general.",
+        "The studies included only people who ate breakfast every day.",
+        "Breakfast contains the same number of calories for everyone.",
+        "Researchers proved that eating breakfast always causes weight gain."
+      ],
+      "answer": "People who skip breakfast may also have less healthy habits in general."
+    },
+    {
+      "question": "Which conclusion best reflects the emerging consensus about breakfast and health?",
+      "options": [
+        "No single meal deserves special status; regular, balanced meals throughout the day matter most.",
+        "Breakfast is always the most important meal, regardless of what people eat later.",
+        "Skipping breakfast is harmless as long as dinner is eaten late.",
+        "Eating a high-sugar cereal at breakfast is the best way to keep blood sugar stable."
+      ],
+      "answer": "No single meal deserves special status; regular, balanced meals throughout the day matter most."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181126-is-breakfast-good-for-your-health"
+}

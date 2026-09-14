@@ -1,0 +1,53 @@
+{
+  "title": "The surprising tricks for cooling pets in the heat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Veterinarians see a spike in canine heat injuries in late spring rather than at the peak of summer, because pets are both out of condition and not yet acclimatized when owners suddenly resume long walks. Amanda Cavanagh of Colorado State University notes that military and police dogs tolerate heat well only because they train year-round. The most vulnerable animals are brachycephalic breeds — bulldogs, French bulldogs, and pugs — whose obstructed airways undermine panting, their main cooling mechanism; one study found their risk of heat illness more than four times higher than longer-snouted dogs. Contrary to intuition, shaving double-coated breeds like huskies can backfire: an intact, mat-free coat insulates against heat. Ronald Li of North Carolina State University says pets can overheat above roughly 77F (25C), with humidity over 65% negating pant-based cooling since evaporation slows. A parked car on a mild 70F (21C) day can climb nearly 20F (11C) in 10 minutes, so sheds, sunrooms, and greenhouses deserve checks too. Practical advice includes morning and evening outings, carrying water (small sips also reduce bloat risk from gulping a whole bowl at home), the 30-second hand test for pavement, and well-fitted boots. Cooling vests help only about 10 minutes before becoming, in Cavanagh's words, \"a hot, wet blanket.\" Heatstroke in dogs begins above 105.8F (41C), bringing disorientation and bright red gums; cooling with cool water and a fan before a 10-to-15-minute drive helps, though ice can constrict blood vessels. A 2024 study found voluntary head dunking beat ice packs or wet towels. Consequences can include kidney injuries, internal bleeding, and brain injuries, and cats occasionally get heatstroke after being trapped in dryers.",
+  "sentences": [
+    "Veterinarians see a spike in canine heat injuries in late spring rather than at the peak of summer, because pets are both out of condition and not yet acclimatized when owners suddenly resume long walks.",
+    "Amanda Cavanagh of Colorado State University notes that military and police dogs tolerate heat well only because they train year-round.",
+    "The most vulnerable animals are brachycephalic breeds — bulldogs, French bulldogs, and pugs — whose obstructed airways undermine panting, their main cooling mechanism; one study found their risk of heat illness more than four times higher than longer-snouted dogs.",
+    "Contrary to intuition, shaving double-coated breeds like huskies can backfire: an intact, mat-free coat insulates against heat.",
+    "Ronald Li of North Carolina State University says pets can overheat above roughly 77F (25C), with humidity over 65% negating pant-based cooling since evaporation slows.",
+    "A parked car on a mild 70F (21C) day can climb nearly 20F (11C) in 10 minutes, so sheds, sunrooms, and greenhouses deserve checks too.",
+    "Practical advice includes morning and evening outings, carrying water (small sips also reduce bloat risk from gulping a whole bowl at home), the 30-second hand test for pavement, and well-fitted boots.",
+    "Cooling vests help only about 10 minutes before becoming, in Cavanagh's words, \"a hot, wet blanket.\"",
+    "Heatstroke in dogs begins above 105.8F (41C), bringing disorientation and bright red gums; cooling with cool water and a fan before a 10-to-15-minute drive helps, though ice can constrict blood vessels.",
+    "A 2024 study found voluntary head dunking beat ice packs or wet towels.",
+    "Consequences can include kidney injuries, internal bleeding, and brain injuries, and cats occasionally get heatstroke after being trapped in dryers."
+  ],
+  "questions": [
+    {
+      "question": "Which dogs have the highest risk of heat injuries?",
+      "options": [
+        "Short-faced dogs",
+        "Dogs with long snouts",
+        "Dogs that walk on grass",
+        "Dogs kept at home"
+      ],
+      "answer": "Short-faced dogs"
+    },
+    {
+      "question": "Why are short-faced breeds such as bulldogs and pugs at especially high risk of heat illness?",
+      "options": [
+        "Their blocked airways make it harder to cool off by panting.",
+        "They are always less active than other dogs.",
+        "Their long snouts hold too much body heat.",
+        "They cannot drink water on warm days."
+      ],
+      "answer": "Their blocked airways make it harder to cool off by panting."
+    },
+    {
+      "question": "Why can shaving a double-coated breed such as a husky backfire in hot weather?",
+      "options": [
+        "An intact, mat-free coat can insulate the dog against heat.",
+        "Shaving makes the dog's airways more blocked.",
+        "A shaved coat causes humidity to rise around the dog.",
+        "Shaving prevents the dog from drinking enough water."
+      ],
+      "answer": "An intact, mat-free coat can insulate the dog against heat."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250711-how-to-keep-dogs-safe-and-cool-in-hot-weather"
+}

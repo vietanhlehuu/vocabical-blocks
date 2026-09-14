@@ -1,0 +1,50 @@
+{
+  "title": "'The space is like an instrument': How Notre-Dame found its voice after fire muffled it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Notre-Dame de Paris has watched over an island in the Seine since the late 12th Century, and its soaring stone interior once helped spark a musical revolution: composers there moved beyond single-line Gregorian chant into polyphony, the layered texture behind everything from jazz to hip-hop. That acoustic character is why Brian Katz, research director at the Institut D'Alembert at Sorbonne University, spent more than a decade measuring the cathedral, hanging microphones in 16 positions fed by an omnidirectional loudspeaker with 12 drivers to build a full acoustic model. After the April 2019 fire destroyed the roof and spire, his post-fire measurements showed reverberation time had fallen roughly 8 percent — a condition his \"digital twin\" closely matched to simulations of Napoleon's coronation, when every surface was draped in fabric. The reconstruction, reportedly costing €700m (£582m), returned the building stone by stone, but Katz believes subtle changes remain. The long carpet installed in the late eighties is gone, wall hangings were damaged and removed, 1,500 solid wood chairs replaced woven-seat rows, and liquid latex peeled lead dust from every crevice — all pointing toward a livelier, more reverberant room. His modeling also killed a proposal to hoist the choir organ into the triforium, since its energy would have bounced between galleries rather than reaching the nave; the 8,000-pipe organ stayed put. Conductor Gustavo Dudamel and Henri Chalet of the Maîtrise music school noticed no major difference in performance, though both suspect brighter lighting and cleaner windows make the cathedral simply seem brighter and clearer. More tests are needed, but Katz suspects visitors may now hear Notre-Dame in a way probably not possible for hundreds of years — \"like a brand-new cathedral,\" he says, \"one that is 800 years old.\"",
+  "sentences": [
+    "Notre-Dame de Paris has watched over an island in the Seine since the late 12th Century, and its soaring stone interior once helped spark a musical revolution: composers there moved beyond single-line Gregorian chant into polyphony, the layered texture behind everything from jazz to hip-hop.",
+    "That acoustic character is why Brian Katz, research director at the Institut D'Alembert at Sorbonne University, spent more than a decade measuring the cathedral, hanging microphones in 16 positions fed by an omnidirectional loudspeaker with 12 drivers to build a full acoustic model.",
+    "After the April 2019 fire destroyed the roof and spire, his post-fire measurements showed reverberation time had fallen roughly 8 percent — a condition his \"digital twin\" closely matched to simulations of Napoleon's coronation, when every surface was draped in fabric.",
+    "The reconstruction, reportedly costing €700m (£582m), returned the building stone by stone, but Katz believes subtle changes remain.",
+    "The long carpet installed in the late eighties is gone, wall hangings were damaged and removed, 1,500 solid wood chairs replaced woven-seat rows, and liquid latex peeled lead dust from every crevice — all pointing toward a livelier, more reverberant room.",
+    "His modeling also killed a proposal to hoist the choir organ into the triforium, since its energy would have bounced between galleries rather than reaching the nave; the 8,000-pipe organ stayed put.",
+    "Conductor Gustavo Dudamel and Henri Chalet of the Maîtrise music school noticed no major difference in performance, though both suspect brighter lighting and cleaner windows make the cathedral simply seem brighter and clearer.",
+    "More tests are needed, but Katz suspects visitors may now hear Notre-Dame in a way probably not possible for hundreds of years — \"like a brand-new cathedral,\" he says, \"one that is 800 years old.\""
+  ],
+  "questions": [
+    {
+      "question": "When did Notre-Dame open again?",
+      "options": [
+        "April 2019",
+        "7 December 2024",
+        "The late 12th Century",
+        "More than a decade ago"
+      ],
+      "answer": "7 December 2024"
+    },
+    {
+      "question": "Why did the reverberation time in Notre-Dame drop by around 8 percent after the fire?",
+      "options": [
+        "Because holes in the roof and soot changed the building's sound.",
+        "Because workers moved the choir organ into the triforium.",
+        "Because the cathedral had stood on an island since the late 12th Century.",
+        "Because performers said the space no longer felt magical."
+      ],
+      "answer": "Because holes in the roof and soot changed the building's sound."
+    },
+    {
+      "question": "Why does Katz think visitors may now hear Notre-Dame like a brand-new cathedral, even though it is 800 years old?",
+      "options": [
+        "Because the restored building's changed surfaces and furnishings may make the room more reverberant.",
+        "Because the 8,000-pipe organ was moved into the triforium.",
+        "Because performers noticed a major change in every performance.",
+        "Because the fire permanently removed all of the cathedral's sound."
+      ],
+      "answer": "Because the restored building's changed surfaces and furnishings may make the room more reverberant."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250306-notre-dame-does-the-cathedral-sound-the-same-now-it-has-reopened-following-the-destructive-fire"
+}

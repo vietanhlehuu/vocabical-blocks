@@ -1,0 +1,56 @@
+{
+  "title": "'Your body goes into shutdown mode': how heat transformed the Paris Olympics in 100 years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 12 July 1924, cross-country runners at the Paris Olympics staggered through the 10,650m (6.62 mile) course as temperatures in the shade hit 33C (91F). Twenty-three of the 38 long-distance runners dropped out of what became the last-ever Olympic cross-country race, and eight of those who finished were reputedly taken away on stretchers. An unofficial thermometer near the start line, probably in the sun, read 45C (113F). A hundred years on, Paris is hosting the Games again, and the climate has shifted dramatically. The Rings of Fire report, by scientists at the University of Portsmouth, found that average temperatures during the Olympic period have climbed 3.1C (5.6F) since 1924, while annual temperatures are up 1.8C (3.2F). CO2 levels have jumped from about 305 parts per million to 419 ppm. Extreme heat has become far more common: last year Paris recorded 86 hot days and 26 scorching days, compared with 29 and two in 1924. Between 2014 and 2023 the city saw 84 \"tropical\" nights, when temperatures stay above 20C (68F) — 21 times the four observed between 1924 and 1933. The deadly 2003 heatwave killed 15,000 people across France, including 735 in Paris, and a 2016 study tied most of those Paris deaths to human influence on the climate. Heat takes a measurable toll on athletes. Mike Tipton, professor of physiology at the University of Portsmouth, says marathon performance drops about one minute for every 1C (1.8F) above 15C (59F), and the ideal temperature for endurance events is 11C (51.8F). Triathlete Pragnya Mohan, who can no longer train outdoors in India, prepares with sauna sessions and fan-free indoor cycling. Organizers will start endurance events at 8am, postpone the triathlon above 32.2C (90F), and cool an air-conditioning-free village with a geothermal system keeping rooms 6C (10.8F) below outdoor temperatures. Air quality, at least, has improved: monthly PM10 levels averaged 19 micrograms per cubic meter in 2023, roughly five times lower than estimated 1920s levels.",
+  "sentences": [
+    "On 12 July 1924, cross-country runners at the Paris Olympics staggered through the 10,650m (6.62 mile) course as temperatures in the shade hit 33C (91F).",
+    "Twenty-three of the 38 long-distance runners dropped out of what became the last-ever Olympic cross-country race, and eight of those who finished were reputedly taken away on stretchers.",
+    "An unofficial thermometer near the start line, probably in the sun, read 45C (113F).",
+    "A hundred years on, Paris is hosting the Games again, and the climate has shifted dramatically.",
+    "The Rings of Fire report, by scientists at the University of Portsmouth, found that average temperatures during the Olympic period have climbed 3.1C (5.6F) since 1924, while annual temperatures are up 1.8C (3.2F).",
+    "CO2 levels have jumped from about 305 parts per million to 419 ppm.",
+    "Extreme heat has become far more common: last year Paris recorded 86 hot days and 26 scorching days, compared with 29 and two in 1924.",
+    "Between 2014 and 2023 the city saw 84 \"tropical\" nights, when temperatures stay above 20C (68F) — 21 times the four observed between 1924 and 1933.",
+    "The deadly 2003 heatwave killed 15,000 people across France, including 735 in Paris, and a 2016 study tied most of those Paris deaths to human influence on the climate.",
+    "Heat takes a measurable toll on athletes.",
+    "Mike Tipton, professor of physiology at the University of Portsmouth, says marathon performance drops about one minute for every 1C (1.8F) above 15C (59F), and the ideal temperature for endurance events is 11C (51.8F).",
+    "Triathlete Pragnya Mohan, who can no longer train outdoors in India, prepares with sauna sessions and fan-free indoor cycling.",
+    "Organizers will start endurance events at 8am, postpone the triathlon above 32.2C (90F), and cool an air-conditioning-free village with a geothermal system keeping rooms 6C (10.8F) below outdoor temperatures.",
+    "Air quality, at least, has improved: monthly PM10 levels averaged 19 micrograms per cubic meter in 2023, roughly five times lower than estimated 1920s levels."
+  ],
+  "questions": [
+    {
+      "question": "How many of the 38 long-distance runners quit the 1924 cross-country race?",
+      "options": [
+        "Eight",
+        "Twenty-three",
+        "Thirty-three",
+        "All 38"
+      ],
+      "answer": "Twenty-three"
+    },
+    {
+      "question": "Why were the marathon and triathlon planned to start at 8am, with the triathlon postponed if temperatures rose above 32.2C (90F)?",
+      "options": [
+        "To reduce the danger of extreme heat for athletes.",
+        "To give athletes more time to complete the events.",
+        "To lower the Games' carbon footprint.",
+        "To improve Paris's air quality."
+      ],
+      "answer": "To reduce the danger of extreme heat for athletes."
+    },
+    {
+      "question": "Which statement best synthesizes the article's comparison between Paris in 1924 and Paris today?",
+      "options": [
+        "Heat-related conditions have worsened substantially, even though air quality has improved.",
+        "Both heat-related conditions and air quality have worsened substantially.",
+        "Air quality has worsened, while heat-related conditions have remained about the same.",
+        "Neither heat-related conditions nor air quality has changed substantially."
+      ],
+      "answer": "Heat-related conditions have worsened substantially, even though air quality has improved."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240725-how-climate-change-has-altered-paris-olympics-between-1924-and-2024"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "How the most expensive structure in the world was built",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The International Space Station is a laboratory orbiting 400 kilometers (250 miles) above Earth, circling the planet every 90 minutes. Since 2000, astronauts from Russia, America, Japan, Canada, and Europe have lived and worked there. The project cost around $100 billion, though estimates run past $150 billion (£100bn), which may make it the most expensive object ever built. When the first section, Zarya, launched in November 1998 from Kazakhstan, the project was already over budget and more than a year late, and one senior UK official called it an \"orbiting white elephant.\" The idea of space stations goes back over a century. The Soviet Union launched Salyut 1, the world's first space station, in April 1971; its three cosmonauts died on re-entry when a faulty valve let the air out of their capsule. NASA followed with Skylab in 1973, where crews learned to repair things in space after a shield tore off during launch. President Reagan announced space station Freedom in January 1984, but after years of delays and $8bn spent with little to show, the US invited Russia into the project. Representatives from 15 countries signed the agreement establishing the ISS as an equal partnership. Today six people live in orbit, and the station has probably at least another 10 years ahead.",
+  "sentences": [
+    "The International Space Station is a laboratory orbiting 400 kilometers (250 miles) above Earth, circling the planet every 90 minutes.",
+    "Since 2000, astronauts from Russia, America, Japan, Canada, and Europe have lived and worked there.",
+    "The project cost around $100 billion, though estimates run past $150 billion (£100bn), which may make it the most expensive object ever built.",
+    "When the first section, Zarya, launched in November 1998 from Kazakhstan, the project was already over budget and more than a year late, and one senior UK official called it an \"orbiting white elephant.\"",
+    "The idea of space stations goes back over a century.",
+    "The Soviet Union launched Salyut 1, the world's first space station, in April 1971; its three cosmonauts died on re-entry when a faulty valve let the air out of their capsule.",
+    "NASA followed with Skylab in 1973, where crews learned to repair things in space after a shield tore off during launch.",
+    "President Reagan announced space station Freedom in January 1984, but after years of delays and $8bn spent with little to show, the US invited Russia into the project.",
+    "Representatives from 15 countries signed the agreement establishing the ISS as an equal partnership.",
+    "Today six people live in orbit, and the station has probably at least another 10 years ahead."
+  ],
+  "questions": [
+    {
+      "question": "How often does the International Space Station circle Earth?",
+      "options": [
+        "Every 60 minutes",
+        "Every 90 minutes",
+        "Every 12 hours",
+        "Every 24 hours"
+      ],
+      "answer": "Every 90 minutes"
+    },
+    {
+      "question": "Why did the United States invite Russia to join the space-station project?",
+      "options": [
+        "Freedom had faced years of delays and $8bn had been spent with little to show.",
+        "Russia had already built the world's first successful space station.",
+        "The United States wanted to replace all American astronauts with Russian crews.",
+        "The project had finished on time but needed a new name."
+      ],
+      "answer": "Freedom had faced years of delays and $8bn had been spent with little to show."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20151221-how-the-most-expensive-structure-in-the-world-was-built"
+}

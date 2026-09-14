@@ -1,0 +1,43 @@
+{
+  "title": "How to cool a city struggling with heatwaves",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tokyo hosted the Tokyo 2020 Olympics during its hottest months, and the city tried many ways to manage the summer heat. That heat can be deadly: in 2019, there were reportedly 162 deaths across Japan after an extreme heatwave, and in 2018 thousands of people were hospitalized in record temperatures declared a natural disaster by the weather agency. Not every idea worked. In September 2019, organizers sprayed about 300kg of artificial snow over 2,000 seats at the Sea Forest Waterway rowing venue, but the temperature stayed at a steady 25.1C. Other measures did better. A solar-blocking paint, first developed by NASA, can cut pavement heat by up to 8C. Air conditioning has its own cost: refrigerants like HCFCs can trap up to 1,810 times more heat than carbon dioxide. So organizers asked engineering firms to build greener cooling systems; a new design at Ariake Arena cuts cooling energy by up to 40%. The marathon and race walk were moved to Sapporo, 517 miles (832km) away, which is on average 5C cooler. That came after 40% of marathon runners dropped out at the Doha World Championships, but the decision was controversial. Governor Yuriko Koike called it \"a decision without an agreement,\" and runner Ayuko Suzuki said it might cost Japanese athletes their home advantage.",
+  "sentences": [
+    "Tokyo hosted the Tokyo 2020 Olympics during its hottest months, and the city tried many ways to manage the summer heat.",
+    "That heat can be deadly: in 2019, there were reportedly 162 deaths across Japan after an extreme heatwave, and in 2018 thousands of people were hospitalized in record temperatures declared a natural disaster by the weather agency.",
+    "Not every idea worked.",
+    "In September 2019, organizers sprayed about 300kg of artificial snow over 2,000 seats at the Sea Forest Waterway rowing venue, but the temperature stayed at a steady 25.1C.",
+    "Other measures did better.",
+    "A solar-blocking paint, first developed by NASA, can cut pavement heat by up to 8C.",
+    "Air conditioning has its own cost: refrigerants like HCFCs can trap up to 1,810 times more heat than carbon dioxide.",
+    "So organizers asked engineering firms to build greener cooling systems; a new design at Ariake Arena cuts cooling energy by up to 40%.",
+    "The marathon and race walk were moved to Sapporo, 517 miles (832km) away, which is on average 5C cooler.",
+    "That came after 40% of marathon runners dropped out at the Doha World Championships, but the decision was controversial.",
+    "Governor Yuriko Koike called it \"a decision without an agreement,\" and runner Ayuko Suzuki said it might cost Japanese athletes their home advantage."
+  ],
+  "questions": [
+    {
+      "question": "How much cooler can special paint make hot pavement?",
+      "options": [
+        "Up to 8C cooler",
+        "Exactly 25.1C cooler",
+        "About 40C cooler",
+        "Only 1C cooler"
+      ],
+      "answer": "Up to 8C cooler"
+    },
+    {
+      "question": "Why were the marathon and race walk moved from Tokyo to Sapporo for the Olympics?",
+      "options": [
+        "Sapporo is, on average, 5C cooler",
+        "Sapporo has much more artificial snow",
+        "Tokyo had no stadium for these events",
+        "The events were canceled after the Doha championships"
+      ],
+      "answer": "Sapporo is, on average, 5C cooler"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210728-how-tokyo-is-cooling-down-for-the-olympics"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Why soil is a surprisingly noisy place",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Soil is one of the most crowded places for life on Earth. Researchers have counted up to 100 million life forms in a single cup of dirt, from more than 5,000 taxa. Now scientists are listening to this hidden world. They push sensors into the ground to record the noises that worms, grubs, and roots make as they move and feed. The German researcher Carolyn-Monika Görres found she could tell apart two species of white grub larvae by their buzzing calls, which they make by grinding their jaws together. She thinks they sing to warn others away, because hungry larvae may attack each other when too many share the same patch of soil. Animals above ground use these vibrations too: wood turtles stomp their feet to imitate rain so worms come up, and mole rats bang on tunnel walls to communicate. Soil acoustics could also be useful. It might help ground managers find pest infestations without spraying pesticides everywhere, since pests like the grape root borer can cut a vineyard's yield by as much as 47%. But researchers also hear troubling things. In heavily farmed fields, Maeder says, 'things go quiet,' and quiet soil often hints that fewer species live there. A recent Food and Agriculture Organization report found that a third of the world's land is at least moderately degraded.",
+  "sentences": [
+    "Soil is one of the most crowded places for life on Earth.",
+    "Researchers have counted up to 100 million life forms in a single cup of dirt, from more than 5,000 taxa.",
+    "Now scientists are listening to this hidden world.",
+    "They push sensors into the ground to record the noises that worms, grubs, and roots make as they move and feed.",
+    "The German researcher Carolyn-Monika Görres found she could tell apart two species of white grub larvae by their buzzing calls, which they make by grinding their jaws together.",
+    "She thinks they sing to warn others away, because hungry larvae may attack each other when too many share the same patch of soil.",
+    "Animals above ground use these vibrations too: wood turtles stomp their feet to imitate rain so worms come up, and mole rats bang on tunnel walls to communicate.",
+    "Soil acoustics could also be useful.",
+    "It might help ground managers find pest infestations without spraying pesticides everywhere, since pests like the grape root borer can cut a vineyard's yield by as much as 47%.",
+    "But researchers also hear troubling things.",
+    "In heavily farmed fields, Maeder says, 'things go quiet,' and quiet soil often hints that fewer species live there.",
+    "A recent Food and Agriculture Organization report found that a third of the world's land is at least moderately degraded."
+  ],
+  "questions": [
+    {
+      "question": "What may quiet soil mean?",
+      "options": [
+        "Fewer living things live there.",
+        "The soil has more kinds of insects.",
+        "Farmers have added more chemicals.",
+        "The worms have moved above the ground."
+      ],
+      "answer": "Fewer living things live there."
+    },
+    {
+      "question": "Why does Carolyn-Monika Görres think white grub larvae make buzzing calls?",
+      "options": [
+        "They may be warning other larvae to stay away when the soil is crowded.",
+        "They are copying the sound of rain to bring worms to the surface.",
+        "They are calling farmers to ask for more space in the soil.",
+        "They are using the sound to find roots that contain flowing water."
+      ],
+      "answer": "They may be warning other larvae to stay away when the soil is crowded."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220225-the-people-eavesdropping-on-life-underground"
+}

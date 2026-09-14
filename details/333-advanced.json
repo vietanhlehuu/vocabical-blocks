@@ -1,0 +1,52 @@
+{
+  "title": "Why air pollution bamboozles pollinating bees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Polluted air appears to scramble the chemical conversation between flowers and the insects that pollinate them. In field experiments near Reading, England during the summers of 2018 and 2019, ecologist James Ryalls and colleagues found that black mustard plants shrouded in ozone and nitrogen oxides drew up to 70% fewer insect visitors overall, with 90% fewer visits to their flowers — even though pollutant concentrations sat well below levels US regulators deem safe. Robbie Girling, a co-author, admitted the team hadn't expected anything quite that dramatic. The mechanism seems to be largely olfactory: each floral fragrance is a blend of reactive compounds, and ozone or nitrogen oxides break them down mid-flight. Atmospheric scientist Jose D Fuentes has simulated the influence of ozone on floral scent compounds, finding that very reactive scent plumes may travel only a third of their clean-air distance — and because some compounds degrade faster than others, the bouquet insects have learned to recognize can turn unrecognizable. In wind-tunnel tests, honeybees trained on an original blend mostly failed when offered ozonated samples: just 32% responded at 6m (19.8ft) from the source, and only 10% at 12m (39.6ft). Night brings nitrate radicals, which are extremely reactive; Riffell's team recorded roughly 50% fewer tobacco hornworm moths visiting pale evening primrose, white-lined sphinx moths failing to recognize the scent at all, and seed and fruit counts down 28%. Pollution may also impair learning itself — after diesel exposure, 44% fewer honeybees could recall a trained scent 72 hours later — and ozone may dull the odor-sensing antennae of insects like bees and fig wasps. Researchers caution that only a handful of studies have quantified these effects, that cities may host adapted populations, and that one recent estimate attributes a more than 30% reduction in pollinator performance to air pollution. Whether this tips already-stressed insects over the edge remains an open question.",
+  "sentences": [
+    "Polluted air appears to scramble the chemical conversation between flowers and the insects that pollinate them.",
+    "In field experiments near Reading, England during the summers of 2018 and 2019, ecologist James Ryalls and colleagues found that black mustard plants shrouded in ozone and nitrogen oxides drew up to 70% fewer insect visitors overall, with 90% fewer visits to their flowers — even though pollutant concentrations sat well below levels US regulators deem safe.",
+    "Robbie Girling, a co-author, admitted the team hadn't expected anything quite that dramatic.",
+    "The mechanism seems to be largely olfactory: each floral fragrance is a blend of reactive compounds, and ozone or nitrogen oxides break them down mid-flight.",
+    "Atmospheric scientist Jose D Fuentes has simulated the influence of ozone on floral scent compounds, finding that very reactive scent plumes may travel only a third of their clean-air distance — and because some compounds degrade faster than others, the bouquet insects have learned to recognize can turn unrecognizable.",
+    "In wind-tunnel tests, honeybees trained on an original blend mostly failed when offered ozonated samples: just 32% responded at 6m (19.8ft) from the source, and only 10% at 12m (39.6ft).",
+    "Night brings nitrate radicals, which are extremely reactive; Riffell's team recorded roughly 50% fewer tobacco hornworm moths visiting pale evening primrose, white-lined sphinx moths failing to recognize the scent at all, and seed and fruit counts down 28%.",
+    "Pollution may also impair learning itself — after diesel exposure, 44% fewer honeybees could recall a trained scent 72 hours later — and ozone may dull the odor-sensing antennae of insects like bees and fig wasps.",
+    "Researchers caution that only a handful of studies have quantified these effects, that cities may host adapted populations, and that one recent estimate attributes a more than 30% reduction in pollinator performance to air pollution.",
+    "Whether this tips already-stressed insects over the edge remains an open question."
+  ],
+  "questions": [
+    {
+      "question": "What happened in the fields with dirty air?",
+      "options": [
+        "They had up to 70% fewer insect visits.",
+        "Their flowers received 90% more visits.",
+        "Bees found the flowers more easily.",
+        "The plants made more seeds and fruits."
+      ],
+      "answer": "They had up to 70% fewer insect visits."
+    },
+    {
+      "question": "Why did pollution make it harder for bees and other insects to find flowers?",
+      "options": [
+        "Polluting gases reacted with floral scent chemicals, changing the smells before they reached insects.",
+        "Pollution made the flowers stop producing any scent during the day.",
+        "The insects moved farther away because polluted fields had too many flowers.",
+        "Power plants and cars made the flowers change from yellow to darker colors."
+      ],
+      "answer": "Polluting gases reacted with floral scent chemicals, changing the smells before they reached insects."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about how air pollution affects pollination?",
+      "options": [
+        "Pollution can reduce pollination by disrupting floral scents and insect scent memory, but the size and long-term significance of the effect remain uncertain.",
+        "Pollution mainly increases pollination because insects visit flowers more often when scents break down.",
+        "Pollution has no meaningful effect on pollination because the measured concentrations were below US regulatory limits.",
+        "Pollution affects every pollinating insect and every city population in exactly the same way."
+      ],
+      "answer": "Pollution can reduce pollination by disrupting floral scents and insect scent memory, but the size and long-term significance of the effect remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240826-why-air-pollution-is-bad-news-for-bees"
+}

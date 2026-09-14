@@ -1,0 +1,53 @@
+{
+  "title": "'Predators that just run in and grab, stab and kill': The deep cave bacteria resistant to modern medicine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nearly 1,604 feet beneath the Chihuahuan Desert in New Mexico, Lechuguilla Cave stretches for 149 miles through total darkness. Its bacteria have been isolated for millions of years in near-starvation conditions, waging microscopic warfare on each other for scarce resources. Remarkably, they resist most antibiotics despite having been sealed away from humans until 1986. When microbiologist Hazel Barton teamed up with Gerard Wright in 2012 and hauled samples up from depths of over 1,200 feet, they found the microbes were resistant to essentially every natural antibiotic ever used clinically, though synthetic ones still killed them. One non-pathogenic strain, Paenibacillus sp LC231, shrugged off 26 of 40 antibiotics tested, including daptomycin, a last-resort drug against MRSA. Crucially, its resistance genes matched those of surface bacteria, showing that antibiotic resistance predates human medicine. That matters because antimicrobial resistance is now a global health crisis: it directly killed 1.14 million people in 2021, with an estimated 39 million deaths expected between 2025 and 2050. Wright argues that our heavy antibiotic use gave pathogenic bacteria the selective pressure to pick up these ancient defenses, and because bacteria swap genes quickly, resistance has spread fast. Cave microbes may point the way forward. Naowarat (Ann) Cheeptham, a microbiologist at Thompson Rivers University in Canada, has spent a decade screening more than 2,000 cave bacteria and found strains that kill multidrug-resistant E. coli and MRSA, though lack of funding has paused her search; the promising candidates are still sitting in her refrigerator. Researchers also hope understanding existing resistance mechanisms — pumps that spit drugs out, or enzymes that destroy them, the way clavulanic acid rescues penicillin — will let them design new drugs that defeat resistance before it ever shows up in the clinic.",
+  "sentences": [
+    "Nearly 1,604 feet beneath the Chihuahuan Desert in New Mexico, Lechuguilla Cave stretches for 149 miles through total darkness.",
+    "Its bacteria have been isolated for millions of years in near-starvation conditions, waging microscopic warfare on each other for scarce resources.",
+    "Remarkably, they resist most antibiotics despite having been sealed away from humans until 1986.",
+    "When microbiologist Hazel Barton teamed up with Gerard Wright in 2012 and hauled samples up from depths of over 1,200 feet, they found the microbes were resistant to essentially every natural antibiotic ever used clinically, though synthetic ones still killed them.",
+    "One non-pathogenic strain, Paenibacillus sp LC231, shrugged off 26 of 40 antibiotics tested, including daptomycin, a last-resort drug against MRSA.",
+    "Crucially, its resistance genes matched those of surface bacteria, showing that antibiotic resistance predates human medicine.",
+    "That matters because antimicrobial resistance is now a global health crisis: it directly killed 1.14 million people in 2021, with an estimated 39 million deaths expected between 2025 and 2050.",
+    "Wright argues that our heavy antibiotic use gave pathogenic bacteria the selective pressure to pick up these ancient defenses, and because bacteria swap genes quickly, resistance has spread fast.",
+    "Cave microbes may point the way forward.",
+    "Naowarat (Ann) Cheeptham, a microbiologist at Thompson Rivers University in Canada, has spent a decade screening more than 2,000 cave bacteria and found strains that kill multidrug-resistant E. coli and MRSA, though lack of funding has paused her search; the promising candidates are still sitting in her refrigerator.",
+    "Researchers also hope understanding existing resistance mechanisms — pumps that spit drugs out, or enzymes that destroy them, the way clavulanic acid rescues penicillin — will let them design new drugs that defeat resistance before it ever shows up in the clinic."
+  ],
+  "questions": [
+    {
+      "question": "Why did the cave bacteria learn to survive many antibiotic drugs?",
+      "options": [
+        "They fought each other because they had very little food.",
+        "Scientists gave them new medicines to practice against.",
+        "People brought antibiotics into the cave for millions of years.",
+        "They found plenty of food that made them stronger."
+      ],
+      "answer": "They fought each other because they had very little food."
+    },
+    {
+      "question": "What did the cave bacteria's resistance, despite being isolated from humans, show about antibiotic resistance?",
+      "options": [
+        "It began only after humans started using modern medicines.",
+        "It is an ancient trait, not only a modern problem caused by human drug use.",
+        "It occurs only in bacteria that cause disease in humans.",
+        "It disappears when bacteria live in places with very little food."
+      ],
+      "answer": "It is an ancient trait, not only a modern problem caused by human drug use."
+    },
+    {
+      "question": "According to Wright, how did heavy human antibiotic use help pathogenic bacteria spread resistance so quickly?",
+      "options": [
+        "It removed all resistance genes from pathogenic bacteria, so they had to develop new ones.",
+        "It created selective pressure for pathogens to acquire ancient defenses, and rapid gene swapping spread them.",
+        "It forced pathogenic bacteria to remain underground, where they could avoid exchanging genes.",
+        "It made synthetic antibiotics kill every resistant bacterium before resistance could spread."
+      ],
+      "answer": "It created selective pressure for pathogens to acquire ancient defenses, and rapid gene swapping spread them."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260318-the-deep-cave-bacteria-resistant-to-modern-medicine"
+}

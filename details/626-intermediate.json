@@ -1,0 +1,42 @@
+{
+  "title": "The genetic power of ancient trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Jim Robbins owns 15 acres of forest in Montana. In 2005, several of his centuries-old ponderosa pines died suddenly, killed by mountain pine beetles. The deeper cause was warm winters: when Robbins moved to Montana in the late 1970s, temperatures often fell below -40 degrees Fahrenheit, but now they rarely drop below zero Fahrenheit, so the beetles survive. Within three years, more than 90% of his forest was dead. The problem reached across western North America. British Columbia lost 80% of its mature lodgepole pine in 2006 and 2007, and a few years ago 129 million trees died in California. Scientists like Craig Allen say hotter droughts push trees past their limits, and big old trees suffer most because they need so much water. Wildfires killed a fifth of California's giant sequoias in the summer of 2021. One response comes from David Milarch, a Michigan farmer who began cloning America's biggest trees in the 1990s through the Champion Tree Project, now called the Archangel Ancient Tree Archive. His team plants cloned redwoods and sequoias in parks and burned areas, hoping to keep ancient tree genes alive.",
+  "sentences": [
+    "Jim Robbins owns 15 acres of forest in Montana.",
+    "In 2005, several of his centuries-old ponderosa pines died suddenly, killed by mountain pine beetles.",
+    "The deeper cause was warm winters: when Robbins moved to Montana in the late 1970s, temperatures often fell below -40 degrees Fahrenheit, but now they rarely drop below zero Fahrenheit, so the beetles survive.",
+    "Within three years, more than 90% of his forest was dead.",
+    "The problem reached across western North America.",
+    "British Columbia lost 80% of its mature lodgepole pine in 2006 and 2007, and a few years ago 129 million trees died in California.",
+    "Scientists like Craig Allen say hotter droughts push trees past their limits, and big old trees suffer most because they need so much water.",
+    "Wildfires killed a fifth of California's giant sequoias in the summer of 2021.",
+    "One response comes from David Milarch, a Michigan farmer who began cloning America's biggest trees in the 1990s through the Champion Tree Project, now called the Archangel Ancient Tree Archive.",
+    "His team plants cloned redwoods and sequoias in parks and burned areas, hoping to keep ancient tree genes alive."
+  ],
+  "questions": [
+    {
+      "question": "Why did the small beetles survive in Montana?",
+      "options": [
+        "The winters were not cold enough to kill them.",
+        "The trees gave them extra food in winter.",
+        "Farmers moved them to warmer forests.",
+        "Wildfires protected them from the cold."
+      ],
+      "answer": "The winters were not cold enough to kill them."
+    },
+    {
+      "question": "How did Montana's warmer winters affect the mountain pine beetles compared with the late 1970s?",
+      "options": [
+        "They survived more often because temperatures now rarely fall below zero Fahrenheit.",
+        "They became weaker because temperatures now often fall below -40 degrees Fahrenheit.",
+        "They disappeared because warm winters killed all the mature pines.",
+        "They moved away because Montana became colder than western North America."
+      ],
+      "answer": "They survived more often because temperatures now rarely fall below zero Fahrenheit."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220623-the-genetic-power-of-ancient-trees"
+}

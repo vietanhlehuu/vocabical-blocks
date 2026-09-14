@@ -1,0 +1,51 @@
+{
+  "title": "Your heart rate is more uneven than you think. This is what it says about your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heart rate variability — the tiny, millisecond-scale fluctuation in the time between beats — has become one of the most talked-about numbers on fitness trackers, and research suggests it reflects cardiovascular health, stress levels, exercise recovery, and possibly how well someone is aging. A healthy heart is never metronomic: when you exert yourself, variability drops because the heart must keep a fast, steady pace, while at rest it speeds up on the inhale and slows on the exhale. Higher average variability generally signals a nervous system that can shift between fight-or-flight and rest-and-digest; low variability suggests being stuck in stress mode. There's no universal ideal — averages shift with age, sex, fitness, device, and calculation method, though one brand reports 65 milliseconds for men versus 62 for women, and 78 for 25-year-olds against 44 for 55-year-olds. The mental health evidence is intriguing but comes with caveats: a 2023 review found lower variability across most studies of people with anxiety and depression, and conditions from PTSD to schizophrenia show similar patterns, yet much of this research is small, unreplicated, and complicated by the field's lack of standardized measurement — five minutes of monitoring versus a full day yields different answers, and devices vary widely in accuracy. Some researchers see promise in deliberately raising variability through breathwork, which studies — mostly small and preliminary — tie to better sleep, lower blood pressure, and reduced chronic pain. But skeptics like Dennis Larsson view the metric as diagnostic rather than something to treat directly, and Deepak Bhatt, who directs a heart hospital at Mount Sinai, calls it chicken-and-egg: what matters may be the healthy behaviors that improve it. Karin Steere's research adds that chest-worn monitors outperform wrist devices, and that trends over time beat any single reading. For most people, Bhatt argues, plain old numbers — heart rate, blood pressure, weight, waist circumference, cholesterol — remain the ones worth knowing.",
+  "sentences": [
+    "Heart rate variability — the tiny, millisecond-scale fluctuation in the time between beats — has become one of the most talked-about numbers on fitness trackers, and research suggests it reflects cardiovascular health, stress levels, exercise recovery, and possibly how well someone is aging.",
+    "A healthy heart is never metronomic: when you exert yourself, variability drops because the heart must keep a fast, steady pace, while at rest it speeds up on the inhale and slows on the exhale.",
+    "Higher average variability generally signals a nervous system that can shift between fight-or-flight and rest-and-digest; low variability suggests being stuck in stress mode.",
+    "There's no universal ideal — averages shift with age, sex, fitness, device, and calculation method, though one brand reports 65 milliseconds for men versus 62 for women, and 78 for 25-year-olds against 44 for 55-year-olds.",
+    "The mental health evidence is intriguing but comes with caveats: a 2023 review found lower variability across most studies of people with anxiety and depression, and conditions from PTSD to schizophrenia show similar patterns, yet much of this research is small, unreplicated, and complicated by the field's lack of standardized measurement — five minutes of monitoring versus a full day yields different answers, and devices vary widely in accuracy.",
+    "Some researchers see promise in deliberately raising variability through breathwork, which studies — mostly small and preliminary — tie to better sleep, lower blood pressure, and reduced chronic pain.",
+    "But skeptics like Dennis Larsson view the metric as diagnostic rather than something to treat directly, and Deepak Bhatt, who directs a heart hospital at Mount Sinai, calls it chicken-and-egg: what matters may be the healthy behaviors that improve it.",
+    "Karin Steere's research adds that chest-worn monitors outperform wrist devices, and that trends over time beat any single reading.",
+    "For most people, Bhatt argues, plain old numbers — heart rate, blood pressure, weight, waist circumference, cholesterol — remain the ones worth knowing."
+  ],
+  "questions": [
+    {
+      "question": "What does higher heart rate variability usually show?",
+      "options": [
+        "The body can calm down after stress.",
+        "The heart beats exactly like a clock.",
+        "The person never feels stressed.",
+        "The person has low blood pressure."
+      ],
+      "answer": "The body can calm down after stress."
+    },
+    {
+      "question": "Why is there no single ideal heart rate variability number for everyone?",
+      "options": [
+        "It depends on age, fitness, sex, and the device used.",
+        "It is always exactly the same in a healthy heart.",
+        "It depends only on how much water a person drinks.",
+        "Doctors cannot measure it in milliseconds."
+      ],
+      "answer": "It depends on age, fitness, sex, and the device used."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's view of heart rate variability as a health metric?",
+      "options": [
+        "It may reflect several aspects of health, but measurement limits mean trends and healthy behaviors matter more than chasing one score.",
+        "It is a fully standardized diagnostic test that can replace blood pressure and weight measurements.",
+        "Raising the number through breathwork is proven to treat every related mental and physical condition.",
+        "A single reading from a wrist device gives a more reliable answer than long-term monitoring."
+      ],
+      "answer": "It may reflect several aspects of health, but measurement limits mean trends and healthy behaviors matter more than chasing one score."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260506-heart-rate-variability-can-say-a-lot-about-your-health-and-heres-how-to-track-it"
+}

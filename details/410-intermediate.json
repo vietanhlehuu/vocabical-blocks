@@ -1,0 +1,40 @@
+{
+  "title": "Talking on the Moon: The quest to establish a lunar mobile phone network",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Apollo 11 astronauts landed on the Moon on 20 July 1969, around 600 million people watched a blurry, low-quality broadcast. Matt Cosby of Goonhilly Earth Station says no one will accept that quality today; future missions should stream 4K video at up to 500 megabits, ten times better than before. Nasa has been studying how to bring Earth's 4G and 5G technology to the lunar surface. Its Lunar Surface Propagation project models how wireless signals will behave at the Moon's South Pole, where Nasa's Artemis program hopes to land. That area is challenging: Shackleton Crater is two miles deep and 12 miles wide—deeper than the Grand Canyon—and fine dust lets radio waves reach hidden boulders. From the South Pole, Earth is visible only about two weeks each month, and signals can interfere with themselves through reflections. A big test comes with Intuitive Machines' IM-2 mission: Nasa funded Nokia Bell Labs to demonstrate the first cellular network on the Moon, connecting its lander to a rover. Relay satellites from China, Esa, and companies like SSTL would then keep astronauts connected even on the Moon's far side.",
+  "sentences": [
+    "When Apollo 11 astronauts landed on the Moon on 20 July 1969, around 600 million people watched a blurry, low-quality broadcast.",
+    "Matt Cosby of Goonhilly Earth Station says no one will accept that quality today; future missions should stream 4K video at up to 500 megabits, ten times better than before.",
+    "Nasa has been studying how to bring Earth's 4G and 5G technology to the lunar surface.",
+    "Its Lunar Surface Propagation project models how wireless signals will behave at the Moon's South Pole, where Nasa's Artemis program hopes to land.",
+    "That area is challenging: Shackleton Crater is two miles deep and 12 miles wide—deeper than the Grand Canyon—and fine dust lets radio waves reach hidden boulders.",
+    "From the South Pole, Earth is visible only about two weeks each month, and signals can interfere with themselves through reflections.",
+    "A big test comes with Intuitive Machines' IM-2 mission: Nasa funded Nokia Bell Labs to demonstrate the first cellular network on the Moon, connecting its lander to a rover.",
+    "Relay satellites from China, Esa, and companies like SSTL would then keep astronauts connected even on the Moon's far side."
+  ],
+  "questions": [
+    {
+      "question": "What is Nasa testing on the Moon?",
+      "options": [
+        "A new kind of spacesuit",
+        "4G and 5G phone networks",
+        "A way to grow food",
+        "A new method for landing rockets"
+      ],
+      "answer": "4G and 5G phone networks"
+    },
+    {
+      "question": "Why is bringing wireless networks to the Moon's South Pole difficult?",
+      "options": [
+        "The area has difficult terrain and conditions that can disrupt radio signals.",
+        "The area is always hidden from Earth by the Moon's shadow.",
+        "The area has no sunlight or water ice anywhere nearby.",
+        "The area is too close to Earth's existing phone networks."
+      ],
+      "answer": "The area has difficult terrain and conditions that can disrupt radio signals."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240308-talking-on-the-moon-the-quest-to-establish-lunar-wifi"
+}

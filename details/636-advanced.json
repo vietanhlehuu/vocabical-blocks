@@ -1,0 +1,54 @@
+{
+  "title": "Garbology: How to spot patterns in people's waste",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Garbage, whether flushed, discarded, or recycled, carries information about human behavior that is hard to get any other way — which is why a small band of researchers happily call themselves garbologists. The field's origins are almost comic: in the late 1980s, at the height of the American AIDS epidemic, Baltimore health workers scooped used condoms out of sewage to track safe-sex compliance, tallying between 200 and 400 a day by early 1988. Officials abroad copied the method; in 2006, sewage workers in Eswatini estimated condom use had jumped 50%. Anthropologist William Rathje gave the practice real scientific standing with the Tucson Garbage Project, excavating Arizona landfills and exposing how questionnaires understate junk food and alcohol consumption. When official archives fall short, trash steps in: historian Jeremy Brown haunted Tianjin flea markets for discarded documents that revealed how local governments orchestrated deportations during China's Cultural Revolution. A professor in South Korea has gathered more than 1,400 North Korean product wrappers from beaches — packaging that has grown increasingly sophisticated, hinting at subtle cultural shifts in a country where daily life is heavily restricted. Archaeologist Grzegorz Kiarszys has sifted abandoned Soviet nuclear bases in Poland, finding domestic debris and relatively expensive toys like Lego, suggesting officers had access to foreign currency. Businesses have taken note too: a 1970s 'dustbin audit' helped yogurt brand Ski gauge rivals, though Proctor & Gamble halted a dumpster-diving project targeting Unilever in 2001. There's an uncomfortable underside as well. Anthropologist Thomas Hylland Eriksen sees mounting waste piles as symptoms of 'overheated modernity.' Notably, a 2003 study found the Native American Tohono O'odham people generated less than a third of the solid waste per person per day of the US average. Health anthropologist Jeremiah Mock, who collected cigarette butts and vaping pods outside 12 California high schools — Juul products made up roughly a fifth of smoking-related litter — brought bags of it to hearings, and in 2019 many California jurisdictions banned vaping products from sale.",
+  "sentences": [
+    "Garbage, whether flushed, discarded, or recycled, carries information about human behavior that is hard to get any other way — which is why a small band of researchers happily call themselves garbologists.",
+    "The field's origins are almost comic: in the late 1980s, at the height of the American AIDS epidemic, Baltimore health workers scooped used condoms out of sewage to track safe-sex compliance, tallying between 200 and 400 a day by early 1988.",
+    "Officials abroad copied the method; in 2006, sewage workers in Eswatini estimated condom use had jumped 50%.",
+    "Anthropologist William Rathje gave the practice real scientific standing with the Tucson Garbage Project, excavating Arizona landfills and exposing how questionnaires understate junk food and alcohol consumption.",
+    "When official archives fall short, trash steps in: historian Jeremy Brown haunted Tianjin flea markets for discarded documents that revealed how local governments orchestrated deportations during China's Cultural Revolution.",
+    "A professor in South Korea has gathered more than 1,400 North Korean product wrappers from beaches — packaging that has grown increasingly sophisticated, hinting at subtle cultural shifts in a country where daily life is heavily restricted.",
+    "Archaeologist Grzegorz Kiarszys has sifted abandoned Soviet nuclear bases in Poland, finding domestic debris and relatively expensive toys like Lego, suggesting officers had access to foreign currency.",
+    "Businesses have taken note too: a 1970s 'dustbin audit' helped yogurt brand Ski gauge rivals, though Proctor & Gamble halted a dumpster-diving project targeting Unilever in 2001.",
+    "There's an uncomfortable underside as well.",
+    "Anthropologist Thomas Hylland Eriksen sees mounting waste piles as symptoms of 'overheated modernity.'",
+    "Notably, a 2003 study found the Native American Tohono O'odham people generated less than a third of the solid waste per person per day of the US average.",
+    "Health anthropologist Jeremiah Mock, who collected cigarette butts and vaping pods outside 12 California high schools — Juul products made up roughly a fifth of smoking-related litter — brought bags of it to hearings, and in 2019 many California jurisdictions banned vaping products from sale."
+  ],
+  "questions": [
+    {
+      "question": "What did workers in Baltimore count in wastewater?",
+      "options": [
+        "Used bottles",
+        "Used condoms",
+        "Food wrappers",
+        "Cigarette butts"
+      ],
+      "answer": "Used condoms"
+    },
+    {
+      "question": "Why did health experts in Baltimore count flushed condoms during the AIDS epidemic?",
+      "options": [
+        "To measure how much wastewater the city produced",
+        "To identify where people bought condoms",
+        "To see whether people were practicing safe sex",
+        "To compare Baltimore with Tucson"
+      ],
+      "answer": "To see whether people were practicing safe sex"
+    },
+    {
+      "question": "What broader conclusion is best supported by the examples of garbology in the advanced summary?",
+      "options": [
+        "Discarded material can reveal human behavior and social change when other sources are incomplete",
+        "Trash always gives a more accurate picture than interviews or official records",
+        "Researchers can understand every society completely by studying its waste",
+        "Businesses are the main group that benefits from examining discarded material"
+      ],
+      "answer": "Discarded material can reveal human behavior and social change when other sources are incomplete"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220429-garbology-how-to-spot-patterns-in-peoples-waste"
+}

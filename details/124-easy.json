@@ -1,0 +1,29 @@
+{
+  "title": "TikTok is tracking you, even if you don't use the app. Here's how to stop it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "TikTok collects information about people, even people who never use the app. A small hidden tool called a \"pixel\" sits on many websites. It can send TikTok things like email addresses and health information. One cancer website sent TikTok an email address when the writer clicked a button. TikTok says websites must follow privacy laws. DuckDuckGo, a privacy company, says TikTok has trackers on about 5% of top websites, while Google has trackers on almost 72%. You can protect yourself in about five minutes: use a private browser like DuckDuckGo or Brave, or install a tracker blocker.",
+  "sentences": [
+    "TikTok collects information about people, even people who never use the app.",
+    "A small hidden tool called a \"pixel\" sits on many websites.",
+    "It can send TikTok things like email addresses and health information.",
+    "One cancer website sent TikTok an email address when the writer clicked a button.",
+    "TikTok says websites must follow privacy laws.",
+    "DuckDuckGo, a privacy company, says TikTok has trackers on about 5% of top websites, while Google has trackers on almost 72%.",
+    "You can protect yourself in about five minutes: use a private browser like DuckDuckGo or Brave, or install a tracker blocker."
+  ],
+  "questions": [
+    {
+      "question": "What can a TikTok pixel send to TikTok?",
+      "options": [
+        "Email addresses and health information",
+        "Only public videos and comments",
+        "Passwords and bank account numbers",
+        "The names of every website visitor"
+      ],
+      "answer": "Email addresses and health information"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260210-tiktok-is-tracking-you-even-if-you-dont-use-the-app-heres-how-to-stop-it"
+}

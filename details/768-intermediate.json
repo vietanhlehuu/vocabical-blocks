@@ -1,0 +1,43 @@
+{
+  "title": "The weird space that lies outside our Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The edge of our Solar System is not an empty wall. It's a turbulent region where the solar wind — a stream of charged particles flowing out from the Sun — crashes into gas, dust, and cosmic rays between the stars. Two spacecraft, Voyager 1 and Voyager 2, have given scientists their first direct look at this place. Launched in 1977, they became the first human-made objects to leave the Solar System, crossing into interstellar space in 2012 and 2018. Today they're around 13 billion and 11 billion miles from Earth. Their data showed that the boundary, called the heliopause (the outer edge of the Sun's protective bubble), isn't a thin surface. It's millions of kilometers thick, with magnetic fields fighting each other like \"the plunge pool under Niagara Falls,\" as astronomer Michele Bannister describes it. That bubble shields us from cosmic rays; researcher Jamie Rankin says the Sun filters out 90% of this radiation. In 2014, a surge of solar wind raced past Earth at close to 800 km per second (497 miles per second). Surprisingly, such blasts barely change the bubble's size — what matters more is the denser or thinner space the bubble moves through. Three more Nasa probes will soon join the Voyagers.",
+  "sentences": [
+    "The edge of our Solar System is not an empty wall.",
+    "It's a turbulent region where the solar wind — a stream of charged particles flowing out from the Sun — crashes into gas, dust, and cosmic rays between the stars.",
+    "Two spacecraft, Voyager 1 and Voyager 2, have given scientists their first direct look at this place.",
+    "Launched in 1977, they became the first human-made objects to leave the Solar System, crossing into interstellar space in 2012 and 2018.",
+    "Today they're around 13 billion and 11 billion miles from Earth.",
+    "Their data showed that the boundary, called the heliopause (the outer edge of the Sun's protective bubble), isn't a thin surface.",
+    "It's millions of kilometers thick, with magnetic fields fighting each other like \"the plunge pool under Niagara Falls,\" as astronomer Michele Bannister describes it.",
+    "That bubble shields us from cosmic rays; researcher Jamie Rankin says the Sun filters out 90% of this radiation.",
+    "In 2014, a surge of solar wind raced past Earth at close to 800 km per second (497 miles per second).",
+    "Surprisingly, such blasts barely change the bubble's size — what matters more is the denser or thinner space the bubble moves through.",
+    "Three more Nasa probes will soon join the Voyagers."
+  ],
+  "questions": [
+    {
+      "question": "When did Voyager 2 enter interstellar space?",
+      "options": [
+        "2008",
+        "2012",
+        "2018",
+        "2022"
+      ],
+      "answer": "2018"
+    },
+    {
+      "question": "According to the Voyagers' data, what mainly determines whether the heliosphere shrinks or grows?",
+      "options": [
+        "The speed of every solar-wind blast",
+        "The density of the interstellar space around it",
+        "The distance between Earth and the Sun",
+        "The number of spacecraft near the boundary"
+      ],
+      "answer": "The density of the interstellar space around it"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200908-the-weird-space-that-lies-outside-our-solar-system"
+}

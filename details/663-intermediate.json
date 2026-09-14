@@ -1,0 +1,40 @@
+{
+  "title": "Lithium batteries’ big unanswered question",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Electric cars and big battery systems are spreading fast, but old lithium batteries are creating a serious problem because they are hard to recycle. General Motors plans to stop selling gas-powered vehicles by 2035, Audi by 2033, and BloombergNEF expects two-thirds of new passenger cars to be electric by 2040. Yet only about 5% of lithium batteries are recycled worldwide, mostly because shredding them gives low-value products, so recycling costs more than mining fresh lithium. Mining is also heavy on nature: one tonne of lithium takes about 500,000 gallons of water, and in Chile's Atacama Salt Flats, mining has been linked to less vegetation and more drought. Scientists like Shirley Meng of the University of California, San Diego want \"direct recycling,\" which repairs parts like the cathode so they can be reused. Andrew Abbott's team at the Faraday Institution developed an ultrasonic method that processes 100 times more material than standard methods, and it costs less than half as much as making a new battery from raw materials. Others, such as Jodie Lutkenhaus at Texas A&M University, are testing batteries made of organic materials that can break down on command. Around 2025, millions of EV batteries will reach the end of their first lives, so better recycling can't come soon enough.",
+  "sentences": [
+    "Electric cars and big battery systems are spreading fast, but old lithium batteries are creating a serious problem because they are hard to recycle.",
+    "General Motors plans to stop selling gas-powered vehicles by 2035, Audi by 2033, and BloombergNEF expects two-thirds of new passenger cars to be electric by 2040.",
+    "Yet only about 5% of lithium batteries are recycled worldwide, mostly because shredding them gives low-value products, so recycling costs more than mining fresh lithium.",
+    "Mining is also heavy on nature: one tonne of lithium takes about 500,000 gallons of water, and in Chile's Atacama Salt Flats, mining has been linked to less vegetation and more drought.",
+    "Scientists like Shirley Meng of the University of California, San Diego want \"direct recycling,\" which repairs parts like the cathode so they can be reused.",
+    "Andrew Abbott's team at the Faraday Institution developed an ultrasonic method that processes 100 times more material than standard methods, and it costs less than half as much as making a new battery from raw materials.",
+    "Others, such as Jodie Lutkenhaus at Texas A&M University, are testing batteries made of organic materials that can break down on command.",
+    "Around 2025, millions of EV batteries will reach the end of their first lives, so better recycling can't come soon enough."
+  ],
+  "questions": [
+    {
+      "question": "What does General Motors want to stop selling by 2035?",
+      "options": [
+        "Gas-powered cars",
+        "Electric cars",
+        "Lithium batteries",
+        "Battery recycling machines"
+      ],
+      "answer": "Gas-powered cars"
+    },
+    {
+      "question": "Why are only about 5% of lithium batteries recycled worldwide, according to the intermediate summary?",
+      "options": [
+        "Because most batteries are too small to collect",
+        "Because shredding produces low-value products, making recycling more expensive than mining fresh lithium",
+        "Because electric cars are expected to disappear by 2040",
+        "Because recycling uses more water than mining lithium"
+      ],
+      "answer": "Because shredding produces low-value products, making recycling more expensive than mining fresh lithium"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220105-lithium-batteries-big-unanswered-question"
+}

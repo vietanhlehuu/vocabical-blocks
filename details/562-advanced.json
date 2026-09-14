@@ -1,0 +1,52 @@
+{
+  "title": "Cosmic megastructures: The largest objects in the Universe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2021, Alexia Lopez, then a PhD student at the University of Central Lancashire in the UK, was using quasars — distant galaxies that emit extraordinary amounts of light — to hunt for ionized magnesium, a telltale sign of gas clouds surrounding galaxies. Plotting a small galaxy cluster by this method, she stumbled into what she calls a happy accident: between 45 and 50 gas clouds, each tied to at least one galaxy, arranged in an arc 3.3 billion light years across, some 9.3 billion light years away in the constellation Boötes. The Giant Arc spans roughly 1/15th the radius of the observable Universe; if visible from Earth, it would stretch across the sky like 35 full moons laid side by side. In January 2024, she announced a second megastructure, the Big Ring, 1.3 billion light years in diameter. Such structures sit uneasily with the cosmological principle, a cornerstone of the standard model, which holds that on large scales the Universe should look roughly the same everywhere, smooth and uniform, with no giant irregularities. Subir Sarkar, a theoretical physicist at the University of Oxford, adds a timing problem: under gravitational instability, anything larger than about 1.2 billion light years shouldn't have had time to form in a Universe only around 14 billion years old. And the Giant Arc isn't alone — the CfA2 Great Wall (1989), the Sloan Great Wall at nearly 1.5 billion light years, the Laniakea supercluster discovered in 2014 at 520 million light years across, the BOSS Great Wall of 830 galaxies, the South Pole Wall at 1.4 billion light years, and the record-holding Hercules-Corona Borealis Great Wall, a staggering 10 billion light years across. Lopez's statistics are strong but not bulletproof: her results carry a confidence level of 99.9997 percent, yet at 4.5 sigma they fall short of the 5-sigma gold standard, so a chance arrangement can't be fully ruled out — though Sarkar himself thinks it is \"a genuine physical chain of superclusters.\" If more such structures are confirmed, astronomers may have to rewrite or at least revise the standard model, as they already did with dark matter, thought to make up 27% of the Universe after Fritz Zwicky's 1933 mass measurements, and dark energy, added in 1998 when two teams found the Universe's expansion speeding up. The planned 10-year Legacy Survey of Space and Time may finally settle the question.",
+  "sentences": [
+    "In 2021, Alexia Lopez, then a PhD student at the University of Central Lancashire in the UK, was using quasars — distant galaxies that emit extraordinary amounts of light — to hunt for ionized magnesium, a telltale sign of gas clouds surrounding galaxies.",
+    "Plotting a small galaxy cluster by this method, she stumbled into what she calls a happy accident: between 45 and 50 gas clouds, each tied to at least one galaxy, arranged in an arc 3.3 billion light years across, some 9.3 billion light years away in the constellation Boötes.",
+    "The Giant Arc spans roughly 1/15th the radius of the observable Universe; if visible from Earth, it would stretch across the sky like 35 full moons laid side by side.",
+    "In January 2024, she announced a second megastructure, the Big Ring, 1.3 billion light years in diameter.",
+    "Such structures sit uneasily with the cosmological principle, a cornerstone of the standard model, which holds that on large scales the Universe should look roughly the same everywhere, smooth and uniform, with no giant irregularities.",
+    "Subir Sarkar, a theoretical physicist at the University of Oxford, adds a timing problem: under gravitational instability, anything larger than about 1.2 billion light years shouldn't have had time to form in a Universe only around 14 billion years old.",
+    "And the Giant Arc isn't alone — the CfA2 Great Wall (1989), the Sloan Great Wall at nearly 1.5 billion light years, the Laniakea supercluster discovered in 2014 at 520 million light years across, the BOSS Great Wall of 830 galaxies, the South Pole Wall at 1.4 billion light years, and the record-holding Hercules-Corona Borealis Great Wall, a staggering 10 billion light years across.",
+    "Lopez's statistics are strong but not bulletproof: her results carry a confidence level of 99.9997 percent, yet at 4.5 sigma they fall short of the 5-sigma gold standard, so a chance arrangement can't be fully ruled out — though Sarkar himself thinks it is \"a genuine physical chain of superclusters.\"",
+    "If more such structures are confirmed, astronomers may have to rewrite or at least revise the standard model, as they already did with dark matter, thought to make up 27% of the Universe after Fritz Zwicky's 1933 mass measurements, and dark energy, added in 1998 when two teams found the Universe's expansion speeding up.",
+    "The planned 10-year Legacy Survey of Space and Time may finally settle the question."
+  ],
+  "questions": [
+    {
+      "question": "What did Alexia Lopez find in space in 2021?",
+      "options": [
+        "A giant arc of galaxies",
+        "A new planet",
+        "A black hole",
+        "A nearby star"
+      ],
+      "answer": "A giant arc of galaxies"
+    },
+    {
+      "question": "Why do the Giant Arc and the Big Ring challenge the standard model of cosmology?",
+      "options": [
+        "They are made entirely of dark matter.",
+        "They are enormous structures in a universe expected to be fairly uniform on large scales.",
+        "They are much closer to Earth than scientists expected.",
+        "They prove that the Universe is less than 14 billion years old."
+      ],
+      "answer": "They are enormous structures in a universe expected to be fairly uniform on large scales."
+    },
+    {
+      "question": "Which statement best captures the caveat attached to Lopez's evidence for the Giant Arc?",
+      "options": [
+        "The evidence is too weak to suggest any unusual structure.",
+        "The evidence meets the 5-sigma gold standard, so chance can be ruled out.",
+        "The confidence is 99.9997 percent, but the 4.5-sigma result is below 5 sigma, so chance cannot be fully ruled out.",
+        "The evidence proves that dark matter makes up 27 percent of the Giant Arc."
+      ],
+      "answer": "The confidence is 99.9997 percent, but the 4.5-sigma result is below 5 sigma, so chance cannot be fully ruled out."
+    }
+  ],
+  "level": "advanced",
+  "source_url": null
+}

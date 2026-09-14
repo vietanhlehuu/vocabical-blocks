@@ -1,0 +1,42 @@
+{
+  "title": "Is the UK poised to return to space launches?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The UK is getting ready to launch rockets into space again. On 24 May 2021, the government announced plans for several small spaceports around Great Britain, with the first launches possible as early as summer 2022. These will not be giant centers like Kennedy Space Center in the US — the largest rocket will be only about 30m (100ft) tall. The UK has done this before: in the late 1960s it launched Black Arrow rockets from Woomera, Australia, but canceled the project soon after. Today most commercial satellites fly in low Earth orbit, between 200 and 2,000km above the planet. For these orbits, launching away from the Equator helps, because Scotland's slower spin rate makes north-to-south polar orbits easier to reach. Spaceports on the north coast and Shetland will offer vertical launches, away from population centers. Sites on the west and south coasts will offer horizontal launches from existing airports — a plane carries a rocket to about 10km before releasing it. Spaceport Cornwall says it is ready now, with one of the UK's longest runways at 2,744m. Not everyone supports the plan: regulators raised concerns about peat and noise at some proposed sites, though a judge dismissed objections against the Sutherland spaceport.",
+  "sentences": [
+    "The UK is getting ready to launch rockets into space again.",
+    "On 24 May 2021, the government announced plans for several small spaceports around Great Britain, with the first launches possible as early as summer 2022.",
+    "These will not be giant centers like Kennedy Space Center in the US — the largest rocket will be only about 30m (100ft) tall.",
+    "The UK has done this before: in the late 1960s it launched Black Arrow rockets from Woomera, Australia, but canceled the project soon after.",
+    "Today most commercial satellites fly in low Earth orbit, between 200 and 2,000km above the planet.",
+    "For these orbits, launching away from the Equator helps, because Scotland's slower spin rate makes north-to-south polar orbits easier to reach.",
+    "Spaceports on the north coast and Shetland will offer vertical launches, away from population centers.",
+    "Sites on the west and south coasts will offer horizontal launches from existing airports — a plane carries a rocket to about 10km before releasing it.",
+    "Spaceport Cornwall says it is ready now, with one of the UK's longest runways at 2,744m.",
+    "Not everyone supports the plan: regulators raised concerns about peat and noise at some proposed sites, though a judge dismissed objections against the Sutherland spaceport."
+  ],
+  "questions": [
+    {
+      "question": "What will the rockets carry?",
+      "options": [
+        "small spaceports",
+        "small satellites",
+        "planes",
+        "Black Arrow rockets"
+      ],
+      "answer": "small satellites"
+    },
+    {
+      "question": "Why does launching from Scotland help make north-to-south polar orbits easier to reach?",
+      "options": [
+        "Scotland is closer to the Equator than most launch sites.",
+        "Scotland has the longest runways in Great Britain.",
+        "Scotland's slower spin rate makes these orbits easier to reach.",
+        "Scotland's northern sites can launch every rocket vertically."
+      ],
+      "answer": "Scotland's slower spin rate makes these orbits easier to reach."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220106-is-the-uk-poised-to-return-to-space-launches"
+}

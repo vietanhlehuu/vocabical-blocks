@@ -1,0 +1,51 @@
+{
+  "title": "The ancient memories trapped in the world’s glaciers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The world's glaciers are vanishing, and with them an irreplaceable natural archive. The IPCC estimates that if warming continues unabated, most of the planet's ice cover — apart from Greenland's and Antarctica's ice sheets — could disappear by the end of the century, and current projections suggest many glaciers have little hope of surviving beyond a few human generations, with some losing a third of their ice over the next hundred years. That loss threatens the 1.5 billion people who rely on glaciers for drinking water and irrigation, but it also erases a scientific record: bubbles of ancient gas, dust, pollen, and microorganisms preserved for millennia. The ice itself works as a \"paleothermometer,\" recording temperatures from the time each layer of snow fell, letting researchers reconstruct climate history over millennia. The Ice Memory project, founded in part by paleoclimatologist Carlo Barbante of Ca' Foscari University in Venice, aims to rescue samples before they're gone. Glaciologist François Burgay collected cores on Mont Blanc in August 2016; the team later drilled on Bolivia's 6,300m (20,669ft) Illimani, with Kilimanjaro next and teams from Russia, the US, and China contributing material. Cores, sometimes extracted from depths of 900m (2,953ft), will be stored in a low-cost snow vault near the French-Italian Concordia station — though Barbante concedes it will likely subside within a decade or two and need rebuilding. Antarctica was chosen because it averages around -50C and, under the 1959 Antarctic Treaty, belongs to no country; still, geologist Bess Koffmann warns the treaty comes up for renegotiation in 30 years and a nation might refuse to sign to exploit minerals. Unesco has backed the effort, and the researchers hope future techniques — perhaps analyzing cores without touching them, or studying preserved viruses and bacteria — will justify saving the ice now.",
+  "sentences": [
+    "The world's glaciers are vanishing, and with them an irreplaceable natural archive.",
+    "The IPCC estimates that if warming continues unabated, most of the planet's ice cover — apart from Greenland's and Antarctica's ice sheets — could disappear by the end of the century, and current projections suggest many glaciers have little hope of surviving beyond a few human generations, with some losing a third of their ice over the next hundred years.",
+    "That loss threatens the 1.5 billion people who rely on glaciers for drinking water and irrigation, but it also erases a scientific record: bubbles of ancient gas, dust, pollen, and microorganisms preserved for millennia.",
+    "The ice itself works as a \"paleothermometer,\" recording temperatures from the time each layer of snow fell, letting researchers reconstruct climate history over millennia.",
+    "The Ice Memory project, founded in part by paleoclimatologist Carlo Barbante of Ca' Foscari University in Venice, aims to rescue samples before they're gone.",
+    "Glaciologist François Burgay collected cores on Mont Blanc in August 2016; the team later drilled on Bolivia's 6,300m (20,669ft) Illimani, with Kilimanjaro next and teams from Russia, the US, and China contributing material.",
+    "Cores, sometimes extracted from depths of 900m (2,953ft), will be stored in a low-cost snow vault near the French-Italian Concordia station — though Barbante concedes it will likely subside within a decade or two and need rebuilding.",
+    "Antarctica was chosen because it averages around -50C and, under the 1959 Antarctic Treaty, belongs to no country; still, geologist Bess Koffmann warns the treaty comes up for renegotiation in 30 years and a nation might refuse to sign to exploit minerals.",
+    "Unesco has backed the effort, and the researchers hope future techniques — perhaps analyzing cores without touching them, or studying preserved viruses and bacteria — will justify saving the ice now."
+  ],
+  "questions": [
+    {
+      "question": "Where do the scientists hope to keep the ice safe?",
+      "options": [
+        "In Antarctica",
+        "On Mont Blanc",
+        "In a laboratory in Venice",
+        "On a mountain in Bolivia"
+      ],
+      "answer": "In Antarctica"
+    },
+    {
+      "question": "Why do researchers melt some of the ice samples in laboratories?",
+      "options": [
+        "To measure gases and metals that reveal information about the past",
+        "To make enough drinking water for the 1.5 billion people who need glaciers",
+        "To prevent the ice cores from reaching the cold vault in Antarctica",
+        "To test whether the glaciers are shrinking because of farming"
+      ],
+      "answer": "To measure gases and metals that reveal information about the past"
+    },
+    {
+      "question": "Although Antarctica offers extreme cold and belongs to no country, what could still threaten the long-term safety of the stored ice?",
+      "options": [
+        "The Antarctic Treaty could be renegotiated, and a country might reject it to exploit minerals",
+        "The ice vault will certainly melt because Antarctica is warmer than all other places",
+        "Greenland and Antarctica will stop producing ice within the next decade",
+        "Future researchers will be unable to study the cores because they contain no preserved material"
+      ],
+      "answer": "The Antarctic Treaty could be renegotiated, and a country might reject it to exploit minerals"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190417-preserving-ice-from-glaciers-being-melted-by-climate-change"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Swirls and scoops: Antarctica's upside down ice-scape we had no idea existed",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2022, an international team led by Anna Wåhlin, an oceanographer at the University of Gothenburg, lowered an unmanned submersible named Ran beneath 350m (1,150ft) of Antarctic ice. Over 27 days it covered more than 1,000km (621 miles) under the Dotson Ice Shelf, scanning with sonar to produce the first map of any ice shelf's underside — a landscape Wåhlin likens to seeing the dark side of the moon for the first time. The images revealed peaks, valleys, terraces, and some 75 teardrop-shaped scoops up to 300m (984ft) long and 20m (66ft) deep, along with fractures whose eroded bases grew rounder with age; satellite data put the oldest at about 40 years. The findings matter because the West Antarctic Ice Sheet — roughly the size of India and drained by glaciers including Pine Island and Thwaites — is losing mass at an accelerating rate. Thwaites' melt rate has pretty much doubled over the last 30 years, says Alex Brisbourne of the British Antarctic Survey, and melting it entirely would raise mean global sea levels by 65cm (26 inches). While floating ice shelves don't directly raise seas, they buttress land ice; warm water moving south along the Dotson-Getz Trough is thinning them — Dotson about 30% faster than any other shelf in the Amundsen Sea. Melting also feeds life: meltwater carries iron that may help phytoplankton thrive in the Amundsen Sea polynya, though oceanographer Patricia Yager has watched the water grow markedly fresher over a decade, making it harder for sea ice to form. Current models can't explain all the observed patterns, and in 2024, after just two dives, Ran disappeared without a trace — possibly, Wåhlin thinks, after encountering Weddell seals.",
+  "sentences": [
+    "In 2022, an international team led by Anna Wåhlin, an oceanographer at the University of Gothenburg, lowered an unmanned submersible named Ran beneath 350m (1,150ft) of Antarctic ice.",
+    "Over 27 days it covered more than 1,000km (621 miles) under the Dotson Ice Shelf, scanning with sonar to produce the first map of any ice shelf's underside — a landscape Wåhlin likens to seeing the dark side of the moon for the first time.",
+    "The images revealed peaks, valleys, terraces, and some 75 teardrop-shaped scoops up to 300m (984ft) long and 20m (66ft) deep, along with fractures whose eroded bases grew rounder with age; satellite data put the oldest at about 40 years.",
+    "The findings matter because the West Antarctic Ice Sheet — roughly the size of India and drained by glaciers including Pine Island and Thwaites — is losing mass at an accelerating rate.",
+    "Thwaites' melt rate has pretty much doubled over the last 30 years, says Alex Brisbourne of the British Antarctic Survey, and melting it entirely would raise mean global sea levels by 65cm (26 inches).",
+    "While floating ice shelves don't directly raise seas, they buttress land ice; warm water moving south along the Dotson-Getz Trough is thinning them — Dotson about 30% faster than any other shelf in the Amundsen Sea.",
+    "Melting also feeds life: meltwater carries iron that may help phytoplankton thrive in the Amundsen Sea polynya, though oceanographer Patricia Yager has watched the water grow markedly fresher over a decade, making it harder for sea ice to form.",
+    "Current models can't explain all the observed patterns, and in 2024, after just two dives, Ran disappeared without a trace — possibly, Wåhlin thinks, after encountering Weddell seals."
+  ],
+  "questions": [
+    {
+      "question": "What did the underwater robot make under the ice shelf?",
+      "options": [
+        "The first map of the bottom of an ice shelf",
+        "A new route across Antarctica",
+        "A machine that melted the ice",
+        "The first map of the ocean surface"
+      ],
+      "answer": "The first map of the bottom of an ice shelf"
+    },
+    {
+      "question": "Why can melting ice shelves contribute to rising sea levels, even though the shelves themselves float?",
+      "options": [
+        "They hold back land ice behind them, and that land ice can flow into the sea",
+        "They are made of seawater that expands as it warms",
+        "They directly add all their frozen water to the ocean when they melt",
+        "They stop warm water from reaching every glacier in Antarctica"
+      ],
+      "answer": "They hold back land ice behind them, and that land ice can flow into the sea"
+    },
+    {
+      "question": "Which statement best captures the significance and limits of the Ran expedition's findings?",
+      "options": [
+        "The map revealed new underside features and patterns that current models still cannot fully explain, so the expedition added evidence without resolving every question",
+        "The map proved that floating ice shelves directly raise sea levels and that all melting is caused by seals",
+        "The expedition showed that Antarctic ice loss has stopped because the oldest fractures are only about 40 years old",
+        "The expedition fully explained the ice shelf's landscape and confirmed that warm water cannot thin floating ice"
+      ],
+      "answer": "The map revealed new underside features and patterns that current models still cannot fully explain, so the expedition added evidence without resolving every question"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241119-antarcticas-upside-down-ice-scape-we-had-no-idea-existed"
+}

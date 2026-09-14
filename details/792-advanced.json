@@ -1,0 +1,56 @@
+{
+  "title": "Can you kill coronavirus with UV light?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The idea that UV light can disinfect skin, clothes, and surfaces against Covid-19 spread widely online — even reaching the White House — but the science says otherwise. Of the three UV types in sunlight, only UVC reliably destroys viral genetic material. After scientists discovered its germ-killing power in 1878, artificially produced UVC became a staple of sterilization in hospitals, airplanes, and drinking water treatment, where it catches parasites that survive chlorine. Though Covid-19 itself hasn't been studied directly, research on other coronaviruses such as Sars shows UVC warps their genetic material and stops replication — although one study found the virus required the highest exposure out of hundreds tested, with results varying by surface. Concentrated UVC is nonetheless on the front line: Chinese buses glow blue each night, robots clean hospital floors, banks disinfect money, and suppliers report record sales. The catch is severe. As Dan Arnold of UV Light Technology puts it, UVC burns skin in seconds where UVB takes hours, and exposure leaves eyes feeling gritty \"times 10.\" The WHO has sternly warned against irradiating skin, and the president's suggestion of putting UV light inside the body is both dangerous and impractical, since Covid-19 mostly infects the lungs. Far-UVC, a newer shorter wavelength, looks promising — lab tests show it doesn't damage human skin cell DNA while stopping MRSA from infecting wounds and killing airborne flu viruses — but it remains untested in actual humans and barely represented among commercial lamps. Sunshine is equally unreliable. WHO does recommend solar water disinfecting — six hours in a clear bottle — because UVA reacting with dissolved oxygen produces hydrogen peroxide, but for dry surfaces the timing is simply unknown. A Department of Homeland Security study reported the virus's airborne half-life dropping from about an hour to one and a half minutes in sunlight at 70-75F, yet those results were neither peer-reviewed nor fully published. Meanwhile, Sars research found 15 minutes of UVA had no effect on infectivity, and flu studies suggest smoke-diluted sunlight correlates with more illness. Given how much UV varies by time, weather, season, and latitude, sunlight won't reliably kill the virus — and once it's inside your body, no amount of UV will help at all.",
+  "sentences": [
+    "The idea that UV light can disinfect skin, clothes, and surfaces against Covid-19 spread widely online — even reaching the White House — but the science says otherwise.",
+    "Of the three UV types in sunlight, only UVC reliably destroys viral genetic material.",
+    "After scientists discovered its germ-killing power in 1878, artificially produced UVC became a staple of sterilization in hospitals, airplanes, and drinking water treatment, where it catches parasites that survive chlorine.",
+    "Though Covid-19 itself hasn't been studied directly, research on other coronaviruses such as Sars shows UVC warps their genetic material and stops replication — although one study found the virus required the highest exposure out of hundreds tested, with results varying by surface.",
+    "Concentrated UVC is nonetheless on the front line: Chinese buses glow blue each night, robots clean hospital floors, banks disinfect money, and suppliers report record sales.",
+    "The catch is severe.",
+    "As Dan Arnold of UV Light Technology puts it, UVC burns skin in seconds where UVB takes hours, and exposure leaves eyes feeling gritty \"times 10.\"",
+    "The WHO has sternly warned against irradiating skin, and the president's suggestion of putting UV light inside the body is both dangerous and impractical, since Covid-19 mostly infects the lungs.",
+    "Far-UVC, a newer shorter wavelength, looks promising — lab tests show it doesn't damage human skin cell DNA while stopping MRSA from infecting wounds and killing airborne flu viruses — but it remains untested in actual humans and barely represented among commercial lamps.",
+    "Sunshine is equally unreliable.",
+    "WHO does recommend solar water disinfecting — six hours in a clear bottle — because UVA reacting with dissolved oxygen produces hydrogen peroxide, but for dry surfaces the timing is simply unknown.",
+    "A Department of Homeland Security study reported the virus's airborne half-life dropping from about an hour to one and a half minutes in sunlight at 70-75F, yet those results were neither peer-reviewed nor fully published.",
+    "Meanwhile, Sars research found 15 minutes of UVA had no effect on infectivity, and flu studies suggest smoke-diluted sunlight correlates with more illness.",
+    "Given how much UV varies by time, weather, season, and latitude, sunlight won't reliably kill the virus — and once it's inside your body, no amount of UV will help at all."
+  ],
+  "questions": [
+    {
+      "question": "Which type of UV light can kill viruses well?",
+      "options": [
+        "UVA",
+        "UVB",
+        "UVC",
+        "All three types equally"
+      ],
+      "answer": "UVC"
+    },
+    {
+      "question": "Why is UVC light dangerous to use without special training?",
+      "options": [
+        "It can burn skin in seconds and damage the eyes",
+        "It works only in complete darkness",
+        "It makes all viruses stronger",
+        "It cannot be used to sterilize hospitals"
+      ],
+      "answer": "It can burn skin in seconds and damage the eyes"
+    },
+    {
+      "question": "Which statement best explains why ordinary sunshine is not a reliable way to kill the coronavirus?",
+      "options": [
+        "Its effect varies with conditions, and the time needed on dry surfaces is unknown",
+        "It contains only UVC, which always destroys the virus immediately",
+        "Scientists have proved that fifteen minutes of sunlight kills every coronavirus",
+        "It is reliable outdoors but stops working as soon as the virus enters the body"
+      ],
+      "answer": "Its effect varies with conditions, and the time needed on dry surfaces is unknown"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200327-can-you-kill-coronavirus-with-uv-light"
+}

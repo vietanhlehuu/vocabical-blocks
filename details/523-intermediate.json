@@ -1,0 +1,42 @@
+{
+  "title": "What will the next footprints on the Moon look like?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The most famous footprint in space history was left by Buzz Aldrin during the Apollo missions. In all, 12 astronauts walked on the Moon between 1969 and 1972, and their prints are still there today because no wind or rain can wear them away. Nasa now plans to send a new group of astronauts to the Moon's South Pole through its Artemis missions. Two crew members on Artemis IV, expected to launch in 2028, will need boots that do much more than the Apollo ones did. The South Pole is far colder than the flat equatorial landing areas used by Apollo. Some areas there sit in permanent shadow and haven't seen the sun for thousands of years; they can drop to 48 degrees Kelvin (-373F/-225C), while sunlit spots can rise above 150F (65C). A spacewalk can last anywhere from four to eight hours, so temperatures swing widely. Nasa and Axiom Space, which revealed the new spacesuits in March 2023, are testing new insulating foams and coatings for the boots. The Moon's fine, sharp dust is another problem: it sticks to surfaces, wears materials down, and clogs moving parts. Engineers also want the soles to leave prints that become just as iconic.",
+  "sentences": [
+    "The most famous footprint in space history was left by Buzz Aldrin during the Apollo missions.",
+    "In all, 12 astronauts walked on the Moon between 1969 and 1972, and their prints are still there today because no wind or rain can wear them away.",
+    "Nasa now plans to send a new group of astronauts to the Moon's South Pole through its Artemis missions.",
+    "Two crew members on Artemis IV, expected to launch in 2028, will need boots that do much more than the Apollo ones did.",
+    "The South Pole is far colder than the flat equatorial landing areas used by Apollo.",
+    "Some areas there sit in permanent shadow and haven't seen the sun for thousands of years; they can drop to 48 degrees Kelvin (-373F/-225C), while sunlit spots can rise above 150F (65C).",
+    "A spacewalk can last anywhere from four to eight hours, so temperatures swing widely.",
+    "Nasa and Axiom Space, which revealed the new spacesuits in March 2023, are testing new insulating foams and coatings for the boots.",
+    "The Moon's fine, sharp dust is another problem: it sticks to surfaces, wears materials down, and clogs moving parts.",
+    "Engineers also want the soles to leave prints that become just as iconic."
+  ],
+  "questions": [
+    {
+      "question": "When will two astronauts on Artemis IV walk on the Moon?",
+      "options": [
+        "In 1969",
+        "Between 1969 and 1972",
+        "In 2028",
+        "After millions of years"
+      ],
+      "answer": "In 2028"
+    },
+    {
+      "question": "Why are the footprints left by Apollo astronauts still on the Moon today?",
+      "options": [
+        "The Moon has strong winds that preserve them.",
+        "There is no wind or rain to wear them away.",
+        "Apollo astronauts returned to repair them.",
+        "The footprints are protected by moonboots left by NASA."
+      ],
+      "answer": "There is no wind or rain to wear them away."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230705-what-will-the-next-footprints-on-the-moon-look-like"
+}

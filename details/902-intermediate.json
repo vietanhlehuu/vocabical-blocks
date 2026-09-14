@@ -1,0 +1,40 @@
+{
+  "title": "How we could survive on an asteroid",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The asteroid belt sits between Mars and Jupiter, and scientists think it is what remains of an old planet. These rocks hold valuable metals like gold and palladium on their surface, unlike Earth, where such metals are buried deep underground. Companies like Planetary Resources and Deep Space Industries are already investing in asteroid mining, and extraction could begin by 2025. Living on an asteroid would be much harder than mining one. Radiation from the Sun, cosmic rays, and Jupiter's radiation belt would be dangerous, so a colony would need a shield, possibly a layer of water or ice several meters thick. Astronauts on the ISS exercise two hours a day and still have health problems from zero gravity, so settlements might need artificial gravity created by spinning. The best candidates are carbonaceous asteroids, which are often ten percent water that could be broken down into oxygen to breathe. Still, experts say remote mining is far more likely than colonies.",
+  "sentences": [
+    "The asteroid belt sits between Mars and Jupiter, and scientists think it is what remains of an old planet.",
+    "These rocks hold valuable metals like gold and palladium on their surface, unlike Earth, where such metals are buried deep underground.",
+    "Companies like Planetary Resources and Deep Space Industries are already investing in asteroid mining, and extraction could begin by 2025.",
+    "Living on an asteroid would be much harder than mining one.",
+    "Radiation from the Sun, cosmic rays, and Jupiter's radiation belt would be dangerous, so a colony would need a shield, possibly a layer of water or ice several meters thick.",
+    "Astronauts on the ISS exercise two hours a day and still have health problems from zero gravity, so settlements might need artificial gravity created by spinning.",
+    "The best candidates are carbonaceous asteroids, which are often ten percent water that could be broken down into oxygen to breathe.",
+    "Still, experts say remote mining is far more likely than colonies."
+  ],
+  "questions": [
+    {
+      "question": "Why would people need a very thick cover of water or ice on an asteroid?",
+      "options": [
+        "To protect their bodies from radiation",
+        "To help them find metals like gold",
+        "To make the asteroid move around the Sun",
+        "To give the asteroid more natural gravity"
+      ],
+      "answer": "To protect their bodies from radiation"
+    },
+    {
+      "question": "Why are metals such as gold and palladium easier to extract from asteroids than from Earth?",
+      "options": [
+        "They are on the surface of asteroids but deep underground on Earth",
+        "Asteroids contain much more water than Earth",
+        "Earth's gravity pushes these metals toward asteroids",
+        "Companies have already finished mining them on asteroids"
+      ],
+      "answer": "They are on the surface of asteroids but deep underground on Earth"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180612-will-we-ever-colonise-an-asteroid"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Lost manuscript of Merlin and King Arthur legend read for the first time after centuries hidden inside another book",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For nearly four centuries, a priceless relic of medieval literature sat unnoticed in plain sight: a fragment of the Suite Vulgate du Merlin had been repurposed by Elizabethans as the binding of a 1580 register recording the property of Huntingfield Manor in Suffolk. An archivist at Cambridge University Library finally identified the 700-year-old parchment as the only surviving fragment of its lost manuscript — one of fewer than 40 copies of this Old French sequel in the world. It had previously been catalogued as a story of Gawain and never properly inventoried, according to Irène Fabry-Tehranchi, the library's French specialist. The text itself is delightfully strange. Merlin, whose powers supposedly come from being fathered by the devil, shape-shifts freely: he becomes a blind harpist, vanishes into thin air, and reappears as a balding child who issues edicts to King Arthur while wearing no underwear. He asks to bear Arthur's standard in battle and shows up with a fire-breathing dragon as a secret weapon. Written around 1230 — though this copy dates from around 1300, likely by an unknown scribe in a northern French dialect — the sequel helped transmit the Holy Grail story coherently from beginning to end, Fabry-Tehranchi explains. When Old French fell out of favor among English readers by the 16th Century, the page apparently \"lost its appeal\" and became scrap for bookbinding. Reading it required remarkable ingenuity. Because cutting the binding would have caused irreparable damage, the team turned to multispectral imaging, CT scanning, and 3D modeling instead. A multispectral camera costing over £100,000 ($125,000) captures 49 images per page across wavelengths running from ultraviolet through infrared, coaxing chemically degraded ink into view. A narrow macro probe lens slipped into the darkest crevices photographed hidden text, sometimes via mirrors, producing curved images that had to be rotated, flipped, and stitched together like a jigsaw; only a few square centimeters remain unseen. The imaging even revealed a lighter, shinier band where a leather strap once rubbed away the parchment's fibers, and let researchers digitally remove the stitching to analyze the Elizabethan binders' threads and pigments. Technician Błażej Władysław Mikuła suspects more such treasures are waiting in the library's collections.",
+  "sentences": [
+    "For nearly four centuries, a priceless relic of medieval literature sat unnoticed in plain sight: a fragment of the Suite Vulgate du Merlin had been repurposed by Elizabethans as the binding of a 1580 register recording the property of Huntingfield Manor in Suffolk.",
+    "An archivist at Cambridge University Library finally identified the 700-year-old parchment as the only surviving fragment of its lost manuscript — one of fewer than 40 copies of this Old French sequel in the world.",
+    "It had previously been catalogued as a story of Gawain and never properly inventoried, according to Irène Fabry-Tehranchi, the library's French specialist.",
+    "The text itself is delightfully strange.",
+    "Merlin, whose powers supposedly come from being fathered by the devil, shape-shifts freely: he becomes a blind harpist, vanishes into thin air, and reappears as a balding child who issues edicts to King Arthur while wearing no underwear.",
+    "He asks to bear Arthur's standard in battle and shows up with a fire-breathing dragon as a secret weapon.",
+    "Written around 1230 — though this copy dates from around 1300, likely by an unknown scribe in a northern French dialect — the sequel helped transmit the Holy Grail story coherently from beginning to end, Fabry-Tehranchi explains.",
+    "When Old French fell out of favor among English readers by the 16th Century, the page apparently \"lost its appeal\" and became scrap for bookbinding.",
+    "Reading it required remarkable ingenuity.",
+    "Because cutting the binding would have caused irreparable damage, the team turned to multispectral imaging, CT scanning, and 3D modeling instead.",
+    "A multispectral camera costing over £100,000 ($125,000) captures 49 images per page across wavelengths running from ultraviolet through infrared, coaxing chemically degraded ink into view.",
+    "A narrow macro probe lens slipped into the darkest crevices photographed hidden text, sometimes via mirrors, producing curved images that had to be rotated, flipped, and stitched together like a jigsaw; only a few square centimeters remain unseen.",
+    "The imaging even revealed a lighter, shinier band where a leather strap once rubbed away the parchment's fibers, and let researchers digitally remove the stitching to analyze the Elizabethan binders' threads and pigments.",
+    "Technician Błażej Władysław Mikuła suspects more such treasures are waiting in the library's collections."
+  ],
+  "questions": [
+    {
+      "question": "What story does the old paper tell?",
+      "options": [
+        "A story about Merlin and King Arthur",
+        "A story about a famous library",
+        "A story about an Elizabethan property register",
+        "A story about special cameras"
+      ],
+      "answer": "A story about Merlin and King Arthur"
+    },
+    {
+      "question": "Why may readers in England have reused the parchment as a book cover in the 16th Century?",
+      "options": [
+        "Old French had gone out of fashion in England",
+        "The parchment was easier to fold than leather",
+        "The story had become more popular in England",
+        "The register needed a picture of Merlin"
+      ],
+      "answer": "Old French had gone out of fashion in England"
+    },
+    {
+      "question": "Which statement best explains both why the researchers avoided cutting or unfolding the binding and how their imaging methods advanced the study of the manuscript?",
+      "options": [
+        "Opening it could cause irreparable damage, while virtual imaging revealed faded and hidden text without cutting the binding",
+        "Opening it would make the Old French text disappear, while imaging translated the story into modern English",
+        "The binding was too valuable to photograph, while imaging proved that the manuscript was written by Merlin",
+        "The parchment was too new to unfold, while imaging showed that every word had been painted in bright colors"
+      ],
+      "answer": "Opening it could cause irreparable damage, while virtual imaging revealed faded and hidden text without cutting the binding"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250324-the-magical-medieval-tale-revealed-by-a-100000-dollar-camera"
+}

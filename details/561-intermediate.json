@@ -1,0 +1,43 @@
+{
+  "title": "How dyslexia changes in other languages",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Alex spoke English at home and Japanese at school in Japan. When he was tested at 13, he learned he had dyslexia, a condition that affects reading and writing. His English reading level was that of a six-year-old, which shocked him. Yet when researchers tested his Japanese at age 16, it matched or even beat that of 20-year-old university students. The difference comes down to how languages are written. English spelling is inconsistent — the same letters can make different sounds, like the \"ea\" in steak, meat, and bread. Children with dyslexia often struggle to connect sounds and letters, so English is especially hard for them. In languages like Spanish or Finnish, letters match sounds much more reliably, so kids learn to read faster. Japanese mixes picture-based characters with very consistent syllable signs; by the end of their first school term, 95% of children can read Hiragana. Researchers say dyslexia shows up differently depending on the language. In fact, learning a second language early may even help children with reading difficulties.",
+  "sentences": [
+    "Alex spoke English at home and Japanese at school in Japan.",
+    "When he was tested at 13, he learned he had dyslexia, a condition that affects reading and writing.",
+    "His English reading level was that of a six-year-old, which shocked him.",
+    "Yet when researchers tested his Japanese at age 16, it matched or even beat that of 20-year-old university students.",
+    "The difference comes down to how languages are written.",
+    "English spelling is inconsistent — the same letters can make different sounds, like the \"ea\" in steak, meat, and bread.",
+    "Children with dyslexia often struggle to connect sounds and letters, so English is especially hard for them.",
+    "In languages like Spanish or Finnish, letters match sounds much more reliably, so kids learn to read faster.",
+    "Japanese mixes picture-based characters with very consistent syllable signs; by the end of their first school term, 95% of children can read Hiragana.",
+    "Researchers say dyslexia shows up differently depending on the language.",
+    "In fact, learning a second language early may even help children with reading difficulties."
+  ],
+  "questions": [
+    {
+      "question": "What happened when Alex was 16?",
+      "options": [
+        "His Japanese reading tested as well as a 20-year-old student's.",
+        "He first spoke Japanese at home.",
+        "His English reading became as strong as his Japanese reading.",
+        "He stopped reading books in both languages."
+      ],
+      "answer": "His Japanese reading tested as well as a 20-year-old student's."
+    },
+    {
+      "question": "Why was Japanese reading easier for Alex than English reading?",
+      "options": [
+        "Japanese writing uses more consistent sounds, while English spelling is inconsistent.",
+        "Alex studied Japanese only after he had finished school.",
+        "English has no letters that represent speech sounds.",
+        "Japanese children do not need to learn how to read."
+      ],
+      "answer": "Japanese writing uses more consistent sounds, while English spelling is inconsistent."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230302-can-dyslexia-change-in-other-languages"
+}

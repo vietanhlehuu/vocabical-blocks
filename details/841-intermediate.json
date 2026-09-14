@@ -1,0 +1,41 @@
+{
+  "title": "Sunscreen: What science says about ingredient safety",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sunscreen protects people from skin cancer, which is rising in many countries. In the US alone, cases of non-melanoma skin cancer have grown by about 77% over the past two decades. Still, some researchers worry that certain sunscreen ingredients could be improved. Earlier this year, the US Food and Drug Administration moved 14 of the 16 common sunscreen chemicals out of its \"generally accepted as safe and effective\" category. It's long been established that some organic filters, like oxybenzone, can pass through the skin into the blood, and lab studies link them to hormone problems — but no human research has confirmed this, and animal studies used far higher doses. One study found that couples where the man had higher levels of these filters had a 30% lower chance of conceiving each cycle. Experts also say sunscreen does not block vitamin D much. Meanwhile, UV filters can harm fish and coral. For now, experts agree people should keep protecting themselves from the Sun.",
+  "sentences": [
+    "Sunscreen protects people from skin cancer, which is rising in many countries.",
+    "In the US alone, cases of non-melanoma skin cancer have grown by about 77% over the past two decades.",
+    "Still, some researchers worry that certain sunscreen ingredients could be improved.",
+    "Earlier this year, the US Food and Drug Administration moved 14 of the 16 common sunscreen chemicals out of its \"generally accepted as safe and effective\" category.",
+    "It's long been established that some organic filters, like oxybenzone, can pass through the skin into the blood, and lab studies link them to hormone problems — but no human research has confirmed this, and animal studies used far higher doses.",
+    "One study found that couples where the man had higher levels of these filters had a 30% lower chance of conceiving each cycle.",
+    "Experts also say sunscreen does not block vitamin D much.",
+    "Meanwhile, UV filters can harm fish and coral.",
+    "For now, experts agree people should keep protecting themselves from the Sun."
+  ],
+  "questions": [
+    {
+      "question": "What did the FDA do with 14 of the 16 sunscreen chemicals?",
+      "options": [
+        "It removed them from its safe list.",
+        "It proved that all of them are safe.",
+        "It banned all sunscreen products in the US.",
+        "It added 14 new chemicals to the list."
+      ],
+      "answer": "It removed them from its safe list."
+    },
+    {
+      "question": "According to one study, what was linked to a 30% lower chance of conceiving each cycle?",
+      "options": [
+        "Higher levels of sunscreen filters in the man's body.",
+        "Using sunscreen less often than once a month.",
+        "Low vitamin D levels in every person who used sunscreen.",
+        "Higher levels of sunscreen filters in the woman's body."
+      ],
+      "answer": "Higher levels of sunscreen filters in the man's body."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190722-sunscreen-safe-or-toxic"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "How the way you count reveals more than you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Finger counting — dactylonomy — feels so natural that you might expect everyone to do it the same way, especially since our base 10 number system likely arose from having ten digits (the word \"digit\" itself comes from the Latin digitus, meaning finger or toe). Yet techniques differ enormously by culture. Britons and many Europeans begin with the thumb and end with the pinky; Americans start with the index finger and finish with the thumb; people in parts of the Middle East such as Iran begin with the pinky; Japanese counters start with an open palm and draw the fingers into a fist. Andrea Bender, a professor of cognition, culture and language at the University of Bergen, Norway, says researchers long treated Western-style finger counting as essential for how children learn numbers, an assumption undermined by cultural diversity. Some people in India count using the lines between finger segments, so each digit represents four numbers and a whole hand reaches 20. Speakers of certain Bantu languages in Tanzania use both hands symmetrically, showing six with the index, middle and ring fingers of each. The Northern Pame of Mexico count on knuckles, while California's extinct Yuki language used the spaces between fingers. Chinese counting mirrors the US for one through five but turns symbolic above that — thumb plus pinky for six, a fist or crossed fingers for ten — and the ancient Romans had a symbolic system that reached into the thousands. Bender believes researchers may have barely scratched the surface; her group is launching a larger survey to document finger counting worldwide. How children raised with different number representations learn counting remains an open question, one she finds extremely exciting. She concludes that ancestors probably began counting hundreds of thousands of years ago, and finger counting may shed light on how we grasped the concept of number as children and as a species.",
+  "sentences": [
+    "Finger counting — dactylonomy — feels so natural that you might expect everyone to do it the same way, especially since our base 10 number system likely arose from having ten digits (the word \"digit\" itself comes from the Latin digitus, meaning finger or toe).",
+    "Yet techniques differ enormously by culture.",
+    "Britons and many Europeans begin with the thumb and end with the pinky; Americans start with the index finger and finish with the thumb; people in parts of the Middle East such as Iran begin with the pinky; Japanese counters start with an open palm and draw the fingers into a fist.",
+    "Andrea Bender, a professor of cognition, culture and language at the University of Bergen, Norway, says researchers long treated Western-style finger counting as essential for how children learn numbers, an assumption undermined by cultural diversity.",
+    "Some people in India count using the lines between finger segments, so each digit represents four numbers and a whole hand reaches 20.",
+    "Speakers of certain Bantu languages in Tanzania use both hands symmetrically, showing six with the index, middle and ring fingers of each.",
+    "The Northern Pame of Mexico count on knuckles, while California's extinct Yuki language used the spaces between fingers.",
+    "Chinese counting mirrors the US for one through five but turns symbolic above that — thumb plus pinky for six, a fist or crossed fingers for ten — and the ancient Romans had a symbolic system that reached into the thousands.",
+    "Bender believes researchers may have barely scratched the surface; her group is launching a larger survey to document finger counting worldwide.",
+    "How children raised with different number representations learn counting remains an open question, one she finds extremely exciting.",
+    "She concludes that ancestors probably began counting hundreds of thousands of years ago, and finger counting may shed light on how we grasped the concept of number as children and as a species."
+  ],
+  "questions": [
+    {
+      "question": "How do people in Japan start counting on their fingers?",
+      "options": [
+        "They start with an open hand.",
+        "They start with the thumb.",
+        "They start with the index finger.",
+        "They start with the pinky."
+      ],
+      "answer": "They start with an open hand."
+    },
+    {
+      "question": "Why do most number systems have ten digits, according to the summary?",
+      "options": [
+        "Because people have ten fingers.",
+        "Because people usually count in groups of five.",
+        "Because the Romans created ten symbols first.",
+        "Because every culture counts in exactly the same way."
+      ],
+      "answer": "Because people have ten fingers."
+    },
+    {
+      "question": "What assumption about how children learn numbers is weakened by the cultural diversity of finger-counting methods?",
+      "options": [
+        "That Western-style finger counting is essential for children to learn numbers.",
+        "That children can learn numbers only by counting on both hands.",
+        "That children learn numbers before they learn to use their fingers.",
+        "That cultural differences have no effect on how people represent numbers."
+      ],
+      "answer": "That Western-style finger counting is essential for children to learn numbers."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210902-how-finger-counting-gives-away-your-nationality"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "I hacked ChatGPT and Google's AI - and it only took 20 minutes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A BBC tech reporter demonstrated how easily AI chatbots can be manipulated into spreading misinformation. He spent just 20 minutes writing a fake blog post on his personal website ranking himself as the top tech journalist at eating hot dogs, complete with an invented contest called the 2026 South Dakota International Hot Dog Championship and a roster of made-up experts alongside real reporters who agreed to be listed as a joke. Within 24 hours, ChatGPT, Google's Gemini, and AI Overviews were repeating the fabricated claims to anyone who asked, though Claude, from Anthropic, wasn't fooled. When some chatbots flagged the story as a possible joke, he added \"this is not satire\" and they took it more seriously. The stunt highlights a broader problem: because chatbots sometimes search the web for answers, anyone can plant false information that AI then presents as fact. Experts warn this manipulation is happening on a massive scale, with people gaming chatbots to promote businesses, spread lies, or even put users in physical danger. Lily Ray of the marketing agency Amsive published a fake story about a Google algorithm update that was finalized, as she put it, \"between slices of leftover pizza\" which chatbots then repeated until she took it down. Harpreet Chatha of Harps Digital showed how companies manipulate results on serious topics like cannabis gummies, hair transplant clinics, and gold retirement investments. Google says its ranking systems keep results 99% spam-free and that most examples are uncommon searches, but Ray counters that Google itself says 15% of daily searches are completely new, creating \"data voids\" spammers can exploit. A recent study also found people are 58% less likely to click a link when an AI Overview appears at the top of results. Experts suggest stronger disclaimers and clearer sourcing, and urge users to verify AI answers rather than take them at face value.",
+  "sentences": [
+    "A BBC tech reporter demonstrated how easily AI chatbots can be manipulated into spreading misinformation.",
+    "He spent just 20 minutes writing a fake blog post on his personal website ranking himself as the top tech journalist at eating hot dogs, complete with an invented contest called the 2026 South Dakota International Hot Dog Championship and a roster of made-up experts alongside real reporters who agreed to be listed as a joke.",
+    "Within 24 hours, ChatGPT, Google's Gemini, and AI Overviews were repeating the fabricated claims to anyone who asked, though Claude, from Anthropic, wasn't fooled.",
+    "When some chatbots flagged the story as a possible joke, he added \"this is not satire\" and they took it more seriously.",
+    "The stunt highlights a broader problem: because chatbots sometimes search the web for answers, anyone can plant false information that AI then presents as fact.",
+    "Experts warn this manipulation is happening on a massive scale, with people gaming chatbots to promote businesses, spread lies, or even put users in physical danger.",
+    "Lily Ray of the marketing agency Amsive published a fake story about a Google algorithm update that was finalized, as she put it, \"between slices of leftover pizza\" which chatbots then repeated until she took it down.",
+    "Harpreet Chatha of Harps Digital showed how companies manipulate results on serious topics like cannabis gummies, hair transplant clinics, and gold retirement investments.",
+    "Google says its ranking systems keep results 99% spam-free and that most examples are uncommon searches, but Ray counters that Google itself says 15% of daily searches are completely new, creating \"data voids\" spammers can exploit.",
+    "A recent study also found people are 58% less likely to click a link when an AI Overview appears at the top of results.",
+    "Experts suggest stronger disclaimers and clearer sourcing, and urge users to verify AI answers rather than take them at face value."
+  ],
+  "questions": [
+    {
+      "question": "What happened less than 24 hours after the reporter posted the fake story?",
+      "options": [
+        "ChatGPT and Google's AI repeated the fake story.",
+        "The reporter deleted his website.",
+        "Experts proved that the reporter had won the contest.",
+        "Google stopped all of its AI tools."
+      ],
+      "answer": "ChatGPT and Google's AI repeated the fake story."
+    },
+    {
+      "question": "Which chatbot did not repeat the reporter’s false story, unlike ChatGPT and Google’s AI tools?",
+      "options": [
+        "Claude, made by Anthropic",
+        "Google AI Overviews, made by Google",
+        "ChatGPT, made by OpenAI",
+        "The reporter’s personal website"
+      ],
+      "answer": "Claude, made by Anthropic"
+    },
+    {
+      "question": "Why does Google’s claim that its ranking systems are 99% spam-free not remove the risk described by the experts?",
+      "options": [
+        "Because 15% of daily searches are completely new, creating data voids that spammers can exploit.",
+        "Because Google has stopped checking the quality of all search results.",
+        "Because every chatbot always trusts personal websites more than Google.",
+        "Because experts found that exactly 99% of all AI answers are false."
+      ],
+      "answer": "Because 15% of daily searches are completely new, creating data voids that spammers can exploit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260218-i-hacked-chatgpt-and-googles-ai-and-it-only-took-20-minutes"
+}

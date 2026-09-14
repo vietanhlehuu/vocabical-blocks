@@ -1,0 +1,59 @@
+{
+  "title": "How much protein is too much?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We're told that more protein means more muscle and less fat, and the market agrees: the global supplement market was valued at $22.43bn (£17.75bn) in 2021. Yet the science suggests most of us spend money on protein we don't need. The recommended intake is roughly 0.75g per kilogram of body weight for inactive adults — about 55g daily for men and 45g for women, or two palm-sized portions of protein-rich food. Falling short can cause hair loss and shrinking muscle, but these effects are rare outside eating disorders. The Arctic explorer Vilhjalmur Stefansson provided one of the few recorded cases of protein harm: after years eating almost nothing but meat, he developed \"protein poisoning,\" nicknamed \"rabbit starvation,\" whenever his meat was too lean. For athletes, the evidence on supplements is lukewarm. A 2022 analysis linked protein powder to gains in lean mass and lower-body strength, but found no strong effect on measures like handgrip strength, and another review concluded supplements don't ease post-workout soreness. Kevin Tipton of the University of Stirling insisted nobody needs supplements, calling protein bars \"really just candy bars with a bit of extra protein.\" There are genuine exceptions: athletes struggling to hit targets and older adults, who lose muscle as they age yet often eat less protein. Emma Stevenson at Newcastle University works with food companies to add protein to snacks elderly people already buy; Graeme Close recommends they reach about 1.2g per kilogram. Protein is satiating, says Alex Johnstone of the University of Aberdeen, so a high-protein breakfast beats any shake for weight loss. But she doesn't endorse Atkins-style diets, having found that cutting carbohydrates harms gut health; she favors a moderate-carb diet of 30% protein, 40% carbs, and 30% fat. Nor is piling on animal protein harmless: large amounts are linked to weight gain, and red meat specifically to higher cancer and heart disease risk. Mycoprotein looks promising: a 2020 study of 20 volunteers found blood changes associated with lower heart attack, stroke, and diabetes risk, and a 2024 study of more than 48,000 NHS nurses tied dairy and plant protein to healthy aging. Overdosing is unlikely: Tipton called reaching the upper limit \"virtually impossible.\" Many supplements are high in Fodmaps, though, carbs that trigger bloating and stomach pain, and Stevenson warns high-protein labels can hide sugar and calories. The real risk isn't protein itself but paying a premium for more than we need.",
+  "sentences": [
+    "We're told that more protein means more muscle and less fat, and the market agrees: the global supplement market was valued at $22.43bn (£17.75bn) in 2021.",
+    "Yet the science suggests most of us spend money on protein we don't need.",
+    "The recommended intake is roughly 0.75g per kilogram of body weight for inactive adults — about 55g daily for men and 45g for women, or two palm-sized portions of protein-rich food.",
+    "Falling short can cause hair loss and shrinking muscle, but these effects are rare outside eating disorders.",
+    "The Arctic explorer Vilhjalmur Stefansson provided one of the few recorded cases of protein harm: after years eating almost nothing but meat, he developed \"protein poisoning,\" nicknamed \"rabbit starvation,\" whenever his meat was too lean.",
+    "For athletes, the evidence on supplements is lukewarm.",
+    "A 2022 analysis linked protein powder to gains in lean mass and lower-body strength, but found no strong effect on measures like handgrip strength, and another review concluded supplements don't ease post-workout soreness.",
+    "Kevin Tipton of the University of Stirling insisted nobody needs supplements, calling protein bars \"really just candy bars with a bit of extra protein.\"",
+    "There are genuine exceptions: athletes struggling to hit targets and older adults, who lose muscle as they age yet often eat less protein.",
+    "Emma Stevenson at Newcastle University works with food companies to add protein to snacks elderly people already buy; Graeme Close recommends they reach about 1.2g per kilogram.",
+    "Protein is satiating, says Alex Johnstone of the University of Aberdeen, so a high-protein breakfast beats any shake for weight loss.",
+    "But she doesn't endorse Atkins-style diets, having found that cutting carbohydrates harms gut health; she favors a moderate-carb diet of 30% protein, 40% carbs, and 30% fat.",
+    "Nor is piling on animal protein harmless: large amounts are linked to weight gain, and red meat specifically to higher cancer and heart disease risk.",
+    "Mycoprotein looks promising: a 2020 study of 20 volunteers found blood changes associated with lower heart attack, stroke, and diabetes risk, and a 2024 study of more than 48,000 NHS nurses tied dairy and plant protein to healthy aging.",
+    "Overdosing is unlikely: Tipton called reaching the upper limit \"virtually impossible.\"",
+    "Many supplements are high in Fodmaps, though, carbs that trigger bloating and stomach pain, and Stevenson warns high-protein labels can hide sugar and calories.",
+    "The real risk isn't protein itself but paying a premium for more than we need."
+  ],
+  "questions": [
+    {
+      "question": "Why does the body need protein?",
+      "options": [
+        "To grow and repair",
+        "To make people exercise more",
+        "To replace all carbohydrates",
+        "To prevent all illnesses"
+      ],
+      "answer": "To grow and repair"
+    },
+    {
+      "question": "According to the summary, in which group is not eating enough protein most common?",
+      "options": [
+        "People with eating disorders",
+        "All inactive adults",
+        "People who eat beans",
+        "Everyone who buys protein bars"
+      ],
+      "answer": "People with eating disorders"
+    },
+    {
+      "question": "Which conclusion best reflects the summary's overall view of protein: it can be useful in certain situations, but the main problem for most people is paying extra for more than they need?",
+      "options": [
+        "Protein supplements are essential for nearly everyone.",
+        "Protein has no useful role in a healthy diet.",
+        "Protein may help some groups, but most people do not need expensive extra protein.",
+        "The more animal protein people eat, the healthier they become."
+      ],
+      "answer": "Protein may help some groups, but most people do not need expensive extra protein."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180522-we-dont-need-nearly-as-much-protein-as-we-consume"
+}

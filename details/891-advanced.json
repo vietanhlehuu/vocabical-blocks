@@ -1,0 +1,55 @@
+{
+  "title": "Is sugar really bad for you?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sugar has become public health enemy number one—governments tax it, schools pull it from vending machines, and experts advise cutting it out entirely. Yet scientists have struggled to prove how it affects health independent of a diet too high in calories. A review of research conducted over the last five years concluded that while more than 150g of fructose per day reduces insulin sensitivity, this occurs most often when high sugar intake is combined with excess calories, making the effects \"more likely\" due to sugar increasing the chance of overeating rather than sugar alone. The evidence around sugary drinks is similarly murky: a meta-analysis of 88 studies found a link between soft drink consumption and body weight, but the data represents broad correlations. And although US consumption of high fructose corn syrup increased tenfold between 1970 and 1990, mirroring rising obesity, consumption has been declining for the past decade even as obesity keeps climbing—and Australia and Europe face obesity and diabetes epidemics with little high fructose corn syrup available. Other findings sound alarming but come with caveats. A 15-year study found people who got 25% or more of daily calories from added sugar were more than twice as likely to die from heart disease than those who consumed less than 10%; two large studies from the 1990s found women drinking more than one soft drink or juice daily were twice as likely to develop diabetes. Yet overall, evidence that added sugar directly causes type 2 diabetes, heart disease, obesity, or cancer remains thin. Luc Tappy, professor of physiology at the University of Lausanne, argues excess calorie intake is the main culprit, noting that athletes often eat more sugar but have lower rates of cardiovascular disease. Matthew Pase of Swinburne's Centre for Human Psychopharmacology found that people who drank sugary beverages frequently had smaller average brain volumes and poorer memory—consuming two sugary drinks daily aged the brain two years—but he cautions he only measured fruit juice and soft drink intake, so he can't be sure that sugar alone is what affects brain health. Meanwhile, experts like dietitian Renee McGregor warn against demonizing sugar: her clients include people with orthorexia, and she believes labeling foods good or bad is unhealthy. Alan Levinovitz of James Madison University notes we've always demonized what we find hardest to resist. And the irony, the experts suggest, is that we might be better off thinking about sugar less.",
+  "sentences": [
+    "Sugar has become public health enemy number one—governments tax it, schools pull it from vending machines, and experts advise cutting it out entirely.",
+    "Yet scientists have struggled to prove how it affects health independent of a diet too high in calories.",
+    "A review of research conducted over the last five years concluded that while more than 150g of fructose per day reduces insulin sensitivity, this occurs most often when high sugar intake is combined with excess calories, making the effects \"more likely\" due to sugar increasing the chance of overeating rather than sugar alone.",
+    "The evidence around sugary drinks is similarly murky: a meta-analysis of 88 studies found a link between soft drink consumption and body weight, but the data represents broad correlations.",
+    "And although US consumption of high fructose corn syrup increased tenfold between 1970 and 1990, mirroring rising obesity, consumption has been declining for the past decade even as obesity keeps climbing—and Australia and Europe face obesity and diabetes epidemics with little high fructose corn syrup available.",
+    "Other findings sound alarming but come with caveats.",
+    "A 15-year study found people who got 25% or more of daily calories from added sugar were more than twice as likely to die from heart disease than those who consumed less than 10%; two large studies from the 1990s found women drinking more than one soft drink or juice daily were twice as likely to develop diabetes.",
+    "Yet overall, evidence that added sugar directly causes type 2 diabetes, heart disease, obesity, or cancer remains thin.",
+    "Luc Tappy, professor of physiology at the University of Lausanne, argues excess calorie intake is the main culprit, noting that athletes often eat more sugar but have lower rates of cardiovascular disease.",
+    "Matthew Pase of Swinburne's Centre for Human Psychopharmacology found that people who drank sugary beverages frequently had smaller average brain volumes and poorer memory—consuming two sugary drinks daily aged the brain two years—but he cautions he only measured fruit juice and soft drink intake, so he can't be sure that sugar alone is what affects brain health.",
+    "Meanwhile, experts like dietitian Renee McGregor warn against demonizing sugar: her clients include people with orthorexia, and she believes labeling foods good or bad is unhealthy.",
+    "Alan Levinovitz of James Madison University notes we've always demonized what we find hardest to resist.",
+    "And the irony, the experts suggest, is that we might be better off thinking about sugar less."
+  ],
+  "questions": [
+    {
+      "question": "What happened to people who got 25% or more of their calories from added sugar?",
+      "options": [
+        "They were more than twice as likely to die from heart disease.",
+        "They had a lower risk of dying from heart disease.",
+        "They had no risk of heart disease.",
+        "They were less likely to eat too many calories."
+      ],
+      "answer": "They were more than twice as likely to die from heart disease."
+    },
+    {
+      "question": "Why did the researchers say that health problems were most common when people ate more than 150g of fructose a day together with excess calories?",
+      "options": [
+        "Excess calories may be an important part of the problem.",
+        "Fructose completely prevents the body from using insulin.",
+        "People usually consume fructose without eating any other food.",
+        "The researchers proved that sugar alone causes every health problem."
+      ],
+      "answer": "Excess calories may be an important part of the problem."
+    },
+    {
+      "question": "Which conclusion best reflects the article's overall view of the evidence about sugar and health?",
+      "options": [
+        "The evidence suggests that excess calories may matter more than sugar alone, while many findings remain correlational or qualified.",
+        "The evidence proves that added sugar independently causes diabetes, heart disease, obesity, and cancer.",
+        "The evidence shows that sugary drinks protect brain health when consumed regularly.",
+        "The evidence is clear that eliminating all sugar is the only healthy dietary choice."
+      ],
+      "answer": "The evidence suggests that excess calories may matter more than sugar alone, while many findings remain correlational or qualified."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180918-is-sugar-really-bad-for-you"
+}

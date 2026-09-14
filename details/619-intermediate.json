@@ -1,0 +1,42 @@
+{
+  "title": "How colours affect the way you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Can colors really change how we act? In the 1970s, researcher Alexander Schauss tested a bright pink shade in naval detention cells and claimed it calmed aggressive behavior within 15 minutes of exposure. The shade, officially P-618 but known as Baker-Miller Pink, spread to jails worldwide. By 2014, one in five prisons and police stations in Switzerland had at least one pink cell. But there's a catch: Schauss's results were never successfully replicated. For example, a properly controlled study in 2015 found no evidence that pink reduces aggressiveness, and a Swiss study of 59 male inmates found no difference between pink and white cells. Other research does suggest colors influence us without our noticing. A hitchhiker in a red shirt got picked up more often, red drinks are rated as sweetest in studies, and light shades feel soft to us. A flavor company says making a drink look more red let them cut sugar by 10-20%, though they have not published these tests. Researchers warn, though, that much of the evidence is contradictory, so we shouldn't put too much faith in color claims just yet.",
+  "sentences": [
+    "Can colors really change how we act?",
+    "In the 1970s, researcher Alexander Schauss tested a bright pink shade in naval detention cells and claimed it calmed aggressive behavior within 15 minutes of exposure.",
+    "The shade, officially P-618 but known as Baker-Miller Pink, spread to jails worldwide.",
+    "By 2014, one in five prisons and police stations in Switzerland had at least one pink cell.",
+    "But there's a catch: Schauss's results were never successfully replicated.",
+    "For example, a properly controlled study in 2015 found no evidence that pink reduces aggressiveness, and a Swiss study of 59 male inmates found no difference between pink and white cells.",
+    "Other research does suggest colors influence us without our noticing.",
+    "A hitchhiker in a red shirt got picked up more often, red drinks are rated as sweetest in studies, and light shades feel soft to us.",
+    "A flavor company says making a drink look more red let them cut sugar by 10-20%, though they have not published these tests.",
+    "Researchers warn, though, that much of the evidence is contradictory, so we shouldn't put too much faith in color claims just yet."
+  ],
+  "questions": [
+    {
+      "question": "What pink color did many jails copy?",
+      "options": [
+        "Baker-Miller Pink",
+        "Naval Rose",
+        "Prison Calm Pink",
+        "Schauss White"
+      ],
+      "answer": "Baker-Miller Pink"
+    },
+    {
+      "question": "What did a properly controlled 2015 study find about pink cells?",
+      "options": [
+        "Pink reduced aggressiveness in every participant.",
+        "Pink showed no evidence of reducing aggressiveness.",
+        "Pink worked only after several hours of exposure.",
+        "Pink was more effective than white only for male inmates."
+      ],
+      "answer": "Pink showed no evidence of reducing aggressiveness."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220713-the-hidden-meaning-of-your-favourite-colour"
+}

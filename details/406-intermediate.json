@@ -1,0 +1,41 @@
+{
+  "title": "In Cleveland, mushrooms digest entire houses: How fungi can be used to clean up pollution",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The city of Cleveland has thousands of crumbling, abandoned houses filled with toxins such as lead. Architect Chris Maurer, founder of Redhouse Studio, wants to turn this waste into something useful. His Biocycler program mixes demolition debris into substrate, which mycelium, the thread-like living part of fungi, can eat. Heavy metals get captured in the mushrooms that grow, and the leftovers are compacted and heated into \"mycoblocks\" that may be stronger than concrete. Similar companies exist elsewhere: Mycocycle recycles construction waste for corporate clients, and its founder Joanne Rodriguez expects carbon reductions of close to 160,000 metric tons by 2027. Scientists call this growing field mycoremediation. The LIFE MySOIL project in Europe cut Total Petroleum Hydrocarbons in soil by 90% at three pilot sites. In New Zealand, mushrooms filtered oil from a canal, and in Delhi, India, researchers hope fungi will help clean the city's infamously polluted air. Scientists say this field could one day create a \"circular bioeconomy,\" where less waste is produced in the first place.",
+  "sentences": [
+    "The city of Cleveland has thousands of crumbling, abandoned houses filled with toxins such as lead.",
+    "Architect Chris Maurer, founder of Redhouse Studio, wants to turn this waste into something useful.",
+    "His Biocycler program mixes demolition debris into substrate, which mycelium, the thread-like living part of fungi, can eat.",
+    "Heavy metals get captured in the mushrooms that grow, and the leftovers are compacted and heated into \"mycoblocks\" that may be stronger than concrete.",
+    "Similar companies exist elsewhere: Mycocycle recycles construction waste for corporate clients, and its founder Joanne Rodriguez expects carbon reductions of close to 160,000 metric tons by 2027.",
+    "Scientists call this growing field mycoremediation.",
+    "The LIFE MySOIL project in Europe cut Total Petroleum Hydrocarbons in soil by 90% at three pilot sites.",
+    "In New Zealand, mushrooms filtered oil from a canal, and in Delhi, India, researchers hope fungi will help clean the city's infamously polluted air.",
+    "Scientists say this field could one day create a \"circular bioeconomy,\" where less waste is produced in the first place."
+  ],
+  "questions": [
+    {
+      "question": "What does Chris Maurer want to feed to fungus?",
+      "options": [
+        "Waste from old, broken houses",
+        "Dirty air from Delhi",
+        "Clean soil from Europe",
+        "Concrete blocks from new houses"
+      ],
+      "answer": "Waste from old, broken houses"
+    },
+    {
+      "question": "Why are the leftover materials from the fungus process compacted and heated?",
+      "options": [
+        "To make mycoblocks that may be stronger than concrete",
+        "To remove all pollution from Delhi's air immediately",
+        "To grow new mushrooms for corporate clients",
+        "To turn the material into ordinary household soil"
+      ],
+      "answer": "To make mycoblocks that may be stronger than concrete"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240314-fungi-can-be-used-to-clean-pollution-and-combat-climate-change"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Who is really to blame for climate change?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Climate change is caused by human activity, but deciding who is responsible is hard. A major 2017 report attributed 70% of the world's greenhouse gas emissions over the previous two decades to just 100 fossil fuel producers, and an update last year named the top 20 fossil fuel firms behind a third of emissions. The oil firm Exxon knew about climate change for decades and worked to block emissions cuts, according to a 2015 investigation. Rich people matter too: across 86 countries, the richest 10% consume around 20 times more energy than the poorest 10%, mostly through flights, vacations, and big cars. Countries are part of the story as well. The US has produced a quarter of all emissions since 1751, and even after China's rise, its per-person emissions remain less than half of America's. Still, experts like Glen Peters argue that blaming people is not a useful way to win support for climate action. Instead, they say we need to understand who holds power over the choices everyone else has.",
+  "sentences": [
+    "Climate change is caused by human activity, but deciding who is responsible is hard.",
+    "A major 2017 report attributed 70% of the world's greenhouse gas emissions over the previous two decades to just 100 fossil fuel producers, and an update last year named the top 20 fossil fuel firms behind a third of emissions.",
+    "The oil firm Exxon knew about climate change for decades and worked to block emissions cuts, according to a 2015 investigation.",
+    "Rich people matter too: across 86 countries, the richest 10% consume around 20 times more energy than the poorest 10%, mostly through flights, vacations, and big cars.",
+    "Countries are part of the story as well.",
+    "The US has produced a quarter of all emissions since 1751, and even after China's rise, its per-person emissions remain less than half of America's.",
+    "Still, experts like Glen Peters argue that blaming people is not a useful way to win support for climate action.",
+    "Instead, they say we need to understand who holds power over the choices everyone else has."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2017 report link 70% of greenhouse gas emissions to?",
+      "options": [
+        "100 fossil fuel companies",
+        "The richest 10% of people",
+        "The United States alone",
+        "The poorest 10% of people"
+      ],
+      "answer": "100 fossil fuel companies"
+    },
+    {
+      "question": "According to the summary, how do China's per-person emissions compare with America's, even after China's emissions increased?",
+      "options": [
+        "They remain less than half of America's per-person emissions.",
+        "They have become exactly equal to America's per-person emissions.",
+        "They are now more than twice America's per-person emissions.",
+        "They are lower only because China has fewer people than America."
+      ],
+      "answer": "They remain less than half of America's per-person emissions."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200618-climate-change-who-is-to-blame-and-why-does-it-matter"
+}

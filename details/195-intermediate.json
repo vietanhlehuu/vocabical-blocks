@@ -1,0 +1,45 @@
+{
+  "title": "Instagram's new 'Map' is a digital ghost town",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Instagram launched a new feature called the Map, and about 170 million people got access to it last week. It lets users share their exact, real-time location with friends, or even with all their followers. A BBC technology writer, Thomas Germain, tried it and found the Map almost empty. Out of his hundreds of connections, only one person was using it: an old colleague named Highland Hall in Los Angeles. Hall thought he wasn't sharing his current location, but he was. When Germain explained this, Hall turned the feature off. Many users were confused or upset, and Instagram's head, Adam Mosseri, spent the weekend answering complaints. Some people thought Instagram was collecting new location data without permission, which he denied. A Meta spokesperson said the Map is off by default. Experts worry about the risks. A study by Common Sense Media found that 45% of adolescent girls said location sharing had a mostly negative effect on them. Location data can reveal where you live, work, and go to school, and it is valuable to companies like Meta for advertising. The writer turned his location sharing off after a few days.",
+  "sentences": [
+    "Instagram launched a new feature called the Map, and about 170 million people got access to it last week.",
+    "It lets users share their exact, real-time location with friends, or even with all their followers.",
+    "A BBC technology writer, Thomas Germain, tried it and found the Map almost empty.",
+    "Out of his hundreds of connections, only one person was using it: an old colleague named Highland Hall in Los Angeles.",
+    "Hall thought he wasn't sharing his current location, but he was.",
+    "When Germain explained this, Hall turned the feature off.",
+    "Many users were confused or upset, and Instagram's head, Adam Mosseri, spent the weekend answering complaints.",
+    "Some people thought Instagram was collecting new location data without permission, which he denied.",
+    "A Meta spokesperson said the Map is off by default.",
+    "Experts worry about the risks.",
+    "A study by Common Sense Media found that 45% of adolescent girls said location sharing had a mostly negative effect on them.",
+    "Location data can reveal where you live, work, and go to school, and it is valuable to companies like Meta for advertising.",
+    "The writer turned his location sharing off after a few days."
+  ],
+  "questions": [
+    {
+      "question": "What does Instagram's new Map show?",
+      "options": [
+        "Where you are right now",
+        "Which photos are most popular",
+        "Who has the most followers",
+        "What time your friends go to work"
+      ],
+      "answer": "Where you are right now"
+    },
+    {
+      "question": "Why did Highland Hall turn off Instagram's Map after speaking with Thomas Germain?",
+      "options": [
+        "He wanted to stop receiving complaints from other users",
+        "He learned that he was sharing his exact current location",
+        "He discovered that only mutual followers could see his posts",
+        "He thought Instagram had removed the feature from Los Angeles"
+      ],
+      "answer": "He learned that he was sharing his exact current location"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250814-the-loneliest-place-on-instagram"
+}

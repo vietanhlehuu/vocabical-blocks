@@ -1,0 +1,34 @@
+{
+  "title": "Trillions of miles of data: Your car is spying on you, and it's only just the beginning",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Modern cars collect a lot of information about you. They record where you go and how fast you drive. Some cars even know your weight or see your face. Most new cars have an internet connection. They can send this data out while you drive. Car companies sell some of this data. Insurance companies buy it. One driver's insurance went up 21%. A company kept 130 pages about his trips over six months. In the US, there is almost no law to stop this. You can change some settings in your car. You can also ask companies to delete your data.",
+  "sentences": [
+    "Modern cars collect a lot of information about you.",
+    "They record where you go and how fast you drive.",
+    "Some cars even know your weight or see your face.",
+    "Most new cars have an internet connection.",
+    "They can send this data out while you drive.",
+    "Car companies sell some of this data.",
+    "Insurance companies buy it.",
+    "One driver's insurance went up 21%.",
+    "A company kept 130 pages about his trips over six months.",
+    "In the US, there is almost no law to stop this.",
+    "You can change some settings in your car.",
+    "You can also ask companies to delete your data."
+  ],
+  "questions": [
+    {
+      "question": "What can most new cars do while you drive?",
+      "options": [
+        "Send data out",
+        "Stop recording all information",
+        "Work without any internet connection",
+        "Delete every record automatically"
+      ],
+      "answer": "Send data out"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260513-your-car-is-spying-on-you-its-about-to-get-worse"
+}

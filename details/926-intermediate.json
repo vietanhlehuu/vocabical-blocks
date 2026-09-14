@@ -1,0 +1,42 @@
+{
+  "title": "The bold plan to give Chernobyl a new life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 26 April 1986, the fourth reactor at the Chernobyl nuclear power plant exploded during a stress test, and a fire burned for nine days. Radioactive material spread into the air, so the government set up a 30km-wide exclusion zone and moved about 116,000 people out of their homes. Workers known as liquidators spent years cleaning up the site, and a concrete and metal structure was built over the damaged reactor. Over 30 years, that old cover started to fall apart, which was dangerous because the material inside is still radioactive. Last November, crews finished a huge new shelter called the New Safe Confinement. This sarcophagus (a protective covering) will seal in the reactor for 100 years. It is bigger than Wembley Stadium and taller than the Statue of Liberty. Around 1,200 people returned to the zone after the evacuation, even though radiation raises the risk of diseases like thyroid cancer. Today about 230 \"self-settlers\" remain, mostly older women. Thousands of tourists visit every year, and with the new shelter in place, the zone could see renewed development.",
+  "sentences": [
+    "On 26 April 1986, the fourth reactor at the Chernobyl nuclear power plant exploded during a stress test, and a fire burned for nine days.",
+    "Radioactive material spread into the air, so the government set up a 30km-wide exclusion zone and moved about 116,000 people out of their homes.",
+    "Workers known as liquidators spent years cleaning up the site, and a concrete and metal structure was built over the damaged reactor.",
+    "Over 30 years, that old cover started to fall apart, which was dangerous because the material inside is still radioactive.",
+    "Last November, crews finished a huge new shelter called the New Safe Confinement.",
+    "This sarcophagus (a protective covering) will seal in the reactor for 100 years.",
+    "It is bigger than Wembley Stadium and taller than the Statue of Liberty.",
+    "Around 1,200 people returned to the zone after the evacuation, even though radiation raises the risk of diseases like thyroid cancer.",
+    "Today about 230 \"self-settlers\" remain, mostly older women.",
+    "Thousands of tourists visit every year, and with the new shelter in place, the zone could see renewed development."
+  ],
+  "questions": [
+    {
+      "question": "How long did the fire at Chernobyl burn?",
+      "options": [
+        "For one day",
+        "For nine days",
+        "For one month",
+        "For one year"
+      ],
+      "answer": "For nine days"
+    },
+    {
+      "question": "Why did the old concrete-and-metal cover become dangerous over time?",
+      "options": [
+        "It was too small to cover the reactor.",
+        "It began to fall apart while the material inside was still radioactive.",
+        "It was moved away so tourists could enter the reactor.",
+        "It became too hot because workers stopped cleaning the site."
+      ],
+      "answer": "It began to fall apart while the material inside was still radioactive."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170103-the-bold-plan-to-give-chernobyl-a-new-life-"
+}

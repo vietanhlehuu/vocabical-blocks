@@ -1,0 +1,52 @@
+{
+  "title": "The habits that help prevent allergies",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Isabelle Gerretsen grew up with dairy, egg, and nut allergies, drinking her first glass of milk during a hospital food challenge at age four; she outgrew dairy and eggs but remains allergic to nuts. Hers is an increasingly common story — Kari Nadeau of Stanford University calls the worldwide rise in food allergies an \"epidemic.\" In the UK, allergy affects 40% of children, among the highest rates in the world, while US prevalence rose 50% between 1997 and 2011 and England saw a 72% jump in child anaphylaxis hospital admissions between 2013 and 2019. Researchers now trace allergies back to the skin rather than the gut: allergens touching damaged or eczematous skin can embed immune memory long before a child eats the food. Infants with eczema were six times more likely to have an egg allergy and 11 times more likely to have a peanut allergy by 12 months in a Melbourne study, and Nadeau suspects protease-containing detergents may impair the skin barrier, while pollution and wildfire smoke have been linked to immune-cell shifts toward allergic inflammation. The paradigm shift came with the 2015 LEAP study, which enrolled 640 high-risk infants and found regular peanut consumption reduced peanut allergy at age five by 81% (3.2% versus 17.2% in the avoidance group). Guidelines from the American Academy of Pediatrics and British immunologists now urge early introduction during the 4-to-11-month \"window of opportunity,\" though nervous parents may want skin tests or hospital supervision first. The hygiene hypothesis remains contentious — a 2021 UCL study argues homes aren't too clean so much as missing natural microbes — though farm-raised Amish children in Indiana show strikingly lower asthma and allergy rates than genetically similar Swiss children. Birth also matters: cesarean delivery has been linked to persistently low gut bacteroides, and babies with low bacteroides showed a threefold rise in peanut-sensitivity risk by age three. Roughly 80% of children outgrow milk and egg allergies, but only about 20% outgrow nut allergies; for those who don't, oral immunotherapy under medical supervision recently induced remission of peanut allergy in one-fifth of treated toddlers aged one to three.",
+  "sentences": [
+    "Isabelle Gerretsen grew up with dairy, egg, and nut allergies, drinking her first glass of milk during a hospital food challenge at age four; she outgrew dairy and eggs but remains allergic to nuts.",
+    "Hers is an increasingly common story — Kari Nadeau of Stanford University calls the worldwide rise in food allergies an \"epidemic.\"",
+    "In the UK, allergy affects 40% of children, among the highest rates in the world, while US prevalence rose 50% between 1997 and 2011 and England saw a 72% jump in child anaphylaxis hospital admissions between 2013 and 2019.",
+    "Researchers now trace allergies back to the skin rather than the gut: allergens touching damaged or eczematous skin can embed immune memory long before a child eats the food.",
+    "Infants with eczema were six times more likely to have an egg allergy and 11 times more likely to have a peanut allergy by 12 months in a Melbourne study, and Nadeau suspects protease-containing detergents may impair the skin barrier, while pollution and wildfire smoke have been linked to immune-cell shifts toward allergic inflammation.",
+    "The paradigm shift came with the 2015 LEAP study, which enrolled 640 high-risk infants and found regular peanut consumption reduced peanut allergy at age five by 81% (3.2% versus 17.2% in the avoidance group).",
+    "Guidelines from the American Academy of Pediatrics and British immunologists now urge early introduction during the 4-to-11-month \"window of opportunity,\" though nervous parents may want skin tests or hospital supervision first.",
+    "The hygiene hypothesis remains contentious — a 2021 UCL study argues homes aren't too clean so much as missing natural microbes — though farm-raised Amish children in Indiana show strikingly lower asthma and allergy rates than genetically similar Swiss children.",
+    "Birth also matters: cesarean delivery has been linked to persistently low gut bacteroides, and babies with low bacteroides showed a threefold rise in peanut-sensitivity risk by age three.",
+    "Roughly 80% of children outgrow milk and egg allergies, but only about 20% outgrow nut allergies; for those who don't, oral immunotherapy under medical supervision recently induced remission of peanut allergy in one-fifth of treated toddlers aged one to three."
+  ],
+  "questions": [
+    {
+      "question": "What food can Isabelle still not eat?",
+      "options": [
+        "Milk products",
+        "Eggs",
+        "Nuts",
+        "Bread"
+      ],
+      "answer": "Nuts"
+    },
+    {
+      "question": "According to the LEAP study, how did regular peanut consumption affect the peanut allergy rate among high-risk infants at age five?",
+      "options": [
+        "It reduced the rate by 81%.",
+        "It increased the rate by 81%.",
+        "It had no measurable effect on the rate.",
+        "It reduced the rate by 17.2 percentage points."
+      ],
+      "answer": "It reduced the rate by 81%."
+    },
+    {
+      "question": "What qualification does the advanced summary give about the advice to introduce peanut foods early?",
+      "options": [
+        "Guidelines recommend introduction during the 4-to-11-month window, but nervous parents may first choose skin tests or hospital supervision.",
+        "Guidelines recommend that every baby begin eating peanuts before four months, without any medical advice.",
+        "Experts recommend waiting until children are at least three years old before introducing peanut foods.",
+        "The evidence shows that early introduction works only when babies have never had eczema."
+      ],
+      "answer": "Guidelines recommend introduction during the 4-to-11-month window, but nervous parents may first choose skin tests or hospital supervision."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220719-can-you-prevent-childhood-allergies"
+}

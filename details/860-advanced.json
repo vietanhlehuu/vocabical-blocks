@@ -1,0 +1,51 @@
+{
+  "title": "How accurate are our first impressions?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We appraise a stranger's face in less than 1/10th of a second, and those instant verdicts — which most people share — predict everything from perceived attractiveness to a politician's apparent competence, yet they are frequently wrong. Alexander Todorov of Princeton University calls judging character from brief exposure \"basically ridiculous\": the three universal inferences we draw (attractiveness, trustworthiness, dominance) are superficial, and they are not gender-neutral, since masculine-looking women are penalized where similar-looking men benefit. Dating profiles complicate matters further: camera angle skews judgments of dominance, curated photos signal personality cues like generosity, and the sequence effect means an attractive face following an unattractive one gets discounted — or overvalued. Liesel Sharabi's research on online messaging identified 18 subcategories of strategy, finding that pick-up lines barely mattered, that men still mostly initiate, but that gender differences were surprisingly small. Discussing partner preferences beat flaunting wealth or status for securing second dates. Offline, matching tends to occur between people of similar self-worth and popularity, though the hot-cold empathy gap means stated preferences often collapse in person. Speed-dating studies by Karen Wu and Laura Sels reveal mood contrast effects — feeling happy after one encounter makes you harsher toward the next — that hit men harder, plus cultural variation: Asian-American communities prize kindness over the narcissistic confidence celebrated in the West. Still, physical attractiveness remained the strongest predictor for both men and women — which makes it something of a miracle that anyone finds a match at all. Yet several pairings from those speed-dating studies did lead to marriages and children, so as Sels notes, some logic must be in there after all.",
+  "sentences": [
+    "We appraise a stranger's face in less than 1/10th of a second, and those instant verdicts — which most people share — predict everything from perceived attractiveness to a politician's apparent competence, yet they are frequently wrong.",
+    "Alexander Todorov of Princeton University calls judging character from brief exposure \"basically ridiculous\": the three universal inferences we draw (attractiveness, trustworthiness, dominance) are superficial, and they are not gender-neutral, since masculine-looking women are penalized where similar-looking men benefit.",
+    "Dating profiles complicate matters further: camera angle skews judgments of dominance, curated photos signal personality cues like generosity, and the sequence effect means an attractive face following an unattractive one gets discounted — or overvalued.",
+    "Liesel Sharabi's research on online messaging identified 18 subcategories of strategy, finding that pick-up lines barely mattered, that men still mostly initiate, but that gender differences were surprisingly small.",
+    "Discussing partner preferences beat flaunting wealth or status for securing second dates.",
+    "Offline, matching tends to occur between people of similar self-worth and popularity, though the hot-cold empathy gap means stated preferences often collapse in person.",
+    "Speed-dating studies by Karen Wu and Laura Sels reveal mood contrast effects — feeling happy after one encounter makes you harsher toward the next — that hit men harder, plus cultural variation: Asian-American communities prize kindness over the narcissistic confidence celebrated in the West.",
+    "Still, physical attractiveness remained the strongest predictor for both men and women — which makes it something of a miracle that anyone finds a match at all.",
+    "Yet several pairings from those speed-dating studies did lead to marriages and children, so as Sels notes, some logic must be in there after all."
+  ],
+  "questions": [
+    {
+      "question": "How quickly do people form an opinion about a new face?",
+      "options": [
+        "Less than 1/10th of a second",
+        "About one second",
+        "Several minutes",
+        "Only after talking to the person"
+      ],
+      "answer": "Less than 1/10th of a second"
+    },
+    {
+      "question": "According to the online dating study, which approach was more successful than showing wealth or status in getting a second date?",
+      "options": [
+        "Talking openly about partner preferences",
+        "Discussing dates with other people",
+        "Starting with the message \"Hey\"",
+        "Waiting for women to approach men first"
+      ],
+      "answer": "Talking openly about partner preferences"
+    },
+    {
+      "question": "What tension did the speed-dating findings reveal about physical attraction and successful relationships?",
+      "options": [
+        "Physical attractiveness was the strongest predictor, yet some matches still led to marriages and children.",
+        "Physical attractiveness had no connection with either dating or marriage outcomes.",
+        "Successful matches depended entirely on shared cultural preferences rather than appearance.",
+        "The studies showed that instant judgments were always correct when people felt happy."
+      ],
+      "answer": "Physical attractiveness was the strongest predictor, yet some matches still led to marriages and children."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190401-is-there-such-a-thing-as-love-at-first-sight"
+}

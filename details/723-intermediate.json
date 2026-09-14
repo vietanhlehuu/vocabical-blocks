@@ -1,0 +1,44 @@
+{
+  "title": "The invasive weed that travelled the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lake Ossa, one of Cameroon's largest lakes, is being taken over by an invasive water weed called Salvinia molesta. Five years ago, the lake was full of freshwater turtles, crocodiles, and more than 18 families of fish, and it was an important home for the African manatee. Today, the weed has invaded more than 40% of the lake's 4,000-hectare surface, and life in the water is disappearing. Local fishermen and fish sellers say they have lost about 80% of their income. Dina Marie-Louise, a fish seller, says seven of her 12 children have dropped out of school because of money problems. Scientist Aristide Takoukam Kamla says people are partly to blame, carrying the weed on boats, and a rise in nutrients like nitrogen and phosphorous fed the plant's growth. The plant can double in size every 10 days. Removing it by hand has not worked; workers removed over 200 tons in 2019 and 2020 with no real effect. Chemicals could harm other living things, so scientists advise against them. The best hope may be a tiny Brazilian beetle that feeds almost only on Salvinia. In Australia, the weevils killed 50,000 tons of the weed on one lake. Cameroon's government must still give permission to release them.",
+  "sentences": [
+    "Lake Ossa, one of Cameroon's largest lakes, is being taken over by an invasive water weed called Salvinia molesta.",
+    "Five years ago, the lake was full of freshwater turtles, crocodiles, and more than 18 families of fish, and it was an important home for the African manatee.",
+    "Today, the weed has invaded more than 40% of the lake's 4,000-hectare surface, and life in the water is disappearing.",
+    "Local fishermen and fish sellers say they have lost about 80% of their income.",
+    "Dina Marie-Louise, a fish seller, says seven of her 12 children have dropped out of school because of money problems.",
+    "Scientist Aristide Takoukam Kamla says people are partly to blame, carrying the weed on boats, and a rise in nutrients like nitrogen and phosphorous fed the plant's growth.",
+    "The plant can double in size every 10 days.",
+    "Removing it by hand has not worked; workers removed over 200 tons in 2019 and 2020 with no real effect.",
+    "Chemicals could harm other living things, so scientists advise against them.",
+    "The best hope may be a tiny Brazilian beetle that feeds almost only on Salvinia.",
+    "In Australia, the weevils killed 50,000 tons of the weed on one lake.",
+    "Cameroon's government must still give permission to release them."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of Lake Ossa's surface is covered by Salvinia?",
+      "options": [
+        "More than 40%",
+        "About 4%",
+        "About 18%",
+        "About 80%"
+      ],
+      "answer": "More than 40%"
+    },
+    {
+      "question": "Why do scientists advise against using chemicals to remove Salvinia?",
+      "options": [
+        "They would make the plant grow faster.",
+        "They could harm other living things.",
+        "They would cause fishermen to lose their boats.",
+        "They would make the lake too deep."
+      ],
+      "answer": "They could harm other living things."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210329-the-humble-beetle-that-could-rescue-a-town"
+}

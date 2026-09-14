@@ -1,0 +1,55 @@
+{
+  "title": "Anti-ageing: Is it possible, and would we want it?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The dream of halting aging is ancient, but modern medicine is giving it unexpected substance. Life expectancy in the US was just 40 years in the 1850s; today's average American can expect to live until at least 78. Several lines of research now hint that further extension might be possible. Diabetic mice given metformin, a drug first introduced in 1957, outlived non-diabetics that never took it, raising the possibility that it protects against aging itself, not merely type 2 diabetes. The almost vampiric idea of transfusing young blood into older bodies traces back to Andreas Libavius in 1615 and gained credibility when 2005 experiments showed old mice perking up on young blood while young mice infused with elderly blood fared badly — though transfusion risks such as lung injury and infections remain real. More promising still, injecting mice with Foxo4-DRI clears senescent cells, and Peter de Keizer of Erasmus University Medical Centre argues that targeting these cells could delay, even partly reverse, aging. Alphabet subsidiary Calico is hunting for the biology that controls lifespan. Yet the caveats pile up. Population growth is driven by fertility, not mortality, as Falkingham notes; England and Wales averaged roughly 1.8 children per mother in 2015. Unequal access could entrench a two-tier society, while equal access would swell the elderly population — and a 2016 paper argued we may not exceed 120 years anyway, against Aubrey De Grey's claim of a 1,000-year lifespan, one that few share. Treatments are costly (Foxo4-DRI runs a few thousand euros per 10mg), young blood is scarce — only 4% of Britons donate — and counterfeit-medicine crime, including one seizure worth £45m ($58.5m), shows how ugly a black market could get. Rejuvenation also ignores dementia, though reported cases are falling. Harper's conclusion is sober: better to spend everything on long, healthy lives for everyone than on a few people reaching the far future.",
+  "sentences": [
+    "The dream of halting aging is ancient, but modern medicine is giving it unexpected substance.",
+    "Life expectancy in the US was just 40 years in the 1850s; today's average American can expect to live until at least 78.",
+    "Several lines of research now hint that further extension might be possible.",
+    "Diabetic mice given metformin, a drug first introduced in 1957, outlived non-diabetics that never took it, raising the possibility that it protects against aging itself, not merely type 2 diabetes.",
+    "The almost vampiric idea of transfusing young blood into older bodies traces back to Andreas Libavius in 1615 and gained credibility when 2005 experiments showed old mice perking up on young blood while young mice infused with elderly blood fared badly — though transfusion risks such as lung injury and infections remain real.",
+    "More promising still, injecting mice with Foxo4-DRI clears senescent cells, and Peter de Keizer of Erasmus University Medical Centre argues that targeting these cells could delay, even partly reverse, aging.",
+    "Alphabet subsidiary Calico is hunting for the biology that controls lifespan.",
+    "Yet the caveats pile up.",
+    "Population growth is driven by fertility, not mortality, as Falkingham notes; England and Wales averaged roughly 1.8 children per mother in 2015.",
+    "Unequal access could entrench a two-tier society, while equal access would swell the elderly population — and a 2016 paper argued we may not exceed 120 years anyway, against Aubrey De Grey's claim of a 1,000-year lifespan, one that few share.",
+    "Treatments are costly (Foxo4-DRI runs a few thousand euros per 10mg), young blood is scarce — only 4% of Britons donate — and counterfeit-medicine crime, including one seizure worth £45m ($58.5m), shows how ugly a black market could get.",
+    "Rejuvenation also ignores dementia, though reported cases are falling.",
+    "Harper's conclusion is sober: better to spend everything on long, healthy lives for everyone than on a few people reaching the far future."
+  ],
+  "questions": [
+    {
+      "question": "Which medicine helped mice live longer?",
+      "options": [
+        "Metformin",
+        "Foxo4-DRI",
+        "Young blood",
+        "A blood transfusion"
+      ],
+      "answer": "Metformin"
+    },
+    {
+      "question": "According to the intermediate summary, what health risks may blood transfusions involve when old mice are given young blood?",
+      "options": [
+        "Lung injury and infections",
+        "Memory loss and blindness",
+        "Diabetes and high blood pressure",
+        "Broken bones and muscle pain"
+      ],
+      "answer": "Lung injury and infections"
+    },
+    {
+      "question": "What contrast does the advanced summary draw about the social consequences of unequal versus equal access to life-extending treatments?",
+      "options": [
+        "Unequal access could create a two-tier society, whereas equal access could increase the elderly population.",
+        "Unequal access could increase the elderly population, whereas equal access could create a two-tier society.",
+        "Both forms of access could reduce population growth mainly by lowering fertility.",
+        "Both forms of access could make dementia disappear and remove the need for younger blood."
+      ],
+      "answer": "Unequal access could create a two-tier society, whereas equal access could increase the elderly population."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170928-anti-ageing-is-it-possible-and-would-we-want-it"
+}

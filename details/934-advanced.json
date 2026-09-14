@@ -1,0 +1,54 @@
+{
+  "title": "The toughest spaceship we’ve ever built",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Landing on Venus means dropping into what Carl Sagan called \"the closest thing to hell\": surface temperatures near 460 C (860 F), atmospheric pressure 90 times Earth's — roughly a kilometer under the ocean — and unbroken clouds of sulfuric acid where lead, zinc, and tin flow as liquids. Renewed interest followed Japan's Akatsuki entering orbit in December 2015, and Nasa and Esa have missions planned for the 2020s, while even Russia plans a follow-up to its Venera and Vega flights — though orbiters can't answer questions about rock chemistry and seismology a lander could. The record for surface survival belongs to the Soviet Venera 13, which managed 127 minutes after touching down in 1982; Russia's proposed Venera D would get about three hours on batteries alone. Stretching that to a full Venusian day — up to 117 days on Earth — demands electronics reinvented for the heat. Gary Hunter, a research engineer at Nasa, points out that silicon stops being a useful semiconductor at around 300 C (572 F) and even the connections between circuits tend to fail. His team favors silicon carbide chips, which tolerate the temperatures but perform at roughly the level of 1960s computers — \"We're not talking Pentiums here,\" Hunter says — though clever design might send pictures and data back through an orbiter. Power is the other problem: solar panels barely work under permanent overcast, and batteries can't keep up. Timothy Miller and Michael Paul of Pennsylvania State University, with Steven Oleson at Nasa's Glenn Research Center, have proposed a Stirling engine — a technology dating to 1816, invented by Scottish clergyman Robert Stirling and used today in some submarines and refrigerators. Running on helium with lithium as fuel, which burns readily in carbon dioxide and melts at just 180 C (356 F), a 50kg (110lb) engine-and-fuel package could power a probe for two days while cooling its own electronics. Lithium also burns clean, turning into lithium carbonate rather than polluting gases, so a lander's readings wouldn't be skewed by its own exhaust. The team has tested small-scale versions at four to five atmospheres and is seeking funding to prove it at 90; if it works for a week, Miller says, the technology has a real shot at flying. And that matters beyond engineering: since Venus holds 81% of Earth's mass and formed nearby in the solar nebula, a long-lived lander could help explain how one twin became a home for life and the other hell.",
+  "sentences": [
+    "Landing on Venus means dropping into what Carl Sagan called \"the closest thing to hell\": surface temperatures near 460 C (860 F), atmospheric pressure 90 times Earth's — roughly a kilometer under the ocean — and unbroken clouds of sulfuric acid where lead, zinc, and tin flow as liquids.",
+    "Renewed interest followed Japan's Akatsuki entering orbit in December 2015, and Nasa and Esa have missions planned for the 2020s, while even Russia plans a follow-up to its Venera and Vega flights — though orbiters can't answer questions about rock chemistry and seismology a lander could.",
+    "The record for surface survival belongs to the Soviet Venera 13, which managed 127 minutes after touching down in 1982; Russia's proposed Venera D would get about three hours on batteries alone.",
+    "Stretching that to a full Venusian day — up to 117 days on Earth — demands electronics reinvented for the heat.",
+    "Gary Hunter, a research engineer at Nasa, points out that silicon stops being a useful semiconductor at around 300 C (572 F) and even the connections between circuits tend to fail.",
+    "His team favors silicon carbide chips, which tolerate the temperatures but perform at roughly the level of 1960s computers — \"We're not talking Pentiums here,\" Hunter says — though clever design might send pictures and data back through an orbiter.",
+    "Power is the other problem: solar panels barely work under permanent overcast, and batteries can't keep up.",
+    "Timothy Miller and Michael Paul of Pennsylvania State University, with Steven Oleson at Nasa's Glenn Research Center, have proposed a Stirling engine — a technology dating to 1816, invented by Scottish clergyman Robert Stirling and used today in some submarines and refrigerators.",
+    "Running on helium with lithium as fuel, which burns readily in carbon dioxide and melts at just 180 C (356 F), a 50kg (110lb) engine-and-fuel package could power a probe for two days while cooling its own electronics.",
+    "Lithium also burns clean, turning into lithium carbonate rather than polluting gases, so a lander's readings wouldn't be skewed by its own exhaust.",
+    "The team has tested small-scale versions at four to five atmospheres and is seeking funding to prove it at 90; if it works for a week, Miller says, the technology has a real shot at flying.",
+    "And that matters beyond engineering: since Venus holds 81% of Earth's mass and formed nearby in the solar nebula, a long-lived lander could help explain how one twin became a home for life and the other hell."
+  ],
+  "questions": [
+    {
+      "question": "How long did Venera 13 last on the surface of Venus?",
+      "options": [
+        "127 minutes",
+        "2 days",
+        "3 hours",
+        "117 days"
+      ],
+      "answer": "127 minutes"
+    },
+    {
+      "question": "Why is NASA studying silicon carbide chips for future Venus landers?",
+      "options": [
+        "Because ordinary electronics fail in Venus's extreme heat",
+        "Because silicon carbide makes the lander much lighter",
+        "Because ordinary electronics cannot work under sulfuric acid clouds",
+        "Because silicon carbide chips are more powerful than modern computers"
+      ],
+      "answer": "Because ordinary electronics fail in Venus's extreme heat"
+    },
+    {
+      "question": "Why could a long-lived lander on Venus help explain how Earth became habitable while Venus became hostile to life?",
+      "options": [
+        "Because Earth and Venus formed near each other but developed very different environments",
+        "Because Venus is larger than Earth and therefore changed more slowly",
+        "Because a lander could prove that life once lived on Venus",
+        "Because Venus receives more sunlight than Earth and has more water"
+      ],
+      "answer": "Because Earth and Venus formed near each other but developed very different environments"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160705-the-toughest-spaceship-weve-ever-built"
+}

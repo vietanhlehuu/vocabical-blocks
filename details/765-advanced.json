@@ -1,0 +1,57 @@
+{
+  "title": "The mysterious cause of stuttering in the brain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "After centuries of blame aimed at tongues, anxiety, trauma, and even poor parenting, research is finally tracing stuttering to the brain itself. The condition affects more than 70 million people worldwide, including about three million Americans — roughly 5% of children, many of whom outgrow it, and 1% of adults. In 1991 came the first hard evidence: altered blood flow in the brains of people who stutter. Neuroscientist Soo-Eun Chang of the University of Michigan has since observed slightly weaker connections between hearing and speech-movement areas, plus structural differences in the corpus callosum, the fiber bundle linking the brain's two hemispheres. Her long-running child study hints at why most kids recover: in the roughly 80% who lose their stutter, those connections strengthen over time; in the other 20%, they don't. She has also tied stuttering to the default mode network butting into attention and movement circuits, though she cautions that subtle brain differences might be the cause of the condition or its result. Genetics fills in more of the picture. In early 2001, an email from Cameroon led Dennis Drayna to a huge stuttering family, and his team eventually identified mutations in four genes — GNPTAB, GNPTG, NAGPA, and AP4E1 — that may underlie as many as one in five cases. Oddly, none relate directly to speech; they all serve the lysosome, the cell's waste-recycling compartment. Mice engineered to carry the GNPTAB mutation vocalized with human-like pauses and had fewer astrocytes in the corpus callosum. Angela Morgan calls the work pioneering, though psychiatrist Gerald Maguire doubts mouse squeaks can say much about human speech. Maguire's own path runs through dopamine: PET scans showed too much dopamine activity in people who stutter, and small studies of drugs that block it — risperidone, olanzapine, lurasidone — showed they could reduce stuttering, though the FDA hasn't approved any of them and they carry side effects like weight gain and muscle stiffness. His D1-acting drug ecopipam helped ten adult volunteers stutter less, and a new trial will compare 34 people on it with 34 on a placebo. Chang is testing gentle scalp stimulation paired with speech therapy — halted by Covid-19 at 24 of a planned 50 subjects — while Morgan launches a genetics study of more than 10,000 people. Connecting dopamine, cellular waste disposal, and neural wiring is just beginning, but scientists are finally braiding these threads together.",
+  "sentences": [
+    "After centuries of blame aimed at tongues, anxiety, trauma, and even poor parenting, research is finally tracing stuttering to the brain itself.",
+    "The condition affects more than 70 million people worldwide, including about three million Americans — roughly 5% of children, many of whom outgrow it, and 1% of adults.",
+    "In 1991 came the first hard evidence: altered blood flow in the brains of people who stutter.",
+    "Neuroscientist Soo-Eun Chang of the University of Michigan has since observed slightly weaker connections between hearing and speech-movement areas, plus structural differences in the corpus callosum, the fiber bundle linking the brain's two hemispheres.",
+    "Her long-running child study hints at why most kids recover: in the roughly 80% who lose their stutter, those connections strengthen over time; in the other 20%, they don't.",
+    "She has also tied stuttering to the default mode network butting into attention and movement circuits, though she cautions that subtle brain differences might be the cause of the condition or its result.",
+    "Genetics fills in more of the picture.",
+    "In early 2001, an email from Cameroon led Dennis Drayna to a huge stuttering family, and his team eventually identified mutations in four genes — GNPTAB, GNPTG, NAGPA, and AP4E1 — that may underlie as many as one in five cases.",
+    "Oddly, none relate directly to speech; they all serve the lysosome, the cell's waste-recycling compartment.",
+    "Mice engineered to carry the GNPTAB mutation vocalized with human-like pauses and had fewer astrocytes in the corpus callosum.",
+    "Angela Morgan calls the work pioneering, though psychiatrist Gerald Maguire doubts mouse squeaks can say much about human speech.",
+    "Maguire's own path runs through dopamine: PET scans showed too much dopamine activity in people who stutter, and small studies of drugs that block it — risperidone, olanzapine, lurasidone — showed they could reduce stuttering, though the FDA hasn't approved any of them and they carry side effects like weight gain and muscle stiffness.",
+    "His D1-acting drug ecopipam helped ten adult volunteers stutter less, and a new trial will compare 34 people on it with 34 on a placebo.",
+    "Chang is testing gentle scalp stimulation paired with speech therapy — halted by Covid-19 at 24 of a planned 50 subjects — while Morgan launches a genetics study of more than 10,000 people.",
+    "Connecting dopamine, cellular waste disposal, and neural wiring is just beginning, but scientists are finally braiding these threads together."
+  ],
+  "questions": [
+    {
+      "question": "How many people around the world stutter?",
+      "options": [
+        "More than 70 million",
+        "About three million",
+        "About five million",
+        "More than 100 million"
+      ],
+      "answer": "More than 70 million"
+    },
+    {
+      "question": "What relationship did scientists find between children who outgrow stuttering and the connections in their brains?",
+      "options": [
+        "Their brain connections become stronger over time.",
+        "Their brain connections disappear over time.",
+        "Their brain connections stay exactly the same.",
+        "Their brain connections become weaker over time."
+      ],
+      "answer": "Their brain connections become stronger over time."
+    },
+    {
+      "question": "What important caution does Soo-Eun Chang give about the subtle brain differences observed in people who stutter?",
+      "options": [
+        "The differences might cause stuttering, or they might result from it.",
+        "The differences definitely prove that poor parenting causes stuttering.",
+        "The differences show that stuttering is caused only by problems with the tongue.",
+        "The differences mean that every person who stutters will recover completely."
+      ],
+      "answer": "The differences might cause stuttering, or they might result from it."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200922-why-some-people-suffer-from-a-stutter"
+}

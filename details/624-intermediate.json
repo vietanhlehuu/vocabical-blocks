@@ -1,0 +1,41 @@
+{
+  "title": "Why sunscreen is not enough to prevent sunburns",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The sun's ultraviolet (UV) rays damage the DNA in skin cells, and too much exposure in the first 20 years of life strongly affects the risk of skin cancer. Just one blistering sunburn in childhood or the teen years can double the risk of melanoma, the most serious kind. Australia has one of the highest rates in the world, about twice that of the UK and US, because its sun is so intense. In 2019, skin cancer was found in 6.7 million people worldwide and killed 118,000. Australian experts say sunscreen is helpful but should be the last resort, not a complete shield. The Cancer Council adds four more protections: clothing, shade, a wide hat, and sunglasses. Since 1981, the SunSmart campaign, known for \"Slip, Slop, Slap,\" has spread this message, and melanoma rates have fallen in younger Australians. Babies six months old or younger should never wear sunscreen; they need shade and light clothing instead. Experts suggest SPF 30 or higher, applied 20 minutes before going outside and reapplied every two hours.",
+  "sentences": [
+    "The sun's ultraviolet (UV) rays damage the DNA in skin cells, and too much exposure in the first 20 years of life strongly affects the risk of skin cancer.",
+    "Just one blistering sunburn in childhood or the teen years can double the risk of melanoma, the most serious kind.",
+    "Australia has one of the highest rates in the world, about twice that of the UK and US, because its sun is so intense.",
+    "In 2019, skin cancer was found in 6.7 million people worldwide and killed 118,000.",
+    "Australian experts say sunscreen is helpful but should be the last resort, not a complete shield.",
+    "The Cancer Council adds four more protections: clothing, shade, a wide hat, and sunglasses.",
+    "Since 1981, the SunSmart campaign, known for \"Slip, Slop, Slap,\" has spread this message, and melanoma rates have fallen in younger Australians.",
+    "Babies six months old or younger should never wear sunscreen; they need shade and light clothing instead.",
+    "Experts suggest SPF 30 or higher, applied 20 minutes before going outside and reapplied every two hours."
+  ],
+  "questions": [
+    {
+      "question": "When should an adult put on sunscreen before going outside?",
+      "options": [
+        "20 minutes before going outside",
+        "Only after getting a sunburn",
+        "Once a week",
+        "Only when staying in the shade"
+      ],
+      "answer": "20 minutes before going outside"
+    },
+    {
+      "question": "Why does Australia have one of the highest skin cancer rates in the world?",
+      "options": [
+        "Because its sun is especially intense",
+        "Because people there never use sunscreen",
+        "Because its skin cancer campaign began in 1981",
+        "Because its rate is lower than the rates in the UK and US"
+      ],
+      "answer": "Because its sun is especially intense"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220704-why-childhood-sunburns-are-so-dangerous"
+}

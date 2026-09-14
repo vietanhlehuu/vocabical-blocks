@@ -1,0 +1,36 @@
+{
+  "title": "Will we ever be able to predict earthquakes?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In February 2023, two big earthquakes hit Turkey and Syria. The first one had a size of 7.8. It came at night, and many people were sleeping. A few hours later came a second earthquake. Its size was 7.5. Thousands of people died. Scientists cannot predict earthquakes. They have tried since the 1960s. The Earth makes a lot of noise. Small warning signs are hard to find. Some scientists now use computers that learn from old data. In the lab, they can guess when a small fake quake will happen. But this does not work in the real world yet. One scientist said we are still years away.",
+  "sentences": [
+    "In February 2023, two big earthquakes hit Turkey and Syria.",
+    "The first one had a size of 7.8.",
+    "It came at night, and many people were sleeping.",
+    "A few hours later came a second earthquake.",
+    "Its size was 7.5.",
+    "Thousands of people died.",
+    "Scientists cannot predict earthquakes.",
+    "They have tried since the 1960s.",
+    "The Earth makes a lot of noise.",
+    "Small warning signs are hard to find.",
+    "Some scientists now use computers that learn from old data.",
+    "In the lab, they can guess when a small fake quake will happen.",
+    "But this does not work in the real world yet.",
+    "One scientist said we are still years away."
+  ],
+  "questions": [
+    {
+      "question": "What was the magnitude of the first earthquake in February 2023?",
+      "options": [
+        "7.8",
+        "7.5",
+        "6.0",
+        "8.5"
+      ],
+      "answer": "7.8"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230213-the-uncertain-science-of-predicting-earthquakes"
+}

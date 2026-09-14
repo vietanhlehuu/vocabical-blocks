@@ -1,0 +1,52 @@
+{
+  "title": "The search for the world's largest methane sources",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cutting methane leaks from landfills, oil fields, and natural gas pipelines may be the most powerful lever available for slowing global warming over the next 30 years — so argues a new UN assessment, whose lead author, Duke University earth sciences professor Drew Shindell, stresses it is a complement to reducing CO2, not a substitute. Methane's short-term warming impact is more than 80 times greater than CO2's, and human-caused methane accounts for at least 25% of today's warming, according to the Environmental Defense Fund. Nearly half of the roughly 380 million metric tonnes emitted annually could be cut this decade with cost-effective fixes, staving off nearly 0.3C of warming by the 2040s. Yet the trend runs the other way: NOAA's index shows atmospheric methane surging over the past half-decade, with 2020 posting the biggest one-year jump on record despite the pandemic; causes remain unclear but might include natural gas fracking or microbes boosted by rising temperatures. Tracking emissions is hard — releases are intermittent, and ground sensors and aircraft surveys have limited reach. Satellites are filling the gap: ESA's Sentinel 5P, Italy's Prisma, Canada's GHGSat fleet, and AI-enhanced analysis by Kayrros have exposed a 32% rise in Russian oil-and-gas emissions in 2020, along with sizable releases from pipelines in Turkmenistan, a landfill in Bangladesh, a Canadian gas field, and Appalachian coal mines. Carbon Mapper, launching two satellites in 2023 and aiming for a constellation of up to 20, will pinpoint sources within 30m (100ft), while MethaneSAT will scan swaths up to 200km (124 miles) wide and publish findings in near-real time. The catch: policy lags behind detection. Regulations remain a patchwork, much progress depends on voluntary industry action, and Russia has almost no methane-restricting policies. Scientists hope satellite data becomes a political lever — through EU border tariffs, shareholder pressure, or enforcement — because, as MethaneSAT director Cassandra Ely puts it, you can't mitigate what you can't measure.",
+  "sentences": [
+    "Cutting methane leaks from landfills, oil fields, and natural gas pipelines may be the most powerful lever available for slowing global warming over the next 30 years — so argues a new UN assessment, whose lead author, Duke University earth sciences professor Drew Shindell, stresses it is a complement to reducing CO2, not a substitute.",
+    "Methane's short-term warming impact is more than 80 times greater than CO2's, and human-caused methane accounts for at least 25% of today's warming, according to the Environmental Defense Fund.",
+    "Nearly half of the roughly 380 million metric tonnes emitted annually could be cut this decade with cost-effective fixes, staving off nearly 0.3C of warming by the 2040s.",
+    "Yet the trend runs the other way: NOAA's index shows atmospheric methane surging over the past half-decade, with 2020 posting the biggest one-year jump on record despite the pandemic; causes remain unclear but might include natural gas fracking or microbes boosted by rising temperatures.",
+    "Tracking emissions is hard — releases are intermittent, and ground sensors and aircraft surveys have limited reach.",
+    "Satellites are filling the gap: ESA's Sentinel 5P, Italy's Prisma, Canada's GHGSat fleet, and AI-enhanced analysis by Kayrros have exposed a 32% rise in Russian oil-and-gas emissions in 2020, along with sizable releases from pipelines in Turkmenistan, a landfill in Bangladesh, a Canadian gas field, and Appalachian coal mines.",
+    "Carbon Mapper, launching two satellites in 2023 and aiming for a constellation of up to 20, will pinpoint sources within 30m (100ft), while MethaneSAT will scan swaths up to 200km (124 miles) wide and publish findings in near-real time.",
+    "The catch: policy lags behind detection.",
+    "Regulations remain a patchwork, much progress depends on voluntary industry action, and Russia has almost no methane-restricting policies.",
+    "Scientists hope satellite data becomes a political lever — through EU border tariffs, shareholder pressure, or enforcement — because, as MethaneSAT director Cassandra Ely puts it, you can't mitigate what you can't measure."
+  ],
+  "questions": [
+    {
+      "question": "What did a new satellite find in Russia last year?",
+      "options": [
+        "Big methane leaks",
+        "A new oil field",
+        "Many new farms",
+        "A rise in carbon dioxide"
+      ],
+      "answer": "Big methane leaks"
+    },
+    {
+      "question": "Why are satellites useful for finding methane leaks?",
+      "options": [
+        "They can measure methane only inside factories.",
+        "They can cover large areas faster than ground sensors and airplane surveys.",
+        "They stop companies from producing fossil fuels.",
+        "They make methane harmless before it reaches the air."
+      ],
+      "answer": "They can cover large areas faster than ground sensors and airplane surveys."
+    },
+    {
+      "question": "Which statement best captures the UN assessment's position on reducing methane leaks and cutting CO2 emissions?",
+      "options": [
+        "They are unnecessary when CO2 emissions fall.",
+        "They can replace CO2 cuts for 30 years.",
+        "They can slow near-term warming alongside CO2 cuts.",
+        "They matter only after methane levels stop rising."
+      ],
+      "answer": "They can slow near-term warming alongside CO2 cuts."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210805-the-search-for-the-worlds-largest-methane-sources"
+}

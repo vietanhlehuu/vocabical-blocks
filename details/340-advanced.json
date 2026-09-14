@@ -1,0 +1,53 @@
+{
+  "title": "How to sleep like an Olympic athlete (should)",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For Olympic athletes, sleep may be the most underrated part of training. Irish gymnast Rhys McClenaghan woke at 4.30am on the day of his flight to the Tokyo Games in 2021, then slept only during the first half of his 16-hour flight, hoping his body clock would adjust to a time zone eight hours ahead of Dublin. The stakes are real: at the 2008 Beijing Olympics, a 1% improvement would have turned fourth place into gold in the women's 400m swim, the 400m track race, and the women's road race, and would have earned the fourth-place men's 100m sprinter a silver. The evidence backs this up. Stanford researchers found that college basketball players who spent at least 10 hours in bed per night improved sprint times and shooting accuracy; athletes restricted to four hours of sleep for three nights jumped lower and lost joint coordination. Yet 50-78% of elite athletes report sleep disturbance and 22-26% suffer highly disturbed sleep, often because of early training sessions, unfamiliar beds, jet lag, and performance pressure. Matthew Crawley, a sport scientist with the Dallas Stars, calls sleep \"the base, or the foundation\" of the pyramid. He also points to circadian rhythm: University of Birmingham researchers had 20 female field hockey players take fitness tests at six times of day and found a 26% difference between each athlete's best and worst performances, with larks peaking at 12pm and owls just before 8pm. Crawley believes personalizing training around an athlete's body clock could \"change the future of training,\" though he cautions that wearables and sleep data can stress some athletes before competition. Sleep hygiene, naps of 30 or 90 minutes, and morning sunlight can all play a role, and \"banking sleep\" has also been proposed. Team GB went as far as investing in sleep pods for the Paris 2024 Games.",
+  "sentences": [
+    "For Olympic athletes, sleep may be the most underrated part of training.",
+    "Irish gymnast Rhys McClenaghan woke at 4.30am on the day of his flight to the Tokyo Games in 2021, then slept only during the first half of his 16-hour flight, hoping his body clock would adjust to a time zone eight hours ahead of Dublin.",
+    "The stakes are real: at the 2008 Beijing Olympics, a 1% improvement would have turned fourth place into gold in the women's 400m swim, the 400m track race, and the women's road race, and would have earned the fourth-place men's 100m sprinter a silver.",
+    "The evidence backs this up.",
+    "Stanford researchers found that college basketball players who spent at least 10 hours in bed per night improved sprint times and shooting accuracy; athletes restricted to four hours of sleep for three nights jumped lower and lost joint coordination.",
+    "Yet 50-78% of elite athletes report sleep disturbance and 22-26% suffer highly disturbed sleep, often because of early training sessions, unfamiliar beds, jet lag, and performance pressure.",
+    "Matthew Crawley, a sport scientist with the Dallas Stars, calls sleep \"the base, or the foundation\" of the pyramid.",
+    "He also points to circadian rhythm: University of Birmingham researchers had 20 female field hockey players take fitness tests at six times of day and found a 26% difference between each athlete's best and worst performances, with larks peaking at 12pm and owls just before 8pm.",
+    "Crawley believes personalizing training around an athlete's body clock could \"change the future of training,\" though he cautions that wearables and sleep data can stress some athletes before competition.",
+    "Sleep hygiene, naps of 30 or 90 minutes, and morning sunlight can all play a role, and \"banking sleep\" has also been proposed.",
+    "Team GB went as far as investing in sleep pods for the Paris 2024 Games."
+  ],
+  "questions": [
+    {
+      "question": "What happened when college basketball players spent at least 10 hours in bed each night?",
+      "options": [
+        "They improved their sprint times and shooting accuracy.",
+        "They needed less training before competitions.",
+        "They became able to sleep during long flights.",
+        "They stopped having problems with jet lag."
+      ],
+      "answer": "They improved their sprint times and shooting accuracy."
+    },
+    {
+      "question": "Why did Rhys McClenaghan plan to sleep only during the first half of his 16-hour flight to Tokyo?",
+      "options": [
+        "To recover from his early-morning training session",
+        "To help his body adjust to the new time zone",
+        "To avoid sleeping in an unfamiliar bed",
+        "To make room for more training during the flight"
+      ],
+      "answer": "To help his body adjust to the new time zone"
+    },
+    {
+      "question": "Which conclusion is best supported by the field-hockey study and Matthew Crawley’s comments about circadian rhythm?",
+      "options": [
+        "Athletes should always train at noon, when performance is highest for everyone.",
+        "Athletes’ best training times may differ because their body clocks affect performance.",
+        "Sleep data can reliably identify the best training time for every athlete.",
+        "Training schedules matter less than sleep duration for athletic performance."
+      ],
+      "answer": "Athletes’ best training times may differ because their body clocks affect performance."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240809-how-to-sleep-like-an-olympic-athlete"
+}

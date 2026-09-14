@@ -1,0 +1,57 @@
+{
+  "title": "Are there health benefits to eating turmeric and other spices?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Turmeric has traveled from Asian kitchens to coffee-shop menus as the \"golden latte,\" and during the pandemic it showed up in viral claims about \"boosting\" the immune system. Chili peppers have their own mythology: Hillary Clinton reportedly ate one a day on the 2016 campaign trail, and the ill-advised \"Beyoncé diet\" of 2013 pushed a cayenne pepper, maple syrup, lemon and water concoction for weight loss. The science behind such claims is far messier than the marketing suggests. The most encouraging data involves chilies. A 2019 Italian study found that people who ate chili-seasoned food four times a week had a lower risk of death, and a 2015 Chinese study of nearly 500,000 adults found a 14% lower risk of death among those who ate spicy foods almost every day, particularly deaths from cancer, heart disease, and respiratory diseases. Researcher Lu Qi notes capsaicin appears to improve lipid profiles and inflammation. Yet these were observational studies — the China study tracked participants for a median of seven years — so any protective effect likely built up slowly, and correlation cannot be separated from causation. Meanwhile, researcher Zumin Shi found that chili intake above 50g (1.8oz) per day was associated with almost double the risk of self-reported poor memory. Turmeric fares worse under scrutiny. Curcumin shows anti-cancer effects in laboratory cells, but Kathryn Nelson, formerly of the University of Minnesota, calls it a \"terrible\" drug molecule: the body barely absorbs it, so a normal serving likely does nothing. A 2022 analysis of 11 reviews likewise concluded the evidence on capsaicin is unclear and not extremely high quality, though a 2023 study did find daily ginger supplements helped control inflammation in people with lupus and rheumatoid arthritis. Historian Paul Freedman observes that this fascination echoes the Middle Ages, when spices were believed to balance the hot, cold, moist, and dry qualities of food. The likeliest real benefits are indirect: spices replace salt, as Lipi Roy of NYU Langone Health points out, and pair naturally with vegetables and legumes. Adding spices to burgers may reduce free radicals, though dietitian Duane Mellor attributes that to their preservative qualities. Golden lattes won't hurt you, but vegetables seasoned with spices are the smarter bet — and no spice should be relied on to fight illness.",
+  "sentences": [
+    "Turmeric has traveled from Asian kitchens to coffee-shop menus as the \"golden latte,\" and during the pandemic it showed up in viral claims about \"boosting\" the immune system.",
+    "Chili peppers have their own mythology: Hillary Clinton reportedly ate one a day on the 2016 campaign trail, and the ill-advised \"Beyoncé diet\" of 2013 pushed a cayenne pepper, maple syrup, lemon and water concoction for weight loss.",
+    "The science behind such claims is far messier than the marketing suggests.",
+    "The most encouraging data involves chilies.",
+    "A 2019 Italian study found that people who ate chili-seasoned food four times a week had a lower risk of death, and a 2015 Chinese study of nearly 500,000 adults found a 14% lower risk of death among those who ate spicy foods almost every day, particularly deaths from cancer, heart disease, and respiratory diseases.",
+    "Researcher Lu Qi notes capsaicin appears to improve lipid profiles and inflammation.",
+    "Yet these were observational studies — the China study tracked participants for a median of seven years — so any protective effect likely built up slowly, and correlation cannot be separated from causation.",
+    "Meanwhile, researcher Zumin Shi found that chili intake above 50g (1.8oz) per day was associated with almost double the risk of self-reported poor memory.",
+    "Turmeric fares worse under scrutiny.",
+    "Curcumin shows anti-cancer effects in laboratory cells, but Kathryn Nelson, formerly of the University of Minnesota, calls it a \"terrible\" drug molecule: the body barely absorbs it, so a normal serving likely does nothing.",
+    "A 2022 analysis of 11 reviews likewise concluded the evidence on capsaicin is unclear and not extremely high quality, though a 2023 study did find daily ginger supplements helped control inflammation in people with lupus and rheumatoid arthritis.",
+    "Historian Paul Freedman observes that this fascination echoes the Middle Ages, when spices were believed to balance the hot, cold, moist, and dry qualities of food.",
+    "The likeliest real benefits are indirect: spices replace salt, as Lipi Roy of NYU Langone Health points out, and pair naturally with vegetables and legumes.",
+    "Adding spices to burgers may reduce free radicals, though dietitian Duane Mellor attributes that to their preservative qualities.",
+    "Golden lattes won't hurt you, but vegetables seasoned with spices are the smarter bet — and no spice should be relied on to fight illness."
+  ],
+  "questions": [
+    {
+      "question": "What did the large study in China find about people who ate spicy food almost every day?",
+      "options": [
+        "They had a 14% lower risk of death.",
+        "They had a 14% higher risk of death.",
+        "They had no risk of death.",
+        "They remembered things better."
+      ],
+      "answer": "They had a 14% lower risk of death."
+    },
+    {
+      "question": "Why did researcher Lu Qi suggest that capsaicin may partly explain the promising findings about chili?",
+      "options": [
+        "It may improve blood fats and inflammation.",
+        "It makes turmeric easier for the body to absorb.",
+        "It prevents people from eating vegetables.",
+        "It proves that spicy food causes a longer life."
+      ],
+      "answer": "It may improve blood fats and inflammation."
+    },
+    {
+      "question": "Why does the advanced summary present vegetables seasoned with spices as a smarter choice than relying on golden lattes for health?",
+      "options": [
+        "Their likely benefits are indirect, while a normal serving of turmeric is poorly absorbed.",
+        "They contain enough turmeric to cure serious illnesses.",
+        "Golden lattes are proven to cause memory problems in everyone.",
+        "Spices work only when they are added to burgers."
+      ],
+      "answer": "Their likely benefits are indirect, while a normal serving of turmeric is poorly absorbed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200406-are-there-benefits-to-eating-turmeric-and-other-spices"
+}

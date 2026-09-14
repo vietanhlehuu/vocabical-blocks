@@ -1,0 +1,41 @@
+{
+  "title": "Do coffee and tea really dehydrate us?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every day, people around the world drink 1.6 billion cups of coffee and about twice as many cups of tea. We often hear that these drinks don't count toward our daily water needs because they dehydrate us, but the evidence says something different. One of the most-quoted studies dates all the way back to 1928 and included just three men. After two months without caffeine, drinking water laced with pure caffeine raised their urine volume by 50%. Yet once they drank coffee regularly, they became used to its diuretic (water-loss) effects. A review of 10 studies by Lawrence Armstrong from the University of Connecticut concluded that caffeine is a mild diuretic at most: in 12 out of 15 comparisons, people urinated the same amount whether their water had added caffeine or not. Most studies use pure caffeine in water, not real tea or coffee. In a rare trial where people drank nothing but tea for 12 hours, their hydration levels matched those who drank the same amount of boiled water. Coffee studies have been mixed — one found a 41% increase in urine, but those participants had avoided caffeine beforehand, and another found no difference at all.",
+  "sentences": [
+    "Every day, people around the world drink 1.6 billion cups of coffee and about twice as many cups of tea.",
+    "We often hear that these drinks don't count toward our daily water needs because they dehydrate us, but the evidence says something different.",
+    "One of the most-quoted studies dates all the way back to 1928 and included just three men.",
+    "After two months without caffeine, drinking water laced with pure caffeine raised their urine volume by 50%.",
+    "Yet once they drank coffee regularly, they became used to its diuretic (water-loss) effects.",
+    "A review of 10 studies by Lawrence Armstrong from the University of Connecticut concluded that caffeine is a mild diuretic at most: in 12 out of 15 comparisons, people urinated the same amount whether their water had added caffeine or not.",
+    "Most studies use pure caffeine in water, not real tea or coffee.",
+    "In a rare trial where people drank nothing but tea for 12 hours, their hydration levels matched those who drank the same amount of boiled water.",
+    "Coffee studies have been mixed — one found a 41% increase in urine, but those participants had avoided caffeine beforehand, and another found no difference at all."
+  ],
+  "questions": [
+    {
+      "question": "What did the tea-only study show about people's hydration?",
+      "options": [
+        "They lost much more water than the plain-water group.",
+        "They held the same amount of water as the plain-water group.",
+        "They became unable to drink plain water.",
+        "They needed twice as much tea to stay hydrated."
+      ],
+      "answer": "They held the same amount of water as the plain-water group."
+    },
+    {
+      "question": "Why might the 41% increase in urine in one coffee study not describe the usual effect of coffee?",
+      "options": [
+        "The participants had avoided caffeine beforehand.",
+        "The participants drank tea instead of coffee.",
+        "The study measured hydration for only two minutes.",
+        "The participants drank less coffee than the water group."
+      ],
+      "answer": "The participants had avoided caffeine beforehand."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20140402-are-coffee-and-tea-dehydrating"
+}

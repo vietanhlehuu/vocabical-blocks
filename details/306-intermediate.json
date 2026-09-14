@@ -1,0 +1,39 @@
+{
+  "title": "Swirls and scoops: Antarctica's upside down ice-scape we had no idea existed",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2022, an international team led by Anna Wåhlin of the University of Gothenburg sent an unmanned submersible called Ran under the Dotson Ice Shelf in West Antarctica. The robot traveled over 1,000km (621 miles) in 27 days, beneath ice about 350m (1,150ft) thick, and produced the first map of an ice shelf's underside. It showed peaks, valleys, plateaus, and about 75 teardrop-shaped scoops up to 300m (984ft) long. The West Antarctic Ice Sheet, an area about the same size as India, is losing mass at an accelerating rate. Alex Brisbourne of the British Antarctic Survey said the Thwaites Glacier's melt rate has roughly doubled over the last 30 years, and that melting all its ice would raise global sea levels by 65cm (26 inches). Ice shelves float, so their melting doesn't directly raise seas, but they hold back the land ice behind them. Current models can't explain all the patterns Ran found, and in 2024 the robot was lost under the ice.",
+  "sentences": [
+    "In 2022, an international team led by Anna Wåhlin of the University of Gothenburg sent an unmanned submersible called Ran under the Dotson Ice Shelf in West Antarctica.",
+    "The robot traveled over 1,000km (621 miles) in 27 days, beneath ice about 350m (1,150ft) thick, and produced the first map of an ice shelf's underside.",
+    "It showed peaks, valleys, plateaus, and about 75 teardrop-shaped scoops up to 300m (984ft) long.",
+    "The West Antarctic Ice Sheet, an area about the same size as India, is losing mass at an accelerating rate.",
+    "Alex Brisbourne of the British Antarctic Survey said the Thwaites Glacier's melt rate has roughly doubled over the last 30 years, and that melting all its ice would raise global sea levels by 65cm (26 inches).",
+    "Ice shelves float, so their melting doesn't directly raise seas, but they hold back the land ice behind them.",
+    "Current models can't explain all the patterns Ran found, and in 2024 the robot was lost under the ice."
+  ],
+  "questions": [
+    {
+      "question": "What did the underwater robot make under the ice shelf?",
+      "options": [
+        "The first map of the bottom of an ice shelf",
+        "A new route across Antarctica",
+        "A machine that melted the ice",
+        "The first map of the ocean surface"
+      ],
+      "answer": "The first map of the bottom of an ice shelf"
+    },
+    {
+      "question": "Why can melting ice shelves contribute to rising sea levels, even though the shelves themselves float?",
+      "options": [
+        "They hold back land ice behind them, and that land ice can flow into the sea",
+        "They are made of seawater that expands as it warms",
+        "They directly add all their frozen water to the ocean when they melt",
+        "They stop warm water from reaching every glacier in Antarctica"
+      ],
+      "answer": "They hold back land ice behind them, and that land ice can flow into the sea"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241119-antarcticas-upside-down-ice-scape-we-had-no-idea-existed"
+}

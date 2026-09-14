@@ -1,0 +1,54 @@
+{
+  "title": "The forgotten medieval habit of 'two sleeps'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For millennia, humans didn't sleep through the night — they slept in two shifts, divided by an hour or two of quiet wakefulness. We know this largely because Roger Ekirch, a historian at Virginia Tech, stumbled onto the practice in 1990s archives. Reading a 1699 court deposition, he noticed that nine-year-old Jane Rowth mentioned rising from her \"first sleep\" without any explanation, as though it were utterly unremarkable. That offhand detail opened a door. Ekirch went on to find hundreds of references to segmented sleep in letters, diaries, medical textbooks, plays, and literature — from Chaucer's Canterbury Tales (1387–1400) to accounts as far-flung as Rio de Janeiro in 1555, where the Tupinambá ate dinner after their first sleep. The earliest record appears in the 8th Century BC Odyssey; the last hints date to the early 20th Century. The rhythm worked like this: people went to bed between roughly 21:00 and 23:00, rose naturally around midnight (no alarms — those weren't invented until 1787), and used \"the watch\" to pray, do chores, socialize, or be intimate, before returning to bed until dawn. The clincher came in 1995, when Ekirch read about Thomas Wehr's experiment at the National Institute of Mental Health: 15 men kept to 10-hour days for four weeks began sleeping in two equal halves, separated by one to three awake hours, with melatonin measurements showing their circadian rhythms had genuinely adjusted. Samson's 2015 actimeter study in Manadena, Madagascar — a village with no electricity — echoed this, showing activity from about midnight to 01:00–01:30 before a second sleep until sunrise around 06:00. Ekirch traces the habit's decline to the Industrial Revolution: gas, then electric, lighting let people stay up later while morning obligations stayed fixed, compressing and eventually erasing the second sleep. Still, he cautions against nostalgia — far from making our sleep worse, he argues the 21st Century is something of a golden age, free of lice, cold, and strangers in the bed. His real hope is that middle-of-the-night insomniacs learn their wakefulness may once have been entirely normal, which he finds eases their anxiety.",
+  "sentences": [
+    "For millennia, humans didn't sleep through the night — they slept in two shifts, divided by an hour or two of quiet wakefulness.",
+    "We know this largely because Roger Ekirch, a historian at Virginia Tech, stumbled onto the practice in 1990s archives.",
+    "Reading a 1699 court deposition, he noticed that nine-year-old Jane Rowth mentioned rising from her \"first sleep\" without any explanation, as though it were utterly unremarkable.",
+    "That offhand detail opened a door.",
+    "Ekirch went on to find hundreds of references to segmented sleep in letters, diaries, medical textbooks, plays, and literature — from Chaucer's Canterbury Tales (1387–1400) to accounts as far-flung as Rio de Janeiro in 1555, where the Tupinambá ate dinner after their first sleep.",
+    "The earliest record appears in the 8th Century BC Odyssey; the last hints date to the early 20th Century.",
+    "The rhythm worked like this: people went to bed between roughly 21:00 and 23:00, rose naturally around midnight (no alarms — those weren't invented until 1787), and used \"the watch\" to pray, do chores, socialize, or be intimate, before returning to bed until dawn.",
+    "The clincher came in 1995, when Ekirch read about Thomas Wehr's experiment at the National Institute of Mental Health: 15 men kept to 10-hour days for four weeks began sleeping in two equal halves, separated by one to three awake hours, with melatonin measurements showing their circadian rhythms had genuinely adjusted.",
+    "Samson's 2015 actimeter study in Manadena, Madagascar — a village with no electricity — echoed this, showing activity from about midnight to 01:00–01:30 before a second sleep until sunrise around 06:00.",
+    "Ekirch traces the habit's decline to the Industrial Revolution: gas, then electric, lighting let people stay up later while morning obligations stayed fixed, compressing and eventually erasing the second sleep.",
+    "Still, he cautions against nostalgia — far from making our sleep worse, he argues the 21st Century is something of a golden age, free of lice, cold, and strangers in the bed.",
+    "His real hope is that middle-of-the-night insomniacs learn their wakefulness may once have been entirely normal, which he finds eases their anxiety."
+  ],
+  "questions": [
+    {
+      "question": "Where did Roger Ekirch find evidence of people's old two-part sleep habit?",
+      "options": [
+        "Old court papers from England",
+        "A modern hospital in London",
+        "Letters written by electric companies",
+        "A school textbook from France"
+      ],
+      "answer": "Old court papers from England"
+    },
+    {
+      "question": "According to Ekirch, why did the second sleep gradually disappear?",
+      "options": [
+        "New lighting let people stay up later while they still had to wake early",
+        "People began feeling tired because scientists changed their melatonin",
+        "People stopped waking at night because court records became less common",
+        "New beds made it uncomfortable for people to sleep until morning"
+      ],
+      "answer": "New lighting let people stay up later while they still had to wake early"
+    },
+    {
+      "question": "What does Ekirch's hope for people with middle-of-the-night insomnia imply about how he interprets the historical evidence?",
+      "options": [
+        "Waking during the night may be a normal human pattern rather than a personal failure",
+        "Modern people should return completely to the sleeping conditions of the past",
+        "Historical records prove that everyone today needs exactly two equal periods of sleep",
+        "Middle-of-the-night insomnia is mainly caused by a lack of electric lighting"
+      ],
+      "answer": "Waking during the night may be a normal human pattern rather than a personal failure"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220107-the-lost-medieval-habit-of-biphasic-sleep"
+}

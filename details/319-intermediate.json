@@ -1,0 +1,45 @@
+{
+  "title": "The UK coal-fired power station that became a giant battery",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The UK's last coal-fired power station, Ratcliffe-on-Soar, will stop working on 30 September 2024. It had run since 1967. In the 1960s, coal supplied nearly 90% of the country's electricity. Its closure raises a question: what should happen to old fossil fuel sites? One promising answer is to turn them into giant batteries. Wind and solar power are growing fast. An International Energy Agency report from January 2024 says renewables will provide 33.5% of global electricity this year, and could reach 41.6% by 2028. But the sun doesn't always shine and the wind doesn't always blow, so grids need places to store extra energy for later. Engineers say the main goal is matching how much power is made with how much is needed, and battery storage systems do that. Near Ferrybridge in West Yorkshire, the energy company SSE is building one on the site of an old coal station. The battery has 136 units and a capacity of 150 megawatts, which SSE says can power about 250,000 homes. The site already had a grid connection and useful concrete foundations, so building there was easier. The UK will need many more projects like it: it had 4.7 gigawatts of battery storage in 2023, but government targets mean it needs between 29 and 36 gigawatts by 2050.",
+  "sentences": [
+    "The UK's last coal-fired power station, Ratcliffe-on-Soar, will stop working on 30 September 2024.",
+    "It had run since 1967.",
+    "In the 1960s, coal supplied nearly 90% of the country's electricity.",
+    "Its closure raises a question: what should happen to old fossil fuel sites?",
+    "One promising answer is to turn them into giant batteries.",
+    "Wind and solar power are growing fast.",
+    "An International Energy Agency report from January 2024 says renewables will provide 33.5% of global electricity this year, and could reach 41.6% by 2028.",
+    "But the sun doesn't always shine and the wind doesn't always blow, so grids need places to store extra energy for later.",
+    "Engineers say the main goal is matching how much power is made with how much is needed, and battery storage systems do that.",
+    "Near Ferrybridge in West Yorkshire, the energy company SSE is building one on the site of an old coal station.",
+    "The battery has 136 units and a capacity of 150 megawatts, which SSE says can power about 250,000 homes.",
+    "The site already had a grid connection and useful concrete foundations, so building there was easier.",
+    "The UK will need many more projects like it: it had 4.7 gigawatts of battery storage in 2023, but government targets mean it needs between 29 and 36 gigawatts by 2050."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the UK's last coal power station?",
+      "options": [
+        "Ratcliffe-on-Soar",
+        "Ferrybridge",
+        "Fiddler's Ferry",
+        "Liddell"
+      ],
+      "answer": "Ratcliffe-on-Soar"
+    },
+    {
+      "question": "Why do electricity grids need battery storage as wind and solar power grow?",
+      "options": [
+        "Because wind and sunlight are not always available, so extra electricity must be stored for later.",
+        "Because batteries produce more wind and sunlight during the night.",
+        "Because renewable energy can only be used at old coal stations.",
+        "Because coal power stations cannot be connected to the electricity grid."
+      ],
+      "answer": "Because wind and sunlight are not always available, so extra electricity must be stored for later."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240927-how-coal-fired-power-stations-are-being-turned-into-batteries"
+}

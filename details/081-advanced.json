@@ -1,0 +1,51 @@
+{
+  "title": "Food labels have far-reaching effects on our health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Walk into most supermarkets and you'll find shelves stacked with ultra-processed foods engineered to be hard to resist — and, increasingly, researchers argue the whole food environment is \"obesogenic,\" nudging shoppers toward unhealthy choices regardless of their intentions. The stakes are considerable: a 2025 Lancet paper predicts that by 2050, more than half of adults worldwide will be obese if current trends hold, though its authors say immediate intervention could still prevent the rise. Franco Sassi of Imperial College London puts it bluntly: even when you believe you're choosing freely, \"the environment is what determines what you're going to choose.\" Labeling offers one lever with proven traction. In 2016, Chile made black warning labels mandatory on products high in sugar, salt, or calories, and purchases of high-calorie products dropped 23.8%; similar schemes have since spread through Central America, raising consumer awareness according to FabioGomes of the Pan American Health Organization. Europe's Nutri-score, developed in France by Mathilde Touvier and colleagues, grades foods from dark green A to red E and is now used by 1,500 brands, with mounting pressure to make it compulsory across Europe. Large-scale studies linking poor nutritional quality to outcomes including cancer fueled media debate about consumers \"being poisoned,\" pressuring manufacturers to cut sugar and adopt whole-grain flours while supermarkets boosted sales of better-rated products. Behavior change has promise as well: a pilot study by Samuel Dicken and Abi Fisher at University College London gave 45 participants individualized coaching, low-UPF meal plans, and cooking guidance, and after six months they reported 25% less UPF intake plus weight loss, reduced BMI, and improved wellbeing — though without a control group, the team hopes to run a larger trial. Sassi cautions these fixes are costly and time-consuming, healthy food often costs more, and no measure works alone: \"We really need all these actions together because the [food] environment is so complex.\"",
+  "sentences": [
+    "Walk into most supermarkets and you'll find shelves stacked with ultra-processed foods engineered to be hard to resist — and, increasingly, researchers argue the whole food environment is \"obesogenic,\" nudging shoppers toward unhealthy choices regardless of their intentions.",
+    "The stakes are considerable: a 2025 Lancet paper predicts that by 2050, more than half of adults worldwide will be obese if current trends hold, though its authors say immediate intervention could still prevent the rise.",
+    "Franco Sassi of Imperial College London puts it bluntly: even when you believe you're choosing freely, \"the environment is what determines what you're going to choose.\"",
+    "Labeling offers one lever with proven traction.",
+    "In 2016, Chile made black warning labels mandatory on products high in sugar, salt, or calories, and purchases of high-calorie products dropped 23.8%; similar schemes have since spread through Central America, raising consumer awareness according to FabioGomes of the Pan American Health Organization.",
+    "Europe's Nutri-score, developed in France by Mathilde Touvier and colleagues, grades foods from dark green A to red E and is now used by 1,500 brands, with mounting pressure to make it compulsory across Europe.",
+    "Large-scale studies linking poor nutritional quality to outcomes including cancer fueled media debate about consumers \"being poisoned,\" pressuring manufacturers to cut sugar and adopt whole-grain flours while supermarkets boosted sales of better-rated products.",
+    "Behavior change has promise as well: a pilot study by Samuel Dicken and Abi Fisher at University College London gave 45 participants individualized coaching, low-UPF meal plans, and cooking guidance, and after six months they reported 25% less UPF intake plus weight loss, reduced BMI, and improved wellbeing — though without a control group, the team hopes to run a larger trial.",
+    "Sassi cautions these fixes are costly and time-consuming, healthy food often costs more, and no measure works alone: \"We really need all these actions together because the [food] environment is so complex.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened after Chile introduced black warning labels on some foods?",
+      "options": [
+        "People bought 23.8% fewer high-calorie products.",
+        "People bought 23.8% more high-calorie products.",
+        "People stopped buying all ultra-processed foods.",
+        "Food brands stopped using nutrition labels."
+      ],
+      "answer": "People bought 23.8% fewer high-calorie products."
+    },
+    {
+      "question": "Why does Franco Sassi say that people may feel in control of their food choices even though the environment usually decides what they pick?",
+      "options": [
+        "Food environments are designed in ways that strongly influence people's choices.",
+        "People do not understand what the food labels mean.",
+        "Most people always choose the healthiest food available.",
+        "Food companies give every shopper the same personal meal plan."
+      ],
+      "answer": "Food environments are designed in ways that strongly influence people's choices."
+    },
+    {
+      "question": "Which conclusion is best supported by the evidence about labels, industry changes, and individualized coaching?",
+      "options": [
+        "Several measures can help, but the complex food environment means that no single measure is enough.",
+        "Individual coaching is the only measure that can change people's diets.",
+        "Warning labels have solved the problem, so industry changes are no longer needed.",
+        "All measures are equally easy and inexpensive to introduce everywhere."
+      ],
+      "answer": "Several measures can help, but the complex food environment means that no single measure is enough."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260501-food-labels-are-actually-affecting-your-health"
+}

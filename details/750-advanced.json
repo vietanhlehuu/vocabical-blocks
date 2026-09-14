@@ -1,0 +1,53 @@
+{
+  "title": "The new fuel to come from Saudi Arabia",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On the edge of the desert beside the Red Sea, Saudi Arabia plans to build Neom, a $500bn city for a million people — and rather than oil, it intends to power the project with green hydrogen, a carbon-free fuel made by splitting water with renewable electricity. Air Products & Chemicals has spent four years building what it calls the world's largest green hydrogen plant there, fed by four gigawatts of wind and solar power. Advocates argue the fuel fills a real gap: wind and solar can run homes and electric cars, but roughly the last 15% of the economy — aviation, shipping, long-distance trucking, concrete and steel manufacturing — is hard to electrify, and green hydrogen could handle it. Europe, burdened by high energy prices and dependence on Russian gas, is pouring money into electrolyzers; Germany has directed the largest share of its clean energy stimulus to hydrogen, and the EU envisions investing up to €470bn ($550bn/£415bn) in its clean energy plan. Skeptics remain unconvinced. Michael Liebreich of BloombergNEF lists formidable drawbacks: hydrogen doesn't occur in nature, requires compression to 700 times atmospheric pressure or refrigeration to -253C, carries only a quarter of natural gas's energy per unit volume, embrittles metal, leaks easily, and is explosive. Most current hydrogen comes from natural gas reforming, which emits CO2. BloombergNEF estimates that producing enough green hydrogen to meet a quarter of world energy needs would take more electricity than the world currently generates from all sources, plus $11tn (£8.3tn) in investment. Even flagship projects hit snags — Australia's Asian Renewable Energy Hub now suggests exporting ammonia instead, since hydrogen is so hard to ship. Still, momentum is building: Japan opened one of the world's largest plants near Fukushima, Utah will host a plant replacing two coal-fired stations, and Airbus hopes hydrogen aircraft could fly by 2035, though it cautions that storage, airport infrastructure, and cost problems must be solved first. As Thomas Koch Blank of the Rocky Mountain Institute puts it, the fuel's high potential addresses problems that keep people awake at night.",
+  "sentences": [
+    "On the edge of the desert beside the Red Sea, Saudi Arabia plans to build Neom, a $500bn city for a million people — and rather than oil, it intends to power the project with green hydrogen, a carbon-free fuel made by splitting water with renewable electricity.",
+    "Air Products & Chemicals has spent four years building what it calls the world's largest green hydrogen plant there, fed by four gigawatts of wind and solar power.",
+    "Advocates argue the fuel fills a real gap: wind and solar can run homes and electric cars, but roughly the last 15% of the economy — aviation, shipping, long-distance trucking, concrete and steel manufacturing — is hard to electrify, and green hydrogen could handle it.",
+    "Europe, burdened by high energy prices and dependence on Russian gas, is pouring money into electrolyzers; Germany has directed the largest share of its clean energy stimulus to hydrogen, and the EU envisions investing up to €470bn ($550bn/£415bn) in its clean energy plan.",
+    "Skeptics remain unconvinced.",
+    "Michael Liebreich of BloombergNEF lists formidable drawbacks: hydrogen doesn't occur in nature, requires compression to 700 times atmospheric pressure or refrigeration to -253C, carries only a quarter of natural gas's energy per unit volume, embrittles metal, leaks easily, and is explosive.",
+    "Most current hydrogen comes from natural gas reforming, which emits CO2.",
+    "BloombergNEF estimates that producing enough green hydrogen to meet a quarter of world energy needs would take more electricity than the world currently generates from all sources, plus $11tn (£8.3tn) in investment.",
+    "Even flagship projects hit snags — Australia's Asian Renewable Energy Hub now suggests exporting ammonia instead, since hydrogen is so hard to ship.",
+    "Still, momentum is building: Japan opened one of the world's largest plants near Fukushima, Utah will host a plant replacing two coal-fired stations, and Airbus hopes hydrogen aircraft could fly by 2035, though it cautions that storage, airport infrastructure, and cost problems must be solved first.",
+    "As Thomas Koch Blank of the Rocky Mountain Institute puts it, the fuel's high potential addresses problems that keep people awake at night."
+  ],
+  "questions": [
+    {
+      "question": "What fuel will Neom use instead of oil?",
+      "options": [
+        "Green hydrogen",
+        "Natural gas",
+        "Coal",
+        "Nuclear fuel"
+      ],
+      "answer": "Green hydrogen"
+    },
+    {
+      "question": "Why is Europe funding hydrogen infrastructure, according to the summary?",
+      "options": [
+        "Energy prices are high and Europe depends on Russian natural gas.",
+        "Europe has already stopped using all renewable energy.",
+        "Hydrogen is cheaper than natural gas in every country.",
+        "European airlines have replaced all their planes with hydrogen aircraft."
+      ],
+      "answer": "Energy prices are high and Europe depends on Russian natural gas."
+    },
+    {
+      "question": "Why do advocates see green hydrogen as potentially important even though skeptics identify major technical and financial obstacles?",
+      "options": [
+        "It could supply sectors such as aviation, shipping, trucking, concrete, and steel that are difficult to electrify.",
+        "It produces more energy per unit of volume than natural gas and is easy to transport.",
+        "It has already replaced most fossil fuels and no longer needs major investment.",
+        "It avoids all safety concerns because it does not leak or catch fire."
+      ],
+      "answer": "It could supply sectors such as aviation, shipping, trucking, concrete, and steel that are difficult to electrify."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201112-the-green-hydrogen-revolution-in-renewable-energy"
+}

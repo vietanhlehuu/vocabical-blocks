@@ -1,0 +1,42 @@
+{
+  "title": "Seven foods you should be eating more of right now",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists have ranked more than 1,000 raw foods to find the ones with the best balance of nutrients, and seven of them stand out. Almonds are rich in monounsaturated fatty acids and vitamin E. In one study, 77 adults at risk of chronic diseases ate either 320 calories of almonds or crackers daily for 12 weeks. The almond eaters had lower \"bad\" cholesterol, better gut health, and less inflammation. Leafy greens also shine: Swiss chard may improve blood flow and protect the nervous system, while watercress contains a compound linked to slower cancer cell growth. Even beetroot leaves, which most people throw away, are packed with calcium, iron, and vitamin K. In a 2019 study, adults with high LDL cholesterol who ate freeze-dried beetroot leaves for four weeks saw their levels drop. But researcher Luis Gustavo Sabóia Ponte urges caution, because his lab tests used simulated digestion and did not cover the colon. Chia seeds are full of fiber and omega-3 fats, yet professor Rachel Burton's 2023 research suggests we absorb little from whole seeds, since grinding them releases the nutrients inside. Pumpkin seeds improved anxiety, memory, and cognition in rats, and dandelion greens are an easy spring source of vitamins and minerals.",
+  "sentences": [
+    "Scientists have ranked more than 1,000 raw foods to find the ones with the best balance of nutrients, and seven of them stand out.",
+    "Almonds are rich in monounsaturated fatty acids and vitamin E.",
+    "In one study, 77 adults at risk of chronic diseases ate either 320 calories of almonds or crackers daily for 12 weeks.",
+    "The almond eaters had lower \"bad\" cholesterol, better gut health, and less inflammation.",
+    "Leafy greens also shine: Swiss chard may improve blood flow and protect the nervous system, while watercress contains a compound linked to slower cancer cell growth.",
+    "Even beetroot leaves, which most people throw away, are packed with calcium, iron, and vitamin K.",
+    "In a 2019 study, adults with high LDL cholesterol who ate freeze-dried beetroot leaves for four weeks saw their levels drop.",
+    "But researcher Luis Gustavo Sabóia Ponte urges caution, because his lab tests used simulated digestion and did not cover the colon.",
+    "Chia seeds are full of fiber and omega-3 fats, yet professor Rachel Burton's 2023 research suggests we absorb little from whole seeds, since grinding them releases the nutrients inside.",
+    "Pumpkin seeds improved anxiety, memory, and cognition in rats, and dandelion greens are an easy spring source of vitamins and minerals."
+  ],
+  "questions": [
+    {
+      "question": "Which food may lower ‘bad’ cholesterol?",
+      "options": [
+        "Almonds",
+        "Dandelion greens",
+        "Chia seeds",
+        "Pumpkin seeds"
+      ],
+      "answer": "Almonds"
+    },
+    {
+      "question": "Why does researcher Luis Gustavo Sabóia Ponte urge caution about the possible benefits of beetroot leaves?",
+      "options": [
+        "The study used too few adults to produce any results.",
+        "The tests used simulated digestion and did not cover the colon.",
+        "The leaves contained no calcium, iron, or vitamin K.",
+        "The adults ate the leaves for twelve weeks instead of four."
+      ],
+      "answer": "The tests used simulated digestion and did not cover the colon."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260130-seven-foods-you-should-be-eating-more-of-right-now"
+}

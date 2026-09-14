@@ -1,0 +1,33 @@
+{
+  "title": "How Liverpool's title win has completed a mysterious Fibonacci sequence",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Liverpool FC won the Premier League for only the second time. Adding their 18 older titles, they now have 20 English championships. That equals Manchester United's record. Mathematicians noticed something strange too. Since the league started in 1992, the clubs' title numbers are 1, 1, 2, 3, 5, 8, and 13. Each number is the sum of the two before it. This is called a Fibonacci sequence. It shows up in nature, like seeds on sunflowers. But people should be careful with patterns like this. No one can explain why this one appeared. It is almost certainly just a coincidence, nothing more.",
+  "sentences": [
+    "Liverpool FC won the Premier League for only the second time.",
+    "Adding their 18 older titles, they now have 20 English championships.",
+    "That equals Manchester United's record.",
+    "Mathematicians noticed something strange too.",
+    "Since the league started in 1992, the clubs' title numbers are 1, 1, 2, 3, 5, 8, and 13.",
+    "Each number is the sum of the two before it.",
+    "This is called a Fibonacci sequence.",
+    "It shows up in nature, like seeds on sunflowers.",
+    "But people should be careful with patterns like this.",
+    "No one can explain why this one appeared.",
+    "It is almost certainly just a coincidence, nothing more."
+  ],
+  "questions": [
+    {
+      "question": "What did Liverpool's second Premier League title give them?",
+      "options": [
+        "20 English championships, matching Manchester United's record",
+        "18 Premier League titles, beating Manchester United's record",
+        "13 English championships, matching the Fibonacci sequence",
+        "2 English championships in total, fewer than Manchester United"
+      ],
+      "answer": "20 English championships, matching Manchester United's record"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250425-the-fibonacci-sequence-hidden-in-liverpool-fcs-premier-league-football-title"
+}

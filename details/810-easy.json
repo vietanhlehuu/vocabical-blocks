@@ -1,0 +1,36 @@
+{
+  "title": "Should we give up flying for the sake of the climate?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Flying is bad for the climate. Planes make about 2.4% of the world's CO2 emissions. With other gases, that is about 5% of global warming. A flight from London to San Francisco emits about 5.5 tons of CO2. That is more than twice what a family car makes in a year. Trains and buses are much better. A train makes just 41g of CO2 per mile. A bus makes only 28g. Some people fly less or stop flying. One woman took a train across the country with her daughter. If you must fly, pick a newer plane. Fly economy (cheap seats). Take less stuff. Choose a direct flight.",
+  "sentences": [
+    "Flying is bad for the climate.",
+    "Planes make about 2.4% of the world's CO2 emissions.",
+    "With other gases, that is about 5% of global warming.",
+    "A flight from London to San Francisco emits about 5.5 tons of CO2.",
+    "That is more than twice what a family car makes in a year.",
+    "Trains and buses are much better.",
+    "A train makes just 41g of CO2 per mile.",
+    "A bus makes only 28g.",
+    "Some people fly less or stop flying.",
+    "One woman took a train across the country with her daughter.",
+    "If you must fly, pick a newer plane.",
+    "Fly economy (cheap seats).",
+    "Take less stuff.",
+    "Choose a direct flight."
+  ],
+  "questions": [
+    {
+      "question": "How much CO2 does a flight from London to San Francisco emit?",
+      "options": [
+        "About 1 ton of CO2",
+        "About 2.4 tons of CO2",
+        "About 5.5 tons of CO2",
+        "About 10 tons of CO2"
+      ],
+      "answer": "About 5.5 tons of CO2"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20200218-climate-change-how-to-cut-your-carbon-emissions-when-flying"
+}

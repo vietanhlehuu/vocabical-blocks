@@ -1,0 +1,43 @@
+{
+  "title": "The hidden ocean pollution killing marine mammals",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Human activity is making the ocean a harder place for whales, dolphins, and porpoises. Two hidden dangers stand out: noise and chemicals. Many of these animals depend on sound the way people depend on sight. Toothed whales hunt with echolocation, so loud noise from ships, seismic surveys for oil and gas, and military sonar can interrupt their communication, raise their stress, and drive them away from feeding grounds. For North Atlantic right whales, low-frequency ship noise raises stress chemicals linked to slower growth and reduced fertility. Chemicals are just as serious. Persistent organic pollutants collect in the thick blubber layer under an animal's skin. The worst are PCBs, a group of 209 industrial chemicals invented in the 1920s and banned globally more than 40 years ago, yet still leaking from landfills. In 2016, an orca named Lulu was found dead off Scotland with PCB levels 100 times the toxicity threshold, and she had never reproduced. Toxicologist Rosie Williams found that high PCB levels in 267 stranded harbor porpoises were associated with reduced testicle size in males. Rob Deaville, who dissects about 150 stranded cetaceans each year for the UK Cetacean Strandings Investigation Programme, says these pressures stack up together, and noticing such trends could shape policy and better protect marine wildlife.",
+  "sentences": [
+    "Human activity is making the ocean a harder place for whales, dolphins, and porpoises.",
+    "Two hidden dangers stand out: noise and chemicals.",
+    "Many of these animals depend on sound the way people depend on sight.",
+    "Toothed whales hunt with echolocation, so loud noise from ships, seismic surveys for oil and gas, and military sonar can interrupt their communication, raise their stress, and drive them away from feeding grounds.",
+    "For North Atlantic right whales, low-frequency ship noise raises stress chemicals linked to slower growth and reduced fertility.",
+    "Chemicals are just as serious.",
+    "Persistent organic pollutants collect in the thick blubber layer under an animal's skin.",
+    "The worst are PCBs, a group of 209 industrial chemicals invented in the 1920s and banned globally more than 40 years ago, yet still leaking from landfills.",
+    "In 2016, an orca named Lulu was found dead off Scotland with PCB levels 100 times the toxicity threshold, and she had never reproduced.",
+    "Toxicologist Rosie Williams found that high PCB levels in 267 stranded harbor porpoises were associated with reduced testicle size in males.",
+    "Rob Deaville, who dissects about 150 stranded cetaceans each year for the UK Cetacean Strandings Investigation Programme, says these pressures stack up together, and noticing such trends could shape policy and better protect marine wildlife."
+  ],
+  "questions": [
+    {
+      "question": "What can loud underwater noise make difficult for whales, dolphins, and porpoises?",
+      "options": [
+        "Hear, find food, and communicate",
+        "Build nests on beaches",
+        "Change the ocean's temperature",
+        "Grow new teeth"
+      ],
+      "answer": "Hear, find food, and communicate"
+    },
+    {
+      "question": "According to the summary, how is low-frequency ship noise connected to North Atlantic right whales?",
+      "options": [
+        "It raises stress chemicals linked to slower growth and reduced fertility.",
+        "It makes them reproduce more often and grow faster.",
+        "It removes PCBs from their blubber layer.",
+        "It helps them return to feeding grounds more quickly."
+      ],
+      "answer": "It raises stress chemicals linked to slower growth and reduced fertility."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20221130-the-hidden-ocean-pollution-killing-marine-mammals"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "What does spending a long time in space do to the human body?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Long-duration spaceflight reshapes the human body from muscle to DNA. The record for a single flight stands at 437 days, set by Russian cosmonaut Valeri Polyakov aboard Mir in the mid-1990s; more recently, Oleg Kononenko and Nikolai Chub logged 374 consecutive days on the International Space Station, while Nasa's Frank Rubio spent 371 days there after his ride home sprang a coolant leak. The richest dataset, though, still comes from Scott Kelly's 340-day mission, compared against his Earth-bound twin. Microgravity strips away the work that keeps us upright. Postural muscles atrophy quickly — mass can fall 20% within two weeks and 30% over three to six months — and bones demineralize at 1-2% per month, with recovery taking up to four years. Astronauts counter this with 2.5 hours of daily resistance training, yet a recent study found the regime still fails to prevent losses in muscle size and function, prompting recommendations for heavier loads and high-intensity interval training. The subtler effects may matter more. Fluid shifts toward the head cause swelling around the optic nerve, blurring vision — sometimes permanently. Kelly lost 7% of his body mass, his gut bacteria shifted profoundly, and his telomeres lengthened in flight, then shortened rapidly on return — a pattern Susan Bailey of Colorado State University calls most striking for long-term aging and health. Separately, a later study found brain ventricles can swell in orbit and take up to three years to shrink back to normal size. The speed and accuracy of Kelly's thinking dipped for about six months after landing, and male astronauts in the SpaceX Inspiration 4 data showed stronger immune-system disruption than women, though researchers admit they don't yet know why. With Mars round trips projected at roughly 1,100 days, Rubio's unpublished exercise-study results could prove vital.",
+  "sentences": [
+    "Long-duration spaceflight reshapes the human body from muscle to DNA.",
+    "The record for a single flight stands at 437 days, set by Russian cosmonaut Valeri Polyakov aboard Mir in the mid-1990s; more recently, Oleg Kononenko and Nikolai Chub logged 374 consecutive days on the International Space Station, while Nasa's Frank Rubio spent 371 days there after his ride home sprang a coolant leak.",
+    "The richest dataset, though, still comes from Scott Kelly's 340-day mission, compared against his Earth-bound twin.",
+    "Microgravity strips away the work that keeps us upright.",
+    "Postural muscles atrophy quickly — mass can fall 20% within two weeks and 30% over three to six months — and bones demineralize at 1-2% per month, with recovery taking up to four years.",
+    "Astronauts counter this with 2.5 hours of daily resistance training, yet a recent study found the regime still fails to prevent losses in muscle size and function, prompting recommendations for heavier loads and high-intensity interval training.",
+    "The subtler effects may matter more.",
+    "Fluid shifts toward the head cause swelling around the optic nerve, blurring vision — sometimes permanently.",
+    "Kelly lost 7% of his body mass, his gut bacteria shifted profoundly, and his telomeres lengthened in flight, then shortened rapidly on return — a pattern Susan Bailey of Colorado State University calls most striking for long-term aging and health.",
+    "Separately, a later study found brain ventricles can swell in orbit and take up to three years to shrink back to normal size.",
+    "The speed and accuracy of Kelly's thinking dipped for about six months after landing, and male astronauts in the SpaceX Inspiration 4 data showed stronger immune-system disruption than women, though researchers admit they don't yet know why.",
+    "With Mars round trips projected at roughly 1,100 days, Rubio's unpublished exercise-study results could prove vital."
+  ],
+  "questions": [
+    {
+      "question": "What happens to astronauts' muscles without gravity?",
+      "options": [
+        "They get weak fast.",
+        "They become much stronger.",
+        "They stay exactly the same.",
+        "They disappear completely in one day."
+      ],
+      "answer": "They get weak fast."
+    },
+    {
+      "question": "According to the intermediate summary, why does daily exercise on the ISS not completely solve astronauts' muscle and bone problems?",
+      "options": [
+        "A recent study found that it cannot prevent all losses.",
+        "Astronauts exercise for less than 30 minutes a day.",
+        "Exercise makes astronauts' bones recover too quickly.",
+        "The ISS has no equipment for resistance training."
+      ],
+      "answer": "A recent study found that it cannot prevent all losses."
+    },
+    {
+      "question": "What pattern in Scott Kelly's telomeres did Susan Bailey identify as especially striking for long-term aging and health?",
+      "options": [
+        "They lengthened during flight and then shortened rapidly after his return.",
+        "They shortened during flight and then lengthened slowly after his return.",
+        "They stayed unchanged during flight and after his return.",
+        "They lengthened only because he exercised more on Earth."
+      ],
+      "answer": "They lengthened during flight and then shortened rapidly after his return."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230927-what-a-long-term-mission-in-space-does-to-the-human-body"
+}

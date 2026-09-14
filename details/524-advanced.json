@@ -1,0 +1,55 @@
+{
+  "title": "Why Saturn's moons have been so hard to find",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For centuries, Saturn kept most of its moons out of sight. In May this year, astronomers led by Edward Ashton, a postdoctoral fellow at the Academia Sinica Institute of Astronomy and Astrophysics in Taiwan, announced 62 new discoveries, lifting Saturn's confirmed total to 145 and wresting the moon-count crown from Jupiter in what some have dubbed the \"moon race.\" The hunt took more than two years with a telescope atop Mauna Kea in Hawaii — remarkable, given that humanity had been watching Saturn for over three and a half centuries and had sent four spacecraft there. Within weeks came another addition: an orbit problem got fixed, and Saturn's tally hit 146. The early finds followed a pattern. Christiaan Huygens spotted Titan, larger than Mercury, in 1655; Cassini and later William Herschel, who identified Mimas and Enceladus in 1789, found moons that were big and moved predictably around the planet's equatorial plane, like rings — what astronomers call regular moons. Irregular satellites break the rulebook: their orbits are elliptical, inclined, sometimes backwards, and the moons themselves are tiny and dim. Photographic plates couldn't catch them; digital CCD sensors helped but offered too narrow a field of view until mosaic cameras arrived, triggering what Brett Gladman of the University of British Columbia calls an explosion of finds in the late 1990s and early 2000s — he personally bagged twelve in 2000. The current trick is \"shift stack,\" akin to multiple exposure: shift candidate positions across images until they line up into a faint dot. Astronomers think it's worth the grind because these faint, battered fragments carry clues to the past. Many appear clustered with similar orbits, believed to trace back to one object that broke apart in a collision — Gladman's \"collisional cascade.\" Mapping some 4,000 Kuiper Belt objects even suggests Neptune formed closer to the Sun and scattered debris everywhere, though exactly where a stable orbit ends is still up for debate. Machine learning might speed up future hunts.",
+  "sentences": [
+    "For centuries, Saturn kept most of its moons out of sight.",
+    "In May this year, astronomers led by Edward Ashton, a postdoctoral fellow at the Academia Sinica Institute of Astronomy and Astrophysics in Taiwan, announced 62 new discoveries, lifting Saturn's confirmed total to 145 and wresting the moon-count crown from Jupiter in what some have dubbed the \"moon race.\"",
+    "The hunt took more than two years with a telescope atop Mauna Kea in Hawaii — remarkable, given that humanity had been watching Saturn for over three and a half centuries and had sent four spacecraft there.",
+    "Within weeks came another addition: an orbit problem got fixed, and Saturn's tally hit 146.",
+    "The early finds followed a pattern.",
+    "Christiaan Huygens spotted Titan, larger than Mercury, in 1655; Cassini and later William Herschel, who identified Mimas and Enceladus in 1789, found moons that were big and moved predictably around the planet's equatorial plane, like rings — what astronomers call regular moons.",
+    "Irregular satellites break the rulebook: their orbits are elliptical, inclined, sometimes backwards, and the moons themselves are tiny and dim.",
+    "Photographic plates couldn't catch them; digital CCD sensors helped but offered too narrow a field of view until mosaic cameras arrived, triggering what Brett Gladman of the University of British Columbia calls an explosion of finds in the late 1990s and early 2000s — he personally bagged twelve in 2000.",
+    "The current trick is \"shift stack,\" akin to multiple exposure: shift candidate positions across images until they line up into a faint dot.",
+    "Astronomers think it's worth the grind because these faint, battered fragments carry clues to the past.",
+    "Many appear clustered with similar orbits, believed to trace back to one object that broke apart in a collision — Gladman's \"collisional cascade.\"",
+    "Mapping some 4,000 Kuiper Belt objects even suggests Neptune formed closer to the Sun and scattered debris everywhere, though exactly where a stable orbit ends is still up for debate.",
+    "Machine learning might speed up future hunts."
+  ],
+  "questions": [
+    {
+      "question": "What is Saturn's current total number of moons?",
+      "options": [
+        "145",
+        "146",
+        "62",
+        "more than 350"
+      ],
+      "answer": "146"
+    },
+    {
+      "question": "Why were many of Saturn's new moons difficult for earlier astronomers to see?",
+      "options": [
+        "They were small, dim, and moved on irregular orbits.",
+        "They were larger than Mercury and moved around the equator.",
+        "They were hidden by Saturn's four visiting spacecraft.",
+        "They appeared only during the short month of May."
+      ],
+      "answer": "They were small, dim, and moved on irregular orbits."
+    },
+    {
+      "question": "Which explanation best describes how newer imaging technology and the shift-stack method helped astronomers find Saturn's irregular moons?",
+      "options": [
+        "They let researchers survey wider areas and combine images by aligning a moon's changing position into a faint dot.",
+        "They made Saturn's large regular moons brighter and easier to identify near the equator.",
+        "They replaced telescopes with spacecraft that could circle Saturn and photograph every moon.",
+        "They predicted that all faint objects near Saturn came from the same recent collision."
+      ],
+      "answer": "They let researchers survey wider areas and combine images by aligning a moon's changing position into a faint dot."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230703-why-saturns-moons-have-remained-hidden-from-view"
+}

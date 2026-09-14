@@ -1,0 +1,57 @@
+{
+  "title": "Why AI companies want you to be afraid of them",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI companies have developed a strange habit: they warn the public that their own products may destroy humanity, then sell those products anyway. The newest case is Claude Mythos, an Anthropic model the company says finds cybersecurity bugs far beyond human experts, with potentially severe consequences if the technology fell into the wrong hands. Critics see a pattern of fear mongering. By keeping everyone fixated on apocalypse, the argument goes, companies distract from present-day damage — greenhouse gas emissions from data centers, labor exploitation, AI-linked mental health crises — while framing themselves as the only possible protectors, which conveniently argues against regulation. The playbook has history. In 2019, OpenAI declared GPT-2 too dangerous to release over \"concerns about malicious applications,\" then shipped it months later; Sam Altman later admitted those fears were \"misplaced,\" even as he criticized Anthropic's \"fear-based marketing.\" In 2023, hundreds of tech leaders signed a statement ranking AI extinction risk alongside nuclear war; Elon Musk called for a six-month pause on advanced AI, then launched xAI less than six months later. Experts push back on the substance, too. Heidy Khlaaf of the AI Now Institute notes Anthropic never published Mythos' false positive rates — she calls that the largest indicator of a security tool's usefulness — nor compared it against tools engineers have trusted for decades. Anthropic says Mythos found thousands of \"high-severity\" vulnerabilities and has partnered with more than 40 organizations to patch them, but it sidestepped questions about the missing metrics. Shannon Vallor of the University of Edinburgh says the apocalyptic framing makes people feel powerless, as though only the companies themselves could save us. Yet these are profit-seeking corporations, soon to be publicly traded, whose safety pledges have already bent — Google dropped its red lines around AI weapons, and Anthropic abandoned its flagship safety policy. Utopia and apocalypse, Vallor argues, are two sides of the same coin: both scales are too grand for regulation to grip. Her conclusion is plain. Nothing about these products is ungovernable — unless we choose not to govern them.",
+  "sentences": [
+    "AI companies have developed a strange habit: they warn the public that their own products may destroy humanity, then sell those products anyway.",
+    "The newest case is Claude Mythos, an Anthropic model the company says finds cybersecurity bugs far beyond human experts, with potentially severe consequences if the technology fell into the wrong hands.",
+    "Critics see a pattern of fear mongering.",
+    "By keeping everyone fixated on apocalypse, the argument goes, companies distract from present-day damage — greenhouse gas emissions from data centers, labor exploitation, AI-linked mental health crises — while framing themselves as the only possible protectors, which conveniently argues against regulation.",
+    "The playbook has history.",
+    "In 2019, OpenAI declared GPT-2 too dangerous to release over \"concerns about malicious applications,\" then shipped it months later; Sam Altman later admitted those fears were \"misplaced,\" even as he criticized Anthropic's \"fear-based marketing.\"",
+    "In 2023, hundreds of tech leaders signed a statement ranking AI extinction risk alongside nuclear war; Elon Musk called for a six-month pause on advanced AI, then launched xAI less than six months later.",
+    "Experts push back on the substance, too.",
+    "Heidy Khlaaf of the AI Now Institute notes Anthropic never published Mythos' false positive rates — she calls that the largest indicator of a security tool's usefulness — nor compared it against tools engineers have trusted for decades.",
+    "Anthropic says Mythos found thousands of \"high-severity\" vulnerabilities and has partnered with more than 40 organizations to patch them, but it sidestepped questions about the missing metrics.",
+    "Shannon Vallor of the University of Edinburgh says the apocalyptic framing makes people feel powerless, as though only the companies themselves could save us.",
+    "Yet these are profit-seeking corporations, soon to be publicly traded, whose safety pledges have already bent — Google dropped its red lines around AI weapons, and Anthropic abandoned its flagship safety policy.",
+    "Utopia and apocalypse, Vallor argues, are two sides of the same coin: both scales are too grand for regulation to grip.",
+    "Her conclusion is plain.",
+    "Nothing about these products is ungovernable — unless we choose not to govern them."
+  ],
+  "questions": [
+    {
+      "question": "Why will Anthropic hold back Claude Mythos?",
+      "options": [
+        "Because the model may cause severe harm",
+        "Because the model is less useful than older programs",
+        "Because more than 40 groups asked the company to stop",
+        "Because OpenAI bought the model"
+      ],
+      "answer": "Because the model may cause severe harm"
+    },
+    {
+      "question": "According to critics, how do dramatic warnings about AI's possible destruction of humanity help companies?",
+      "options": [
+        "They distract attention from present harms and make regulators seem powerless",
+        "They prove that AI products are impossible for governments to control",
+        "They persuade workers to accept lower pay at data centers",
+        "They prevent companies from selling their AI products"
+      ],
+      "answer": "They distract attention from present harms and make regulators seem powerless"
+    },
+    {
+      "question": "What broader conclusion does Shannon Vallor draw from the way companies use both utopian and apocalyptic images of AI?",
+      "options": [
+        "Both extremes are too grand for regulation to grip, even though the products can be governed",
+        "Both extremes show that only AI companies have the power to protect society",
+        "The utopian view is reliable, but the apocalyptic view is based on missing security data",
+        "The apocalyptic view means that AI products should never be released to the public"
+      ],
+      "answer": "Both extremes are too grand for regulation to grip, even though the products can be governed"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260428-ai-companies-want-you-to-be-afraid-of-them"
+}

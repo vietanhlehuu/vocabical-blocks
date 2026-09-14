@@ -1,0 +1,42 @@
+{
+  "title": "What your earwax can reveal about your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists are paying more attention to earwax because it can hold clues about a person's health. The scientific name for it is cerumen. Most people of European or African descent have wet, sticky earwax, while 95% of East Asian people have dry earwax. A gene called ABCC11 controls this, and it also affects whether a person has smelly armpits. Earwax may reveal several conditions. It contains the molecule sotolone in people with maple syrup urine disease, so doctors could diagnose it with a simple swab. Covid-19, type 1 and type 2 diabetes, and some forms of heart disease have also been linked to earwax, though blood tests remain easier for heart disease. Chemist Rabi Ann Musah led a team that found patients with Ménière's disease have lower levels of three fatty acids in their earwax — the first biomarker ever found for this condition, which normally takes years to diagnose. In Brazil, Nelson Roberto Antoniosi Filho is developing the \"cerumenogram,\" a tool that identified 27 compounds as a fingerprint for cancer. In a 2019 study with 52 cancer patients and 50 healthy people, his team says it predicted cancer with 100% accuracy, although the test could not tell cancer types apart.",
+  "sentences": [
+    "Scientists are paying more attention to earwax because it can hold clues about a person's health.",
+    "The scientific name for it is cerumen.",
+    "Most people of European or African descent have wet, sticky earwax, while 95% of East Asian people have dry earwax.",
+    "A gene called ABCC11 controls this, and it also affects whether a person has smelly armpits.",
+    "Earwax may reveal several conditions.",
+    "It contains the molecule sotolone in people with maple syrup urine disease, so doctors could diagnose it with a simple swab.",
+    "Covid-19, type 1 and type 2 diabetes, and some forms of heart disease have also been linked to earwax, though blood tests remain easier for heart disease.",
+    "Chemist Rabi Ann Musah led a team that found patients with Ménière's disease have lower levels of three fatty acids in their earwax — the first biomarker ever found for this condition, which normally takes years to diagnose.",
+    "In Brazil, Nelson Roberto Antoniosi Filho is developing the \"cerumenogram,\" a tool that identified 27 compounds as a fingerprint for cancer.",
+    "In a 2019 study with 52 cancer patients and 50 healthy people, his team says it predicted cancer with 100% accuracy, although the test could not tell cancer types apart."
+  ],
+  "questions": [
+    {
+      "question": "Which gene controls whether a person has wet or dry earwax?",
+      "options": [
+        "ABCC11",
+        "sotolone",
+        "Ménière's disease",
+        "cerumenogram"
+      ],
+      "answer": "ABCC11"
+    },
+    {
+      "question": "Why might doctors still choose blood tests instead of earwax tests for some heart diseases?",
+      "options": [
+        "Blood tests are currently easier for diagnosing heart disease.",
+        "Earwax cannot contain clues about heart disease.",
+        "Earwax tests can identify only type 1 diabetes.",
+        "Blood tests always detect diseases earlier than earwax tests."
+      ],
+      "answer": "Blood tests are currently easier for diagnosing heart disease."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250424-what-your-earwax-can-reveal-about-your-health"
+}

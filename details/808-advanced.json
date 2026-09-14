@@ -1,0 +1,53 @@
+{
+  "title": "How cutting your food waste can help the climate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every forkful of food carries a climate cost long before it reaches your plate - growing, processing, packaging, and transporting it all generate greenhouse gases, and when food is thrown away it releases even more as it rots. By one estimate from the UN's Food and Agriculture Organization, if food waste were a country, it would be the third highest emitter after the US and China. Agriculture accounts for a third of global emissions, while about 30% of the food produced is never eaten - roughly 1.8 billion tonnes a year - and eliminating that waste would erase 8% of total emissions. The pattern differs by region. In low income countries, 40% of food is wasted between harvest and the home, usually because infrastructure falls short; in middle- and high-income countries consumers carry more blame, with households responsible for an estimated 53% of food waste in Europe and 47% in Canada. Measuring it precisely is hard - people under-report in diaries - so Kate Parizeau of the University of Guelph and colleagues dug through the trash of 94 families in Guelph, Ontario, finding each discarded about 3kg of avoidable food weekly, equivalent to 23.3kg of carbon emissions. UK figures are comparable at 68kg per person per year. Not all waste weighs equally on the climate. Meat and dairy concentrate emissions dramatically: a 2015 Swedish supermarket study found fruit and vegetables made up 85% of wasted mass but only 46% of the carbon footprint, while meat was 3.5% of the mass yet 29% of the footprint. How food is disposed of matters too - rotting landfill waste releases methane, but one study put composting's emissions at just 14% of dumping the same food in landfill, and Project Drawdown estimates wider composting could cut emissions by 2.1 billion tonnes by 2050. Ultimately, though, Mattias Eriksson argues the biggest change for most people in high income countries is simply consuming less, since \"it is our consumption that drives the whole problem.\"",
+  "sentences": [
+    "Every forkful of food carries a climate cost long before it reaches your plate - growing, processing, packaging, and transporting it all generate greenhouse gases, and when food is thrown away it releases even more as it rots.",
+    "By one estimate from the UN's Food and Agriculture Organization, if food waste were a country, it would be the third highest emitter after the US and China.",
+    "Agriculture accounts for a third of global emissions, while about 30% of the food produced is never eaten - roughly 1.8 billion tonnes a year - and eliminating that waste would erase 8% of total emissions.",
+    "The pattern differs by region.",
+    "In low income countries, 40% of food is wasted between harvest and the home, usually because infrastructure falls short; in middle- and high-income countries consumers carry more blame, with households responsible for an estimated 53% of food waste in Europe and 47% in Canada.",
+    "Measuring it precisely is hard - people under-report in diaries - so Kate Parizeau of the University of Guelph and colleagues dug through the trash of 94 families in Guelph, Ontario, finding each discarded about 3kg of avoidable food weekly, equivalent to 23.3kg of carbon emissions.",
+    "UK figures are comparable at 68kg per person per year.",
+    "Not all waste weighs equally on the climate.",
+    "Meat and dairy concentrate emissions dramatically: a 2015 Swedish supermarket study found fruit and vegetables made up 85% of wasted mass but only 46% of the carbon footprint, while meat was 3.5% of the mass yet 29% of the footprint.",
+    "How food is disposed of matters too - rotting landfill waste releases methane, but one study put composting's emissions at just 14% of dumping the same food in landfill, and Project Drawdown estimates wider composting could cut emissions by 2.1 billion tonnes by 2050.",
+    "Ultimately, though, Mattias Eriksson argues the biggest change for most people in high income countries is simply consuming less, since \"it is our consumption that drives the whole problem.\""
+  ],
+  "questions": [
+    {
+      "question": "About what percentage of the food we produce is wasted?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "50%"
+      ],
+      "answer": "30%"
+    },
+    {
+      "question": "Why is 40% of food lost after harvest in low-income countries?",
+      "options": [
+        "Because households buy too much food",
+        "Because infrastructure is often poor",
+        "Because meat and dairy have high emissions",
+        "Because composting produces too much methane"
+      ],
+      "answer": "Because infrastructure is often poor"
+    },
+    {
+      "question": "What does the Swedish supermarket study suggest about the climate impact of different types of wasted food?",
+      "options": [
+        "The largest share of wasted food by weight always creates the largest carbon footprint.",
+        "Fruit and vegetables create most of the carbon footprint because they are wasted most often.",
+        "Food that makes up a small share of wasted mass can still create a disproportionately large carbon footprint.",
+        "Meat creates little climate damage because it makes up only a small share of wasted mass."
+      ],
+      "answer": "Food that makes up a small share of wasted mass can still create a disproportionately large carbon footprint."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200224-how-cutting-your-food-waste-can-help-the-climate"
+}

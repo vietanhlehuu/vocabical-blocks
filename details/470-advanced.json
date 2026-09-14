@@ -1,0 +1,50 @@
+{
+  "title": "11 mind-boggling facts about time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "To mark the 60th anniversary of Doctor Who, BBC Future has kicked off a special series, \"Time: The Ultimate Guide\", opening with 11 facts plucked from its archive on the physics, psychology, and history of time. One recurring theme is how deeply culture shapes temporal perception: English speakers describe time as stretching ahead or behind them, Mandarin speakers often envision it as a vertical line where down represents the future, Greek speakers treat it as something \"big\" or \"much\" rather than long, and in Pormpuraww, a remote Indigenous Australian community, time is arranged according to east and west. Nor does time always flow at the same rate for everyone. Under acute stress, the brain can accelerate its internal processing, making a skidding car seem to hang motionless; brain disorders like epilepsy or stroke can speed time up or stop it dead; and some athletes train themselves to summon that warp on demand. Even the planet's clockwork is shifting: the Moon recedes by 1.5in (3.8cm) annually, and tidal friction from this slow dance brakes Earth's spin, lengthening the average day by roughly 1.09 milliseconds per century since the late 1600s — other estimates based on ancient eclipse records put it at 1.78ms per century. Over Earth's 4.5-billion-year history, that adds up. And the calendar itself is negotiable: for Nepalis reading the piece, it was the year 2080 in the Bikram Sambat calendar; Myanmar counted 1384, Thailand 2566, Ethiopia 2016 across 13 months, while the Islamic calendar welcomed 1445 in July. Time, it turns out, is as much a human construct as a physical fact — even \"official\" time is a weighted average of clocks worldwide kept by the International Bureau of Weights and Measures in Paris.",
+  "sentences": [
+    "To mark the 60th anniversary of Doctor Who, BBC Future has kicked off a special series, \"Time: The Ultimate Guide\", opening with 11 facts plucked from its archive on the physics, psychology, and history of time.",
+    "One recurring theme is how deeply culture shapes temporal perception: English speakers describe time as stretching ahead or behind them, Mandarin speakers often envision it as a vertical line where down represents the future, Greek speakers treat it as something \"big\" or \"much\" rather than long, and in Pormpuraww, a remote Indigenous Australian community, time is arranged according to east and west.",
+    "Nor does time always flow at the same rate for everyone.",
+    "Under acute stress, the brain can accelerate its internal processing, making a skidding car seem to hang motionless; brain disorders like epilepsy or stroke can speed time up or stop it dead; and some athletes train themselves to summon that warp on demand.",
+    "Even the planet's clockwork is shifting: the Moon recedes by 1.5in (3.8cm) annually, and tidal friction from this slow dance brakes Earth's spin, lengthening the average day by roughly 1.09 milliseconds per century since the late 1600s — other estimates based on ancient eclipse records put it at 1.78ms per century.",
+    "Over Earth's 4.5-billion-year history, that adds up.",
+    "And the calendar itself is negotiable: for Nepalis reading the piece, it was the year 2080 in the Bikram Sambat calendar; Myanmar counted 1384, Thailand 2566, Ethiopia 2016 across 13 months, while the Islamic calendar welcomed 1445 in July.",
+    "Time, it turns out, is as much a human construct as a physical fact — even \"official\" time is a weighted average of clocks worldwide kept by the International Bureau of Weights and Measures in Paris."
+  ],
+  "questions": [
+    {
+      "question": "What happens because the Moon moves away from Earth?",
+      "options": [
+        "Our days become a little longer.",
+        "Our days become much shorter.",
+        "The year gains an extra month.",
+        "The Moon stops moving."
+      ],
+      "answer": "Our days become a little longer."
+    },
+    {
+      "question": "How do English speakers' ideas about the direction of time differ from those of Mandarin speakers, according to the summary?",
+      "options": [
+        "English speakers picture time horizontally, while Mandarin speakers often picture it vertically.",
+        "English speakers picture time vertically, while Mandarin speakers often picture it horizontally.",
+        "Both groups picture time as organized by east and west.",
+        "Neither group uses a spatial image for time."
+      ],
+      "answer": "English speakers picture time horizontally, while Mandarin speakers often picture it vertically."
+    },
+    {
+      "question": "Which conclusion best synthesizes the summary's evidence about time as both a physical process and a human concept?",
+      "options": [
+        "Time has a physical basis, but people also perceive, measure, and organize it in different ways.",
+        "Time is entirely decided by calendars, so physical changes cannot affect it.",
+        "Because cultures describe time differently, physical clocks measure different lengths of a day.",
+        "Time is a fixed physical fact, and human language and calendars do not influence it."
+      ],
+      "answer": "Time has a physical basis, but people also perceive, measure, and organize it in different ways."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231110-11-mind-boggling-facts-about-time"
+}

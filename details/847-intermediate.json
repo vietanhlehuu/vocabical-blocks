@@ -1,0 +1,41 @@
+{
+  "title": "Apollo in 50 numbers: Food",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Apollo missions lasted several days, so astronauts needed decent food in space — but there was no stove, not even hot water. The first American to eat in space was John Glenn, who tested apple puree from a toothpaste-like tube during his five-hour flight, proving people could swallow and digest food in weightlessness. In the mid-1960s, Gemini astronauts were allocated 2,500 calories a day of freeze-dried foods made by the Whirlpool Corporation. They squirted in cold water through a nozzle and kneaded the result into a paste. During Apollo, Nasa nutritionists raised that to 2,800 calories a day, and the water gun finally ran hot as well as cold. The pantry was full of snacks: six packs of pineapple fruit cake, brownies, cheese crackers, and 15 packs of chewing gum. A typical Apollo 17 dinner had chicken and rice, butterscotch pudding, and Graham Cracker cubes. Still, almost every astronaut lost weight — Neil Armstrong shed 4kg (8.8lb) on Apollo 11. And on Christmas Day 1968, Apollo 8's crew enjoyed a surprise turkey meal packed by Deke Slayton, along with three shots of brandy they never drank.",
+  "sentences": [
+    "Apollo missions lasted several days, so astronauts needed decent food in space — but there was no stove, not even hot water.",
+    "The first American to eat in space was John Glenn, who tested apple puree from a toothpaste-like tube during his five-hour flight, proving people could swallow and digest food in weightlessness.",
+    "In the mid-1960s, Gemini astronauts were allocated 2,500 calories a day of freeze-dried foods made by the Whirlpool Corporation.",
+    "They squirted in cold water through a nozzle and kneaded the result into a paste.",
+    "During Apollo, Nasa nutritionists raised that to 2,800 calories a day, and the water gun finally ran hot as well as cold.",
+    "The pantry was full of snacks: six packs of pineapple fruit cake, brownies, cheese crackers, and 15 packs of chewing gum.",
+    "A typical Apollo 17 dinner had chicken and rice, butterscotch pudding, and Graham Cracker cubes.",
+    "Still, almost every astronaut lost weight — Neil Armstrong shed 4kg (8.8lb) on Apollo 11.",
+    "And on Christmas Day 1968, Apollo 8's crew enjoyed a surprise turkey meal packed by Deke Slayton, along with three shots of brandy they never drank."
+  ],
+  "questions": [
+    {
+      "question": "What did John Glenn eat in space?",
+      "options": [
+        "Apple puree",
+        "Dried beef",
+        "Chicken and rice",
+        "Brownies"
+      ],
+      "answer": "Apple puree"
+    },
+    {
+      "question": "Why did Gemini astronauts add cold water through a nozzle and knead their freeze-dried food?",
+      "options": [
+        "To turn the food into a paste they could eat",
+        "To heat the food before serving it",
+        "To remove extra calories from the food",
+        "To keep the food dry during the flight"
+      ],
+      "answer": "To turn the food into a paste they could eat"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190627-apollo-in-50-numbers-food"
+}

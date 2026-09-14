@@ -1,0 +1,42 @@
+{
+  "title": "The epic quest to build a permanent Moon base",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The last astronauts left the Moon in 1972, staying only a few days at most. Nasa's new Artemis program wants to change that and build a lasting presence. The first uncrewed Artemis mission returned to Earth in December 2022 after almost four weeks in space, proving the Orion capsule and its giant SLS rocket worked. In the middle of this decade, during Artemis III, two astronauts are scheduled to land near the lunar south pole and stay around a week — far longer than the record of 75 hours set by Gene Cernan and Harrison Schmitt on the final Apollo mission. Staying longer brings bigger risks. An Esa scientist lists three major challenges: radiation, temperature extremes from 100C in the day to -180C at night, and constant micrometeorite impacts. Instead of hauling expensive habitats from Earth, researchers want to live off the land. Esa's team in Cologne has learned to turn lunar dust into bricks, using focused sunlight, a solar oven, or microwaves. Robots would likely do the building. Nasa doesn't promise a Moon village soon, but it expects permanent infrastructure and repeatable missions within the next decade.",
+  "sentences": [
+    "The last astronauts left the Moon in 1972, staying only a few days at most.",
+    "Nasa's new Artemis program wants to change that and build a lasting presence.",
+    "The first uncrewed Artemis mission returned to Earth in December 2022 after almost four weeks in space, proving the Orion capsule and its giant SLS rocket worked.",
+    "In the middle of this decade, during Artemis III, two astronauts are scheduled to land near the lunar south pole and stay around a week — far longer than the record of 75 hours set by Gene Cernan and Harrison Schmitt on the final Apollo mission.",
+    "Staying longer brings bigger risks.",
+    "An Esa scientist lists three major challenges: radiation, temperature extremes from 100C in the day to -180C at night, and constant micrometeorite impacts.",
+    "Instead of hauling expensive habitats from Earth, researchers want to live off the land.",
+    "Esa's team in Cologne has learned to turn lunar dust into bricks, using focused sunlight, a solar oven, or microwaves.",
+    "Robots would likely do the building.",
+    "Nasa doesn't promise a Moon village soon, but it expects permanent infrastructure and repeatable missions within the next decade."
+  ],
+  "questions": [
+    {
+      "question": "When did people last walk on the Moon?",
+      "options": [
+        "In 1969",
+        "In 1972",
+        "In 2022",
+        "In the next 10 years"
+      ],
+      "answer": "In 1972"
+    },
+    {
+      "question": "How would the planned Artemis III stay near the Moon's south pole compare with the longest Apollo stay on the lunar surface?",
+      "options": [
+        "It would last around a week, compared with Apollo's 75 hours.",
+        "It would last only a few days, compared with Apollo's several weeks.",
+        "It would last around four weeks, compared with Apollo's 75 hours.",
+        "It would last around a year, compared with Apollo's few days."
+      ],
+      "answer": "It would last around a week, compared with Apollo's 75 hours."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230317-the-epic-quest-to-build-a-permanent-moon-base"
+}

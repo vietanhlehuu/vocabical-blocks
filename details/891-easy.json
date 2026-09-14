@@ -1,0 +1,34 @@
+{
+  "title": "Is sugar really bad for you?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People eat more sugar today than long ago. Some people say sugar causes health problems, but scientists are not sure. One problem is type 2 diabetes (a disease of high blood sugar). Another is heart disease. One review studied fructose (a kind of sugar). More than 150g a day can raise the risk of high blood pressure. This happens mostly when people also eat too many calories. One study followed people for 15 years. Some got 25% or more of their calories from added sugar. They were more than twice as likely to die from heart disease. People who ate less than 10% had a lower risk. Experts say eating too many calories may be the real problem.",
+  "sentences": [
+    "People eat more sugar today than long ago.",
+    "Some people say sugar causes health problems, but scientists are not sure.",
+    "One problem is type 2 diabetes (a disease of high blood sugar).",
+    "Another is heart disease.",
+    "One review studied fructose (a kind of sugar).",
+    "More than 150g a day can raise the risk of high blood pressure.",
+    "This happens mostly when people also eat too many calories.",
+    "One study followed people for 15 years.",
+    "Some got 25% or more of their calories from added sugar.",
+    "They were more than twice as likely to die from heart disease.",
+    "People who ate less than 10% had a lower risk.",
+    "Experts say eating too many calories may be the real problem."
+  ],
+  "questions": [
+    {
+      "question": "What happened to people who got 25% or more of their calories from added sugar?",
+      "options": [
+        "They were more than twice as likely to die from heart disease.",
+        "They had a lower risk of dying from heart disease.",
+        "They had no risk of heart disease.",
+        "They were less likely to eat too many calories."
+      ],
+      "answer": "They were more than twice as likely to die from heart disease."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20180918-is-sugar-really-bad-for-you"
+}

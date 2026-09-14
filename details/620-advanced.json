@@ -1,0 +1,60 @@
+{
+  "title": "Can we fix our ocean noise problem?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Researchers are finding that man-made ocean noise takes a heavy toll on marine life. The evidence is striking: after the September 11, 2001 attacks, ship traffic fell even as far north as Canada's Bay of Fundy, and underwater noise dropped by six decibels, with sounds below 150 hz greatly reduced. Duke University scientists analyzing right whale fecal matter found lower stress hormones in the quieter bay. Over the past 50 years, shipping has driven a 30-fold increase in low-frequency noise along major routes, says Lucille Chapuis of the University of Exeter. Most of it comes from propeller cavitation, and it travels far: bottlenose dolphin calls can carry over 20km (12 miles). A 2018 study led by Helen Bailey recorded ship noise up to 130 decibels in the western North Atlantic, on par with a busy highway. The impacts stack up. Young fish may end up in inhospitable environments when noise masks reef soundscapes, while mass bleaching kills the reefs themselves — a harmful feedback loop. Blue whales repeat calls drowned out by sonar. Rob Williams found southern resident killer whales feed 18-25% less time near noisy boats, and their calls reach only about 62% of normal distance; he believes sound is as important to whales as all our senses put together. A 2016 study found more than twice as many damselfish were eaten when motorboats passed. The fixes are surprisingly simple. Slow-down programs in the US Pacific Northwest and Vancouver have lowered noise levels, and Williams says whales feed more when ships slow down; slower ships could also cut carbon emissions, and the benefits arrive right away. Retrofitting helps, too: one study of a 1,500-ship fleet found 50% of the noise came from just 15% of vessels. Yet the International Maritime Organization's 2014 voluntary guidelines have been largely ineffective, WWF says, and mandatory rules would need a member-state proposal. Other sources matter too: pile driving at offshore wind farms may cause physiological damage at high intensities, though bubble curtains can block some sound; military sonar may contribute to whale strandings; and John Hildebrand argues for decibel restrictions on seismic air guns similar to OSHA's workplace limits. He has called for a long-term, global monitoring system accessible to anyone, aided by affordable tools like Williams' $1,000 (£815) recording kit. Without meaningful regulation, ocean noise will keep shrinking these sound-driven worlds.",
+  "sentences": [
+    "Researchers are finding that man-made ocean noise takes a heavy toll on marine life.",
+    "The evidence is striking: after the September 11, 2001 attacks, ship traffic fell even as far north as Canada's Bay of Fundy, and underwater noise dropped by six decibels, with sounds below 150 hz greatly reduced.",
+    "Duke University scientists analyzing right whale fecal matter found lower stress hormones in the quieter bay.",
+    "Over the past 50 years, shipping has driven a 30-fold increase in low-frequency noise along major routes, says Lucille Chapuis of the University of Exeter.",
+    "Most of it comes from propeller cavitation, and it travels far: bottlenose dolphin calls can carry over 20km (12 miles).",
+    "A 2018 study led by Helen Bailey recorded ship noise up to 130 decibels in the western North Atlantic, on par with a busy highway.",
+    "The impacts stack up.",
+    "Young fish may end up in inhospitable environments when noise masks reef soundscapes, while mass bleaching kills the reefs themselves — a harmful feedback loop.",
+    "Blue whales repeat calls drowned out by sonar.",
+    "Rob Williams found southern resident killer whales feed 18-25% less time near noisy boats, and their calls reach only about 62% of normal distance; he believes sound is as important to whales as all our senses put together.",
+    "A 2016 study found more than twice as many damselfish were eaten when motorboats passed.",
+    "The fixes are surprisingly simple.",
+    "Slow-down programs in the US Pacific Northwest and Vancouver have lowered noise levels, and Williams says whales feed more when ships slow down; slower ships could also cut carbon emissions, and the benefits arrive right away.",
+    "Retrofitting helps, too: one study of a 1,500-ship fleet found 50% of the noise came from just 15% of vessels.",
+    "Yet the International Maritime Organization's 2014 voluntary guidelines have been largely ineffective, WWF says, and mandatory rules would need a member-state proposal.",
+    "Other sources matter too: pile driving at offshore wind farms may cause physiological damage at high intensities, though bubble curtains can block some sound; military sonar may contribute to whale strandings; and John Hildebrand argues for decibel restrictions on seismic air guns similar to OSHA's workplace limits.",
+    "He has called for a long-term, global monitoring system accessible to anyone, aided by affordable tools like Williams' $1,000 (£815) recording kit.",
+    "Without meaningful regulation, ocean noise will keep shrinking these sound-driven worlds."
+  ],
+  "questions": [
+    {
+      "question": "What happened to underwater noise in one Canadian bay after September 11, 2001?",
+      "options": [
+        "It dropped by six decibels.",
+        "It increased by six decibels.",
+        "It dropped by 18-25%.",
+        "It did not change."
+      ],
+      "answer": "It dropped by six decibels."
+    },
+    {
+      "question": "Why do bottlenose dolphins simplify their calls when the water becomes noisy?",
+      "options": [
+        "Because they are trying to attract more fish.",
+        "Because loud water makes communication more difficult.",
+        "Because their calls can travel farther in noisy water.",
+        "Because they stop using sound to find food."
+      ],
+      "answer": "Because loud water makes communication more difficult."
+    },
+    {
+      "question": "Which statement best explains why slowing ships is presented as an especially useful solution to ocean noise?",
+      "options": [
+        "It can lower noise, help whales feed more, and bring benefits immediately, while possibly reducing carbon emissions.",
+        "It removes every source of ocean noise and immediately restores all damaged reefs.",
+        "It mainly works by making ships travel farther from ports and by increasing their fuel use.",
+        "It is useful only because voluntary international guidelines have already eliminated most ship noise."
+      ],
+      "answer": "It can lower noise, help whales feed more, and bring benefits immediately, while possibly reducing carbon emissions."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220712-how-to-fix-our-ocean-noise-pollution-problem"
+}

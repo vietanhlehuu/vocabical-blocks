@@ -1,0 +1,50 @@
+{
+  "title": "The secret sounds in movies and TV",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Foley — the art of adding sounds to films, TV, and radio after they've been recorded — has humble, often bizarre origins. Pioneered by Jack Foley in the silent-film era of the early 20th Century, it turns everyday objects into monsters, spaceships, and dinosaurs, and it isn't confined to fiction. In a radio documentary called The Sound of Sports, Dennis Baxter explains that horse racing broadcasts rely on the slowed-down sound of a buffalo stampede, since laying microphones around an entire course would be impossible. The examples multiply from there: Star Trek's sliding doors are a piece of paper slipped from an envelope; the Balrog in The Lord of the Rings is a breezeblock dragged across a wooden floor; its Ringwraith began as scraped plastic cups; and Ben Burtt built the original lightsaber sound from idling projector motors plus interference picked up when he moved a microphone near his TV. For the 2014 Godzilla remake, artists rubbed a balloon, ran a rubber shoe over a drum skin and double bass strings, squeaked ironing board joints, and recorded a donkey foal for the Muto creatures — though the ingredients of Godzilla's own roar remain secret. Spielberg wanted authentic animals for Jurassic Park, so its T-Rex combines a baby elephant's trumpet slowed down, tiger growls, and an alligator; the other dinosaurs drew on chickens, koalas, and tortoises mating. Wall-E's movements came from an old army radio generator and a bi-plane starter motor, with more sound files than any of Burtt's Star Wars films. As the writer notes, these tricks reveal how subjective our hearing is — we accept a buffalo as a racehorse because the image in front of us tells us what to hear.",
+  "sentences": [
+    "Foley — the art of adding sounds to films, TV, and radio after they've been recorded — has humble, often bizarre origins.",
+    "Pioneered by Jack Foley in the silent-film era of the early 20th Century, it turns everyday objects into monsters, spaceships, and dinosaurs, and it isn't confined to fiction.",
+    "In a radio documentary called The Sound of Sports, Dennis Baxter explains that horse racing broadcasts rely on the slowed-down sound of a buffalo stampede, since laying microphones around an entire course would be impossible.",
+    "The examples multiply from there: Star Trek's sliding doors are a piece of paper slipped from an envelope; the Balrog in The Lord of the Rings is a breezeblock dragged across a wooden floor; its Ringwraith began as scraped plastic cups; and Ben Burtt built the original lightsaber sound from idling projector motors plus interference picked up when he moved a microphone near his TV.",
+    "For the 2014 Godzilla remake, artists rubbed a balloon, ran a rubber shoe over a drum skin and double bass strings, squeaked ironing board joints, and recorded a donkey foal for the Muto creatures — though the ingredients of Godzilla's own roar remain secret.",
+    "Spielberg wanted authentic animals for Jurassic Park, so its T-Rex combines a baby elephant's trumpet slowed down, tiger growls, and an alligator; the other dinosaurs drew on chickens, koalas, and tortoises mating.",
+    "Wall-E's movements came from an old army radio generator and a bi-plane starter motor, with more sound files than any of Burtt's Star Wars films.",
+    "As the writer notes, these tricks reveal how subjective our hearing is — we accept a buffalo as a racehorse because the image in front of us tells us what to hear."
+  ],
+  "questions": [
+    {
+      "question": "What makes the sliding-door sound in Star Trek?",
+      "options": [
+        "A baby elephant",
+        "A piece of paper pulled from an envelope",
+        "A recording of a buffalo stampede",
+        "A tiger and an alligator"
+      ],
+      "answer": "A piece of paper pulled from an envelope"
+    },
+    {
+      "question": "Why do broadcasters play a slowed-down recording of a buffalo stampede during a horse race?",
+      "options": [
+        "Real horses are too quiet to hear on television.",
+        "Microphones cannot cover the whole horse racing course.",
+        "Buffalo sounds are easier to record than horse sounds.",
+        "The recording makes the horses run faster."
+      ],
+      "answer": "Microphones cannot cover the whole horse racing course."
+    },
+    {
+      "question": "What do the Foley examples suggest about the way people hear sounds in films and broadcasts?",
+      "options": [
+        "People usually identify every sound by knowing its real source.",
+        "People may accept an artificial sound as real when the image gives it the right meaning.",
+        "People prefer animal sounds only when they are recorded live.",
+        "People cannot understand sounds unless the objects making them are visible."
+      ],
+      "answer": "People may accept an artificial sound as real when the image gives it the right meaning."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20150616-the-secret-sounds-in-movies-and-tv"
+}

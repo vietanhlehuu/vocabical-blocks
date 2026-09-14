@@ -1,0 +1,54 @@
+{
+  "title": "How gut bacteria are controlling your brain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The trillions of bacteria, fungi, and other microorganisms living in your gut don't just aid digestion — a growing body of research suggests they may help shape your thoughts, mood, and behavior. The field's origin story is grim: in 1822, a trader named Alexis St Martin was shot from under a yard (91cm) away, and army surgeon William Beaumont used the lasting hole in his stomach as a window into digestion, discovering that emotions such as anger altered it — an early glimpse of the \"gut-brain axis.\" Today, researchers like Elaine Hsiao at UCLA show that gut microbes can signal to neurons directly and regulate serotonin; John Cryan at University College Cork has coined \"psychobiotics\" for microbiota-based interventions that benefit the brain. Most evidence remains animal-based: germ-free rodents are more anxious and less sociable, antibiotics reduce shoaling in zebrafish, and one study tracked 14,542 female NHS nurses. Those who had taken antibiotics for more than two months scored lower on tests of learning, working memory, and attention. Seven years later they were still slightly worse off cognitively — though that is only a correlation. Human trials are few but intriguing. A 2019 randomized, double-blind, placebo-controlled trial by Philip Burnet's team at Oxford gave 71 participants with mild to moderate depression either a placebo or a 14-species probiotic for four weeks; the probiotic group became significantly less depressed on the PHQ-9, though anxiety didn't change. In separate work, Burnet and Amy Chia-Ching Kao found a prebiotic modestly improved attention and problem-solving in people with psychosis over 12 weeks. Burnet stresses caution — it's unknown whether altered gut bacteria cause low mood or whether depression changes eating habits — and Cryan notes everyone's baseline microbiota differs. Still, unlike genetics, you can change your microbiota: a Mediterranean-style diet high in fiber, plus fermented foods like kimchi and kefir, may help. In a small 45-participant study, Cryan's team found a high-fiber, fermented-food diet left people feeling less stressed.",
+  "sentences": [
+    "The trillions of bacteria, fungi, and other microorganisms living in your gut don't just aid digestion — a growing body of research suggests they may help shape your thoughts, mood, and behavior.",
+    "The field's origin story is grim: in 1822, a trader named Alexis St Martin was shot from under a yard (91cm) away, and army surgeon William Beaumont used the lasting hole in his stomach as a window into digestion, discovering that emotions such as anger altered it — an early glimpse of the \"gut-brain axis.\"",
+    "Today, researchers like Elaine Hsiao at UCLA show that gut microbes can signal to neurons directly and regulate serotonin; John Cryan at University College Cork has coined \"psychobiotics\" for microbiota-based interventions that benefit the brain.",
+    "Most evidence remains animal-based: germ-free rodents are more anxious and less sociable, antibiotics reduce shoaling in zebrafish, and one study tracked 14,542 female NHS nurses.",
+    "Those who had taken antibiotics for more than two months scored lower on tests of learning, working memory, and attention.",
+    "Seven years later they were still slightly worse off cognitively — though that is only a correlation.",
+    "Human trials are few but intriguing.",
+    "A 2019 randomized, double-blind, placebo-controlled trial by Philip Burnet's team at Oxford gave 71 participants with mild to moderate depression either a placebo or a 14-species probiotic for four weeks; the probiotic group became significantly less depressed on the PHQ-9, though anxiety didn't change.",
+    "In separate work, Burnet and Amy Chia-Ching Kao found a prebiotic modestly improved attention and problem-solving in people with psychosis over 12 weeks.",
+    "Burnet stresses caution — it's unknown whether altered gut bacteria cause low mood or whether depression changes eating habits — and Cryan notes everyone's baseline microbiota differs.",
+    "Still, unlike genetics, you can change your microbiota: a Mediterranean-style diet high in fiber, plus fermented foods like kimchi and kefir, may help.",
+    "In a small 45-participant study, Cryan's team found a high-fiber, fermented-food diet left people feeling less stressed."
+  ],
+  "questions": [
+    {
+      "question": "In the small study, who felt less sad?",
+      "options": [
+        "The people who got bacteria pills",
+        "The people who got fake pills",
+        "The doctors who studied the people",
+        "The mice without bacteria"
+      ],
+      "answer": "The people who got bacteria pills"
+    },
+    {
+      "question": "What happened when researchers blocked signals along the vagus nerve in anxious mice?",
+      "options": [
+        "The bacteria's mood-improving effect disappeared",
+        "The mice became more social than normal mice",
+        "The mice learned to digest food more quickly",
+        "The bacteria began to produce more species"
+      ],
+      "answer": "The bacteria's mood-improving effect disappeared"
+    },
+    {
+      "question": "What is the most accurate interpretation of the finding that nurses who had taken antibiotics for more than two months still had slightly lower cognitive scores seven years later?",
+      "options": [
+        "It shows a correlation, but it does not prove that antibiotics caused the cognitive difference",
+        "It proves that antibiotics permanently damage everyone's memory",
+        "It shows that lower cognitive scores always cause people to take antibiotics",
+        "It proves that changing gut bacteria improves learning over seven years"
+      ],
+      "answer": "It shows a correlation, but it does not prove that antibiotics caused the cognitive difference"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230120-how-gut-bacteria-are-controlling-your-brain"
+}

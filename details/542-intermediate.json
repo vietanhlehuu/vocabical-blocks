@@ -1,0 +1,42 @@
+{
+  "title": "Protein powders: Are they bad for your health?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Protein powder has become popular far beyond bodybuilders. People add it to shakes as a snack, or use it to replace a meal, and vegans sometimes use it to boost their protein intake. The powder comes from animal sources such as eggs or milk, or from plants like peas, potatoes, rice, and soybeans. Protein is essential — it builds muscle, keeps bones strong, and supports the immune system. But most adults in high-income countries already get at least the recommended daily amount; in one analysis of 49 studies, average protein intake was more than 75% greater than US and Canadian recommendations. Research does show protein powders can build muscle, but only when combined with resistance exercise. A 2014 meta-analysis of 14 trials found no significant gain without it, and a 2022 review confirmed gains in lean body mass and lower body strength only alongside working out. Stuart Phillips of McMaster University says someone exercising two or three times a week will see minimal benefit, while four or five sessions might bring a small one. There are open questions about long-term health effects too: a 2020 mouse study in Nature Metabolism found 30% more artery plaque in mice eating high fat plus triple the protein, though it's hard to apply that to humans. Some small studies suggest benefits for blood pressure and inflammation, but experts say more research is needed.",
+  "sentences": [
+    "Protein powder has become popular far beyond bodybuilders.",
+    "People add it to shakes as a snack, or use it to replace a meal, and vegans sometimes use it to boost their protein intake.",
+    "The powder comes from animal sources such as eggs or milk, or from plants like peas, potatoes, rice, and soybeans.",
+    "Protein is essential — it builds muscle, keeps bones strong, and supports the immune system.",
+    "But most adults in high-income countries already get at least the recommended daily amount; in one analysis of 49 studies, average protein intake was more than 75% greater than US and Canadian recommendations.",
+    "Research does show protein powders can build muscle, but only when combined with resistance exercise.",
+    "A 2014 meta-analysis of 14 trials found no significant gain without it, and a 2022 review confirmed gains in lean body mass and lower body strength only alongside working out.",
+    "Stuart Phillips of McMaster University says someone exercising two or three times a week will see minimal benefit, while four or five sessions might bring a small one.",
+    "There are open questions about long-term health effects too: a 2020 mouse study in Nature Metabolism found 30% more artery plaque in mice eating high fat plus triple the protein, though it's hard to apply that to humans.",
+    "Some small studies suggest benefits for blood pressure and inflammation, but experts say more research is needed."
+  ],
+  "questions": [
+    {
+      "question": "When can protein powder help build muscle?",
+      "options": [
+        "When it is combined with muscle training",
+        "When it is taken after every meal",
+        "When it is mixed with milk",
+        "When it replaces all real food"
+      ],
+      "answer": "When it is combined with muscle training"
+    },
+    {
+      "question": "What did an analysis of 49 studies find about average protein intake in high-income countries?",
+      "options": [
+        "It was more than 75% above US and Canadian recommendations",
+        "It was exactly equal to US and Canadian recommendations",
+        "It was less than half of US and Canadian recommendations",
+        "It was measured only in professional bodybuilders"
+      ],
+      "answer": "It was more than 75% above US and Canadian recommendations"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230426-protein-powders-when-should-you-use-them"
+}

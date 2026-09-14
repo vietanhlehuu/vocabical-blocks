@@ -1,0 +1,54 @@
+{
+  "title": "What really happens when babies are left to cry it out?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sleep training — especially \"cry-it-out\" methods like controlled crying — is big business in North America, Australia, and parts of Europe, yet the evidence behind it is messier than most parents realize. In 2015, Wendy Hall, a pediatric sleep researcher in Canada, designed a randomized controlled trial to address weaknesses in earlier studies: 235 families with six- to eight-month-old babies, half instructed in graduated extinction (plus general sleep advice), half given infant safety information. Both groups kept sleep diaries, but Hall also used actigraphy — wearable devices tracking movement. The diaries said sleep-trained babies woke less; the devices showed they woke just as often. They had simply learned not to signal their parents. Actigraphy did show one real gain: the longest sleep period improved by 8.5%, from 188 to 204 minutes — roughly 16 extra minutes. Parents in the intervention group, meanwhile, reported significantly better moods, less fatigue, and higher-quality sleep, which many experts consider the method's main benefit. Long-term data complicates the story further. Harriet Hiscock's Australian longitudinal study found parent-reported improvements faded, and at age six there were no differences — positive or negative — in sleep, behavior, attachment, or cortisol levels between trained and untrained children. Whether babies are genuinely learning to self-soothe or simply giving up on calling for help remains unresolved; cortisol studies have been small, inconsistent, and methodologically tricky. Critics like Helen Ball of Durham University note that responsive parenting is consistently linked to lower infant stress hormones and warn that an unregulated coaching industry often oversells results. Researchers do agree on some points: avoid training before six months, rule out medical causes like reflux, and consider alternatives such as consistent bedtime routines — one randomized trial of 405 children found a simple bath-massage-reading routine improved sleep on its own.",
+  "sentences": [
+    "Sleep training — especially \"cry-it-out\" methods like controlled crying — is big business in North America, Australia, and parts of Europe, yet the evidence behind it is messier than most parents realize.",
+    "In 2015, Wendy Hall, a pediatric sleep researcher in Canada, designed a randomized controlled trial to address weaknesses in earlier studies: 235 families with six- to eight-month-old babies, half instructed in graduated extinction (plus general sleep advice), half given infant safety information.",
+    "Both groups kept sleep diaries, but Hall also used actigraphy — wearable devices tracking movement.",
+    "The diaries said sleep-trained babies woke less; the devices showed they woke just as often.",
+    "They had simply learned not to signal their parents.",
+    "Actigraphy did show one real gain: the longest sleep period improved by 8.5%, from 188 to 204 minutes — roughly 16 extra minutes.",
+    "Parents in the intervention group, meanwhile, reported significantly better moods, less fatigue, and higher-quality sleep, which many experts consider the method's main benefit.",
+    "Long-term data complicates the story further.",
+    "Harriet Hiscock's Australian longitudinal study found parent-reported improvements faded, and at age six there were no differences — positive or negative — in sleep, behavior, attachment, or cortisol levels between trained and untrained children.",
+    "Whether babies are genuinely learning to self-soothe or simply giving up on calling for help remains unresolved; cortisol studies have been small, inconsistent, and methodologically tricky.",
+    "Critics like Helen Ball of Durham University note that responsive parenting is consistently linked to lower infant stress hormones and warn that an unregulated coaching industry often oversells results.",
+    "Researchers do agree on some points: avoid training before six months, rule out medical causes like reflux, and consider alternatives such as consistent bedtime routines — one randomized trial of 405 children found a simple bath-massage-reading routine improved sleep on its own."
+  ],
+  "questions": [
+    {
+      "question": "What did the sleep watch show about the trained babies?",
+      "options": [
+        "They woke just as often.",
+        "They never woke at night.",
+        "They woke much more often.",
+        "They slept all night without moving."
+      ],
+      "answer": "They woke just as often."
+    },
+    {
+      "question": "According to the 2015 trial, what changed when babies received sleep-training advice?",
+      "options": [
+        "They called out to their parents less often.",
+        "They woke up less often according to the movement devices.",
+        "Their longest sleep stretch became much shorter.",
+        "Their parents became more tired and had worse moods."
+      ],
+      "answer": "They called out to their parents less often."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced evidence about sleep training's benefits and unresolved concerns?",
+      "options": [
+        "It may give parents modest short-term benefits, but it has not been shown to change babies' overall waking or long-term outcomes, and its effects on infant stress remain uncertain.",
+        "It reliably prevents babies from waking and produces better sleep, behavior, attachment, and stress levels through age six.",
+        "It mainly harms babies because wearable devices proved that trained babies experienced higher stress than untrained babies.",
+        "It has no possible benefit, so experts agree that consistent bedtime routines should never be used instead."
+      ],
+      "answer": "It may give parents modest short-term benefits, but it has not been shown to change babies' overall waking or long-term outcomes, and its effects on infant stress remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220322-how-sleep-training-affects-babies"
+}

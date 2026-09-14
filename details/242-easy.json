@@ -1,0 +1,32 @@
+{
+  "title": "'Wind theft': The mysterious effect plaguing wind farms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind farms make electricity from wind. But they have a problem. When turbines spin, they slow the wind behind them. This slow air is called a wake. A wake can stretch more than 100km (62 miles). If one farm sits upwind of another, the second farm can lose 10% or more of its power. People call this \"wind theft\", but nobody owns the wind. In the North Sea, wind farms are getting bigger and closer together. Scientists say the problem will likely grow. Experts want countries to work together and plan better.",
+  "sentences": [
+    "Wind farms make electricity from wind.",
+    "But they have a problem.",
+    "When turbines spin, they slow the wind behind them.",
+    "This slow air is called a wake.",
+    "A wake can stretch more than 100km (62 miles).",
+    "If one farm sits upwind of another, the second farm can lose 10% or more of its power.",
+    "People call this \"wind theft\", but nobody owns the wind.",
+    "In the North Sea, wind farms are getting bigger and closer together.",
+    "Scientists say the problem will likely grow.",
+    "Experts want countries to work together and plan better."
+  ],
+  "questions": [
+    {
+      "question": "What happens to the wind behind a spinning turbine?",
+      "options": [
+        "It becomes slower.",
+        "It becomes stronger.",
+        "It changes into rain.",
+        "It stops the farm from making electricity."
+      ],
+      "answer": "It becomes slower."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250506-renewable-energys-trouble-with-wind-theft"
+}

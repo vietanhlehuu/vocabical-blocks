@@ -1,0 +1,52 @@
+{
+  "title": "What rising light pollution means for our health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The new World Atlas of Artificial Night Sky Brightness, published in Science Advances by a team led by the Italian scientist Fabio Falchi, offers a far sharper picture than the first atlas from 2001, which relied on a less precise satellite measurement system. Drawing on data from the Suomi National Polar-orbiting Partnership satellite, orbiting 800 kilometers above Earth, the atlas charts \"artificial sky glow\" — electric light reflected and scattered in the atmosphere — across the globe. The findings are stark: thanks to sky glow, the Milky Way is no longer visible to one-third of humanity, including 60 percent of Europeans and 80 percent of North Americans. Singapore is the most light-polluted country, its skies so bright that the eye cannot fully dark-adapt; even Death Valley receives glow from Las Vegas and Los Angeles. The author, an epidemiologist who has studied lighting's health effects for decades, is careful not to overstate the science: sky glow itself is probably below the threshold for directly suppressing melatonin, but the local light sources that create it — home lighting, commercial buildings, some streetlights — are often enough to disrupt circadian rhythms, the built-in 24-hour cycles governing sleep, hunger, hormones, and body temperature. Recent suspicion links such disruption to poor sleep, obesity, diabetes, certain cancers, and mood disorders, though the health effects have not yet been fully calculated. Light pollution has even caused mortality events among migrating birds and sea mammals. Practical fixes exist: bright, blue-rich light in the morning, dim, low-blue light after dusk, and no glowing screens in the evening — read an actual book instead. The wholesale conversion to white LED street lighting in cities like Los Angeles and New York deserves scrutiny, since those blue wavelengths are least friendly to our nighttime biology. Energy efficiency matters, but so does the health of the planet.",
+  "sentences": [
+    "The new World Atlas of Artificial Night Sky Brightness, published in Science Advances by a team led by the Italian scientist Fabio Falchi, offers a far sharper picture than the first atlas from 2001, which relied on a less precise satellite measurement system.",
+    "Drawing on data from the Suomi National Polar-orbiting Partnership satellite, orbiting 800 kilometers above Earth, the atlas charts \"artificial sky glow\" — electric light reflected and scattered in the atmosphere — across the globe.",
+    "The findings are stark: thanks to sky glow, the Milky Way is no longer visible to one-third of humanity, including 60 percent of Europeans and 80 percent of North Americans.",
+    "Singapore is the most light-polluted country, its skies so bright that the eye cannot fully dark-adapt; even Death Valley receives glow from Las Vegas and Los Angeles.",
+    "The author, an epidemiologist who has studied lighting's health effects for decades, is careful not to overstate the science: sky glow itself is probably below the threshold for directly suppressing melatonin, but the local light sources that create it — home lighting, commercial buildings, some streetlights — are often enough to disrupt circadian rhythms, the built-in 24-hour cycles governing sleep, hunger, hormones, and body temperature.",
+    "Recent suspicion links such disruption to poor sleep, obesity, diabetes, certain cancers, and mood disorders, though the health effects have not yet been fully calculated.",
+    "Light pollution has even caused mortality events among migrating birds and sea mammals.",
+    "Practical fixes exist: bright, blue-rich light in the morning, dim, low-blue light after dusk, and no glowing screens in the evening — read an actual book instead.",
+    "The wholesale conversion to white LED street lighting in cities like Los Angeles and New York deserves scrutiny, since those blue wavelengths are least friendly to our nighttime biology.",
+    "Energy efficiency matters, but so does the health of the planet."
+  ],
+  "questions": [
+    {
+      "question": "Who led the work on the new World Atlas of Artificial Night Sky Brightness?",
+      "options": [
+        "Fabio Falchi",
+        "A team of European astronauts",
+        "The government of Singapore",
+        "The writer of the 2001 atlas"
+      ],
+      "answer": "Fabio Falchi"
+    },
+    {
+      "question": "Why are the new maps much clearer than the first atlas from 2001?",
+      "options": [
+        "They use measurements from a satellite that photographs the ground at night.",
+        "They include only cities with white LED street lights.",
+        "They were made from photographs taken by astronauts from the ground.",
+        "They measure daylight instead of artificial sky glow."
+      ],
+      "answer": "They use measurements from a satellite that photographs the ground at night."
+    },
+    {
+      "question": "Which statement best reflects the author's qualification about the health effects of artificial light at night?",
+      "options": [
+        "Sky glow itself is probably too weak to directly suppress melatonin, but local light sources can disrupt circadian rhythms, and the health effects remain incompletely calculated.",
+        "Sky glow directly suppresses melatonin in everyone, so its health effects have already been fully measured.",
+        "Artificial light at night has no effect on circadian rhythms because the body adapts completely to it.",
+        "Only blue-rich morning light is harmful, while evening light and screens are considered safe."
+      ],
+      "answer": "Sky glow itself is probably too weak to directly suppress melatonin, but local light sources can disrupt circadian rhythms, and the health effects remain incompletely calculated."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160617-what-rising-light-pollution-means-for-our-health"
+}

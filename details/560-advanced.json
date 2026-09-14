@@ -1,0 +1,54 @@
+{
+  "title": "How the Moon is making days longer on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Earth's days are quietly stretching, and the culprit is the Moon's slow getaway. Using lasers bounced off reflectors the Apollo astronauts left on the lunar surface, scientists have confirmed the Moon is receding at about 1.5 inches (3.8cm) per year — a process called lunar recession. The mechanics come down to tides: Earth spins faster than the Moon orbits, so friction drags the oceanic bulge slightly ahead of the Moon, whose gravitational pull then brakes it. That saps our planet's rotational energy while the Moon banks it as angular momentum, climbing into a higher orbit. Since the late 1600s, the average day has lengthened by roughly 1.09 milliseconds per century, with some estimates from ancient eclipses running as high as 1.78 milliseconds. Over deep time the change is dramatic: around 3.2 billion years ago, when the Moon hovered at about 270,000km — roughly 70% of today's 384,400km — a faster-spinning Earth offered two sunrises and two sunsets per day, which geophysicist Tom Eulenfeld of Friedrich Schiller University Jena suggests may have altered the biochemistry of photosynthetic organisms. The retreat rate hasn't been constant either. One study by Vanina López de Azarevich of the National University of Salta in Argentina suggests the Moon may have pulled back as much as 7cm annually around 550-625 million years ago. Today's rate is unusually high — the current tidal drag is three times what models would predict, likely because the North Atlantic's dimensions create a resonance effect, like pushing a child on a swing at just the right moment. Modeling suggests a new resonance will appear in 150 million years and vanish around 250 million years hence as a supercontinent forms. The Moon won't actually leave: the Sun's demise, expected in 5-10 billion years, will probably intervene first. In the shorter run, climate change may nudge days longer still, since melting glaciers and ice caps would let the suppressed tides grow stronger — though rebounding landmasses make the net effect hard to predict.",
+  "sentences": [
+    "Earth's days are quietly stretching, and the culprit is the Moon's slow getaway.",
+    "Using lasers bounced off reflectors the Apollo astronauts left on the lunar surface, scientists have confirmed the Moon is receding at about 1.5 inches (3.8cm) per year — a process called lunar recession.",
+    "The mechanics come down to tides: Earth spins faster than the Moon orbits, so friction drags the oceanic bulge slightly ahead of the Moon, whose gravitational pull then brakes it.",
+    "That saps our planet's rotational energy while the Moon banks it as angular momentum, climbing into a higher orbit.",
+    "Since the late 1600s, the average day has lengthened by roughly 1.09 milliseconds per century, with some estimates from ancient eclipses running as high as 1.78 milliseconds.",
+    "Over deep time the change is dramatic: around 3.2 billion years ago, when the Moon hovered at about 270,000km — roughly 70% of today's 384,400km — a faster-spinning Earth offered two sunrises and two sunsets per day, which geophysicist Tom Eulenfeld of Friedrich Schiller University Jena suggests may have altered the biochemistry of photosynthetic organisms.",
+    "The retreat rate hasn't been constant either.",
+    "One study by Vanina López de Azarevich of the National University of Salta in Argentina suggests the Moon may have pulled back as much as 7cm annually around 550-625 million years ago.",
+    "Today's rate is unusually high — the current tidal drag is three times what models would predict, likely because the North Atlantic's dimensions create a resonance effect, like pushing a child on a swing at just the right moment.",
+    "Modeling suggests a new resonance will appear in 150 million years and vanish around 250 million years hence as a supercontinent forms.",
+    "The Moon won't actually leave: the Sun's demise, expected in 5-10 billion years, will probably intervene first.",
+    "In the shorter run, climate change may nudge days longer still, since melting glaciers and ice caps would let the suppressed tides grow stronger — though rebounding landmasses make the net effect hard to predict."
+  ],
+  "questions": [
+    {
+      "question": "What makes Earth's days slightly longer?",
+      "options": [
+        "The tides slow Earth's spin.",
+        "The Moon is moving closer to Earth.",
+        "The Sun pulls the oceans faster.",
+        "Earth is spinning faster."
+      ],
+      "answer": "The tides slow Earth's spin."
+    },
+    {
+      "question": "Why does the Moon move into a higher orbit as Earth's rotation slows?",
+      "options": [
+        "The Moon loses energy to the oceans.",
+        "The Moon gains energy from the tidal interaction.",
+        "The Sun pushes the Moon farther away.",
+        "Earth's faster rotation pulls the Moon downward."
+      ],
+      "answer": "The Moon gains energy from the tidal interaction."
+    },
+    {
+      "question": "What best explains why the Moon's current retreat rate is unusually high, even though its retreat has not been constant?",
+      "options": [
+        "The Moon is permanently accelerating away because it will soon leave the Solar System.",
+        "Ancient eclipses prove that the retreat rate has always been exactly the same.",
+        "A resonance caused by the North Atlantic's dimensions is making today's tidal drag stronger than models predict.",
+        "Climate change has already become the only cause of the Moon's retreat."
+      ],
+      "answer": "A resonance caused by the North Atlantic's dimensions is making today's tidal drag stronger than models predict."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230303-how-the-moon-is-making-days-longer-on-earth"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Why children perceive time slower than adults",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Children seem to live inside slower-moving days than adults do, yet the science behind that feeling remains surprisingly thin. Teresa McCormack, a professor of psychology at Queen's University Belfast, calls children's perception of time a hugely understudied field. She points out that researchers still don't know when children develop a proper distinction between past and future — something that structures adult thought. What is clear is that young children pick up on routine events like meal times and bed times early on, though that falls short of an adult grasp of linear time built on clocks, calendars, and temporal language such as \"before\" and \"yesterday.\" Judging duration and judging speed also develop separately: children under six link a lesson's pace to their mood rather than its actual length. Zoltán Nádasdy of Eötvös Loránd University in Budapest has probed this since 1987, when he convinced fellow students to show children and adults two one-minute videos and ask which felt longer. Three decades later his team repeated the experiment with an action-packed cops-and-robbers clip and an uneventful rowing video, rating durations with hand gestures. The outcome held: four- to five-year-olds found the action video longer; most adults found the boring one longer. Lacking a sensory organ for time, humans lean on heuristics — for kids, roughly, how much they can talk about something. Other factors compound the effect. Sylvie Droit-Volet and John Wearden found that time perception tracks emotional state rather than age: lockdown slowed felt time for the stressed, underoccupied, and older, frightening films stretch it, and crowded rush-hour journeys drag. Adrian Bejan of Duke University offers a physical account through his constructal law: as bodies grow, visual signals travel farther along more branching pathways to reach the brain, so adults receive fewer mental images per unit of clock time, compressing experienced time. Heart rate, which declines after peaking in infancy, may contribute too, as may routine, boredom, and a future-focused mindset. The remedies on offer are modest but pleasant — exercise (without overdoing it), novelty, surprises, and doing or making something new.",
+  "sentences": [
+    "Children seem to live inside slower-moving days than adults do, yet the science behind that feeling remains surprisingly thin.",
+    "Teresa McCormack, a professor of psychology at Queen's University Belfast, calls children's perception of time a hugely understudied field.",
+    "She points out that researchers still don't know when children develop a proper distinction between past and future — something that structures adult thought.",
+    "What is clear is that young children pick up on routine events like meal times and bed times early on, though that falls short of an adult grasp of linear time built on clocks, calendars, and temporal language such as \"before\" and \"yesterday.\"",
+    "Judging duration and judging speed also develop separately: children under six link a lesson's pace to their mood rather than its actual length.",
+    "Zoltán Nádasdy of Eötvös Loránd University in Budapest has probed this since 1987, when he convinced fellow students to show children and adults two one-minute videos and ask which felt longer.",
+    "Three decades later his team repeated the experiment with an action-packed cops-and-robbers clip and an uneventful rowing video, rating durations with hand gestures.",
+    "The outcome held: four- to five-year-olds found the action video longer; most adults found the boring one longer.",
+    "Lacking a sensory organ for time, humans lean on heuristics — for kids, roughly, how much they can talk about something.",
+    "Other factors compound the effect.",
+    "Sylvie Droit-Volet and John Wearden found that time perception tracks emotional state rather than age: lockdown slowed felt time for the stressed, underoccupied, and older, frightening films stretch it, and crowded rush-hour journeys drag.",
+    "Adrian Bejan of Duke University offers a physical account through his constructal law: as bodies grow, visual signals travel farther along more branching pathways to reach the brain, so adults receive fewer mental images per unit of clock time, compressing experienced time.",
+    "Heart rate, which declines after peaking in infancy, may contribute too, as may routine, boredom, and a future-focused mindset.",
+    "The remedies on offer are modest but pleasant — exercise (without overdoing it), novelty, surprises, and doing or making something new."
+  ],
+  "questions": [
+    {
+      "question": "What did most adults say about the two videos?",
+      "options": [
+        "The exciting video felt longer.",
+        "The boring video felt longer.",
+        "Both videos felt the same length.",
+        "They could not understand the videos."
+      ],
+      "answer": "The boring video felt longer."
+    },
+    {
+      "question": "According to Adrian Bejan, why may time feel more compressed to adults as they age?",
+      "options": [
+        "Adults receive fewer mental images per unit of clock time because signals travel farther from the eyes to the brain.",
+        "Adults stop noticing meal and bed times.",
+        "Adults use clocks and calendars less often than children.",
+        "Adults feel happier during boring activities."
+      ],
+      "answer": "Adults receive fewer mental images per unit of clock time because signals travel farther from the eyes to the brain."
+    },
+    {
+      "question": "Which statement best reflects the article's qualification about the roles of age and emotion in felt time?",
+      "options": [
+        "Emotional state can change felt time regardless of age, while aging may also compress experience through fewer mental images per unit of clock time.",
+        "Age alone completely determines felt time, so emotions have little effect.",
+        "Emotions affect only children, while adults experience time through clocks and calendars.",
+        "Because routine is the only cause, exercise and novelty cannot change how time feels."
+      ],
+      "answer": "Emotional state can change felt time regardless of age, while aging may also compress experience through fewer mental images per unit of clock time."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240906-does-time-go-slower-for-children"
+}

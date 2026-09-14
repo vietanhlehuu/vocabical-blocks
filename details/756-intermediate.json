@@ -1,0 +1,41 @@
+{
+  "title": "The unlikely birthplace of the most destructive hurricanes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some of the most powerful hurricanes actually begin thousands of miles from where they cause damage. Hurricane Irma, which hit St Thomas in 2017 and later became one of the costliest storms in US history, started as a low pressure system near the Cape Verde islands off West Africa. In fact, about 83% of major hurricanes that hit North America share this birthplace. The Sahara Desert pushes hot, dry air into the sky, creating a wind current called the African Easterly Jet. Big waves form in this jet, producing thunderstorms that drift over the Atlantic. Warm ocean water of at least 26C (79F) feeds the storms, and there must be little wind shear (winds blowing in different directions at different heights) for them to keep spinning. Scientists like Philip Klotzbach of Colorado State University even use rainfall in the Sahel region to predict how busy a season will be. Lightning in East Africa may also give early warnings. Still, experts say they don't fully understand why only some storms grow into monsters.",
+  "sentences": [
+    "Some of the most powerful hurricanes actually begin thousands of miles from where they cause damage.",
+    "Hurricane Irma, which hit St Thomas in 2017 and later became one of the costliest storms in US history, started as a low pressure system near the Cape Verde islands off West Africa.",
+    "In fact, about 83% of major hurricanes that hit North America share this birthplace.",
+    "The Sahara Desert pushes hot, dry air into the sky, creating a wind current called the African Easterly Jet.",
+    "Big waves form in this jet, producing thunderstorms that drift over the Atlantic.",
+    "Warm ocean water of at least 26C (79F) feeds the storms, and there must be little wind shear (winds blowing in different directions at different heights) for them to keep spinning.",
+    "Scientists like Philip Klotzbach of Colorado State University even use rainfall in the Sahel region to predict how busy a season will be.",
+    "Lightning in East Africa may also give early warnings.",
+    "Still, experts say they don't fully understand why only some storms grow into monsters."
+  ],
+  "questions": [
+    {
+      "question": "Where do about 83% of the strongest hurricanes that hit North America begin?",
+      "options": [
+        "Near the Cape Verde islands off West Africa",
+        "Near Florida in the southeastern United States",
+        "Near the Caribbean islands",
+        "Near the coast of East Africa"
+      ],
+      "answer": "Near the Cape Verde islands off West Africa"
+    },
+    {
+      "question": "According to the intermediate summary, which combination of conditions helps a storm keep spinning after it begins near Cape Verde?",
+      "options": [
+        "Ocean water of at least 26C (79F) and little wind shear",
+        "Cool ocean water and strong winds at different heights",
+        "Heavy Saharan dust and a large amount of wind shear",
+        "Rainfall in the Sahel and very cold air over the Atlantic"
+      ],
+      "answer": "Ocean water of at least 26C (79F) and little wind shear"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201014-the-desert-that-gives-birth-to-the-most-powerful-hurricanes"
+}

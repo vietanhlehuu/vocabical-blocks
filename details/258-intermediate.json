@@ -1,0 +1,40 @@
+{
+  "title": "Lost manuscript of Merlin and King Arthur legend read for the first time after centuries hidden inside another book",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A rare medieval manuscript has been hiding for nearly 400 years as the binding of an Elizabethan register of property deeds. An archivist at Cambridge University Library discovered that the folded parchment, about 700 years old, is the only surviving fragment of the Suite Vulgate du Merlin, an Old French tale so rare that fewer than 40 copies exist worldwide. The story continues the legend of Merlin and King Arthur: Merlin shape-shifts into a blind harpist, disappears into thin air, and later returns as a balding child who issues orders to Arthur while wearing no underwear. He also carries the king's flag into battle and brings along a fire-breathing dragon. Because the fragile parchment could not be unfolded without damage, researchers used multispectral imaging, CT scanning, and 3D modeling to read it virtually. A multispectral camera costing over £100,000 ($125,000) takes 49 images of each page using different wavelengths of light, making faded ink visible again. The text was probably written around 1230 by an unknown scribe; this copy dates to around 1300. By the 16th Century, Old French had gone out of fashion in England, which may be why readers reused the page as a book cover.",
+  "sentences": [
+    "A rare medieval manuscript has been hiding for nearly 400 years as the binding of an Elizabethan register of property deeds.",
+    "An archivist at Cambridge University Library discovered that the folded parchment, about 700 years old, is the only surviving fragment of the Suite Vulgate du Merlin, an Old French tale so rare that fewer than 40 copies exist worldwide.",
+    "The story continues the legend of Merlin and King Arthur: Merlin shape-shifts into a blind harpist, disappears into thin air, and later returns as a balding child who issues orders to Arthur while wearing no underwear.",
+    "He also carries the king's flag into battle and brings along a fire-breathing dragon.",
+    "Because the fragile parchment could not be unfolded without damage, researchers used multispectral imaging, CT scanning, and 3D modeling to read it virtually.",
+    "A multispectral camera costing over £100,000 ($125,000) takes 49 images of each page using different wavelengths of light, making faded ink visible again.",
+    "The text was probably written around 1230 by an unknown scribe; this copy dates to around 1300.",
+    "By the 16th Century, Old French had gone out of fashion in England, which may be why readers reused the page as a book cover."
+  ],
+  "questions": [
+    {
+      "question": "What story does the old paper tell?",
+      "options": [
+        "A story about Merlin and King Arthur",
+        "A story about a famous library",
+        "A story about an Elizabethan property register",
+        "A story about special cameras"
+      ],
+      "answer": "A story about Merlin and King Arthur"
+    },
+    {
+      "question": "Why may readers in England have reused the parchment as a book cover in the 16th Century?",
+      "options": [
+        "Old French had gone out of fashion in England",
+        "The parchment was easier to fold than leather",
+        "The story had become more popular in England",
+        "The register needed a picture of Merlin"
+      ],
+      "answer": "Old French had gone out of fashion in England"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250324-the-magical-medieval-tale-revealed-by-a-100000-dollar-camera"
+}

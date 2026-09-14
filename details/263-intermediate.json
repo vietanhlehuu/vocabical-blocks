@@ -1,0 +1,41 @@
+{
+  "title": "The global challenge of iron deficiency – and why scientists can't agree if supplements are the answer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Megan Ryan, a single mother from upstate New York, kept falling asleep during her son's naps, she assumed it was just part of motherhood. A check-up in June 2023 revealed she had iron deficiency anemia. Iron deficiency is the most common micronutrient deficiency in the world, affecting roughly one in three people, especially children and pregnant women. It can affect a baby's brain development and raise the risk of low birth weight and preterm birth. One study found that 46% of UK women had anemia at some point during pregnancy, and among first-time US blood donors, 12% of women had low iron levels compared with less than 3% of men. Scientists agree the condition is serious, but they disagree about who needs supplements. In one trial of 3,300 eight-month-old babies in Bangladesh, daily iron improved their iron levels but showed no clear benefit for development. Some studies even suggest extra iron can slow weight gain in babies or shift their gut microbiome toward harmful bacteria like E. coli. Most experts say people with symptoms should be treated quickly, but ideally through iron-rich foods such as meat, beans, nuts, and dried fruit.",
+  "sentences": [
+    "When Megan Ryan, a single mother from upstate New York, kept falling asleep during her son's naps, she assumed it was just part of motherhood.",
+    "A check-up in June 2023 revealed she had iron deficiency anemia.",
+    "Iron deficiency is the most common micronutrient deficiency in the world, affecting roughly one in three people, especially children and pregnant women.",
+    "It can affect a baby's brain development and raise the risk of low birth weight and preterm birth.",
+    "One study found that 46% of UK women had anemia at some point during pregnancy, and among first-time US blood donors, 12% of women had low iron levels compared with less than 3% of men.",
+    "Scientists agree the condition is serious, but they disagree about who needs supplements.",
+    "In one trial of 3,300 eight-month-old babies in Bangladesh, daily iron improved their iron levels but showed no clear benefit for development.",
+    "Some studies even suggest extra iron can slow weight gain in babies or shift their gut microbiome toward harmful bacteria like E. coli.",
+    "Most experts say people with symptoms should be treated quickly, but ideally through iron-rich foods such as meat, beans, nuts, and dried fruit."
+  ],
+  "questions": [
+    {
+      "question": "What did Megan Ryan have?",
+      "options": [
+        "Iron deficiency anemia",
+        "A stomach infection",
+        "A blood-clotting disorder",
+        "A vitamin C deficiency"
+      ],
+      "answer": "Iron deficiency anemia"
+    },
+    {
+      "question": "What did the Bangladesh trial of 3,300 eight-month-old babies show about daily iron supplements?",
+      "options": [
+        "They improved iron levels but showed no clear developmental benefit.",
+        "They improved development but did not change iron levels.",
+        "They caused serious illness in nearly all the babies.",
+        "They improved both iron levels and brain development clearly."
+      ],
+      "answer": "They improved iron levels but showed no clear developmental benefit."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250312-the-debate-over-when-to-take-iron-supplements"
+}

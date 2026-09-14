@@ -1,0 +1,54 @@
+{
+  "title": "A map of the ocean may be in reach",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The race to chart the entire ocean floor by 2030 is lagging. Seabed 2030, whose first publicly available map is stored at the International Hydrographic Organization's Data Centre for Digital Bathymetry (DCDB) in Boulder, Colorado, reported the map at just 24.9% complete in 2023 — a sharp slowdown after jumping from 6% to 20% between 2016 and 2021. The archive already holds over 40 compressed terabytes, fed largely by the US academic fleet of 17 research vessels, along with NOAA, the Geological Survey of Ireland and Germany's Federal Maritime and Hydrographic Agency. Hoping to close the gap, mappers have embraced crowdsourced bathymetry — a data logger on any vessel's echosounder can capture usable depths. That's especially valuable for developing island nations. In Kiribati, a Pacific nation of roughly 130,000 people across 33 coral atolls (only 20 inhabited), hydrographer Tion Uriam received two loggers for local ferries; the country's most accurate charts still date from British surveys in the 1950s and 1960s. Better maps could boost trade and tourism and help plan for tsunamis, storm surges and rising shorelines — pressing concerns in a nation where rising sea levels make the long-term future uncertain. Yet politics complicates everything. Only about a third of the IHO's 98 member states permit crowdsourcing in territorial waters — Kiribati, Samoa and the Cook Islands aren't among them. Map historian Lloyd Brown called sea charts \"the key to empire,\" and that logic persists: Niwa marine geologist Kevin Mackay recalls being told by an unnamed military to destroy scientific data because submarines like to hide in the area he mapped. Some nations also distrust that the DCDB sits in the US, though director Jennifer Jencks notes all member states endorsed it when it opened in 1990. With just over six years left, a complete map may remain out of reach for many decades.",
+  "sentences": [
+    "The race to chart the entire ocean floor by 2030 is lagging.",
+    "Seabed 2030, whose first publicly available map is stored at the International Hydrographic Organization's Data Centre for Digital Bathymetry (DCDB) in Boulder, Colorado, reported the map at just 24.9% complete in 2023 — a sharp slowdown after jumping from 6% to 20% between 2016 and 2021.",
+    "The archive already holds over 40 compressed terabytes, fed largely by the US academic fleet of 17 research vessels, along with NOAA, the Geological Survey of Ireland and Germany's Federal Maritime and Hydrographic Agency.",
+    "Hoping to close the gap, mappers have embraced crowdsourced bathymetry — a data logger on any vessel's echosounder can capture usable depths.",
+    "That's especially valuable for developing island nations.",
+    "In Kiribati, a Pacific nation of roughly 130,000 people across 33 coral atolls (only 20 inhabited), hydrographer Tion Uriam received two loggers for local ferries; the country's most accurate charts still date from British surveys in the 1950s and 1960s.",
+    "Better maps could boost trade and tourism and help plan for tsunamis, storm surges and rising shorelines — pressing concerns in a nation where rising sea levels make the long-term future uncertain.",
+    "Yet politics complicates everything.",
+    "Only about a third of the IHO's 98 member states permit crowdsourcing in territorial waters — Kiribati, Samoa and the Cook Islands aren't among them.",
+    "Map historian Lloyd Brown called sea charts \"the key to empire,\" and that logic persists: Niwa marine geologist Kevin Mackay recalls being told by an unnamed military to destroy scientific data because submarines like to hide in the area he mapped.",
+    "Some nations also distrust that the DCDB sits in the US, though director Jennifer Jencks notes all member states endorsed it when it opened in 1990.",
+    "With just over six years left, a complete map may remain out of reach for many decades."
+  ],
+  "questions": [
+    {
+      "question": "What does Seabed 2030 want to do by 2030?",
+      "options": [
+        "Map the whole seafloor",
+        "Build more research ships",
+        "Move the data centre to Kiribati",
+        "Measure the population of every island"
+      ],
+      "answer": "Map the whole seafloor"
+    },
+    {
+      "question": "Why could crowdsourcing be especially useful for Kiribati?",
+      "options": [
+        "Its best charts are old, and local boats can collect new depth data",
+        "It has the world's largest fleet of research vessels",
+        "Its waters are already fully mapped by military ships",
+        "It does not have any inhabited coral atolls"
+      ],
+      "answer": "Its best charts are old, and local boats can collect new depth data"
+    },
+    {
+      "question": "Which statement best explains why a complete ocean-floor map may remain out of reach for many decades, despite the use of crowdsourced data?",
+      "options": [
+        "Mapping has slowed, while many countries restrict data sharing and some charts remain secret",
+        "The archive has no data, and research vessels have stopped surveying the oceans",
+        "Crowdsourced measurements can only be collected in Kiribati and nowhere else",
+        "All member states reject the data centre because it is located in Boulder"
+      ],
+      "answer": "Mapping has slowed, while many countries restrict data sharing and some charts remain secret"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230929-can-a-map-of-the-ocean-floor-be-crowdsourced"
+}

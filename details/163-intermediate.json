@@ -1,0 +1,40 @@
+{
+  "title": "The mystery of why leaves change colour in the autumn",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every autumn, leaves in many parts of the world change from green to bright yellow, red, and purple. The chemistry is well understood: yellow pigments called carotenoids were always in the leaf and are simply revealed when green chlorophyll breaks down, while red and purple come from anthocyanins the leaf produces. What scientists still debate is why trees evolved these colors at all. One leading theory is photoprotection: the red pigments work like sunscreen, protecting leaves during a vulnerable stage while the tree reabsorbs nutrients. An analysis of 2,368 tree species found 290 turn red and 378 turn yellow, with red evolving independently at least 25 times and yellow 28 times — which lends support to the idea that the colors benefit the trees. Another theory says red warns leaf-eating insects like aphids, but aphids cannot see red the way humans do, so researchers question it. Some scientists think both theories could be true at once. Climate change is also making autumn colors duller and less predictable.",
+  "sentences": [
+    "Every autumn, leaves in many parts of the world change from green to bright yellow, red, and purple.",
+    "The chemistry is well understood: yellow pigments called carotenoids were always in the leaf and are simply revealed when green chlorophyll breaks down, while red and purple come from anthocyanins the leaf produces.",
+    "What scientists still debate is why trees evolved these colors at all.",
+    "One leading theory is photoprotection: the red pigments work like sunscreen, protecting leaves during a vulnerable stage while the tree reabsorbs nutrients.",
+    "An analysis of 2,368 tree species found 290 turn red and 378 turn yellow, with red evolving independently at least 25 times and yellow 28 times — which lends support to the idea that the colors benefit the trees.",
+    "Another theory says red warns leaf-eating insects like aphids, but aphids cannot see red the way humans do, so researchers question it.",
+    "Some scientists think both theories could be true at once.",
+    "Climate change is also making autumn colors duller and less predictable."
+  ],
+  "questions": [
+    {
+      "question": "Why do yellow leaves become visible in autumn?",
+      "options": [
+        "The leaf makes a new yellow pigment in autumn.",
+        "The green pigment breaks down and reveals the yellow pigment.",
+        "Sunlight changes the leaf directly from green to yellow.",
+        "Insects add yellow coloring to the leaf."
+      ],
+      "answer": "The green pigment breaks down and reveals the yellow pigment."
+    },
+    {
+      "question": "What does the photoprotection theory suggest that red pigments do while a tree reabsorbs nutrients from its leaves?",
+      "options": [
+        "They act like sunscreen and protect the leaves.",
+        "They attract aphids so the insects will leave other leaves alone.",
+        "They help the tree produce chlorophyll more quickly.",
+        "They make the leaves colder by reflecting all sunlight."
+      ],
+      "answer": "They act like sunscreen and protect the leaves."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251031-the-mystery-of-why-leaves-change-colour-in-the-autumn"
+}

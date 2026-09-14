@@ -1,0 +1,52 @@
+{
+  "title": "The Indian megacity digging a million wells",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Bangalore, India's tech capital and one of Asia's fastest-growing cities, has outgrown every river near it. The Cauvery, its lifeline, supplies 1,450 million liters a day but sits 100km (63 miles) away at its nearest point, while the city long ago outgrew the closer Arkavathi. The city's 400,000 authorized borewells tap aquifers more than 60m (200ft) down, and many run bone-dry because recharging those depths can take years. The irony is that rainfall isn't the problem — Bangalore gets 972mm (3.2ft) annually across roughly 60 rainy days. Research from the Indian Institute of Science points instead to a more than tenfold increase in paved surfaces between 1973 and 2017; with an estimated 93% of the city paved, rainwater that once soaked into aquifers now rushes off as surface run-off, flooding low-lying areas — a problem climate change is predicted to worsen. The answer being revived is strikingly old-fashioned: open \"recharge\" wells dug into shallow aquifers just 10 to 100ft (3 to 30m) down, which refill quickly with the rains. At Renuka High School, traditional diggers called mannu vaddars built such a well in 2013; it now yields the equivalent of the old 1,000-liter tanker delivery daily, refilling within two to three hours thanks to seepage from the cleaned-up Kaikondrahalli Lake. Teams of seven or eight diggers, often whole families who split profits equally, complete a 9m to 12m (30-40ft) well in about three days, earning 30,000 to 150,000 rupees ($410-$2,000) per job — roughly 1,200 rupees ($16.40) a day, more than twice the average daily wage for an urban worker in India. Vishwanath Srikantaiah of the Biome Environmental Trust estimates Bangalore already has some 10,000 open wells and calculates that reaching one million would achieve 50-60% rainwater percolation, prevent urban flooding, and yield 1,400 million liters a day from shallow aquifers — at about 1% of the cost of pumping Cauvery water up 300m (984ft). With the city's water board now mandating rainwater harvesting and groundwater recharge in every home and community, demand for the diggers' skills — including their oral knowledge of the region's aquifers — keeps growing.",
+  "sentences": [
+    "Bangalore, India's tech capital and one of Asia's fastest-growing cities, has outgrown every river near it.",
+    "The Cauvery, its lifeline, supplies 1,450 million liters a day but sits 100km (63 miles) away at its nearest point, while the city long ago outgrew the closer Arkavathi.",
+    "The city's 400,000 authorized borewells tap aquifers more than 60m (200ft) down, and many run bone-dry because recharging those depths can take years.",
+    "The irony is that rainfall isn't the problem — Bangalore gets 972mm (3.2ft) annually across roughly 60 rainy days.",
+    "Research from the Indian Institute of Science points instead to a more than tenfold increase in paved surfaces between 1973 and 2017; with an estimated 93% of the city paved, rainwater that once soaked into aquifers now rushes off as surface run-off, flooding low-lying areas — a problem climate change is predicted to worsen.",
+    "The answer being revived is strikingly old-fashioned: open \"recharge\" wells dug into shallow aquifers just 10 to 100ft (3 to 30m) down, which refill quickly with the rains.",
+    "At Renuka High School, traditional diggers called mannu vaddars built such a well in 2013; it now yields the equivalent of the old 1,000-liter tanker delivery daily, refilling within two to three hours thanks to seepage from the cleaned-up Kaikondrahalli Lake.",
+    "Teams of seven or eight diggers, often whole families who split profits equally, complete a 9m to 12m (30-40ft) well in about three days, earning 30,000 to 150,000 rupees ($410-$2,000) per job — roughly 1,200 rupees ($16.40) a day, more than twice the average daily wage for an urban worker in India.",
+    "Vishwanath Srikantaiah of the Biome Environmental Trust estimates Bangalore already has some 10,000 open wells and calculates that reaching one million would achieve 50-60% rainwater percolation, prevent urban flooding, and yield 1,400 million liters a day from shallow aquifers — at about 1% of the cost of pumping Cauvery water up 300m (984ft).",
+    "With the city's water board now mandating rainwater harvesting and groundwater recharge in every home and community, demand for the diggers' skills — including their oral knowledge of the region's aquifers — keeps growing."
+  ],
+  "questions": [
+    {
+      "question": "What gave the school water every day?",
+      "options": [
+        "The new well provided water every day.",
+        "Trucks came several times each day.",
+        "The school built a large river nearby.",
+        "Rain stopped filling the old wells."
+      ],
+      "answer": "The new well provided water every day."
+    },
+    {
+      "question": "Why does much of Bangalore's rain run off instead of sinking underground?",
+      "options": [
+        "About 93% of the city is paved, so rain cannot easily soak into the ground.",
+        "The Cauvery River is too close to the city and carries the rain away.",
+        "Deep borewells bring all the rainwater directly to the surface.",
+        "The city receives rain only during one short month each year."
+      ],
+      "answer": "About 93% of the city is paved, so rain cannot easily soak into the ground."
+    },
+    {
+      "question": "Which explanation best captures how one million shallow recharge wells could address Bangalore's water shortage and flooding while costing far less than pumping Cauvery water?",
+      "options": [
+        "They could let 50–60% of rain soak into the ground, reduce flooding, provide 1,400 million liters a day, and cost about 1% as much as pumping Cauvery water.",
+        "They could deepen the city's borewells beyond 60m, making underground water recharge within a few days.",
+        "They could replace Bangalore's rainfall with a closer supply of Cauvery water and stop all surface runoff.",
+        "They could mainly store tanker water in deep wells, so the city would no longer need rainwater harvesting."
+      ],
+      "answer": "They could let 50–60% of rain soak into the ground, reduce flooding, provide 1,400 million liters a day, and cost about 1% as much as pumping Cauvery water."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201006-india-why-bangalore-is-digging-a-million-wells"
+}

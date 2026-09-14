@@ -1,0 +1,52 @@
+{
+  "title": "The device that reverses CO2 emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Direct air capture (DAC) is an emerging technology that scrubs carbon dioxide directly from ambient air, and many climate researchers argue it may be indispensable if the world is serious about the Paris Agreement's goal of limiting warming to 1.5C by 2100. Carbon Engineering's prototype in Squamish, British Columbia will strip a single tonne of CO2 per year, while blueprints for a west Texas plant envision one million tonnes annually — a 'cookie cutter model' meant to be replicated at scale. The chemistry itself is straightforward: fans draw air across a potassium hydroxide solution, the captured carbon is converted to limestone flakes, then heated in a calciner to around 800C to release pure CO2 for storage or reuse. The scale of deployment required, however, is staggering. Ajay Gambhir of Imperial College's Grantham Institute calculates that merely keeping pace with current global emissions of 36 gigatonnes per year would mean building roughly 30,000 large-scale DAC plants — more than three for every coal-fired power station — at up to $500m apiece, a total approaching $15 trillion, plus four million tonnes of potassium hydroxide a year and about a sixth of global energy supply. Cost estimates per tonne range from $100 to $1,000, though chief executive Steve Oldham insists his company can get down to $94. Financing remains awkwardly circular: Occidental Petroleum, which has partnered with Carbon Engineering to build a full-scale DAC plant in Texas and uses 50 million tonnes of CO2 annually in enhanced oil recovery worth about $225 per tonne in tax credits — meaning the technology is bankrolled by extracting yet more oil, sequestering one tonne for every 1.5 released. Alternatives have their own limits: Climeworks' 14 units capture just 900 tonnes a year, though its Iceland facility will mineralize CO2 in basalt 500-600m underground. And researchers warn of mitigation deterrence — betting on hypothetical future removal could lock the planet into a higher-temperature pathway if scale-up falters. Hence the consensus from Gambhir and Jane Zelikova: it's a 'yes, and' situation — cut emissions aggressively now while developing DAC in parallel.",
+  "sentences": [
+    "Direct air capture (DAC) is an emerging technology that scrubs carbon dioxide directly from ambient air, and many climate researchers argue it may be indispensable if the world is serious about the Paris Agreement's goal of limiting warming to 1.5C by 2100.",
+    "Carbon Engineering's prototype in Squamish, British Columbia will strip a single tonne of CO2 per year, while blueprints for a west Texas plant envision one million tonnes annually — a 'cookie cutter model' meant to be replicated at scale.",
+    "The chemistry itself is straightforward: fans draw air across a potassium hydroxide solution, the captured carbon is converted to limestone flakes, then heated in a calciner to around 800C to release pure CO2 for storage or reuse.",
+    "The scale of deployment required, however, is staggering.",
+    "Ajay Gambhir of Imperial College's Grantham Institute calculates that merely keeping pace with current global emissions of 36 gigatonnes per year would mean building roughly 30,000 large-scale DAC plants — more than three for every coal-fired power station — at up to $500m apiece, a total approaching $15 trillion, plus four million tonnes of potassium hydroxide a year and about a sixth of global energy supply.",
+    "Cost estimates per tonne range from $100 to $1,000, though chief executive Steve Oldham insists his company can get down to $94.",
+    "Financing remains awkwardly circular: Occidental Petroleum, which has partnered with Carbon Engineering to build a full-scale DAC plant in Texas and uses 50 million tonnes of CO2 annually in enhanced oil recovery worth about $225 per tonne in tax credits — meaning the technology is bankrolled by extracting yet more oil, sequestering one tonne for every 1.5 released.",
+    "Alternatives have their own limits: Climeworks' 14 units capture just 900 tonnes a year, though its Iceland facility will mineralize CO2 in basalt 500-600m underground.",
+    "And researchers warn of mitigation deterrence — betting on hypothetical future removal could lock the planet into a higher-temperature pathway if scale-up falters.",
+    "Hence the consensus from Gambhir and Jane Zelikova: it's a 'yes, and' situation — cut emissions aggressively now while developing DAC in parallel."
+  ],
+  "questions": [
+    {
+      "question": "What is Carbon Engineering building in Squamish?",
+      "options": [
+        "A small test machine",
+        "A plant that removes one million tonnes of CO2 each year",
+        "Around 30,000 large plants",
+        "A chemical solution that absorbs CO2"
+      ],
+      "answer": "A small test machine"
+    },
+    {
+      "question": "Why do experts say the world needs both rapid emission cuts and serious development of direct air capture?",
+      "options": [
+        "Because future DAC may help limit warming, but relying on it could slow emission cuts today",
+        "Because DAC already removes enough CO2 to match current global emissions",
+        "Because rapid emission cuts make DAC unnecessary by 2100",
+        "Because experts agree that DAC is cheap and easy to build everywhere"
+      ],
+      "answer": "Because future DAC may help limit warming, but relying on it could slow emission cuts today"
+    },
+    {
+      "question": "Which statement best summarizes the advanced summary's overall conclusion about direct air capture?",
+      "options": [
+        "DAC may be indispensable, but its huge demands and risks mean emissions must be cut now while the technology develops",
+        "DAC is already large enough to replace aggressive emission cuts and other climate action",
+        "DAC should be rejected because small pilot projects can never become useful at scale",
+        "DAC will probably solve climate change once oil companies finance enough plants"
+      ],
+      "answer": "DAC may be indispensable, but its huge demands and risks mean emissions must be cut now while the technology develops"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210310-the-trillion-dollar-plan-to-capture-co2"
+}

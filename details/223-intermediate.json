@@ -1,0 +1,41 @@
+{
+  "title": "'It's insane to build the same thing and expect different results': Can LA fire-proof itself?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Six months after wildfires destroyed more than 16,000 homes and buildings in Los Angeles, residents are still deciding how to rebuild. Many people remain in hotels or with family, and rebuilding permits have come slowly — in Palisades, only 125 of 558 applications had been approved. California updated its building code in 2008 to require fire-resistant materials and defensible space around homes. But many houses in Altadena, hit by the Eaton Fire, were not covered by those rules. Cal Fire recently expanded its risk maps, adding about 500 more affected homes by late July 2025, though roughly 7,800 structures remain outside the high-risk zone. Some homeowners are interested in alternative methods like rammed earth or earthbag construction, but testing is expensive: burn tests run around $40-50k per material, and seismic testing can triple or quadruple that cost. Still, a 2022 report found wildfire-resistant construction adds just 2% to 13% to the cost of a new home. Experts like Ian Giammanco of IBHS say code-compliant homes survived at higher rates, but whole communities need protection, since a burning neighbor's house threatens the homes around it. Builders such as KB Home are starting to design fire-resilient communities.",
+  "sentences": [
+    "Six months after wildfires destroyed more than 16,000 homes and buildings in Los Angeles, residents are still deciding how to rebuild.",
+    "Many people remain in hotels or with family, and rebuilding permits have come slowly — in Palisades, only 125 of 558 applications had been approved.",
+    "California updated its building code in 2008 to require fire-resistant materials and defensible space around homes.",
+    "But many houses in Altadena, hit by the Eaton Fire, were not covered by those rules.",
+    "Cal Fire recently expanded its risk maps, adding about 500 more affected homes by late July 2025, though roughly 7,800 structures remain outside the high-risk zone.",
+    "Some homeowners are interested in alternative methods like rammed earth or earthbag construction, but testing is expensive: burn tests run around $40-50k per material, and seismic testing can triple or quadruple that cost.",
+    "Still, a 2022 report found wildfire-resistant construction adds just 2% to 13% to the cost of a new home.",
+    "Experts like Ian Giammanco of IBHS say code-compliant homes survived at higher rates, but whole communities need protection, since a burning neighbor's house threatens the homes around it.",
+    "Builders such as KB Home are starting to design fire-resilient communities."
+  ],
+  "questions": [
+    {
+      "question": "What did the wildfires burn in Los Angeles six months ago?",
+      "options": [
+        "More than 16,000 homes and buildings",
+        "About 500 homes in the high-risk zone",
+        "Only 125 homes and buildings",
+        "Around 7,800 homes and buildings"
+      ],
+      "answer": "More than 16,000 homes and buildings"
+    },
+    {
+      "question": "What did California's updated 2008 building code require around homes?",
+      "options": [
+        "Fire-resistant materials and defensible space around homes",
+        "Traditional materials and plants close to the house",
+        "Alternative building methods without safety testing",
+        "Faster permits for every rebuilding application"
+      ],
+      "answer": "Fire-resistant materials and defensible space around homes"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250626-can-la-fire-proof-itself"
+}

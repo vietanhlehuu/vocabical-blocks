@@ -1,0 +1,55 @@
+{
+  "title": "How ending mining would change the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mining underpins nearly everything modern life touches, yet its environmental and social toll is mounting. A person in a middle-income country now consumes roughly 17 tonnes of raw materials annually — twice as much as 20 years ago — while someone in a high-income country gets through 26 tonnes. When Victor Maus, of the University of Economics and Business in Vienna, mapped mines from satellite images, he found active sites covering about 100,000 sq km, larger than Austria, with unreported operations making the true figure even bigger. Imagining a sudden end to mining reveals how deep that dependence runs. Around four million formal jobs would disappear immediately, plus more than 100 million livelihoods linked to artisanal mining, hollowing out towns that grew around mines. Energy would be the first casualty: since 35% of the world still relies on coal for electricity — from 15% in Europe to 63% in China and 84% in South Africa — governments might revive rationing like the UK's 1970s three-day week, and communications would suffer as servers lost power. Sand and gravel reserves would deplete within two to three weeks (the world consumes 40-50 billion tonnes of sand yearly), stalling home construction. Copper stockpiles would dwindle in six to 10 weeks, sending prices soaring and, as in the 2010s, likely fueling theft of cables and infrastructure. At least 18 countries rely on metallic minerals and coal for more than half their exports, so entire economies — Suriname's industrial gold mining, cobalt in the Democratic Republic of Congo, Mongolia's copper exports — would be at risk; \"it would be the end of society as we recognise it today,\" says economic geologist Simon Jowitt. Oil reserves would last only months — America's strategic reserve holds 730 million barrels, enough for three at most — while synthetic fertilizers, on which an estimated 50% of food production depends, would vanish. Renewables offer little refuge: wind turbines and solar panels require mined rare earths, cobalt, nickel, and silicon, and demand is set to explode — the World Bank projects graphite, cobalt, and lithium production will be five times higher by 2050 in a sub-2C scenario. Meanwhile, abandoned mines would leach acid and heavy metals into ecosystems, potentially for centuries, with cleanup costs reaching hundreds of billions or even trillions — a burden falling hardest on tropical countries where most reported mines now sit. The scenario's real lesson may be to track material footprints alongside carbon ones.",
+  "sentences": [
+    "Mining underpins nearly everything modern life touches, yet its environmental and social toll is mounting.",
+    "A person in a middle-income country now consumes roughly 17 tonnes of raw materials annually — twice as much as 20 years ago — while someone in a high-income country gets through 26 tonnes.",
+    "When Victor Maus, of the University of Economics and Business in Vienna, mapped mines from satellite images, he found active sites covering about 100,000 sq km, larger than Austria, with unreported operations making the true figure even bigger.",
+    "Imagining a sudden end to mining reveals how deep that dependence runs.",
+    "Around four million formal jobs would disappear immediately, plus more than 100 million livelihoods linked to artisanal mining, hollowing out towns that grew around mines.",
+    "Energy would be the first casualty: since 35% of the world still relies on coal for electricity — from 15% in Europe to 63% in China and 84% in South Africa — governments might revive rationing like the UK's 1970s three-day week, and communications would suffer as servers lost power.",
+    "Sand and gravel reserves would deplete within two to three weeks (the world consumes 40-50 billion tonnes of sand yearly), stalling home construction.",
+    "Copper stockpiles would dwindle in six to 10 weeks, sending prices soaring and, as in the 2010s, likely fueling theft of cables and infrastructure.",
+    "At least 18 countries rely on metallic minerals and coal for more than half their exports, so entire economies — Suriname's industrial gold mining, cobalt in the Democratic Republic of Congo, Mongolia's copper exports — would be at risk; \"it would be the end of society as we recognise it today,\" says economic geologist Simon Jowitt.",
+    "Oil reserves would last only months — America's strategic reserve holds 730 million barrels, enough for three at most — while synthetic fertilizers, on which an estimated 50% of food production depends, would vanish.",
+    "Renewables offer little refuge: wind turbines and solar panels require mined rare earths, cobalt, nickel, and silicon, and demand is set to explode — the World Bank projects graphite, cobalt, and lithium production will be five times higher by 2050 in a sub-2C scenario.",
+    "Meanwhile, abandoned mines would leach acid and heavy metals into ecosystems, potentially for centuries, with cleanup costs reaching hundreds of billions or even trillions — a burden falling hardest on tropical countries where most reported mines now sit.",
+    "The scenario's real lesson may be to track material footprints alongside carbon ones."
+  ],
+  "questions": [
+    {
+      "question": "What would happen first if mining stopped?",
+      "options": [
+        "Four million people lose their jobs.",
+        "Coal becomes cheaper everywhere.",
+        "All food production stops immediately.",
+        "Concrete becomes easier to produce."
+      ],
+      "answer": "Four million people lose their jobs."
+    },
+    {
+      "question": "Why would renewable energy decline if mining stopped, even though it does not mainly burn coal?",
+      "options": [
+        "Renewable energy always needs more coal than other energy sources.",
+        "Wind and solar farms need large amounts of mined metals.",
+        "Hydroelectric power would stop working within a few weeks.",
+        "Renewable energy uses most of the world's concrete sand."
+      ],
+      "answer": "Wind and solar farms need large amounts of mined metals."
+    },
+    {
+      "question": "Which conclusion best captures the article's broader lesson about ending mining and trying to reduce environmental harm?",
+      "options": [
+        "Replacing fossil fuels with renewables would remove society's dependence on mined materials.",
+        "Ending mining would protect ecosystems immediately, despite the loss of energy and food supplies.",
+        "Environmental progress requires tracking material use as well as carbon, because modern systems and renewables still depend on mining.",
+        "The main environmental problem is that wealthy countries consume fewer raw materials than middle-income countries."
+      ],
+      "answer": "Environmental progress requires tracking material use as well as carbon, because modern systems and renewables still depend on mining."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220413-how-ending-mining-would-change-the-world"
+}

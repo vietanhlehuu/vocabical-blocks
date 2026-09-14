@@ -1,0 +1,56 @@
+{
+  "title": "Can you make yourself sound more attractive?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The idea of a seductive 'bedroom voice' — the French call it voix de chambre à coucher — has a real basis in science. Attractive voices trigger a 'halo effect': speakers with pleasing voices are judged competent, kind, and trustworthy, so we find them more appealing still. Melissa Barkat-Defradas, a linguistics researcher at the University of Montpellier, notes that whatever the culture, women tend to prefer men with deep voices — a preference recorded from the Amazon to Tanzania. Deep voices are associated with hunting ability, career success, and strength; voters rate deeper-voiced politicians as more serious and electable regardless of sex, and job candidates with lower pitches are more likely to be hired. Voice pitch tracks testosterone, and it's remarkably stable: a man's pitch at age seven predicts his adult pitch with high accuracy. Katarzyna Pisanski, a bioacoustician at the University of Lyon, drew on the British documentary series Seven Up!, begun in the 1960s, to confirm that pre-puberty pitch carries into adulthood. Since men's adult testosterone depends on their mothers' androgens during weeks 8-24 of pregnancy, something tied to reproductive success may be largely set before birth. Men's preferences for women are messier. High-pitched female voices were long thought to signal youth and fertility, but in a speed dating experiment on a small sample of French adults, women lowered their voices for the most popular men — apparently trying to sound serious rather than naive — and the men preferred those deeper voices anyway. Pisanski suggests this may reflect changing tastes favoring mature, ambitious, career-driven women, though Barkat-Defradas cautions the trend has only been seen among French adults so far. There are limits to faking it, though. People detect vocal deception well ('if we could go around deceiving people all the time with our voices, then the entire communication system would collapse,' Pisanski says), and 'vocal fry,' the rough sound made when young American women's pitch falls below its natural floor, doesn't appear to make them sound more intelligent — if anything it may hurt job prospects. There's also evidence it pays to be average: average voices may signal healthier immune-system genes and simply be easier to understand. The field has blind spots too: most studies involve heterosexual people, little research covers LGBT+ women, and gay men's tastes broadly resemble straight women's.",
+  "sentences": [
+    "The idea of a seductive 'bedroom voice' — the French call it voix de chambre à coucher — has a real basis in science.",
+    "Attractive voices trigger a 'halo effect': speakers with pleasing voices are judged competent, kind, and trustworthy, so we find them more appealing still.",
+    "Melissa Barkat-Defradas, a linguistics researcher at the University of Montpellier, notes that whatever the culture, women tend to prefer men with deep voices — a preference recorded from the Amazon to Tanzania.",
+    "Deep voices are associated with hunting ability, career success, and strength; voters rate deeper-voiced politicians as more serious and electable regardless of sex, and job candidates with lower pitches are more likely to be hired.",
+    "Voice pitch tracks testosterone, and it's remarkably stable: a man's pitch at age seven predicts his adult pitch with high accuracy.",
+    "Katarzyna Pisanski, a bioacoustician at the University of Lyon, drew on the British documentary series Seven Up!, begun in the 1960s, to confirm that pre-puberty pitch carries into adulthood.",
+    "Since men's adult testosterone depends on their mothers' androgens during weeks 8-24 of pregnancy, something tied to reproductive success may be largely set before birth.",
+    "Men's preferences for women are messier.",
+    "High-pitched female voices were long thought to signal youth and fertility, but in a speed dating experiment on a small sample of French adults, women lowered their voices for the most popular men — apparently trying to sound serious rather than naive — and the men preferred those deeper voices anyway.",
+    "Pisanski suggests this may reflect changing tastes favoring mature, ambitious, career-driven women, though Barkat-Defradas cautions the trend has only been seen among French adults so far.",
+    "There are limits to faking it, though.",
+    "People detect vocal deception well ('if we could go around deceiving people all the time with our voices, then the entire communication system would collapse,' Pisanski says), and 'vocal fry,' the rough sound made when young American women's pitch falls below its natural floor, doesn't appear to make them sound more intelligent — if anything it may hurt job prospects.",
+    "There's also evidence it pays to be average: average voices may signal healthier immune-system genes and simply be easier to understand.",
+    "The field has blind spots too: most studies involve heterosexual people, little research covers LGBT+ women, and gay men's tastes broadly resemble straight women's."
+  ],
+  "questions": [
+    {
+      "question": "What kind of voice do women in many countries like in men?",
+      "options": [
+        "A deep voice",
+        "A very high voice",
+        "A quiet voice",
+        "A fast voice"
+      ],
+      "answer": "A deep voice"
+    },
+    {
+      "question": "According to the summary, what usually happens to men's and women's voice pitches when they feel attracted during a date?",
+      "options": [
+        "Men lowered their pitch, while women raised theirs.",
+        "Men raised their pitch, while women lowered theirs.",
+        "Both men and women lowered their pitch.",
+        "Both men and women raised their pitch."
+      ],
+      "answer": "Men lowered their pitch, while women raised theirs."
+    },
+    {
+      "question": "What qualification did Barkat-Defradas make about the finding that men preferred women with deeper voices in the speed-dating experiment?",
+      "options": [
+        "The trend has so far been observed only among French adults.",
+        "The trend has been observed equally in every culture.",
+        "The finding applies only to women with naturally high voices.",
+        "The study proved that women's voices always become lower with age."
+      ],
+      "answer": "The trend has so far been observed only among French adults."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210428-what-is-the-worlds-sexiest-accent"
+}

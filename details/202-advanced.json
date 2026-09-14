@@ -1,0 +1,57 @@
+{
+  "title": "The world is getting hotter – this is what it is doing to our brains",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As climate change drives longer and fiercer heatwaves, scientists warn that extreme heat is reshaping how human brains function — and the consequences reach far beyond discomfort. The story begins with Jake, now 13, whose first tonic-clonic seizure struck when he was five months old on an extremely hot day. At 18 months, a genetic test led to a diagnosis of Dravet Syndrome, which affects roughly one in 15,000 children and brings seizures alongside intellectual disability, autism, ADHD, and difficulties with speech and mobility. Heat and sudden temperature shifts can set off his seizures, and hotter summers, his mother says, add to the burden of an already devastating condition. Sanjay Sisodiya, a neurologist at University College London, has traced how heat and humidity exacerbate a wide range of neurological diseases, among them epilepsy, stroke, encephalitis, multiple sclerosis, and migraine. The effects are already measurable: during the 2003 European heatwave, about 7% of excess deaths involved direct neurological problems, and similar figures emerged in the 2022 UK heatwave. Even healthy brains are affected — extreme heat impairs decision making and encourages greater risk taking, disturbs sleep, and darkens mood. People with dementia are especially exposed, partly because older bodies regulate temperature less well and cognitive impairment makes adapting harder. One study spanning 25 countries found two excess ischemic stroke deaths per 1,000 on the hottest days; geriatrician Bethan Davies estimates that, against seven million annual stroke deaths worldwide, heat may contribute over 10,000 additional stroke deaths each year — disproportionately in middle- and low-income countries. A recent systematic review linked heatwaves to a 26% rise in preterm births, though Jane Hirst of Imperial College London cautions that much remains unknown about who is most vulnerable. Rising temperatures could also make the barrier protecting the brain more permeable and stretch mosquito seasons, spreading Zika, chikungunya, and dengue. Sisodiya suspects some people carry a genetic susceptibility that only becomes apparent as environmental pressure grows, and key questions remain — whether peak temperature, heatwave length, or nighttime warmth matters most, likely differing by person and condition. Early warning systems and compensation for day laborers may help protect the vulnerable. \"The era of global warming has ended, the era of global boiling has arrived,\" warned UN Secretary-General Antonio Guterres after July 2023 was confirmed as the hottest month on record. The era of the hot brain, it seems, is just beginning.",
+  "sentences": [
+    "As climate change drives longer and fiercer heatwaves, scientists warn that extreme heat is reshaping how human brains function — and the consequences reach far beyond discomfort.",
+    "The story begins with Jake, now 13, whose first tonic-clonic seizure struck when he was five months old on an extremely hot day.",
+    "At 18 months, a genetic test led to a diagnosis of Dravet Syndrome, which affects roughly one in 15,000 children and brings seizures alongside intellectual disability, autism, ADHD, and difficulties with speech and mobility.",
+    "Heat and sudden temperature shifts can set off his seizures, and hotter summers, his mother says, add to the burden of an already devastating condition.",
+    "Sanjay Sisodiya, a neurologist at University College London, has traced how heat and humidity exacerbate a wide range of neurological diseases, among them epilepsy, stroke, encephalitis, multiple sclerosis, and migraine.",
+    "The effects are already measurable: during the 2003 European heatwave, about 7% of excess deaths involved direct neurological problems, and similar figures emerged in the 2022 UK heatwave.",
+    "Even healthy brains are affected — extreme heat impairs decision making and encourages greater risk taking, disturbs sleep, and darkens mood.",
+    "People with dementia are especially exposed, partly because older bodies regulate temperature less well and cognitive impairment makes adapting harder.",
+    "One study spanning 25 countries found two excess ischemic stroke deaths per 1,000 on the hottest days; geriatrician Bethan Davies estimates that, against seven million annual stroke deaths worldwide, heat may contribute over 10,000 additional stroke deaths each year — disproportionately in middle- and low-income countries.",
+    "A recent systematic review linked heatwaves to a 26% rise in preterm births, though Jane Hirst of Imperial College London cautions that much remains unknown about who is most vulnerable.",
+    "Rising temperatures could also make the barrier protecting the brain more permeable and stretch mosquito seasons, spreading Zika, chikungunya, and dengue.",
+    "Sisodiya suspects some people carry a genetic susceptibility that only becomes apparent as environmental pressure grows, and key questions remain — whether peak temperature, heatwave length, or nighttime warmth matters most, likely differing by person and condition.",
+    "Early warning systems and compensation for day laborers may help protect the vulnerable.",
+    "\"The era of global warming has ended, the era of global boiling has arrived,\" warned UN Secretary-General Antonio Guterres after July 2023 was confirmed as the hottest month on record.",
+    "The era of the hot brain, it seems, is just beginning."
+  ],
+  "questions": [
+    {
+      "question": "What can cause Jake's seizures?",
+      "options": [
+        "Heat",
+        "Cold weather",
+        "Loud music",
+        "Bright lights"
+      ],
+      "answer": "Heat"
+    },
+    {
+      "question": "According to the study of 25 countries, how many extra deaths from ischemic stroke occurred for every 1,000 deaths from ischemic stroke on the hottest days?",
+      "options": [
+        "Two",
+        "Seven",
+        "Ten",
+        "Twenty-six"
+      ],
+      "answer": "Two"
+    },
+    {
+      "question": "Although a systematic review linked heatwaves to a 26% rise in preterm births, what qualification did Jane Hirst make about the evidence?",
+      "options": [
+        "The increase occurs only in older mothers.",
+        "The evidence applies only to low-income countries.",
+        "Much remains unknown about who is most vulnerable.",
+        "The finding has been disproved by the 2003 heatwave."
+      ],
+      "answer": "Much remains unknown about who is most vulnerable."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250731-how-heatwaves-affect-our-brains"
+}

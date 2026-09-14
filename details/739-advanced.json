@@ -1,0 +1,53 @@
+{
+  "title": "How Africa's largest city is staying afloat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lagos, home to more than 24 million people, is both Nigeria's economic powerhouse and one of Africa's most flood-vulnerable cities. Its streets routinely flood during rainy seasons, in part because the dysfunctional disposal of the 6,000-10,000 tonnes of garbage generated daily clogs the open gutters. Although climate change is expected to bring less overall rainfall, what does fall is expected to hit harder — and rising seas compound the risk. Research led by marine physicist Svetlana Jevrejeva of the UK's National Oceanography Centre predicts 90cm of sea level rise by 2100 if warming exceeds 2C. Adaptation is taking several forms at once. In Makoko, the stilted \"Venice of Africa,\" Kunlé Adeyemi's Makoko Floating School — buoyed by recycled plastic barrels, its pyramid shape lowering its center of gravity — suffered lasting damage in a 2016 storm but inspired versions in Venice, Bruges, and now Mindelo, Cape Verde, where his firm NLÉ is building a timber floating music hub as part of its African Water Cities project. Water transport is expanding too: more than 42 ferry routes now serve 30 commercial jetties across three districts, and Uber ran a two-week Uber Boat pilot in 2019 carrying at least 35 passengers per ride on up to four daily trips, though it is still weighing whether boats make sense long term. UK estimates suggest a foot-passenger ferry emits less carbon per passenger than a bus or taxi, yet ridership remains low, halved further by pandemic social distancing. Along the coast, the \"Great Wall of Lagos\" — 100,000 five-tonne concrete blocks, 18m high, eventually stretching 8.4km by Eko Atlantic — shields reclaimed land from Atlantic swell waves, though critics warn it accelerates erosion elsewhere; proposed groynes covering up to 60km of coastline would cost $1bn (£800m). Finally, Nigeria's Flood Mobile App offers real-time forecasts from NIHSA data, though low smartphone penetration leaves rural users out. Without such changes, sea level rise this century would displace millions.",
+  "sentences": [
+    "Lagos, home to more than 24 million people, is both Nigeria's economic powerhouse and one of Africa's most flood-vulnerable cities.",
+    "Its streets routinely flood during rainy seasons, in part because the dysfunctional disposal of the 6,000-10,000 tonnes of garbage generated daily clogs the open gutters.",
+    "Although climate change is expected to bring less overall rainfall, what does fall is expected to hit harder — and rising seas compound the risk.",
+    "Research led by marine physicist Svetlana Jevrejeva of the UK's National Oceanography Centre predicts 90cm of sea level rise by 2100 if warming exceeds 2C.",
+    "Adaptation is taking several forms at once.",
+    "In Makoko, the stilted \"Venice of Africa,\" Kunlé Adeyemi's Makoko Floating School — buoyed by recycled plastic barrels, its pyramid shape lowering its center of gravity — suffered lasting damage in a 2016 storm but inspired versions in Venice, Bruges, and now Mindelo, Cape Verde, where his firm NLÉ is building a timber floating music hub as part of its African Water Cities project.",
+    "Water transport is expanding too: more than 42 ferry routes now serve 30 commercial jetties across three districts, and Uber ran a two-week Uber Boat pilot in 2019 carrying at least 35 passengers per ride on up to four daily trips, though it is still weighing whether boats make sense long term.",
+    "UK estimates suggest a foot-passenger ferry emits less carbon per passenger than a bus or taxi, yet ridership remains low, halved further by pandemic social distancing.",
+    "Along the coast, the \"Great Wall of Lagos\" — 100,000 five-tonne concrete blocks, 18m high, eventually stretching 8.4km by Eko Atlantic — shields reclaimed land from Atlantic swell waves, though critics warn it accelerates erosion elsewhere; proposed groynes covering up to 60km of coastline would cost $1bn (£800m).",
+    "Finally, Nigeria's Flood Mobile App offers real-time forecasts from NIHSA data, though low smartphone penetration leaves rural users out.",
+    "Without such changes, sea level rise this century would displace millions."
+  ],
+  "questions": [
+    {
+      "question": "How many people live in Lagos?",
+      "options": [
+        "More than 24 million",
+        "About 2 million",
+        "About 600,000",
+        "Less than 100,000"
+      ],
+      "answer": "More than 24 million"
+    },
+    {
+      "question": "Why do Lagos streets often flood during heavy rain?",
+      "options": [
+        "Because the sea has already risen by 90cm",
+        "Because garbage clogs the city's open gutters",
+        "Because ferry routes block the streets",
+        "Because the city receives less rain overall"
+      ],
+      "answer": "Because garbage clogs the city's open gutters"
+    },
+    {
+      "question": "Which statement best captures both the breadth and the limitations of Lagos's responses to flooding and rising seas?",
+      "options": [
+        "Lagos is relying only on the Great Wall to solve its flood problems",
+        "Lagos is using several forms of adaptation, but they involve limits or trade-offs, including erosion risks, low ferry use, and rural exclusion from app forecasts",
+        "Because climate change may reduce total rainfall, Lagos no longer faces a serious flood risk",
+        "All of Lagos's adaptation projects have already protected every resident from flooding"
+      ],
+      "answer": "Lagos is using several forms of adaptation, but they involve limits or trade-offs, including erosion risks, low ferry use, and rural exclusion from app forecasts"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210121-lagos-nigeria-how-africas-largest-city-is-staying-afloat"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Is it possible to build wildlife-friendly windfarms?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind farms occupy an awkward spot in the green-energy story: the same turbines that help cut carbon emissions can also kill birds and bats and reshape entire ecosystems. In Souris, Prince Edward Island, the PEI Energy Corporation wants to add seven turbines to the existing 10, with towers reaching 175 meters compared with the region's 125-150m machines. Fred Cheverie, watershed coordinator for the local PEI Wildlife Federation, opposes the site because it borders wetlands used by nesting birds — including 52 vulnerable species and four endangered ones that pass through — and near bat habitat still recovering from white nose syndrome. He fears access roads will fragment the wetlands, which also store carbon. The stakes reach beyond one island. A 2013 study projected that Canadian wind expansion over 10-15 years could kill roughly 233,000 birds annually and displace 57,000 pairs; another study put US turbine deaths at 140,000 to 328,000 birds per year, though power lines kill far more — 12 to 64 million by 2014 data. Ecologist Maria Thaker's work in India's Western Ghats showed the effects ripple outward: predatory birds were nearly four times scarcer near turbines, so lizards multiplied without their usual predators, shifting the food chain. Jim Murphy of the National Wildlife Federation argues good siting matters most, along with following Endangered Species Act rules and tools like IdentiFlight. The camera robot detected 96% of the bird flights human observers saw, and spotted 5.62 times more besides, misclassifying just nine of 149 eagles (a 6% false negative rate). Ultrasonic acoustic deterrents, UV light, and even purple paint may keep bats away, but all need further testing, and as Murphy puts it, \"the problem is far from solved.\" Offshore farms bring similar siting challenges, warns researcher Lena Bergstrom. Yet Murphy insists wind remains essential, since climate change itself is the biggest current threat to wildlife — careful planning just has to cost fewer animal lives.",
+  "sentences": [
+    "Wind farms occupy an awkward spot in the green-energy story: the same turbines that help cut carbon emissions can also kill birds and bats and reshape entire ecosystems.",
+    "In Souris, Prince Edward Island, the PEI Energy Corporation wants to add seven turbines to the existing 10, with towers reaching 175 meters compared with the region's 125-150m machines.",
+    "Fred Cheverie, watershed coordinator for the local PEI Wildlife Federation, opposes the site because it borders wetlands used by nesting birds — including 52 vulnerable species and four endangered ones that pass through — and near bat habitat still recovering from white nose syndrome.",
+    "He fears access roads will fragment the wetlands, which also store carbon.",
+    "The stakes reach beyond one island.",
+    "A 2013 study projected that Canadian wind expansion over 10-15 years could kill roughly 233,000 birds annually and displace 57,000 pairs; another study put US turbine deaths at 140,000 to 328,000 birds per year, though power lines kill far more — 12 to 64 million by 2014 data.",
+    "Ecologist Maria Thaker's work in India's Western Ghats showed the effects ripple outward: predatory birds were nearly four times scarcer near turbines, so lizards multiplied without their usual predators, shifting the food chain.",
+    "Jim Murphy of the National Wildlife Federation argues good siting matters most, along with following Endangered Species Act rules and tools like IdentiFlight.",
+    "The camera robot detected 96% of the bird flights human observers saw, and spotted 5.62 times more besides, misclassifying just nine of 149 eagles (a 6% false negative rate).",
+    "Ultrasonic acoustic deterrents, UV light, and even purple paint may keep bats away, but all need further testing, and as Murphy puts it, \"the problem is far from solved.\"",
+    "Offshore farms bring similar siting challenges, warns researcher Lena Bergstrom.",
+    "Yet Murphy insists wind remains essential, since climate change itself is the biggest current threat to wildlife — careful planning just has to cost fewer animal lives."
+  ],
+  "questions": [
+    {
+      "question": "How many new wind turbines does the company plan to add in Souris?",
+      "options": [
+        "Seven",
+        "Ten",
+        "Fifteen",
+        "Twenty-five"
+      ],
+      "answer": "Seven"
+    },
+    {
+      "question": "Why is Fred Cheverie worried about the proposed wind turbines in Souris?",
+      "options": [
+        "The site is near wetlands where many vulnerable and endangered birds pass through.",
+        "The new turbines would be too short to produce enough energy.",
+        "The site is far from all places where birds and bats live.",
+        "The company plans to remove all existing turbines from the area."
+      ],
+      "answer": "The site is near wetlands where many vulnerable and endangered birds pass through."
+    },
+    {
+      "question": "Which statement best expresses Jim Murphy's position on wind power and wildlife protection?",
+      "options": [
+        "Wind power remains essential because climate change is a major threat, but careful siting and safeguards should reduce the loss of animal lives.",
+        "Wind power should stop completely because turbines are more harmful to wildlife than climate change.",
+        "Wind power can expand anywhere as long as camera robots are used to detect birds.",
+        "Wildlife protection requires avoiding all renewable energy projects, including offshore wind farms."
+      ],
+      "answer": "Wind power remains essential because climate change is a major threat, but careful siting and safeguards should reduce the loss of animal lives."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200302-how-do-wind-farms-affect-bats-birds-and-other-wildlife"
+}

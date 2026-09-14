@@ -1,0 +1,55 @@
+{
+  "title": "How long can you survive without water?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2016, Chaz Powell, an expedition guide from Shropshire in the UK, was two months into a solo walk along the Zambezi River when he became stranded without water in the gorges near Victoria Falls, where temperatures hit 50C (122F). His ordeal shows what dehydration actually does to the body. Water makes up roughly 60–70% of the human body, and thirst begins once we lose just 2% of our body weight. As losses mount, blood thickens, heart rate climbs, and at 4% blood pressure can drop enough to cause fainting; around 7%, organs start to fail as the body cuts blood flow to the kidneys and gut. Yet tolerance varies enormously: marathon runner Alberto Salazar lost 8% of his body weight during the 1984 Olympic Marathon in the Los Angeles heat and recovered quickly with medical care. Powell, with no such support, drank his own urine — risky, since dehydrated urine becomes concentrated like seawater, according to professor Dileep Lobo — before deciding he'd rather risk falling down the cliff than wait four hours for a helicopter. He fell 15ft (4.5m), fainted on a ledge, and kept going until he reached the river. Emergency medical trainee doctor Natalie Cookson notes his recovery worked because dehydration is reversible: shade slowed fluid loss, and drinking water restored what he'd lost. Had he not rehydrated, kidney damage such as acute tubular necrosis could have followed. Exactly how long anyone can survive remains debated. In 1944, two scientists went three and four days without water on a dry diet; the record case is Andreas Mihavecz, an 18-year-old Austrian bricklayer left in a cell for 18 days in 1979. The stakes are broader than one adventure: about four billion people face severe water scarcity at least one month a year, and some estimates suggest two-thirds of the world's population could face shortages by 2025. Powell completed his walk in 137 days.",
+  "sentences": [
+    "In 2016, Chaz Powell, an expedition guide from Shropshire in the UK, was two months into a solo walk along the Zambezi River when he became stranded without water in the gorges near Victoria Falls, where temperatures hit 50C (122F).",
+    "His ordeal shows what dehydration actually does to the body.",
+    "Water makes up roughly 60–70% of the human body, and thirst begins once we lose just 2% of our body weight.",
+    "As losses mount, blood thickens, heart rate climbs, and at 4% blood pressure can drop enough to cause fainting; around 7%, organs start to fail as the body cuts blood flow to the kidneys and gut.",
+    "Yet tolerance varies enormously: marathon runner Alberto Salazar lost 8% of his body weight during the 1984 Olympic Marathon in the Los Angeles heat and recovered quickly with medical care.",
+    "Powell, with no such support, drank his own urine — risky, since dehydrated urine becomes concentrated like seawater, according to professor Dileep Lobo — before deciding he'd rather risk falling down the cliff than wait four hours for a helicopter.",
+    "He fell 15ft (4.5m), fainted on a ledge, and kept going until he reached the river.",
+    "Emergency medical trainee doctor Natalie Cookson notes his recovery worked because dehydration is reversible: shade slowed fluid loss, and drinking water restored what he'd lost.",
+    "Had he not rehydrated, kidney damage such as acute tubular necrosis could have followed.",
+    "Exactly how long anyone can survive remains debated.",
+    "In 1944, two scientists went three and four days without water on a dry diet; the record case is Andreas Mihavecz, an 18-year-old Austrian bricklayer left in a cell for 18 days in 1979.",
+    "The stakes are broader than one adventure: about four billion people face severe water scarcity at least one month a year, and some estimates suggest two-thirds of the world's population could face shortages by 2025.",
+    "Powell completed his walk in 137 days."
+  ],
+  "questions": [
+    {
+      "question": "What happened after Powell reached the water and drank?",
+      "options": [
+        "He became okay again.",
+        "A helicopter arrived immediately.",
+        "He stopped the walk after one day.",
+        "He returned to the UK by boat."
+      ],
+      "answer": "He became okay again."
+    },
+    {
+      "question": "Why did Powell decide to climb down the cliff instead of waiting for the helicopter?",
+      "options": [
+        "The helicopter was expected to take four hours, and he was desperate for water.",
+        "The rescuers told him that the helicopter could not fly over the river.",
+        "He wanted to finish the walk before the hottest part of the day.",
+        "He had already found enough water in a hole at the top of the cliff."
+      ],
+      "answer": "The helicopter was expected to take four hours, and he was desperate for water."
+    },
+    {
+      "question": "Which statement best explains why Powell recovered after reaching the river, despite having no medical support during the ordeal?",
+      "options": [
+        "Dehydration is reversible: shade slowed fluid loss, and drinking water replaced what he had lost.",
+        "The extreme heat had ended before he reached the river, so his body recovered without water.",
+        "His concentrated urine provided all the fluids his body needed until rescuers arrived.",
+        "The fall increased blood flow to his kidneys and prevented serious dehydration."
+      ],
+      "answer": "Dehydration is reversible: shade slowed fluid loss, and drinking water replaced what he had lost."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201016-why-we-cant-survive-without-water"
+}

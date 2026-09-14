@@ -1,0 +1,54 @@
+{
+  "title": "How sea otters can fight climate change",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hunted to roughly 2,000 animals by the fur traders of the 1700s and 1800s, sea otters have been slowly recovering — yet some 2,500 miles (4,000km) of their historic range, which once stretched from Baja California to Russia and Japan, remain empty. Their absence revealed just how much they matter. Diving in Alaska's Aleutian Islands in the 1970s, marine ecologist James Estes found that kelp forests without otters essentially become underwater deserts, because nothing checks the sea urchins that clear-cut kelp — urchins that even linger as dormant \"zombie urchins,\" waiting to eat new sprouts. With otters present, kelp thrives, and so does everything that lives in it. That matters for climate because kelp can grow up to 60cm (24 inches) a day, pulling carbon from the atmosphere faster than slower-growing plants; when dead fronds sink to the seafloor, marine biologist Heidi Pearson notes their carbon might stay locked in sediments for millennia. A 2012 study co-authored by Estes estimated that otters across 51,551 square kilometers (19,900 square miles) between the Aleutians and Vancouver Island could store 4.4 to 8.7 million metric tons of carbon — more than a million passenger cars emit in a year. Even if just 1% of that kelp reaches the deep sea, it offsets 100,000 combustion-powered cars. Seagrass helps too: in Elkhorn Slough, where nutrient pollution had nearly wiped out eelgrass by the early 1980s, otter-driven crab declines let slugs and snails scrape off algae, and eelgrass has since expanded more than sixfold. There are caveats. How much kelp carbon actually gets sequestered remains unknown — buoyant gas-filled floats mean dead kelp can travel and circulate on the surface for 1,000km (620 miles). And otters aren't welcome everywhere: their appetites cut into commercial and Indigenous shellfish fisheries, though a 2020 study found the overall benefits outweigh those losses, and researchers have floated paying fishers with carbon-offset money. Estes' paper valued otter presence at up to $408 million (£296 million), based on 2012 carbon prices of $47 (£36) per ton; with prices recently exceeding €60 (£51/$71), that figure would be higher today.",
+  "sentences": [
+    "Hunted to roughly 2,000 animals by the fur traders of the 1700s and 1800s, sea otters have been slowly recovering — yet some 2,500 miles (4,000km) of their historic range, which once stretched from Baja California to Russia and Japan, remain empty.",
+    "Their absence revealed just how much they matter.",
+    "Diving in Alaska's Aleutian Islands in the 1970s, marine ecologist James Estes found that kelp forests without otters essentially become underwater deserts, because nothing checks the sea urchins that clear-cut kelp — urchins that even linger as dormant \"zombie urchins,\" waiting to eat new sprouts.",
+    "With otters present, kelp thrives, and so does everything that lives in it.",
+    "That matters for climate because kelp can grow up to 60cm (24 inches) a day, pulling carbon from the atmosphere faster than slower-growing plants; when dead fronds sink to the seafloor, marine biologist Heidi Pearson notes their carbon might stay locked in sediments for millennia.",
+    "A 2012 study co-authored by Estes estimated that otters across 51,551 square kilometers (19,900 square miles) between the Aleutians and Vancouver Island could store 4.4 to 8.7 million metric tons of carbon — more than a million passenger cars emit in a year.",
+    "Even if just 1% of that kelp reaches the deep sea, it offsets 100,000 combustion-powered cars.",
+    "Seagrass helps too: in Elkhorn Slough, where nutrient pollution had nearly wiped out eelgrass by the early 1980s, otter-driven crab declines let slugs and snails scrape off algae, and eelgrass has since expanded more than sixfold.",
+    "There are caveats.",
+    "How much kelp carbon actually gets sequestered remains unknown — buoyant gas-filled floats mean dead kelp can travel and circulate on the surface for 1,000km (620 miles).",
+    "And otters aren't welcome everywhere: their appetites cut into commercial and Indigenous shellfish fisheries, though a 2020 study found the overall benefits outweigh those losses, and researchers have floated paying fishers with carbon-offset money.",
+    "Estes' paper valued otter presence at up to $408 million (£296 million), based on 2012 carbon prices of $47 (£36) per ton; with prices recently exceeding €60 (£51/$71), that figure would be higher today."
+  ],
+  "questions": [
+    {
+      "question": "What animal did people hunt for its fur?",
+      "options": [
+        "Sea otters",
+        "Sea urchins",
+        "Eelgrass",
+        "Passenger cars"
+      ],
+      "answer": "Sea otters"
+    },
+    {
+      "question": "Why are sea otters called a \"keystone\" species?",
+      "options": [
+        "They eat sea urchins that would otherwise destroy kelp forests.",
+        "They grow kelp as fast as 60 centimeters every day.",
+        "They travel across the entire historic coastline each year.",
+        "They protect commercial and Indigenous fisheries from all losses."
+      ],
+      "answer": "They eat sea urchins that would otherwise destroy kelp forests."
+    },
+    {
+      "question": "Which statement best explains both the climate benefit of sea otters and an important uncertainty about that benefit?",
+      "options": [
+        "Otters help kelp store atmospheric carbon, but the amount ultimately sequestered is uncertain because dead kelp can drift and circulate far across the surface.",
+        "Otters prevent all kelp from reaching the ocean floor, so their climate benefit is certain but very small.",
+        "Otters store carbon directly in their bodies, although scientists have not yet measured how quickly kelp grows.",
+        "Otters increase kelp and therefore eliminate the need to consider any effects on commercial or Indigenous fisheries."
+      ],
+      "answer": "Otters help kelp store atmospheric carbon, but the amount ultimately sequestered is uncertain because dead kelp can drift and circulate far across the surface."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210914-how-sea-otters-help-fight-climate-change"
+}

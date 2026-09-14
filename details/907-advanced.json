@@ -1,0 +1,54 @@
+{
+  "title": "The quest to map the mysteries of the ocean floor",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We often hear that we know the surface of Mars better than our own seabed, and the claim isn't far off: only 15% of Earth's ocean floor has been mapped. What lies down there matters enormously, though — underwater terrain steers currents and weather, supports fisheries that feed millions, carries Internet cables, and shields coasts from hurricanes and tsunamis. Serious charting began at the turn of the 20th Century, when Prince Albert I of Monaco commissioned four research yachts to survey the Mediterranean. That effort eventually grew into Gebco, whose Seabed 2030 project, launched with the Nippon Foundation, aims to map the entire seafloor by 2030. Modern multibeam sonar sweeps sound waves in a fan beneath a ship's hull, letting one vessel cover thousands of square kilometers per expedition; Vicki Ferrini, chair of Gebco's subcommittee for undersea mapping, compares it to mowing a lawn with a riding mower rather than a push mower. Even so, continent-sized stretches of ocean see almost no ship traffic, so Gebco is crowdsourcing data from cargo ships, fishing boats, and pleasure craft. Where ships fall short, autonomous underwater vehicles step in: after Flight MH370 vanished in 2014, investigators had to do basic mapping of the search area first, then sent fleets of AUVs into Indian Ocean water too deep and turbulent for towed sonar. A finished map cuts both ways. De Beers has partnered with Namibia's government for over 20 years to mine diamonds offshore, and prospectors are eyeing rare earths, oil, and hydrothermal vents. Commercial deep sea mining is brand new, its environmental impact yet unknown; scientists predict habitat degradation, toxic sediment plumes, undersea noise, and even species extinctions, though De Beers says it avoids areas with high diversity of marine life and that recovery \"occurs naturally over a period of time.\" International maritime law restricts mining more than 200 miles offshore, and Article 76 of the United Nations Convention for the Law of the Sea requires that revenue from such ventures be shared. Rear Admiral Shepard Smith calls a high-resolution map \"an investment in responsible management of the seabed\" — but whether it ends up serving conservation or exploitation remains an open question.",
+  "sentences": [
+    "We often hear that we know the surface of Mars better than our own seabed, and the claim isn't far off: only 15% of Earth's ocean floor has been mapped.",
+    "What lies down there matters enormously, though — underwater terrain steers currents and weather, supports fisheries that feed millions, carries Internet cables, and shields coasts from hurricanes and tsunamis.",
+    "Serious charting began at the turn of the 20th Century, when Prince Albert I of Monaco commissioned four research yachts to survey the Mediterranean.",
+    "That effort eventually grew into Gebco, whose Seabed 2030 project, launched with the Nippon Foundation, aims to map the entire seafloor by 2030.",
+    "Modern multibeam sonar sweeps sound waves in a fan beneath a ship's hull, letting one vessel cover thousands of square kilometers per expedition; Vicki Ferrini, chair of Gebco's subcommittee for undersea mapping, compares it to mowing a lawn with a riding mower rather than a push mower.",
+    "Even so, continent-sized stretches of ocean see almost no ship traffic, so Gebco is crowdsourcing data from cargo ships, fishing boats, and pleasure craft.",
+    "Where ships fall short, autonomous underwater vehicles step in: after Flight MH370 vanished in 2014, investigators had to do basic mapping of the search area first, then sent fleets of AUVs into Indian Ocean water too deep and turbulent for towed sonar.",
+    "A finished map cuts both ways.",
+    "De Beers has partnered with Namibia's government for over 20 years to mine diamonds offshore, and prospectors are eyeing rare earths, oil, and hydrothermal vents.",
+    "Commercial deep sea mining is brand new, its environmental impact yet unknown; scientists predict habitat degradation, toxic sediment plumes, undersea noise, and even species extinctions, though De Beers says it avoids areas with high diversity of marine life and that recovery \"occurs naturally over a period of time.\"",
+    "International maritime law restricts mining more than 200 miles offshore, and Article 76 of the United Nations Convention for the Law of the Sea requires that revenue from such ventures be shared.",
+    "Rear Admiral Shepard Smith calls a high-resolution map \"an investment in responsible management of the seabed\" — but whether it ends up serving conservation or exploitation remains an open question."
+  ],
+  "questions": [
+    {
+      "question": "How much of the ocean floor has been mapped?",
+      "options": [
+        "15%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": "15%"
+    },
+    {
+      "question": "Why were autonomous underwater vehicles needed during the search for Flight MH370?",
+      "options": [
+        "The Indian Ocean was too deep and its currents too strong for towed sonar equipment.",
+        "The search area was too shallow for ships to collect sonar data.",
+        "Cargo boats and fishing vessels refused to share their mapping data.",
+        "Scientists wanted to map the surface of Mars before searching the ocean."
+      ],
+      "answer": "The Indian Ocean was too deep and its currents too strong for towed sonar equipment."
+    },
+    {
+      "question": "Why does the article say that a completed seafloor map could serve conservation or exploitation?",
+      "options": [
+        "It could improve responsible management of the seabed, but also help companies locate resources whose extraction may damage marine life.",
+        "It would stop all mining more than 200 miles offshore while making ocean research unnecessary.",
+        "It would prove that deep-sea mining is safe because damaged habitats always recover naturally.",
+        "It could replace international maritime law by giving private companies control of the entire seafloor."
+      ],
+      "answer": "It could improve responsible management of the seabed, but also help companies locate resources whose extraction may damage marine life."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180404-the-quest-to-map-the-mysteries-of-the-ocean-floor"
+}

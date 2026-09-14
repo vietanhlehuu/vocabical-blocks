@@ -1,0 +1,53 @@
+{
+  "title": "How do the microplastics in our bodies affect our health?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The story begins, oddly enough, in a wheat field in Hertfordshire, where the world's longest running agricultural experiments have been bottling soil samples since 1843. Those archived bottles now hold a record of when the plastic era began, with levels jumping from the 1960s onward. Today, humans ingest and inhale more microplastics than at any time in recorded history — a 2024 study found consumption has increased sixfold since 1990, despite earlier estimates like the famous 52,000-particles-per-year figure being challenged. Because 'microplastic' covers enormous variety (a single liter of bottled water can contain up to 240,000 particles across at least seven plastic categories), pinning down health effects is fiendishly difficult. In early 2025, Stephanie Wright's team at Imperial College London ran the first human challenge trial with plastic: eight volunteers drank fluids exposed to realistic scenarios like microwaving in plastic, while their blood was tracked over 10 hours. Results are pending. More alarming still, Italian researchers linked microplastics in carotid artery plaques to a 4.5-fold higher risk of stroke, heart attack, or sudden death within three years, and Matthew Campen's team found up to 10 times more plastic in the brains of people who'd had dementia. Yet neither group claims direct causation. Fay Couceiro puts it plainly: microplastics aren't asbestos — they don't immediately cause specific harm, but they may damage cells and compound other illnesses. Researchers like Raffaele Marfella are hunting toxicity thresholds using lab-grown blood vessels, though preliminary data suggesting inflammatory changes at chronic doses of 10-100 micrograms per kilogram of body weight come only from mice. Others, including Couceiro, study vulnerable groups such as asthma patients, hoping eventually to press manufacturers toward safer materials.",
+  "sentences": [
+    "The story begins, oddly enough, in a wheat field in Hertfordshire, where the world's longest running agricultural experiments have been bottling soil samples since 1843.",
+    "Those archived bottles now hold a record of when the plastic era began, with levels jumping from the 1960s onward.",
+    "Today, humans ingest and inhale more microplastics than at any time in recorded history — a 2024 study found consumption has increased sixfold since 1990, despite earlier estimates like the famous 52,000-particles-per-year figure being challenged.",
+    "Because 'microplastic' covers enormous variety (a single liter of bottled water can contain up to 240,000 particles across at least seven plastic categories), pinning down health effects is fiendishly difficult.",
+    "In early 2025, Stephanie Wright's team at Imperial College London ran the first human challenge trial with plastic: eight volunteers drank fluids exposed to realistic scenarios like microwaving in plastic, while their blood was tracked over 10 hours.",
+    "Results are pending.",
+    "More alarming still, Italian researchers linked microplastics in carotid artery plaques to a 4.5-fold higher risk of stroke, heart attack, or sudden death within three years, and Matthew Campen's team found up to 10 times more plastic in the brains of people who'd had dementia.",
+    "Yet neither group claims direct causation.",
+    "Fay Couceiro puts it plainly: microplastics aren't asbestos — they don't immediately cause specific harm, but they may damage cells and compound other illnesses.",
+    "Researchers like Raffaele Marfella are hunting toxicity thresholds using lab-grown blood vessels, though preliminary data suggesting inflammatory changes at chronic doses of 10-100 micrograms per kilogram of body weight come only from mice.",
+    "Others, including Couceiro, study vulnerable groups such as asthma patients, hoping eventually to press manufacturers toward safer materials."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in the brains of people with dementia?",
+      "options": [
+        "Up to 10 times more plastic in their brains",
+        "No plastic at all in their brains",
+        "Less plastic than in their bones",
+        "Plastic only in the blood around their brains"
+      ],
+      "answer": "Up to 10 times more plastic in their brains"
+    },
+    {
+      "question": "According to the Italian study, what was associated with having microplastics in the neck arteries?",
+      "options": [
+        "A 4.5-fold greater risk of stroke, heart attack, or sudden death over three years",
+        "A sixfold lower risk of all diseases over ten years",
+        "A 10-fold greater chance of developing dementia within one year",
+        "No increased risk of serious health problems"
+      ],
+      "answer": "A 4.5-fold greater risk of stroke, heart attack, or sudden death over three years"
+    },
+    {
+      "question": "Which statement best captures the researchers' cautious conclusion about microplastics and disease?",
+      "options": [
+        "Microplastics may damage cells and add to other illnesses, but current findings do not prove that they directly cause specific diseases.",
+        "Microplastics immediately cause one clearly identified disease in every exposed person.",
+        "Microplastics are harmless because no study has found them inside the human body.",
+        "Only mouse experiments have found any possible health effects, so human studies are unnecessary."
+      ],
+      "answer": "Microplastics may damage cells and add to other illnesses, but current findings do not prove that they directly cause specific diseases."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250723-how-do-the-microplastics-in-our-bodies-affect-our-health"
+}

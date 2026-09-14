@@ -1,0 +1,56 @@
+{
+  "title": "What if cosmonauts were the first to walk on the Moon?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The popular story says America won the Cold War race to the Moon, but the Soviet Union actually got there first — with robots. The probe Luna 9 made the first controlled soft landing on the lunar surface, coming down in the Ocean of Storms on 3 February 1966. Its designers broadcast the pictures on a frequency anyone could pick up, apparently quite deliberately; England's Jodrell Bank radio telescope received them and relayed them around the world. Sir Bernard Lovell, the observatory's director, called it \"an historic moment\" and the final achievement needed for a crewed landing. Beyond the nine images it returned, Luna 9 settled a worry that haunted planners on both sides of the Iron Curtain: fears that deep lunar dust might behave like quicksand and swallow any lander. The probe proved the ground was solid, letting both programs move ahead. The Soviet plan for a crewed landing resembled Apollo in outline, but with a twist — one of a two-man crew would spacewalk to the lander and descend alone. Alexei Leonov, the obvious choice, trained in the LK-3 lander and would have had even less time than Neil Armstrong to find a spot to touch down. Paradoxically, the Soviet design built in safeguards Apollo lacked: a backup engine, an unmanned lander sent ahead, and a robotic rover to act as a beacon in an emergency. What undid the effort was the N1 rocket. Standing 105m (346ft), close to the height of the Saturn 5, with 30 engines in its first stage alone, it was completed in a rush after chief designer Sergei Korolev's death, and its engines were never fully tested on the ground. All four launches between 1969 and 1972 failed — one collapsed back onto the pad in a fireball. The crewed program was canceled in 1974, but Soviet robots kept working: Lunokhod 1 reached the Moon in 1970, and in January 1973 a second rover began a four-month mission there. Curator Doug Millard notes that even a Leonov landing wouldn't have silenced the conspiracy theorists, since a flag planted on the Moon never stops wobbling.",
+  "sentences": [
+    "The popular story says America won the Cold War race to the Moon, but the Soviet Union actually got there first — with robots.",
+    "The probe Luna 9 made the first controlled soft landing on the lunar surface, coming down in the Ocean of Storms on 3 February 1966.",
+    "Its designers broadcast the pictures on a frequency anyone could pick up, apparently quite deliberately; England's Jodrell Bank radio telescope received them and relayed them around the world.",
+    "Sir Bernard Lovell, the observatory's director, called it \"an historic moment\" and the final achievement needed for a crewed landing.",
+    "Beyond the nine images it returned, Luna 9 settled a worry that haunted planners on both sides of the Iron Curtain: fears that deep lunar dust might behave like quicksand and swallow any lander.",
+    "The probe proved the ground was solid, letting both programs move ahead.",
+    "The Soviet plan for a crewed landing resembled Apollo in outline, but with a twist — one of a two-man crew would spacewalk to the lander and descend alone.",
+    "Alexei Leonov, the obvious choice, trained in the LK-3 lander and would have had even less time than Neil Armstrong to find a spot to touch down.",
+    "Paradoxically, the Soviet design built in safeguards Apollo lacked: a backup engine, an unmanned lander sent ahead, and a robotic rover to act as a beacon in an emergency.",
+    "What undid the effort was the N1 rocket.",
+    "Standing 105m (346ft), close to the height of the Saturn 5, with 30 engines in its first stage alone, it was completed in a rush after chief designer Sergei Korolev's death, and its engines were never fully tested on the ground.",
+    "All four launches between 1969 and 1972 failed — one collapsed back onto the pad in a fireball.",
+    "The crewed program was canceled in 1974, but Soviet robots kept working: Lunokhod 1 reached the Moon in 1970, and in January 1973 a second rover began a four-month mission there.",
+    "Curator Doug Millard notes that even a Leonov landing wouldn't have silenced the conspiracy theorists, since a flag planted on the Moon never stops wobbling."
+  ],
+  "questions": [
+    {
+      "question": "What was Luna 9?",
+      "options": [
+        "A Soviet robot craft that landed on the Moon",
+        "An American rocket that carried astronauts to the Moon",
+        "A Soviet astronaut who trained to walk on the Moon",
+        "A robot car that explored Mars"
+      ],
+      "answer": "A Soviet robot craft that landed on the Moon"
+    },
+    {
+      "question": "What happened because Luna 9 sent its pictures on a radio frequency that anyone could receive?",
+      "options": [
+        "England's Jodrell Bank telescope received the images and shared them around the world",
+        "The Soviet Union stopped sending any more signals from the Moon",
+        "American astronauts used the pictures to land on the Moon in 1966",
+        "The images could be received only by Soviet scientists"
+      ],
+      "answer": "England's Jodrell Bank telescope received the images and shared them around the world"
+    },
+    {
+      "question": "Which explanation best accounts for why the Soviet Union reached the Moon with robots first but failed to land cosmonauts there before America?",
+      "options": [
+        "The Soviet crewed plan had no safety features, so it was abandoned immediately",
+        "The N1 rocket was rushed after Korolev's death, its engines were not fully ground-tested, and all four launches failed",
+        "Luna 9's landing showed that the Moon's surface was too soft for any crewed mission",
+        "The Soviet Union chose to stop exploring the Moon after its robots stopped working"
+      ],
+      "answer": "The N1 rocket was rushed after Korolev's death, its engines were not fully ground-tested, and all four launches failed"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160212-how-the-soviets-beat-america-to-the-moon"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "The epic hunt for a planet just like Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On October 6, 1995, Swiss astronomers Michel Mayor and Didier Queloz announced the first planet found orbiting a star like our Sun. The star, 51 Pegasi, sits about 50 light years away. Its planet, 51 Pegasi b, was a surprise: a gas giant at least half of Jupiter's mass that circled its star in just over four days, with temperatures above 1,000C (1,830F). Scientists later called this new kind of world a \"hot Jupiter\". The discovery won Mayor and Queloz the 2019 Nobel Prize and started a revolution. Today, more than 6,000 exoplanets and candidates have been cataloged. Most were found with the transit method, which watches a star dim as a planet passes in front of it. Still, no planetary system truly resembles our own. Exoplanet hunters Christopher Watson and Annelies Mortier believe new instruments, like Harps3 on La Palma, could find an Earth twin within about ten years of data.",
+  "sentences": [
+    "On October 6, 1995, Swiss astronomers Michel Mayor and Didier Queloz announced the first planet found orbiting a star like our Sun.",
+    "The star, 51 Pegasi, sits about 50 light years away.",
+    "Its planet, 51 Pegasi b, was a surprise: a gas giant at least half of Jupiter's mass that circled its star in just over four days, with temperatures above 1,000C (1,830F).",
+    "Scientists later called this new kind of world a \"hot Jupiter\".",
+    "The discovery won Mayor and Queloz the 2019 Nobel Prize and started a revolution.",
+    "Today, more than 6,000 exoplanets and candidates have been cataloged.",
+    "Most were found with the transit method, which watches a star dim as a planet passes in front of it.",
+    "Still, no planetary system truly resembles our own.",
+    "Exoplanet hunters Christopher Watson and Annelies Mortier believe new instruments, like Harps3 on La Palma, could find an Earth twin within about ten years of data."
+  ],
+  "questions": [
+    {
+      "question": "What is 51 Pegasi b?",
+      "options": [
+        "A huge gas planet orbiting a star",
+        "A small rocky planet like Earth",
+        "A special tool for watching stars",
+        "A star in our Solar System"
+      ],
+      "answer": "A huge gas planet orbiting a star"
+    },
+    {
+      "question": "Why did scientists call 51 Pegasi b a \"hot Jupiter\"?",
+      "options": [
+        "It is a gas giant with a very short orbit and temperatures above 1,000C",
+        "It is a rocky planet with nearly Earth's density and an Earth-like year",
+        "It is larger than Jupiter and takes many years to orbit its star",
+        "It is the first planet discovered inside our Solar System"
+      ],
+      "answer": "It is a gas giant with a very short orbit and temperatures above 1,000C"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251003-the-epic-hunt-for-a-planet-just-like-earth"
+}

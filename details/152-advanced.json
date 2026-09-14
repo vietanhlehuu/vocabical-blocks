@@ -1,0 +1,53 @@
+{
+  "title": "Bit flips: How cosmic rays grounded a fleet of aircraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When a JetBlue Airbus A320 dropped altitude without warning on October 30, 2025, during a flight from Cancun to Newark, injuring passengers and forcing a diversion to Florida, few imagined the culprit might have come from beyond our planet. Yet Airbus's investigation pointed to a single-event upset, or bit flip: a high-speed subatomic particle smashing into the atmosphere can trigger a cascade of neutrons, and in rare cases one flips a 0 or 1 in a computer's memory. Here the error sat in the Elac system, which moves wing and tail surfaces to adjust elevation and roll — enough for regulators to order emergency software updates across more than 6,000 A320-family aircraft over the Thanksgiving weekend, one of the busiest flying periods of the year. Roughly 900 planes also needed new computer hardware. The fix works by rapidly refreshing corrupted data so an error has no time to affect flight controls, and by the morning of December 1 fewer than 100 planes remained. Still, scientists are puzzled: Keith Ryden of the University of Surrey found nothing special about solar activity on the day of the flight, calling it \"a little bit of a mystery.\" An intense solar flare did reach Earth on November 11, but that came nearly two weeks after the JetBlue flight. Proving a bit flip is nearly impossible anyway, since careening neutrons leave no trace — just ask Australia's 2008 Qantas inquiry, which ruled out other causes but stopped short of blaming cosmic rays outright. Airbus insists there is no link between the two flights. And the risk may grow: as chips shrink they need less energy to corrupt, and more microchips than ever run our lives. Standards exist for hardening aircraft electronics against space radiation, but they aren't compulsory.",
+  "sentences": [
+    "When a JetBlue Airbus A320 dropped altitude without warning on October 30, 2025, during a flight from Cancun to Newark, injuring passengers and forcing a diversion to Florida, few imagined the culprit might have come from beyond our planet.",
+    "Yet Airbus's investigation pointed to a single-event upset, or bit flip: a high-speed subatomic particle smashing into the atmosphere can trigger a cascade of neutrons, and in rare cases one flips a 0 or 1 in a computer's memory.",
+    "Here the error sat in the Elac system, which moves wing and tail surfaces to adjust elevation and roll — enough for regulators to order emergency software updates across more than 6,000 A320-family aircraft over the Thanksgiving weekend, one of the busiest flying periods of the year.",
+    "Roughly 900 planes also needed new computer hardware.",
+    "The fix works by rapidly refreshing corrupted data so an error has no time to affect flight controls, and by the morning of December 1 fewer than 100 planes remained.",
+    "Still, scientists are puzzled: Keith Ryden of the University of Surrey found nothing special about solar activity on the day of the flight, calling it \"a little bit of a mystery.\"",
+    "An intense solar flare did reach Earth on November 11, but that came nearly two weeks after the JetBlue flight.",
+    "Proving a bit flip is nearly impossible anyway, since careening neutrons leave no trace — just ask Australia's 2008 Qantas inquiry, which ruled out other causes but stopped short of blaming cosmic rays outright.",
+    "Airbus insists there is no link between the two flights.",
+    "And the risk may grow: as chips shrink they need less energy to corrupt, and more microchips than ever run our lives.",
+    "Standards exist for hardening aircraft electronics against space radiation, but they aren't compulsory."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the JetBlue plane during the flight?",
+      "options": [
+        "It suddenly lost height.",
+        "It landed in Cancun.",
+        "It lost all its computers.",
+        "It flew to Mexico from the US."
+      ],
+      "answer": "It suddenly lost height."
+    },
+    {
+      "question": "According to Airbus, what most likely caused the bit flip on the plane?",
+      "options": [
+        "A tiny particle from space struck the plane’s computer and changed stored data.",
+        "A solar flare directly damaged the plane’s wings.",
+        "A pilot entered the wrong destination into the computer.",
+        "A computer update removed the software controlling the tail."
+      ],
+      "answer": "A tiny particle from space struck the plane’s computer and changed stored data."
+    },
+    {
+      "question": "Why does the article suggest that the risk from space radiation may increase in the future, even though bit flips are rare?",
+      "options": [
+        "Smaller chips need less energy to corrupt, and more microchips are being used.",
+        "Solar flares are happening every day and directly hit every aircraft.",
+        "Aircraft computers are becoming larger and therefore easier to damage.",
+        "Regulators have made protection standards compulsory for all aircraft."
+      ],
+      "answer": "Smaller chips need less energy to corrupt, and more microchips are being used."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251201-how-cosmic-rays-grounded-thousands-of-aircraft"
+}

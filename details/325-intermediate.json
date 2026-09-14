@@ -1,0 +1,42 @@
+{
+  "title": "Walking above the air: The awe-inspiring history of spacewalks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Billionaire Jared Isaacman has made history with the first privately funded spacewalk on SpaceX's Polaris Dawn mission. He and engineer Sarah Gillis floated outside the Dragon capsule at about 434 miles (700km) up, testing new spacesuits. The capsule has no airlock, so the whole crew wore suits while it lost pressure. Since then, spacewalks have seen plenty of drama. In 1965, Soviet cosmonaut Alexei Leonov became the first person to walk in space, but his suit puffed up and he barely squeezed back through the hatch. American Ed White followed that June, spending 23 minutes outside. In 1984, Bruce McCandless II flew untethered from the shuttle using a jet backpack. And in 2013, water leaked into Luca Parmitano's helmet during a spacewalk — about 1.5 liters (2.6 pints) filled it, and he nearly drowned before reaching the airlock. Engineers later added fixes so astronauts could handle a leak. Today, only around 260 people have ever walked in space, and their lessons now guide Nasa's Artemis program.",
+  "sentences": [
+    "Billionaire Jared Isaacman has made history with the first privately funded spacewalk on SpaceX's Polaris Dawn mission.",
+    "He and engineer Sarah Gillis floated outside the Dragon capsule at about 434 miles (700km) up, testing new spacesuits.",
+    "The capsule has no airlock, so the whole crew wore suits while it lost pressure.",
+    "Since then, spacewalks have seen plenty of drama.",
+    "In 1965, Soviet cosmonaut Alexei Leonov became the first person to walk in space, but his suit puffed up and he barely squeezed back through the hatch.",
+    "American Ed White followed that June, spending 23 minutes outside.",
+    "In 1984, Bruce McCandless II flew untethered from the shuttle using a jet backpack.",
+    "And in 2013, water leaked into Luca Parmitano's helmet during a spacewalk — about 1.5 liters (2.6 pints) filled it, and he nearly drowned before reaching the airlock.",
+    "Engineers later added fixes so astronauts could handle a leak.",
+    "Today, only around 260 people have ever walked in space, and their lessons now guide Nasa's Artemis program."
+  ],
+  "questions": [
+    {
+      "question": "Who was the first person to walk in space?",
+      "options": [
+        "Alexei Leonov",
+        "Ed White",
+        "Jared Isaacman",
+        "Luca Parmitano"
+      ],
+      "answer": "Alexei Leonov"
+    },
+    {
+      "question": "Why did the entire crew wear spacesuits while the Dragon capsule lost pressure during the Polaris Dawn spacewalk?",
+      "options": [
+        "Because the capsule had no airlock",
+        "Because the spacesuits were being repaired",
+        "Because the crew planned to fly untethered",
+        "Because the capsule was filled with water"
+      ],
+      "answer": "Because the capsule had no airlock"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240906-from-space-selfies-to-nearly-drowning-the-11-spacewalks-that-made-history"
+}

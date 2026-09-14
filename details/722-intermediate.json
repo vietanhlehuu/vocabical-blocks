@@ -1,0 +1,44 @@
+{
+  "title": "The seed bank that's inadvertently storing fungi",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists at the Millennium Seed Bank, part of London's Royal Botanic Gardens, Kew, have discovered hundreds of fungi hiding inside stored seeds. PhD researcher Rowena Hill sterilized 1,710 seeds, grew fungi from them in petri dishes, and read their DNA. Looking at just six plant species, her team found almost 200 fungal species, some likely new to science. The bank is the largest seed bank in the world, with over 2.3 billion seeds from almost 40,000 species, so the collections might contain more than a million fungal species. These fungi are endophytes (fungi that live inside plants without causing visible disease). Some may help plants grow; others could be pathogens waiting for a chance to cause disease. This matters because two in five plant species are threatened with extinction. Bananas add urgency: the crop is worth $31bn (£23bn) a year, and a fungal disease called Foc TR4 now threatens it. Seed banks usually treat fungi as contamination, and UN banking standards even recommend fungicides. But Hill argues that preserving fungi inside seeds may also preserve useful diversity. Her team found the number and mix of fungi changed with the habitat where seeds were collected, and survival after storage varied too. Future experiments should test whether these fungi affect plant health.",
+  "sentences": [
+    "Scientists at the Millennium Seed Bank, part of London's Royal Botanic Gardens, Kew, have discovered hundreds of fungi hiding inside stored seeds.",
+    "PhD researcher Rowena Hill sterilized 1,710 seeds, grew fungi from them in petri dishes, and read their DNA.",
+    "Looking at just six plant species, her team found almost 200 fungal species, some likely new to science.",
+    "The bank is the largest seed bank in the world, with over 2.3 billion seeds from almost 40,000 species, so the collections might contain more than a million fungal species.",
+    "These fungi are endophytes (fungi that live inside plants without causing visible disease).",
+    "Some may help plants grow; others could be pathogens waiting for a chance to cause disease.",
+    "This matters because two in five plant species are threatened with extinction.",
+    "Bananas add urgency: the crop is worth $31bn (£23bn) a year, and a fungal disease called Foc TR4 now threatens it.",
+    "Seed banks usually treat fungi as contamination, and UN banking standards even recommend fungicides.",
+    "But Hill argues that preserving fungi inside seeds may also preserve useful diversity.",
+    "Her team found the number and mix of fungi changed with the habitat where seeds were collected, and survival after storage varied too.",
+    "Future experiments should test whether these fungi affect plant health."
+  ],
+  "questions": [
+    {
+      "question": "What surprising thing did scientists find inside many stored seeds?",
+      "options": [
+        "Tiny fungi",
+        "Small insects",
+        "New plant roots",
+        "Pieces of antibiotics"
+      ],
+      "answer": "Tiny fungi"
+    },
+    {
+      "question": "What relationship between seed habitat and the stored fungi did Hill’s team observe?",
+      "options": [
+        "The number and mix of fungi, as well as seed survival after storage, changed with the habitat.",
+        "Only seeds from one habitat contained fungi, and all of them survived storage.",
+        "Seeds from every habitat contained exactly the same fungi and survived equally well.",
+        "The habitat removed fungi from the seeds but made the seeds grow faster."
+      ],
+      "answer": "The number and mix of fungi, as well as seed survival after storage, changed with the habitat."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210330-the-seed-bank-thats-inadvertently-storing-fungi"
+}

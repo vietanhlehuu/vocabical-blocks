@@ -1,0 +1,51 @@
+{
+  "title": "What if the Universe has no end?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cosmology's standard story holds that everything began with the Big Bang 13.8 billion years ago, then ballooned through \"cosmological inflation\" to more than a billion, billion times its size before its \"graceful exit.\" Yet inflation has persistent problems: nothing confirmed triggers it or ends it, and the primordial gravitational waves it predicts have never been detected, even though other gravitational waves have. Critics are blunt. \"The inflationary paradigm has failed,\" says Paul Steinhardt of Princeton, who now backs a \"Big Bounce,\" in which contraction preceded expansion — giving distant regions of the sky time to interact and even out the temperature of the Cosmic Microwave Background, first observed in 1965. Anna Ijjas refined that model so the Universe never gets small enough for quantum physics to dominate. Neil Turok's \"Mirror Universe\" places an antimatter anti-universe on the far side of the Bang; he and Latham Boyle argue right-handed neutrinos from it could account for dark matter, roughly 85% of the matter in the universe. Roger Penrose goes further with Conformal Cyclic Cosmology: over a googol years — a one followed by 100 zeros — ultra-massive black holes boil away through Hawking Radiation, resetting the cosmos for another \"aeon.\" He claims the resulting \"Hawking Points\" appear in the CMB with 99.98% confidence, though physicists remain largely skeptical and few have tried to replicate his analysis. Since the early opaque plasma will likely forever block direct views of the beginning, the hope, as Katie Mack puts it, is roundabout: new models yielding testable predictions, and a better understanding of physics itself.",
+  "sentences": [
+    "Cosmology's standard story holds that everything began with the Big Bang 13.8 billion years ago, then ballooned through \"cosmological inflation\" to more than a billion, billion times its size before its \"graceful exit.\"",
+    "Yet inflation has persistent problems: nothing confirmed triggers it or ends it, and the primordial gravitational waves it predicts have never been detected, even though other gravitational waves have.",
+    "Critics are blunt.",
+    "\"The inflationary paradigm has failed,\" says Paul Steinhardt of Princeton, who now backs a \"Big Bounce,\" in which contraction preceded expansion — giving distant regions of the sky time to interact and even out the temperature of the Cosmic Microwave Background, first observed in 1965.",
+    "Anna Ijjas refined that model so the Universe never gets small enough for quantum physics to dominate.",
+    "Neil Turok's \"Mirror Universe\" places an antimatter anti-universe on the far side of the Bang; he and Latham Boyle argue right-handed neutrinos from it could account for dark matter, roughly 85% of the matter in the universe.",
+    "Roger Penrose goes further with Conformal Cyclic Cosmology: over a googol years — a one followed by 100 zeros — ultra-massive black holes boil away through Hawking Radiation, resetting the cosmos for another \"aeon.\"",
+    "He claims the resulting \"Hawking Points\" appear in the CMB with 99.98% confidence, though physicists remain largely skeptical and few have tried to replicate his analysis.",
+    "Since the early opaque plasma will likely forever block direct views of the beginning, the hope, as Katie Mack puts it, is roundabout: new models yielding testable predictions, and a better understanding of physics itself."
+  ],
+  "questions": [
+    {
+      "question": "When did most scientists say the Universe began?",
+      "options": [
+        "380,000 years ago",
+        "13.8 billion years ago",
+        "One billion years ago",
+        "One googol years ago"
+      ],
+      "answer": "13.8 billion years ago"
+    },
+    {
+      "question": "What does Neil Turok's Mirror Universe theory propose exists on the other side of the Big Bang?",
+      "options": [
+        "A second antimatter universe",
+        "A second ordinary star system",
+        "A region where light moves faster",
+        "A new cycle of black holes"
+      ],
+      "answer": "A second antimatter universe"
+    },
+    {
+      "question": "Why does the article say that evidence about the beginning of the Universe will probably have to be indirect?",
+      "options": [
+        "The early opaque plasma will likely block direct views of the beginning.",
+        "Scientists have already agreed that all early records were destroyed.",
+        "The Big Bang happened too recently for telescopes to observe it.",
+        "Most scientists refuse to test new models of the Universe."
+      ],
+      "answer": "The early opaque plasma will likely block direct views of the beginning."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200117-what-if-the-universe-has-no-end"
+}

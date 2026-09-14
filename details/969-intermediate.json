@@ -1,0 +1,40 @@
+{
+  "title": "Geoengineering: Goldilocks effect to cloud seeding",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cloud seeding is one of many geo-engineering ideas for fighting climate change, and it comes with a big warning: get it slightly wrong, and you make global warming worse. The newest version targets cirrus clouds, thin ice clouds that sit high in the upper atmosphere at about 5-15 kilometers. These clouds warm the planet because their ice crystals send infrared radiation back down toward the ground. The idea, first proposed in 2009 by David Mitchell and William Finnegan of the Desert Research Institute in Nevada, is to add tiny seed particles, possibly bismuth tri-iodide released from aircraft. In the right concentration, the seeds grab the water vapor and form fewer, larger crystals, making clouds thinner so more heat escapes into space. Climate scientist Trude Storelvmo of Yale University and her colleagues tested the idea with a climate model. They found that if the concentration is right, the cooling could offset all human-caused warming. But the \"Goldilocks\" window — the narrow range where everything is exactly right — is small, and researchers say we still lack key information, so we should wait before trying it.",
+  "sentences": [
+    "Cloud seeding is one of many geo-engineering ideas for fighting climate change, and it comes with a big warning: get it slightly wrong, and you make global warming worse.",
+    "The newest version targets cirrus clouds, thin ice clouds that sit high in the upper atmosphere at about 5-15 kilometers.",
+    "These clouds warm the planet because their ice crystals send infrared radiation back down toward the ground.",
+    "The idea, first proposed in 2009 by David Mitchell and William Finnegan of the Desert Research Institute in Nevada, is to add tiny seed particles, possibly bismuth tri-iodide released from aircraft.",
+    "In the right concentration, the seeds grab the water vapor and form fewer, larger crystals, making clouds thinner so more heat escapes into space.",
+    "Climate scientist Trude Storelvmo of Yale University and her colleagues tested the idea with a climate model.",
+    "They found that if the concentration is right, the cooling could offset all human-caused warming.",
+    "But the \"Goldilocks\" window — the narrow range where everything is exactly right — is small, and researchers say we still lack key information, so we should wait before trying it."
+  ],
+  "questions": [
+    {
+      "question": "What happens to cirrus clouds when the number of particles is exactly right?",
+      "options": [
+        "They become thinner, so more heat can escape into space.",
+        "They become thicker, so they hold less heat near the ground.",
+        "They disappear completely, so no heat remains in the atmosphere.",
+        "They move lower in the sky, so they warm the oceans."
+      ],
+      "answer": "They become thinner, so more heat can escape into space."
+    },
+    {
+      "question": "Why do researchers say that cirrus cloud seeding should not be tried yet?",
+      "options": [
+        "The correct seed concentration works only within a very narrow range, and key information is still missing.",
+        "Cirrus clouds are too low for aircraft to reach safely.",
+        "The method has already been shown to increase warming at every concentration.",
+        "Scientists have not yet found any particles that can form ice crystals."
+      ],
+      "answer": "The correct seed concentration works only within a very narrow range, and key information is still missing."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20130304-the-trouble-with-cloud-seeding"
+}

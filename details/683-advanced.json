@@ -1,0 +1,57 @@
+{
+  "title": "How trading CO2 could save the climate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Whether trading emissions can help save the climate hangs over COP26 in Glasgow, where governments are trying — nearly six years after the Paris Agreement — to finalize rules for Article 6, the pact's voluntary global carbon market. The logic is appealing: each credit represents one tonne of CO2 captured or avoided elsewhere, letting countries fund reductions abroad while counting them toward their own targets. The Environmental Defense Fund estimates that, done right, such trading could almost double global emission reductions and make Paris goals substantially cheaper. Yet history counsels caution. The Kyoto Protocol's Clean Development Mechanism collapsed amid corruption and human rights concerns; a 2017 European Commission study found 85% of offset projects used by the EU failed to reduce emissions. By contrast, the EU's cap-and-trade system cut over one billion tonnes between 2008 and 2016. The current market's weaknesses run deep. Lambert Schneider of the Öko-Institut calls its crediting approach too broad, while CarbonPlan analysis suggests California's program generated 20 million to 39 million credits with no real carbon savings. Barbara Haya of the Berkeley Carbon Trading Project adds that landowners were sometimes paid for practices they had adopted anyway. Permanence is another worry: the Bootleg fire, which destroyed more than 400,000 acres in Oregon along with offsets bought by BP and Microsoft, showed forests can burn, yet the Improved Forest Management protocol, which covers most US offsets, doesn't factor in varying fire risks. Contentious issues remain at the negotiating table: Brazil wants to double-count sold offsets, and Brazil, China, and India want Kyoto-era credits carried forward — moves experts say would undermine climate targets without changing anything in the atmosphere. Human rights concerns linger too, exemplified by Chile's Alto Maipo hydropower scheme, which rerouted water 100km (62 miles) despite community opposition. \"You don't negotiate about cheating,\" says Gilles Dufrasne of Carbon Market Watch, who'd rather see no deal than bad rules. Even supporters like Barbara Haya suggest an incentive fund might work better than a market flooded with cheap, fictional credits. Ultimately, experts agree offsetting alone won't suffice — countries need domestic policies to reach net zero by 2050.",
+  "sentences": [
+    "Whether trading emissions can help save the climate hangs over COP26 in Glasgow, where governments are trying — nearly six years after the Paris Agreement — to finalize rules for Article 6, the pact's voluntary global carbon market.",
+    "The logic is appealing: each credit represents one tonne of CO2 captured or avoided elsewhere, letting countries fund reductions abroad while counting them toward their own targets.",
+    "The Environmental Defense Fund estimates that, done right, such trading could almost double global emission reductions and make Paris goals substantially cheaper.",
+    "Yet history counsels caution.",
+    "The Kyoto Protocol's Clean Development Mechanism collapsed amid corruption and human rights concerns; a 2017 European Commission study found 85% of offset projects used by the EU failed to reduce emissions.",
+    "By contrast, the EU's cap-and-trade system cut over one billion tonnes between 2008 and 2016.",
+    "The current market's weaknesses run deep.",
+    "Lambert Schneider of the Öko-Institut calls its crediting approach too broad, while CarbonPlan analysis suggests California's program generated 20 million to 39 million credits with no real carbon savings.",
+    "Barbara Haya of the Berkeley Carbon Trading Project adds that landowners were sometimes paid for practices they had adopted anyway.",
+    "Permanence is another worry: the Bootleg fire, which destroyed more than 400,000 acres in Oregon along with offsets bought by BP and Microsoft, showed forests can burn, yet the Improved Forest Management protocol, which covers most US offsets, doesn't factor in varying fire risks.",
+    "Contentious issues remain at the negotiating table: Brazil wants to double-count sold offsets, and Brazil, China, and India want Kyoto-era credits carried forward — moves experts say would undermine climate targets without changing anything in the atmosphere.",
+    "Human rights concerns linger too, exemplified by Chile's Alto Maipo hydropower scheme, which rerouted water 100km (62 miles) despite community opposition.",
+    "\"You don't negotiate about cheating,\" says Gilles Dufrasne of Carbon Market Watch, who'd rather see no deal than bad rules.",
+    "Even supporters like Barbara Haya suggest an incentive fund might work better than a market flooded with cheap, fictional credits.",
+    "Ultimately, experts agree offsetting alone won't suffice — countries need domestic policies to reach net zero by 2050."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the carbon offsets bought by BP and Microsoft when the Bootleg fire burned in Oregon?",
+      "options": [
+        "They were destroyed in the fire.",
+        "They were moved to a new forest.",
+        "They were sold to the European Union.",
+        "They were doubled by climate experts."
+      ],
+      "answer": "They were destroyed in the fire."
+    },
+    {
+      "question": "Why do critics warn that a global carbon market could give rich countries an excuse to keep polluting?",
+      "options": [
+        "They could pay for emission cuts abroad and count them toward their own climate goals.",
+        "They would be forced to close all their factories immediately.",
+        "They could receive free forests from the European Union.",
+        "They would no longer be allowed to trade any carbon credits."
+      ],
+      "answer": "They could pay for emission cuts abroad and count them toward their own climate goals."
+    },
+    {
+      "question": "Why did the Bootleg fire expose a weakness in the Improved Forest Management protocol used for many US offsets?",
+      "options": [
+        "It did not account for the fact that forests face different levels of fire risk.",
+        "It allowed companies to count the same forest cuts twice.",
+        "It required all US forests to be replaced with new forests.",
+        "It prevented landowners from receiving any credits for protecting forests."
+      ],
+      "answer": "It did not account for the fact that forests face different levels of fire risk."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211018-climate-change-what-is-the-global-carbon-market"
+}

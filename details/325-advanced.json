@@ -1,0 +1,53 @@
+{
+  "title": "Walking above the air: The awe-inspiring history of spacewalks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When billionaire Jared Isaacman stepped out of SpaceX's Crew Dragon on the Polaris Dawn mission, he became the first person to perform a privately funded spacewalk. He and SpaceX engineer Sarah Gillis took turns floating outside at roughly 434 miles (700km) up, testing adapted suits with helmet displays and cameras. Because the Dragon lacks an airlock, the entire capsule had to be depressurized, exposing everyone aboard to near vacuum. Their flawless outing joined a history full of close calls. Alexei Leonov's pioneering 12-minute walk on March 18, 1965 nearly ended badly: his suit stiffened in the near vacuum of space, his umbilical cord twisted, and he had to bleed off air pressure to wedge himself back through the hatch — his suit later held several liters of sweat. Ed White followed on Gemini 4 that June, spending 23 minutes at the end of a 26-foot (8m) tether before his jet gun ran dry; he died less than two years later in the Apollo 1 fire. Later milestones included Buzz Aldrin's likely first spacewalk selfie in November 1966, Bruce McCandless II flying untethered 300ft (91m) from Challenger in February 1984 with the 24-thruster Manned Maneuvering Unit, and that November's salvage of the Palapa B-2 and Westar VI satellites. December 1993 brought five grueling repair walks — 35 hours and 28 minutes total — that fixed Hubble's flawed mirror, with Kathryn Thornton logging a record-setting 21 hours and 10 minutes. Then came the near-drowning of Luca Parmitano in July 2013, when a clogged fan pump separator let roughly 1.5 liters (2.6 pints) of water flood his helmet mid-spacewalk, obscuring his vision until crewmate Chris Cassidy helped him find his way back to the airlock. Engineers added absorption pads and snorkels afterward. With only about 260 people having ever walked in space, those hard-won lessons now shape Nasa's Artemis plans.",
+  "sentences": [
+    "When billionaire Jared Isaacman stepped out of SpaceX's Crew Dragon on the Polaris Dawn mission, he became the first person to perform a privately funded spacewalk.",
+    "He and SpaceX engineer Sarah Gillis took turns floating outside at roughly 434 miles (700km) up, testing adapted suits with helmet displays and cameras.",
+    "Because the Dragon lacks an airlock, the entire capsule had to be depressurized, exposing everyone aboard to near vacuum.",
+    "Their flawless outing joined a history full of close calls.",
+    "Alexei Leonov's pioneering 12-minute walk on March 18, 1965 nearly ended badly: his suit stiffened in the near vacuum of space, his umbilical cord twisted, and he had to bleed off air pressure to wedge himself back through the hatch — his suit later held several liters of sweat.",
+    "Ed White followed on Gemini 4 that June, spending 23 minutes at the end of a 26-foot (8m) tether before his jet gun ran dry; he died less than two years later in the Apollo 1 fire.",
+    "Later milestones included Buzz Aldrin's likely first spacewalk selfie in November 1966, Bruce McCandless II flying untethered 300ft (91m) from Challenger in February 1984 with the 24-thruster Manned Maneuvering Unit, and that November's salvage of the Palapa B-2 and Westar VI satellites.",
+    "December 1993 brought five grueling repair walks — 35 hours and 28 minutes total — that fixed Hubble's flawed mirror, with Kathryn Thornton logging a record-setting 21 hours and 10 minutes.",
+    "Then came the near-drowning of Luca Parmitano in July 2013, when a clogged fan pump separator let roughly 1.5 liters (2.6 pints) of water flood his helmet mid-spacewalk, obscuring his vision until crewmate Chris Cassidy helped him find his way back to the airlock.",
+    "Engineers added absorption pads and snorkels afterward.",
+    "With only about 260 people having ever walked in space, those hard-won lessons now shape Nasa's Artemis plans."
+  ],
+  "questions": [
+    {
+      "question": "Who was the first person to walk in space?",
+      "options": [
+        "Alexei Leonov",
+        "Ed White",
+        "Jared Isaacman",
+        "Luca Parmitano"
+      ],
+      "answer": "Alexei Leonov"
+    },
+    {
+      "question": "Why did the entire crew wear spacesuits while the Dragon capsule lost pressure during the Polaris Dawn spacewalk?",
+      "options": [
+        "Because the capsule had no airlock",
+        "Because the spacesuits were being repaired",
+        "Because the crew planned to fly untethered",
+        "Because the capsule was filled with water"
+      ],
+      "answer": "Because the capsule had no airlock"
+    },
+    {
+      "question": "What important consequence followed from the Dragon capsule's lack of an airlock during the Polaris Dawn spacewalk?",
+      "options": [
+        "The entire capsule had to be depressurized, exposing everyone aboard to near vacuum",
+        "Only the two spacewalkers had to wear suits, while the rest of the crew stayed unprotected",
+        "The capsule could remain pressurized, so no one else needed special protection",
+        "The crew had to leave the capsule permanently because it could not be repressurized"
+      ],
+      "answer": "The entire capsule had to be depressurized, exposing everyone aboard to near vacuum"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240906-from-space-selfies-to-nearly-drowning-the-11-spacewalks-that-made-history"
+}

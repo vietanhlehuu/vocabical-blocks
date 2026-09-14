@@ -1,0 +1,41 @@
+{
+  "title": "How do you keep a space station clean?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Humans take their microbes everywhere, even into space. In 1998, after 12 years in orbit, Russia's Mir space station was getting old, and its crew made a surprising discovery: several blobs of murky water, each around the size of a football, full of bacteria, fungi, and mites. Some organisms were even eating the rubber seals and electrical cables. That experience changed how the International Space Station (ISS) is run. Astronauts wipe surfaces with antimicrobial wipes every week and use a vacuum cleaner, while technology filters the air and keeps the water clean. A recent European Space Agency study found a stable population of about 55 different types of microorganisms on the ISS. They adapted well to metal surfaces, but they weren't more resistant to antibiotics or harmful to humans. Scientists are now thinking about longer trips to the Moon and Mars, where radiation past the Van Allen belts could make microbes change faster. Nasa even hopes to study some of the 96 bags of human waste left on the Moon 50 years ago to see if any bacteria are still alive.",
+  "sentences": [
+    "Humans take their microbes everywhere, even into space.",
+    "In 1998, after 12 years in orbit, Russia's Mir space station was getting old, and its crew made a surprising discovery: several blobs of murky water, each around the size of a football, full of bacteria, fungi, and mites.",
+    "Some organisms were even eating the rubber seals and electrical cables.",
+    "That experience changed how the International Space Station (ISS) is run.",
+    "Astronauts wipe surfaces with antimicrobial wipes every week and use a vacuum cleaner, while technology filters the air and keeps the water clean.",
+    "A recent European Space Agency study found a stable population of about 55 different types of microorganisms on the ISS.",
+    "They adapted well to metal surfaces, but they weren't more resistant to antibiotics or harmful to humans.",
+    "Scientists are now thinking about longer trips to the Moon and Mars, where radiation past the Van Allen belts could make microbes change faster.",
+    "Nasa even hopes to study some of the 96 bags of human waste left on the Moon 50 years ago to see if any bacteria are still alive."
+  ],
+  "questions": [
+    {
+      "question": "What did the Mir crew find in 1998?",
+      "options": [
+        "A new type of food for astronauts",
+        "Football-sized balls of dirty water with microbes",
+        "A broken telescope outside the station",
+        "Old waste bags collected from the Moon"
+      ],
+      "answer": "Football-sized balls of dirty water with microbes"
+    },
+    {
+      "question": "How did the problems on Mir affect the way the International Space Station is operated?",
+      "options": [
+        "Mir's crew stopped cleaning because the microbes were harmless",
+        "Engineers removed metal surfaces from the station",
+        "ISS crews wipe surfaces weekly and use a vacuum cleaner",
+        "The station was made warmer to slow bacterial growth"
+      ],
+      "answer": "ISS crews wipe surfaces weekly and use a vacuum cleaner"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200311-how-do-you-keep-a-space-station-clean"
+}

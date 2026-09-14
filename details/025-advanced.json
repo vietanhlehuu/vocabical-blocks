@@ -1,0 +1,51 @@
+{
+  "title": "Chess on wheels: The psychology of the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The 113th Tour de France finishes this weekend, and while the yellow jersey goes to the rider with the lowest cumulative time across three weeks, the race's most intriguing puzzles are less about who wins than why riders repeatedly act in ways that look irrational. Biology and physics matter — aerobic capacity shapes power output, gravity punishes climbs, and at 25mph (40km/h) air resistance is brutal, which is why the peloton rotates the work at the front while any breakaway pays an aerodynamic penalty. Yet arguably the clearest lens on the sport is game theory, a study of strategic interaction that grew out of economics. Riders respond to incentives: teams rely on sponsors who expect visibility on global TV, and a breakaway delivers exactly that, giving team directors reason to send riders up the road even when the odds are poor. The peloton, meanwhile, typically has the power to reel escapes back in, and moves containing serious general classification contenders are usually shut down immediately; non-threats may be allowed to go. The numbers tell the story — on flat stages only 2% of breakaways stay away to win, while on mountainous stages, where drag counts for less, success rises into the 40s. Game theory has one final trick: as the finish approaches, former collaborators turn into rivals, stop taking pulls, and watch for attacks. Each rider saves energy for the sprint, the group slows, the charging peloton closes in, and everyone in the breakaway loses — what theorists call a tragedy of the commons. Seen this way, cycling's calculating, incentive-driven logic explains why the sport is often called chess on wheels.",
+  "sentences": [
+    "The 113th Tour de France finishes this weekend, and while the yellow jersey goes to the rider with the lowest cumulative time across three weeks, the race's most intriguing puzzles are less about who wins than why riders repeatedly act in ways that look irrational.",
+    "Biology and physics matter — aerobic capacity shapes power output, gravity punishes climbs, and at 25mph (40km/h) air resistance is brutal, which is why the peloton rotates the work at the front while any breakaway pays an aerodynamic penalty.",
+    "Yet arguably the clearest lens on the sport is game theory, a study of strategic interaction that grew out of economics.",
+    "Riders respond to incentives: teams rely on sponsors who expect visibility on global TV, and a breakaway delivers exactly that, giving team directors reason to send riders up the road even when the odds are poor.",
+    "The peloton, meanwhile, typically has the power to reel escapes back in, and moves containing serious general classification contenders are usually shut down immediately; non-threats may be allowed to go.",
+    "The numbers tell the story — on flat stages only 2% of breakaways stay away to win, while on mountainous stages, where drag counts for less, success rises into the 40s.",
+    "Game theory has one final trick: as the finish approaches, former collaborators turn into rivals, stop taking pulls, and watch for attacks.",
+    "Each rider saves energy for the sprint, the group slows, the charging peloton closes in, and everyone in the breakaway loses — what theorists call a tragedy of the commons.",
+    "Seen this way, cycling's calculating, incentive-driven logic explains why the sport is often called chess on wheels."
+  ],
+  "questions": [
+    {
+      "question": "Why do teams send riders ahead even when the riders probably will not win?",
+      "options": [
+        "To get their sponsors' names on TV",
+        "To make the race last longer",
+        "To avoid riding on mountain roads",
+        "To guarantee the fastest total time"
+      ],
+      "answer": "To get their sponsors' names on TV"
+    },
+    {
+      "question": "Why are breakaways much more likely to succeed on mountain stages than on flat stages?",
+      "options": [
+        "Because wind and air resistance matter less in the mountains",
+        "Because the peloton stops riding on mountain stages",
+        "Because sponsors pay more for mountain-stage winners",
+        "Because breakaways are larger on flat stages"
+      ],
+      "answer": "Because wind and air resistance matter less in the mountains"
+    },
+    {
+      "question": "Why might the peloton allow a breakaway containing non-threats to continue but quickly shut down a move containing serious general classification contenders?",
+      "options": [
+        "Because the peloton can usually catch non-threats later, but serious contenders could change the overall race standings",
+        "Because non-threats are always faster than general classification contenders",
+        "Because only non-threats receive television coverage from sponsors",
+        "Because serious contenders are not allowed to ride in breakaways"
+      ],
+      "answer": "Because the peloton can usually catch non-threats later, but serious contenders could change the overall race standings"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260723-chess-on-wheels-the-psychology-of-the-tour-de-france"
+}

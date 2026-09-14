@@ -1,0 +1,39 @@
+{
+  "title": "Why do we feel hot and cold as pain?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A hot waffle iron and a block of ice don't seem to have much in common, but both can hurt your skin, and the brain watches these extremes in similar ways. Neurobiologist Jorg Grandl of Duke University explains that sensory neurons carry channels — proteins in the neuron walls — that turn on at certain temperatures. Over the last fifteen years or so, researchers studying genetically modified mice have shown this directly. The best-understood channel is TRPV1, which activates when a stimulus hits 42C (107.6F), a temperature humans and mice find painfully hot. For cold, the same idea applies to a channel called TRPM8, though it responds to cool rather than painfully cold temperatures; a third one, TRPA1, reacts to extreme cold but may not do the detecting itself. These receptors also react to plant chemicals: capsaicin from hot peppers triggers TRPV1, menthol from mint triggers TRPM8, and mustard compounds trigger TRPA1, the \"wasabi receptor.\" Biologist Ajay Dhaka notes capsaicin does nothing to TRPV1 in fish, birds, or rabbits, so plants perhaps evolved it to keep some animals away.",
+  "sentences": [
+    "A hot waffle iron and a block of ice don't seem to have much in common, but both can hurt your skin, and the brain watches these extremes in similar ways.",
+    "Neurobiologist Jorg Grandl of Duke University explains that sensory neurons carry channels — proteins in the neuron walls — that turn on at certain temperatures.",
+    "Over the last fifteen years or so, researchers studying genetically modified mice have shown this directly.",
+    "The best-understood channel is TRPV1, which activates when a stimulus hits 42C (107.6F), a temperature humans and mice find painfully hot.",
+    "For cold, the same idea applies to a channel called TRPM8, though it responds to cool rather than painfully cold temperatures; a third one, TRPA1, reacts to extreme cold but may not do the detecting itself.",
+    "These receptors also react to plant chemicals: capsaicin from hot peppers triggers TRPV1, menthol from mint triggers TRPM8, and mustard compounds trigger TRPA1, the \"wasabi receptor.\"",
+    "Biologist Ajay Dhaka notes capsaicin does nothing to TRPV1 in fish, birds, or rabbits, so plants perhaps evolved it to keep some animals away."
+  ],
+  "questions": [
+    {
+      "question": "What happens when something reaches 42C (107.6F)?",
+      "options": [
+        "It sends a pain message to the brain.",
+        "It makes the skin stop feeling temperature.",
+        "It tells the brain that the temperature is safe.",
+        "It changes cold into heat."
+      ],
+      "answer": "It sends a pain message to the brain."
+    },
+    {
+      "question": "Why might plants produce capsaicin, according to the summary?",
+      "options": [
+        "To keep some animals away from them.",
+        "To help all animals digest their fruit.",
+        "To make their leaves colder in winter.",
+        "To help fish detect painful heat."
+      ],
+      "answer": "To keep some animals away from them."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20170206-why-do-we-feel-hot-and-cold-as-pain"
+}

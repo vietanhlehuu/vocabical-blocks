@@ -1,0 +1,58 @@
+{
+  "title": "How microplastics are infiltrating the food you eat",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Microplastics have been found everywhere from Antarctic sea ice to the deepest ocean trenches, and one study estimated around 24.4 trillion fragments in the upper regions of the world's oceans. Now attention is turning to farmland. In Europe, an estimated 8-10 million metric tons of sewage sludge is produced annually and roughly 40% is spread on fields, partly because EU directives promote a circular waste economy. Cardiff University researchers concluded this could make European farmland the biggest global reservoir of microplastics: between 31,000 and 42,000 metric tons – 86 trillion to 710 trillion particles – contaminate it each year. Co-author Catherine Wilson believes that figure is probably an underestimation. At one wastewater treatment plant in south Wales, up to 650 million particles entered daily and ended up in the sludge, making up roughly 1% of its total weight. Soil scientists at Philipps-University Marburg found microplastics 90cm (35in) deep on fields where sludge had last been applied 34 years earlier, and plowing spread the plastic beyond treated areas. James Lofty notes the concentration resembles ocean surface waters and that runoff eventually carries particles into rivers and groundwater; an Ontario study found 99% of microplastics were transported away from the fields where sludge was initially applied. The health picture remains uncertain. Microplastics can leach toxic chemicals into soil and stunt earthworm growth, undermining soil health. Kansas agronomist Mary Beth Kirkham showed plastic acts as a vector for cadmium uptake in wheat, while researchers in Catania, Sicily detected microplastics and nanoplastics in produce, with apples the most contaminated fruit and carrots the highest among vegetables. Willie Peijnenburg of Leiden University found crops absorb only the smallest nanoparticles, mostly into roots, with leaf concentrations well below 1% – reassuring, though plastics slowly degrade into nanoparticles over time. University of Hull analysis of 17 studies found ingested levels approaching those that could trigger cell death, allergic reactions, and oxidative stress in lab tests. Bans already exist: the Netherlands since 1995, Switzerland since 2003, and Maine since April 2022, where high PFAS levels forced several farms to close. Yet Wilson cautions a total ban might push farmers toward synthetic nitrogen fertilizers made from natural gas; she suggests incinerating high-plastic sludge for energy or recovering oily surface scum as biofuel instead. Danopoulos questions whether contaminated sludge should be fertilizer at all, noting microplastics stand \"on the cusp of changing from a contaminant to a pollutant.\"",
+  "sentences": [
+    "Microplastics have been found everywhere from Antarctic sea ice to the deepest ocean trenches, and one study estimated around 24.4 trillion fragments in the upper regions of the world's oceans.",
+    "Now attention is turning to farmland.",
+    "In Europe, an estimated 8-10 million metric tons of sewage sludge is produced annually and roughly 40% is spread on fields, partly because EU directives promote a circular waste economy.",
+    "Cardiff University researchers concluded this could make European farmland the biggest global reservoir of microplastics: between 31,000 and 42,000 metric tons – 86 trillion to 710 trillion particles – contaminate it each year.",
+    "Co-author Catherine Wilson believes that figure is probably an underestimation.",
+    "At one wastewater treatment plant in south Wales, up to 650 million particles entered daily and ended up in the sludge, making up roughly 1% of its total weight.",
+    "Soil scientists at Philipps-University Marburg found microplastics 90cm (35in) deep on fields where sludge had last been applied 34 years earlier, and plowing spread the plastic beyond treated areas.",
+    "James Lofty notes the concentration resembles ocean surface waters and that runoff eventually carries particles into rivers and groundwater; an Ontario study found 99% of microplastics were transported away from the fields where sludge was initially applied.",
+    "The health picture remains uncertain.",
+    "Microplastics can leach toxic chemicals into soil and stunt earthworm growth, undermining soil health.",
+    "Kansas agronomist Mary Beth Kirkham showed plastic acts as a vector for cadmium uptake in wheat, while researchers in Catania, Sicily detected microplastics and nanoplastics in produce, with apples the most contaminated fruit and carrots the highest among vegetables.",
+    "Willie Peijnenburg of Leiden University found crops absorb only the smallest nanoparticles, mostly into roots, with leaf concentrations well below 1% – reassuring, though plastics slowly degrade into nanoparticles over time.",
+    "University of Hull analysis of 17 studies found ingested levels approaching those that could trigger cell death, allergic reactions, and oxidative stress in lab tests.",
+    "Bans already exist: the Netherlands since 1995, Switzerland since 2003, and Maine since April 2022, where high PFAS levels forced several farms to close.",
+    "Yet Wilson cautions a total ban might push farmers toward synthetic nitrogen fertilizers made from natural gas; she suggests incinerating high-plastic sludge for energy or recovering oily surface scum as biofuel instead.",
+    "Danopoulos questions whether contaminated sludge should be fertilizer at all, noting microplastics stand \"on the cusp of changing from a contaminant to a pollutant.\""
+  ],
+  "questions": [
+    {
+      "question": "What do scientists call the tiny pieces of plastic found in food?",
+      "options": [
+        "Microplastics",
+        "Sewage sludge",
+        "PFAS",
+        "Earthworms"
+      ],
+      "answer": "Microplastics"
+    },
+    {
+      "question": "Why can microplastics move from farmland into rivers and groundwater?",
+      "options": [
+        "Plowing turns all of them into harmless fertilizer.",
+        "Rain can wash them out of the soil.",
+        "Earthworms carry them directly through the air.",
+        "Crops release them only during harvest."
+      ],
+      "answer": "Rain can wash them out of the soil."
+    },
+    {
+      "question": "Why does Catherine Wilson caution against an immediate total ban on using sewage sludge as fertilizer?",
+      "options": [
+        "It would make microplastics disappear from oceans.",
+        "It would stop crops from absorbing any nanoparticles.",
+        "It could push farmers toward synthetic nitrogen fertilizers made from natural gas.",
+        "It could make sewage sludge contain more than 50% plastic."
+      ],
+      "answer": "It could push farmers toward synthetic nitrogen fertilizers made from natural gas."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230103-how-plastic-is-getting-into-our-food"
+}

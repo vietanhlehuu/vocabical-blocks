@@ -1,0 +1,51 @@
+{
+  "title": "I tried buying in bulk to see if it was more sustainable – as well as cheaper",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Standing in aisle 12 of a Los Angeles grocery store, staring at $11.99 organic oats, the writer resolved to buy staples directly from producers and skip the middleman. After considerable research into supply chains and packaging, they ordered oats, rice, mung beans, and dandelion root from one company, Essential Organics, based in Washington – cutting travel emissions and packaging by consolidating the order. The savings were unambiguous: bulk oats ran $1.92 per pound against the store's $3.46, meaning 25 pounds would have cost $86.50 retail; a gallon of coconut oil cost $30.75 versus what would have been $71.15 in jars; and a 25lb sack of mung beans saved $78.13. The environmental picture proved messier. Valérie Patreau, a doctorate student in sustainable innovation at Polytechnique Montreal, notes that gauging carbon footprints requires life-cycle assessments most consumers can't access, and although the products came from China, Thailand, India, and the Philippines – with food miles accounting for 19% of food-systems emissions – the true carbon count couldn't be computed either way. Packaging was a mixed result: paper-bagged oats beat plastic pouches, but the oil arrived in plastic rather than glass jars, which get recycled more often – around a third. Plastic recycling lags behind: just 4% of US plastic waste gets recycled, and 9% globally. Encouragingly, many life-cycle assessments show bulk buying beats single-use containers, though the impact differs by product, and consumers balked at paying more for reusable packaging. Hygiene worries, upfront cost on tight budgets, and limited access remain real barriers; ultimately, Patreau argues, wider adoption hinges on better information about each product's full life cycle.",
+  "sentences": [
+    "Standing in aisle 12 of a Los Angeles grocery store, staring at $11.99 organic oats, the writer resolved to buy staples directly from producers and skip the middleman.",
+    "After considerable research into supply chains and packaging, they ordered oats, rice, mung beans, and dandelion root from one company, Essential Organics, based in Washington – cutting travel emissions and packaging by consolidating the order.",
+    "The savings were unambiguous: bulk oats ran $1.92 per pound against the store's $3.46, meaning 25 pounds would have cost $86.50 retail; a gallon of coconut oil cost $30.75 versus what would have been $71.15 in jars; and a 25lb sack of mung beans saved $78.13.",
+    "The environmental picture proved messier.",
+    "Valérie Patreau, a doctorate student in sustainable innovation at Polytechnique Montreal, notes that gauging carbon footprints requires life-cycle assessments most consumers can't access, and although the products came from China, Thailand, India, and the Philippines – with food miles accounting for 19% of food-systems emissions – the true carbon count couldn't be computed either way.",
+    "Packaging was a mixed result: paper-bagged oats beat plastic pouches, but the oil arrived in plastic rather than glass jars, which get recycled more often – around a third.",
+    "Plastic recycling lags behind: just 4% of US plastic waste gets recycled, and 9% globally.",
+    "Encouragingly, many life-cycle assessments show bulk buying beats single-use containers, though the impact differs by product, and consumers balked at paying more for reusable packaging.",
+    "Hygiene worries, upfront cost on tight budgets, and limited access remain real barriers; ultimately, Patreau argues, wider adoption hinges on better information about each product's full life cycle."
+  ],
+  "questions": [
+    {
+      "question": "How much did the 25lb bag of organic oats cost when bought in bulk?",
+      "options": [
+        "$11.99",
+        "$48",
+        "$86.50",
+        "$1.92"
+      ],
+      "answer": "$48"
+    },
+    {
+      "question": "Why was it harder for the writer to judge whether buying in bulk was better for the environment?",
+      "options": [
+        "Bulk food was always more expensive than supermarket food.",
+        "Consumers lacked detailed information about products’ environmental impacts.",
+        "The writer could not find any producers selling food in bulk.",
+        "Reusable packaging was required for every bulk purchase."
+      ],
+      "answer": "Consumers lacked detailed information about products’ environmental impacts."
+    },
+    {
+      "question": "Which conclusion best captures the article’s overall view of bulk buying and what would be needed for more people to adopt it?",
+      "options": [
+        "Bulk buying is always the cheapest and most environmentally friendly choice for everyone.",
+        "Bulk buying can reduce costs and often has environmental advantages, but its effects vary and wider adoption requires better information and fewer practical barriers.",
+        "Bulk buying has little financial benefit, so consumers should choose single-use containers instead.",
+        "Bulk buying is environmentally harmful whenever products travel internationally, regardless of packaging or product type."
+      ],
+      "answer": "Bulk buying can reduce costs and often has environmental advantages, but its effects vary and wider adoption requires better information and fewer practical barriers."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240528-buying-groceries-in-bulk-is-better-for-the-planet"
+}

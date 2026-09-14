@@ -1,0 +1,34 @@
+{
+  "title": "The number glitch that can lead to catastrophe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Computers can get confused by very big numbers. If a number is too big, it \"rolls over\" to zero. This is called an overflow (a number too big to store). In 1996, Europe's Ariane 5 rocket launched. It blew up just 39 seconds later. The loss was about $370 million. A computer had gotten a number bigger than it expected. In 2013, Nasa lost the Deep Impact space probe. The reason may have been the same. Some Boeing 787 planes may have a similar problem. After 248 days, their engines could shut down. One expert said software always simplifies real life.",
+  "sentences": [
+    "Computers can get confused by very big numbers.",
+    "If a number is too big, it \"rolls over\" to zero.",
+    "This is called an overflow (a number too big to store).",
+    "In 1996, Europe's Ariane 5 rocket launched.",
+    "It blew up just 39 seconds later.",
+    "The loss was about $370 million.",
+    "A computer had gotten a number bigger than it expected.",
+    "In 2013, Nasa lost the Deep Impact space probe.",
+    "The reason may have been the same.",
+    "Some Boeing 787 planes may have a similar problem.",
+    "After 248 days, their engines could shut down.",
+    "One expert said software always simplifies real life."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Europe's Ariane 5 rocket in 1996?",
+      "options": [
+        "It blew up 39 seconds after launch.",
+        "It landed safely after 248 days.",
+        "It lost contact with a space probe.",
+        "It threatened nuclear war in a game."
+      ],
+      "answer": "It blew up 39 seconds after launch."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20150505-the-numbers-that-lead-to-disaster"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Black pepper and olive oil: The ingredients that super-charge the nutrients you get from food",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Seasoning your food or tossing a salad with the right dressing might do more than improve taste — it could help your body absorb more vitamins and minerals. The key players are fat and a chemical in black pepper. Fat-soluble vitamins A, D, E, and K don't dissolve in water, so without fat they simply pass through the digestive tract. When fat breaks down in the gut, it forms tiny particles called micelles that ferry these vitamins into the bloodstream. Black pepper adds another trick: cells lining the intestine have transporters that can pump absorbed nutrients back out, and a compound in pepper blocks them. David Julian McClements, a food science professor at the University of Massachusetts, has tested this. In one study, participants ate salads containing 50g of baby spinach, 50g of romaine lettuce, 70g of shredded carrots, and 90g of cherry tomatoes; a dressing with tiny fat droplets sharply increased carotenoid absorption, and pepper boosted it further. His research also showed that nano-sized fat globules called liposomes raised the bioavailability of beta carotenoid supplements by 20%, and olive oil nanoparticles outperformed coconut oil ones, which form micelles too small to carry carotene. McClements even realized his lab's curcumin delivery system matched golden milk, a traditional Indian drink dating back 1,000 years. Caveats remain: JoAnn Manson of Harvard Medical School says most people don't need supplements, though patients with Crohn's disease, ulcerative colitis, or celiac disease often can't absorb fat well and may benefit from a multivitamin. Plants also contain antinutrients — oxalates in leafy greens bind calcium, and glucosinolates in broccoli interfere with iodine absorption — though a varied diet outweighs these effects. The findings may partly explain why olive-oil-rich diets like the Mediterranean diet are so healthy.",
+  "sentences": [
+    "Seasoning your food or tossing a salad with the right dressing might do more than improve taste — it could help your body absorb more vitamins and minerals.",
+    "The key players are fat and a chemical in black pepper.",
+    "Fat-soluble vitamins A, D, E, and K don't dissolve in water, so without fat they simply pass through the digestive tract.",
+    "When fat breaks down in the gut, it forms tiny particles called micelles that ferry these vitamins into the bloodstream.",
+    "Black pepper adds another trick: cells lining the intestine have transporters that can pump absorbed nutrients back out, and a compound in pepper blocks them.",
+    "David Julian McClements, a food science professor at the University of Massachusetts, has tested this.",
+    "In one study, participants ate salads containing 50g of baby spinach, 50g of romaine lettuce, 70g of shredded carrots, and 90g of cherry tomatoes; a dressing with tiny fat droplets sharply increased carotenoid absorption, and pepper boosted it further.",
+    "His research also showed that nano-sized fat globules called liposomes raised the bioavailability of beta carotenoid supplements by 20%, and olive oil nanoparticles outperformed coconut oil ones, which form micelles too small to carry carotene.",
+    "McClements even realized his lab's curcumin delivery system matched golden milk, a traditional Indian drink dating back 1,000 years.",
+    "Caveats remain: JoAnn Manson of Harvard Medical School says most people don't need supplements, though patients with Crohn's disease, ulcerative colitis, or celiac disease often can't absorb fat well and may benefit from a multivitamin.",
+    "Plants also contain antinutrients — oxalates in leafy greens bind calcium, and glucosinolates in broccoli interfere with iodine absorption — though a varied diet outweighs these effects.",
+    "The findings may partly explain why olive-oil-rich diets like the Mediterranean diet are so healthy."
+  ],
+  "questions": [
+    {
+      "question": "According to the summary, what helped people take in more nutrients from a salad?",
+      "options": [
+        "A fatty dressing with black pepper",
+        "A dressing with no fat or black pepper",
+        "Eating the salad without any dressing",
+        "Taking vitamin pills instead of eating the salad"
+      ],
+      "answer": "A fatty dressing with black pepper"
+    },
+    {
+      "question": "What difference did McClements find between nanoparticles made from olive oil and those made from coconut oil?",
+      "options": [
+        "Olive oil nanoparticles boosted carotenoid absorption, but coconut oil nanoparticles did not.",
+        "Coconut oil nanoparticles boosted carotenoid absorption, but olive oil nanoparticles did not.",
+        "Both types reduced the amount of carotenoids entering the blood.",
+        "Both types worked equally well because they contained no fat."
+      ],
+      "answer": "Olive oil nanoparticles boosted carotenoid absorption, but coconut oil nanoparticles did not."
+    },
+    {
+      "question": "Which statement best explains how the findings may help account for the health benefits of olive-oil-rich diets while also reflecting the study’s caveats?",
+      "options": [
+        "Olive oil may help carry some nutrients for absorption, but people who absorb fat poorly may need supplements, and a varied diet can limit antinutrient effects.",
+        "Olive oil makes every vitamin absorbable for everyone, so neither supplements nor a varied diet are ever necessary.",
+        "The findings show that plant antinutrients always outweigh any absorption benefits from olive oil, regardless of the diet.",
+        "Only people with digestive diseases benefit from olive oil because healthy people cannot absorb fat-soluble vitamins well."
+      ],
+      "answer": "Olive oil may help carry some nutrients for absorption, but people who absorb fat poorly may need supplements, and a varied diet can limit antinutrient effects."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260116-black-pepper-and-olive-oil-the-ingredients-that-super-charge-the-nutrients-you-get-from-food"
+}

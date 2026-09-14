@@ -1,0 +1,51 @@
+{
+  "title": "Why don't we know more about migraines?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Migraines afflict one in five women (versus one in 15 men) and ranked as the world's second-largest contributor to years lived with disability every year from 1990 to 2016, according to the leading global survey of health conditions across 195 countries. They trigger an estimated 25 million sick days annually in the UK alone, yet they receive the least public funding of any neurological illness in Europe; in 2017, US migraine research drew $22m while diabetes, affecting two-thirds as many people, got $1.1bn — 50 times as much. That neglect has deep roots. The discovery of migraines is routinely credited to the Greek doctor Aretaeus of Cappadocia, who accurately described their one-sidedness, but medieval remedies ran to trepanation, and by the 19th Century doctors had branded the condition a disease of overworked lower-class mothers — branding that still carries the stigma of neurosis. Neurologist Harold G Wolff went further, claiming women's migraines stemmed from rejecting the female role. Sociologist Joanna Kempner of Rutgers University has documented how deep this bias runs; separately, most animal migraine research has used males even though women suffer more, and Mayo Clinic neurologist Amaal Starling says some colleagues dismiss migraine as 'real neurology'. Scientists are cautious about links with mental illness, too. Migraine sufferers are 2.5 times more likely to develop generalized anxiety disorder, and people with depression are three times more likely to have migraine attacks, but whether the relationship is causal remains an open question, as Messoud Ashina of the Danish Headache Centre points out. Hope rests partly on Erenumab, a monthly injection designed from the start to block the CGRP receptor, rather than repurposed drugs like beta blockers, which were created for angina and high blood pressure.",
+  "sentences": [
+    "Migraines afflict one in five women (versus one in 15 men) and ranked as the world's second-largest contributor to years lived with disability every year from 1990 to 2016, according to the leading global survey of health conditions across 195 countries.",
+    "They trigger an estimated 25 million sick days annually in the UK alone, yet they receive the least public funding of any neurological illness in Europe; in 2017, US migraine research drew $22m while diabetes, affecting two-thirds as many people, got $1.1bn — 50 times as much.",
+    "That neglect has deep roots.",
+    "The discovery of migraines is routinely credited to the Greek doctor Aretaeus of Cappadocia, who accurately described their one-sidedness, but medieval remedies ran to trepanation, and by the 19th Century doctors had branded the condition a disease of overworked lower-class mothers — branding that still carries the stigma of neurosis.",
+    "Neurologist Harold G Wolff went further, claiming women's migraines stemmed from rejecting the female role.",
+    "Sociologist Joanna Kempner of Rutgers University has documented how deep this bias runs; separately, most animal migraine research has used males even though women suffer more, and Mayo Clinic neurologist Amaal Starling says some colleagues dismiss migraine as 'real neurology'.",
+    "Scientists are cautious about links with mental illness, too.",
+    "Migraine sufferers are 2.5 times more likely to develop generalized anxiety disorder, and people with depression are three times more likely to have migraine attacks, but whether the relationship is causal remains an open question, as Messoud Ashina of the Danish Headache Centre points out.",
+    "Hope rests partly on Erenumab, a monthly injection designed from the start to block the CGRP receptor, rather than repurposed drugs like beta blockers, which were created for angina and high blood pressure."
+  ],
+  "questions": [
+    {
+      "question": "What new treatment do doctors hope will help people with migraines?",
+      "options": [
+        "A monthly shot called Erenumab",
+        "Drilling holes in the skull",
+        "Treatment for bad spirits",
+        "Older medicines made for other health problems"
+      ],
+      "answer": "A monthly shot called Erenumab"
+    },
+    {
+      "question": "Why may Erenumab offer better help for migraine than some older medicines?",
+      "options": [
+        "It is taken every day instead of every month.",
+        "It was designed specifically for migraine.",
+        "It was first created to treat diabetes.",
+        "It removes the need to know the cause of migraine."
+      ],
+      "answer": "It was designed specifically for migraine."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about the relationship between migraine burden, research, and new treatment?",
+      "options": [
+        "Because migraine affects fewer people than diabetes, its relatively low research funding is broadly proportionate to the health burden described.",
+        "Despite migraine's burden, it has been neglected through gender bias and limited funding; mental-health links remain uncertain, but Erenumab offers hope.",
+        "The higher rate of migraine among women proves depression is the main cause of all attacks, making gender bias and funding concerns unimportant.",
+        "Erenumab is another repurposed medicine rather than a purpose-built treatment, so it follows beta blockers and offers no genuinely new hope."
+      ],
+      "answer": "Despite migraine's burden, it has been neglected through gender bias and limited funding; mental-health links remain uncertain, but Erenumab offers hope."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180702-the-sexist-history-of-migraine-may-affect-research-today"
+}

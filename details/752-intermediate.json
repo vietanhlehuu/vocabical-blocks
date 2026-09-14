@@ -1,0 +1,44 @@
+{
+  "title": "Should astronauts abandon the space station?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The International Space Station has now been home to astronauts for 20 years, but some experts question whether it was worth the money. The first piece of the station launched in November 1998, when many people doubted it would ever be finished. It ended up costing about $150bn (£116bn), paid for by the US, Russia, Europe, Canada, and Japan. Since 2000, humans have lived there without a break. So far, 243 astronauts from 19 countries have visited, and the station has hosted around 3,000 scientific experiments. Still, critics are not impressed. The UK's Astronomer Royal, Lord Rees, says the ISS is \"not worth a 12-figure sum\" and believes public money should go to robot missions, which have sent back far more science from places like Mars and Jupiter. Others go further. Researcher Linda Billings calls human spaceflight \"broken\" — too costly and driven by ideas of conquest rather than science. She points out that most astronauts have been white male pilots, and she asks how space travel helps poor people on Earth. Even a trip to Mars would be extremely hard: settlers would be about 225 million kilometers from home, and a call for help could take up to 24 minutes each way. Many astronauts agree on one thing, though: seeing Earth from space changes how you understand our planet.",
+  "sentences": [
+    "The International Space Station has now been home to astronauts for 20 years, but some experts question whether it was worth the money.",
+    "The first piece of the station launched in November 1998, when many people doubted it would ever be finished.",
+    "It ended up costing about $150bn (£116bn), paid for by the US, Russia, Europe, Canada, and Japan.",
+    "Since 2000, humans have lived there without a break.",
+    "So far, 243 astronauts from 19 countries have visited, and the station has hosted around 3,000 scientific experiments.",
+    "Still, critics are not impressed.",
+    "The UK's Astronomer Royal, Lord Rees, says the ISS is \"not worth a 12-figure sum\" and believes public money should go to robot missions, which have sent back far more science from places like Mars and Jupiter.",
+    "Others go further.",
+    "Researcher Linda Billings calls human spaceflight \"broken\" — too costly and driven by ideas of conquest rather than science.",
+    "She points out that most astronauts have been white male pilots, and she asks how space travel helps poor people on Earth.",
+    "Even a trip to Mars would be extremely hard: settlers would be about 225 million kilometers from home, and a call for help could take up to 24 minutes each way.",
+    "Many astronauts agree on one thing, though: seeing Earth from space changes how you understand our planet."
+  ],
+  "questions": [
+    {
+      "question": "What do astronauts say is the best thing about space?",
+      "options": [
+        "Looking down at Earth",
+        "Moving to Mars",
+        "Eating food in space",
+        "Building robot ships"
+      ],
+      "answer": "Looking down at Earth"
+    },
+    {
+      "question": "Why does Lord Rees believe that public money should be spent on robot missions instead of the ISS?",
+      "options": [
+        "Robots have sent back much more scientific information from places such as Mars and Jupiter.",
+        "Robots can carry astronauts safely to Mars in less than 24 minutes.",
+        "The ISS has never hosted a scientific experiment or visitor.",
+        "The countries funding the ISS have stopped paying for it."
+      ],
+      "answer": "Robots have sent back much more scientific information from places such as Mars and Jupiter."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201030-should-astronauts-abandon-the-space-station"
+}

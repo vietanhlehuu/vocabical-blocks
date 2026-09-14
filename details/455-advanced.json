@@ -1,0 +1,54 @@
+{
+  "title": "How New Zealand is reducing methane emissions from farming",
+  "introduction": null,
+  "language": "en",
+  "main_content": "New Zealand's climate challenge is unusual: rather than smokestacks, its biggest source is belching livestock. With some 10 million cattle and 26 million sheep, agriculture accounts for almost half the nation's emissions, and methane — which packs 84 times the warming power of carbon dioxide over 20 years — makes up 43% of the total. That short atmospheric life is exactly why cutting methane is such a powerful lever: under the Global Methane Pledge, a 30% global cut by 2030 could erase over 0.2C of warming by 2050, and New Zealand is one of more than 100 signatories. The science, though, is slow going. Since 2009 the NZAGRC has poured around NZ$90m into research, yet a 2018 review found a \"shortfall in feasible and practical mitigation options\", and Leahy admits the 2030 target — a 10% cut on 2017 levels, rising to 24–47% by 2050 — looks challenging. The most promising near-term tool is selective breeding. LIC and CRV Ambreed have measured methane from more than 800 young bulls since 2021 and expect a methane index covering the sires of 90% of the dairy herd by 2026. AgResearch's sheep program, built on 14 years of painstaking measurement, has bred flocks that differ by about 18% in emissions, with no apparent cost to wool or meat quality — Rowe estimates gains of 0.5 to 1% per year. Modeling, however, is soberer: breeding might deliver only 7.5–13.5% dairy reductions by 2050. Meanwhile, Bovaer cuts feedlot emissions 30% but fits poorly with grazing systems, and a vaccine still lacks proof of concept. Politics complicates everything: the world-first agricultural pricing scheme collapsed after October's election, likely delayed to 2030, and the Climate Change Commission warns existing policies won't meet the 2030 target. Kerr argues pricing would level the playing field for farmers; without it, history suggests failure — and potentially billions spent on overseas carbon credits.",
+  "sentences": [
+    "New Zealand's climate challenge is unusual: rather than smokestacks, its biggest source is belching livestock.",
+    "With some 10 million cattle and 26 million sheep, agriculture accounts for almost half the nation's emissions, and methane — which packs 84 times the warming power of carbon dioxide over 20 years — makes up 43% of the total.",
+    "That short atmospheric life is exactly why cutting methane is such a powerful lever: under the Global Methane Pledge, a 30% global cut by 2030 could erase over 0.2C of warming by 2050, and New Zealand is one of more than 100 signatories.",
+    "The science, though, is slow going.",
+    "Since 2009 the NZAGRC has poured around NZ$90m into research, yet a 2018 review found a \"shortfall in feasible and practical mitigation options\", and Leahy admits the 2030 target — a 10% cut on 2017 levels, rising to 24–47% by 2050 — looks challenging.",
+    "The most promising near-term tool is selective breeding.",
+    "LIC and CRV Ambreed have measured methane from more than 800 young bulls since 2021 and expect a methane index covering the sires of 90% of the dairy herd by 2026.",
+    "AgResearch's sheep program, built on 14 years of painstaking measurement, has bred flocks that differ by about 18% in emissions, with no apparent cost to wool or meat quality — Rowe estimates gains of 0.5 to 1% per year.",
+    "Modeling, however, is soberer: breeding might deliver only 7.5–13.5% dairy reductions by 2050.",
+    "Meanwhile, Bovaer cuts feedlot emissions 30% but fits poorly with grazing systems, and a vaccine still lacks proof of concept.",
+    "Politics complicates everything: the world-first agricultural pricing scheme collapsed after October's election, likely delayed to 2030, and the Climate Change Commission warns existing policies won't meet the 2030 target.",
+    "Kerr argues pricing would level the playing field for farmers; without it, history suggests failure — and potentially billions spent on overseas carbon credits."
+  ],
+  "questions": [
+    {
+      "question": "How much less methane do low-gas sheep make than high-gas sheep?",
+      "options": [
+        "About 8% less",
+        "About 18% less",
+        "About 30% less",
+        "About 43% less"
+      ],
+      "answer": "About 18% less"
+    },
+    {
+      "question": "Why is the feed additive Bovaer less suitable for cows that graze outside?",
+      "options": [
+        "It mainly works for animals fed indoors.",
+        "It has only been tested on sheep.",
+        "It reduces methane only by 10%.",
+        "It harms wool and meat quality."
+      ],
+      "answer": "It mainly works for animals fed indoors."
+    },
+    {
+      "question": "Why does methane’s relatively short atmospheric life make reducing it an especially powerful way to slow near-term global warming?",
+      "options": [
+        "Because methane traps less heat than carbon dioxide but remains for centuries.",
+        "Because reducing methane can quickly lower a powerful source of warming and limit warming by 2050.",
+        "Because methane is produced only by smokestacks and can be eliminated immediately.",
+        "Because a 30% cut in New Zealand alone would erase all global warming by 2050."
+      ],
+      "answer": "Because reducing methane can quickly lower a powerful source of warming and limit warming by 2050."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231214-how-new-zealand-is-reducing-methane-emissions-from-farming"
+}

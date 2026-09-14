@@ -1,0 +1,55 @@
+{
+  "title": "The maps revealing urban heat stress",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Satellite images captured from space reveal which parts of a city stay cool during deadly heatwaves, and why. Rivers and parks appear blue and green against the deep red of densely populated neighborhoods. In Prague, land surface temperatures hit 45C (113F) last summer. In 2022, more than 20,000 people died of heat-related causes in Europe, with UK temperatures passing 40C (104F) for the first time in history; this June, Spain registered 44C (111F), while Texas has seen at least 13 heat-related deaths over two weeks. Glynn Hulley, an atmospheric research scientist at Nasa's Jet Propulsion Laboratory, heads an image-capturing project called the Land Surface Temperature Monitoring mission. The mission's Ecostress instrument captures US cities once every four days and European cities roughly once every three to five days, focusing on 10 cities including London, Paris, Mumbai and Melbourne. Working with the Los Angeles city council, his data helped officials pinpoint the hottest streets and coat them with reflective cool pavement; follow-up satellite images showed the coating had cooled them by 1-2C, which helped the city secure $6m (£4.72m) in further funding from California's governor. The cooling effect of simple design choices is striking: neighborhoods within a 10-minute walk of a park run as much as 3C cooler, vegetation or water features can lower temperatures by up to 12C in some regions, and \"urban heat islands\" can run as much as 15C (59F) hotter than surrounding rural areas. Cities are improvising. Paris, where citizens have the highest risk of heat-related deaths in Europe, created a network of \"cool islands\": parks, forests, swimming pools and museums, linked by naturally cool tree-covered walkways and reachable through its Extrema app, developed in 2019, alongside a tripling of its underground cooling network. Seville, the first city to name its heatwaves, plants 5,000 trees a year under a \"policy of shade\"; Rotterdam hopes to green more than 900,000 square meters of rooftops; and Athens is renovating a Roman-era aqueduct to funnel water through the city. Marta Olazabal of the Basque Centre for Climate Change calls the maps extremely useful for diagnosing exposed spaces but stresses combining them with data on vulnerable populations, noting that small and Global South cities lack resources. Hulley's team plans to launch a higher-resolution satellite in 2028.",
+  "sentences": [
+    "Satellite images captured from space reveal which parts of a city stay cool during deadly heatwaves, and why.",
+    "Rivers and parks appear blue and green against the deep red of densely populated neighborhoods.",
+    "In Prague, land surface temperatures hit 45C (113F) last summer.",
+    "In 2022, more than 20,000 people died of heat-related causes in Europe, with UK temperatures passing 40C (104F) for the first time in history; this June, Spain registered 44C (111F), while Texas has seen at least 13 heat-related deaths over two weeks.",
+    "Glynn Hulley, an atmospheric research scientist at Nasa's Jet Propulsion Laboratory, heads an image-capturing project called the Land Surface Temperature Monitoring mission.",
+    "The mission's Ecostress instrument captures US cities once every four days and European cities roughly once every three to five days, focusing on 10 cities including London, Paris, Mumbai and Melbourne.",
+    "Working with the Los Angeles city council, his data helped officials pinpoint the hottest streets and coat them with reflective cool pavement; follow-up satellite images showed the coating had cooled them by 1-2C, which helped the city secure $6m (£4.72m) in further funding from California's governor.",
+    "The cooling effect of simple design choices is striking: neighborhoods within a 10-minute walk of a park run as much as 3C cooler, vegetation or water features can lower temperatures by up to 12C in some regions, and \"urban heat islands\" can run as much as 15C (59F) hotter than surrounding rural areas.",
+    "Cities are improvising.",
+    "Paris, where citizens have the highest risk of heat-related deaths in Europe, created a network of \"cool islands\": parks, forests, swimming pools and museums, linked by naturally cool tree-covered walkways and reachable through its Extrema app, developed in 2019, alongside a tripling of its underground cooling network.",
+    "Seville, the first city to name its heatwaves, plants 5,000 trees a year under a \"policy of shade\"; Rotterdam hopes to green more than 900,000 square meters of rooftops; and Athens is renovating a Roman-era aqueduct to funnel water through the city.",
+    "Marta Olazabal of the Basque Centre for Climate Change calls the maps extremely useful for diagnosing exposed spaces but stresses combining them with data on vulnerable populations, noting that small and Global South cities lack resources.",
+    "Hulley's team plans to launch a higher-resolution satellite in 2028."
+  ],
+  "questions": [
+    {
+      "question": "What do parks and rivers help do during heatwaves?",
+      "options": [
+        "Keep cities cool",
+        "Make cities hotter",
+        "Measure heat-related deaths",
+        "Paint all city roads white"
+      ],
+      "answer": "Keep cities cool"
+    },
+    {
+      "question": "Why did Los Angeles officials use a special cool pavement coating on the hottest streets?",
+      "options": [
+        "It absorbed more sunlight than normal pavement",
+        "It reflected sunlight instead of absorbing it",
+        "It allowed satellites to photograph the streets more often",
+        "It connected the streets to nearby parks"
+      ],
+      "answer": "It reflected sunlight instead of absorbing it"
+    },
+    {
+      "question": "What important qualification does Marta Olazabal make about using satellite heat maps to guide city planning?",
+      "options": [
+        "The maps are unnecessary because parks cool every neighborhood equally",
+        "The maps can replace all other information about heat-related risk",
+        "The maps are useful for identifying exposed areas but should be combined with data on vulnerable people",
+        "The maps work only in small cities that have limited resources"
+      ],
+      "answer": "The maps are useful for identifying exposed areas but should be combined with data on vulnerable people"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230706-the-simple-ways-cities-can-adapt-to-heatwaves"
+}

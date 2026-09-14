@@ -1,0 +1,55 @@
+{
+  "title": "The mysterious maths at work in the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Kit Yates looked at a graphic of Tour de France wins by nation, he spotted a curve that seemed oddly familiar. France tops the list with 36 victories; Belgium, second, has exactly half that, 18. Spain sits at exactly one third of France's total with 12, and Italy follows with just over a quarter, 10. That smooth decline is the signature of Zipf's law — best known for describing word frequencies, where the second-most-frequent word occurs roughly half as often as the first, the third one third as often, and so on. Yates tested the law on his own book, The Maths of Life and Death, and found startlingly good agreement: \"the\" appeared 6,691 times, \"of\" 3,330 times, and \"to\" 2,445 times, each falling neatly into line. Curiously, \"life\" and \"mathematics\" each registered 64 occurrences, while \"death\" managed only 42. Zipf's law holds across many languages, even Esperanto, and turns up in wildly different settings: scientists' publication counts, settlement sizes, immune-related amino-acid sequences, lunar crater diameters, Olympic medal tables, and snooker prize money. More broadly, it's a special case of power laws, which describe phenomena from gravity to earthquake frequencies. Lewis Richardson, analyzing war data from 1809 to 1949, found that fatal conflicts followed a power law too. Such laws tend to arise in systems that are self-similar, like fractal coastlines. Yet the Tour's fit is imperfect: France, Belgium, Spain, and Italy are over-represented, likely because early editions were dominated by the host nation — 49 of the 60 entrants in 1903 were French. Excluding pre-World War I winners improves the agreement, and with no French champion since 1985, other nations are gradually reshaping the distribution. Zipf's law, however, speaks only in generalities — it offers no prediction for any given year's race.",
+  "sentences": [
+    "When Kit Yates looked at a graphic of Tour de France wins by nation, he spotted a curve that seemed oddly familiar.",
+    "France tops the list with 36 victories; Belgium, second, has exactly half that, 18.",
+    "Spain sits at exactly one third of France's total with 12, and Italy follows with just over a quarter, 10.",
+    "That smooth decline is the signature of Zipf's law — best known for describing word frequencies, where the second-most-frequent word occurs roughly half as often as the first, the third one third as often, and so on.",
+    "Yates tested the law on his own book, The Maths of Life and Death, and found startlingly good agreement: \"the\" appeared 6,691 times, \"of\" 3,330 times, and \"to\" 2,445 times, each falling neatly into line.",
+    "Curiously, \"life\" and \"mathematics\" each registered 64 occurrences, while \"death\" managed only 42.",
+    "Zipf's law holds across many languages, even Esperanto, and turns up in wildly different settings: scientists' publication counts, settlement sizes, immune-related amino-acid sequences, lunar crater diameters, Olympic medal tables, and snooker prize money.",
+    "More broadly, it's a special case of power laws, which describe phenomena from gravity to earthquake frequencies.",
+    "Lewis Richardson, analyzing war data from 1809 to 1949, found that fatal conflicts followed a power law too.",
+    "Such laws tend to arise in systems that are self-similar, like fractal coastlines.",
+    "Yet the Tour's fit is imperfect: France, Belgium, Spain, and Italy are over-represented, likely because early editions were dominated by the host nation — 49 of the 60 entrants in 1903 were French.",
+    "Excluding pre-World War I winners improves the agreement, and with no French champion since 1985, other nations are gradually reshaping the distribution.",
+    "Zipf's law, however, speaks only in generalities — it offers no prediction for any given year's race."
+  ],
+  "questions": [
+    {
+      "question": "Which country has won the Tour de France the most times?",
+      "options": [
+        "France",
+        "Belgium",
+        "Spain",
+        "Italy"
+      ],
+      "answer": "France"
+    },
+    {
+      "question": "Why does the Tour de France data not match Zipf's law perfectly?",
+      "options": [
+        "Early races were dominated by French riders.",
+        "Belgium had exactly twice France's number of wins.",
+        "The race began before Zipf's law was discovered.",
+        "The book used to test the law contained too few words."
+      ],
+      "answer": "Early races were dominated by French riders."
+    },
+    {
+      "question": "What does Zipf's law imply about the Tour de France, despite its close overall fit to the winners' distribution?",
+      "options": [
+        "It describes a broad pattern but cannot predict the winner of a particular year.",
+        "It proves that France will win again whenever the pattern continues.",
+        "It shows that every country's results are determined only by race location.",
+        "It predicts that the number of French victories will never change."
+      ],
+      "answer": "It describes a broad pattern but cannot predict the winner of a particular year."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240716-the-mysterious-mathematical-law-behind-tour-de-france-winners"
+}

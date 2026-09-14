@@ -1,0 +1,59 @@
+{
+  "title": "The meds that can make the heat harder to handle",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some of the most commonly prescribed medications — including antidepressants, stimulants for ADHD, and blood pressure drugs — can make heatwaves harder to handle by interfering with the body's ability to regulate its temperature. Ileana Okumus, a 28-year-old in Brussels, discovered this during Europe's June heatwave. Her top-floor apartment reached 34C (93F); she slept roughly 18 hours, found it difficult to wake up, and worried her blood pressure had dropped. Only after seeing social media posts from people with similar symptoms did she connect the heat with medications she'd started two years earlier for depression and anxiety. In Los Angeles, Caroline Fraissinet, 36, noticed lost focus, irritability, and heavier sweating during July's unusually long, humid heatwave while taking an antidepressant, a mood stabilizer, and ADHD medication. SSRIs and SNRIs can put too much serotonin in the hypothalamus, the brain's thermoregulation center, disrupting cooling and causing excessive sweating in about one in five people who take antidepressants — a route to dehydration and electrolyte loss. Tricyclic antidepressants can trigger sweating or suppress it through their anticholinergic effect, raising body temperature either way. Antipsychotics block dopamine in the hypothalamus, and studies of previous heatwaves have linked their use to higher mortality. Stimulants such as Ritalin increase heat production, constrict blood vessels, and can mask exertion so people don't realize they're overheating. Diuretics, ACE inhibitors, and ARBs raise the risk of electrolyte imbalances, and the latter two can interfere with the hormone that triggers thirst — a combination family physician Logan Harper warns can lead to renal failure, heart attack, or other severe organ damage. Beta blockers limit blood flow to the skin, so the body releases heat less effectively. Older adults are especially vulnerable. People over 65 are likelier to take multiple medications, and a US study of older patients concluded they may face heightened risk of heat-related hospitalization even in the absence of heatwaves. Which combinations pose the greatest danger isn't well understood, Harper notes, and socioeconomic factors compound exposure. In Las Vegas at around 43C, Cecilia Ahanonu met a man in his 60s sleeping in a park while taking a diuretic and an SSRI; he didn't realize how overheated he was. She advised hydration and warned that any confusion signals possible heat stroke needing emergency care. All the clinicians caution against stopping medications without medical advice — though Okumus is now rethinking staying on hers.",
+  "sentences": [
+    "Some of the most commonly prescribed medications — including antidepressants, stimulants for ADHD, and blood pressure drugs — can make heatwaves harder to handle by interfering with the body's ability to regulate its temperature.",
+    "Ileana Okumus, a 28-year-old in Brussels, discovered this during Europe's June heatwave.",
+    "Her top-floor apartment reached 34C (93F); she slept roughly 18 hours, found it difficult to wake up, and worried her blood pressure had dropped.",
+    "Only after seeing social media posts from people with similar symptoms did she connect the heat with medications she'd started two years earlier for depression and anxiety.",
+    "In Los Angeles, Caroline Fraissinet, 36, noticed lost focus, irritability, and heavier sweating during July's unusually long, humid heatwave while taking an antidepressant, a mood stabilizer, and ADHD medication.",
+    "SSRIs and SNRIs can put too much serotonin in the hypothalamus, the brain's thermoregulation center, disrupting cooling and causing excessive sweating in about one in five people who take antidepressants — a route to dehydration and electrolyte loss.",
+    "Tricyclic antidepressants can trigger sweating or suppress it through their anticholinergic effect, raising body temperature either way.",
+    "Antipsychotics block dopamine in the hypothalamus, and studies of previous heatwaves have linked their use to higher mortality.",
+    "Stimulants such as Ritalin increase heat production, constrict blood vessels, and can mask exertion so people don't realize they're overheating.",
+    "Diuretics, ACE inhibitors, and ARBs raise the risk of electrolyte imbalances, and the latter two can interfere with the hormone that triggers thirst — a combination family physician Logan Harper warns can lead to renal failure, heart attack, or other severe organ damage.",
+    "Beta blockers limit blood flow to the skin, so the body releases heat less effectively.",
+    "Older adults are especially vulnerable.",
+    "People over 65 are likelier to take multiple medications, and a US study of older patients concluded they may face heightened risk of heat-related hospitalization even in the absence of heatwaves.",
+    "Which combinations pose the greatest danger isn't well understood, Harper notes, and socioeconomic factors compound exposure.",
+    "In Las Vegas at around 43C, Cecilia Ahanonu met a man in his 60s sleeping in a park while taking a diuretic and an SSRI; he didn't realize how overheated he was.",
+    "She advised hydration and warned that any confusion signals possible heat stroke needing emergency care.",
+    "All the clinicians caution against stopping medications without medical advice — though Okumus is now rethinking staying on hers."
+  ],
+  "questions": [
+    {
+      "question": "What did Ileana learn about her medicines during the heatwave?",
+      "options": [
+        "They were part of the problem during the heatwave.",
+        "They completely protected her from the heat.",
+        "They caused her apartment to become hotter.",
+        "They helped her wake up after sleeping."
+      ],
+      "answer": "They were part of the problem during the heatwave."
+    },
+    {
+      "question": "Why can SSRIs and SNRIs increase the risk of dehydration during hot weather?",
+      "options": [
+        "They can disrupt the brain's temperature-control center and cause excessive sweating.",
+        "They always stop people from feeling thirsty.",
+        "They directly increase the temperature inside people's homes.",
+        "They prevent the body from producing any sweat at all."
+      ],
+      "answer": "They can disrupt the brain's temperature-control center and cause excessive sweating."
+    },
+    {
+      "question": "Which statement best captures both why older adults may face greater heat-related risks and what remains uncertain about those risks?",
+      "options": [
+        "They are more likely to take several medicines, but the most dangerous combinations are not well understood.",
+        "They are less likely to take medicines, and doctors know exactly which combinations are most dangerous.",
+        "They face greater risk only because they live through more heatwaves, and socioeconomic factors do not matter.",
+        "They are protected from heat-related hospitalization unless an official heatwave is declared."
+      ],
+      "answer": "They are more likely to take several medicines, but the most dangerous combinations are not well understood."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260819-the-medications-that-can-make-the-heat-harder-to-handle"
+}

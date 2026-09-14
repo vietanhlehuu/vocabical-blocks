@@ -1,0 +1,57 @@
+{
+  "title": "The weird space that lies outside our Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For decades, the space between our Solar System and the nearest stars seemed like nothing worth studying up close. Then two spacecraft built in the 1970s began sending back the first reports from inside it. Voyager 1 crossed into interstellar space in 2012 and Voyager 2 followed in 2018; today they drift roughly 13 billion and 11 billion miles from Earth, farther than anything humanity has ever sent. What they found at the boundary wasn't a clean edge but a churning zone millions of kilometers thick, where the solar wind slams into the interstellar medium. Michele Bannister of the University of Canterbury compares it to \"the plunge pool under Niagara Falls.\" The heliosphere itself, the protective bubble the solar wind inflates, turned out to be larger than expected, which suggests the local interstellar medium is less dense than assumed. Elena Provornikova of Johns Hopkins estimates the heliopause is about one astronomical unit thick — 93 million miles, the average Earth–Sun distance — and cautions that it's a region full of complex processes, not a surface. The Sun's behavior shapes this border less than you'd think. When solar activity surged in 2014, a gust swept past Earth at close to 800 km per second (497 miles per second) and needed more than six months to reach the termination shock, more than 13 billion km (8.1 billion miles) out. Yet such surges barely dent the bubble's overall size; whether the heliosphere shrinks or grows depends mainly on how dense the interstellar wind is where it travels. Jamie Rankin of Princeton, who wrote the first PhD thesis based on the Voyagers' interstellar data, notes the boundary was shrinking when Voyager 1 crossed but expanding when Voyager 2 arrived. Her other key tool is Nasa's Ibex satellite, orbiting Earth since 2008, which maps the edge in three dimensions and caught a giant ribbon of atoms whose features shift in as little as six months. The Voyagers showed that 90% of incoming cosmic radiation gets filtered out by the Sun — \"If we didn't have the solar wind protecting us, I don't know if we'd be alive,\" Rankin says. Mysteries remain, including a possible hydrogen blanket around the heliosphere and an approaching interstellar cloud that could reshape it. Still loosely gripped by the Sun's gravity, which also holds the distant Oort Cloud, the two probes press on as our vanguard.",
+  "sentences": [
+    "For decades, the space between our Solar System and the nearest stars seemed like nothing worth studying up close.",
+    "Then two spacecraft built in the 1970s began sending back the first reports from inside it.",
+    "Voyager 1 crossed into interstellar space in 2012 and Voyager 2 followed in 2018; today they drift roughly 13 billion and 11 billion miles from Earth, farther than anything humanity has ever sent.",
+    "What they found at the boundary wasn't a clean edge but a churning zone millions of kilometers thick, where the solar wind slams into the interstellar medium.",
+    "Michele Bannister of the University of Canterbury compares it to \"the plunge pool under Niagara Falls.\"",
+    "The heliosphere itself, the protective bubble the solar wind inflates, turned out to be larger than expected, which suggests the local interstellar medium is less dense than assumed.",
+    "Elena Provornikova of Johns Hopkins estimates the heliopause is about one astronomical unit thick — 93 million miles, the average Earth–Sun distance — and cautions that it's a region full of complex processes, not a surface.",
+    "The Sun's behavior shapes this border less than you'd think.",
+    "When solar activity surged in 2014, a gust swept past Earth at close to 800 km per second (497 miles per second) and needed more than six months to reach the termination shock, more than 13 billion km (8.1 billion miles) out.",
+    "Yet such surges barely dent the bubble's overall size; whether the heliosphere shrinks or grows depends mainly on how dense the interstellar wind is where it travels.",
+    "Jamie Rankin of Princeton, who wrote the first PhD thesis based on the Voyagers' interstellar data, notes the boundary was shrinking when Voyager 1 crossed but expanding when Voyager 2 arrived.",
+    "Her other key tool is Nasa's Ibex satellite, orbiting Earth since 2008, which maps the edge in three dimensions and caught a giant ribbon of atoms whose features shift in as little as six months.",
+    "The Voyagers showed that 90% of incoming cosmic radiation gets filtered out by the Sun — \"If we didn't have the solar wind protecting us, I don't know if we'd be alive,\" Rankin says.",
+    "Mysteries remain, including a possible hydrogen blanket around the heliosphere and an approaching interstellar cloud that could reshape it.",
+    "Still loosely gripped by the Sun's gravity, which also holds the distant Oort Cloud, the two probes press on as our vanguard."
+  ],
+  "questions": [
+    {
+      "question": "When did Voyager 2 enter interstellar space?",
+      "options": [
+        "2008",
+        "2012",
+        "2018",
+        "2022"
+      ],
+      "answer": "2018"
+    },
+    {
+      "question": "According to the Voyagers' data, what mainly determines whether the heliosphere shrinks or grows?",
+      "options": [
+        "The speed of every solar-wind blast",
+        "The density of the interstellar space around it",
+        "The distance between Earth and the Sun",
+        "The number of spacecraft near the boundary"
+      ],
+      "answer": "The density of the interstellar space around it"
+    },
+    {
+      "question": "What did the fact that the heliosphere was larger than expected suggest about the local interstellar medium?",
+      "options": [
+        "It is denser than scientists had assumed",
+        "It is less dense than scientists had assumed",
+        "It has no magnetic fields",
+        "It is controlled entirely by solar activity"
+      ],
+      "answer": "It is less dense than scientists had assumed"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200908-the-weird-space-that-lies-outside-our-solar-system"
+}

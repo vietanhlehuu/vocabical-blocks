@@ -1,0 +1,58 @@
+{
+  "title": "‘Plyscrapers’: The rise of the wooden skyscraper",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wooden skyscrapers sound like a fable gone wrong, but they are sprouting up across the globe, from Vancouver to Vienna, and a small band of architects hopes to lead a full timber renaissance. Their case is practical. Concrete floors can take weeks to dry — several weeks per floor — while factory-cut wood panels slot into place within hours. Weight matters too: Murray Grove, a nine-story housing block in Hackney, would have needed 900 heavy trucks under a concrete design but took only 100. Then there is the climate math. Concrete and steel are thought to be responsible for about 8% and 5% of global emissions respectively, and one cubic meter of wood stores roughly a ton of CO2. Current projects include the 18-story T3 building in Minneapolis, the €60m (£44m/$58m) HoHo tower under construction in Vienna, and Trätoppen, a proposed 133m (436ft) tower for Stockholm. The obvious objections — strength, rot, fire — have answers, though not perfect ones. The Sakyamuni Pagoda of Fogong Temple in China has stood for 900 years, surviving at least seven serious earthquakes, including one in 1556 that killed nearly a million people. Wood is famously flexible, and raw timber does not rot unless it gets wet. Modern towers are not even made of plain boards but of engineered products such as cross-laminated timber (CLT), which is claimed — not proven — to be as strong as structural steel. In tests at the Fire Research Laboratory in Virginia, two one-bedroom apartments of engineered wood burned through their furnishings and then extinguished themselves; the structure only charred, and charring actually shields the wood beneath, while steel melts and weakens. But the caveats remain real. Insurance companies are not delighted, joining large panels together is hard at scale, open-plan offices need extra anchoring such as steel rods, and wind loads push designers toward concrete cores that some architects call cheating. Strictly speaking, there are not yet any true wooden skyscrapers: the Emporis Standards Committee requires at least 100m (330ft), taller than any timber building planned. For Anthony Thistleton, racing upward anyway reflects the ego of the architect — the honest reason to build in wood is environmental.",
+  "sentences": [
+    "Wooden skyscrapers sound like a fable gone wrong, but they are sprouting up across the globe, from Vancouver to Vienna, and a small band of architects hopes to lead a full timber renaissance.",
+    "Their case is practical.",
+    "Concrete floors can take weeks to dry — several weeks per floor — while factory-cut wood panels slot into place within hours.",
+    "Weight matters too: Murray Grove, a nine-story housing block in Hackney, would have needed 900 heavy trucks under a concrete design but took only 100.",
+    "Then there is the climate math.",
+    "Concrete and steel are thought to be responsible for about 8% and 5% of global emissions respectively, and one cubic meter of wood stores roughly a ton of CO2.",
+    "Current projects include the 18-story T3 building in Minneapolis, the €60m (£44m/$58m) HoHo tower under construction in Vienna, and Trätoppen, a proposed 133m (436ft) tower for Stockholm.",
+    "The obvious objections — strength, rot, fire — have answers, though not perfect ones.",
+    "The Sakyamuni Pagoda of Fogong Temple in China has stood for 900 years, surviving at least seven serious earthquakes, including one in 1556 that killed nearly a million people.",
+    "Wood is famously flexible, and raw timber does not rot unless it gets wet.",
+    "Modern towers are not even made of plain boards but of engineered products such as cross-laminated timber (CLT), which is claimed — not proven — to be as strong as structural steel.",
+    "In tests at the Fire Research Laboratory in Virginia, two one-bedroom apartments of engineered wood burned through their furnishings and then extinguished themselves; the structure only charred, and charring actually shields the wood beneath, while steel melts and weakens.",
+    "But the caveats remain real.",
+    "Insurance companies are not delighted, joining large panels together is hard at scale, open-plan offices need extra anchoring such as steel rods, and wind loads push designers toward concrete cores that some architects call cheating.",
+    "Strictly speaking, there are not yet any true wooden skyscrapers: the Emporis Standards Committee requires at least 100m (330ft), taller than any timber building planned.",
+    "For Anthony Thistleton, racing upward anyway reflects the ego of the architect — the honest reason to build in wood is environmental."
+  ],
+  "questions": [
+    {
+      "question": "Why are wood buildings good for the planet?",
+      "options": [
+        "Trees take in carbon dioxide.",
+        "Wood buildings never need repairs.",
+        "Wood is heavier than concrete.",
+        "Concrete creates no carbon emissions."
+      ],
+      "answer": "Trees take in carbon dioxide."
+    },
+    {
+      "question": "How did using wood instead of concrete change the number of delivery trucks needed for Murray Grove in London?",
+      "options": [
+        "It reduced the number from 900 to 100.",
+        "It increased the number from 100 to 900.",
+        "It reduced the number from 900 to 500.",
+        "It made no difference to the number of trucks."
+      ],
+      "answer": "It reduced the number from 900 to 100."
+    },
+    {
+      "question": "What does Anthony Thistleton suggest is the honest reason for building with wood, despite the architectural ambition to build taller?",
+      "options": [
+        "To reduce environmental harm.",
+        "To prove that wood is stronger than steel.",
+        "To avoid using any concrete in cities.",
+        "To satisfy insurance companies."
+      ],
+      "answer": "To reduce environmental harm."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20171026-the-rise-of-skyscrapers-made-of-wood"
+}

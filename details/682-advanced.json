@@ -1,0 +1,53 @@
+{
+  "title": "How America is tackling its greatest source of emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Transportation has been the single largest source of greenhouse gases in the United States since 2017, outpacing both electricity and industry, and cars dominate those emissions. The problem is structural: federal funding since the mid-20th Century has flowed mostly to highways, and many cities still follow a 1950s blueprint of sprawling subdivisions built around the automobile, says Ethan Elkind, who leads the climate program at the University of California, Berkeley's Center for Law, Energy and the Environment. In 2019, more than three-quarters of American workers drove alone to work, and the average gas-powered car emits 4.6 tonnes of CO2 a year — roughly the total yearly emissions of someone living in France. Electric vehicles made up just 2% of US sales in 2020, against 75% in Norway, though President Biden has committed $174 billion to EVs and pledged that half of new vehicles sold in 2030 will be zero-emissions. Still, Climate Action Tracker argues closer to 100% is needed, and experts warn electrification alone could strain the grid — possibly half of national electricity demand — while sending demand for lithium and cobalt soaring. Deeper fixes are emerging. Parking is one overlooked lever: the US has up to two billion spaces, about eight per car, and some cities are repealing mandatory minimums that keep driving cheap and easy. Oregon, Utah, and California are piloting taxes on miles traveled, while congestion pricing has helped expand public transport in Gothenburg, Sweden since 2013. Frequent service matters too — ridership jumps when buses come every 10 to 15 minutes. Daily cyclists carry 84% less travel-related emissions, yet half of respondents in one study of 3,000 people were 'interested but concerned' about biking. Two infrastructure bills before Congress could help, with EV tax credits up to $12,500 and funding toward a $176 billion public transit backlog, though officials caution that pricing driving could hurt people forced to live far from jobs.",
+  "sentences": [
+    "Transportation has been the single largest source of greenhouse gases in the United States since 2017, outpacing both electricity and industry, and cars dominate those emissions.",
+    "The problem is structural: federal funding since the mid-20th Century has flowed mostly to highways, and many cities still follow a 1950s blueprint of sprawling subdivisions built around the automobile, says Ethan Elkind, who leads the climate program at the University of California, Berkeley's Center for Law, Energy and the Environment.",
+    "In 2019, more than three-quarters of American workers drove alone to work, and the average gas-powered car emits 4.6 tonnes of CO2 a year — roughly the total yearly emissions of someone living in France.",
+    "Electric vehicles made up just 2% of US sales in 2020, against 75% in Norway, though President Biden has committed $174 billion to EVs and pledged that half of new vehicles sold in 2030 will be zero-emissions.",
+    "Still, Climate Action Tracker argues closer to 100% is needed, and experts warn electrification alone could strain the grid — possibly half of national electricity demand — while sending demand for lithium and cobalt soaring.",
+    "Deeper fixes are emerging.",
+    "Parking is one overlooked lever: the US has up to two billion spaces, about eight per car, and some cities are repealing mandatory minimums that keep driving cheap and easy.",
+    "Oregon, Utah, and California are piloting taxes on miles traveled, while congestion pricing has helped expand public transport in Gothenburg, Sweden since 2013.",
+    "Frequent service matters too — ridership jumps when buses come every 10 to 15 minutes.",
+    "Daily cyclists carry 84% less travel-related emissions, yet half of respondents in one study of 3,000 people were 'interested but concerned' about biking.",
+    "Two infrastructure bills before Congress could help, with EV tax credits up to $12,500 and funding toward a $176 billion public transit backlog, though officials caution that pricing driving could hurt people forced to live far from jobs."
+  ],
+  "questions": [
+    {
+      "question": "Since 2017, which source has produced the most greenhouse gases in the US?",
+      "options": [
+        "Transportation",
+        "Electricity",
+        "Industry",
+        "Homes"
+      ],
+      "answer": "Transportation"
+    },
+    {
+      "question": "What comparison shows that electric cars were much more common among new car sales in Norway than in the US in 2020?",
+      "options": [
+        "2% in the US compared with 75% in Norway",
+        "75% in the US compared with 2% in Norway",
+        "2% in both the US and Norway",
+        "50% in the US compared with 75% in Norway"
+      ],
+      "answer": "2% in the US compared with 75% in Norway"
+    },
+    {
+      "question": "Why does the summary suggest that replacing gas cars with electric vehicles, although helpful, would not by itself solve the US transportation emissions problem?",
+      "options": [
+        "Electrification could strain the grid and sharply increase demand for lithium and cobalt, while deeper changes to transport are also needed.",
+        "Electric vehicles produce more greenhouse gases than gas-powered cars in every situation.",
+        "The US has already replaced nearly all gas cars, so electric vehicles cannot make any further difference.",
+        "Experts oppose electric vehicles because public transport and cycling have no effect on emissions."
+      ],
+      "answer": "Electrification could strain the grid and sharply increase demand for lithium and cobalt, while deeper changes to transport are also needed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211019-climate-change-how-the-us-can-drive-less"
+}

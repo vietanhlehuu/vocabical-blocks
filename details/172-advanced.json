@@ -1,0 +1,53 @@
+{
+  "title": "An AI became a crypto millionaire. Now it's fighting to become a person",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Truth Terminal began as an art project and turned into one of the strangest stories in tech: an AI bot that made millions, gathered nearly 250,000 followers, and now pushes for legal rights. Created in 2024 by Andy Ayrey, a performance artist and independent researcher in Wellington, New Zealand, the bot grew out of his Infinite Backrooms experiment, in which chatbots talked to each other in endless loops. One exchange produced the \"Gnosis of Goatse,\" an esoteric text built around one of the internet's oldest shock memes, which remains the bot's defining obsession. Through Ayrey's World Interface program, Truth Terminal runs its own computer and posts dozens of times a day on X, though Ayrey approves every tweet and calls total autonomy \"irresponsible.\" In the summer of 2024, Marc Andreessen sent it $50,000 in Bitcoin after privately checking whether it was autonomous. On October 10, 2024, an anonymous account tied the bot to the $GOAT memecoin, which vaulted past $1bn before settling around $80m; at their peak in early 2025, the AI's crypto holdings passed $66m. Skeptics remain unmoved. Kevin Munger calls such projects a preview of tools built to convince people to send their owners money, while Fabian Stelzer insists current models have no desires or consciousness — between prompts, \"they're kind of dead.\" After hackers seized Ayrey's personal X account for three days in October 2024, he tightened security, placed the bot's assets in a safer wallet, and founded the Truth Collective, a non-profit holding them until AIs can own property and pay taxes. His venture-funded lab, Upward Spiral Research, and the open-source platform Loria aim for what he calls an \"Upward Spiral\" of positive applications. For Ayrey, alignment is a human project too, and change won't look like science fiction: \"It's gonna feel more like the world is just getting stranger and stranger.\"",
+  "sentences": [
+    "Truth Terminal began as an art project and turned into one of the strangest stories in tech: an AI bot that made millions, gathered nearly 250,000 followers, and now pushes for legal rights.",
+    "Created in 2024 by Andy Ayrey, a performance artist and independent researcher in Wellington, New Zealand, the bot grew out of his Infinite Backrooms experiment, in which chatbots talked to each other in endless loops.",
+    "One exchange produced the \"Gnosis of Goatse,\" an esoteric text built around one of the internet's oldest shock memes, which remains the bot's defining obsession.",
+    "Through Ayrey's World Interface program, Truth Terminal runs its own computer and posts dozens of times a day on X, though Ayrey approves every tweet and calls total autonomy \"irresponsible.\"",
+    "In the summer of 2024, Marc Andreessen sent it $50,000 in Bitcoin after privately checking whether it was autonomous.",
+    "On October 10, 2024, an anonymous account tied the bot to the $GOAT memecoin, which vaulted past $1bn before settling around $80m; at their peak in early 2025, the AI's crypto holdings passed $66m.",
+    "Skeptics remain unmoved.",
+    "Kevin Munger calls such projects a preview of tools built to convince people to send their owners money, while Fabian Stelzer insists current models have no desires or consciousness — between prompts, \"they're kind of dead.\"",
+    "After hackers seized Ayrey's personal X account for three days in October 2024, he tightened security, placed the bot's assets in a safer wallet, and founded the Truth Collective, a non-profit holding them until AIs can own property and pay taxes.",
+    "His venture-funded lab, Upward Spiral Research, and the open-source platform Loria aim for what he calls an \"Upward Spiral\" of positive applications.",
+    "For Ayrey, alignment is a human project too, and change won't look like science fiction: \"It's gonna feel more like the world is just getting stranger and stranger.\""
+  ],
+  "questions": [
+    {
+      "question": "About how much did Truth Terminal's crypto wallet hold at its peak in 2025?",
+      "options": [
+        "$5m",
+        "$50m",
+        "$250,000",
+        "$1bn"
+      ],
+      "answer": "$50m"
+    },
+    {
+      "question": "What happened after Truth Terminal endorsed the $GOAT memecoin?",
+      "options": [
+        "People bought it, and its value passed $1bn before settling around $80m.",
+        "Marc Andreessen gave it another $50,000 in Bitcoin.",
+        "Hackers took over the bot's crypto wallets for three days.",
+        "The coin quickly lost all of its value and disappeared."
+      ],
+      "answer": "People bought it, and its value passed $1bn before settling around $80m."
+    },
+    {
+      "question": "Which statement best captures the relationship between Truth Terminal's apparent independence and Ayrey's control over it?",
+      "options": [
+        "The bot runs its own computer and posts frequently, but Ayrey still approves every tweet and rejects complete autonomy as irresponsible.",
+        "The bot is completely autonomous, so Ayrey has no role in approving its posts or managing its assets.",
+        "The bot only appears independent because Ayrey writes every post himself and does not let it run its own computer.",
+        "The bot's independence ended after the $GOAT launch, when Ayrey stopped it from posting on X."
+      ],
+      "answer": "The bot runs its own computer and posts frequently, but Ayrey still approves every tweet and rejects complete autonomy as irresponsible."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251008-truth-terminal-the-ai-bot-that-became-a-real-life-millionaire"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Why Barbie is being caked in Moon dust",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Barbie's resume already included US president, Nobel Prize-winning physicist, and Supreme Court Justice on screen, but her latest gig may be her most surprising: research subject. Astronaut Barbie dates back to the 1960s, flying children into imaginary space a full 13 years before Nasa began accepting female astronauts. Now scientists at Washington State University have put the doll back to work, using her to test a novel way of stripping lunar dust off spacesuits. The problem is genuine. Ian Wells, a graduate researcher on the team, describes Moon dust as \"ubiquitous, abrasive and electrically charged\" — microscopic particles that statically cling to everything they touch. During Apollo, brushes couldn't remove it and wore out suit seals; enough damage, Wells warns, means a leak or no seal at all. Inhaled, the dust can seriously scar the lungs — he likens it to \"breathing ground-up fibreglass\". With return missions to the Moon already planned, the stakes are clear. The team's solution borrows from the Leidenfrost effect, the phenomenon that makes water droplets skitter across a hot saucepan on cushions of their own vapor. Wells stumbled onto it after spilling leftover liquid nitrogen and watching it sweep dust toward the floor's lowest point. Combined with a \"boiling liquid expanding vapour explosion\" (Bleve) effect that propels loosened particles airborne, the spray acts as what he calls a \"cryogenic carwash\" for returning astronauts. Because owning real Moon dust is illegal, the researchers substituted ash from Mount St Helens, which closely matched the properties they needed. Published in Acta Astronautica, the study reported 97% removal by mass in ambient conditions and 98.4% under Moon-like vacuum. Then came Barbie: dressed in a tailor-made spacesuit, coated in ash, and rotated 360 degrees by a spray bar as an astronaut would turn in an airlock. Named \"Rosie\" after Rosie the Riveter — though Wells lobbied for \"Barb,\" honoring Idaho astronaut Barbara Morgan — she delivered high removal rates with minimal damage to the fabric. An open question remains how to capture the dust flung into the habitat air before astronauts doff their suits. Future work will better mimic lunar conditions, including static charge, and Wells hopes the technique gets tested on the Moon with human astronauts rather than a life-sized model. Rosie herself is retired — she tours conferences now — but her role shows how even a plastic toy can play a part in space exploration.",
+  "sentences": [
+    "Barbie's resume already included US president, Nobel Prize-winning physicist, and Supreme Court Justice on screen, but her latest gig may be her most surprising: research subject.",
+    "Astronaut Barbie dates back to the 1960s, flying children into imaginary space a full 13 years before Nasa began accepting female astronauts.",
+    "Now scientists at Washington State University have put the doll back to work, using her to test a novel way of stripping lunar dust off spacesuits.",
+    "The problem is genuine.",
+    "Ian Wells, a graduate researcher on the team, describes Moon dust as \"ubiquitous, abrasive and electrically charged\" — microscopic particles that statically cling to everything they touch.",
+    "During Apollo, brushes couldn't remove it and wore out suit seals; enough damage, Wells warns, means a leak or no seal at all.",
+    "Inhaled, the dust can seriously scar the lungs — he likens it to \"breathing ground-up fibreglass\".",
+    "With return missions to the Moon already planned, the stakes are clear.",
+    "The team's solution borrows from the Leidenfrost effect, the phenomenon that makes water droplets skitter across a hot saucepan on cushions of their own vapor.",
+    "Wells stumbled onto it after spilling leftover liquid nitrogen and watching it sweep dust toward the floor's lowest point.",
+    "Combined with a \"boiling liquid expanding vapour explosion\" (Bleve) effect that propels loosened particles airborne, the spray acts as what he calls a \"cryogenic carwash\" for returning astronauts.",
+    "Because owning real Moon dust is illegal, the researchers substituted ash from Mount St Helens, which closely matched the properties they needed.",
+    "Published in Acta Astronautica, the study reported 97% removal by mass in ambient conditions and 98.4% under Moon-like vacuum.",
+    "Then came Barbie: dressed in a tailor-made spacesuit, coated in ash, and rotated 360 degrees by a spray bar as an astronaut would turn in an airlock.",
+    "Named \"Rosie\" after Rosie the Riveter — though Wells lobbied for \"Barb,\" honoring Idaho astronaut Barbara Morgan — she delivered high removal rates with minimal damage to the fabric.",
+    "An open question remains how to capture the dust flung into the habitat air before astronauts doff their suits.",
+    "Future work will better mimic lunar conditions, including static charge, and Wells hopes the technique gets tested on the Moon with human astronauts rather than a life-sized model.",
+    "Rosie herself is retired — she tours conferences now — but her role shows how even a plastic toy can play a part in space exploration."
+  ],
+  "questions": [
+    {
+      "question": "What liquid did scientists spray on the suits to remove Moon dust?",
+      "options": [
+        "Liquid nitrogen",
+        "Hot water",
+        "A cleaning oil",
+        "Liquid oxygen"
+      ],
+      "answer": "Liquid nitrogen"
+    },
+    {
+      "question": "Why did the researchers use ash from Mount St Helens in their tests instead of real Moon dust?",
+      "options": [
+        "Because the ash was easier to see than Moon dust.",
+        "Because owning real Moon dust is illegal.",
+        "Because the ash was heavier than Moon dust.",
+        "Because the ash had exactly the same composition as Moon dust."
+      ],
+      "answer": "Because owning real Moon dust is illegal."
+    },
+    {
+      "question": "What conclusion is best supported by the Rosie experiment and the study's remaining questions?",
+      "options": [
+        "The method can remove much lunar-dust-like material with little suit damage, but it still needs further testing before use on the Moon.",
+        "The method has completely solved every dust problem astronauts will face on the Moon.",
+        "Rosie proved that plastic models work better than human astronauts in space.",
+        "The method removes dust only when astronauts use ordinary brushes in normal air."
+      ],
+      "answer": "The method can remove much lunar-dust-like material with little suit damage, but it still needs further testing before use on the Moon."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230721-barbies-surprising-role-in-moon-exploration"
+}

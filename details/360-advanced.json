@@ -1,0 +1,57 @@
+{
+  "title": "The sperm whale 'phonetic alphabet' revealed by AI",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Sperm whales lead lives humans rarely see. They hunt giant squid in the midnight zone, echolocating through water so deep that sunlight never reaches it, and they can dive past 3km (10,000ft) while holding their breath for up to two hours. Even basics remain puzzling: as marine scientist Kirsten Young of the University of Exeter points out, sperm whales swim at only about 3 knots (5.5 km/h or 3.5mph) while squid are fast — so how the whales catch prey at all, whether the squid slow down or the whales stun them with sound, nobody really knows. Now AI is opening a window. The Cetacean Translation Initiative (Ceti) says its researchers used AI to decode a \"sperm whale phonetic alphabet.\" Shane Gero founded The Dominica Sperm Whale Project in 2005 to study some 400 whales in the Eastern Caribbean; after almost 20 years and thousands of hours of observation, machine analysis of nearly 9,000 recordings identified 156 distinct codas — rhythmic click sequences — where scientists had long assumed just 21. Each coda packs between three and 40 rapid clicks, and the whales vary tempo, stretch and compress timing like a musician's rubato, sometimes adding an extra click as a kind of ornamentation. Lead author Pratyusha Sharma of MIT compares it to 'what' versus 'whaaaat!?': the same unit carrying different contextual weight. The phoneme-like features also combine, which lets the whales build a vast repertoire of distinct vocalizations. Tempting as it is to jump to conclusions about intelligence, their ability to reason, or how they store and share information, the researchers themselves refuse to. Gruber says it tells us nothing yet — 'we're at base camp.' And not everyone is convinced; some experts warn against an anthropocentric focus on language. Young calls the work an incremental step, though she hopes that grasping something like how much grandmothers matter to whales could drive changes in human behavior to protect them. Listed as 'vulnerable' by the IUCN, sperm whales are still recovering from commercial hunting in the 19th and 20th Centuries and now face climate change, ocean noise pollution, and ship strikes. As Young puts it, we really have no idea what they're saying — but the better we understand these amazing animals, the more we'll know about how to protect them.",
+  "sentences": [
+    "Sperm whales lead lives humans rarely see.",
+    "They hunt giant squid in the midnight zone, echolocating through water so deep that sunlight never reaches it, and they can dive past 3km (10,000ft) while holding their breath for up to two hours.",
+    "Even basics remain puzzling: as marine scientist Kirsten Young of the University of Exeter points out, sperm whales swim at only about 3 knots (5.5 km/h or 3.5mph) while squid are fast — so how the whales catch prey at all, whether the squid slow down or the whales stun them with sound, nobody really knows.",
+    "Now AI is opening a window.",
+    "The Cetacean Translation Initiative (Ceti) says its researchers used AI to decode a \"sperm whale phonetic alphabet.\"",
+    "Shane Gero founded The Dominica Sperm Whale Project in 2005 to study some 400 whales in the Eastern Caribbean; after almost 20 years and thousands of hours of observation, machine analysis of nearly 9,000 recordings identified 156 distinct codas — rhythmic click sequences — where scientists had long assumed just 21.",
+    "Each coda packs between three and 40 rapid clicks, and the whales vary tempo, stretch and compress timing like a musician's rubato, sometimes adding an extra click as a kind of ornamentation.",
+    "Lead author Pratyusha Sharma of MIT compares it to 'what' versus 'whaaaat!?': the same unit carrying different contextual weight.",
+    "The phoneme-like features also combine, which lets the whales build a vast repertoire of distinct vocalizations.",
+    "Tempting as it is to jump to conclusions about intelligence, their ability to reason, or how they store and share information, the researchers themselves refuse to.",
+    "Gruber says it tells us nothing yet — 'we're at base camp.'",
+    "And not everyone is convinced; some experts warn against an anthropocentric focus on language.",
+    "Young calls the work an incremental step, though she hopes that grasping something like how much grandmothers matter to whales could drive changes in human behavior to protect them.",
+    "Listed as 'vulnerable' by the IUCN, sperm whales are still recovering from commercial hunting in the 19th and 20th Centuries and now face climate change, ocean noise pollution, and ship strikes.",
+    "As Young puts it, we really have no idea what they're saying — but the better we understand these amazing animals, the more we'll know about how to protect them."
+  ],
+  "questions": [
+    {
+      "question": "How many different kinds of sperm whale codas did the scientists find?",
+      "options": [
+        "21",
+        "156",
+        "400",
+        "9,000"
+      ],
+      "answer": "156"
+    },
+    {
+      "question": "Why is it still a mystery how sperm whales catch squid?",
+      "options": [
+        "The whales swim slowly, while the squid are fast.",
+        "The whales can only hunt when sunlight reaches the water.",
+        "The whales spend most of their time eating plants.",
+        "The squid make clicking sounds that confuse the scientists."
+      ],
+      "answer": "The whales swim slowly, while the squid are fast."
+    },
+    {
+      "question": "What does the discovery of varied sperm whale codas support, while not yet proving human-style language or intelligence?",
+      "options": [
+        "The whales have a large repertoire of distinct vocalizations, but what it means remains unknown.",
+        "The whales have already been shown to use a language as complex as human language.",
+        "The whales' codas prove that they can reason and share information exactly as humans do.",
+        "The whales use only one fixed sound pattern, although scientists have recorded many clicks."
+      ],
+      "answer": "The whales have a large repertoire of distinct vocalizations, but what it means remains unknown."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240709-the-sperm-whale-phonetic-alphabet-revealed-by-ai"
+}

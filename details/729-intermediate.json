@@ -1,0 +1,40 @@
+{
+  "title": "Are nut butters bad for your health?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nut butters have a reputation for being unhealthy, but the science is more complicated. Nuts themselves are well proven to be good for us: they contain fiber and healthy fats, and studies have linked them to a lower risk of cardiovascular disease and cancer. Yet a 2019 study of more than half a million people found that only whole nuts were associated with a lower risk of cancer, respiratory disease, and heart disease — peanut butter showed no such benefit. Because it was a population study, it couldn't prove cause and effect, and people who ate peanut butter were more likely to smoke, eat red meat, and skip exercise. There are few intervention studies on nut butters, though one small study of 38 adults found that almonds and almond butter both lowered LDL cholesterol over four weeks. Processing matters less than you might think: grinding removes only a little fiber, and it may actually release extra calories and nutrients that our bodies can't get from whole nuts. Smooth varieties may contain more fat than crunchy ones. The bigger concern is added ingredients like salt, sugar, and palm oil, so experts suggest choosing natural nut butters and eating a variety of nuts.",
+  "sentences": [
+    "Nut butters have a reputation for being unhealthy, but the science is more complicated.",
+    "Nuts themselves are well proven to be good for us: they contain fiber and healthy fats, and studies have linked them to a lower risk of cardiovascular disease and cancer.",
+    "Yet a 2019 study of more than half a million people found that only whole nuts were associated with a lower risk of cancer, respiratory disease, and heart disease — peanut butter showed no such benefit.",
+    "Because it was a population study, it couldn't prove cause and effect, and people who ate peanut butter were more likely to smoke, eat red meat, and skip exercise.",
+    "There are few intervention studies on nut butters, though one small study of 38 adults found that almonds and almond butter both lowered LDL cholesterol over four weeks.",
+    "Processing matters less than you might think: grinding removes only a little fiber, and it may actually release extra calories and nutrients that our bodies can't get from whole nuts.",
+    "Smooth varieties may contain more fat than crunchy ones.",
+    "The bigger concern is added ingredients like salt, sugar, and palm oil, so experts suggest choosing natural nut butters and eating a variety of nuts."
+  ],
+  "questions": [
+    {
+      "question": "What were whole nuts linked to in the 2019 study?",
+      "options": [
+        "A higher risk of cancer and heart disease",
+        "A lower risk of cancer and heart disease",
+        "A lower risk of smoking-related disease only",
+        "No change in health risk"
+      ],
+      "answer": "A lower risk of cancer and heart disease"
+    },
+    {
+      "question": "Why could the 2019 population study not prove that eating whole nuts causes better health?",
+      "options": [
+        "It studied too few people to find any health pattern",
+        "It measured only the amount of fiber in the nuts",
+        "It was an observational study, and the groups differed in other habits",
+        "It compared almond butter with several kinds of whole nuts"
+      ],
+      "answer": "It was an observational study, and the groups differed in other habits"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210225-are-nut-butters-bad-for-your-health"
+}

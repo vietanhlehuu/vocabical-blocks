@@ -1,0 +1,57 @@
+{
+  "title": "Why 'bio' and 'green' don't mean what you think",
+  "introduction": null,
+  "language": "en",
+  "main_content": "\"Bio\" sells. So do \"green\", \"clean\", \"natural\", and \"sustainable\" — buzzwords so pervasive in advertising that separating genuine environmental practice from empty ones has become genuinely hard. As public enthusiasm for climate action has surged, so have corporate climate claims, blurring that line and feeding \"greenwashing\": misleading statements that exploit a gray zone because they're often technically true. Peter Seele, a professor of corporate social responsibility at the Università della Svizzera italiana in Switzerland, says that's exactly why companies get away with it. Regulators are taking notice. An EU Commission analysis of online traders assessed 344 seemingly dubious claims and found national authorities had reason to believe 42% were false, deceptive, or potentially unfair under EU rules. In fashion, the Changing Markets Foundation found 59% of environmental claims by European brands, among them Zara and H&M, unsubstantiated or misleading. Even accurate labels can obscure more than they reveal. Organic cotton is highly water intensive, and cotton is thirsty wherever it grows — per WWF, roughly 8,500 liters (1,870 gallons) goes into one pair of jeans — much of it raised in drought-stressed regions, organic or not. Recycled polyester still sheds microfibers; the IUCN estimates textiles account for 35% of microplastics entering the oceans, and a single wash can release over 700,000 fibers. Why do we fall for it? Experts point to our instinctive association of green with positive feelings, plus guilt about consumption and the status appeal of looking eco-conscious. Most shoppers also lack the time or expertise to fact-check anything — a Capgemini survey of 7,500 adults found nearly half felt they lacked the information to verify sustainability claims, and 44% simply didn't trust them. Tellingly, in Segev's own experiment, participants couldn't distinguish a substantiated ad from an unsubstantiated twin until given guidelines. The defenses available are imperfect: transparency tools like the Higg Index, third-party certificates such as those in the Global Ecolabelling Network — though a 2022 Changing Markets Foundation report found five of ten major UK certification schemes failed to clearly address half or more of the factors they were scored on, such as transparency and independence — and Orsola de Castro's simple rule of thumb: watch out for sensationalism, because sustainable solutions are often quiet.",
+  "sentences": [
+    "\"Bio\" sells.",
+    "So do \"green\", \"clean\", \"natural\", and \"sustainable\" — buzzwords so pervasive in advertising that separating genuine environmental practice from empty ones has become genuinely hard.",
+    "As public enthusiasm for climate action has surged, so have corporate climate claims, blurring that line and feeding \"greenwashing\": misleading statements that exploit a gray zone because they're often technically true.",
+    "Peter Seele, a professor of corporate social responsibility at the Università della Svizzera italiana in Switzerland, says that's exactly why companies get away with it.",
+    "Regulators are taking notice.",
+    "An EU Commission analysis of online traders assessed 344 seemingly dubious claims and found national authorities had reason to believe 42% were false, deceptive, or potentially unfair under EU rules.",
+    "In fashion, the Changing Markets Foundation found 59% of environmental claims by European brands, among them Zara and H&M, unsubstantiated or misleading.",
+    "Even accurate labels can obscure more than they reveal.",
+    "Organic cotton is highly water intensive, and cotton is thirsty wherever it grows — per WWF, roughly 8,500 liters (1,870 gallons) goes into one pair of jeans — much of it raised in drought-stressed regions, organic or not.",
+    "Recycled polyester still sheds microfibers; the IUCN estimates textiles account for 35% of microplastics entering the oceans, and a single wash can release over 700,000 fibers.",
+    "Why do we fall for it?",
+    "Experts point to our instinctive association of green with positive feelings, plus guilt about consumption and the status appeal of looking eco-conscious.",
+    "Most shoppers also lack the time or expertise to fact-check anything — a Capgemini survey of 7,500 adults found nearly half felt they lacked the information to verify sustainability claims, and 44% simply didn't trust them.",
+    "Tellingly, in Segev's own experiment, participants couldn't distinguish a substantiated ad from an unsubstantiated twin until given guidelines.",
+    "The defenses available are imperfect: transparency tools like the Higg Index, third-party certificates such as those in the Global Ecolabelling Network — though a 2022 Changing Markets Foundation report found five of ten major UK certification schemes failed to clearly address half or more of the factors they were scored on, such as transparency and independence — and Orsola de Castro's simple rule of thumb: watch out for sensationalism, because sustainable solutions are often quiet."
+  ],
+  "questions": [
+    {
+      "question": "What is greenwashing?",
+      "options": [
+        "Claims that use environmental words to sell products but may be unclear or untrue.",
+        "Certificates that prove every product is environmentally safe.",
+        "A process for making jeans with less than 8,500 liters of water.",
+        "An EU law that stops companies from using the word green."
+      ],
+      "answer": "Claims that use environmental words to sell products but may be unclear or untrue."
+    },
+    {
+      "question": "Why can a green claim mislead people even when it is technically true?",
+      "options": [
+        "It may be true in a narrow sense while hiding important information or lacking clear proof.",
+        "People assume that every product with a green label uses no water.",
+        "Companies are required to make all green claims completely false.",
+        "Consumers usually trust third-party certificates more than any other evidence."
+      ],
+      "answer": "It may be true in a narrow sense while hiding important information or lacking clear proof."
+    },
+    {
+      "question": "What does Segev’s experiment suggest about why consumers may need clear guidelines when judging environmental advertisements?",
+      "options": [
+        "Consumers may need clear guidelines because even substantiated and unsubstantiated ads can look identical.",
+        "Third-party certificates always make environmental claims trustworthy.",
+        "Most green claims are false rather than technically true.",
+        "Shoppers can fact-check claims easily when they feel eco-conscious."
+      ],
+      "answer": "Consumers may need clear guidelines because even substantiated and unsubstantiated ads can look identical."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220330-why-bio-and-green-dont-mean-what-you-think"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "'It's insane to build the same thing and expect different results': Can LA fire-proof itself?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Half a year after the January 2025 wildfires tore through Los Angeles, destroying more than 16,000 homes and buildings, the city remains caught between urgency and caution. Rebuilding has been slow — in Pacific Palisades, which lost 6,837 structures, only 125 rebuild permits had been issued out of 558 applications — and some contractors want to loosen environmental and permitting rules, while wildfire experts and sustainability advocates push the other way. California's wildfire building code dates to 2008 and requires non-combustible materials and defensible space; it applies in only five states. Post-2008 homes in Pacific Palisades followed it, but much of Altadena, hit by the Eaton Fire, did not. Cal Fire's March expansion of its risk maps will bring roughly 500 additional damaged homes under the code by late July 2025, yet leaves about 7,800 structures outside the zone. Alternatives exist — compressed earth blocks rebuilt after Colorado's 2021 Superior fire, and CalEarth's super adobe earthbags — but certification is costly. Khalili says burn tests run $40-50k per material, and seismic testing can triple or quadruple that, making approval arduous even before jurisdictions weigh in. There are cheaper paths: a 2022 IBHS and Headwaters Economics report found wildfire-resistant construction adds just 2% to 13% to a new home's cost, and simple retrofits like fiber cement siding or clearing bark mulch cost little. Yet Giammanco's March 2025 report showed compliance helps most when neighbors act too — hardened homes still burned when surrounding properties hadn't, because ignited houses become \"fuel bombs.\" History offers precedent: cities mandated hydrants and sprinklers after Chicago and San Francisco burned, and earthquake codes tightened in the 1970s. With a study finding climate change made the fire weather about 35% more likely, Barrett's case is simple: \"We can do this. We have done it before.\"",
+  "sentences": [
+    "Half a year after the January 2025 wildfires tore through Los Angeles, destroying more than 16,000 homes and buildings, the city remains caught between urgency and caution.",
+    "Rebuilding has been slow — in Pacific Palisades, which lost 6,837 structures, only 125 rebuild permits had been issued out of 558 applications — and some contractors want to loosen environmental and permitting rules, while wildfire experts and sustainability advocates push the other way.",
+    "California's wildfire building code dates to 2008 and requires non-combustible materials and defensible space; it applies in only five states.",
+    "Post-2008 homes in Pacific Palisades followed it, but much of Altadena, hit by the Eaton Fire, did not.",
+    "Cal Fire's March expansion of its risk maps will bring roughly 500 additional damaged homes under the code by late July 2025, yet leaves about 7,800 structures outside the zone.",
+    "Alternatives exist — compressed earth blocks rebuilt after Colorado's 2021 Superior fire, and CalEarth's super adobe earthbags — but certification is costly.",
+    "Khalili says burn tests run $40-50k per material, and seismic testing can triple or quadruple that, making approval arduous even before jurisdictions weigh in.",
+    "There are cheaper paths: a 2022 IBHS and Headwaters Economics report found wildfire-resistant construction adds just 2% to 13% to a new home's cost, and simple retrofits like fiber cement siding or clearing bark mulch cost little.",
+    "Yet Giammanco's March 2025 report showed compliance helps most when neighbors act too — hardened homes still burned when surrounding properties hadn't, because ignited houses become \"fuel bombs.\"",
+    "History offers precedent: cities mandated hydrants and sprinklers after Chicago and San Francisco burned, and earthquake codes tightened in the 1970s.",
+    "With a study finding climate change made the fire weather about 35% more likely, Barrett's case is simple: \"We can do this. We have done it before.\""
+  ],
+  "questions": [
+    {
+      "question": "What did the wildfires burn in Los Angeles six months ago?",
+      "options": [
+        "More than 16,000 homes and buildings",
+        "About 500 homes in the high-risk zone",
+        "Only 125 homes and buildings",
+        "Around 7,800 homes and buildings"
+      ],
+      "answer": "More than 16,000 homes and buildings"
+    },
+    {
+      "question": "What did California's updated 2008 building code require around homes?",
+      "options": [
+        "Fire-resistant materials and defensible space around homes",
+        "Traditional materials and plants close to the house",
+        "Alternative building methods without safety testing",
+        "Faster permits for every rebuilding application"
+      ],
+      "answer": "Fire-resistant materials and defensible space around homes"
+    },
+    {
+      "question": "What broader conclusion does Giammanco's report support about wildfire-resistant homes and community safety?",
+      "options": [
+        "Protecting individual homes works best when neighboring properties are protected too",
+        "Building-code compliance prevents every home from burning in a wildfire",
+        "Individual homeowners should delay rebuilding until all communities agree",
+        "Alternative materials are safer than code-compliant construction in every case"
+      ],
+      "answer": "Protecting individual homes works best when neighboring properties are protected too"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250626-can-la-fire-proof-itself"
+}

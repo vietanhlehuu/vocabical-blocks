@@ -1,0 +1,51 @@
+{
+  "title": "Who is really to blame for climate change?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Pinpointing responsibility for climate change turns out to be far trickier than it sounds, and how we frame it shapes the solutions we choose. The numbers point in several directions at once: a 2017 report attributed 70% of global greenhouse gas emissions over the previous two decades to just 100 fossil fuel producers, with an update naming the top 20 firms behind a third of global emissions. Exxon knew about climate change for decades while working to block measures to cut emissions, as Inside Climate News revealed in 2015 — and even the idea of a personal carbon footprint came from a 2005 BP campaign. Consumption tells another story: across 86 countries, the University of Leeds found the richest 10% consume roughly 20 times more energy than the poorest 10%, largely through flights, vacations, and long-distance driving. Yet Julia Steinberger, who co-authored that study, cautions that assigning emissions to consumers doesn't mean they hold real decision-making power; even April's pandemic lockdowns, which cut daily global CO2 by 17% against 2019 levels, showed lifestyle changes alone fall short. Geography complicates things further: the US accounts for a quarter of all emissions since 1751, while the billion people in Sub-Saharan Africa emit one-twentieth of the American average per person. Mohamed Adow argues wealthy countries carry an \"emissions debt\" and must lead, though he prefers framing the atmosphere as a shared global commons rather than assigning blame. Power can still be confronted from below, though, as Greta Thunberg showed when she told elites gathered at Davos in 2019 that many of them were to blame for sacrificing priceless values to keep making money. The deeper question isn't who to blame but who holds the power to change the systems driving inaction.",
+  "sentences": [
+    "Pinpointing responsibility for climate change turns out to be far trickier than it sounds, and how we frame it shapes the solutions we choose.",
+    "The numbers point in several directions at once: a 2017 report attributed 70% of global greenhouse gas emissions over the previous two decades to just 100 fossil fuel producers, with an update naming the top 20 firms behind a third of global emissions.",
+    "Exxon knew about climate change for decades while working to block measures to cut emissions, as Inside Climate News revealed in 2015 — and even the idea of a personal carbon footprint came from a 2005 BP campaign.",
+    "Consumption tells another story: across 86 countries, the University of Leeds found the richest 10% consume roughly 20 times more energy than the poorest 10%, largely through flights, vacations, and long-distance driving.",
+    "Yet Julia Steinberger, who co-authored that study, cautions that assigning emissions to consumers doesn't mean they hold real decision-making power; even April's pandemic lockdowns, which cut daily global CO2 by 17% against 2019 levels, showed lifestyle changes alone fall short.",
+    "Geography complicates things further: the US accounts for a quarter of all emissions since 1751, while the billion people in Sub-Saharan Africa emit one-twentieth of the American average per person.",
+    "Mohamed Adow argues wealthy countries carry an \"emissions debt\" and must lead, though he prefers framing the atmosphere as a shared global commons rather than assigning blame.",
+    "Power can still be confronted from below, though, as Greta Thunberg showed when she told elites gathered at Davos in 2019 that many of them were to blame for sacrificing priceless values to keep making money.",
+    "The deeper question isn't who to blame but who holds the power to change the systems driving inaction."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2017 report link 70% of greenhouse gas emissions to?",
+      "options": [
+        "100 fossil fuel companies",
+        "The richest 10% of people",
+        "The United States alone",
+        "The poorest 10% of people"
+      ],
+      "answer": "100 fossil fuel companies"
+    },
+    {
+      "question": "According to the summary, how do China's per-person emissions compare with America's, even after China's emissions increased?",
+      "options": [
+        "They remain less than half of America's per-person emissions.",
+        "They have become exactly equal to America's per-person emissions.",
+        "They are now more than twice America's per-person emissions.",
+        "They are lower only because China has fewer people than America."
+      ],
+      "answer": "They remain less than half of America's per-person emissions."
+    },
+    {
+      "question": "What do the discussion of wealthy consumers and the pandemic lockdowns together suggest about the limits of lifestyle changes in addressing climate change?",
+      "options": [
+        "Lifestyle changes alone are insufficient; climate action must also address the systems controlled by those with real decision-making power.",
+        "Personal consumption has no effect on emissions, so only fossil fuel companies matter.",
+        "A short lockdown permanently solved the climate problem by changing everyone's lifestyle.",
+        "Wealthy consumers have the power to make all climate decisions without governments or companies."
+      ],
+      "answer": "Lifestyle changes alone are insufficient; climate action must also address the systems controlled by those with real decision-making power."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200618-climate-change-who-is-to-blame-and-why-does-it-matter"
+}

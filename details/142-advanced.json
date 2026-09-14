@@ -1,0 +1,57 @@
+{
+  "title": "A red pixel in the snow: How AI solved the mystery of a missing mountaineer",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When an experienced Italian mountaineer vanished in the Alps, more than fifty rescuers spent nearly a week combing the slopes on foot — and found nothing. The following summer, artificial intelligence located Nicola Ivaldo's red helmet in a single drone photograph within hours. Ivaldo, a 66-year-old orthopedic surgeon, set out alone one Sunday in September 2024 and didn't tell friends or family where he was headed. His car turned up in Castello di Pontechianale, in the Valle Varaita, suggesting he had gone for one of two peaks in the Cottian Alps: Monviso, at 3,841m (12,602ft), or Visolotto, at 3,348m (10,984ft). That still left hundreds of miles of trails to cover, and no one on the popular routes had seen him. Early snow forced rescuers to give up in late September. The search resumed in July 2025 — this time with AI assistance. Two drone pilots, dropped by helicopter near the rock faces, covered 183 hectares (452 acres) of Monviso's north wall and took more than 2,600 high-resolution photos in five hours. Software that hunts for unusual breaks in color or texture flagged dozens of anomalies; human judgment then cut the list to three sites, including one with a red object. The next morning it proved to be Ivaldo's helmet, leading rescuers to his body in a gully at roughly 3,150m (10,334ft). \"The key was a red helmet,\" said spokesperson Simone Bobbio. It wasn't the first success. In 2021, SARUAV software from the University of Wrocław found a missing man in Poland after analyzing 782 images in just over four hours. Yet limits remain: drones struggle in forests and poor visibility, Croatian rescuers say the algorithms misfire in their karst landscape, and researchers like Daniele Giordan warn that identifying human shapes in aerial images raises legal questions. Teams at Politecnico di Torino and the University of Glasgow are now refining the approach — work that, ultimately, could save lives.",
+  "sentences": [
+    "When an experienced Italian mountaineer vanished in the Alps, more than fifty rescuers spent nearly a week combing the slopes on foot — and found nothing.",
+    "The following summer, artificial intelligence located Nicola Ivaldo's red helmet in a single drone photograph within hours.",
+    "Ivaldo, a 66-year-old orthopedic surgeon, set out alone one Sunday in September 2024 and didn't tell friends or family where he was headed.",
+    "His car turned up in Castello di Pontechianale, in the Valle Varaita, suggesting he had gone for one of two peaks in the Cottian Alps: Monviso, at 3,841m (12,602ft), or Visolotto, at 3,348m (10,984ft).",
+    "That still left hundreds of miles of trails to cover, and no one on the popular routes had seen him.",
+    "Early snow forced rescuers to give up in late September.",
+    "The search resumed in July 2025 — this time with AI assistance.",
+    "Two drone pilots, dropped by helicopter near the rock faces, covered 183 hectares (452 acres) of Monviso's north wall and took more than 2,600 high-resolution photos in five hours.",
+    "Software that hunts for unusual breaks in color or texture flagged dozens of anomalies; human judgment then cut the list to three sites, including one with a red object.",
+    "The next morning it proved to be Ivaldo's helmet, leading rescuers to his body in a gully at roughly 3,150m (10,334ft).",
+    "\"The key was a red helmet,\" said spokesperson Simone Bobbio.",
+    "It wasn't the first success.",
+    "In 2021, SARUAV software from the University of Wrocław found a missing man in Poland after analyzing 782 images in just over four hours.",
+    "Yet limits remain: drones struggle in forests and poor visibility, Croatian rescuers say the algorithms misfire in their karst landscape, and researchers like Daniele Giordan warn that identifying human shapes in aerial images raises legal questions.",
+    "Teams at Politecnico di Torino and the University of Glasgow are now refining the approach — work that, ultimately, could save lives."
+  ],
+  "questions": [
+    {
+      "question": "What did the AI find in one of the drone photos?",
+      "options": [
+        "A red helmet",
+        "A rescue tent",
+        "A mountain car",
+        "A group of climbers"
+      ],
+      "answer": "A red helmet"
+    },
+    {
+      "question": "Why did the first search end without finding Nicola Ivaldo?",
+      "options": [
+        "Early snow stopped the rescuers",
+        "The drones ran out of power",
+        "The rescuers searched the wrong country",
+        "AI software was not available yet"
+      ],
+      "answer": "Early snow stopped the rescuers"
+    },
+    {
+      "question": "What broader conclusion about AI-assisted mountain searches is best supported by the article?",
+      "options": [
+        "AI can speed up searches, but human judgment remains necessary and the technology has limits",
+        "AI can find every missing person without help from rescuers",
+        "Drones are useful only when rescuers already know the exact location",
+        "AI works reliably in all forests, landscapes, and weather conditions"
+      ],
+      "answer": "AI can speed up searches, but human judgment remains necessary and the technology has limits"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260108-how-ai-solved-the-mystery-of-a-missing-mountaineer"
+}

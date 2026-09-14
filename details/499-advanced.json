@@ -1,0 +1,56 @@
+{
+  "title": "The mysteries of the Moon's South Pole",
+  "introduction": null,
+  "language": "en",
+  "main_content": "India's Chandrayaan-3 mission has opened up the Moon's South Pole, a region no human-made object had explored before. On 23 August, the Vikram lander set down roughly 370 miles (600km) from the pole — closer than any spacecraft before it, and two days after Russia's Luna-25 spun out of control and crashed. Since then, the suitcase-sized Pragyaan rover has crept along at about 1cm per second, and its early readings have surprised scientists: the surface sits at around 50C (120F), yet just 80mm down the temperature plunges to -10C (14F). Its instruments have also flagged sulfur, aluminum, calcium, iron, titanium, manganese, chromium and oxygen in the soil. The draw of the south polar region is water ice. Because the Moon tilts only 1.5 degrees on its axis, against Earth's 23.5, some craters never see sunlight; these permanently shadowed regions may dip below -200C (-390F) and could have stored ice for billions of years. Planetary scientist Margaret Landis calls the October 2009 moment when Nasa deliberately crashed an empty rocket into a polar crater our one direct observation of water ice — the plume showed evidence of water. If the ice is abundant and reachable, it could be split into hydrogen and oxygen for rocket fuel, drinking water, and breathable air — Kevin Cannon of the Colorado School of Mines figures a depot there could refuel rockets bound for the outer solar system many times over. The pace is quickening. Nasa's Viper rover is set to drive into shadowed craters in late 2024, possibly preceded by Intuitive Machines' Micro-Nova hopper, which would jump inside one. In 2025, Artemis III aims to put astronauts on a SpaceX lander at a still-unselected polar site, prospecting for ice directly for the first time. China, Russia, and an Indian-Japanese Chandrayaan-4 mission are also headed that way. Beyond resources, scientists want to learn where the Moon's water came from — ancient volcanoes, asteroids, comets, or the solar wind — since, as Landis notes, understanding how rocky planets get their water speaks to Earth's own history. For Jacob Bleacher, Nasa's chief exploration scientist, it is \"a next big step for humankind.\"",
+  "sentences": [
+    "India's Chandrayaan-3 mission has opened up the Moon's South Pole, a region no human-made object had explored before.",
+    "On 23 August, the Vikram lander set down roughly 370 miles (600km) from the pole — closer than any spacecraft before it, and two days after Russia's Luna-25 spun out of control and crashed.",
+    "Since then, the suitcase-sized Pragyaan rover has crept along at about 1cm per second, and its early readings have surprised scientists: the surface sits at around 50C (120F), yet just 80mm down the temperature plunges to -10C (14F).",
+    "Its instruments have also flagged sulfur, aluminum, calcium, iron, titanium, manganese, chromium and oxygen in the soil.",
+    "The draw of the south polar region is water ice.",
+    "Because the Moon tilts only 1.5 degrees on its axis, against Earth's 23.5, some craters never see sunlight; these permanently shadowed regions may dip below -200C (-390F) and could have stored ice for billions of years.",
+    "Planetary scientist Margaret Landis calls the October 2009 moment when Nasa deliberately crashed an empty rocket into a polar crater our one direct observation of water ice — the plume showed evidence of water.",
+    "If the ice is abundant and reachable, it could be split into hydrogen and oxygen for rocket fuel, drinking water, and breathable air — Kevin Cannon of the Colorado School of Mines figures a depot there could refuel rockets bound for the outer solar system many times over.",
+    "The pace is quickening.",
+    "Nasa's Viper rover is set to drive into shadowed craters in late 2024, possibly preceded by Intuitive Machines' Micro-Nova hopper, which would jump inside one.",
+    "In 2025, Artemis III aims to put astronauts on a SpaceX lander at a still-unselected polar site, prospecting for ice directly for the first time.",
+    "China, Russia, and an Indian-Japanese Chandrayaan-4 mission are also headed that way.",
+    "Beyond resources, scientists want to learn where the Moon's water came from — ancient volcanoes, asteroids, comets, or the solar wind — since, as Landis notes, understanding how rocky planets get their water speaks to Earth's own history.",
+    "For Jacob Bleacher, Nasa's chief exploration scientist, it is \"a next big step for humankind.\""
+  ],
+  "questions": [
+    {
+      "question": "Where did India's Chandrayaan-3 mission land?",
+      "options": [
+        "Near the Moon's South Pole",
+        "On the Moon's equator",
+        "Near Earth's North Pole",
+        "Inside a dark crater on Mars"
+      ],
+      "answer": "Near the Moon's South Pole"
+    },
+    {
+      "question": "Why may some craters near the Moon's South Pole have kept water ice for billions of years?",
+      "options": [
+        "They never see sunlight and remain extremely cold",
+        "They receive sunlight throughout the year",
+        "The Moon's axis tilts more than Earth's axis",
+        "The rover placed ice there during its exploration"
+      ],
+      "answer": "They never see sunlight and remain extremely cold"
+    },
+    {
+      "question": "If the south polar ice is both abundant and reachable, which combination of uses is explicitly supported by the article, while also explaining why the region matters beyond simply providing resources?",
+      "options": [
+        "Rocket fuel, drinking water and breathable air; studying the Moon's water origins can also illuminate Earth's history",
+        "Only drinking water; the region has no broader scientific importance",
+        "Rocket fuel and metal mining; the main goal is to compare the Moon's climate with Mars",
+        "Breathable air only; the region matters because humans have already lived there"
+      ],
+      "answer": "Rocket fuel, drinking water and breathable air; studying the Moon's water origins can also illuminate Earth's history"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230830-the-mysteries-of-the-moons-south-pole"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Could mRNA make us superhuman?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Before 2020, mRNA vaccines were a niche field so obscure that Anna Blakney's 2019 conference talks drew crowds in the tens. Today she's an assistant professor at the University of British Columbia with 253,000 TikTok followers, and she has named the moment \"the RNAissance\". The technology is elegant: instead of injecting an antigen, an mRNA vaccine delivers the genetic code for one, letting the body produce genuine antibodies while the artificial mRNA is quickly broken down by natural enzymes. That makes production safer, faster, and cheaper — no more growing viruses in millions of chicken eggs; a single lab can theoretically brew a million doses in one 100ml test tube. The speed was staggering. Zhang Yongzhen sequenced the Covid-19 genome on 10 January 2020, and by 11 December 2020 the FDA had approved Pfizer-BioNTech, the first human mRNA vaccine ever and the first with 95% efficacy — versus four years for the mumps record holder. Katalin Karikó and Drew Weissman, who pioneered the theory, later won the Nobel Prize. What comes next spans three waves. mRNA 2.0 targets pathogens like HIV, Zika, and malaria plus autoimmune conditions; Moderna is nearing phase two trials for Zika and Chikungunya, and five influenza trials are underway against a disease killing an estimated 290,000-650,000 people annually. Cancer vaccines could even be personalized, built from proteins sequenced off a patient's own tumor. Wave 3.0 gets speculative: antibacterial vaccines, lactose intolerance treatments, and Dong's mouse trial that cut PCSK9 cholesterol protein by over 95%. Superhuman immunity — cocktail vaccines fending off cancer and viruses at once — remains speculation. Caveats abound: boosters hurt, side effects can knock people out, anaphylaxis runs at roughly 4.7 per million for Pfizer-BioNTech versus 2.5 for Moderna (11 times the flu vaccine's rate, though with no deaths), and durability is still unknown. Blakney's answer is saRNA, which self-copies and needs about 100 times less material, backed by $195m (£145m) from AstraZeneca.",
+  "sentences": [
+    "Before 2020, mRNA vaccines were a niche field so obscure that Anna Blakney's 2019 conference talks drew crowds in the tens.",
+    "Today she's an assistant professor at the University of British Columbia with 253,000 TikTok followers, and she has named the moment \"the RNAissance\".",
+    "The technology is elegant: instead of injecting an antigen, an mRNA vaccine delivers the genetic code for one, letting the body produce genuine antibodies while the artificial mRNA is quickly broken down by natural enzymes.",
+    "That makes production safer, faster, and cheaper — no more growing viruses in millions of chicken eggs; a single lab can theoretically brew a million doses in one 100ml test tube.",
+    "The speed was staggering.",
+    "Zhang Yongzhen sequenced the Covid-19 genome on 10 January 2020, and by 11 December 2020 the FDA had approved Pfizer-BioNTech, the first human mRNA vaccine ever and the first with 95% efficacy — versus four years for the mumps record holder.",
+    "Katalin Karikó and Drew Weissman, who pioneered the theory, later won the Nobel Prize.",
+    "What comes next spans three waves.",
+    "mRNA 2.0 targets pathogens like HIV, Zika, and malaria plus autoimmune conditions; Moderna is nearing phase two trials for Zika and Chikungunya, and five influenza trials are underway against a disease killing an estimated 290,000-650,000 people annually.",
+    "Cancer vaccines could even be personalized, built from proteins sequenced off a patient's own tumor.",
+    "Wave 3.0 gets speculative: antibacterial vaccines, lactose intolerance treatments, and Dong's mouse trial that cut PCSK9 cholesterol protein by over 95%.",
+    "Superhuman immunity — cocktail vaccines fending off cancer and viruses at once — remains speculation.",
+    "Caveats abound: boosters hurt, side effects can knock people out, anaphylaxis runs at roughly 4.7 per million for Pfizer-BioNTech versus 2.5 for Moderna (11 times the flu vaccine's rate, though with no deaths), and durability is still unknown.",
+    "Blakney's answer is saRNA, which self-copies and needs about 100 times less material, backed by $195m (£145m) from AstraZeneca."
+  ],
+  "questions": [
+    {
+      "question": "What was the Pfizer-BioNTech vaccine's efficacy in trials?",
+      "options": [
+        "95% efficacy",
+        "50% efficacy",
+        "75% efficacy",
+        "100% efficacy"
+      ],
+      "answer": "95% efficacy"
+    },
+    {
+      "question": "Why can mRNA vaccines be produced faster and more cheaply than traditional vaccines, according to the summary?",
+      "options": [
+        "They send genetic instructions for one protein, so the body makes antibodies without using the real virus.",
+        "They contain many different real viruses, so factories can skip laboratory testing.",
+        "They must be grown in millions of chicken eggs before they can be given to people.",
+        "They work only because they permanently change the body's DNA."
+      ],
+      "answer": "They send genetic instructions for one protein, so the body makes antibodies without using the real virus."
+    },
+    {
+      "question": "Which statement best captures the production advantage that helps explain why mRNA vaccines could be safer, faster, and cheaper to make than traditional vaccines?",
+      "options": [
+        "They can be made in a laboratory without growing viruses in millions of chicken eggs; one lab could theoretically brew a million doses in a 100ml test tube.",
+        "They require millions of chicken eggs, but this makes every dose identical and removes all side effects.",
+        "They are produced by changing each patient's DNA, so no laboratory equipment is needed.",
+        "They are cheaper mainly because they need four years of testing before approval."
+      ],
+      "answer": "They can be made in a laboratory without growing viruses in millions of chicken eggs; one lab could theoretically brew a million doses in a 100ml test tube."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211122-could-mrna-make-us-superhuman"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Foetal alcohol syndrome: Why fathers need to watch what they drink too",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The risks of maternal drinking in pregnancy have been documented for over 50 years, yet the father's role went largely unexamined — research, as Texas A&M's Michael Golding puts it, has been \"so woman-focused\" that the male side was neglected. That's shifting. A 2021 observational study of more than half a million couples in China found birth defects such as cleft palate were 1.5 times more likely among offspring whose fathers drank before conception, even when mothers didn't; notably, though, cleft palate appeared in just 105 of 164,151 children, so overall risk remained low. Another Chinese study found babies were nearly three times more likely to have congenital heart defects when fathers drank more than 50ml of alcohol daily in the three months before pregnancy. Causation remains hard to pin down in humans — confounding factors abound, and randomized trials aren't really an option, ethically or practically — but Golding's mouse experiments strengthen the case: some cranial-facial abnormalities were more pronounced when the father drank than when the mother did, with graded effects depending on how much he drank. Kelly Huffman at UC Riverside found similarly disorganized brain regions and slower motor learning in pups of alcohol-exposed fathers. The leading explanation is epigenetics — chemical changes like DNA methylation that alter gene expression without changing the DNA sequence. Alcohol is known to disrupt normal DNA methylation in sperm, and Golding's team also found that chronic drinking changes the mix of RNA fragments sperm carry. Pediatrician Elizabeth Elliott cautions that maternal drinking still matters more, since alcohol crosses the placenta directly, and mice aren't people. Even so, she argues campaigns should target men too: a partner who drinks makes it likelier a pregnant woman will, making the message a \"win-win.\"",
+  "sentences": [
+    "The risks of maternal drinking in pregnancy have been documented for over 50 years, yet the father's role went largely unexamined — research, as Texas A&M's Michael Golding puts it, has been \"so woman-focused\" that the male side was neglected.",
+    "That's shifting.",
+    "A 2021 observational study of more than half a million couples in China found birth defects such as cleft palate were 1.5 times more likely among offspring whose fathers drank before conception, even when mothers didn't; notably, though, cleft palate appeared in just 105 of 164,151 children, so overall risk remained low.",
+    "Another Chinese study found babies were nearly three times more likely to have congenital heart defects when fathers drank more than 50ml of alcohol daily in the three months before pregnancy.",
+    "Causation remains hard to pin down in humans — confounding factors abound, and randomized trials aren't really an option, ethically or practically — but Golding's mouse experiments strengthen the case: some cranial-facial abnormalities were more pronounced when the father drank than when the mother did, with graded effects depending on how much he drank.",
+    "Kelly Huffman at UC Riverside found similarly disorganized brain regions and slower motor learning in pups of alcohol-exposed fathers.",
+    "The leading explanation is epigenetics — chemical changes like DNA methylation that alter gene expression without changing the DNA sequence.",
+    "Alcohol is known to disrupt normal DNA methylation in sperm, and Golding's team also found that chronic drinking changes the mix of RNA fragments sperm carry.",
+    "Pediatrician Elizabeth Elliott cautions that maternal drinking still matters more, since alcohol crosses the placenta directly, and mice aren't people.",
+    "Even so, she argues campaigns should target men too: a partner who drinks makes it likelier a pregnant woman will, making the message a \"win-win.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened to babies when fathers drank before pregnancy?",
+      "options": [
+        "They had a higher chance of birth defects.",
+        "They always had problems with their brains.",
+        "They were less likely to grow normally.",
+        "They had no health risks at all."
+      ],
+      "answer": "They had a higher chance of birth defects."
+    },
+    {
+      "question": "According to the Chinese study, when were babies nearly three times more likely to have a heart defect?",
+      "options": [
+        "When the father drank more than 50ml of alcohol a day in the three months before pregnancy.",
+        "When the mother drank any amount of alcohol during pregnancy.",
+        "When both parents stopped drinking three months before pregnancy.",
+        "When the father drank less than 50ml of alcohol a day after birth."
+      ],
+      "answer": "When the father drank more than 50ml of alcohol a day in the three months before pregnancy."
+    },
+    {
+      "question": "Which statement best summarizes the evidence about fathers' drinking and children's development?",
+      "options": [
+        "Human studies suggest a link but cannot prove causation; mouse studies support the idea, while maternal drinking remains more important.",
+        "Human studies prove that fathers' drinking is the main cause of children's developmental problems.",
+        "Mouse studies show that fathers' drinking has no effect, so campaigns should focus only on pregnant women.",
+        "The evidence shows that fathers' drinking affects children only through changes in the mother's DNA."
+      ],
+      "answer": "Human studies suggest a link but cannot prove causation; mouse studies support the idea, while maternal drinking remains more important."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240801-fetal-alcohol-syndrome-the-overlooked-risk-of-fathers-who-drink"
+}

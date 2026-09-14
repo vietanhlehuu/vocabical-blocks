@@ -1,0 +1,39 @@
+{
+  "title": "The hidden world beneath the shadows of YouTube's algorithm",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most of YouTube is nearly invisible. The platform holds an estimated 14.8 billion videos, but researchers say the median video has been watched only 41 times, and a post with more than 130 views already reaches the top third. Ryan McGrady and Ethan Zuckerman, who lead the Initiative for Digital Public Infrastructure at the University of Massachusetts Amherst, built a tool that dialed random video URLs — it tried more than 18 trillion before collecting a scientific sample. What they found looks nothing like the algorithm's greatest hits. People use YouTube as a digital attic, uploading a bride getting ready for a photo shoot, snow falling outside a window, or a woman showing off a fake tattoo drawn on her lip by her sister. Zuckerman's lab estimates that over 70% of videos are in languages other than English. Bill Hellman, a 58-year-old real estate worker near Baltimore, has spent 14 years posting more than 2,400 videos of his four huskies pulling custom vehicles he built — often getting views in the low double digits, yet he says the joy of his dogs keeps him going.",
+  "sentences": [
+    "Most of YouTube is nearly invisible.",
+    "The platform holds an estimated 14.8 billion videos, but researchers say the median video has been watched only 41 times, and a post with more than 130 views already reaches the top third.",
+    "Ryan McGrady and Ethan Zuckerman, who lead the Initiative for Digital Public Infrastructure at the University of Massachusetts Amherst, built a tool that dialed random video URLs — it tried more than 18 trillion before collecting a scientific sample.",
+    "What they found looks nothing like the algorithm's greatest hits.",
+    "People use YouTube as a digital attic, uploading a bride getting ready for a photo shoot, snow falling outside a window, or a woman showing off a fake tattoo drawn on her lip by her sister.",
+    "Zuckerman's lab estimates that over 70% of videos are in languages other than English.",
+    "Bill Hellman, a 58-year-old real estate worker near Baltimore, has spent 14 years posting more than 2,400 videos of his four huskies pulling custom vehicles he built — often getting views in the low double digits, yet he says the joy of his dogs keeps him going."
+  ],
+  "questions": [
+    {
+      "question": "For many people, what is YouTube like?",
+      "options": [
+        "A television studio for professional creators",
+        "A digital attic for keeping memories",
+        "A library of the world's most popular films",
+        "A classroom for learning new skills"
+      ],
+      "answer": "A digital attic for keeping memories"
+    },
+    {
+      "question": "Why did the researchers dial random YouTube video URLs?",
+      "options": [
+        "To find videos made only by famous creators",
+        "To collect a scientific sample of ordinary YouTube videos",
+        "To remove videos that had very few views",
+        "To compare YouTube with other video platforms"
+      ],
+      "answer": "To collect a scientific sample of ordinary YouTube videos"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250306-inside-youtubes-hidden-world-of-forgotten-videos"
+}

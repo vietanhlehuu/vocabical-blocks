@@ -1,0 +1,42 @@
+{
+  "title": "Sky skimmers: The race to fly satellites in the lowest orbits yet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new space race is happening close to home. Companies want to fly satellites in Very Low Earth Orbit (VLEO), a region below the International Space Station that reaches down to about 60 miles (100km). Around 10,000 satellites circle Earth today at speeds of up to 17,000mph (27,000km/h), but almost none stay this low. In VLEO, air drag slows satellites down fast, so most would fall and burn up within months, weeks, or even days. Now some companies are building \"air-breathing\" engines that collect thin air and turn it into propellant. Stellar Advanced Concepts in London received £390,000 ($510,000) from the British government in July 2024 and hopes to launch a demonstration by 2027. Kreios Space in Spain aims to fly a prototype by 2026. The US Department of Defense's Otter program has committed more than $20m (£16m) to several firms, including Redwire, whose SabreSat could spend up to seven years in VLEO. Lower orbits mean sharper images, better science, and internet sent straight to phones. Adrián Senar Tejedor expects the market to reach about $15bn (£11.5bn) in 2032, though experts warn the region brings real challenges too.",
+  "sentences": [
+    "A new space race is happening close to home.",
+    "Companies want to fly satellites in Very Low Earth Orbit (VLEO), a region below the International Space Station that reaches down to about 60 miles (100km).",
+    "Around 10,000 satellites circle Earth today at speeds of up to 17,000mph (27,000km/h), but almost none stay this low.",
+    "In VLEO, air drag slows satellites down fast, so most would fall and burn up within months, weeks, or even days.",
+    "Now some companies are building \"air-breathing\" engines that collect thin air and turn it into propellant.",
+    "Stellar Advanced Concepts in London received £390,000 ($510,000) from the British government in July 2024 and hopes to launch a demonstration by 2027.",
+    "Kreios Space in Spain aims to fly a prototype by 2026.",
+    "The US Department of Defense's Otter program has committed more than $20m (£16m) to several firms, including Redwire, whose SabreSat could spend up to seven years in VLEO.",
+    "Lower orbits mean sharper images, better science, and internet sent straight to phones.",
+    "Adrián Senar Tejedor expects the market to reach about $15bn (£11.5bn) in 2032, though experts warn the region brings real challenges too."
+  ],
+  "questions": [
+    {
+      "question": "What happens to most satellites that fly in VLEO?",
+      "options": [
+        "They fall back and burn up within months, weeks, or days.",
+        "They stay there for many years without engines.",
+        "They move to a higher orbit around the Moon.",
+        "They stop moving and remain above one place on Earth."
+      ],
+      "answer": "They fall back and burn up within months, weeks, or days."
+    },
+    {
+      "question": "Why are some companies developing air-breathing engines for VLEO satellites?",
+      "options": [
+        "They collect thin air and turn it into propellant to help keep satellites in orbit.",
+        "They use thick air to make satellites travel faster toward Earth.",
+        "They remove all air from VLEO so satellites can take clearer pictures.",
+        "They replace satellites with engines that send internet from the ground."
+      ],
+      "answer": "They collect thin air and turn it into propellant to help keep satellites in orbit."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250207-sky-skimmers-the-race-to-send-satellites-into-very-low-earth-orbits"
+}

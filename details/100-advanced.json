@@ -1,0 +1,52 @@
+{
+  "title": "The nerve centre running a new mission to the Moon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Artemis II lifts off, the flight will be run not from the launch pad but from a concrete 1960s office block on the edge of Houston, where Nasa's Christopher C Kraft, Jr Mission Control Center has guided human spaceflight since the space race. The concept — every team responsible for the spacecraft gathered in one room under a flight director — has, in Fiona Antkowiak's words, \"really stood the test of time.\" She is one of nine flight directors assigned to the mission, now due to launch in April 2026 and carrying four astronauts in a loop beyond the Moon, the first crewed lunar mission since 1972. Working three shifts around the clock, controllers will monitor everything from trajectory and propulsion to the crew's heartbeats, with safety and the spacecraft ahead of mission objectives in priority order. The room blends old and new: touchscreens have replaced Apollo's chunky consoles, but desk names like Eecom survive, and the workforce has transformed from the young white men of the Apollo era to a diverse team frequently led by women. Behind them, the Orion Mission Evaluation Room, staffed by the spacecraft's own designers — including a European team responsible for the Esa-provided service module built by Airbus in Germany — monitors performance in detail and leads problem resolution. Preparation is exhaustive: simulations deliberately break ten things in three hours, echoing Apollo's own hard lessons, like the lightning strike on the second Moon mission that was solved with the \"SCE to Aux\" switch. On day two, the flight director will poll the room before translunar injection — a decision with no quick way home, since Orion must support the crew for up to 10 days. The crew will also lose contact for roughly 40 minutes behind the Moon, and re-entry will bring the capsule home at some 25,000 mph through temperatures above 2,000C. Trey Perryman, who was on duty when Space Shuttle Columbia broke apart in January 2003, killing seven astronauts, says the accident left a permanent mark — and reminds the team what their work is worth.",
+  "sentences": [
+    "When Artemis II lifts off, the flight will be run not from the launch pad but from a concrete 1960s office block on the edge of Houston, where Nasa's Christopher C Kraft, Jr Mission Control Center has guided human spaceflight since the space race.",
+    "The concept — every team responsible for the spacecraft gathered in one room under a flight director — has, in Fiona Antkowiak's words, \"really stood the test of time.\"",
+    "She is one of nine flight directors assigned to the mission, now due to launch in April 2026 and carrying four astronauts in a loop beyond the Moon, the first crewed lunar mission since 1972.",
+    "Working three shifts around the clock, controllers will monitor everything from trajectory and propulsion to the crew's heartbeats, with safety and the spacecraft ahead of mission objectives in priority order.",
+    "The room blends old and new: touchscreens have replaced Apollo's chunky consoles, but desk names like Eecom survive, and the workforce has transformed from the young white men of the Apollo era to a diverse team frequently led by women.",
+    "Behind them, the Orion Mission Evaluation Room, staffed by the spacecraft's own designers — including a European team responsible for the Esa-provided service module built by Airbus in Germany — monitors performance in detail and leads problem resolution.",
+    "Preparation is exhaustive: simulations deliberately break ten things in three hours, echoing Apollo's own hard lessons, like the lightning strike on the second Moon mission that was solved with the \"SCE to Aux\" switch.",
+    "On day two, the flight director will poll the room before translunar injection — a decision with no quick way home, since Orion must support the crew for up to 10 days.",
+    "The crew will also lose contact for roughly 40 minutes behind the Moon, and re-entry will bring the capsule home at some 25,000 mph through temperatures above 2,000C.",
+    "Trey Perryman, who was on duty when Space Shuttle Columbia broke apart in January 2003, killing seven astronauts, says the accident left a permanent mark — and reminds the team what their work is worth."
+  ],
+  "questions": [
+    {
+      "question": "What will the mission control team do during the Artemis II trip?",
+      "options": [
+        "Talk to the astronauts and watch the spacecraft",
+        "Build the spacecraft in Houston",
+        "Choose a new Moon for the mission",
+        "Train the astronauts to fly without a spacecraft"
+      ],
+      "answer": "Talk to the astronauts and watch the spacecraft"
+    },
+    {
+      "question": "Why is the flight director's decision on day two especially important?",
+      "options": [
+        "It decides whether Orion will travel to the Moon, and there is no quick way home afterward",
+        "It determines which engineers will work the next shift in Houston",
+        "It gives the astronauts their first chance to leave the spacecraft",
+        "It confirms that the mission will last exactly ten days"
+      ],
+      "answer": "It decides whether Orion will travel to the Moon, and there is no quick way home afterward"
+    },
+    {
+      "question": "How does Artemis II mission control combine continuity with change from the Apollo era?",
+      "options": [
+        "It keeps the same launch-pad systems but replaces all human decision-making with computers",
+        "It abandons Apollo's centralized team structure while keeping its old smoking rules",
+        "It preserves the shared flight-director structure and some desk names while using newer technology and a more diverse workforce",
+        "It uses the same equipment and workforce as Apollo but gives mission objectives priority over astronaut safety"
+      ],
+      "answer": "It preserves the shared flight-director structure and some desk names while using newer technology and a more diverse workforce"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260326-the-mission-control-for-the-next-artemis-mission"
+}

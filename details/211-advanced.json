@@ -1,0 +1,55 @@
+{
+  "title": "Mineral v chemical sunscreen: Which one should you be using?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mineral sunscreen is having a moment: amid fears that chemical formulas may harm our bodies or coral reefs, mineral products have become the fastest-growing share of the global market. Yet experts insist the \"chemical versus mineral\" debate is riddled with misconceptions. \"Everything is a chemical,\" says Brian Diffey, emeritus professor of photobiology at the University of Newcastle — what people call chemical filters are more accurately organic, since they contain carbon-hydrogen bonds, while inorganic (mineral) filters such as titanium dioxide and zinc oxide don't. The most stubborn myth holds that mineral sunscreens physically reflect UV away from the skin, an idea repeated even by authoritative sources since a 1970s FDA monograph. It's wrong. A peer-reviewed 2015 study found that modern titanium dioxide and zinc oxide reflect or scatter only 4-5% of UV and absorb the remaining 95% — something scientists have known since the 1980s — making their function essentially identical to organic filters. Dermatologist Mary Sommerlad puts it plainly: you don't need to choose between absorbed or reflected UV energy. The real difference is texture: organic filters dissolve smoothly, while insoluble mineral particles can feel thick and leave a white cast, though nanoparticles under 100nm have reduced that. Some organic filters are systemically absorbed, but alarming animal studies used enormous doses — baby rats fed oxybenzone for four days developed uteruses 23% larger, yet a human would need to apply a 6% oxybenzone sunscreen daily for 277 years to match. A review published earlier this year found no evidence that filters like avobenzone and homosalate damage DNA or cause cancer in humans, though the FDA has asked manufacturers for more safety data out of caution. Coral impacts are murkier: lab studies show harm, but seawater sampling across 19 Hawaiian tourist hotspots found levels far below damaging concentrations — Waikiki Beach peaked at 136 parts per trillion — and Hawaii still banned oxybenzone and octinoxate sales in 2018. Marine biologists note climate change remains the bigger, better-proven threat to reefs. With unproven risks on one side and UV exposure — which can cause melanoma, with just a 35% five-year survival rate — proven deadly on the other, the consensus is simple: the best sunscreen is the one you're happy to use.",
+  "sentences": [
+    "Mineral sunscreen is having a moment: amid fears that chemical formulas may harm our bodies or coral reefs, mineral products have become the fastest-growing share of the global market.",
+    "Yet experts insist the \"chemical versus mineral\" debate is riddled with misconceptions.",
+    "\"Everything is a chemical,\" says Brian Diffey, emeritus professor of photobiology at the University of Newcastle — what people call chemical filters are more accurately organic, since they contain carbon-hydrogen bonds, while inorganic (mineral) filters such as titanium dioxide and zinc oxide don't.",
+    "The most stubborn myth holds that mineral sunscreens physically reflect UV away from the skin, an idea repeated even by authoritative sources since a 1970s FDA monograph.",
+    "It's wrong.",
+    "A peer-reviewed 2015 study found that modern titanium dioxide and zinc oxide reflect or scatter only 4-5% of UV and absorb the remaining 95% — something scientists have known since the 1980s — making their function essentially identical to organic filters.",
+    "Dermatologist Mary Sommerlad puts it plainly: you don't need to choose between absorbed or reflected UV energy.",
+    "The real difference is texture: organic filters dissolve smoothly, while insoluble mineral particles can feel thick and leave a white cast, though nanoparticles under 100nm have reduced that.",
+    "Some organic filters are systemically absorbed, but alarming animal studies used enormous doses — baby rats fed oxybenzone for four days developed uteruses 23% larger, yet a human would need to apply a 6% oxybenzone sunscreen daily for 277 years to match.",
+    "A review published earlier this year found no evidence that filters like avobenzone and homosalate damage DNA or cause cancer in humans, though the FDA has asked manufacturers for more safety data out of caution.",
+    "Coral impacts are murkier: lab studies show harm, but seawater sampling across 19 Hawaiian tourist hotspots found levels far below damaging concentrations — Waikiki Beach peaked at 136 parts per trillion — and Hawaii still banned oxybenzone and octinoxate sales in 2018.",
+    "Marine biologists note climate change remains the bigger, better-proven threat to reefs.",
+    "With unproven risks on one side and UV exposure — which can cause melanoma, with just a 35% five-year survival rate — proven deadly on the other, the consensus is simple: the best sunscreen is the one you're happy to use."
+  ],
+  "questions": [
+    {
+      "question": "What did a 2015 study find about mineral sunscreens?",
+      "options": [
+        "They absorb about 95% of UV rays.",
+        "They reflect all UV rays away from the skin.",
+        "They are made without any chemicals.",
+        "They are unsafe when used normally."
+      ],
+      "answer": "They absorb about 95% of UV rays."
+    },
+    {
+      "question": "Why do experts say that normal use of sunscreen seems safe so far?",
+      "options": [
+        "Animal studies used doses much larger than normal human use.",
+        "Mineral sunscreens completely block every chemical filter.",
+        "People only use sunscreen for a few days each year.",
+        "Coral reefs have been proven to benefit from all sunscreen types."
+      ],
+      "answer": "Animal studies used doses much larger than normal human use."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's overall comparison of sunscreen risks and benefits?",
+      "options": [
+        "The main practical advice is to use a sunscreen you will actually wear, because UV exposure is a proven danger while several feared sunscreen harms remain uncertain.",
+        "Mineral sunscreens are clearly safer because they reflect UV rays, while organic sunscreens mainly create dangerous heat in the skin.",
+        "People should avoid sunscreen because laboratory evidence proves that all UV filters damage human DNA and coral reefs.",
+        "The only important difference between sunscreen types is that mineral products contain no chemicals and organic products enter the bloodstream completely."
+      ],
+      "answer": "The main practical advice is to use a sunscreen you will actually wear, because UV exposure is a proven danger while several feared sunscreen harms remain uncertain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250718-which-kind-of-sunscreen-should-you-use"
+}

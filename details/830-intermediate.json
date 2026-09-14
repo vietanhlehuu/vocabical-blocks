@@ -1,0 +1,40 @@
+{
+  "title": "Dunbar's number: Why we can only maintain 150 relationships",
+  "introduction": null,
+  "language": "en",
+  "main_content": "British anthropologist Robin Dunbar believes people can only maintain about 150 relationships at once. After studying non-human primates, he connected the size of the neocortex — the brain part linked to thinking and language — to social group size. When his team examined historical and modern data on group sizes, they found remarkable consistency around 150, in hunter-gatherer societies, offices, military organizations, 11th Century English villages, and even Christmas card lists. The theory also includes nested circles: five loved ones, 15 good friends, 50 friends, 150 meaningful contacts, 500 acquaintances, and 1,500 people you can recognize. Not everyone accepts this idea. Some research on US social groups suggests networks cluster around 290 instead, and outliers with huge numbers of contacts may skew averages. Others argue that factors such as diet may explain primate brain sizes, and a British-Dutch team says technology can stretch social capacity — low-income Jamaicans often keep far more than 150 phone contacts. Still, Dunbar's own studies suggest online networks follow similar limits, since Facebook friendships beyond 150 tend to represent outer, low-stakes layers of contacts.",
+  "sentences": [
+    "British anthropologist Robin Dunbar believes people can only maintain about 150 relationships at once.",
+    "After studying non-human primates, he connected the size of the neocortex — the brain part linked to thinking and language — to social group size.",
+    "When his team examined historical and modern data on group sizes, they found remarkable consistency around 150, in hunter-gatherer societies, offices, military organizations, 11th Century English villages, and even Christmas card lists.",
+    "The theory also includes nested circles: five loved ones, 15 good friends, 50 friends, 150 meaningful contacts, 500 acquaintances, and 1,500 people you can recognize.",
+    "Not everyone accepts this idea.",
+    "Some research on US social groups suggests networks cluster around 290 instead, and outliers with huge numbers of contacts may skew averages.",
+    "Others argue that factors such as diet may explain primate brain sizes, and a British-Dutch team says technology can stretch social capacity — low-income Jamaicans often keep far more than 150 phone contacts.",
+    "Still, Dunbar's own studies suggest online networks follow similar limits, since Facebook friendships beyond 150 tend to represent outer, low-stakes layers of contacts."
+  ],
+  "questions": [
+    {
+      "question": "According to scientist Robin Dunbar, about how many relationships can a person really maintain?",
+      "options": [
+        "About 150",
+        "About 5",
+        "About 50",
+        "About 1,500"
+      ],
+      "answer": "About 150"
+    },
+    {
+      "question": "What relationship did Dunbar's team find between neocortex size and social group size in primates?",
+      "options": [
+        "Primates with a larger neocortex tended to live in larger social groups.",
+        "Primates with a larger neocortex tended to live in smaller social groups.",
+        "Neocortex size had no connection with social group size.",
+        "Only diet, not neocortex size, determined social group size."
+      ],
+      "answer": "Primates with a larger neocortex tended to live in larger social groups."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20191001-dunbars-number-why-we-can-only-maintain-150-relationships"
+}

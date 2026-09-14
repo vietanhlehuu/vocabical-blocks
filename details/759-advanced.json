@@ -1,0 +1,59 @@
+{
+  "title": "How a silence solved the weird maths inside black holes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On a crisp September day in 1964, Roger Penrose was walking and talking with his old friend, the cosmologist Ivor Robinson, near Birkbeck College in London. When the two paused at a curb and fell silent crossing the street, Penrose's mind wandered 2.5 billion light years away, to a whirling quasar undergoing gravitational collapse. Like a figure skater pulling in her arms, the mass would spin ever faster as it contracted. In that flicker of silence, he grasped something no one else had: there was no point at which the collapse would reverse. The shrinking mass would glow brighter than every star in the galaxy while its center passed beyond a point of no return — a singularity, where known physics breaks down and not even light escapes. The insight solved what physicists called the singularity problem. Einstein's 1915 General Theory of Relativity allowed for such objects, but most scientists considered them too improbable for our orderly universe, and impossible to observe anyway. Radio astronomy's discovery of quasars — objects packing enormous energy into tiny spaces, apparently ancient galaxies collapsing — had shaken that confidence. A celebrated 1963 paper by Isaac Khalatnikov's Russian team argued collapsing matter would always rebound before reaching infinite density; Penrose distrusted its methods. His theorem showed singularities required only general, easily met energy conditions, making them inevitable rather than exceptional. He submitted to Physical Review Letters in mid-December, and it was published on 18 January 1965, just four months after the walk. Reception was rough: the theorem was debated and refuted, and the disagreement peaked at an unfriendly conference in London that year. Soon afterward, fatal calculation errors surfaced in the Russian paper, and by late 1965 Penrose's theorem was gaining traction worldwide. Singularities became central to cosmology — Stephen Hawking built on the work to rethink the Universe's origins — and the term \"black hole,\" first used publicly by American science journalist Ann Ewing, entered popular language. Reinhard Genzel and Andrea Ghez identified the hypermassive black hole at our galaxy's center, sharing this year's Nobel Prize in Physics with Penrose. In April 2019, the Event Horizons telescope used Katie Bouman's algorithm to capture the first images of a black hole. Penrose, now 89, says the prize feels weird — flattering, a huge honor, but the constant phone calls are making it harder to finish writing three scientific articles.",
+  "sentences": [
+    "On a crisp September day in 1964, Roger Penrose was walking and talking with his old friend, the cosmologist Ivor Robinson, near Birkbeck College in London.",
+    "When the two paused at a curb and fell silent crossing the street, Penrose's mind wandered 2.5 billion light years away, to a whirling quasar undergoing gravitational collapse.",
+    "Like a figure skater pulling in her arms, the mass would spin ever faster as it contracted.",
+    "In that flicker of silence, he grasped something no one else had: there was no point at which the collapse would reverse.",
+    "The shrinking mass would glow brighter than every star in the galaxy while its center passed beyond a point of no return — a singularity, where known physics breaks down and not even light escapes.",
+    "The insight solved what physicists called the singularity problem.",
+    "Einstein's 1915 General Theory of Relativity allowed for such objects, but most scientists considered them too improbable for our orderly universe, and impossible to observe anyway.",
+    "Radio astronomy's discovery of quasars — objects packing enormous energy into tiny spaces, apparently ancient galaxies collapsing — had shaken that confidence.",
+    "A celebrated 1963 paper by Isaac Khalatnikov's Russian team argued collapsing matter would always rebound before reaching infinite density; Penrose distrusted its methods.",
+    "His theorem showed singularities required only general, easily met energy conditions, making them inevitable rather than exceptional.",
+    "He submitted to Physical Review Letters in mid-December, and it was published on 18 January 1965, just four months after the walk.",
+    "Reception was rough: the theorem was debated and refuted, and the disagreement peaked at an unfriendly conference in London that year.",
+    "Soon afterward, fatal calculation errors surfaced in the Russian paper, and by late 1965 Penrose's theorem was gaining traction worldwide.",
+    "Singularities became central to cosmology — Stephen Hawking built on the work to rethink the Universe's origins — and the term \"black hole,\" first used publicly by American science journalist Ann Ewing, entered popular language.",
+    "Reinhard Genzel and Andrea Ghez identified the hypermassive black hole at our galaxy's center, sharing this year's Nobel Prize in Physics with Penrose.",
+    "In April 2019, the Event Horizons telescope used Katie Bouman's algorithm to capture the first images of a black hole.",
+    "Penrose, now 89, says the prize feels weird — flattering, a huge honor, but the constant phone calls are making it harder to finish writing three scientific articles."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the center of the falling galaxy?",
+      "options": [
+        "It became so dense that even light could not escape.",
+        "It stopped shrinking when it began to spin faster.",
+        "It turned into a bright star that sent out more light.",
+        "It moved away from the rest of the galaxy."
+      ],
+      "answer": "It became so dense that even light could not escape."
+    },
+    {
+      "question": "Why did Penrose reject the Russian team's conclusion about collapsing stars?",
+      "options": [
+        "Their calculations contained errors, and the collapse would continue to a singularity.",
+        "Their observations showed that quasars were much closer than scientists thought.",
+        "Their paper proved that black holes could not form inside collapsing galaxies.",
+        "Their calculations showed that a collapsing star would become a normal bright star."
+      ],
+      "answer": "Their calculations contained errors, and the collapse would continue to a singularity."
+    },
+    {
+      "question": "What did Penrose's theorem show about singularities, according to the advanced summary?",
+      "options": [
+        "They were inevitable under general energy conditions that were easy to meet, not exceptional events.",
+        "They were possible only in galaxies with unusually high amounts of energy.",
+        "They were mathematical ideas that could never occur in the observable Universe.",
+        "They were caused mainly by quasars becoming less bright as they contracted."
+      ],
+      "answer": "They were inevitable under general energy conditions that were easy to meet, not exceptional events."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201008-the-weird-mathematics-that-explains-black-holes-exist"
+}

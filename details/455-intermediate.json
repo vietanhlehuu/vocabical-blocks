@@ -1,0 +1,44 @@
+{
+  "title": "How New Zealand is reducing methane emissions from farming",
+  "introduction": null,
+  "language": "en",
+  "main_content": "New Zealand has an unusual climate problem. Its roughly 10 million cows and 26 million sheep burp methane, a greenhouse gas that traps far more heat than carbon dioxide over 20 years — about 84 times more. Almost half of the country's emissions come from agriculture, and methane alone makes up 43% of the total. So scientists are attacking it from several directions. At two breeding companies, LIC and CRV Ambreed, researchers have measured more than 800 young bulls and plan to breed cows that naturally produce less; low-emitting animals differ from the average by 15 to 20%. Work with sheep has been running even longer. After years of measuring flocks, AgResearch produced low-methane sheep that now emit about 18% less than high emitters, with no harm to wool or meat quality. Other tools are further off: a feed additive called Bovaer cuts cow methane by 30%, but works mainly for animals fed indoors, not those grazing outside, and a vaccine is still unproven. Meanwhile, politics has slowed things down. A plan to charge farmers for their emissions was dropped after an election, and experts like economist Suzi Kerr warn that delays will be costly. The Climate Change Commission says existing policies alone won't meet the 2030 target of cutting biogenic methane by 10%. Still, scientist Sinead Leahy remains hopeful that breeding, inhibitors, and new feeds are all coming.",
+  "sentences": [
+    "New Zealand has an unusual climate problem.",
+    "Its roughly 10 million cows and 26 million sheep burp methane, a greenhouse gas that traps far more heat than carbon dioxide over 20 years — about 84 times more.",
+    "Almost half of the country's emissions come from agriculture, and methane alone makes up 43% of the total.",
+    "So scientists are attacking it from several directions.",
+    "At two breeding companies, LIC and CRV Ambreed, researchers have measured more than 800 young bulls and plan to breed cows that naturally produce less; low-emitting animals differ from the average by 15 to 20%.",
+    "Work with sheep has been running even longer.",
+    "After years of measuring flocks, AgResearch produced low-methane sheep that now emit about 18% less than high emitters, with no harm to wool or meat quality.",
+    "Other tools are further off: a feed additive called Bovaer cuts cow methane by 30%, but works mainly for animals fed indoors, not those grazing outside, and a vaccine is still unproven.",
+    "Meanwhile, politics has slowed things down.",
+    "A plan to charge farmers for their emissions was dropped after an election, and experts like economist Suzi Kerr warn that delays will be costly.",
+    "The Climate Change Commission says existing policies alone won't meet the 2030 target of cutting biogenic methane by 10%.",
+    "Still, scientist Sinead Leahy remains hopeful that breeding, inhibitors, and new feeds are all coming."
+  ],
+  "questions": [
+    {
+      "question": "How much less methane do low-gas sheep make than high-gas sheep?",
+      "options": [
+        "About 8% less",
+        "About 18% less",
+        "About 30% less",
+        "About 43% less"
+      ],
+      "answer": "About 18% less"
+    },
+    {
+      "question": "Why is the feed additive Bovaer less suitable for cows that graze outside?",
+      "options": [
+        "It mainly works for animals fed indoors.",
+        "It has only been tested on sheep.",
+        "It reduces methane only by 10%.",
+        "It harms wool and meat quality."
+      ],
+      "answer": "It mainly works for animals fed indoors."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231214-how-new-zealand-is-reducing-methane-emissions-from-farming"
+}

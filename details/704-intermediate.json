@@ -1,0 +1,42 @@
+{
+  "title": "The hidden history behind our pets' most revolting habits",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many pets have habits people find annoying, from dogs that bark all night to cats that dig up freshly planted lawns. These behaviors have deep roots. Dogs evolved from an extinct wolf species, possibly in Siberia around 23,000 years ago, when cold conditions pushed wolves and small groups of hunter-gatherers together. Jumping up to lick faces is actually wolf behavior — wolf pups lick adults' mouths to beg for food, and older wolves use it as a greeting. Barking is exaggerated too: wolves bark mainly as a warning, while dogs turned it into a universal language. A 2015 study found 47.1% of South Korean owners reported excessive barking. Cats descended from North African and Southwest Asian wildcats and may have met humans in the Fertile Crescent at least 6,500 years ago. Adult wildcats rarely meow, but domestic cats keep it for humans — a 2004 study found their meows sound more pleasant than wild ones. Cats poop in soft soil because wildcats mark territory that way, and \"gifts\" may come from mothers bringing prey for kittens to practice hunting. Pet ownership is booming: the UK has about 10.9 million cats and 10.1 million dogs, and the US has almost 78 million dogs.",
+  "sentences": [
+    "Many pets have habits people find annoying, from dogs that bark all night to cats that dig up freshly planted lawns.",
+    "These behaviors have deep roots.",
+    "Dogs evolved from an extinct wolf species, possibly in Siberia around 23,000 years ago, when cold conditions pushed wolves and small groups of hunter-gatherers together.",
+    "Jumping up to lick faces is actually wolf behavior — wolf pups lick adults' mouths to beg for food, and older wolves use it as a greeting.",
+    "Barking is exaggerated too: wolves bark mainly as a warning, while dogs turned it into a universal language.",
+    "A 2015 study found 47.1% of South Korean owners reported excessive barking.",
+    "Cats descended from North African and Southwest Asian wildcats and may have met humans in the Fertile Crescent at least 6,500 years ago.",
+    "Adult wildcats rarely meow, but domestic cats keep it for humans — a 2004 study found their meows sound more pleasant than wild ones.",
+    "Cats poop in soft soil because wildcats mark territory that way, and \"gifts\" may come from mothers bringing prey for kittens to practice hunting.",
+    "Pet ownership is booming: the UK has about 10.9 million cats and 10.1 million dogs, and the US has almost 78 million dogs."
+  ],
+  "questions": [
+    {
+      "question": "Why do dogs jump up and lick people's faces?",
+      "options": [
+        "To say hello",
+        "To find food in people's hair",
+        "To show that they are angry",
+        "To mark a garden as their territory"
+      ],
+      "answer": "To say hello"
+    },
+    {
+      "question": "According to the summary, why were wolves and small groups of hunter-gatherers pushed closer together in Siberia around 23,000 years ago?",
+      "options": [
+        "Cold conditions brought them together",
+        "The wolves were trained to protect the camps",
+        "The hunter-gatherers wanted to avoid eating meat",
+        "Domestic cats led both groups to the same farms"
+      ],
+      "answer": "Cold conditions brought them together"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210707-the-evolutionary-reasons-for-our-pets-most-annoying-habits"
+}

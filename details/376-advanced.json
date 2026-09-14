@@ -1,0 +1,51 @@
+{
+  "title": "Some Parisians save 'le pipi' to help the Seine",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The plan to make the Seine swimmable — first for the Olympic and Paralympic triathlon near the Pont Alexandre III bridge, then for the public at three bathing sites from 2025 — has cast a spotlight on how Paris handles its waste. The city's 19th-Century sewers carry both sewage and rainwater, so heavy rainfall overwhelms them and spills wastewater into the river; last year's test event was canceled after record rain. Deputy mayor Pierre Rabadan admits bacterial levels will likely run \"a bit over\" safe limits when daily E. coli testing resumes in early June, but expects improvement thanks to drier weather and a newly completed €1.4bn ($1.5bn) package of measures anchored by a giant basin that catches storm overflow. Environmental historian Laurence Lestel offers perspective: in 1900 the Olympic swim took place just upstream of a sewage discharge point, and by the 1970s the river downstream of Paris was considered ecologically dead, yet treatment plants brought fish back by the 1990s. For Fabien Esculier of Ecole des Ponts ParisTech, the deeper question is why we flush nutrients away. Around 1900 roughly 50% of nutrients from human excreta were recycled; today it's about 5%. His Ocapi project has volunteers delivering urine to farmers — one batch of biscuits is made from wheat fertilized this way — and Saint-Vincent-de-Paul, a planned neighborhood of some 600 households, will pilot urine-separating toilets. Deputy mayor Antoine Guillou cautions retrofitting existing buildings won't be easy. Esculier hopes swimmers will start asking why they're peeing into the water at all.",
+  "sentences": [
+    "The plan to make the Seine swimmable — first for the Olympic and Paralympic triathlon near the Pont Alexandre III bridge, then for the public at three bathing sites from 2025 — has cast a spotlight on how Paris handles its waste.",
+    "The city's 19th-Century sewers carry both sewage and rainwater, so heavy rainfall overwhelms them and spills wastewater into the river; last year's test event was canceled after record rain.",
+    "Deputy mayor Pierre Rabadan admits bacterial levels will likely run \"a bit over\" safe limits when daily E. coli testing resumes in early June, but expects improvement thanks to drier weather and a newly completed €1.4bn ($1.5bn) package of measures anchored by a giant basin that catches storm overflow.",
+    "Environmental historian Laurence Lestel offers perspective: in 1900 the Olympic swim took place just upstream of a sewage discharge point, and by the 1970s the river downstream of Paris was considered ecologically dead, yet treatment plants brought fish back by the 1990s.",
+    "For Fabien Esculier of Ecole des Ponts ParisTech, the deeper question is why we flush nutrients away.",
+    "Around 1900 roughly 50% of nutrients from human excreta were recycled; today it's about 5%.",
+    "His Ocapi project has volunteers delivering urine to farmers — one batch of biscuits is made from wheat fertilized this way — and Saint-Vincent-de-Paul, a planned neighborhood of some 600 households, will pilot urine-separating toilets.",
+    "Deputy mayor Antoine Guillou cautions retrofitting existing buildings won't be easy.",
+    "Esculier hopes swimmers will start asking why they're peeing into the water at all."
+  ],
+  "questions": [
+    {
+      "question": "Why will workers test the Seine's water every day?",
+      "options": [
+        "Because heavy rain can push dirty water into the river.",
+        "Because the river is too cold for Olympic athletes.",
+        "Because farmers need more water for their fields.",
+        "Because three swimming places are already open."
+      ],
+      "answer": "Because heavy rain can push dirty water into the river."
+    },
+    {
+      "question": "What caused last year's test event in the Seine to be canceled?",
+      "options": [
+        "Record rainfall caused poor water quality.",
+        "The Olympic triathlon was moved to another city.",
+        "Workers found that the river had no fish.",
+        "The new public bathing sites opened too early."
+      ],
+      "answer": "Record rainfall caused poor water quality."
+    },
+    {
+      "question": "What broader issue does Paris's plan to make the Seine swimmable highlight, according to the advanced summary?",
+      "options": [
+        "How the city manages waste, including storm wastewater and the loss of nutrients from human waste.",
+        "Why Olympic swimming has always been safer in rivers than in pools.",
+        "How Paris plans to replace all sewage systems with urine-separating toilets.",
+        "Why fish disappeared permanently from the Seine after the 1900 Olympics."
+      ],
+      "answer": "How the city manages waste, including storm wastewater and the loss of nutrients from human waste."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240523-bringing-paris-romantic-river-seine-back-to-life"
+}

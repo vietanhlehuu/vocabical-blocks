@@ -1,0 +1,42 @@
+{
+  "title": "Why machines dream of spiders with 15 legs",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new computer program called BigGan can create images that look almost like photographs. Researchers at DeepMind, an AI company owned by Alphabet, developed it together with Andrew Brock, a computer scientist at Heriot-Watt University. BigGan is a type of Generative Adversarial Network (a system where two algorithms compete): one part makes images, and the other checks them against real ones, so the network keeps improving itself. But the results are not perfect. The AI draws spiders with too many legs — real spiders have eight — and puts dogs' eyes in the wrong place. \"There's nothing in the BigGan algorithm that explicitly learns to count,\" Brock explains. It is good at textures like fur, grass, and sky, but it struggles with counting, different angles, and things that vary a lot, which is why its pictures of people look strange. Human brains can learn from just a few examples; an AI needs millions before it starts to recognize patterns. DeepMind hopes this work will help build systems that understand the visual world better. Simon Stringer, an Oxford scientist, says today's networks operate nothing like the brain, and solving this could lead to machines that think more like humans.",
+  "sentences": [
+    "A new computer program called BigGan can create images that look almost like photographs.",
+    "Researchers at DeepMind, an AI company owned by Alphabet, developed it together with Andrew Brock, a computer scientist at Heriot-Watt University.",
+    "BigGan is a type of Generative Adversarial Network (a system where two algorithms compete): one part makes images, and the other checks them against real ones, so the network keeps improving itself.",
+    "But the results are not perfect.",
+    "The AI draws spiders with too many legs — real spiders have eight — and puts dogs' eyes in the wrong place.",
+    "\"There's nothing in the BigGan algorithm that explicitly learns to count,\" Brock explains.",
+    "It is good at textures like fur, grass, and sky, but it struggles with counting, different angles, and things that vary a lot, which is why its pictures of people look strange.",
+    "Human brains can learn from just a few examples; an AI needs millions before it starts to recognize patterns.",
+    "DeepMind hopes this work will help build systems that understand the visual world better.",
+    "Simon Stringer, an Oxford scientist, says today's networks operate nothing like the brain, and solving this could lead to machines that think more like humans."
+  ],
+  "questions": [
+    {
+      "question": "What was wrong with some of BigGan's spider pictures?",
+      "options": [
+        "They had too few legs.",
+        "They had too many legs.",
+        "They were all the same color.",
+        "They had no eyes."
+      ],
+      "answer": "They had too many legs."
+    },
+    {
+      "question": "Why does BigGan struggle to draw the correct number of legs on spiders?",
+      "options": [
+        "Its algorithm does not explicitly learn to count.",
+        "Its training images contain no spiders.",
+        "It only studies the colors of animals.",
+        "Its checking algorithm removes extra legs."
+      ],
+      "answer": "Its algorithm does not explicitly learn to count."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181127-the-weird-way-machines-with-ai-see-the-world"
+}

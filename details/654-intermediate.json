@@ -1,0 +1,43 @@
+{
+  "title": "The animals that detect disasters",
+  "introduction": null,
+  "language": "en",
+  "main_content": "People around the world have reported strange animal behavior before natural disasters for thousands of years. After the 2004 tsunami, triggered by a 9.1 magnitude quake off Indonesia, survivors said elephants ran for higher ground and dogs refused to go outdoors. In one Thai village, a herd of buffalo stampeded up a hill minutes before the waves hit. Some people who survived followed the animals inland. These stories have pushed scientists to take the idea seriously. In Italy, Martin Wikelski's team put collars on farm animals in an earthquake-prone area. The animals became about 50% more active before strong quakes, sometimes up to 20 hours early, and the team predicted seven of eight strong earthquakes correctly. A similar study in Peru found fewer animals showing up on camera traps starting about 23 days before a 2011 earthquake. Scientists think animals may sense electric charges or chemicals that appear in the ground before quakes. China even runs a Quake Alert system that watches snakes on farms. Still, not all experts believe animal warnings can work alone, and researchers say people will need several kinds of warning signals together.",
+  "sentences": [
+    "People around the world have reported strange animal behavior before natural disasters for thousands of years.",
+    "After the 2004 tsunami, triggered by a 9.1 magnitude quake off Indonesia, survivors said elephants ran for higher ground and dogs refused to go outdoors.",
+    "In one Thai village, a herd of buffalo stampeded up a hill minutes before the waves hit.",
+    "Some people who survived followed the animals inland.",
+    "These stories have pushed scientists to take the idea seriously.",
+    "In Italy, Martin Wikelski's team put collars on farm animals in an earthquake-prone area.",
+    "The animals became about 50% more active before strong quakes, sometimes up to 20 hours early, and the team predicted seven of eight strong earthquakes correctly.",
+    "A similar study in Peru found fewer animals showing up on camera traps starting about 23 days before a 2011 earthquake.",
+    "Scientists think animals may sense electric charges or chemicals that appear in the ground before quakes.",
+    "China even runs a Quake Alert system that watches snakes on farms.",
+    "Still, not all experts believe animal warnings can work alone, and researchers say people will need several kinds of warning signals together."
+  ],
+  "questions": [
+    {
+      "question": "What did elephants do before the 2004 tsunami?",
+      "options": [
+        "They ran to high ground.",
+        "They went into the sea.",
+        "They stayed inside buildings.",
+        "They warned people with loud cries."
+      ],
+      "answer": "They ran to high ground."
+    },
+    {
+      "question": "What did the Italian study find about the animals before strong earthquakes?",
+      "options": [
+        "They became about 50% more active, and the team predicted seven of eight strong earthquakes correctly.",
+        "They became about 50% less active, and the team predicted every strong earthquake correctly.",
+        "They became more active only after earthquakes, and the team predicted one of eight correctly.",
+        "They showed no change, so the team stopped studying them."
+      ],
+      "answer": "They became about 50% more active, and the team predicted seven of eight strong earthquakes correctly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220211-the-animals-that-predict-disasters"
+}

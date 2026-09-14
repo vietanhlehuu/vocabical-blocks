@@ -1,0 +1,56 @@
+{
+  "title": "Methane: the tricky hunt for hidden emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "MethaneSat, the most advanced methane-monitoring satellite yet, is set to provide independent measurements of global methane emissions, and its backers hope it will finally shed light on agriculture, the sector climate policy has largely looked past. Methane deserves the urgency: it drives about 30% of the warming experienced so far, breaks down in just 12 years, yet is around 80 times more potent than CO2 over a 20-year span. With 60% of emissions coming from human activities, cuts are considered essential to meeting climate targets, and unchecked methane could push the planet toward dangerous tipping points. The satellite's primary focus remains oil and gas leaks, such as the months-long mega leak in Kazakhstan that released 127,000 tonnes. That emphasis reflects a logic of tackling easy wins first: fewer actors are involved and the resources exist to fix leaks. Yet agriculture is the largest human source of methane at nearly 40%, ahead of energy at around 37%, and cattle belches and manure top the list within farming. Climate Trace found a single California cattle feedlot emitted more methane than the state's biggest oil and gas fields. \"If we don't reduce emissions from the food system we won't meet the 1.5C target,\" says Cornell professor Mario Herrero. Sara Mikaloff-Fletcher, who leads MethaneSat's agricultural research, says the satellite's 2 ppb precision rivals ground instruments, though limitations remain: small herds, sheep, cloud-covered rice paddies, and nearby wetlands all complicate measurement. Policy lags too. The Global Methane Pledge targets a 30% cut by 2030 but sets no agriculture target; the EU dropped agricultural methane from its 2040 goal, and US farmers are exempt from detailed emissions accounting. Some industry movement exists, with six major dairy companies pledging to cut their methane output through a Dairy Methane Action Alliance, red algae feed trials that may reduce cow burps, and Japan recycling over 35% of food waste as pig feed. But a Changing Markets report found half of consumers would need to eat less meat and dairy to help meet the UN Environment Programme's recommended 40-45% global reduction by 2030. Herrero's bottom line: \"We can't wait to have the perfect monitoring system to act on methane.\"",
+  "sentences": [
+    "MethaneSat, the most advanced methane-monitoring satellite yet, is set to provide independent measurements of global methane emissions, and its backers hope it will finally shed light on agriculture, the sector climate policy has largely looked past.",
+    "Methane deserves the urgency: it drives about 30% of the warming experienced so far, breaks down in just 12 years, yet is around 80 times more potent than CO2 over a 20-year span.",
+    "With 60% of emissions coming from human activities, cuts are considered essential to meeting climate targets, and unchecked methane could push the planet toward dangerous tipping points.",
+    "The satellite's primary focus remains oil and gas leaks, such as the months-long mega leak in Kazakhstan that released 127,000 tonnes.",
+    "That emphasis reflects a logic of tackling easy wins first: fewer actors are involved and the resources exist to fix leaks.",
+    "Yet agriculture is the largest human source of methane at nearly 40%, ahead of energy at around 37%, and cattle belches and manure top the list within farming.",
+    "Climate Trace found a single California cattle feedlot emitted more methane than the state's biggest oil and gas fields.",
+    "\"If we don't reduce emissions from the food system we won't meet the 1.5C target,\" says Cornell professor Mario Herrero.",
+    "Sara Mikaloff-Fletcher, who leads MethaneSat's agricultural research, says the satellite's 2 ppb precision rivals ground instruments, though limitations remain: small herds, sheep, cloud-covered rice paddies, and nearby wetlands all complicate measurement.",
+    "Policy lags too.",
+    "The Global Methane Pledge targets a 30% cut by 2030 but sets no agriculture target; the EU dropped agricultural methane from its 2040 goal, and US farmers are exempt from detailed emissions accounting.",
+    "Some industry movement exists, with six major dairy companies pledging to cut their methane output through a Dairy Methane Action Alliance, red algae feed trials that may reduce cow burps, and Japan recycling over 35% of food waste as pig feed.",
+    "But a Changing Markets report found half of consumers would need to eat less meat and dairy to help meet the UN Environment Programme's recommended 40-45% global reduction by 2030.",
+    "Herrero's bottom line: \"We can't wait to have the perfect monitoring system to act on methane.\""
+  ],
+  "questions": [
+    {
+      "question": "What will MethaneSat measure from space?",
+      "options": [
+        "Methane emissions",
+        "Ocean temperatures",
+        "The size of farms",
+        "The amount of oxygen in the air"
+      ],
+      "answer": "Methane emissions"
+    },
+    {
+      "question": "Why does the summary say most attention goes to oil and gas leaks first, even though agriculture produces slightly more methane?",
+      "options": [
+        "Oil and gas leaks are easier to fix because fewer actors are involved and the resources already exist.",
+        "Oil and gas are the only human sources of methane.",
+        "Agricultural methane cannot be measured by satellites.",
+        "Oil and gas produce nearly all of the world's methane."
+      ],
+      "answer": "Oil and gas leaks are easier to fix because fewer actors are involved and the resources already exist."
+    },
+    {
+      "question": "What conclusion does Herrero draw from the limitations of methane monitoring?",
+      "options": [
+        "Methane monitoring should focus only on oil and gas leaks.",
+        "Action should wait until satellites can measure every source perfectly.",
+        "Countries should act to reduce methane now, even though monitoring remains imperfect.",
+        "Agricultural methane is too small a problem to affect climate targets."
+      ],
+      "answer": "Countries should act to reduce methane now, even though monitoring remains imperfect."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240306-agricultural-methane-is-a-climate-action-blind-spot"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "The alien shrub that can't be stopped",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Japanese knotweed is widely regarded as one of the most intractable of the 13,000 alien species that have spread around the world since the 15th Century. The German doctor and botanist Philipp Franz Balthasar von Siebold sent a sample to Kew Gardens on 9 August 1850, and Victorians paid lavishly for it — early on, one plant cost 500 times more than wisteria. Its natural home is volcanic slopes, where it colonizes fresh lava rock, which is why suburban gardens pose no challenge at all. Eradication is brutal: you must dig at least 3m (10ft) deep and dispose of the soil almost as if it were radioactive, because the plant can regrow from a fragment weighing just 0.3g (0.01oz) and ambush gardeners up to 20 years later. Herbicide is counterintuitive — overdose it and you kill the dominant crown, waking suppressed buds and spreading the plant. Instead, controllers like Dan Eastwood of Swansea University apply imperceptible doses for years, coaxing it into dormancy. The financial damage is severe: a single stem can knock 5-15% off a house's value, and banks often refuse mortgages. Every European plant is a female clone of the 1850 specimen, and though knotweed occasionally hybridizes with other varieties, scientists fear that if it ever found a mate, seeding could follow — at one Philadelphia research site, plants produced up to 150,000 seeds per stem each year, most of them viable. Meanwhile, giant hogweed, which arrived in the UK in 1819 and causes severe chemical burns from its sap, and Himalayan balsam lead a wider \"botanocalypse\" — and Eastwood bets the Japanese anemone is next.",
+  "sentences": [
+    "Japanese knotweed is widely regarded as one of the most intractable of the 13,000 alien species that have spread around the world since the 15th Century.",
+    "The German doctor and botanist Philipp Franz Balthasar von Siebold sent a sample to Kew Gardens on 9 August 1850, and Victorians paid lavishly for it — early on, one plant cost 500 times more than wisteria.",
+    "Its natural home is volcanic slopes, where it colonizes fresh lava rock, which is why suburban gardens pose no challenge at all.",
+    "Eradication is brutal: you must dig at least 3m (10ft) deep and dispose of the soil almost as if it were radioactive, because the plant can regrow from a fragment weighing just 0.3g (0.01oz) and ambush gardeners up to 20 years later.",
+    "Herbicide is counterintuitive — overdose it and you kill the dominant crown, waking suppressed buds and spreading the plant.",
+    "Instead, controllers like Dan Eastwood of Swansea University apply imperceptible doses for years, coaxing it into dormancy.",
+    "The financial damage is severe: a single stem can knock 5-15% off a house's value, and banks often refuse mortgages.",
+    "Every European plant is a female clone of the 1850 specimen, and though knotweed occasionally hybridizes with other varieties, scientists fear that if it ever found a mate, seeding could follow — at one Philadelphia research site, plants produced up to 150,000 seeds per stem each year, most of them viable.",
+    "Meanwhile, giant hogweed, which arrived in the UK in 1819 and causes severe chemical burns from its sap, and Himalayan balsam lead a wider \"botanocalypse\" — and Eastwood bets the Japanese anemone is next."
+  ],
+  "questions": [
+    {
+      "question": "What can a 0.3g piece of Japanese knotweed root do?",
+      "options": [
+        "It can grow into a new plant.",
+        "It can produce thousands of seeds immediately.",
+        "It can turn into a harmless garden flower.",
+        "It can stop other weeds from growing."
+      ],
+      "answer": "It can grow into a new plant."
+    },
+    {
+      "question": "Why can using too much herbicide make Japanese knotweed spread?",
+      "options": [
+        "It kills the main crown and wakes dormant buds.",
+        "It makes the plant produce more flowers for gardeners.",
+        "It washes the roots away before they can grow.",
+        "It changes the plant into a different, faster-growing species."
+      ],
+      "answer": "It kills the main crown and wakes dormant buds."
+    },
+    {
+      "question": "Why do suburban gardens pose no real challenge to Japanese knotweed?",
+      "options": [
+        "It naturally colonizes fresh volcanic lava, so ordinary garden conditions are easy for it.",
+        "It can survive only in gardens, not in wild volcanic environments.",
+        "Its roots become harmless when they grow in soil used by gardeners.",
+        "Suburban gardeners regularly remove every plant before it can spread."
+      ],
+      "answer": "It naturally colonizes fresh volcanic lava, so ordinary garden conditions are easy for it."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221006-the-race-to-kill-the-worlds-most-invasive-weed"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "How your language reflects the senses you use",
+  "introduction": null,
+  "language": "en",
+  "main_content": "English brims with words for colors and geometric shapes, and falls nearly silent on smells. For years, that imbalance helped prop up the idea that humans are chiefly visual creatures. A global study led by Asifa Majid, a professor of language, communication, and cultural cognition at the University of York, unsettles that picture. With 26 researchers, she tested 313 people across 20 languages, from major cities to remote indigenous villages in Europe, North and South America, Asia, Africa, and Australia. Participants faced sensory stimulants — colored paper, a sip of sugar water, a sniff of a scented card — and the team measured \"codability\": how strongly each group's answers agreed. English speakers aced shapes and colors, readily concurring that something was green or a triangle. Speakers of Lao and Farsi shone at taste: offered bitter water, every Farsi speaker called it \"talkh\", while English speakers produced answers ranging from salty and sour to plain, mint, medicinal, and \"like ear wax\". Even equipped with the vocabulary, Majid notes, English speakers keep mixing up which taste word fits which sensation. Tellingly, the highest taste scorers — Farsi, Lao, and Cantonese speakers — all come from famously sophisticated cuisines that cultivate flavors, including bitterness. Vocabulary gaps cut both ways. Umpila, an Australian hunter-gatherer language with roughly 100 native speakers, has color words only for black, white, and red, yet its speakers found smells easiest to describe — a pattern seen among hunter-gatherers worldwide, including the Jahai of the Malay Peninsula, whose smell vocabulary rivals English's color vocabulary, perhaps because forest life is rich in scent. Even sign languages split: Kata Kolok speakers in Bali struggled with colors, while American Sign Language and British Sign Language users scored about the same as English speakers. Cultural factors seemed to play a role across the board: patterned pottery came with sharper shape talk, angular houses with angular descriptions, and communities with specialist musicians had a shared vocabulary for sound, even among non-musicians. The study is also a reminder of the value of linguistic diversity. As Umpila dwindles toward extinction, English may be booming with a billion speakers, but this rare, endangered language apparently has the edge when it comes to describing smells.",
+  "sentences": [
+    "English brims with words for colors and geometric shapes, and falls nearly silent on smells.",
+    "For years, that imbalance helped prop up the idea that humans are chiefly visual creatures.",
+    "A global study led by Asifa Majid, a professor of language, communication, and cultural cognition at the University of York, unsettles that picture.",
+    "With 26 researchers, she tested 313 people across 20 languages, from major cities to remote indigenous villages in Europe, North and South America, Asia, Africa, and Australia.",
+    "Participants faced sensory stimulants — colored paper, a sip of sugar water, a sniff of a scented card — and the team measured \"codability\": how strongly each group's answers agreed.",
+    "English speakers aced shapes and colors, readily concurring that something was green or a triangle.",
+    "Speakers of Lao and Farsi shone at taste: offered bitter water, every Farsi speaker called it \"talkh\", while English speakers produced answers ranging from salty and sour to plain, mint, medicinal, and \"like ear wax\".",
+    "Even equipped with the vocabulary, Majid notes, English speakers keep mixing up which taste word fits which sensation.",
+    "Tellingly, the highest taste scorers — Farsi, Lao, and Cantonese speakers — all come from famously sophisticated cuisines that cultivate flavors, including bitterness.",
+    "Vocabulary gaps cut both ways.",
+    "Umpila, an Australian hunter-gatherer language with roughly 100 native speakers, has color words only for black, white, and red, yet its speakers found smells easiest to describe — a pattern seen among hunter-gatherers worldwide, including the Jahai of the Malay Peninsula, whose smell vocabulary rivals English's color vocabulary, perhaps because forest life is rich in scent.",
+    "Even sign languages split: Kata Kolok speakers in Bali struggled with colors, while American Sign Language and British Sign Language users scored about the same as English speakers.",
+    "Cultural factors seemed to play a role across the board: patterned pottery came with sharper shape talk, angular houses with angular descriptions, and communities with specialist musicians had a shared vocabulary for sound, even among non-musicians.",
+    "The study is also a reminder of the value of linguistic diversity.",
+    "As Umpila dwindles toward extinction, English may be booming with a billion speakers, but this rare, endangered language apparently has the edge when it comes to describing smells."
+  ],
+  "questions": [
+    {
+      "question": "Which speakers were best at describing smells?",
+      "options": [
+        "Umpila speakers",
+        "English speakers",
+        "Farsi speakers",
+        "Lao speakers"
+      ],
+      "answer": "Umpila speakers"
+    },
+    {
+      "question": "Why might speakers of Farsi, Lao, and Cantonese have been better at naming tastes than English speakers?",
+      "options": [
+        "Their cultures have rich cuisines that cultivate flavors.",
+        "They lived only in large modern cities.",
+        "Their languages have no words for colors.",
+        "They were all specialist musicians."
+      ],
+      "answer": "Their cultures have rich cuisines that cultivate flavors."
+    },
+    {
+      "question": "Which conclusion is best supported by the study's finding that different language communities excelled at describing different senses?",
+      "options": [
+        "Languages reflect cultural and environmental experience, so a language may excel in one sensory domain while lacking vocabulary in another.",
+        "All humans are mainly visual, because every language describes colors better than smells.",
+        "A language can describe every sense equally well once its speakers learn enough words.",
+        "Only the number of native speakers determines which sensory vocabulary a language develops."
+      ],
+      "answer": "Languages reflect cultural and environmental experience, so a language may excel in one sensory domain while lacking vocabulary in another."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190226-how-your-language-reflects-the-senses-you-use"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Atmospheric Rivers: Inside the giant 'sky rivers' swelling with climate change",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Atmospheric rivers — enormous, invisible ribbons of water vapor sometimes called rivers in the sky — have become one of the most consequential weather stories on the US West Coast, and scientists are racing to forecast them better. Each can span several hundred kilometers and carry 27 times the Mississippi River's flow; between autumn 2023 and spring 2024, 51 of them struck Washington, Oregon, and California, 13 more than the previous season. Because they travel low in the atmosphere beneath cloud cover, satellites struggle to see them, so teams from Atmospheric River Reconnaissance — a joint effort with NOAA and the Air Force begun in 2016 — fly hurricane hunter aircraft through the storms and release dropsondes that measure temperature, pressure, wind, and moisture. The data feeds global forecasting models and helps operators decide whether to empty reservoirs ahead of major rainfall; forecasts are most reliable at lead times of three to five days, and researchers are pushing to extend accuracy beyond week two. The picture is not purely grim. These storms end up to two-thirds of West Coast droughts and deliver up to half of California's rain and snow; in 2019 researchers created a scale rating them from one (weak) to five (exceptional) to capture that range. But the risks are growing. A January 2024 study by Mengqian Lu and her team projects the global frequency of atmospheric rivers could nearly double by century's end as a warmer atmosphere holds more moisture. In East Asia they account for up to 90% of warm-season extreme rainfall, and in the western US they drive nearly 90% of flood damage — more than $1bn (£80m) a year, an amount Guan says could double or triple by the end of this century. Clusters are also getting more common, like the nine back-to-back storms that hit California from late December 2022 to mid-January 2023; when storms come that close together, the soil cannot dry out, making flooding more likely. Better forecasts, early warning systems, and more sustainable development, researchers say, are how we prepare.",
+  "sentences": [
+    "Atmospheric rivers — enormous, invisible ribbons of water vapor sometimes called rivers in the sky — have become one of the most consequential weather stories on the US West Coast, and scientists are racing to forecast them better.",
+    "Each can span several hundred kilometers and carry 27 times the Mississippi River's flow; between autumn 2023 and spring 2024, 51 of them struck Washington, Oregon, and California, 13 more than the previous season.",
+    "Because they travel low in the atmosphere beneath cloud cover, satellites struggle to see them, so teams from Atmospheric River Reconnaissance — a joint effort with NOAA and the Air Force begun in 2016 — fly hurricane hunter aircraft through the storms and release dropsondes that measure temperature, pressure, wind, and moisture.",
+    "The data feeds global forecasting models and helps operators decide whether to empty reservoirs ahead of major rainfall; forecasts are most reliable at lead times of three to five days, and researchers are pushing to extend accuracy beyond week two.",
+    "The picture is not purely grim.",
+    "These storms end up to two-thirds of West Coast droughts and deliver up to half of California's rain and snow; in 2019 researchers created a scale rating them from one (weak) to five (exceptional) to capture that range.",
+    "But the risks are growing.",
+    "A January 2024 study by Mengqian Lu and her team projects the global frequency of atmospheric rivers could nearly double by century's end as a warmer atmosphere holds more moisture.",
+    "In East Asia they account for up to 90% of warm-season extreme rainfall, and in the western US they drive nearly 90% of flood damage — more than $1bn (£80m) a year, an amount Guan says could double or triple by the end of this century.",
+    "Clusters are also getting more common, like the nine back-to-back storms that hit California from late December 2022 to mid-January 2023; when storms come that close together, the soil cannot dry out, making flooding more likely.",
+    "Better forecasts, early warning systems, and more sustainable development, researchers say, are how we prepare."
+  ],
+  "questions": [
+    {
+      "question": "What can atmospheric rivers bring when they reach land?",
+      "options": [
+        "Heavy rain or snow",
+        "Only warm, sunny weather",
+        "Dry air and strong heat",
+        "Small ocean waves"
+      ],
+      "answer": "Heavy rain or snow"
+    },
+    {
+      "question": "Why do scientists fly aircraft into atmospheric rivers and release dropsondes?",
+      "options": [
+        "To make the storms move toward the coast",
+        "To measure conditions that satellites may miss under clouds",
+        "To stop the storms from producing snow",
+        "To count how many rivers flow in the ocean"
+      ],
+      "answer": "To measure conditions that satellites may miss under clouds"
+    },
+    {
+      "question": "Which statement best captures the article's overall view of atmospheric rivers and the need to prepare for them?",
+      "options": [
+        "They are mainly beneficial because they end droughts, so stronger flood preparation is not a priority.",
+        "They are mainly harmful and provide almost no useful water for the regions they reach.",
+        "They can relieve drought and supply important rain and snow, but increasing frequency and closely spaced storms heighten flood risks, making better forecasts and early preparation important.",
+        "Their effects are too unpredictable to measure, so communities should rely only on emergency action after flooding begins."
+      ],
+      "answer": "They can relieve drought and supply important rain and snow, but increasing frequency and closely spaced storms heighten flood risks, making better forecasts and early preparation important."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240509-how-to-forecast-the-next-atmospheric-river-storms"
+}

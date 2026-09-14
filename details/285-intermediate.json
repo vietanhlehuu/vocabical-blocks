@@ -1,0 +1,45 @@
+{
+  "title": "Which is worse for wildlife, wind farms or oil drilling?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "US President Donald Trump has moved to expand oil and gas drilling and stop new offshore wind farms, saying wind power harms birds and whales. Many scientists who study wildlife disagree. They say climate change, driven by fossil fuels, is by far the biggest threat to animals, while the effects of wind farms can be measured and reduced. Wind farms do carry risks. Birds can fly into turbines, and building them makes loud underwater noise that pushes seals and porpoises away. But oil and gas cause wider harm. After the Deepwater Horizon oil spill in the Gulf of Mexico in 2010, researchers found that ten years later, seven of eight whale and dolphin groups they tracked had shrunk — sperm whales by up to 31%, and beaked whales by up to 83%. Airguns used in oil surveys blast sound every 10 seconds, in water 1,000 meters deep or more, and the noise carries across the whole Gulf. Whales depend on sound to find food, so scientists compare this to being blinded. Still, scientists say wind power needs care too. One study found wind farms break up less habitat than oil and gas fields over the long term. Researchers have proposed ways to protect seabirds, like picking sites away from flight routes and funding conservation programs. Some European countries, like Germany, require developers to use bubble curtains that soften construction noise.",
+  "sentences": [
+    "US President Donald Trump has moved to expand oil and gas drilling and stop new offshore wind farms, saying wind power harms birds and whales.",
+    "Many scientists who study wildlife disagree.",
+    "They say climate change, driven by fossil fuels, is by far the biggest threat to animals, while the effects of wind farms can be measured and reduced.",
+    "Wind farms do carry risks.",
+    "Birds can fly into turbines, and building them makes loud underwater noise that pushes seals and porpoises away.",
+    "But oil and gas cause wider harm.",
+    "After the Deepwater Horizon oil spill in the Gulf of Mexico in 2010, researchers found that ten years later, seven of eight whale and dolphin groups they tracked had shrunk — sperm whales by up to 31%, and beaked whales by up to 83%.",
+    "Airguns used in oil surveys blast sound every 10 seconds, in water 1,000 meters deep or more, and the noise carries across the whole Gulf.",
+    "Whales depend on sound to find food, so scientists compare this to being blinded.",
+    "Still, scientists say wind power needs care too.",
+    "One study found wind farms break up less habitat than oil and gas fields over the long term.",
+    "Researchers have proposed ways to protect seabirds, like picking sites away from flight routes and funding conservation programs.",
+    "Some European countries, like Germany, require developers to use bubble curtains that soften construction noise."
+  ],
+  "questions": [
+    {
+      "question": "What do many scientists say is the biggest danger to wildlife?",
+      "options": [
+        "Climate change",
+        "Noise from all wind farms",
+        "Fast construction of wind farms",
+        "A lack of oil and gas drilling"
+      ],
+      "answer": "Climate change"
+    },
+    {
+      "question": "What did researchers find about the whale and dolphin groups they tracked ten years after the 2010 Deepwater Horizon oil spill?",
+      "options": [
+        "All eight groups had grown.",
+        "Seven of the eight groups had become smaller.",
+        "Only the sperm whale group had changed.",
+        "The groups had moved away from the Gulf permanently."
+      ],
+      "answer": "Seven of the eight groups had become smaller."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250129-oil-vs-wind-which-is-worse-for-birds-and-whales"
+}

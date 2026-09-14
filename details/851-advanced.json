@@ -1,0 +1,57 @@
+{
+  "title": "The deepest hole we have ever dug",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On Russia's Kola Peninsula, amid Arctic lakes and forests, stands an abandoned Soviet research station with a rusted metal cap bolted into its concrete floor. Below it lies the Kola Superdeep Borehole, the deepest artificial point on Earth: 40,230 feet (12.2 km). Local legend claims you can hear screams from hell, but the real story is scientific. The Soviets drilled for almost 20 years starting in 1970 and still got only about one-third of the way through the crust toward the mantle. Work halted in 1992 when temperatures hit 180C (356F) — double what was predicted — and funding died with the Soviet Union. Kola was one front in a Cold War race. The American Miscellaneous Society proposed Project Mohole in the late 1950s, drilling into the Pacific seabed off Mexico because the crust is thinner under oceans. Engineers had to invent everything, including ways to hold a ship steady over the well. Congress killed the project as costs spiraled; the basalt it recovered cost roughly $40 million in today's money. Germany's KTB program, begun in 1990 in Bavaria, reached 5.6 miles (9 km) and pioneered vertical drilling systems that are now industry standard, though Uli Harms says money for deeper work vanished into German unification. Japan now leads M2M-MoHole to Mantle, a major project of the International Ocean Discovery Program. Using the drilling ship Chikyū, whose computer-controlled jets can adjust its position by as little as 50 cm, scientists hope to recover live samples of the mantle — \"a live dinosaur\" rather than a fossil, as Sean Toczko puts it. The roughly $1 billion project faces hard choices among three candidate sites off Costa Rica, Baha, and Hawaii. Harms notes such expeditions can cost hundreds of millions of euros and are difficult to repeat, so their future depends on politicians who will champion the science. Meanwhile the German borehole lives on as an observatory, where artist Lotte Geevan recorded an unexplained deep rumble some listeners felt sounded like the planet breathing.",
+  "sentences": [
+    "On Russia's Kola Peninsula, amid Arctic lakes and forests, stands an abandoned Soviet research station with a rusted metal cap bolted into its concrete floor.",
+    "Below it lies the Kola Superdeep Borehole, the deepest artificial point on Earth: 40,230 feet (12.2 km).",
+    "Local legend claims you can hear screams from hell, but the real story is scientific.",
+    "The Soviets drilled for almost 20 years starting in 1970 and still got only about one-third of the way through the crust toward the mantle.",
+    "Work halted in 1992 when temperatures hit 180C (356F) — double what was predicted — and funding died with the Soviet Union.",
+    "Kola was one front in a Cold War race.",
+    "The American Miscellaneous Society proposed Project Mohole in the late 1950s, drilling into the Pacific seabed off Mexico because the crust is thinner under oceans.",
+    "Engineers had to invent everything, including ways to hold a ship steady over the well.",
+    "Congress killed the project as costs spiraled; the basalt it recovered cost roughly $40 million in today's money.",
+    "Germany's KTB program, begun in 1990 in Bavaria, reached 5.6 miles (9 km) and pioneered vertical drilling systems that are now industry standard, though Uli Harms says money for deeper work vanished into German unification.",
+    "Japan now leads M2M-MoHole to Mantle, a major project of the International Ocean Discovery Program.",
+    "Using the drilling ship Chikyū, whose computer-controlled jets can adjust its position by as little as 50 cm, scientists hope to recover live samples of the mantle — \"a live dinosaur\" rather than a fossil, as Sean Toczko puts it.",
+    "The roughly $1 billion project faces hard choices among three candidate sites off Costa Rica, Baha, and Hawaii.",
+    "Harms notes such expeditions can cost hundreds of millions of euros and are difficult to repeat, so their future depends on politicians who will champion the science.",
+    "Meanwhile the German borehole lives on as an observatory, where artist Lotte Geevan recorded an unexplained deep rumble some listeners felt sounded like the planet breathing."
+  ],
+  "questions": [
+    {
+      "question": "What happened in 1992 at the Kola Superdeep Borehole?",
+      "options": [
+        "The drill reached the mantle.",
+        "The temperature at the bottom was twice what scientists expected.",
+        "Japan began drilling there.",
+        "The Soviet Union opened the site."
+      ],
+      "answer": "The temperature at the bottom was twice what scientists expected."
+    },
+    {
+      "question": "Why did drilling at the Kola Superdeep Borehole stop in 1992?",
+      "options": [
+        "The hole had already reached the mantle.",
+        "The crust became thinner than expected.",
+        "The temperature at the bottom was twice what scientists expected.",
+        "Congress canceled the project because its costs exploded."
+      ],
+      "answer": "The temperature at the bottom was twice what scientists expected."
+    },
+    {
+      "question": "Which statement best captures both the scientific aim and the practical challenge of Japan’s M2M-MoHole project?",
+      "options": [
+        "It aims to recover living mantle samples, but its great cost and difficult repetition make continued political support important.",
+        "It aims to drill through the thickest crust on land, and its main problem is finding a Soviet drilling ship.",
+        "It aims to study old basalt from the Pacific, but Congress has already canceled it because the costs exploded.",
+        "It aims to reach the mantle immediately, and scientists have avoided choosing a site because the crust is equally thick everywhere."
+      ],
+      "answer": "It aims to recover living mantle samples, but its great cost and difficult repetition make continued political support important."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug"
+}

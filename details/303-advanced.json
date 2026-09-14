@@ -1,0 +1,56 @@
+{
+  "title": "Is there something special about the human voice?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "AI-powered speech synthesis has reached the point where even trained experts struggle to separate synthetic voices from real ones. A clone of the late broadcaster Sir Michael Parkinson narrated an eight-part podcast series, and Sir David Attenborough was \"profoundly disturbed\" to find his own voice faked. Meanwhile, ChatGPT's voice function conveys empathy, picks up sighs and sobs, renders accents on the fly, speaks 50 languages, and can make phone calls on your behalf — at one OpenAI demonstration it ordered strawberries from a vendor. The BBC ran an informal experiment: New York University's Conor Grennan recorded passages of \"Alice in Wonderland,\" paired them with ElevenLabs-generated clones, and played them for listeners. Roughly half couldn't tell the difference — though the test was far from scientific, played through ordinary laptop speakers. McAfee's Steve Grobman went back and forth, swayed by the inhalations toward human and the cadence toward machine, and concluded flatly that \"humans are very bad at this.\" Pete Nicoletti of Check Point was stumped too, saying we now live in a \"post-real society\" where clones fool credit card companies' voice validation systems. Jonathan Harrington, professor of phonetics and digital speech processing at the University of Munich, points to sentence-level prosody — accentuation, intonation, phrasing — as one of the last things AI does poorly, though he suspects large language models will master it too. He calls the ability to put ideas in anyone's mouth \"quite scary.\" The dangers are concrete: Wiz CEO Assaf Rappaport recounted how scammers cloned his voice to target dozens of employees for credentials, and a school principal received death threats over fabricated audio. Advice: set family passwords, ask personal questions, or hang up and call back on a known number. OpenAI acknowledged it has no safeguard requiring its AI to disclose itself and no plans to watermark voices, citing potential bias against impaired speakers and students — though it restricts Advanced Voice to preset voices and works to block cloning. Detection software is spreading: McAfee partners with Dell, Lenovo, Samsung, and others, while ElevenLabs offers a free detector. In the end, meeting face to face may be the simplest way to know you're talking to a person.",
+  "sentences": [
+    "AI-powered speech synthesis has reached the point where even trained experts struggle to separate synthetic voices from real ones.",
+    "A clone of the late broadcaster Sir Michael Parkinson narrated an eight-part podcast series, and Sir David Attenborough was \"profoundly disturbed\" to find his own voice faked.",
+    "Meanwhile, ChatGPT's voice function conveys empathy, picks up sighs and sobs, renders accents on the fly, speaks 50 languages, and can make phone calls on your behalf — at one OpenAI demonstration it ordered strawberries from a vendor.",
+    "The BBC ran an informal experiment: New York University's Conor Grennan recorded passages of \"Alice in Wonderland,\" paired them with ElevenLabs-generated clones, and played them for listeners.",
+    "Roughly half couldn't tell the difference — though the test was far from scientific, played through ordinary laptop speakers.",
+    "McAfee's Steve Grobman went back and forth, swayed by the inhalations toward human and the cadence toward machine, and concluded flatly that \"humans are very bad at this.\"",
+    "Pete Nicoletti of Check Point was stumped too, saying we now live in a \"post-real society\" where clones fool credit card companies' voice validation systems.",
+    "Jonathan Harrington, professor of phonetics and digital speech processing at the University of Munich, points to sentence-level prosody — accentuation, intonation, phrasing — as one of the last things AI does poorly, though he suspects large language models will master it too.",
+    "He calls the ability to put ideas in anyone's mouth \"quite scary.\"",
+    "The dangers are concrete: Wiz CEO Assaf Rappaport recounted how scammers cloned his voice to target dozens of employees for credentials, and a school principal received death threats over fabricated audio.",
+    "Advice: set family passwords, ask personal questions, or hang up and call back on a known number.",
+    "OpenAI acknowledged it has no safeguard requiring its AI to disclose itself and no plans to watermark voices, citing potential bias against impaired speakers and students — though it restricts Advanced Voice to preset voices and works to block cloning.",
+    "Detection software is spreading: McAfee partners with Dell, Lenovo, Samsung, and others, while ElevenLabs offers a free detector.",
+    "In the end, meeting face to face may be the simplest way to know you're talking to a person."
+  ],
+  "questions": [
+    {
+      "question": "How many languages can ChatGPT speak?",
+      "options": [
+        "50 languages",
+        "8 languages",
+        "20 languages",
+        "100 languages"
+      ],
+      "answer": "50 languages"
+    },
+    {
+      "question": "Why do cybersecurity experts say detection software is useful when people listen to AI-generated voices?",
+      "options": [
+        "It can catch differences that human hearing misses.",
+        "It can prove that every voice is real.",
+        "It can make AI voices speak more emotionally.",
+        "It can stop all phone calls from unknown numbers."
+      ],
+      "answer": "It can catch differences that human hearing misses."
+    },
+    {
+      "question": "What does the BBC listening experiment suggest, despite its informal design and use of ordinary laptop speakers?",
+      "options": [
+        "Many people may struggle to distinguish cloned voices from human voices, but the result is not conclusive.",
+        "People can reliably identify cloned voices when they listen through laptop speakers.",
+        "AI voices are already better than human voices at sentence-level intonation.",
+        "The experiment proves that voice-cloning detection software is unnecessary."
+      ],
+      "answer": "Many people may struggle to distinguish cloned voices from human voices, but the result is not conclusive."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241122-ai-deepfakes-is-there-something-special-about-the-human-voice"
+}

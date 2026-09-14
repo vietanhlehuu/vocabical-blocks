@@ -1,0 +1,41 @@
+{
+  "title": "What really happens when babies are left to cry it out?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "\"Sleep training\" is a common practice in North America, Australia, and parts of Europe, but many parents don't know exactly what the research shows. In 2015, Canadian researcher Wendy Hall ran a careful trial with 235 families of six- to eight-month-old babies. Half got training advice, including \"controlled crying,\" where parents wait longer and longer before responding. The parents who sleep-trained believed their babies woke less at night. But wearable devices that track movement told a different story: the trained babies woke just as often as the others. What changed was that they stopped calling out to their parents. The training did improve one measure — the longest sleep stretch grew by 8.5%, from 188 minutes to 204 minutes, about 16 more minutes. Parents also reported better moods and less fatigue. Long-term studies, including one in Australia, found no differences at age six between trained and untrained children, though researchers still debate whether crying alone stresses babies or teaches them to calm themselves.",
+  "sentences": [
+    "\"Sleep training\" is a common practice in North America, Australia, and parts of Europe, but many parents don't know exactly what the research shows.",
+    "In 2015, Canadian researcher Wendy Hall ran a careful trial with 235 families of six- to eight-month-old babies.",
+    "Half got training advice, including \"controlled crying,\" where parents wait longer and longer before responding.",
+    "The parents who sleep-trained believed their babies woke less at night.",
+    "But wearable devices that track movement told a different story: the trained babies woke just as often as the others.",
+    "What changed was that they stopped calling out to their parents.",
+    "The training did improve one measure — the longest sleep stretch grew by 8.5%, from 188 minutes to 204 minutes, about 16 more minutes.",
+    "Parents also reported better moods and less fatigue.",
+    "Long-term studies, including one in Australia, found no differences at age six between trained and untrained children, though researchers still debate whether crying alone stresses babies or teaches them to calm themselves."
+  ],
+  "questions": [
+    {
+      "question": "What did the sleep watch show about the trained babies?",
+      "options": [
+        "They woke just as often.",
+        "They never woke at night.",
+        "They woke much more often.",
+        "They slept all night without moving."
+      ],
+      "answer": "They woke just as often."
+    },
+    {
+      "question": "According to the 2015 trial, what changed when babies received sleep-training advice?",
+      "options": [
+        "They called out to their parents less often.",
+        "They woke up less often according to the movement devices.",
+        "Their longest sleep stretch became much shorter.",
+        "Their parents became more tired and had worse moods."
+      ],
+      "answer": "They called out to their parents less often."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220322-how-sleep-training-affects-babies"
+}

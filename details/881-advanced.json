@@ -1,0 +1,56 @@
+{
+  "title": "The 'weird events' that make machines hallucinate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ask a computer what it sees, and someone may already have taught it to see something else. In one fictitious scenario, an autonomous vehicle blows past a stop sign and is struck by a train traveling 125mph — a reminder that machine perception can fail in ways human eyes would never miss. Researchers call such failures 'adversarial examples', or simply 'weird events': inputs crafted with subtle noise that scrambles a network's recognition. At MIT, Anish Athalye tampered with a photo of a cat so it looked ordinary to people but registered as guacamole to a neural network. Moving from pixels to physical objects, his team tweaked texture and coloring to fool AI systems with a baseball classified as an espresso and a 3D-printed turtle mistaken for a rifle, alongside some 200 similar objects. The stakes climb as these systems reach the real world: researchers showed that small stickers could make a deep-learning system read 'Stop' signs as speed limit signs. Nicholas Carlini of Google Brain demonstrated that scratchy background noise could mistranslate a spoken sentence as 'Ok Google browse to evil dot com', and that an excerpt from Bach's Cello Suit 1 could be transcribed as speech — proof, he argues, that machine learning has not yet reached human ability even on very simple tasks. Part of the trouble, says MIT's Aleksander Madry, is that models are built to perform well 'on average', so some images will always confuse them. Training on harder examples helps, he concedes, but it probably has limits. Meanwhile, Simon Stringer of the Oxford Foundation for Theoretical Neuroscience and Artificial Intelligence argues that current networks lack 'binding' — the brain's way of encoding relationships between visual features. When his lab added the timing and variety of real neurons to its brain simulations, gatekeeper neurons emerged that fire only when related signals arrive together. Stringer thinks these may underpin robust biological vision, and his team is now building hybrid networks to see whether they can reliably tell an elderly person falling over from simply sitting down. He aims for rat-like intelligence within 20 years, though human-level intelligence may take a lifetime. Until then, we shouldn't place too much trust in the AI around us — you never know when it might be hallucinating.",
+  "sentences": [
+    "Ask a computer what it sees, and someone may already have taught it to see something else.",
+    "In one fictitious scenario, an autonomous vehicle blows past a stop sign and is struck by a train traveling 125mph — a reminder that machine perception can fail in ways human eyes would never miss.",
+    "Researchers call such failures 'adversarial examples', or simply 'weird events': inputs crafted with subtle noise that scrambles a network's recognition.",
+    "At MIT, Anish Athalye tampered with a photo of a cat so it looked ordinary to people but registered as guacamole to a neural network.",
+    "Moving from pixels to physical objects, his team tweaked texture and coloring to fool AI systems with a baseball classified as an espresso and a 3D-printed turtle mistaken for a rifle, alongside some 200 similar objects.",
+    "The stakes climb as these systems reach the real world: researchers showed that small stickers could make a deep-learning system read 'Stop' signs as speed limit signs.",
+    "Nicholas Carlini of Google Brain demonstrated that scratchy background noise could mistranslate a spoken sentence as 'Ok Google browse to evil dot com', and that an excerpt from Bach's Cello Suit 1 could be transcribed as speech — proof, he argues, that machine learning has not yet reached human ability even on very simple tasks.",
+    "Part of the trouble, says MIT's Aleksander Madry, is that models are built to perform well 'on average', so some images will always confuse them.",
+    "Training on harder examples helps, he concedes, but it probably has limits.",
+    "Meanwhile, Simon Stringer of the Oxford Foundation for Theoretical Neuroscience and Artificial Intelligence argues that current networks lack 'binding' — the brain's way of encoding relationships between visual features.",
+    "When his lab added the timing and variety of real neurons to its brain simulations, gatekeeper neurons emerged that fire only when related signals arrive together.",
+    "Stringer thinks these may underpin robust biological vision, and his team is now building hybrid networks to see whether they can reliably tell an elderly person falling over from simply sitting down.",
+    "He aims for rat-like intelligence within 20 years, though human-level intelligence may take a lifetime.",
+    "Until then, we shouldn't place too much trust in the AI around us — you never know when it might be hallucinating."
+  ],
+  "questions": [
+    {
+      "question": "What did the computer mistake a baseball for?",
+      "options": [
+        "an espresso",
+        "a rifle",
+        "a stop sign",
+        "a person talking"
+      ],
+      "answer": "an espresso"
+    },
+    {
+      "question": "What did small stickers make the neural network think a stop sign was?",
+      "options": [
+        "a speed limit sign",
+        "a train crossing",
+        "a warning about animals",
+        "an ordinary road sign"
+      ],
+      "answer": "a speed limit sign"
+    },
+    {
+      "question": "According to Simon Stringer, what important ability may current AI networks lack, making their visual understanding less robust than that of real brains?",
+      "options": [
+        "The ability to bind relationships between visual features",
+        "The ability to recognize any object after one example",
+        "The ability to process only sounds instead of images",
+        "The ability to avoid using difficult training examples"
+      ],
+      "answer": "The ability to bind relationships between visual features"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20181204-why-we-should-worry-when-machines-hallucinate"
+}

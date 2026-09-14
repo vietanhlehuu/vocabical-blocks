@@ -1,0 +1,52 @@
+{
+  "title": "Do mosquitoes feel the effects of alcohol?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "There's decent evidence that drinking makes you a bigger mosquito magnet. A 2002 study published by the Journal of the American Mosquito Control Association — a small one, just 13 subjects — found that people who had drunk a bottle of beer were more likely to have mosquitoes land on them to feed, and a follow-up project with 18 subjects in Burkina Faso in 2010 replicated the finding. That report noted that exhaled carbon dioxide and body temperature had no effect on attractiveness, while beer consumption consistently increased it. The likely culprit is ethanol excreted in minute quantities through your sweat — the author likens it to ringing a dinner bell, while entomologist Tanya Dapkey compares it to catching a whiff of a hotdog when you're hungry. As for whether the insects get drunk off our blood: probably not. Dapkey suspects blood alcohol levels are simply too low, and Coby Schal of North Carolina State University pointed out that a person at 0.2% after 10 drinks delivers the mosquito an equivalent of drinks diluted to 1/25th strength. Mosquitoes may have evolutionary backup, too — liquids other than blood go to a separate digestive pouch where enzymes break down harmful compounds before they reach the nervous system, as Erica McAlister of London's Natural History Museum explains. Fruit flies are another story: they genuinely get drunk on rotting fruit, turning hyperactive and flirty at small doses and passing out at larger ones. Genetics probably still play the biggest role, though — up to 20% of people may carry bite-prone traits, including Type O blood, which one study linked to twice the bites of Type A. Skipping the cold beer probably won't save you, though it might dull the itching.",
+  "sentences": [
+    "There's decent evidence that drinking makes you a bigger mosquito magnet.",
+    "A 2002 study published by the Journal of the American Mosquito Control Association — a small one, just 13 subjects — found that people who had drunk a bottle of beer were more likely to have mosquitoes land on them to feed, and a follow-up project with 18 subjects in Burkina Faso in 2010 replicated the finding.",
+    "That report noted that exhaled carbon dioxide and body temperature had no effect on attractiveness, while beer consumption consistently increased it.",
+    "The likely culprit is ethanol excreted in minute quantities through your sweat — the author likens it to ringing a dinner bell, while entomologist Tanya Dapkey compares it to catching a whiff of a hotdog when you're hungry.",
+    "As for whether the insects get drunk off our blood: probably not.",
+    "Dapkey suspects blood alcohol levels are simply too low, and Coby Schal of North Carolina State University pointed out that a person at 0.2% after 10 drinks delivers the mosquito an equivalent of drinks diluted to 1/25th strength.",
+    "Mosquitoes may have evolutionary backup, too — liquids other than blood go to a separate digestive pouch where enzymes break down harmful compounds before they reach the nervous system, as Erica McAlister of London's Natural History Museum explains.",
+    "Fruit flies are another story: they genuinely get drunk on rotting fruit, turning hyperactive and flirty at small doses and passing out at larger ones.",
+    "Genetics probably still play the biggest role, though — up to 20% of people may carry bite-prone traits, including Type O blood, which one study linked to twice the bites of Type A.",
+    "Skipping the cold beer probably won't save you, though it might dull the itching."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2002 study find about people who drank a bottle of beer?",
+      "options": [
+        "More mosquitoes landed on them.",
+        "Fewer mosquitoes landed on them.",
+        "Mosquitoes stopped finding them by smell.",
+        "They became drunk from mosquito bites."
+      ],
+      "answer": "More mosquitoes landed on them."
+    },
+    {
+      "question": "What did researchers in Burkina Faso suggest might explain why drinking alcohol makes people more attractive to mosquitoes?",
+      "options": [
+        "Ethanol released in sweat may be a signal.",
+        "Carbon dioxide disappears from the breath.",
+        "Alcohol makes the blood much warmer.",
+        "Mosquitoes prefer people who drink nectar."
+      ],
+      "answer": "Ethanol released in sweat may be a signal."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's qualification about beer, genetics, and mosquito bites?",
+      "options": [
+        "Beer may increase attractiveness, but genetics probably play the biggest role; Type O was linked to twice as many bites as Type A.",
+        "Beer is the only important cause of mosquito bites, regardless of a person's genetic traits.",
+        "Genetics have no clear connection to bites, so avoiding beer should prevent most mosquito bites.",
+        "Type A people receive twice as many bites as Type O people, and beer has no consistent effect."
+      ],
+      "answer": "Beer may increase attractiveness, but genetics probably play the biggest role; Type O was linked to twice as many bites as Type A."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190313-will-mosquitoes-bite-me-more-when-ive-been-drinking"
+}

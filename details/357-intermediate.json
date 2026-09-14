@@ -1,0 +1,43 @@
+{
+  "title": "The mysterious maths at work in the Tour de France",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Tour de France is the world's most famous cycling race, and its winners follow a surprising mathematical pattern. Writer Kit Yates noticed that France leads with 36 wins, while Belgium is second with exactly half that number, 18. Spain has 12 wins — one third of France's total — and Italy has 10. This smooth decline matches something called Zipf's law. The law says that in a large text, the second-most-common word appears about half as often as the first, the third appears one third as often, and so on. Yates tested it on his own book: \"the\" showed up 6,691 times, \"of\" 3,330 times, and \"to\" 2,445 times — very close to what Zipf's law predicts. The law isn't just about words. It appears in Olympic medal tables, snooker prize money, city populations, and even the sizes of craters on the moon. Still, the match with the Tour's real data isn't perfect. France and its neighbors have won more often than Zipf's law would predict, partly because early races were mostly French — in 1903, 49 of the 60 riders were French. And since no French rider has won since 1985, the numbers keep slowly changing.",
+  "sentences": [
+    "The Tour de France is the world's most famous cycling race, and its winners follow a surprising mathematical pattern.",
+    "Writer Kit Yates noticed that France leads with 36 wins, while Belgium is second with exactly half that number, 18.",
+    "Spain has 12 wins — one third of France's total — and Italy has 10.",
+    "This smooth decline matches something called Zipf's law.",
+    "The law says that in a large text, the second-most-common word appears about half as often as the first, the third appears one third as often, and so on.",
+    "Yates tested it on his own book: \"the\" showed up 6,691 times, \"of\" 3,330 times, and \"to\" 2,445 times — very close to what Zipf's law predicts.",
+    "The law isn't just about words.",
+    "It appears in Olympic medal tables, snooker prize money, city populations, and even the sizes of craters on the moon.",
+    "Still, the match with the Tour's real data isn't perfect.",
+    "France and its neighbors have won more often than Zipf's law would predict, partly because early races were mostly French — in 1903, 49 of the 60 riders were French.",
+    "And since no French rider has won since 1985, the numbers keep slowly changing."
+  ],
+  "questions": [
+    {
+      "question": "Which country has won the Tour de France the most times?",
+      "options": [
+        "France",
+        "Belgium",
+        "Spain",
+        "Italy"
+      ],
+      "answer": "France"
+    },
+    {
+      "question": "Why does the Tour de France data not match Zipf's law perfectly?",
+      "options": [
+        "Early races were dominated by French riders.",
+        "Belgium had exactly twice France's number of wins.",
+        "The race began before Zipf's law was discovered.",
+        "The book used to test the law contained too few words."
+      ],
+      "answer": "Early races were dominated by French riders."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240716-the-mysterious-mathematical-law-behind-tour-de-france-winners"
+}

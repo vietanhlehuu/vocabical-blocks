@@ -1,0 +1,54 @@
+{
+  "title": "Can eating fish ever be sustainable?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For anyone trying to eat sustainably, seafood presents a genuinely thorny puzzle. The category spans around 2,500 different species raised or caught in wildly different ways, with impacts ranging from high carbon emissions to overfishing, bycatch, and pollution. Scale matters too: some 178 million tons were caught or farmed in 2020, set to reach 202 million tons by 2030 mainly through aquaculture, while per capita consumption has doubled since the 1960s to 20kg a year. Roughly 600 million livelihoods depend at least partly on the sector, and about three billion people rely on seafood as a primary protein source. BBC Future journalist Jocelyn Timperley tracked her own seafood for a month — haddock suppers, farmed Scottish salmon, trawled Barents Sea cod — and found how rarely catching details are available. Rating guides like the Marine Conservation Society's Good Fish Guide and Monterey Bay Aquarium's Seafood Watch score options on a five-point scale, and experts including Jack Clarke and Sarah Poon stress that the same species can be a strong choice in one place and a poor one elsewhere. Certifications still help, despite criticism from films like Seaspiracy: MSC-labeled seafood was correctly identified over 99% of the time in a 2019 DNA study, against a 30% global misdescription rate, though smaller fisheries may simply lack the resources to certify. On carbon, Gephart's research found farmed bivalves had the lowest impact across every measure — they actually absorb nitrogen and phosphorus as they grow — while wild dredged bivalves, flounder, halibut, sole, lobster, and shrimp fared badly. Lower food-chain species generally beat predators, and shark and bluefin tuna are usually best avoided entirely. Trawling damages seafloor habitats, produces heavy bycatch, and stirs up seabed carbon, so catching method matters as much as species. Yet Gephart cautions that the burden shouldn't fall on shoppers alone; pushing for policy change and supply-chain traceability may matter more. Timperley's takeaway: eat seafood occasionally, favor smaller fish and farmed mussels, and keep asking questions — when customers demand sustainable seafood, restaurants and retailers start demanding it too.",
+  "sentences": [
+    "For anyone trying to eat sustainably, seafood presents a genuinely thorny puzzle.",
+    "The category spans around 2,500 different species raised or caught in wildly different ways, with impacts ranging from high carbon emissions to overfishing, bycatch, and pollution.",
+    "Scale matters too: some 178 million tons were caught or farmed in 2020, set to reach 202 million tons by 2030 mainly through aquaculture, while per capita consumption has doubled since the 1960s to 20kg a year.",
+    "Roughly 600 million livelihoods depend at least partly on the sector, and about three billion people rely on seafood as a primary protein source.",
+    "BBC Future journalist Jocelyn Timperley tracked her own seafood for a month — haddock suppers, farmed Scottish salmon, trawled Barents Sea cod — and found how rarely catching details are available.",
+    "Rating guides like the Marine Conservation Society's Good Fish Guide and Monterey Bay Aquarium's Seafood Watch score options on a five-point scale, and experts including Jack Clarke and Sarah Poon stress that the same species can be a strong choice in one place and a poor one elsewhere.",
+    "Certifications still help, despite criticism from films like Seaspiracy: MSC-labeled seafood was correctly identified over 99% of the time in a 2019 DNA study, against a 30% global misdescription rate, though smaller fisheries may simply lack the resources to certify.",
+    "On carbon, Gephart's research found farmed bivalves had the lowest impact across every measure — they actually absorb nitrogen and phosphorus as they grow — while wild dredged bivalves, flounder, halibut, sole, lobster, and shrimp fared badly.",
+    "Lower food-chain species generally beat predators, and shark and bluefin tuna are usually best avoided entirely.",
+    "Trawling damages seafloor habitats, produces heavy bycatch, and stirs up seabed carbon, so catching method matters as much as species.",
+    "Yet Gephart cautions that the burden shouldn't fall on shoppers alone; pushing for policy change and supply-chain traceability may matter more.",
+    "Timperley's takeaway: eat seafood occasionally, favor smaller fish and farmed mussels, and keep asking questions — when customers demand sustainable seafood, restaurants and retailers start demanding it too."
+  ],
+  "questions": [
+    {
+      "question": "What do farmed mussels do as they grow?",
+      "options": [
+        "They clean the water.",
+        "They break the ocean floor.",
+        "They produce more pollution.",
+        "They catch larger fish."
+      ],
+      "answer": "They clean the water."
+    },
+    {
+      "question": "According to the summary, what will mainly cause seafood production to rise from about 178 million tons in 2020 to 202 million tons by 2030?",
+      "options": [
+        "The expansion of fish farming.",
+        "A sharp fall in seafood consumption.",
+        "The complete recovery of damaged seafloors.",
+        "A worldwide ban on catching wild fish."
+      ],
+      "answer": "The expansion of fish farming."
+    },
+    {
+      "question": "Which statement best captures the summary’s broader point about making sustainable seafood choices?",
+      "options": [
+        "A species can be a good choice in one place but a poor one elsewhere, and some smaller fisheries may lack the resources to obtain certification.",
+        "Certification makes the environmental impact of every species the same in every location.",
+        "Shoppers can solve the seafood industry’s problems simply by avoiding all farmed seafood.",
+        "The best sustainable choice is always the largest predator caught by trawling."
+      ],
+      "answer": "A species can be a good choice in one place but a poor one elsewhere, and some smaller fisheries may lack the resources to obtain certification."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220810-can-eating-fish-ever-be-sustainable"
+}

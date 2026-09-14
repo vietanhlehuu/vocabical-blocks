@@ -1,0 +1,43 @@
+{
+  "title": "How a computer that 'drunk dials' videos is exposing YouTube's secrets",
+  "introduction": null,
+  "language": "en",
+  "main_content": "YouTube turns 20 this year, but Google keeps many basic facts about the platform secret. Nobody knows exactly how many videos exist or how much people watch in total. To learn more, researcher Ethan Zuckerman and his team at the University of Massachusetts at Amherst built a program called a scraper. It generates random video addresses and checks if a real video exists there. The odds are tiny: YouTube has 18.6 quintillion possible addresses, and the team needed almost 1.87 billion bad guesses to find each real video. Their first study collected 10,016 videos. What they found surprised them. By mid 2024, YouTube held about 14.8 billion videos, up 60% since 2022. But most videos are nothing like famous creator content. Only 0.21% were monetized, and the median video had just 41 views. Ryan McGrady, a senior researcher on the project, argues YouTube is less like television and more like public infrastructure, so people should expect more transparency from Google.",
+  "sentences": [
+    "YouTube turns 20 this year, but Google keeps many basic facts about the platform secret.",
+    "Nobody knows exactly how many videos exist or how much people watch in total.",
+    "To learn more, researcher Ethan Zuckerman and his team at the University of Massachusetts at Amherst built a program called a scraper.",
+    "It generates random video addresses and checks if a real video exists there.",
+    "The odds are tiny: YouTube has 18.6 quintillion possible addresses, and the team needed almost 1.87 billion bad guesses to find each real video.",
+    "Their first study collected 10,016 videos.",
+    "What they found surprised them.",
+    "By mid 2024, YouTube held about 14.8 billion videos, up 60% since 2022.",
+    "But most videos are nothing like famous creator content.",
+    "Only 0.21% were monetized, and the median video had just 41 views.",
+    "Ryan McGrady, a senior researcher on the project, argues YouTube is less like television and more like public infrastructure, so people should expect more transparency from Google."
+  ],
+  "questions": [
+    {
+      "question": "How many views does the middle YouTube video have?",
+      "options": [
+        "41 views",
+        "410 views",
+        "14.8 billion views",
+        "No views"
+      ],
+      "answer": "41 views"
+    },
+    {
+      "question": "Why did Ethan Zuckerman and his team build a scraper program?",
+      "options": [
+        "To learn more about YouTube because Google kept many basic facts secret",
+        "To help famous creators get more views and likes",
+        "To replace all of YouTube's television programs",
+        "To sell advertisements on the videos they collected"
+      ],
+      "answer": "To learn more about YouTube because Google kept many basic facts secret"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250213-youtube-at-20-a-computer-that-drunk-dials-online-videos-reveals-statistics-that-google-doesnt-want-you-to-know"
+}

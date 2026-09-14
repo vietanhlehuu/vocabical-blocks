@@ -1,0 +1,53 @@
+{
+  "title": "Can you live a normal life with half a brain?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A handful of extreme medical cases suggest people can be missing large chunks of their brains with no significant ill-effect — and they reveal that science may be thinking about the brain in entirely the wrong way. Earlier this year, doctors reported a 24-year-old woman missing her cerebellum, a structure at the back of the brain that, by some estimates, holds half of all human brain cells. The entire structure is absent, yet she graduated from school, got married, and had a child after an uneventful pregnancy and birth. Her only symptom has been uncertain, clumsy movements her whole life — surprising given that the cerebellum is so fundamental it evolved with the first vertebrates; even the sharks that swam when dinosaurs walked the Earth had them. Another recent case involved a man with a tapeworm in his brain that burrowed \"from one side to the other\" over four years, causing seizures, memory problems, and odd smell sensations. If the brain worked like designed technology — where a moth trapped in a relay famously disabled an early computer in the 1940s — neither case would be possible. Part of the explanation is the brain's \\\"plasticity,\\\" its ability to adapt based on experience. But neuroscientist Gerald Edelman offered another clue he called \\\"degeneracy\\\": multiple different structures can support a single function, much as multiple genes code for one biological feature. Movement, for instance, involves the cerebellum, the basal ganglia, and the motor cortex together; memory likewise draws on several systems doing the same job in slightly different ways. Edelman and colleague Joseph Gally called degeneracy a \"ubiquitous biological property ... a feature of complexity,\" an inevitable outcome of natural selection. It helps explain why unusual brain conditions are not as catastrophic as they might be — and why scientists find the brain so confounding to understand.",
+  "sentences": [
+    "A handful of extreme medical cases suggest people can be missing large chunks of their brains with no significant ill-effect — and they reveal that science may be thinking about the brain in entirely the wrong way.",
+    "Earlier this year, doctors reported a 24-year-old woman missing her cerebellum, a structure at the back of the brain that, by some estimates, holds half of all human brain cells.",
+    "The entire structure is absent, yet she graduated from school, got married, and had a child after an uneventful pregnancy and birth.",
+    "Her only symptom has been uncertain, clumsy movements her whole life — surprising given that the cerebellum is so fundamental it evolved with the first vertebrates; even the sharks that swam when dinosaurs walked the Earth had them.",
+    "Another recent case involved a man with a tapeworm in his brain that burrowed \"from one side to the other\" over four years, causing seizures, memory problems, and odd smell sensations.",
+    "If the brain worked like designed technology — where a moth trapped in a relay famously disabled an early computer in the 1940s — neither case would be possible.",
+    "Part of the explanation is the brain's \\\"plasticity,\\\" its ability to adapt based on experience.",
+    "But neuroscientist Gerald Edelman offered another clue he called \\\"degeneracy\\\": multiple different structures can support a single function, much as multiple genes code for one biological feature.",
+    "Movement, for instance, involves the cerebellum, the basal ganglia, and the motor cortex together; memory likewise draws on several systems doing the same job in slightly different ways.",
+    "Edelman and colleague Joseph Gally called degeneracy a \"ubiquitous biological property ... a feature of complexity,\" an inevitable outcome of natural selection.",
+    "It helps explain why unusual brain conditions are not as catastrophic as they might be — and why scientists find the brain so confounding to understand."
+  ],
+  "questions": [
+    {
+      "question": "What did the 24-year-old woman do even though she did not have a cerebellum?",
+      "options": [
+        "She finished school, got married, and had a child.",
+        "She became a doctor who studied the brain.",
+        "She lost the ability to move and speak.",
+        "She had a tapeworm in her brain for four years."
+      ],
+      "answer": "She finished school, got married, and had a child."
+    },
+    {
+      "question": "What do the unusual cases suggest about how brain functions are organized?",
+      "options": [
+        "One function can be supported by several different parts of the brain.",
+        "Each part of the brain performs exactly one function by itself.",
+        "The cerebellum controls every important function in the brain.",
+        "Brain damage always causes more serious problems than expected."
+      ],
+      "answer": "One function can be supported by several different parts of the brain."
+    },
+    {
+      "question": "Why do these cases challenge the idea that the brain works like designed technology?",
+      "options": [
+        "The brain can adapt, and several different structures can support the same function.",
+        "The brain has no organized structures and cannot change through experience.",
+        "Every brain function depends entirely on one fixed structure that cannot be replaced.",
+        "The brain is simpler than early computers because it contains fewer working parts."
+      ],
+      "answer": "The brain can adapt, and several different structures can support the same function."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20141216-can-you-live-with-half-a-brain"
+}

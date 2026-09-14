@@ -1,0 +1,31 @@
+{
+  "title": "You might be ghosting the internet. Can it survive?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your clicks are powerful. Many people now use Google, and Google often shows an AI answer first, not a list of links. This year, 900 Americans let the Pew Research Center watch their browsing. When they saw an AI answer, they clicked less. About 26% of the time, they closed the browser. Many websites earn money from ads, so less traffic hurts them. One expert says some sites lost 20%, 30%, or even 40% of their revenue (money they make). Google says this is wrong and that it sends billions of clicks to websites every day. The question is still open.",
+  "sentences": [
+    "Your clicks are powerful.",
+    "Many people now use Google, and Google often shows an AI answer first, not a list of links.",
+    "This year, 900 Americans let the Pew Research Center watch their browsing.",
+    "When they saw an AI answer, they clicked less.",
+    "About 26% of the time, they closed the browser.",
+    "Many websites earn money from ads, so less traffic hurts them.",
+    "One expert says some sites lost 20%, 30%, or even 40% of their revenue (money they make).",
+    "Google says this is wrong and that it sends billions of clicks to websites every day.",
+    "The question is still open."
+  ],
+  "questions": [
+    {
+      "question": "What did about 26% of Americans do when they saw an AI answer?",
+      "options": [
+        "They clicked many more links.",
+        "They searched for a different website.",
+        "They closed the browser.",
+        "They wrote a new AI answer."
+      ],
+      "answer": "They closed the browser."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250728-you-might-be-ghosting-the-internet-can-it-survive"
+}

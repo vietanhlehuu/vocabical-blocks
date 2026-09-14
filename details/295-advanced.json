@@ -1,0 +1,54 @@
+{
+  "title": "The controversial machine sending CO2 to the ocean and making hydrogen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Equatic, a start-up based in Los Angeles, says it has built a machine that tackles two climate problems at once: it removes CO2 from the atmosphere and stores it permanently in the ocean, while producing green hydrogen, a clean fuel viewed as key to cutting emissions in shipping, aviation, and industry. Seawater is pumped into an electrolyzer run on clean electricity such as wind or solar. This splits the water into hydrogen and oxygen and creates an alkaline slurry that pulls CO2 out of the air; the captured carbon ends up as dissolved bicarbonate ions and solid mineral carbonates, forms the company says keep CO2 locked away for 10,000 years and billions of years respectively. According to co-founder Xin Chen, the key breakthrough is an oxygen-selective anode that allows direct electrolysis of raw seawater without producing toxic chlorine gas, and his lab is now working to build electrodes free of scarce platinum group metals. In early 2023, Equatic began operating two pilot plants on barges in Singapore and Los Angeles, each removing roughly 30-40 tonnes of CO2 a year — about the annual emissions of eight cars. It is now constructing the world's largest ocean-based CO2 removal plant in Singapore, 100 times larger than the pilots and set to remove 4,000 tonnes of CO2 and produce around 100 tonnes of hydrogen a year. A commercial-scale plant in Quebec would remove over 100,000 tonnes and come online at the end of 2026 at the earliest. Equatic targets removal below $100 (£79) per tonne by 2030 and holds a pre-purchase agreement with Boeing for 62,000 tonnes of CO2 removal and 2,100 tonnes of hydrogen. Critics remain deeply skeptical. Mary Church of the Center for International Environmental Law calls marine CO2 removal \"simply too risky\", arguing it could alter ocean chemistry and create the illusion of a quick fix that prolongs fossil-fuel reliance. James Kerry of OceanCare warns it could create \"dead water\", noting the process handles at least 350 tonnes of seawater per tonne of CO2, and that removing 20% of global emissions — which chief executive Edward Sanders says would require about 1,200 giant plants — would use roughly 50% of the world's electricity supply, based on Equatic's own estimate of 2.3MWh per tonne. In 2023, an open letter organized by Ocean Visions, since signed by over 400 scientists, warned that society lacks enough information about these approaches to deploy them safely at scale.",
+  "sentences": [
+    "Equatic, a start-up based in Los Angeles, says it has built a machine that tackles two climate problems at once: it removes CO2 from the atmosphere and stores it permanently in the ocean, while producing green hydrogen, a clean fuel viewed as key to cutting emissions in shipping, aviation, and industry.",
+    "Seawater is pumped into an electrolyzer run on clean electricity such as wind or solar.",
+    "This splits the water into hydrogen and oxygen and creates an alkaline slurry that pulls CO2 out of the air; the captured carbon ends up as dissolved bicarbonate ions and solid mineral carbonates, forms the company says keep CO2 locked away for 10,000 years and billions of years respectively.",
+    "According to co-founder Xin Chen, the key breakthrough is an oxygen-selective anode that allows direct electrolysis of raw seawater without producing toxic chlorine gas, and his lab is now working to build electrodes free of scarce platinum group metals.",
+    "In early 2023, Equatic began operating two pilot plants on barges in Singapore and Los Angeles, each removing roughly 30-40 tonnes of CO2 a year — about the annual emissions of eight cars.",
+    "It is now constructing the world's largest ocean-based CO2 removal plant in Singapore, 100 times larger than the pilots and set to remove 4,000 tonnes of CO2 and produce around 100 tonnes of hydrogen a year.",
+    "A commercial-scale plant in Quebec would remove over 100,000 tonnes and come online at the end of 2026 at the earliest.",
+    "Equatic targets removal below $100 (£79) per tonne by 2030 and holds a pre-purchase agreement with Boeing for 62,000 tonnes of CO2 removal and 2,100 tonnes of hydrogen.",
+    "Critics remain deeply skeptical.",
+    "Mary Church of the Center for International Environmental Law calls marine CO2 removal \"simply too risky\", arguing it could alter ocean chemistry and create the illusion of a quick fix that prolongs fossil-fuel reliance.",
+    "James Kerry of OceanCare warns it could create \"dead water\", noting the process handles at least 350 tonnes of seawater per tonne of CO2, and that removing 20% of global emissions — which chief executive Edward Sanders says would require about 1,200 giant plants — would use roughly 50% of the world's electricity supply, based on Equatic's own estimate of 2.3MWh per tonne.",
+    "In 2023, an open letter organized by Ocean Visions, since signed by over 400 scientists, warned that society lacks enough information about these approaches to deploy them safely at scale."
+  ],
+  "questions": [
+    {
+      "question": "How much CO2 did each pilot machine remove in a year?",
+      "options": [
+        "About 30-40 tonnes of CO2",
+        "About 100 tonnes of hydrogen",
+        "About 4,000 tonnes of CO2",
+        "More than 100,000 tonnes of CO2"
+      ],
+      "answer": "About 30-40 tonnes of CO2"
+    },
+    {
+      "question": "What does Equatic plan to sell so that other companies can pay for CO2 removal?",
+      "options": [
+        "Carbon credits",
+        "Green electricity",
+        "Oxygen-selective anodes",
+        "Barges carrying seawater"
+      ],
+      "answer": "Carbon credits"
+    },
+    {
+      "question": "Which statement best explains why critics say ocean-based CO2 removal could be harmful even if it removes carbon from the atmosphere?",
+      "options": [
+        "It could alter ocean chemistry and create the illusion of a quick fix, allowing dependence on fossil fuels to continue.",
+        "It removes too little CO2 to have any possible effect and produces no useful fuel.",
+        "It will certainly release all stored carbon back into the atmosphere within a few years.",
+        "It can work only in Singapore, so it cannot be expanded to other parts of the world."
+      ],
+      "answer": "It could alter ocean chemistry and create the illusion of a quick fix, allowing dependence on fossil fuels to continue."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241217-the-controversial-machine-using-marine-carbon-removal-to-store-co2-in-the-ocean"
+}

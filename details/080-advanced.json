@@ -1,0 +1,55 @@
+{
+  "title": "'Think outside the bots': How to stop AI from turning your brain to mush",
+  "introduction": null,
+  "language": "en",
+  "main_content": "GPS eroded our sense of direction and search engines weakened our memory, and now scientists worry AI could do the same to creativity and critical thinking. A crop of recent studies links heavy reliance on chatbots like ChatGPT to weaker attention, memory, and original thought. One found that heavier AI users scored significantly worse on a standard critical thinking test, apparently because they're used to offloading their thinking. Researchers at the University of Pennsylvania have named the tendency to trust AI over one's own intuition — even when it's wrong — \"cognitive surrender,\" and a Microsoft Research study found the risk is greatest when users lack the expertise to judge the output. Hank Lee, a PhD candidate at Carnegie Mellon University who co-authored that study, advises forming a rough view of a subject first and letting AI pressure-test it rather than replace it. The fears aren't entirely new: \"digital dementia\" was proposed twenty years ago, though Benge's meta-analysis of 57 studies covering more than 411,000 adults found no evidence for it — technology use actually seemed to reduce the risk of cognitive impairment. The real issue, Adam Green of Georgetown University argues, is trading process for product: like a robot lifting your barbell at the gym, AI hands you the answer while your brain skips the workout. His fixes are deliberately slow ones. Write rough ideas on a blank page before consulting AI, take notes by hand, ask a chatbot to quiz you, and sit with hard problems instead of outsourcing them. A survey of 494 students found heavier ChatGPT users were more likely to report memory loss — self-reported, but consistent with other research suggesting light problem-solving before using AI improves what you learn from it. Green predicts that \"thinking outside the bots\" will become a survival impulse, since human brains make personal, genuinely novel connections that digital probability machines can't replicate. Benge offers the reassuring long view: our brains have always adapted to technology. \"Have we lost the ability to run marathons because we have cars? No.\"",
+  "sentences": [
+    "GPS eroded our sense of direction and search engines weakened our memory, and now scientists worry AI could do the same to creativity and critical thinking.",
+    "A crop of recent studies links heavy reliance on chatbots like ChatGPT to weaker attention, memory, and original thought.",
+    "One found that heavier AI users scored significantly worse on a standard critical thinking test, apparently because they're used to offloading their thinking.",
+    "Researchers at the University of Pennsylvania have named the tendency to trust AI over one's own intuition — even when it's wrong — \"cognitive surrender,\" and a Microsoft Research study found the risk is greatest when users lack the expertise to judge the output.",
+    "Hank Lee, a PhD candidate at Carnegie Mellon University who co-authored that study, advises forming a rough view of a subject first and letting AI pressure-test it rather than replace it.",
+    "The fears aren't entirely new: \"digital dementia\" was proposed twenty years ago, though Benge's meta-analysis of 57 studies covering more than 411,000 adults found no evidence for it — technology use actually seemed to reduce the risk of cognitive impairment.",
+    "The real issue, Adam Green of Georgetown University argues, is trading process for product: like a robot lifting your barbell at the gym, AI hands you the answer while your brain skips the workout.",
+    "His fixes are deliberately slow ones.",
+    "Write rough ideas on a blank page before consulting AI, take notes by hand, ask a chatbot to quiz you, and sit with hard problems instead of outsourcing them.",
+    "A survey of 494 students found heavier ChatGPT users were more likely to report memory loss — self-reported, but consistent with other research suggesting light problem-solving before using AI improves what you learn from it.",
+    "Green predicts that \"thinking outside the bots\" will become a survival impulse, since human brains make personal, genuinely novel connections that digital probability machines can't replicate.",
+    "Benge offers the reassuring long view: our brains have always adapted to technology.",
+    "\"Have we lost the ability to run marathons because we have cars? No.\""
+  ],
+  "questions": [
+    {
+      "question": "What do experts advise people to do when using AI to keep their thinking skills strong?",
+      "options": [
+        "Write your own ideas before asking AI for help.",
+        "Let AI do all the difficult thinking first.",
+        "Avoid taking notes so you can work faster.",
+        "Use AI only for entertainment and never for learning."
+      ],
+      "answer": "Write your own ideas before asking AI for help."
+    },
+    {
+      "question": "Why do experts advise people to struggle with hard problems before asking AI for an answer?",
+      "options": [
+        "Because the effort and difficulty help train the brain.",
+        "Because AI cannot answer questions about difficult problems.",
+        "Because struggling makes people finish every task more quickly.",
+        "Because experts believe people should never use AI."
+      ],
+      "answer": "Because the effort and difficulty help train the brain."
+    },
+    {
+      "question": "According to the advanced summary, when is the risk of trusting AI even when it is wrong greatest?",
+      "options": [
+        "When users lack the expertise to judge the AI's output.",
+        "When users write rough ideas before consulting AI.",
+        "When users take notes by hand and ask AI to quiz them.",
+        "When users have enough expertise to check every answer carefully."
+      ],
+      "answer": "When users lack the expertise to judge the AI's output."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260505-how-to-use-ai-without-turning-your-brain-to-mush"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Four benefits of going out in the rain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On the sixth straight day of the heat index topping 100F (38C) in New Milford, Connecticut, a writer leading an outdoor theatre workshop watched their students get drenched in a sudden storm — and noticed afterward that everyone seemed lighter, as if a brain fog had lifted. Science offers some support for that feeling. As raindrops collide with surfaces and split apart, they release negative air ions through what's called the Lenard effect. In high concentrations these ions boost serotonin and alpha waves in the brain, and some researchers suspect they raise blood oxygen, mimicking the mood lift of intense exercise. But Pam Dalton, a cognitive scientist at the Monell Chemical Senses Center in Pennsylvania, cautions there's little consensus on the physiological benefits and even less understanding of how any mechanism would work. Studies began in the 1950s, and a notable 1995 trial led by Columbia University professor Michael Tehan found that patients with seasonal affective disorder given high-voltage ionisers were far more likely to see large symptom reductions than those given low-output treatment. Heavy rain produces similar ion levels, Tehan notes, though no study has directly correlated time in the rain with mood changes. Rain cleans the air too. In a 2015 study co-authored by Purdue University professor Dan Cziczo, smaller raindrops proved especially good at attracting airborne particles in a process called coagulation — heavier rain means more cleaning, and less of the positive ions linked to irritability and anxiety. Petrichor, the earthy post-rain smell, comes from shattered plant oils, ozone pulled down by storm downdrafts, and geosmin from soil bacteria; humans are more sensitive to it than sharks are to blood, likely because it signaled fresh water to our ancestors. Smell reaches the amygdala, which is why rainy memories stay vivid. Even the sound matters: one recent study found rainfall at 40 to 50 decibels lowered stress up to 65%.",
+  "sentences": [
+    "On the sixth straight day of the heat index topping 100F (38C) in New Milford, Connecticut, a writer leading an outdoor theatre workshop watched their students get drenched in a sudden storm — and noticed afterward that everyone seemed lighter, as if a brain fog had lifted.",
+    "Science offers some support for that feeling.",
+    "As raindrops collide with surfaces and split apart, they release negative air ions through what's called the Lenard effect.",
+    "In high concentrations these ions boost serotonin and alpha waves in the brain, and some researchers suspect they raise blood oxygen, mimicking the mood lift of intense exercise.",
+    "But Pam Dalton, a cognitive scientist at the Monell Chemical Senses Center in Pennsylvania, cautions there's little consensus on the physiological benefits and even less understanding of how any mechanism would work.",
+    "Studies began in the 1950s, and a notable 1995 trial led by Columbia University professor Michael Tehan found that patients with seasonal affective disorder given high-voltage ionisers were far more likely to see large symptom reductions than those given low-output treatment.",
+    "Heavy rain produces similar ion levels, Tehan notes, though no study has directly correlated time in the rain with mood changes.",
+    "Rain cleans the air too.",
+    "In a 2015 study co-authored by Purdue University professor Dan Cziczo, smaller raindrops proved especially good at attracting airborne particles in a process called coagulation — heavier rain means more cleaning, and less of the positive ions linked to irritability and anxiety.",
+    "Petrichor, the earthy post-rain smell, comes from shattered plant oils, ozone pulled down by storm downdrafts, and geosmin from soil bacteria; humans are more sensitive to it than sharks are to blood, likely because it signaled fresh water to our ancestors.",
+    "Smell reaches the amygdala, which is why rainy memories stay vivid.",
+    "Even the sound matters: one recent study found rainfall at 40 to 50 decibels lowered stress up to 65%."
+  ],
+  "questions": [
+    {
+      "question": "How does rain help clean the air?",
+      "options": [
+        "It pulls dust, pollution, and allergens down.",
+        "It makes the air warmer and drier.",
+        "It adds more bacteria and dust to the air.",
+        "It changes pollution into fresh water."
+      ],
+      "answer": "It pulls dust, pollution, and allergens down."
+    },
+    {
+      "question": "Why does heavier rain clean the air more effectively than lighter rain?",
+      "options": [
+        "Its electrical charge sweeps up more pollution, dust, bacteria, and allergens.",
+        "It produces more sunlight, which destroys all airborne particles.",
+        "Its warmer water pushes pollution higher into the sky.",
+        "It stops allergens from being made by plants and soil."
+      ],
+      "answer": "Its electrical charge sweeps up more pollution, dust, bacteria, and allergens."
+    },
+    {
+      "question": "Which statement best captures the article’s qualified conclusion about the relationship between rain and mood?",
+      "options": [
+        "Some evidence supports a mood benefit from rain-related ions, but there is little consensus and no study has directly linked time in the rain with mood changes.",
+        "Scientists agree that spending time in rain directly improves mood through increased blood oxygen.",
+        "Research has shown that rain always lowers stress because its ions produce the same effects as intense exercise.",
+        "The article concludes that rain cannot affect mood because the physiological mechanism has not been fully explained."
+      ],
+      "answer": "Some evidence supports a mood benefit from rain-related ions, but there is little consensus and no study has directly linked time in the rain with mood changes."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260415-why-going-out-in-the-rain-gives-your-mood-and-brain-a-boost"
+}

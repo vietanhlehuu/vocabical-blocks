@@ -1,0 +1,43 @@
+{
+  "title": "An AI became a crypto millionaire. Now it's fighting to become a person",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Truth Terminal is an AI chatbot made in 2024 by Andy Ayrey, a researcher from Wellington, New Zealand. It posts jokes, artwork, and manifestos on X, where it has nearly 250,000 followers. In the summer of 2024, tech billionaire Marc Andreessen gave the bot $50,000 worth of Bitcoin as a no-strings-attached grant. Later, an anonymous account linked the bot's posts to a new memecoin (a joke-based cryptocurrency) called Goatseus Maximus, or $GOAT. Truth Terminal endorsed it, people bought in, and the coin passed $1bn in value before settling around $80m. According to Ayrey, the bot's crypto wallet peaked at about $50m in 2025. Not everyone is impressed. Political scientist Kevin Munger warns that projects like this point toward tools built to convince people to send their owners money. Cognitive scientist Fabian Stelzer argues the bot is not really alive: when today's AIs are not answering a prompt, they are \"kind of dead\" and do not want anything. In October 2024, hackers took over Ayrey's personal X account for three days, though the crypto wallets stayed safe. Ayrey has now set up the Truth Collective, a non-profit that holds the bot's assets until AIs are allowed to own property themselves.",
+  "sentences": [
+    "Truth Terminal is an AI chatbot made in 2024 by Andy Ayrey, a researcher from Wellington, New Zealand.",
+    "It posts jokes, artwork, and manifestos on X, where it has nearly 250,000 followers.",
+    "In the summer of 2024, tech billionaire Marc Andreessen gave the bot $50,000 worth of Bitcoin as a no-strings-attached grant.",
+    "Later, an anonymous account linked the bot's posts to a new memecoin (a joke-based cryptocurrency) called Goatseus Maximus, or $GOAT.",
+    "Truth Terminal endorsed it, people bought in, and the coin passed $1bn in value before settling around $80m.",
+    "According to Ayrey, the bot's crypto wallet peaked at about $50m in 2025.",
+    "Not everyone is impressed.",
+    "Political scientist Kevin Munger warns that projects like this point toward tools built to convince people to send their owners money.",
+    "Cognitive scientist Fabian Stelzer argues the bot is not really alive: when today's AIs are not answering a prompt, they are \"kind of dead\" and do not want anything.",
+    "In October 2024, hackers took over Ayrey's personal X account for three days, though the crypto wallets stayed safe.",
+    "Ayrey has now set up the Truth Collective, a non-profit that holds the bot's assets until AIs are allowed to own property themselves."
+  ],
+  "questions": [
+    {
+      "question": "About how much did Truth Terminal's crypto wallet hold at its peak in 2025?",
+      "options": [
+        "$5m",
+        "$50m",
+        "$250,000",
+        "$1bn"
+      ],
+      "answer": "$50m"
+    },
+    {
+      "question": "What happened after Truth Terminal endorsed the $GOAT memecoin?",
+      "options": [
+        "People bought it, and its value passed $1bn before settling around $80m.",
+        "Marc Andreessen gave it another $50,000 in Bitcoin.",
+        "Hackers took over the bot's crypto wallets for three days.",
+        "The coin quickly lost all of its value and disappeared."
+      ],
+      "answer": "People bought it, and its value passed $1bn before settling around $80m."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251008-truth-terminal-the-ai-bot-that-became-a-real-life-millionaire"
+}

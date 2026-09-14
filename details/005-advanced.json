@@ -1,0 +1,52 @@
+{
+  "title": "Could a drug designed for weight loss help athletes perform better?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Serena Williams returns to professional tennis at the Cincinnati Open alongside her sister Venus, she'll do so after four years away — and while taking tirzepatide, a GLP-1 weight-loss drug she's discussed publicly as a paid ambassador for Ro. Her comeback has reignited a debate: should these appetite-suppressing drugs count as performance enhancers? Under anti-doping rules explained by King's College London's David Cowan, a substance must potentially enhance performance, endanger health, or violate the spirit of sport. GLP-1s sit on Wada's monitoring list but aren't prohibited, partly because they've never been studied in elite athletes. Cardiologist Massimo Mapelli notes that in weight-category sports like boxing and wrestling, they'd likely qualify as doping. The picture grows murkier because the drugs' benefits extend beyond weight: a recent Lancet study found weight loss accounts for only one-third of their reduced cardiovascular risk, and Daniel Drucker won't rule out indirect metabolic advantages for exercise. Yet exercise itself outperforms the drugs at reducing inflammation, says Abbie Smith-Ryan, and any performance effect would likely surface first in overweight or obese athletes, not lean ones. There are real downsides too: muscle loss (roughly 35% of weight lost on semaglutide versus about 25.4% on tirzepatide, per one meta-analysis), gastrointestinal issues, rare pancreas inflammation, and suppressed appetite that can push athletes into under-fuelling. Beyond the science lie ethical worries: the prescription-only drugs are easily bought through online providers, unregulated copies have surged, manufacturers Novo Nordisk and Eli Lilly stress the drugs are only for approved uses, and critics argue Williams normalizes the drugs as lifestyle products rather than medicine for typical patients. Doping agencies, Drucker says, are essentially flying blind until more data arrives.",
+  "sentences": [
+    "When Serena Williams returns to professional tennis at the Cincinnati Open alongside her sister Venus, she'll do so after four years away — and while taking tirzepatide, a GLP-1 weight-loss drug she's discussed publicly as a paid ambassador for Ro.",
+    "Her comeback has reignited a debate: should these appetite-suppressing drugs count as performance enhancers?",
+    "Under anti-doping rules explained by King's College London's David Cowan, a substance must potentially enhance performance, endanger health, or violate the spirit of sport.",
+    "GLP-1s sit on Wada's monitoring list but aren't prohibited, partly because they've never been studied in elite athletes.",
+    "Cardiologist Massimo Mapelli notes that in weight-category sports like boxing and wrestling, they'd likely qualify as doping.",
+    "The picture grows murkier because the drugs' benefits extend beyond weight: a recent Lancet study found weight loss accounts for only one-third of their reduced cardiovascular risk, and Daniel Drucker won't rule out indirect metabolic advantages for exercise.",
+    "Yet exercise itself outperforms the drugs at reducing inflammation, says Abbie Smith-Ryan, and any performance effect would likely surface first in overweight or obese athletes, not lean ones.",
+    "There are real downsides too: muscle loss (roughly 35% of weight lost on semaglutide versus about 25.4% on tirzepatide, per one meta-analysis), gastrointestinal issues, rare pancreas inflammation, and suppressed appetite that can push athletes into under-fuelling.",
+    "Beyond the science lie ethical worries: the prescription-only drugs are easily bought through online providers, unregulated copies have surged, manufacturers Novo Nordisk and Eli Lilly stress the drugs are only for approved uses, and critics argue Williams normalizes the drugs as lifestyle products rather than medicine for typical patients.",
+    "Doping agencies, Drucker says, are essentially flying blind until more data arrives."
+  ],
+  "questions": [
+    {
+      "question": "What problem can tirzepatide cause for athletes?",
+      "options": [
+        "Muscle loss",
+        "Stronger muscles",
+        "Better eyesight",
+        "Faster healing of injuries"
+      ],
+      "answer": "Muscle loss"
+    },
+    {
+      "question": "Why does Wada keep GLP-1 drugs on a monitoring list instead of banning them?",
+      "options": [
+        "To monitor patterns of misuse",
+        "Because they are proven to improve performance",
+        "Because they have been studied extensively in elite athletes",
+        "To require every athlete to use them"
+      ],
+      "answer": "To monitor patterns of misuse"
+    },
+    {
+      "question": "According to the advanced summary, if GLP-1 drugs have a performance effect, where would it most likely appear first?",
+      "options": [
+        "Overweight or obese athletes",
+        "Lean athletes only",
+        "Athletes who never exercise",
+        "Only athletes in sports without weight classes"
+      ],
+      "answer": "Overweight or obese athletes"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260814-should-glp-1s-be-considered-performance-enhancing-drugs"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "The mysterious 'dark comets' prowling our Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In our Solar System, there is a new group of objects that scientists call 'dark comets'. They look like asteroids, but small forces push them around as if something inside them were releasing gas, like a real comet. The first hint came in 2016, when astronomers saw an object that moved like a comet but had no tail. A similar object was 'Oumuamua, a visitor from another star system. In 2023, astronomer Darryl Seligman and his team found six dark comets, each between 4m (13ft) and 32m (104ft) wide. By December 2024, the total number known was 14. No one knows what causes their sudden bursts of speed. \"We still have no clue what's actually causing it,\" says Seligman. One idea is that these were asteroids with ice hidden inside; when they broke apart or spun fast, the ice got exposed. Japan's Hayabusa2 spacecraft, by pure coincidence, is already flying toward one of them, an asteroid named 1998 KY26, which spins once every ten minutes and is only 30m across. It should arrive in 2031. Dark comets might explain how water reached Earth, but scientists warn they could also be a threat we didn't expect.",
+  "sentences": [
+    "In our Solar System, there is a new group of objects that scientists call 'dark comets'.",
+    "They look like asteroids, but small forces push them around as if something inside them were releasing gas, like a real comet.",
+    "The first hint came in 2016, when astronomers saw an object that moved like a comet but had no tail.",
+    "A similar object was 'Oumuamua, a visitor from another star system.",
+    "In 2023, astronomer Darryl Seligman and his team found six dark comets, each between 4m (13ft) and 32m (104ft) wide.",
+    "By December 2024, the total number known was 14.",
+    "No one knows what causes their sudden bursts of speed.",
+    "\"We still have no clue what's actually causing it,\" says Seligman.",
+    "One idea is that these were asteroids with ice hidden inside; when they broke apart or spun fast, the ice got exposed.",
+    "Japan's Hayabusa2 spacecraft, by pure coincidence, is already flying toward one of them, an asteroid named 1998 KY26, which spins once every ten minutes and is only 30m across.",
+    "It should arrive in 2031.",
+    "Dark comets might explain how water reached Earth, but scientists warn they could also be a threat we didn't expect."
+  ],
+  "questions": [
+    {
+      "question": "What do dark comets look like?",
+      "options": [
+        "Asteroids",
+        "Stars",
+        "Planets",
+        "Moons"
+      ],
+      "answer": "Asteroids"
+    },
+    {
+      "question": "Why might dark comets receive small pushes that change their movement?",
+      "options": [
+        "Because sunlight makes their tails longer",
+        "Because gas may be released from inside them",
+        "Because they are pulled only by nearby planets",
+        "Because scientists deliberately move them"
+      ],
+      "answer": "Because gas may be released from inside them"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250807-a-japanese-spacecraft-is-racing-toward-a-mysterious-dark-comet-to-discover-the-secrets-it-holds"
+}

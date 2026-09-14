@@ -1,0 +1,54 @@
+{
+  "title": "What if polluters footed the climate bill?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When catastrophic monsoon floods devastated Pakistan in August 2022, killing more than 1,500 people and causing over $30bn (£27bn) in economic damage, scientists concluded within a month that climate change had likely increased the rainfall. That kind of attribution science is now fueling an increasingly urgent geopolitical fight over who foots the bill for climate losses and damages — a question expected to dominate the Cop27 talks in Sharm el-Sheikh, Egypt. The stakes are enormous: by 2030, vulnerable nations face $290-580bn (£260-520bn) in annual \"residual damages,\" and if temperatures rise 2.9C, GDP across the 65 most climate-vulnerable countries would fall 20% by 2050 and 64% by 2100. Several funding routes exist. A Dartmouth College study gave countries' liability a scientific basis, calculating that US emissions cost the world more than $1.9tn (£1.6tn) between 1990 and 2014, with China, Russia, India, and Brazil adding $4.1tn (£3.6tn). Advocates like Sadie DeCoste of Tipping Point UK want a UNFCCC loss-and-damage fund based on each country's fair share rather than voluntary pledges — something rich nations have strongly resisted, insisting humanitarian aid suffices. Fossil fuel companies are another target: 100 firms produced 71% of greenhouse gases since 1988, per CDP, and Europe's five biggest oil majors are linked to some $13tn (£11.5tn) of damage over 30 years. Proposals include extraction taxes, levies on frequent flying (just 1% of people cause 50% of flight emissions), and redirecting the roughly $1.9tn governments spend yearly on environmentally harmful subsidies. Courts offer another avenue. Richard Heede's \"carbon majors\" research identified 90 producers responsible for 63% of emissions since the industrial revolution, underpinning an unprecedented, still-ongoing Peruvian farmer's lawsuit against RWE — Saúl Luciano Lliuya seeks €20,000 ($19,600), 0.47% of flood defenses for Huaraz. Not everything can be repaid, though: as Kathy Mulvey of the Union of Concerned Scientists notes, no money can restore lost lives, cultural heritage, or a country's submerged territory. Still, advocates argue polluters paying would begin to redress a profound injustice.",
+  "sentences": [
+    "When catastrophic monsoon floods devastated Pakistan in August 2022, killing more than 1,500 people and causing over $30bn (£27bn) in economic damage, scientists concluded within a month that climate change had likely increased the rainfall.",
+    "That kind of attribution science is now fueling an increasingly urgent geopolitical fight over who foots the bill for climate losses and damages — a question expected to dominate the Cop27 talks in Sharm el-Sheikh, Egypt.",
+    "The stakes are enormous: by 2030, vulnerable nations face $290-580bn (£260-520bn) in annual \"residual damages,\" and if temperatures rise 2.9C, GDP across the 65 most climate-vulnerable countries would fall 20% by 2050 and 64% by 2100.",
+    "Several funding routes exist.",
+    "A Dartmouth College study gave countries' liability a scientific basis, calculating that US emissions cost the world more than $1.9tn (£1.6tn) between 1990 and 2014, with China, Russia, India, and Brazil adding $4.1tn (£3.6tn).",
+    "Advocates like Sadie DeCoste of Tipping Point UK want a UNFCCC loss-and-damage fund based on each country's fair share rather than voluntary pledges — something rich nations have strongly resisted, insisting humanitarian aid suffices.",
+    "Fossil fuel companies are another target: 100 firms produced 71% of greenhouse gases since 1988, per CDP, and Europe's five biggest oil majors are linked to some $13tn (£11.5tn) of damage over 30 years.",
+    "Proposals include extraction taxes, levies on frequent flying (just 1% of people cause 50% of flight emissions), and redirecting the roughly $1.9tn governments spend yearly on environmentally harmful subsidies.",
+    "Courts offer another avenue.",
+    "Richard Heede's \"carbon majors\" research identified 90 producers responsible for 63% of emissions since the industrial revolution, underpinning an unprecedented, still-ongoing Peruvian farmer's lawsuit against RWE — Saúl Luciano Lliuya seeks €20,000 ($19,600), 0.47% of flood defenses for Huaraz.",
+    "Not everything can be repaid, though: as Kathy Mulvey of the Union of Concerned Scientists notes, no money can restore lost lives, cultural heritage, or a country's submerged territory.",
+    "Still, advocates argue polluters paying would begin to redress a profound injustice."
+  ],
+  "questions": [
+    {
+      "question": "How many people died in the 2022 floods in Pakistan?",
+      "options": [
+        "More than 500 people",
+        "More than 1,500 people",
+        "More than 15,000 people",
+        "More than 30,000 people"
+      ],
+      "answer": "More than 1,500 people"
+    },
+    {
+      "question": "What did the Dartmouth College study say about the damage caused by emissions from the United States and the four other countries named?",
+      "options": [
+        "US emissions caused over $1.9tn in damage, while the other four caused another $4.1tn.",
+        "US emissions caused $4.1tn in damage, while the other four caused another $1.9tn.",
+        "US emissions and the other four countries together caused less than $1.9tn in damage.",
+        "The study found that emissions from all five countries caused the same amount of damage."
+      ],
+      "answer": "US emissions caused over $1.9tn in damage, while the other four caused another $4.1tn."
+    },
+    {
+      "question": "Why is attribution science important in the debate over who should pay for climate losses, even though it cannot make every loss repayable?",
+      "options": [
+        "It provides a scientific basis for linking emissions to responsibility, but money cannot restore every loss.",
+        "It proves that all climate losses can be fully restored through financial payments.",
+        "It shows that climate change did not contribute to Pakistan's floods, so no one is responsible.",
+        "It guarantees that rich countries will immediately agree to voluntary humanitarian aid."
+      ],
+      "answer": "It provides a scientific basis for linking emissions to responsibility, but money cannot restore every loss."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221026-what-if-polluters-paid-for-climate-change-loss-and-damage"
+}

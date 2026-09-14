@@ -1,0 +1,43 @@
+{
+  "title": "Apollo in 50 numbers: The cost",
+  "introduction": null,
+  "language": "en",
+  "main_content": "President John F Kennedy promised to land a man on the Moon by the end of the decade, but he wasn't really interested in space. In a private 1962 meeting with Nasa's James Webb, he said he wanted to beat the Soviet Union and show that America could pass them after starting behind. Winning the space race cost about $25 billion, which is around $175 billion (£140 billion) today. Nasa funding peaked at about 5% of government spending in 1965; now it's a tenth of that. Around 400,000 people worked to put just 12 men on the Moon. Surprisingly, most Americans didn't want their money spent this way. In June 1961, polls were evenly split, and after the 1967 Apollo 1 fire killed three astronauts, more than half were against the missions. Each custom-made spacesuit cost about $100,000 and was hand-stitched by seamstresses at the International Latex Corporation, a bra maker. The Grumman Corporation built the lunar landers for $388 million, though delays pushed the first launch to January 1968. During Apollo 10, Gene Cernan and Tom Stafford nearly crashed when their lander spun wildly; two seconds more would have meant disaster. And when Buzz Aldrin got home, he claimed $33.31 in travel expenses for his trip to the Moon.",
+  "sentences": [
+    "President John F Kennedy promised to land a man on the Moon by the end of the decade, but he wasn't really interested in space.",
+    "In a private 1962 meeting with Nasa's James Webb, he said he wanted to beat the Soviet Union and show that America could pass them after starting behind.",
+    "Winning the space race cost about $25 billion, which is around $175 billion (£140 billion) today.",
+    "Nasa funding peaked at about 5% of government spending in 1965; now it's a tenth of that.",
+    "Around 400,000 people worked to put just 12 men on the Moon.",
+    "Surprisingly, most Americans didn't want their money spent this way.",
+    "In June 1961, polls were evenly split, and after the 1967 Apollo 1 fire killed three astronauts, more than half were against the missions.",
+    "Each custom-made spacesuit cost about $100,000 and was hand-stitched by seamstresses at the International Latex Corporation, a bra maker.",
+    "The Grumman Corporation built the lunar landers for $388 million, though delays pushed the first launch to January 1968.",
+    "During Apollo 10, Gene Cernan and Tom Stafford nearly crashed when their lander spun wildly; two seconds more would have meant disaster.",
+    "And when Buzz Aldrin got home, he claimed $33.31 in travel expenses for his trip to the Moon."
+  ],
+  "questions": [
+    {
+      "question": "How much did the Apollo program cost?",
+      "options": [
+        "$25 billion",
+        "$2.5 billion",
+        "$175 billion",
+        "$388 million"
+      ],
+      "answer": "$25 billion"
+    },
+    {
+      "question": "Why did President Kennedy privately say he wanted to send a man to the Moon?",
+      "options": [
+        "To defeat the Soviet Union in the space race and prove America could overtake a country that had started ahead.",
+        "To reduce government spending by ending NASA funding before the decade was over.",
+        "To help astronauts earn more money than the television anchors covering the mission.",
+        "To make spacesuits faster by asking a bra manufacturer to produce them."
+      ],
+      "answer": "To defeat the Soviet Union in the space race and prove America could overtake a country that had started ahead."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190712-apollo-in-50-numbers-the-cost"
+}

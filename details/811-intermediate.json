@@ -1,0 +1,42 @@
+{
+  "title": "Can we heat buildings without burning fossil fuels?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heating homes is a big source of carbon dioxide, because most systems still burn gas or wood. In Brussels, energy experts noticed that the city's sewers hold a hidden treasure: waste water from sinks, baths, and showers stays warm even in winter, around 12-15C. Olivier Broers of the water company Vivaqua designed a zigzag plastic pipe that sits in the tunnels and captures this heat. Above ground, it connects to a heat pump, which works like a \"reverse refrigerator\" and warms water to 50-70C, hot enough for homes. Broers estimates that 20km of sewer pipes fitted with converters could save 26,000 tonnes of CO2 per year, about as much as 4,300 households using gas boilers. Heat pumps aren't perfect: they need electricity and refrigerants that can be strong greenhouse gases if they leak. Other solutions also cut emissions. In east London, one family's house was renovated with heavy insulation and triple-glazed windows, plus a ventilator that reuses warm air to heat fresh air from outside. Architects in Brussels design slanted balconies that let in low winter sun but block summer heat. Five years before this story was written, Brussels passed the world's first passive house law requiring new buildings to meet strict efficiency standards.",
+  "sentences": [
+    "Heating homes is a big source of carbon dioxide, because most systems still burn gas or wood.",
+    "In Brussels, energy experts noticed that the city's sewers hold a hidden treasure: waste water from sinks, baths, and showers stays warm even in winter, around 12-15C.",
+    "Olivier Broers of the water company Vivaqua designed a zigzag plastic pipe that sits in the tunnels and captures this heat.",
+    "Above ground, it connects to a heat pump, which works like a \"reverse refrigerator\" and warms water to 50-70C, hot enough for homes.",
+    "Broers estimates that 20km of sewer pipes fitted with converters could save 26,000 tonnes of CO2 per year, about as much as 4,300 households using gas boilers.",
+    "Heat pumps aren't perfect: they need electricity and refrigerants that can be strong greenhouse gases if they leak.",
+    "Other solutions also cut emissions.",
+    "In east London, one family's house was renovated with heavy insulation and triple-glazed windows, plus a ventilator that reuses warm air to heat fresh air from outside.",
+    "Architects in Brussels design slanted balconies that let in low winter sun but block summer heat.",
+    "Five years before this story was written, Brussels passed the world's first passive house law requiring new buildings to meet strict efficiency standards."
+  ],
+  "questions": [
+    {
+      "question": "What does the pipe take from the sewer?",
+      "options": [
+        "Heat",
+        "Fresh water",
+        "Carbon dioxide",
+        "Sunlight"
+      ],
+      "answer": "Heat"
+    },
+    {
+      "question": "Why can the sewer water in Brussels be used to heat homes?",
+      "options": [
+        "It stays warm even in winter.",
+        "It contains no harmful chemicals.",
+        "It is heated by solar panels underground.",
+        "It comes from a newly built reservoir."
+      ],
+      "answer": "It stays warm even in winter."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200204-what-is-the-most-sustainable-way-to-heat-homes"
+}

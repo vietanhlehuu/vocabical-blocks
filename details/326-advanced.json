@@ -1,0 +1,52 @@
+{
+  "title": "If you can walk fast, you'll probably run fast: The science of running faster",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Olympic sprinters may have won the genetic lottery, but the rest of us can still learn to run faster. Sprinting boils down to a simple equation: speed equals step length multiplied by step frequency. The catch, as researchers point out, is that pushing one variable can drag the other down, and which one a sprinter leans on is individual — muscular runners like Christian Coleman explode out of the blocks with shorter steps, while taller athletes like Usain Bolt cover ground with long strides. Bolt's speed comes chiefly from step length and ground reaction force; in his record-setting 9.58 seconds, his longest stride stretched to 2.872 meters. Evidence is not fully conclusive, but research suggests female sprint speed hinges more on step frequency and male speed on step length, possibly because longer legs produce longer strides. Length-reliant athletes need leg strength, explosive power, and hip flexibility, which also shorten ground contact time. One study found that elite male sprinters had consistently larger hip muscles than sub-elite peers, and larger hip flexors explained a 47.5% variance in the sprint performance of five elite female sprinters compared to 17 sub-elite ones. Step frequency, by contrast, depends on motor neuron excitability and neural fatigue, and may barely change after maturity — which is one reason people who naturally walk fast may also make good sprinters. Technique, however, can be taught: young sprinters run flatfooted, while experienced ones 'paw' the ground like a horse, lean forward out of the blocks, and keep ground contact brief. Above all, sprint often, and experiment to find the style that suits your body.",
+  "sentences": [
+    "Olympic sprinters may have won the genetic lottery, but the rest of us can still learn to run faster.",
+    "Sprinting boils down to a simple equation: speed equals step length multiplied by step frequency.",
+    "The catch, as researchers point out, is that pushing one variable can drag the other down, and which one a sprinter leans on is individual — muscular runners like Christian Coleman explode out of the blocks with shorter steps, while taller athletes like Usain Bolt cover ground with long strides.",
+    "Bolt's speed comes chiefly from step length and ground reaction force; in his record-setting 9.58 seconds, his longest stride stretched to 2.872 meters.",
+    "Evidence is not fully conclusive, but research suggests female sprint speed hinges more on step frequency and male speed on step length, possibly because longer legs produce longer strides.",
+    "Length-reliant athletes need leg strength, explosive power, and hip flexibility, which also shorten ground contact time.",
+    "One study found that elite male sprinters had consistently larger hip muscles than sub-elite peers, and larger hip flexors explained a 47.5% variance in the sprint performance of five elite female sprinters compared to 17 sub-elite ones.",
+    "Step frequency, by contrast, depends on motor neuron excitability and neural fatigue, and may barely change after maturity — which is one reason people who naturally walk fast may also make good sprinters.",
+    "Technique, however, can be taught: young sprinters run flatfooted, while experienced ones 'paw' the ground like a horse, lean forward out of the blocks, and keep ground contact brief.",
+    "Above all, sprint often, and experiment to find the style that suits your body."
+  ],
+  "questions": [
+    {
+      "question": "What two things determine a runner's speed?",
+      "options": [
+        "Step length and step frequency",
+        "Arm strength and body weight",
+        "Running time and shoe size",
+        "Hip flexibility and height"
+      ],
+      "answer": "Step length and step frequency"
+    },
+    {
+      "question": "Why can trying to increase step frequency make it harder to improve a runner's speed?",
+      "options": [
+        "Because longer steps are always slower than faster steps",
+        "Because improving one factor can reduce the other factor",
+        "Because step frequency depends only on hip muscle size",
+        "Because runners cannot train their running technique"
+      ],
+      "answer": "Because improving one factor can reduce the other factor"
+    },
+    {
+      "question": "Which pattern does the research suggest about the factors behind female and male sprint speed, while recognizing that the evidence is not fully conclusive?",
+      "options": [
+        "The evidence conclusively proves that women rely on step length and men on step frequency",
+        "Research suggests women may rely more on step frequency and men on step length, but the evidence is not conclusive",
+        "Women and men use exactly the same speed factors because leg length has no effect on stride length",
+        "Research shows that step frequency changes greatly after maturity for both women and men"
+      ],
+      "answer": "Research suggests women may rely more on step frequency and men on step length, but the evidence is not conclusive"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240906-how-to-run-faster-according-to-science"
+}

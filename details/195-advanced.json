@@ -1,0 +1,55 @@
+{
+  "title": "Instagram's new 'Map' is a digital ghost town",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Instagram rolled out its new Map to some 170 million users, the promise was \"a new, light way to connect\" — but what BBC journalist Thomas Germain found was closer to a ghost town. The feature shares a user's exact, real-time location, yet after turning it on, Germain discovered that of his hundreds of connections, exactly one other person was using it: Highland Hall, a former colleague in Los Angeles. The exchange turned revealing. Hall assumed his posts appeared a week late, so his live location was safe; when Germain pointed out he was broadcasting his whereabouts in real time, Hall replied, \"I just turned it off.\" The confusion was widespread. Instagram chief Adam Mosseri spent a weekend on Threads telling outraged users the company doesn't collect location without permission — public posts tagged with locations simply show up on the Map. A Meta spokesperson confirmed the Map is off by default and visible only to mutual followers, and said parents with supervision tools get notified when teens enable it. Critics remain skeptical. \"Instagram was born and bred as a broadcasting service,\" said Hannah Law, a 26-year-old user in Salt Lake City. Lorrie Cranor, a professor at Carnegie Mellon University, questioned whether people want their Instagram friends tracking them around the clock, noting that tracking features are often problematic. A Common Sense Media study found 45% of adolescent girls said location sharing had a mostly negative effect on them, and Robbie Torney of that group advised simply turning the feature off, citing real safety concerns. Location is arguably the most sensitive data phones leak — it can expose homes, clinics, protests, even sexuality — and it is valuable to advertisers like Meta. Days after an ex-girlfriend warned him his location was visible, Germain turned it off too.",
+  "sentences": [
+    "When Instagram rolled out its new Map to some 170 million users, the promise was \"a new, light way to connect\" — but what BBC journalist Thomas Germain found was closer to a ghost town.",
+    "The feature shares a user's exact, real-time location, yet after turning it on, Germain discovered that of his hundreds of connections, exactly one other person was using it: Highland Hall, a former colleague in Los Angeles.",
+    "The exchange turned revealing.",
+    "Hall assumed his posts appeared a week late, so his live location was safe; when Germain pointed out he was broadcasting his whereabouts in real time, Hall replied, \"I just turned it off.\"",
+    "The confusion was widespread.",
+    "Instagram chief Adam Mosseri spent a weekend on Threads telling outraged users the company doesn't collect location without permission — public posts tagged with locations simply show up on the Map.",
+    "A Meta spokesperson confirmed the Map is off by default and visible only to mutual followers, and said parents with supervision tools get notified when teens enable it.",
+    "Critics remain skeptical.",
+    "\"Instagram was born and bred as a broadcasting service,\" said Hannah Law, a 26-year-old user in Salt Lake City.",
+    "Lorrie Cranor, a professor at Carnegie Mellon University, questioned whether people want their Instagram friends tracking them around the clock, noting that tracking features are often problematic.",
+    "A Common Sense Media study found 45% of adolescent girls said location sharing had a mostly negative effect on them, and Robbie Torney of that group advised simply turning the feature off, citing real safety concerns.",
+    "Location is arguably the most sensitive data phones leak — it can expose homes, clinics, protests, even sexuality — and it is valuable to advertisers like Meta.",
+    "Days after an ex-girlfriend warned him his location was visible, Germain turned it off too."
+  ],
+  "questions": [
+    {
+      "question": "What does Instagram's new Map show?",
+      "options": [
+        "Where you are right now",
+        "Which photos are most popular",
+        "Who has the most followers",
+        "What time your friends go to work"
+      ],
+      "answer": "Where you are right now"
+    },
+    {
+      "question": "Why did Highland Hall turn off Instagram's Map after speaking with Thomas Germain?",
+      "options": [
+        "He wanted to stop receiving complaints from other users",
+        "He learned that he was sharing his exact current location",
+        "He discovered that only mutual followers could see his posts",
+        "He thought Instagram had removed the feature from Los Angeles"
+      ],
+      "answer": "He learned that he was sharing his exact current location"
+    },
+    {
+      "question": "Which statement best captures the tension between Instagram's explanation of the Map and critics' concerns about it?",
+      "options": [
+        "Instagram says the Map is private by default, while critics say no location data can ever be safe",
+        "Instagram says the Map is only for advertising, while critics say it is mainly a way to find old coworkers",
+        "Instagram says sharing requires permission and has limits, while critics worry that real-time tracking still exposes highly sensitive information",
+        "Instagram says users must share their location, while critics believe the Map is always hidden from followers"
+      ],
+      "answer": "Instagram says sharing requires permission and has limits, while critics worry that real-time tracking still exposes highly sensitive information"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250814-the-loneliest-place-on-instagram"
+}

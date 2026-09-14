@@ -1,0 +1,34 @@
+{
+  "title": "What would the world do without GPS?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "GPS uses 30 satellites to tell us where we are. It also gives very exact time to phone networks and banks. Five days without GPS would cost the UK over £5.1bn ($6.5bn). The US could lose about $1bn (£760m) a day. GPS can stop working. Wars, storms in space, and small jammers bought online can block it. Outages happen often. One answer is eLoran. It uses big towers on the ground instead of satellites. Its signals are strong and hard to block. Other ideas use the stars, car sensors, or cameras. The US is holding a competition to pick a backup for GPS.",
+  "sentences": [
+    "GPS uses 30 satellites to tell us where we are.",
+    "It also gives very exact time to phone networks and banks.",
+    "Five days without GPS would cost the UK over £5.1bn ($6.5bn).",
+    "The US could lose about $1bn (£760m) a day.",
+    "GPS can stop working.",
+    "Wars, storms in space, and small jammers bought online can block it.",
+    "Outages happen often.",
+    "One answer is eLoran.",
+    "It uses big towers on the ground instead of satellites.",
+    "Its signals are strong and hard to block.",
+    "Other ideas use the stars, car sensors, or cameras.",
+    "The US is holding a competition to pick a backup for GPS."
+  ],
+  "questions": [
+    {
+      "question": "What can block GPS signals?",
+      "options": [
+        "Wars, space storms, and small jammers",
+        "Only heavy rain",
+        "Faster phone networks",
+        "Atomic clocks in banks"
+      ],
+      "answer": "Wars, space storms, and small jammers"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20201002-would-the-world-cope-without-gps-satellite-navigation"
+}

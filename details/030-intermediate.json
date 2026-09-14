@@ -1,0 +1,44 @@
+{
+  "title": "Scientists are regrowing human teeth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists around the world are trying to regrow teeth instead of just repairing them. Their work matters because teeth play a bigger role in health than many people realize. Dental problems, such as bacteria from gum disease, have been linked to heart disease, respiratory infections, and even Alzheimer's disease. Tooth loss is associated with more illness and earlier death. Today's fixes don't last forever. Fillings can last anywhere from about five to 20 years, and people often need repeated treatments because repairs fix damage rather than restore biological function. Implants aren't perfect either: they have no nerves, so people can bite down too hard and crack them, and artificial crowns need replacement after about 15 years and can cost thousands of dollars. Researchers are testing several approaches. Anne George studies proteins that help dentine grow and repair itself. Hannele Ruohola-Baker's team coaxed stem cells to become enamel- and dentine-making cells, producing a tooth organoid that secretes enamel proteins on its own. Pamela Yelick grew human-like teeth in Yucatan minipigs using human and pig cells; after three months, tooth-like structures developed at a rate close to natural pig teeth. Human trials are still years away — experiments with non-human primates must come first.",
+  "sentences": [
+    "Scientists around the world are trying to regrow teeth instead of just repairing them.",
+    "Their work matters because teeth play a bigger role in health than many people realize.",
+    "Dental problems, such as bacteria from gum disease, have been linked to heart disease, respiratory infections, and even Alzheimer's disease.",
+    "Tooth loss is associated with more illness and earlier death.",
+    "Today's fixes don't last forever.",
+    "Fillings can last anywhere from about five to 20 years, and people often need repeated treatments because repairs fix damage rather than restore biological function.",
+    "Implants aren't perfect either: they have no nerves, so people can bite down too hard and crack them, and artificial crowns need replacement after about 15 years and can cost thousands of dollars.",
+    "Researchers are testing several approaches.",
+    "Anne George studies proteins that help dentine grow and repair itself.",
+    "Hannele Ruohola-Baker's team coaxed stem cells to become enamel- and dentine-making cells, producing a tooth organoid that secretes enamel proteins on its own.",
+    "Pamela Yelick grew human-like teeth in Yucatan minipigs using human and pig cells; after three months, tooth-like structures developed at a rate close to natural pig teeth.",
+    "Human trials are still years away — experiments with non-human primates must come first."
+  ],
+  "questions": [
+    {
+      "question": "How long do today's man-made fillings usually last?",
+      "options": [
+        "About five to 20 years",
+        "About three months",
+        "About 15 years",
+        "For a lifetime"
+      ],
+      "answer": "About five to 20 years"
+    },
+    {
+      "question": "Why do people often need repeated dental treatments even when fillings repair the visible damage?",
+      "options": [
+        "Because repairs fix damage rather than restore biological function",
+        "Because fillings always fall out after three months",
+        "Because dental problems are unrelated to biological function",
+        "Because scientists have stopped testing new treatments"
+      ],
+      "answer": "Because repairs fix damage rather than restore biological function"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260717-goodbye-implants-scientists-are-regrowing-teeth"
+}

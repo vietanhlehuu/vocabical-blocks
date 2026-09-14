@@ -1,0 +1,60 @@
+{
+  "title": "Would humans evolve again if we rewound time?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In the late 1980s, American paleontologist Stephen Jay Gould proposed a famous thought experiment: rewind the clock of evolution to some arbitrary point and let it run again. Would humans reappear? Gould argued they would not. Chance events, he believed, steer evolution too strongly for the same species to emerge twice — you could replay the tape of life a million times and never see anything like Homo sapiens. Chance operates at every scale, from asteroid impacts and volcanic eruptions that trigger mass extinctions down to random genetic mutations, the raw material of evolutionary change. And mutation itself is messy: beneficial mutations can be lost and harmful ones accumulate through further random processes. Yet laboratory experiments complicate Gould's picture. Because microbes divide and evolve fast, biologists can freeze billions of identical bacterial cells, revive them, and rerun adaptation on demand — effectively replaying the tape of life in a test tube. A long-term experiment founded on a single clone of Escherichia coli has been running since 1988 across 12 independent populations, now exceeding 65,000 generations. That dwarfs human history: only 7,500-10,000 generations have passed since modern Homo sapiens appeared. Strikingly, all 12 populations show higher fitness, faster growth, and larger cells than their ancestor, and bacterial evolution often follows remarkably predictable paths over the short term. Natural selection works as evolution's guiding hand, weeding out most random changes while promoting the best ones — which is why unrelated species in similar environments, like extinct pterosaurs and birds, independently evolved wings and beaks. Gene networks with \"master switches\" also bias outcomes toward certain genomic locations. Even physics offers mixed signals. Newton's deterministic laws make the universe look perfectly predictable, which would render human evolution inevitable; but quantum mechanics revealed true randomness at the smallest scales. An analogy comes from astronomy's three-body problem, whose prize-winning solution in the 1700s proved the sun-Earth-moon system cannot be described exactly, though the sun's dominance narrows where the bodies can end up. Evolution works the same way: randomness forbids perfect prediction, but its guiding forces tether organisms to familiar routes. Humans may never return, yet whatever replaced our world would likely be a familiar place.",
+  "sentences": [
+    "In the late 1980s, American paleontologist Stephen Jay Gould proposed a famous thought experiment: rewind the clock of evolution to some arbitrary point and let it run again.",
+    "Would humans reappear?",
+    "Gould argued they would not.",
+    "Chance events, he believed, steer evolution too strongly for the same species to emerge twice — you could replay the tape of life a million times and never see anything like Homo sapiens.",
+    "Chance operates at every scale, from asteroid impacts and volcanic eruptions that trigger mass extinctions down to random genetic mutations, the raw material of evolutionary change.",
+    "And mutation itself is messy: beneficial mutations can be lost and harmful ones accumulate through further random processes.",
+    "Yet laboratory experiments complicate Gould's picture.",
+    "Because microbes divide and evolve fast, biologists can freeze billions of identical bacterial cells, revive them, and rerun adaptation on demand — effectively replaying the tape of life in a test tube.",
+    "A long-term experiment founded on a single clone of Escherichia coli has been running since 1988 across 12 independent populations, now exceeding 65,000 generations.",
+    "That dwarfs human history: only 7,500-10,000 generations have passed since modern Homo sapiens appeared.",
+    "Strikingly, all 12 populations show higher fitness, faster growth, and larger cells than their ancestor, and bacterial evolution often follows remarkably predictable paths over the short term.",
+    "Natural selection works as evolution's guiding hand, weeding out most random changes while promoting the best ones — which is why unrelated species in similar environments, like extinct pterosaurs and birds, independently evolved wings and beaks.",
+    "Gene networks with \"master switches\" also bias outcomes toward certain genomic locations.",
+    "Even physics offers mixed signals.",
+    "Newton's deterministic laws make the universe look perfectly predictable, which would render human evolution inevitable; but quantum mechanics revealed true randomness at the smallest scales.",
+    "An analogy comes from astronomy's three-body problem, whose prize-winning solution in the 1700s proved the sun-Earth-moon system cannot be described exactly, though the sun's dominance narrows where the bodies can end up.",
+    "Evolution works the same way: randomness forbids perfect prediction, but its guiding forces tether organisms to familiar routes.",
+    "Humans may never return, yet whatever replaced our world would likely be a familiar place."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists observe in the 12 groups of E. coli?",
+      "options": [
+        "All changed in similar ways",
+        "Only one group changed",
+        "None of the groups changed",
+        "All groups became human"
+      ],
+      "answer": "All changed in similar ways"
+    },
+    {
+      "question": "Why could scientists rerun evolution many times in the laboratory?",
+      "options": [
+        "Because microbes evolve quickly",
+        "Because humans reproduce every generation",
+        "Because mutations never happen by chance",
+        "Because all species follow exactly the same path"
+      ],
+      "answer": "Because microbes evolve quickly"
+    },
+    {
+      "question": "Which statement best explains how the summary reconciles the roles of randomness and guiding forces in evolution?",
+      "options": [
+        "Randomness prevents perfect prediction, but guiding forces keep evolution on familiar routes",
+        "Randomness has no effect, so evolution always produces the same species",
+        "Natural selection makes every evolutionary outcome perfectly predictable",
+        "Because physics is deterministic, humans must inevitably evolve again"
+      ],
+      "answer": "Randomness prevents perfect prediction, but guiding forces keep evolution on familiar routes"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190709-would-humans-evolve-again-if-we-rewound-time"
+}

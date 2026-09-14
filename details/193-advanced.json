@@ -1,0 +1,51 @@
+{
+  "title": "The most extreme hurricanes in history",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When category five Hurricane Melissa slammed into south-western Jamaica in October 2025 with winds of 185mph (295km/h), it became the strongest storm of the year and one of the most powerful Atlantic hurricanes on record — the World Meteorological Organization dubbed it the \"storm of the century\" for Jamaica. Yet history offers stiffer competition. The Great Hurricane of 1780, which struck Barbados before sweeping past Martinique and Saint Lucia, remains the deadliest Atlantic hurricane ever, with a death toll estimated between 20,000 and 27,500; waves reaching 25ft washed whole villages into the sea. America's deadliest storm, the 1900 Galveston hurricane, killed an estimated 6,000 to 8,000 people, while the 1970 Bhola Cyclone claimed as many as 500,000 lives in India and what is now Bangladesh. Measured by property damage rather than lives, Katrina stands alone: between 217,000 and 300,000 homes were destroyed or left uninhabitable, nearly 80% of New Orleans flooded after levees failed, and total damage reached $201.3bn adjusted to 2024 dollars. Hurricane Mitch, though relatively mild in Florida, devastated Central America in 1998, killing between 10,000 and 19,000 people and leaving more than half a million homeless. Intensity, however, doesn't reliably predict destruction: Hurricane Patricia hit 221mph — the highest speed ever recorded in the Western Hemisphere — yet only two people died directly because it missed large cities. What worries scientists now is rapid intensification. Erin went from category one to category five in just over 24 hours this season, following Milton's record-setting 2024 intensification, and research shows such rates have significantly increased due to global warming, since warmer seas feed these storms — waters Erin crossed averaged 1.1C warmer because of climate change.",
+  "sentences": [
+    "When category five Hurricane Melissa slammed into south-western Jamaica in October 2025 with winds of 185mph (295km/h), it became the strongest storm of the year and one of the most powerful Atlantic hurricanes on record — the World Meteorological Organization dubbed it the \"storm of the century\" for Jamaica.",
+    "Yet history offers stiffer competition.",
+    "The Great Hurricane of 1780, which struck Barbados before sweeping past Martinique and Saint Lucia, remains the deadliest Atlantic hurricane ever, with a death toll estimated between 20,000 and 27,500; waves reaching 25ft washed whole villages into the sea.",
+    "America's deadliest storm, the 1900 Galveston hurricane, killed an estimated 6,000 to 8,000 people, while the 1970 Bhola Cyclone claimed as many as 500,000 lives in India and what is now Bangladesh.",
+    "Measured by property damage rather than lives, Katrina stands alone: between 217,000 and 300,000 homes were destroyed or left uninhabitable, nearly 80% of New Orleans flooded after levees failed, and total damage reached $201.3bn adjusted to 2024 dollars.",
+    "Hurricane Mitch, though relatively mild in Florida, devastated Central America in 1998, killing between 10,000 and 19,000 people and leaving more than half a million homeless.",
+    "Intensity, however, doesn't reliably predict destruction: Hurricane Patricia hit 221mph — the highest speed ever recorded in the Western Hemisphere — yet only two people died directly because it missed large cities.",
+    "What worries scientists now is rapid intensification.",
+    "Erin went from category one to category five in just over 24 hours this season, following Milton's record-setting 2024 intensification, and research shows such rates have significantly increased due to global warming, since warmer seas feed these storms — waters Erin crossed averaged 1.1C warmer because of climate change."
+  ],
+  "questions": [
+    {
+      "question": "Which storm killed as many as 500,000 people?",
+      "options": [
+        "The Great Hurricane",
+        "Hurricane Katrina",
+        "The Bhola Cyclone",
+        "Hurricane Melissa"
+      ],
+      "answer": "The Bhola Cyclone"
+    },
+    {
+      "question": "Why was Hurricane Patricia surprising, according to the intermediate summary?",
+      "options": [
+        "It was the first category five storm ever recorded.",
+        "It reached 221mph, but only two people died directly.",
+        "It caused the highest property damage on record.",
+        "It brought a 35ft storm surge to the United States."
+      ],
+      "answer": "It reached 221mph, but only two people died directly."
+    },
+    {
+      "question": "What broader conclusion does the comparison between Hurricane Patricia and the deadliest storms support?",
+      "options": [
+        "Wind speed alone does not reliably predict how destructive a storm will be.",
+        "The strongest storms always cause the greatest loss of life.",
+        "Storms become dangerous only when they produce a storm surge.",
+        "Property damage is always a better measure than the number of deaths."
+      ],
+      "answer": "Wind speed alone does not reliably predict how destructive a storm will be."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250820-the-worst-hurricanes-in-history-in-pictures"
+}

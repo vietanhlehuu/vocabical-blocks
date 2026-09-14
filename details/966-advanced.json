@@ -1,0 +1,57 @@
+{
+  "title": "The alien brains living on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most people searching for aliens look up at the sky, but the strangest minds on Earth may be sitting in the sea. The octopus keeps most of its nervous system in its eight arms, each of which behaves as if it has intentions of its own. Estimates of its brain cell count range from 100 to 500 million depending on the species, and more than half sit in the arms. Compare that with our own 85 billion neurons, nearly all packed inside the skull. Each arm carries around 40 million receptors along the rims of its suckers, letting the animal feel and taste the world almost everywhere at once. Its skin is studded with chromatophores, pigment cells it controls to change color, a trick Aristotle described thousands of years ago, though he also called the octopus stupid, so he was only half right. A laboratory amputation shows how independent the arms really are: a severed arm keeps responding for an hour, crawling away or gripping preferred objects. Neurobiologist Nir Nesher and colleagues discovered that suckers automatically reject octopus arms, which explains why these animals don't tie themselves into knots. Yet octopuses sometimes eat each other, so Nesher tested whether they could tell their own detached arms from someone else's. They could, which points to a basic form of self-recognition: any octopus arm is fair game unless it's your own. The animal can even override its arms' reflexes when needed — much as our spinal cord handles pain withdrawal before the brain catches up. All this sits inside an animal that lives only a few years. Octopuses use tools, play, show individual personalities, learn by watching others, and famously hold grudges; writer Sy Montgomery tells of Truman, an aquarium octopus who soaked one volunteer again months after she left. Physiologist Andrew Packard argued that cephalopods grew smart because they evolved alongside fish, hunted by the same predators, ichthyosaurs, \"the dolphins of Mesozoic seas.\" If he's right, competing in a vertebrate-dominated world pushed the octopus to invent a vertebrate-like mind of its own, or as he put it, \"if you cannot beat them, join them.\"",
+  "sentences": [
+    "Most people searching for aliens look up at the sky, but the strangest minds on Earth may be sitting in the sea.",
+    "The octopus keeps most of its nervous system in its eight arms, each of which behaves as if it has intentions of its own.",
+    "Estimates of its brain cell count range from 100 to 500 million depending on the species, and more than half sit in the arms.",
+    "Compare that with our own 85 billion neurons, nearly all packed inside the skull.",
+    "Each arm carries around 40 million receptors along the rims of its suckers, letting the animal feel and taste the world almost everywhere at once.",
+    "Its skin is studded with chromatophores, pigment cells it controls to change color, a trick Aristotle described thousands of years ago, though he also called the octopus stupid, so he was only half right.",
+    "A laboratory amputation shows how independent the arms really are: a severed arm keeps responding for an hour, crawling away or gripping preferred objects.",
+    "Neurobiologist Nir Nesher and colleagues discovered that suckers automatically reject octopus arms, which explains why these animals don't tie themselves into knots.",
+    "Yet octopuses sometimes eat each other, so Nesher tested whether they could tell their own detached arms from someone else's.",
+    "They could, which points to a basic form of self-recognition: any octopus arm is fair game unless it's your own.",
+    "The animal can even override its arms' reflexes when needed — much as our spinal cord handles pain withdrawal before the brain catches up.",
+    "All this sits inside an animal that lives only a few years.",
+    "Octopuses use tools, play, show individual personalities, learn by watching others, and famously hold grudges; writer Sy Montgomery tells of Truman, an aquarium octopus who soaked one volunteer again months after she left.",
+    "Physiologist Andrew Packard argued that cephalopods grew smart because they evolved alongside fish, hunted by the same predators, ichthyosaurs, \"the dolphins of Mesozoic seas.\"",
+    "If he's right, competing in a vertebrate-dominated world pushed the octopus to invent a vertebrate-like mind of its own, or as he put it, \"if you cannot beat them, join them.\""
+  ],
+  "questions": [
+    {
+      "question": "What can a cut-off octopus arm do for about an hour?",
+      "options": [
+        "It still moves for about an hour",
+        "It grows two new arms immediately",
+        "It changes color permanently",
+        "It cannot move at all"
+      ],
+      "answer": "It still moves for about an hour"
+    },
+    {
+      "question": "Why does an octopus's sucker normally refuse to grip another octopus's arm?",
+      "options": [
+        "To keep the animal from tangling itself",
+        "To help the animal swim faster",
+        "To prevent the arms from changing color",
+        "To save energy while searching for food"
+      ],
+      "answer": "To keep the animal from tangling itself"
+    },
+    {
+      "question": "According to Andrew Packard's explanation, why might octopuses have developed such intelligence despite living only a few years?",
+      "options": [
+        "They faced the same predators as fish and had to compete in a vertebrate-dominated world",
+        "They lived for centuries and had unusually long childhoods",
+        "They learned most of their intelligence from humans in aquariums",
+        "They avoided predators by becoming too large for other animals to hunt"
+      ],
+      "answer": "They faced the same predators as fish and had to compete in a vertebrate-dominated world"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20140626-the-alien-brains-living-on-earth"
+}

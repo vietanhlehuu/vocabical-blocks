@@ -1,0 +1,60 @@
+{
+  "title": "The bizarre history of internet outages",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On Monday, October 20, 2025, millions of users woke to find their favorite apps, games, online banking, and work tools unavailable. The trouble was thought to be an error with a database service from Amazon Web Services (AWS), the cloud computing arm of Amazon. Roblox, Fortnite, Pokémon Go, Snapchat, Slack, Monday.com, and dozens of banks went dark — the latest in a string of high-profile outages showing just how fragile the internet we depend on really is. Worse came on July 19, 2024, when a botched software update from CrowdStrike crashed some 8.5 million computers, spreading Microsoft's \"blue screen of death\" across the globe. Airlines canceled over 46,000 flights in a day, hospitals called off surgeries, and 911 services faced disruptions. \"It will happen again,\" warned analyst Ritesh Kotak. \"Next time, we might not be so lucky.\" History proves the point. In 1997, a misconfigured database at Network Solutions crashed every site ending in .com or .net — about one million sites. In 2011, a 75-year-old woman scavenging for copper sliced through Armenia's lone fiber-optic cable near the Georgian village of Ksani, cutting off all 2.9 million Armenians; \"I have no idea what the internet is,\" she told reporters. When malware hit Alaska's Matanuska-Susitna borough, 100,000 people were sent back in time, government workers turned to typewriters, and most systems needed 10 weeks to recover. Sharks have been biting undersea cables since at least 1964, which is why Google reportedly wraps its cables in a Kevlar-like material. And in 2022, a failure at Rogers Communications knocked out a quarter of Canada's internet, stranding 11 million customers; one friend of Kotak's missed her bar exam because her test details sat in unreachable email. Sometimes the state itself pulls the plug. Access Now counts over 1,500 intentional shutdowns since 2016 across at least 83 countries, with India probably the world leader; Bangladesh's near-total blackout in July 2024 came amid clashes that killed at least 150 people. Casey Oppenheim, CEO of Disconnect, blames \"monopolistic forces\" — CrowdStrike serves more than half the Fortune 500, and there's zero diversity at the top of the internet supply chain, so one wrong move can bring everything tumbling down. Even Y2K, history's most famous outage, never really happened; its apocalyptic forecasts were always overblown. Still, security experts keep bracing for the big one.",
+  "sentences": [
+    "On Monday, October 20, 2025, millions of users woke to find their favorite apps, games, online banking, and work tools unavailable.",
+    "The trouble was thought to be an error with a database service from Amazon Web Services (AWS), the cloud computing arm of Amazon.",
+    "Roblox, Fortnite, Pokémon Go, Snapchat, Slack, Monday.com, and dozens of banks went dark — the latest in a string of high-profile outages showing just how fragile the internet we depend on really is.",
+    "Worse came on July 19, 2024, when a botched software update from CrowdStrike crashed some 8.5 million computers, spreading Microsoft's \"blue screen of death\" across the globe.",
+    "Airlines canceled over 46,000 flights in a day, hospitals called off surgeries, and 911 services faced disruptions.",
+    "\"It will happen again,\" warned analyst Ritesh Kotak.",
+    "\"Next time, we might not be so lucky.\"",
+    "History proves the point.",
+    "In 1997, a misconfigured database at Network Solutions crashed every site ending in .com or .net — about one million sites.",
+    "In 2011, a 75-year-old woman scavenging for copper sliced through Armenia's lone fiber-optic cable near the Georgian village of Ksani, cutting off all 2.9 million Armenians; \"I have no idea what the internet is,\" she told reporters.",
+    "When malware hit Alaska's Matanuska-Susitna borough, 100,000 people were sent back in time, government workers turned to typewriters, and most systems needed 10 weeks to recover.",
+    "Sharks have been biting undersea cables since at least 1964, which is why Google reportedly wraps its cables in a Kevlar-like material.",
+    "And in 2022, a failure at Rogers Communications knocked out a quarter of Canada's internet, stranding 11 million customers; one friend of Kotak's missed her bar exam because her test details sat in unreachable email.",
+    "Sometimes the state itself pulls the plug.",
+    "Access Now counts over 1,500 intentional shutdowns since 2016 across at least 83 countries, with India probably the world leader; Bangladesh's near-total blackout in July 2024 came amid clashes that killed at least 150 people.",
+    "Casey Oppenheim, CEO of Disconnect, blames \"monopolistic forces\" — CrowdStrike serves more than half the Fortune 500, and there's zero diversity at the top of the internet supply chain, so one wrong move can bring everything tumbling down.",
+    "Even Y2K, history's most famous outage, never really happened; its apocalyptic forecasts were always overblown.",
+    "Still, security experts keep bracing for the big one."
+  ],
+  "questions": [
+    {
+      "question": "What caused the internet problems on October 20, 2025?",
+      "options": [
+        "A service run by Amazon Web Services",
+        "A shark biting an undersea cable",
+        "A bad software update from CrowdStrike",
+        "A woman cutting a cable in Armenia"
+      ],
+      "answer": "A service run by Amazon Web Services"
+    },
+    {
+      "question": "What happened after CrowdStrike's faulty software update in July 2024?",
+      "options": [
+        "About 8.5 million computers crashed, and airlines canceled over 46,000 flights.",
+        "Around one million .com and .net websites crashed.",
+        "All 2.9 million Armenians lost internet access.",
+        "Eleven million Canadians lost phone and internet service."
+      ],
+      "answer": "About 8.5 million computers crashed, and airlines canceled over 46,000 flights."
+    },
+    {
+      "question": "Why does the article suggest that a single mistake at the top of the internet supply chain could cause widespread disruption?",
+      "options": [
+        "A small number of powerful providers serve many organizations, so one failure can spread through connected systems.",
+        "Most internet users choose to stop using their apps at the same time.",
+        "Undersea cables are the only part of the internet that can fail.",
+        "Governments always cause outages when private companies make software updates."
+      ],
+      "answer": "A small number of powerful providers serve many organizations, so one failure can spread through connected systems."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240724-the-day-the-internet-turned-off"
+}

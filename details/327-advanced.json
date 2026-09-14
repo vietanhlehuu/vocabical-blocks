@@ -1,0 +1,57 @@
+{
+  "title": "What we've learned about cleaning up major oil spills since Deepwater Horizon",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When the Deepwater Horizon rig blew out on April 20, 2010, killing eleven workers, it set off what remains the world's largest marine oil spill: roughly 4.9 million barrels of crude (779 million liters) flowing for nearly three months into the Gulf of Mexico. Up to a million seabirds died outright, and the human health and economic damage lingers. The response — booms, hundreds of skimmers, controlled burns, and some 1.84 million gallons of the dispersant Corexit — recovered or dispersed only around a third of the oil; skimmers alone got an estimated 3%, and a 2020 review of 30 large offshore spills found mechanical methods recover just 2-6%. Fourteen years on, progress has been real but modest. Booms and skimming systems have improved, though Jeffrey Short, a retired NOAA scientist, warns that overnight drift and the bow waves of collection ships may cap recovery below 10% of a large spill's volume. Guihua Yu's lab at the University of Texas at Austin built a continuous roller system with a collection speed ten times faster than current cleanup rates, but it has only been tested on a meter-scale prototype in China. NOAA now tracks spills with drones and satellites, and undersea vehicles can tap sunken tankers. The trade-offs are real. Burning off roughly 5% of the BP oil required thick slicks and lucky weather, and a major 2022 study found cleanup workers were 60% more likely to be diagnosed with asthma or have asthma symptoms one to three years after the spill. Dispersants — criticized as largely ineffective, with just 8% of oil dispersed by Corexit — exemplify what researchers call \"response theater\": acting for show rather than effect. A 2024 study led by Sabine Matallana-Surget found Corexit triggers oxidative-stress and DNA-repair proteins in oil-eating bacteria, with sunlight amplifying its toxicity. Even aggressive shoreline cleanup can backfire: hot-water washing after the 1989 Exxon Valdez spill sterilized Alaskan beaches, and untreated sites recovered faster. BP's unprecedented costs — over $65 billion — have kept industry attention on safety, and tanker spills are far rarer than they were in the 1970s. But deeper drilling, aging infrastructure, Arctic routes, and record oil production mean the risks aren't going away. Prevention, Short says, remains \"the most fruitful line of approach.\"",
+  "sentences": [
+    "When the Deepwater Horizon rig blew out on April 20, 2010, killing eleven workers, it set off what remains the world's largest marine oil spill: roughly 4.9 million barrels of crude (779 million liters) flowing for nearly three months into the Gulf of Mexico.",
+    "Up to a million seabirds died outright, and the human health and economic damage lingers.",
+    "The response — booms, hundreds of skimmers, controlled burns, and some 1.84 million gallons of the dispersant Corexit — recovered or dispersed only around a third of the oil; skimmers alone got an estimated 3%, and a 2020 review of 30 large offshore spills found mechanical methods recover just 2-6%.",
+    "Fourteen years on, progress has been real but modest.",
+    "Booms and skimming systems have improved, though Jeffrey Short, a retired NOAA scientist, warns that overnight drift and the bow waves of collection ships may cap recovery below 10% of a large spill's volume.",
+    "Guihua Yu's lab at the University of Texas at Austin built a continuous roller system with a collection speed ten times faster than current cleanup rates, but it has only been tested on a meter-scale prototype in China.",
+    "NOAA now tracks spills with drones and satellites, and undersea vehicles can tap sunken tankers.",
+    "The trade-offs are real.",
+    "Burning off roughly 5% of the BP oil required thick slicks and lucky weather, and a major 2022 study found cleanup workers were 60% more likely to be diagnosed with asthma or have asthma symptoms one to three years after the spill.",
+    "Dispersants — criticized as largely ineffective, with just 8% of oil dispersed by Corexit — exemplify what researchers call \"response theater\": acting for show rather than effect.",
+    "A 2024 study led by Sabine Matallana-Surget found Corexit triggers oxidative-stress and DNA-repair proteins in oil-eating bacteria, with sunlight amplifying its toxicity.",
+    "Even aggressive shoreline cleanup can backfire: hot-water washing after the 1989 Exxon Valdez spill sterilized Alaskan beaches, and untreated sites recovered faster.",
+    "BP's unprecedented costs — over $65 billion — have kept industry attention on safety, and tanker spills are far rarer than they were in the 1970s.",
+    "But deeper drilling, aging infrastructure, Arctic routes, and record oil production mean the risks aren't going away.",
+    "Prevention, Short says, remains \"the most fruitful line of approach.\""
+  ],
+  "questions": [
+    {
+      "question": "About how much oil leaked into the sea?",
+      "options": [
+        "About 490,000 barrels",
+        "About 4.9 million barrels",
+        "About 49 million barrels",
+        "About 4.9 billion barrels"
+      ],
+      "answer": "About 4.9 million barrels"
+    },
+    {
+      "question": "What was an important limitation of the roller system developed at the University of Texas at Austin?",
+      "options": [
+        "It collected oil ten times more slowly than current methods.",
+        "It could only be used to track oil from satellites.",
+        "It had only been tested on a small spill in a lake.",
+        "It was designed to remove oil from sunken ships only."
+      ],
+      "answer": "It had only been tested on a small spill in a lake."
+    },
+    {
+      "question": "Why does prevention remain the most fruitful approach, despite real progress in oil-spill response technology?",
+      "options": [
+        "Because response tools can remove nearly all the oil without causing other problems.",
+        "Because cleanup usually recovers only a limited amount, can create health or environmental harms, and the risks of spills continue.",
+        "Because modern technology has made large oil spills impossible in deep water.",
+        "Because industry has stopped drilling and transporting oil in risky areas."
+      ],
+      "answer": "Because cleanup usually recovers only a limited amount, can create health or environmental harms, and the risks of spills continue."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240905-have-we-improved-oil-spill-clean-ups-since-bp-deepwater-horizon"
+}

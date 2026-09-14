@@ -1,0 +1,53 @@
+{
+  "title": "The hidden reason processed pet foods are so addictive",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The reason pets go wild for dull-brown kibble is no mystery: it's engineered that way. The multi-billion-dollar pet food industry invests heavily in \"palatants\" — ingredients whose only job is to make animals want to eat. Ever since James Spratt invented the first pet food, the Meat Fibrine Dog Cake, in 1860 after spotting stray dogs eating hardtack at the Liverpool docks, manufacturers have refined the craft. Because regulation requires \"complete\" foods to meet nutritional standards, companies can't simply load up on sugar and fat; instead they turn to chemistry. Smell is the main lever — dogs have roughly 220 million olfactory receptors, rabbits 100 million, cats 67 million, against our 50 million — which leads to some paradoxical choices. Putrescine and cadaverine, the compounds behind the stench of rotting flesh, get added to cat and dog food as offal extracts or lab-made additives, while vegan pets get concentrates of mint and oregano. Taste matters too: hydrolyzed protein supplies umami-like savoriness, and Mars Petcare researcher Darren Logan compares cat palatability to Japanese cuisine, citing kokumi, a \"sixth taste\" proposed after its discovery in Japan in 1989. Cats never evolved to taste sugar — they've lived with humans only about 4,300 years, versus up to 40,000 for dogs. Pyrophosphate, a potato additive Popular Science dubbed \"cat crack,\" drives cats nuts, possibly by intensifying amino acid flavors. The success creates problems: a London vet-show survey suggested about 51% of dogs, 44% of cats, and 29% of small mammals are overweight or obese, though Logan blames owners who give in to pleading eyes rather than the formulations themselves — \"pets can't open the packets themselves.\" Palatability may also help the planet: since flavor comes from coatings, sustainable bases like insects or soy are generally just as acceptable to carnivores, though cats can't be fed meat-free diets.",
+  "sentences": [
+    "The reason pets go wild for dull-brown kibble is no mystery: it's engineered that way.",
+    "The multi-billion-dollar pet food industry invests heavily in \"palatants\" — ingredients whose only job is to make animals want to eat.",
+    "Ever since James Spratt invented the first pet food, the Meat Fibrine Dog Cake, in 1860 after spotting stray dogs eating hardtack at the Liverpool docks, manufacturers have refined the craft.",
+    "Because regulation requires \"complete\" foods to meet nutritional standards, companies can't simply load up on sugar and fat; instead they turn to chemistry.",
+    "Smell is the main lever — dogs have roughly 220 million olfactory receptors, rabbits 100 million, cats 67 million, against our 50 million — which leads to some paradoxical choices.",
+    "Putrescine and cadaverine, the compounds behind the stench of rotting flesh, get added to cat and dog food as offal extracts or lab-made additives, while vegan pets get concentrates of mint and oregano.",
+    "Taste matters too: hydrolyzed protein supplies umami-like savoriness, and Mars Petcare researcher Darren Logan compares cat palatability to Japanese cuisine, citing kokumi, a \"sixth taste\" proposed after its discovery in Japan in 1989.",
+    "Cats never evolved to taste sugar — they've lived with humans only about 4,300 years, versus up to 40,000 for dogs.",
+    "Pyrophosphate, a potato additive Popular Science dubbed \"cat crack,\" drives cats nuts, possibly by intensifying amino acid flavors.",
+    "The success creates problems: a London vet-show survey suggested about 51% of dogs, 44% of cats, and 29% of small mammals are overweight or obese, though Logan blames owners who give in to pleading eyes rather than the formulations themselves — \"pets can't open the packets themselves.\"",
+    "Palatability may also help the planet: since flavor comes from coatings, sustainable bases like insects or soy are generally just as acceptable to carnivores, though cats can't be fed meat-free diets."
+  ],
+  "questions": [
+    {
+      "question": "Why do companies add special things to dry pet food?",
+      "options": [
+        "To make the food smell and taste good to animals",
+        "To make the food cheaper for pet owners",
+        "To stop animals from smelling the food",
+        "To give every pet the same amount of food"
+      ],
+      "answer": "To make the food smell and taste good to animals"
+    },
+    {
+      "question": "According to experts, what is the real problem behind many overweight pets?",
+      "options": [
+        "Owners overfeeding their pets",
+        "Pets refusing to eat fresh food",
+        "Companies using too little research",
+        "Animals having too few smell receptors"
+      ],
+      "answer": "Owners overfeeding their pets"
+    },
+    {
+      "question": "Why can insects or soy generally serve as acceptable bases for pet food, while cats still cannot be fed meat-free diets?",
+      "options": [
+        "Flavor coatings can make sustainable bases acceptable, but cats cannot be fed meat-free diets",
+        "Cats cannot taste coatings, but dogs and rabbits can",
+        "Insects and soy contain more sugar than traditional pet food",
+        "Regulations require all pet food to contain either insects or soy"
+      ],
+      "answer": "Flavor coatings can make sustainable bases acceptable, but cats cannot be fed meat-free diets"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210519-the-hidden-reason-processed-pet-foods-are-so-addictive"
+}

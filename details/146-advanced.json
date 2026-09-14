@@ -1,0 +1,54 @@
+{
+  "title": "All you need to know about the International Space Station's 25 years in orbit",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Twenty-five years after its first module launched from Kazakhstan in 1998, the International Space Station remains humanity's most expensive object — and its longest continuously inhabited home off Earth. What began as three bolted-together modules, Zarya, Zvezda and Unity, has grown into a station with up to 20 pressurized modules and eight major solar arrays, visited by more than 280 astronauts and cosmonauts and pieced together with help from the Space Shuttle and Canadarm2. Anyone born after November 2, 2000 has never lived in a world without people in orbit. Daily life aboard is a blend of discipline and improvisation. Weightlessness erodes muscle, bone density, and eyesight, so crews exercise two hours daily; Tim Peake famously ran a 42km marathon in orbit in three hours and 35 minutes. A water recovery system turns sweat and urine into drinking water, while studies have found 55 kinds of microbes sharing the station with its residents. Research spans bone loss to pharmaceuticals, and private companies are building on it to manufacture advanced materials in orbit. There's color, too: Chris Hadfield recorded Space Oddity, Cady Coleman played flute, and Don Pettit fashioned a didgeridoo from a vacuum cleaner. But the station has had close calls. Some 28,000 objects circle Earth and debris is a growing concern; Tim Peake photographed a chip in a Cupola window on his 2015 mission, and Luca Parmitano nearly drowned during a 2013 spacewalk when his helmet filled with water. Boeing's Starliner, billed as an eight-day test, stranded Sunita Williams and Butch Wilmore until March 2025. Costs remain steep — roughly $55m per SpaceX Dragon seat, $80m for Soyuz, plus $3bn to $4bn a year from Nasa alone — and the full price may never be known.",
+  "sentences": [
+    "Twenty-five years after its first module launched from Kazakhstan in 1998, the International Space Station remains humanity's most expensive object — and its longest continuously inhabited home off Earth.",
+    "What began as three bolted-together modules, Zarya, Zvezda and Unity, has grown into a station with up to 20 pressurized modules and eight major solar arrays, visited by more than 280 astronauts and cosmonauts and pieced together with help from the Space Shuttle and Canadarm2.",
+    "Anyone born after November 2, 2000 has never lived in a world without people in orbit.",
+    "Daily life aboard is a blend of discipline and improvisation.",
+    "Weightlessness erodes muscle, bone density, and eyesight, so crews exercise two hours daily; Tim Peake famously ran a 42km marathon in orbit in three hours and 35 minutes.",
+    "A water recovery system turns sweat and urine into drinking water, while studies have found 55 kinds of microbes sharing the station with its residents.",
+    "Research spans bone loss to pharmaceuticals, and private companies are building on it to manufacture advanced materials in orbit.",
+    "There's color, too: Chris Hadfield recorded Space Oddity, Cady Coleman played flute, and Don Pettit fashioned a didgeridoo from a vacuum cleaner.",
+    "But the station has had close calls.",
+    "Some 28,000 objects circle Earth and debris is a growing concern; Tim Peake photographed a chip in a Cupola window on his 2015 mission, and Luca Parmitano nearly drowned during a 2013 spacewalk when his helmet filled with water.",
+    "Boeing's Starliner, billed as an eight-day test, stranded Sunita Williams and Butch Wilmore until March 2025.",
+    "Costs remain steep — roughly $55m per SpaceX Dragon seat, $80m for Soyuz, plus $3bn to $4bn a year from Nasa alone — and the full price may never be known."
+  ],
+  "questions": [
+    {
+      "question": "How long must astronauts exercise every day to stay healthy?",
+      "options": [
+        "One hour",
+        "Two hours",
+        "Three hours",
+        "Four hours"
+      ],
+      "answer": "Two hours"
+    },
+    {
+      "question": "Why do astronauts exercise for two hours every day on the ISS?",
+      "options": [
+        "Weightlessness weakens their muscles and bones.",
+        "The station has no scientific experiments to do.",
+        "They need to prepare for a marathon on Earth.",
+        "NASA requires them to record music each day."
+      ],
+      "answer": "Weightlessness weakens their muscles and bones."
+    },
+    {
+      "question": "Which combination of features best explains how the ISS can support long-term human life while also serving as a platform for research and future industrial development?",
+      "options": [
+        "Its water-recovery system turns sweat and urine into drinking water, while microgravity supports research and advanced-material manufacturing.",
+        "Its main purpose is to provide tourists with a cheaper place to stay than hotels on Earth.",
+        "Its crews avoid difficult work so that they can spend most of their time producing music and playing instruments.",
+        "Its safety problems have ended scientific research, so it now functions only as a permanent home."
+      ],
+      "answer": "Its water-recovery system turns sweat and urine into drinking water, while microgravity supports research and advanced-material manufacturing."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20251223-25-years-of-the-international-space-station-in-numbers"
+}

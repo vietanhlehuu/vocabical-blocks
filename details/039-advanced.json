@@ -1,0 +1,52 @@
+{
+  "title": "The twilight zone: Every night trillions of tiny creatures rise from the ocean depths",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every night, in the ocean's twilight zone — the mesopelagic layer that begins at 200m (656ft), where the last traces of sunlight vanish around 1,000m (3,280ft) — trillions of zooplankton rise toward the surface to feed, then sink back down at dawn. This diel vertical migration (DVM) is the largest animal migration on the planet, with an estimated biomass of 10 billion tonnes, and it holds roughly 95% of all fish biomass, some 10,000 million tonnes of fish. The phenomenon was stumbled upon during World War Two, when sonar technicians mistook the dense \"deep scattering layer\" for a seabed that mysteriously rose and fell through the day. Laura Hobbs of the Scottish Association for Marine Science likens the migration to a Mexican wave circling the globe, while Jon Copley, a professor of ocean exploration at Southampton University, recalls ascending at dusk through the layer in a submersible in the Gulf of Mexico, surrounded by bioluminescent flashes \"like a blizzard\". The stakes are climate-scale: DVM is thought to transport up to six gigatonnes of carbon a year from the upper ocean into the deep — more than double the emissions from all cars worldwide — where carbon below roughly 1,000m can stay out of the atmosphere for millennia. The tiny migrants may even contribute to biomixing, churning nutrients between deep and shallow waters. Yet the zone faces mounting threats: sea-ice decline from climate change lets sunlight penetrate deeper, trapping zooplankton in the depths; ocean warming is shifting species' ranges and disrupting food chains that tuna and swordfish rely on; and fisheries are eyeing the deep. Existing marine protected areas off Hawaii, southwest England, Nova Scotia, and the Azores safeguard only the seabed. The IUCN's Motion 035 now calls for a pause on expanding mesopelagic fishing and would protect the entire water column. After more than 200 years of study, Hobbs notes, much remains unknown — including how shifts in dominant zooplankton species could alter carbon flux and predator-prey interactions.",
+  "sentences": [
+    "Every night, in the ocean's twilight zone — the mesopelagic layer that begins at 200m (656ft), where the last traces of sunlight vanish around 1,000m (3,280ft) — trillions of zooplankton rise toward the surface to feed, then sink back down at dawn.",
+    "This diel vertical migration (DVM) is the largest animal migration on the planet, with an estimated biomass of 10 billion tonnes, and it holds roughly 95% of all fish biomass, some 10,000 million tonnes of fish.",
+    "The phenomenon was stumbled upon during World War Two, when sonar technicians mistook the dense \"deep scattering layer\" for a seabed that mysteriously rose and fell through the day.",
+    "Laura Hobbs of the Scottish Association for Marine Science likens the migration to a Mexican wave circling the globe, while Jon Copley, a professor of ocean exploration at Southampton University, recalls ascending at dusk through the layer in a submersible in the Gulf of Mexico, surrounded by bioluminescent flashes \"like a blizzard\".",
+    "The stakes are climate-scale: DVM is thought to transport up to six gigatonnes of carbon a year from the upper ocean into the deep — more than double the emissions from all cars worldwide — where carbon below roughly 1,000m can stay out of the atmosphere for millennia.",
+    "The tiny migrants may even contribute to biomixing, churning nutrients between deep and shallow waters.",
+    "Yet the zone faces mounting threats: sea-ice decline from climate change lets sunlight penetrate deeper, trapping zooplankton in the depths; ocean warming is shifting species' ranges and disrupting food chains that tuna and swordfish rely on; and fisheries are eyeing the deep.",
+    "Existing marine protected areas off Hawaii, southwest England, Nova Scotia, and the Azores safeguard only the seabed.",
+    "The IUCN's Motion 035 now calls for a pause on expanding mesopelagic fishing and would protect the entire water column.",
+    "After more than 200 years of study, Hobbs notes, much remains unknown — including how shifts in dominant zooplankton species could alter carbon flux and predator-prey interactions."
+  ],
+  "questions": [
+    {
+      "question": "What do the animals carry down into the deep sea?",
+      "options": [
+        "Carbon",
+        "Sunlight",
+        "Fresh water",
+        "Sand"
+      ],
+      "answer": "Carbon"
+    },
+    {
+      "question": "Why did sonar operators during World War Two think they were seeing a moving seabed?",
+      "options": [
+        "The sonar readings made the seabed seem to move.",
+        "They watched fish build a new seabed each night.",
+        "They measured sunlight moving across the ocean floor.",
+        "They found that tides regularly lifted the actual seabed."
+      ],
+      "answer": "The sonar readings made the seabed seem to move."
+    },
+    {
+      "question": "What does the IUCN's Motion 035 imply about protecting the twilight zone, given that current protected areas safeguard only the seabed?",
+      "options": [
+        "Protection should extend through the entire water column, not stop at the seabed.",
+        "Protection should focus only on the seabed because the animals stay there.",
+        "Protection should be removed until all deep-sea species are identified.",
+        "Protection should cover only the surface where the animals feed at night."
+      ],
+      "answer": "Protection should extend through the entire water column, not stop at the seabed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260706-the-deep-sea-creatures-that-rise-every-night"
+}

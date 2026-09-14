@@ -1,0 +1,41 @@
+{
+  "title": "The number glitch that can lead to catastrophe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some computer disasters happen because of a surprisingly simple problem: a number gets too big for the computer to store. This is called \"integer overflow\". In June 1996, the European Space Agency's new Ariane 5 rocket exploded just 39 seconds after its first flight, while carrying four scientific satellites. The loss was estimated at $370 million (£240 million). Software reused from the older Ariane 4 rocket received a sideways speed value that was too high to handle, so a self-destruct program started. Similar problems may explain why Nasa lost contact with the Deep Impact space probe in 2013. Boeing 787 planes may also shut down their engines after 248 days, because a counter overflows; some observers noticed that 248 days in hundredths of a second comes to 2,147,483,647, the maximum value for a 32-bit register. In 1991, an overflow error made a Patriot missile miss an Iraqi Scud by more than 500 meters; 28 soldiers died and 98 people were hurt. Not every case is tragic: a bug made Gandhi threaten nuclear war in the game Civilization, and Gangnam Style broke YouTube's view counter.",
+  "sentences": [
+    "Some computer disasters happen because of a surprisingly simple problem: a number gets too big for the computer to store.",
+    "This is called \"integer overflow\".",
+    "In June 1996, the European Space Agency's new Ariane 5 rocket exploded just 39 seconds after its first flight, while carrying four scientific satellites.",
+    "The loss was estimated at $370 million (£240 million).",
+    "Software reused from the older Ariane 4 rocket received a sideways speed value that was too high to handle, so a self-destruct program started.",
+    "Similar problems may explain why Nasa lost contact with the Deep Impact space probe in 2013.",
+    "Boeing 787 planes may also shut down their engines after 248 days, because a counter overflows; some observers noticed that 248 days in hundredths of a second comes to 2,147,483,647, the maximum value for a 32-bit register.",
+    "In 1991, an overflow error made a Patriot missile miss an Iraqi Scud by more than 500 meters; 28 soldiers died and 98 people were hurt.",
+    "Not every case is tragic: a bug made Gandhi threaten nuclear war in the game Civilization, and Gangnam Style broke YouTube's view counter."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Europe's Ariane 5 rocket in 1996?",
+      "options": [
+        "It blew up 39 seconds after launch.",
+        "It landed safely after 248 days.",
+        "It lost contact with a space probe.",
+        "It threatened nuclear war in a game."
+      ],
+      "answer": "It blew up 39 seconds after launch."
+    },
+    {
+      "question": "Why did the Ariane 5 rocket's self-destruct program start during its first flight?",
+      "options": [
+        "Its reused software received a sideways speed value that was too high to handle.",
+        "Four scientific satellites made the rocket too heavy to launch.",
+        "Its engines shut down after a counter reached 248 days.",
+        "A missile traveling at 1.7km/s struck the rocket."
+      ],
+      "answer": "Its reused software received a sideways speed value that was too high to handle."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20150505-the-numbers-that-lead-to-disaster"
+}

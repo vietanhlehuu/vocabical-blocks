@@ -1,0 +1,57 @@
+{
+  "title": "The cyber-attack that sent an Alaskan community back in time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In July 2018, the borough of Matanuska-Susitna — Mat-Su, a largely rural stretch of Alaska the size of West Virginia or Latvia, home to just 100,000 people — was hit by a malware attack that spread through its networks and disrupted nearly everything the borough does. On the morning of 23 July 2018, antivirus software flagged unusual activity at the borough offices in Palmer. When IT director Eric Wyatt's team launched an automated cleanup program, something unexpected happened: the network lit up as if a second-stage attack had been triggered, spreading further and locking down files with ransom demands. Investigators later found evidence that the malware had actually been sitting on the borough's systems since May, possibly delivered by a carefully composed phishing email after a partner organization was compromised. A file-naming pattern showed Mat-Su was the 210th victim of that particular version of the malware; the other 209 victims are still unknown. Some residents wondered aloud about a borough trade mission to China earlier that month, though no official link has ever been made. Daily life ground to a halt. More than 700 devices had to be gathered up, checked, and scrubbed, with IT staff working up to 20 hours a day. Libraries unplugged every machine and killed public wi-fi; librarian Peggy Oberg spent two months worrying her files were gone for good until they turned up restored nine weeks later. The animal shelter, which takes in 200 to 300 animals a month, lost its medication records. Purchasing staff famously dusted off old electronic typewriters. The bill so far: more than $2m (£1.59m). The FBI's advice was clear — don't pay up. Supervisory special agent William Walton noted that a smaller community like Mat-Su perhaps doesn't have the same redundancy as a major metropolitan area, calling the incident a critical infrastructure event. Ten weeks on, most services were back online, but who attacked Mat-Su, or why, may never be known.",
+  "sentences": [
+    "In July 2018, the borough of Matanuska-Susitna — Mat-Su, a largely rural stretch of Alaska the size of West Virginia or Latvia, home to just 100,000 people — was hit by a malware attack that spread through its networks and disrupted nearly everything the borough does.",
+    "On the morning of 23 July 2018, antivirus software flagged unusual activity at the borough offices in Palmer.",
+    "When IT director Eric Wyatt's team launched an automated cleanup program, something unexpected happened: the network lit up as if a second-stage attack had been triggered, spreading further and locking down files with ransom demands.",
+    "Investigators later found evidence that the malware had actually been sitting on the borough's systems since May, possibly delivered by a carefully composed phishing email after a partner organization was compromised.",
+    "A file-naming pattern showed Mat-Su was the 210th victim of that particular version of the malware; the other 209 victims are still unknown.",
+    "Some residents wondered aloud about a borough trade mission to China earlier that month, though no official link has ever been made.",
+    "Daily life ground to a halt.",
+    "More than 700 devices had to be gathered up, checked, and scrubbed, with IT staff working up to 20 hours a day.",
+    "Libraries unplugged every machine and killed public wi-fi; librarian Peggy Oberg spent two months worrying her files were gone for good until they turned up restored nine weeks later.",
+    "The animal shelter, which takes in 200 to 300 animals a month, lost its medication records.",
+    "Purchasing staff famously dusted off old electronic typewriters.",
+    "The bill so far: more than $2m (£1.59m).",
+    "The FBI's advice was clear — don't pay up.",
+    "Supervisory special agent William Walton noted that a smaller community like Mat-Su perhaps doesn't have the same redundancy as a major metropolitan area, calling the incident a critical infrastructure event.",
+    "Ten weeks on, most services were back online, but who attacked Mat-Su, or why, may never be known."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the public computers in the libraries?",
+      "options": [
+        "They were unplugged and turned off.",
+        "They were replaced with new computers.",
+        "They were moved to the animal shelter.",
+        "They continued working normally."
+      ],
+      "answer": "They were unplugged and turned off."
+    },
+    {
+      "question": "Why did swimming lesson sign-ups require people to use paper and wait in line?",
+      "options": [
+        "The swimming pool was closed for repairs.",
+        "The borough's computer systems were unavailable after the malware attack.",
+        "The lessons became too popular for online registration.",
+        "The library computers were reserved for swimming instructors."
+      ],
+      "answer": "The borough's computer systems were unavailable after the malware attack."
+    },
+    {
+      "question": "What does the FBI's description of the attack as a critical infrastructure event imply about Mat-Su compared with a major metropolitan area?",
+      "options": [
+        "Mat-Su had more backup systems than a major metropolitan area.",
+        "Mat-Su was unaffected because it had very few residents.",
+        "Mat-Su may have had less redundancy, so one attack could disrupt more essential services.",
+        "Mat-Su was officially linked to the unknown attackers."
+      ],
+      "answer": "Mat-Su may have had less redundancy, so one attack could disrupt more essential services."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190108-the-cyber-attack-that-sent-an-alaskan-community-back-in-time"
+}

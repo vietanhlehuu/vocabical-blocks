@@ -1,0 +1,53 @@
+{
+  "title": "Is water always the best choice on a hot day?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On a hot day, reaching for water feels automatic, but whether it's the best choice turns out to depend on who and where you are. Ron Maughan, a professor at St Andrews University's School of Medicine, points out that an outdoor worker's needs differ sharply from those of someone moving between air-conditioned spaces. The mechanics matter: sweating strips away both water and salt, and replacing only the water triggers osmosis to even things out, flushing fluid out as urine. That counterintuitive logic is why milk can outperform water — its salt and lactose stimulate absorption in the gut, while its electrolytes and macronutrients slow liquid's passage through the stomach and small intestine, letting the body retain it. Coconut water, with salt, potassium and carbohydrates, also works. Sugary drinks backfire short term, drawing water into the intestines to dilute their high solute concentration. Sports drinks do earn their keep for athletes losing heavy sweat over prolonged periods — Owen Jeffries of Newcastle University says they slow the transition of liquid across the small intestine where it's reabsorbed — but Killer insists desk workers don't need the extra carbs or sodium, which many already consume in excess. Given that one in five of us are dehydrated within a given week, practical fixes abound: David Nieman found half a banana, with its sugars and 24 types of polyphenols, keeps water in the body during exercise; Gabriella Montenegro's research links regular fruit and vegetable consumption to better hydration in children. Even caffeine gets a reprieve — in Killer's 2014 study of 50 male coffee-drinkers, four cups a day for three days hydrated as well as the equivalent amount of water, because regular drinkers' kidneys adapt. What matters just as much is pacing: thirst only registers once dehydration is already significant, and downing a liter at once simply overwhelms the bladder. Still, Killer argues water is underrated — it's free, healthy, and doesn't damage our teeth.",
+  "sentences": [
+    "On a hot day, reaching for water feels automatic, but whether it's the best choice turns out to depend on who and where you are.",
+    "Ron Maughan, a professor at St Andrews University's School of Medicine, points out that an outdoor worker's needs differ sharply from those of someone moving between air-conditioned spaces.",
+    "The mechanics matter: sweating strips away both water and salt, and replacing only the water triggers osmosis to even things out, flushing fluid out as urine.",
+    "That counterintuitive logic is why milk can outperform water — its salt and lactose stimulate absorption in the gut, while its electrolytes and macronutrients slow liquid's passage through the stomach and small intestine, letting the body retain it.",
+    "Coconut water, with salt, potassium and carbohydrates, also works.",
+    "Sugary drinks backfire short term, drawing water into the intestines to dilute their high solute concentration.",
+    "Sports drinks do earn their keep for athletes losing heavy sweat over prolonged periods — Owen Jeffries of Newcastle University says they slow the transition of liquid across the small intestine where it's reabsorbed — but Killer insists desk workers don't need the extra carbs or sodium, which many already consume in excess.",
+    "Given that one in five of us are dehydrated within a given week, practical fixes abound: David Nieman found half a banana, with its sugars and 24 types of polyphenols, keeps water in the body during exercise; Gabriella Montenegro's research links regular fruit and vegetable consumption to better hydration in children.",
+    "Even caffeine gets a reprieve — in Killer's 2014 study of 50 male coffee-drinkers, four cups a day for three days hydrated as well as the equivalent amount of water, because regular drinkers' kidneys adapt.",
+    "What matters just as much is pacing: thirst only registers once dehydration is already significant, and downing a liter at once simply overwhelms the bladder.",
+    "Still, Killer argues water is underrated — it's free, healthy, and doesn't damage our teeth."
+  ],
+  "questions": [
+    {
+      "question": "Who may need sports drinks?",
+      "options": [
+        "Athletes who sweat a lot.",
+        "Everyone who drinks six to eight glasses a day.",
+        "People who never sweat on hot days.",
+        "Only people who drink tea or coffee."
+      ],
+      "answer": "Athletes who sweat a lot."
+    },
+    {
+      "question": "Why can milk hydrate you better than plain water after you sweat?",
+      "options": [
+        "It contains salt and lactose, which help the gut absorb water.",
+        "It contains no calories, so the body keeps all its water.",
+        "It makes people sweat more, replacing water automatically.",
+        "It sends water straight to the bladder for faster absorption."
+      ],
+      "answer": "It contains salt and lactose, which help the gut absorb water."
+    },
+    {
+      "question": "Which statement best explains why both the situation and the pace of drinking matter when choosing how to stay hydrated?",
+      "options": [
+        "Hydration needs vary with activity and surroundings; suitable drinks can help the body retain fluid, while drinking too much at once overwhelms the bladder.",
+        "Plain water is always the best choice, because the body absorbs every drink in exactly the same way.",
+        "Sports drinks are needed by everyone, since all people lose the same amount of salt and carbohydrates each day.",
+        "Thirst gives an early warning, so drinking a liter quickly is the most reliable way to prevent dehydration."
+      ],
+      "answer": "Hydration needs vary with activity and surroundings; suitable drinks can help the body retain fluid, while drinking too much at once overwhelms the bladder."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210802-is-water-always-the-best-choice-on-a-hot-day"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "The science of healthy baby sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Parents often feel pressure to get their baby to sleep alone through the night, and a whole industry of sleep coaches and books promises to help. But scientists say many of these goals don't match how babies actually sleep. Newborns have tiny stomachs that hold just 20ml (0.7 fl oz), so they need to feed day and night. Waking also protects babies: deep sleep can be risky, and putting a baby on its stomach makes SIDS up to 13 times more likely, while back-sleeping campaigns cut SIDS rates sharply. The famous 'sleep regressions' aren't real either, says researcher Jodi Mindell, who studied sleep data across the first two years. Babies wake more when they learn new skills like crawling or walking. Even the advice about hours is shaky. The National Sleep Foundation suggests 14-17 hours a day for babies under three months, but 11 to 19 hours may be fine, and experts disagree. A study of 5,700 Finnish children found three-month-olds woke about 2.2 times a night on average, sometimes as many as 15 times. Researchers say the best test is simple: if your baby is generally happy during the day, sleep is probably fine.",
+  "sentences": [
+    "Parents often feel pressure to get their baby to sleep alone through the night, and a whole industry of sleep coaches and books promises to help.",
+    "But scientists say many of these goals don't match how babies actually sleep.",
+    "Newborns have tiny stomachs that hold just 20ml (0.7 fl oz), so they need to feed day and night.",
+    "Waking also protects babies: deep sleep can be risky, and putting a baby on its stomach makes SIDS up to 13 times more likely, while back-sleeping campaigns cut SIDS rates sharply.",
+    "The famous 'sleep regressions' aren't real either, says researcher Jodi Mindell, who studied sleep data across the first two years.",
+    "Babies wake more when they learn new skills like crawling or walking.",
+    "Even the advice about hours is shaky.",
+    "The National Sleep Foundation suggests 14-17 hours a day for babies under three months, but 11 to 19 hours may be fine, and experts disagree.",
+    "A study of 5,700 Finnish children found three-month-olds woke about 2.2 times a night on average, sometimes as many as 15 times.",
+    "Researchers say the best test is simple: if your baby is generally happy during the day, sleep is probably fine."
+  ],
+  "questions": [
+    {
+      "question": "Why do newborn babies wake up at night?",
+      "options": [
+        "Their tiny stomachs mean they need to feed.",
+        "They are always having sleep regressions.",
+        "They need to learn to sleep on their stomachs.",
+        "They are not tired during the day."
+      ],
+      "answer": "Their tiny stomachs mean they need to feed."
+    },
+    {
+      "question": "What does the summary say about putting a baby to sleep on the stomach?",
+      "options": [
+        "It can make SIDS up to 13 times more likely.",
+        "It helps babies sleep safely through the night.",
+        "It has no connection with a baby's sleep or safety.",
+        "It is recommended until babies learn to crawl."
+      ],
+      "answer": "It can make SIDS up to 13 times more likely."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220131-the-science-of-safe-and-healthy-baby-sleep"
+}

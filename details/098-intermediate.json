@@ -1,0 +1,43 @@
+{
+  "title": "From Mercury to Artemis: The evolution of mission control",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mission control is the room where teams support space missions from Earth. The first one, Mercury Control Center, opened at Cape Canaveral, Florida, to oversee single-man Mercury flights and early two-man Gemini missions in the early 1960s. Chris Kraft developed the concept while working as a military aircraft test engineer. He joined Nasa as one of its first employees in 1958, when the agency had no rockets, spacecraft, or astronauts. Ten years later, he oversaw the first manned flight around the Moon. When astronaut Scott Carpenter became distracted on his 1962 mission, Kraft was furious and swore he would never fly again — and he didn't. For the Apollo missions, Nasa built new control rooms in Houston, Texas, with five IBM 360 computers analyzing every part of a spacecraft's speed, path, and health. In 1969, they supported the first Moon landing, when Neil Armstrong reported \"The Eagle has Landed.\" Poppy Northcutt was the first woman to work in mission control, joining in the mid-1960s. During Apollo 13, an oxygen tank explosion put three astronauts in danger, but controllers got them home safely. Today, Houston has two main operational control rooms, and Kraft's original layout still endures.",
+  "sentences": [
+    "Mission control is the room where teams support space missions from Earth.",
+    "The first one, Mercury Control Center, opened at Cape Canaveral, Florida, to oversee single-man Mercury flights and early two-man Gemini missions in the early 1960s.",
+    "Chris Kraft developed the concept while working as a military aircraft test engineer.",
+    "He joined Nasa as one of its first employees in 1958, when the agency had no rockets, spacecraft, or astronauts.",
+    "Ten years later, he oversaw the first manned flight around the Moon.",
+    "When astronaut Scott Carpenter became distracted on his 1962 mission, Kraft was furious and swore he would never fly again — and he didn't.",
+    "For the Apollo missions, Nasa built new control rooms in Houston, Texas, with five IBM 360 computers analyzing every part of a spacecraft's speed, path, and health.",
+    "In 1969, they supported the first Moon landing, when Neil Armstrong reported \"The Eagle has Landed.\"",
+    "Poppy Northcutt was the first woman to work in mission control, joining in the mid-1960s.",
+    "During Apollo 13, an oxygen tank explosion put three astronauts in danger, but controllers got them home safely.",
+    "Today, Houston has two main operational control rooms, and Kraft's original layout still endures."
+  ],
+  "questions": [
+    {
+      "question": "What did mission controllers do during Apollo 13?",
+      "options": [
+        "They saved the three astronauts.",
+        "They sent the astronauts to the Moon.",
+        "They built a new spacecraft.",
+        "They closed the Houston control room."
+      ],
+      "answer": "They saved the three astronauts."
+    },
+    {
+      "question": "Why did Chris Kraft swear that Scott Carpenter would never fly again after the 1962 mission?",
+      "options": [
+        "Carpenter became distracted during the mission.",
+        "Carpenter refused to work with the mission-control team.",
+        "Carpenter damaged all five IBM 360 computers.",
+        "Carpenter announced that he was leaving Nasa."
+      ],
+      "answer": "Carpenter became distracted during the mission."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260327-from-mercury-to-artemis-the-evolution-of-mission-control"
+}

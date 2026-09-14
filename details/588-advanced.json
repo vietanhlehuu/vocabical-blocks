@@ -1,0 +1,53 @@
+{
+  "title": "The weird way language affects our sense of time and space",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Does the language you speak shape how you move through the world? Researchers have spent decades on this question, and the evidence keeps piling up. English speakers typically map time onto a horizontal line running left to right, mirroring their writing; Hebrew speakers, reading right to left, reverse it; Mandarin speakers often stack time vertically. The Aymara of the Andes go further still, placing the future behind them — since it cannot be seen — while Greek treats duration as volume rather than length: a meeting isn't long but \"big\". Panos Athanasopoulos demonstrated this concretely: Swedish speakers were fooled by a growing line when judging elapsed time, Spanish speakers by a filling container, and bilinguals flipped between the two depending on whether the word tid or duración flashed on screen. Even grammar seems to matter. Keith Chen's much-debated 2013 study found that speakers of \"futureless\" languages — German, Mandarin, Japanese — were 31% more likely to save in any given year, had accumulated 39% more wealth by retirement, and were 24% less likely to smoke; a 2018 experiment with 1,154 schoolchildren in Meran/Merano, Italy echoed the finding. Spatial thinking shifts too: Spanish monolinguals used an intrinsic reference frame 78% of the time versus 52% for English monolinguals, and Kuuk Thaayorre speakers navigate by cardinal directions. None of this makes any language \"better\" — as Thora Tenbrink puts it, \"a language will develop what its users need\". But Casasanto wonders whether the line metaphor of time has even held back physics, where relativity suggests past, present, and future coexist. Knowing another language, at minimum, offers a more flexible view of the world.",
+  "sentences": [
+    "Does the language you speak shape how you move through the world?",
+    "Researchers have spent decades on this question, and the evidence keeps piling up.",
+    "English speakers typically map time onto a horizontal line running left to right, mirroring their writing; Hebrew speakers, reading right to left, reverse it; Mandarin speakers often stack time vertically.",
+    "The Aymara of the Andes go further still, placing the future behind them — since it cannot be seen — while Greek treats duration as volume rather than length: a meeting isn't long but \"big\".",
+    "Panos Athanasopoulos demonstrated this concretely: Swedish speakers were fooled by a growing line when judging elapsed time, Spanish speakers by a filling container, and bilinguals flipped between the two depending on whether the word tid or duración flashed on screen.",
+    "Even grammar seems to matter.",
+    "Keith Chen's much-debated 2013 study found that speakers of \"futureless\" languages — German, Mandarin, Japanese — were 31% more likely to save in any given year, had accumulated 39% more wealth by retirement, and were 24% less likely to smoke; a 2018 experiment with 1,154 schoolchildren in Meran/Merano, Italy echoed the finding.",
+    "Spatial thinking shifts too: Spanish monolinguals used an intrinsic reference frame 78% of the time versus 52% for English monolinguals, and Kuuk Thaayorre speakers navigate by cardinal directions.",
+    "None of this makes any language \"better\" — as Thora Tenbrink puts it, \"a language will develop what its users need\".",
+    "But Casasanto wonders whether the line metaphor of time has even held back physics, where relativity suggests past, present, and future coexist.",
+    "Knowing another language, at minimum, offers a more flexible view of the world."
+  ],
+  "questions": [
+    {
+      "question": "What did the study find about speakers of languages without a future tense?",
+      "options": [
+        "They were 31% more likely to save money.",
+        "They were 39% more likely to save money.",
+        "They were less likely to save money.",
+        "They saved exactly the same amount as everyone else."
+      ],
+      "answer": "They were 31% more likely to save money."
+    },
+    {
+      "question": "Why do the Aymara people place the future behind them when they think about time?",
+      "options": [
+        "Because the future cannot be seen.",
+        "Because the future is always more important than the past.",
+        "Because their writing moves from left to right.",
+        "Because they believe the past has not happened yet."
+      ],
+      "answer": "Because the future cannot be seen."
+    },
+    {
+      "question": "Which conclusion is best supported by the evidence that bilinguals can switch between different views of time and that no language is considered better than another?",
+      "options": [
+        "Knowing another language may offer a more flexible way to see the world without making one language superior.",
+        "Bilinguals eventually lose their original way of understanding time.",
+        "The language with the most time concepts is scientifically the best language.",
+        "Switching languages changes how people save money but not how they think about time."
+      ],
+      "answer": "Knowing another language may offer a more flexible way to see the world without making one language superior."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20221103-how-language-warps-the-way-you-perceive-time-and-space"
+}

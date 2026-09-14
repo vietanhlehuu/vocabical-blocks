@@ -1,0 +1,57 @@
+{
+  "title": "Could we find alien life via its pollution?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Could humanity's first contact with an alien civilization come not through a radio greeting but through its smog? That is the premise behind the search for \"technosignatures\" - signs of technology visible across interstellar distances. About ten years ago, a colleague asked Gonzalo González Abad, an atmospheric scientist at the Harvard-Smithsonian Center for Astrophysics, how he would hunt for an advanced civilization light years away. He answered with CFCs, the refrigerant and aerosol gases that eroded Earth's ozone layer before being banned worldwide. Crucially, they persist for tens of thousands of years, and nothing in nature produces them. In a 2014 paper, González Abad and his co-authors calculated that the James Webb Space Telescope, operational since 2022, might detect CFCs at roughly 10 times terrestrial concentrations, with the best odds if the polluted planet orbits a small white dwarf star, which increases the chance of useful light reaching Earth. Telescopes read distant atmospheres through spectra, since chemicals absorb specific wavelengths of reflected light. Nitrogen dioxide is another candidate. Giada Arney of Nasa Goddard Space Flight Center co-authored a 2021 study noting that about 65% of Earth's NO2 comes from cars, ships, planes, power plants and other industrial sources. NO2 fades quickly, and lightning and wildfires also make it, but its rise and fall tracks industrial activity. During Covid-19 lockdowns, ground measurements showed NO2 plummeted by around 30% in some countries with strict rules - a change even alien astronomers watching us might have noticed. K2-18b shows what's becoming possible: in September, researchers used Webb to find methane and carbon dioxide there, plus tentative evidence of dimethyl sulfide, a compound that on Earth is produced mainly by life, though some industrial sources such as wood-pulping mills also emit it - Nikku Madhusudhan stresses the finding needs confirmation. Upcoming instruments, including the Extremely Large Telescope in Chile operational in 2028, Nasa's Luvoir in the 2030s, and the Habitable Worlds Observatory in the late 2030s or 2040s, will sharpen this work. Yet Andrew Siemion of the Seti Institute cautions that every proposed technosignature mirrors our own pollution, risking an anthropocentric bias; Seti increasingly hunts for plain anomalies in cosmic data instead. And as Arney hopes, truly intelligent civilizations may clean up quickly, leaving only fleeting traces for lucky observers to catch.",
+  "sentences": [
+    "Could humanity's first contact with an alien civilization come not through a radio greeting but through its smog?",
+    "That is the premise behind the search for \"technosignatures\" - signs of technology visible across interstellar distances.",
+    "About ten years ago, a colleague asked Gonzalo González Abad, an atmospheric scientist at the Harvard-Smithsonian Center for Astrophysics, how he would hunt for an advanced civilization light years away.",
+    "He answered with CFCs, the refrigerant and aerosol gases that eroded Earth's ozone layer before being banned worldwide.",
+    "Crucially, they persist for tens of thousands of years, and nothing in nature produces them.",
+    "In a 2014 paper, González Abad and his co-authors calculated that the James Webb Space Telescope, operational since 2022, might detect CFCs at roughly 10 times terrestrial concentrations, with the best odds if the polluted planet orbits a small white dwarf star, which increases the chance of useful light reaching Earth.",
+    "Telescopes read distant atmospheres through spectra, since chemicals absorb specific wavelengths of reflected light.",
+    "Nitrogen dioxide is another candidate.",
+    "Giada Arney of Nasa Goddard Space Flight Center co-authored a 2021 study noting that about 65% of Earth's NO2 comes from cars, ships, planes, power plants and other industrial sources.",
+    "NO2 fades quickly, and lightning and wildfires also make it, but its rise and fall tracks industrial activity.",
+    "During Covid-19 lockdowns, ground measurements showed NO2 plummeted by around 30% in some countries with strict rules - a change even alien astronomers watching us might have noticed.",
+    "K2-18b shows what's becoming possible: in September, researchers used Webb to find methane and carbon dioxide there, plus tentative evidence of dimethyl sulfide, a compound that on Earth is produced mainly by life, though some industrial sources such as wood-pulping mills also emit it - Nikku Madhusudhan stresses the finding needs confirmation.",
+    "Upcoming instruments, including the Extremely Large Telescope in Chile operational in 2028, Nasa's Luvoir in the 2030s, and the Habitable Worlds Observatory in the late 2030s or 2040s, will sharpen this work.",
+    "Yet Andrew Siemion of the Seti Institute cautions that every proposed technosignature mirrors our own pollution, risking an anthropocentric bias; Seti increasingly hunts for plain anomalies in cosmic data instead.",
+    "And as Arney hopes, truly intelligent civilizations may clean up quickly, leaving only fleeting traces for lucky observers to catch."
+  ],
+  "questions": [
+    {
+      "question": "Which gas, once used in fridges and spray cans, might scientists look for as a sign of alien pollution?",
+      "options": [
+        "CFCs",
+        "NO2",
+        "Oxygen",
+        "Water vapor"
+      ],
+      "answer": "CFCs"
+    },
+    {
+      "question": "Why could CFCs be useful signs of pollution from a distant alien civilization?",
+      "options": [
+        "They persist for a very long time and are not made by nature.",
+        "They are produced naturally by every planet's atmosphere.",
+        "They disappear quickly when industrial activity increases.",
+        "They are the main gases released by lightning and wildfires."
+      ],
+      "answer": "They persist for a very long time and are not made by nature."
+    },
+    {
+      "question": "Why does the search for pollution-based technosignatures risk an anthropocentric bias, according to the summary?",
+      "options": [
+        "It uses human pollution as a model for the kinds of signs intelligent civilizations might leave.",
+        "It assumes that alien civilizations cannot produce any chemicals in their atmospheres.",
+        "It focuses only on radio messages and ignores all evidence from planetary atmospheres.",
+        "It proves that intelligent civilizations always leave permanent pollution for observers to detect."
+      ],
+      "answer": "It uses human pollution as a model for the kinds of signs intelligent civilizations might leave."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231023-could-we-find-alien-life-via-their-pollution"
+}

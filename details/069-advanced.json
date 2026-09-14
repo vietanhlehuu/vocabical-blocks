@@ -1,0 +1,54 @@
+{
+  "title": "Google's AI is being manipulated. The search giant is quietly fighting back",
+  "introduction": null,
+  "language": "en",
+  "main_content": "After a BBC investigation showed how easily AI chatbots can be manipulated into spreading misinformation, Google has quietly tightened its policies — though it insists nothing fundamental has changed. The vulnerability lies in how tools like ChatGPT, Claude, and Google's AI Overviews work when they search the web: rather than weighing many sources, they often rely on a single web page or social media post. The reporter demonstrated this in February by publishing one blogpost claiming he was a world-champion competitive hot-dog eater; in about 20 minutes he had tricked ChatGPT and Google, and by the next day their AI systems were spreading his lie. His team also uncovered the same technique being used to wave away health concerns about medical supplements and to shape Google's AI answers about retirement finances. The stakes are enormous: more than a billion people use AI chatbots regularly, and 2.5 billion people see Google's AI Overviews each month. As SEO expert Harpreet Chatha points out, bad information can carry real costs, from economic harm to medical advice that could leave you sicker than before, or legal trouble if you follow guidance that isn't lawful where you live. Last week Google updated its spam policies to confirm that manipulating AI responses violates its rules, meaning offenders could be removed from or downranked in search results. Yet a spokesperson framed the edit as merely \"a clarification, not any change in approach,\" and the reporter's experiment — plus a similar stunt Ray pulled just this week — suggests the old tricks still land. There are signs of quiet countermeasures: suspected self-promoters seem to be dropped from AI answers, caveats and third-party review recommendations are appearing, and ChatGPT and Claude have begun mentioning their anti-spam efforts. None of the companies confirmed this; OpenAI and Anthropic declined to comment. Chatha remains skeptical, calling Google's effort whack-a-mole: as crackdowns bite, companies shift to subtler tactics like paying YouTube influencers — whose videos Google's AI now cites. For now, Ray argues, the best defense is remembering that AI confidently gives you one answer whether it's right or wrong.",
+  "sentences": [
+    "After a BBC investigation showed how easily AI chatbots can be manipulated into spreading misinformation, Google has quietly tightened its policies — though it insists nothing fundamental has changed.",
+    "The vulnerability lies in how tools like ChatGPT, Claude, and Google's AI Overviews work when they search the web: rather than weighing many sources, they often rely on a single web page or social media post.",
+    "The reporter demonstrated this in February by publishing one blogpost claiming he was a world-champion competitive hot-dog eater; in about 20 minutes he had tricked ChatGPT and Google, and by the next day their AI systems were spreading his lie.",
+    "His team also uncovered the same technique being used to wave away health concerns about medical supplements and to shape Google's AI answers about retirement finances.",
+    "The stakes are enormous: more than a billion people use AI chatbots regularly, and 2.5 billion people see Google's AI Overviews each month.",
+    "As SEO expert Harpreet Chatha points out, bad information can carry real costs, from economic harm to medical advice that could leave you sicker than before, or legal trouble if you follow guidance that isn't lawful where you live.",
+    "Last week Google updated its spam policies to confirm that manipulating AI responses violates its rules, meaning offenders could be removed from or downranked in search results.",
+    "Yet a spokesperson framed the edit as merely \"a clarification, not any change in approach,\" and the reporter's experiment — plus a similar stunt Ray pulled just this week — suggests the old tricks still land.",
+    "There are signs of quiet countermeasures: suspected self-promoters seem to be dropped from AI answers, caveats and third-party review recommendations are appearing, and ChatGPT and Claude have begun mentioning their anti-spam efforts.",
+    "None of the companies confirmed this; OpenAI and Anthropic declined to comment.",
+    "Chatha remains skeptical, calling Google's effort whack-a-mole: as crackdowns bite, companies shift to subtler tactics like paying YouTube influencers — whose videos Google's AI now cites.",
+    "For now, Ray argues, the best defense is remembering that AI confidently gives you one answer whether it's right or wrong."
+  ],
+  "questions": [
+    {
+      "question": "What did the reporter make ChatGPT and Google say about him?",
+      "options": [
+        "He was a world-champion competitive hot-dog eater.",
+        "He was a famous medical expert.",
+        "He was the owner of a large technology company.",
+        "He was a professional financial adviser."
+      ],
+      "answer": "He was a world-champion competitive hot-dog eater."
+    },
+    {
+      "question": "Why are AI chatbots easy targets when they search the web for answers?",
+      "options": [
+        "They often rely on information from just one web page or social media post.",
+        "They refuse to use any information from the internet.",
+        "They compare every answer with all books ever published.",
+        "They only accept information written by government officials."
+      ],
+      "answer": "They often rely on information from just one web page or social media post."
+    },
+    {
+      "question": "Which statement best captures the situation after Google updated its spam policies?",
+      "options": [
+        "Google banned all web-based AI answers, so manipulation is no longer possible.",
+        "Google clarified that manipulation violates its rules, but the old techniques may still work despite possible penalties.",
+        "Google admitted that its policy had completely changed and removed all penalties for rule-breakers.",
+        "Google confirmed that AI systems now weigh many independent sources before giving every answer."
+      ],
+      "answer": "Google clarified that manipulation violates its rules, but the old techniques may still work despite possible penalties."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260519-google-tackles-attempts-to-hack-its-ai-results"
+}

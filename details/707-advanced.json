@@ -1,0 +1,56 @@
+{
+  "title": "The Croatian village where the land became 'Swiss cheese'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The village holes began with an earthquake, but they surprised even the experts. On 29 December 2020, the strongest earthquake to hit Croatia in more than four decades — magnitude 6.4 — struck near Petrinja, killing seven people and destroying thousands of homes. Six days later, a giant hole opened in Nikola Borojević's orchard in Mečenčani. Within a month, almost 100 sinkholes pocked a 10 sq km area around Mečenčani and neighboring Borojovići, with new ones appearing every week — a number that baffled geologists, since earthquakes do sometimes trigger sinkholes, but hardly ever in such quantities. The explanation lies underground. The region sits at the edge of the Dinaric karst, where young, unusually porous limestone deposited in the Miocene period lies beneath 10-15m of soil, sand, and clay laid down after the Pannonian basin was cut off from the Mediterranean some 11 million years ago. Over time, water hollows caves into the rock; the clay cap masks the weakening surface until it abruptly collapses into the void. Croatian geologists concluded that the quake — preceded by a magnitude 5 foreshock and accompanied by ground shifts of more than 30cm — delivered what hydrogeologist Josip Terzić calls massive dynamic stress to land already in borderline balance. Bruno Tomljenović of Zagreb University adds that the shaking disrupted groundwater flow, possibly setting off further collapses, while George Veni, director of the National Cave and Karst Research Institute in New Mexico, points out that human activity contributes as well: a University of Zagreb report warns that local irrigation systems probably accelerated the process. Caveats abound. Scientists don't yet have enough data to connect earthquake strength or number to sinkhole appearance; predicting where holes will open relies mostly on historical records, and Veni frames Croatia as a warning for other quake-prone, sinkhole-prone regions. Researchers are now mapping vulnerable ground using electrical resistivity tomography and seismic refraction surveying, though seismologist Josip Stipčević cautions that seasonal changes to the water table, combined with ongoing aftershocks, could still bring new collapses. Filling the holes won't be simple — cement could pollute the nearby communal water source Pašino vrelo — so engineers plan to plug them with large boulders, then backfill with smaller stones and gravel. Even so, fixing Borojević's hole alone carries an estimated price tag of €200,000 (£172,000).",
+  "sentences": [
+    "The village holes began with an earthquake, but they surprised even the experts.",
+    "On 29 December 2020, the strongest earthquake to hit Croatia in more than four decades — magnitude 6.4 — struck near Petrinja, killing seven people and destroying thousands of homes.",
+    "Six days later, a giant hole opened in Nikola Borojević's orchard in Mečenčani.",
+    "Within a month, almost 100 sinkholes pocked a 10 sq km area around Mečenčani and neighboring Borojovići, with new ones appearing every week — a number that baffled geologists, since earthquakes do sometimes trigger sinkholes, but hardly ever in such quantities.",
+    "The explanation lies underground.",
+    "The region sits at the edge of the Dinaric karst, where young, unusually porous limestone deposited in the Miocene period lies beneath 10-15m of soil, sand, and clay laid down after the Pannonian basin was cut off from the Mediterranean some 11 million years ago.",
+    "Over time, water hollows caves into the rock; the clay cap masks the weakening surface until it abruptly collapses into the void.",
+    "Croatian geologists concluded that the quake — preceded by a magnitude 5 foreshock and accompanied by ground shifts of more than 30cm — delivered what hydrogeologist Josip Terzić calls massive dynamic stress to land already in borderline balance.",
+    "Bruno Tomljenović of Zagreb University adds that the shaking disrupted groundwater flow, possibly setting off further collapses, while George Veni, director of the National Cave and Karst Research Institute in New Mexico, points out that human activity contributes as well: a University of Zagreb report warns that local irrigation systems probably accelerated the process.",
+    "Caveats abound.",
+    "Scientists don't yet have enough data to connect earthquake strength or number to sinkhole appearance; predicting where holes will open relies mostly on historical records, and Veni frames Croatia as a warning for other quake-prone, sinkhole-prone regions.",
+    "Researchers are now mapping vulnerable ground using electrical resistivity tomography and seismic refraction surveying, though seismologist Josip Stipčević cautions that seasonal changes to the water table, combined with ongoing aftershocks, could still bring new collapses.",
+    "Filling the holes won't be simple — cement could pollute the nearby communal water source Pašino vrelo — so engineers plan to plug them with large boulders, then backfill with smaller stones and gravel.",
+    "Even so, fixing Borojević's hole alone carries an estimated price tag of €200,000 (£172,000)."
+  ],
+  "questions": [
+    {
+      "question": "How many sinkholes appeared in north-east Croatia in one month?",
+      "options": [
+        "Almost 100",
+        "About 10",
+        "Exactly 30",
+        "More than 1,000"
+      ],
+      "answer": "Almost 100"
+    },
+    {
+      "question": "Why did the ground in this area become likely to collapse into sinkholes?",
+      "options": [
+        "Water hollowed out caves in porous limestone, while the clay hid the weak spots.",
+        "The earthquake created a thick layer of hard rock under the villages.",
+        "Strong winds removed all the soil and clay from the surface.",
+        "Officials dug large underground tunnels before the earthquake."
+      ],
+      "answer": "Water hollowed out caves in porous limestone, while the clay hid the weak spots."
+    },
+    {
+      "question": "Which statement best captures why scientists still cannot reliably predict where future sinkholes will appear?",
+      "options": [
+        "They lack enough data linking earthquake features to sinkhole formation, and changing groundwater conditions may trigger new collapses.",
+        "They have proved that sinkholes only appear directly under houses after every earthquake.",
+        "They know the exact locations, but local officials have refused to share the information.",
+        "They have found that human irrigation completely prevents sinkholes from forming."
+      ],
+      "answer": "They lack enough data linking earthquake features to sinkhole formation, and changing groundwater conditions may trigger new collapses."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210702-how-an-earthquake-created-a-village-full-of-sinkholes"
+}

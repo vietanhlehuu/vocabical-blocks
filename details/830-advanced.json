@@ -1,0 +1,51 @@
+{
+  "title": "Dunbar's number: Why we can only maintain 150 relationships",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Robin Dunbar's famous theory holds that humans can genuinely maintain only about 150 relationships, a figure derived from primate research linking neocortex size to cohesive group size. Applying the principle to historical, anthropological, and psychological data, Dunbar found striking consistency around 150 across hunter-gatherer societies, offices, communes, factories, military organizations, 11th Century English villages, and even Christmas card lists; exceed it, and a network is unlikely to cohere for long. The social brain hypothesis nests further circles inside that number: five loved ones, then successive layers of 15, 50, 150, 500, and 1,500, though extroverts spread themselves more thinly while introverts concentrate on fewer, thicker contacts. The critique is substantial. Some researchers doubt any magic number exists; US network research clusters around 290, and non-normal distributions may inflate averages through super-connected, super-privileged outliers who outsource emotional labor. Methodologically, factors such as diet may also help shape primate brain size, and a British-Dutch team argues technology can stretch capacity, pointing to Jamaicans whose carefully cultivated contact lists exceed 150. Cristina Acedo Carmona's comparative work in northern Ghana and Oaxaca, Mexico shows trust circles vary with environment and history, suggesting brain-size explanations may be overly simplistic. Dunbar himself concedes the number may fit premodern societies or middle-income Western groups best, since supporting research is skewed toward Weird societies. His online findings mirror offline ones — even gaming worlds show the same layers — but generational differences complicate matters: 18- to 24-year-olds have much larger digital networks, and for those raised on the internet, digital relationships may be just as meaningful as face-to-face ones.",
+  "sentences": [
+    "Robin Dunbar's famous theory holds that humans can genuinely maintain only about 150 relationships, a figure derived from primate research linking neocortex size to cohesive group size.",
+    "Applying the principle to historical, anthropological, and psychological data, Dunbar found striking consistency around 150 across hunter-gatherer societies, offices, communes, factories, military organizations, 11th Century English villages, and even Christmas card lists; exceed it, and a network is unlikely to cohere for long.",
+    "The social brain hypothesis nests further circles inside that number: five loved ones, then successive layers of 15, 50, 150, 500, and 1,500, though extroverts spread themselves more thinly while introverts concentrate on fewer, thicker contacts.",
+    "The critique is substantial.",
+    "Some researchers doubt any magic number exists; US network research clusters around 290, and non-normal distributions may inflate averages through super-connected, super-privileged outliers who outsource emotional labor.",
+    "Methodologically, factors such as diet may also help shape primate brain size, and a British-Dutch team argues technology can stretch capacity, pointing to Jamaicans whose carefully cultivated contact lists exceed 150.",
+    "Cristina Acedo Carmona's comparative work in northern Ghana and Oaxaca, Mexico shows trust circles vary with environment and history, suggesting brain-size explanations may be overly simplistic.",
+    "Dunbar himself concedes the number may fit premodern societies or middle-income Western groups best, since supporting research is skewed toward Weird societies.",
+    "His online findings mirror offline ones — even gaming worlds show the same layers — but generational differences complicate matters: 18- to 24-year-olds have much larger digital networks, and for those raised on the internet, digital relationships may be just as meaningful as face-to-face ones."
+  ],
+  "questions": [
+    {
+      "question": "According to scientist Robin Dunbar, about how many relationships can a person really maintain?",
+      "options": [
+        "About 150",
+        "About 5",
+        "About 50",
+        "About 1,500"
+      ],
+      "answer": "About 150"
+    },
+    {
+      "question": "What relationship did Dunbar's team find between neocortex size and social group size in primates?",
+      "options": [
+        "Primates with a larger neocortex tended to live in larger social groups.",
+        "Primates with a larger neocortex tended to live in smaller social groups.",
+        "Neocortex size had no connection with social group size.",
+        "Only diet, not neocortex size, determined social group size."
+      ],
+      "answer": "Primates with a larger neocortex tended to live in larger social groups."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's qualification of Dunbar's theory?",
+      "options": [
+        "The 150 figure is a useful pattern, but not a universal law, because environment, technology, generation, and social context can change relationship capacity.",
+        "The 150 figure is a universal biological law that applies equally to every society and generation.",
+        "Online networks completely disprove Dunbar's theory because digital relationships never form meaningful layers.",
+        "Brain size alone fully explains social capacity, so differences in diet, history, and environment are irrelevant."
+      ],
+      "answer": "The 150 figure is a useful pattern, but not a universal law, because environment, technology, generation, and social context can change relationship capacity."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191001-dunbars-number-why-we-can-only-maintain-150-relationships"
+}

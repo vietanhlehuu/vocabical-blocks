@@ -1,0 +1,44 @@
+{
+  "title": "The far-reaching impacts of wildfire smoke – and how to protect yourself",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wildfire smoke has become one of the biggest threats to clean air, and it affects both body and mind. Almost everyone on Earth, 99% of us, breathes air that breaks World Health Organization limits. In the US, more than 25% of the population already lives with air the EPA labels unhealthy, and by 2050 the number of people breathing unhealthy air is expected to grow by more than half. Wildfire smoke drives much of this change. One study found smoke raised PM2.5 levels by up to five micrograms per cubic meter in the western US over ten years, undoing decades of progress. In 2023, Canada had a record wildfire season, and smoke drifted across the continent into American cities. The smoke is dangerous because its particles are toxic to immune cells in the lungs, four times more harmful than other kinds of pollution. Research also links dirty air to weaker school performance, obesity, type 2 diabetes, and even loss of smell. Still, scientists are careful here: poorer neighborhoods face other problems too, so the evidence is not simple. The people hit hardest are those least able to protect themselves. An estimated 716 million low-income people live with unsafe air, and minority communities face higher exposure. Solutions include cutting traffic fumes, cooking with cleaner fuels, using less fossil energy, and stopping wildfires before they start.",
+  "sentences": [
+    "Wildfire smoke has become one of the biggest threats to clean air, and it affects both body and mind.",
+    "Almost everyone on Earth, 99% of us, breathes air that breaks World Health Organization limits.",
+    "In the US, more than 25% of the population already lives with air the EPA labels unhealthy, and by 2050 the number of people breathing unhealthy air is expected to grow by more than half.",
+    "Wildfire smoke drives much of this change.",
+    "One study found smoke raised PM2.5 levels by up to five micrograms per cubic meter in the western US over ten years, undoing decades of progress.",
+    "In 2023, Canada had a record wildfire season, and smoke drifted across the continent into American cities.",
+    "The smoke is dangerous because its particles are toxic to immune cells in the lungs, four times more harmful than other kinds of pollution.",
+    "Research also links dirty air to weaker school performance, obesity, type 2 diabetes, and even loss of smell.",
+    "Still, scientists are careful here: poorer neighborhoods face other problems too, so the evidence is not simple.",
+    "The people hit hardest are those least able to protect themselves.",
+    "An estimated 716 million low-income people live with unsafe air, and minority communities face higher exposure.",
+    "Solutions include cutting traffic fumes, cooking with cleaner fuels, using less fossil energy, and stopping wildfires before they start."
+  ],
+  "questions": [
+    {
+      "question": "What part of the body can wildfire smoke hurt?",
+      "options": [
+        "The lungs",
+        "The bones",
+        "The teeth",
+        "The skin"
+      ],
+      "answer": "The lungs"
+    },
+    {
+      "question": "Why is wildfire smoke especially dangerous to the lungs, according to the summary?",
+      "options": [
+        "Its particles are toxic to immune cells in the lungs",
+        "It contains more oxygen than ordinary air",
+        "Its particles are harmless to immune cells in the lungs",
+        "It stays only near the wildfire and cannot travel far"
+      ],
+      "answer": "Its particles are toxic to immune cells in the lungs"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240213-unhealthy-air-how-pollution-changes-your-body-and-mind"
+}

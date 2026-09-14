@@ -1,0 +1,41 @@
+{
+  "title": "Would you want to stay in a space hotel?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Aurora Station is a planned space hotel from a company called Orion Span. The idea was announced last April at the Space 2.0 Conference in San Jose, California. Guests would fly 200 miles above the Earth for 12 days, at a price starting at $9.5m per person, and the company says the waiting list is booked nearly seven months ahead. Life would be similar to the International Space Station in some ways: four guests and two staff would sleep in sleeping bags and eat freeze-dried food, and everyone needs to pass a health check before launch. Guests could also grow food in micro-gravity experiments or use a virtual reality \"holodeck.\" Still, experts urge caution. Christian Laesser of the University of St Gallen says whether it will be built remains to be seen. Space tourism does exist: in 2001, Dennis Tito paid about $20m for a seven-day visit to the ISS. But the field is young, and companies like Virgin Galactic run years late, so waiting too long could mean aging out of a spot.",
+  "sentences": [
+    "Aurora Station is a planned space hotel from a company called Orion Span.",
+    "The idea was announced last April at the Space 2.0 Conference in San Jose, California.",
+    "Guests would fly 200 miles above the Earth for 12 days, at a price starting at $9.5m per person, and the company says the waiting list is booked nearly seven months ahead.",
+    "Life would be similar to the International Space Station in some ways: four guests and two staff would sleep in sleeping bags and eat freeze-dried food, and everyone needs to pass a health check before launch.",
+    "Guests could also grow food in micro-gravity experiments or use a virtual reality \"holodeck.\"",
+    "Still, experts urge caution.",
+    "Christian Laesser of the University of St Gallen says whether it will be built remains to be seen.",
+    "Space tourism does exist: in 2001, Dennis Tito paid about $20m for a seven-day visit to the ISS.",
+    "But the field is young, and companies like Virgin Galactic run years late, so waiting too long could mean aging out of a spot."
+  ],
+  "questions": [
+    {
+      "question": "What is the starting price for one person's 12-day trip to Aurora Station?",
+      "options": [
+        "$9.5m",
+        "$20m",
+        "$7.3m",
+        "$200m"
+      ],
+      "answer": "$9.5m"
+    },
+    {
+      "question": "Why might someone lose their place on the waiting list for Aurora Station?",
+      "options": [
+        "Because guests must grow food before launch.",
+        "Because delaying the trip could mean they become too old to take the place.",
+        "Because the hotel only stays above Earth for seven days.",
+        "Because Virgin Galactic has already stopped all space tourism."
+      ],
+      "answer": "Because delaying the trip could mean they become too old to take the place."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190306-would-you-want-to-stay-in-a-space-hotel"
+}

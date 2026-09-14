@@ -1,0 +1,44 @@
+{
+  "title": "How Liverpool's title win has completed a mysterious Fibonacci sequence",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Liverpool FC clinched their second Premier League title, mathematicians got excited along with the fans. Added to their 18 pre-Premier League championships, the win gave Liverpool 20 English titles, matching Manchester United's record. But something else caught attention. If you list the number of Premier League titles won by each champion club since the league began in 1992 — starting with the lowest — you get 1, 1, 2, 3, 5, 8, and 13. That is the famous Fibonacci sequence, where each number is the sum of the two before it. Indian poets and mathematicians knew the rule long before Leonardo of Pisa, known as Fibonacci, introduced it to Europe in 1202 through his book Liber Abaci; they used it to count possible poems made of short and long syllables. The sequence also hides the golden ratio, about 1.61803. Still, caution is needed here. Scientists should ask whether such patterns reveal a hidden process or are just accidents. Sometimes coincidences lead to real discoveries, like Alfred Wegener's continental drift theory from 1912. Other times they mislead, as when Johann Friedrich Meckel's recapitulation theory seemed confirmed by human embryos' gill-like slits, found in 1827, but was rejected by the 1870s. Without any plausible mechanism behind the football pattern, the answer is almost certainly that it means nothing — a spectacular but misleading coincidence.",
+  "sentences": [
+    "When Liverpool FC clinched their second Premier League title, mathematicians got excited along with the fans.",
+    "Added to their 18 pre-Premier League championships, the win gave Liverpool 20 English titles, matching Manchester United's record.",
+    "But something else caught attention.",
+    "If you list the number of Premier League titles won by each champion club since the league began in 1992 — starting with the lowest — you get 1, 1, 2, 3, 5, 8, and 13.",
+    "That is the famous Fibonacci sequence, where each number is the sum of the two before it.",
+    "Indian poets and mathematicians knew the rule long before Leonardo of Pisa, known as Fibonacci, introduced it to Europe in 1202 through his book Liber Abaci; they used it to count possible poems made of short and long syllables.",
+    "The sequence also hides the golden ratio, about 1.61803.",
+    "Still, caution is needed here.",
+    "Scientists should ask whether such patterns reveal a hidden process or are just accidents.",
+    "Sometimes coincidences lead to real discoveries, like Alfred Wegener's continental drift theory from 1912.",
+    "Other times they mislead, as when Johann Friedrich Meckel's recapitulation theory seemed confirmed by human embryos' gill-like slits, found in 1827, but was rejected by the 1870s.",
+    "Without any plausible mechanism behind the football pattern, the answer is almost certainly that it means nothing — a spectacular but misleading coincidence."
+  ],
+  "questions": [
+    {
+      "question": "What did Liverpool's second Premier League title give them?",
+      "options": [
+        "20 English championships, matching Manchester United's record",
+        "18 Premier League titles, beating Manchester United's record",
+        "13 English championships, matching the Fibonacci sequence",
+        "2 English championships in total, fewer than Manchester United"
+      ],
+      "answer": "20 English championships, matching Manchester United's record"
+    },
+    {
+      "question": "According to the summary, what had Indian poet-mathematicians used the Fibonacci rule to count?",
+      "options": [
+        "Possible poems made of short and long syllables",
+        "The number of English football championships",
+        "The positions of leaves on trees",
+        "The number of designs in art and architecture"
+      ],
+      "answer": "Possible poems made of short and long syllables"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250425-the-fibonacci-sequence-hidden-in-liverpool-fcs-premier-league-football-title"
+}

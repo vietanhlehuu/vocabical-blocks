@@ -1,0 +1,55 @@
+{
+  "title": "Apollo in 50 numbers: The cost",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Apollo program was never the beloved national crusade of popular memory. President John F Kennedy, who pledged to land a man on the Moon before the decade was out, admitted privately in 1962 that he wasn't that interested in space — he simply wanted to beat the Soviets and show that a country starting behind 'by a couple years' had passed them. Beating them cost around $25 billion, roughly $175 billion (£140 billion) in today's money. Nasa's budget peaked at some 5% of government spending in 1965; today it's a tenth of that, spread across the rockets, spacecraft, computers, ground control and the 400,000 or so people needed to land just 12 men on the Moon. The public, it turns out, didn't share that enthusiasm. Polling data compiled by Roger Launius of the National Air and Space Museum shows an even split on human trips to the Moon in June 1961; after the January 1967 Apollo 1 fire killed three astronauts, more than half opposed the flights, and broad support appeared only in the immediate aftermath of Apollo 11. Nine months later backing waned again, and by Apollo 17 almost 60% of Americans believed the country was spending too much on space — though by then budgets had already been cut and further lunar missions canceled. The money still bought remarkable things. Nasa commissioned its $100,000 spacesuits from the International Latex Corporation, a bra manufacturer, where seamstresses hand-stitched layered suits that made Rusty Schweickart independent of his spacecraft on a March 1969 spacewalk. The Grumman Corporation built the fragile two-stage lunar landers for $388 million, delayed until January 1968, with a single ascent engine that Flight Director Gerry Griffin called one of the program's few single-point failures. On Apollo 10, Tom Stafford and Gene Cernan took the lander within 47,000ft (14.2km) of the surface before a switch in the wrong position sent it spinning eight times in 15 seconds; engineers calculated that two seconds more would have meant a crash. Astronauts earned between $17,000 and $20,000 a year — the TV anchors covering the mission would have earned far more. Buzz Aldrin famously claimed $33.31 in travel expenses, from home to Houston by way of Florida, the Moon and Hawaii, and later made far more through endorsements ranging from insurance to porridge oats.",
+  "sentences": [
+    "The Apollo program was never the beloved national crusade of popular memory.",
+    "President John F Kennedy, who pledged to land a man on the Moon before the decade was out, admitted privately in 1962 that he wasn't that interested in space — he simply wanted to beat the Soviets and show that a country starting behind 'by a couple years' had passed them.",
+    "Beating them cost around $25 billion, roughly $175 billion (£140 billion) in today's money.",
+    "Nasa's budget peaked at some 5% of government spending in 1965; today it's a tenth of that, spread across the rockets, spacecraft, computers, ground control and the 400,000 or so people needed to land just 12 men on the Moon.",
+    "The public, it turns out, didn't share that enthusiasm.",
+    "Polling data compiled by Roger Launius of the National Air and Space Museum shows an even split on human trips to the Moon in June 1961; after the January 1967 Apollo 1 fire killed three astronauts, more than half opposed the flights, and broad support appeared only in the immediate aftermath of Apollo 11.",
+    "Nine months later backing waned again, and by Apollo 17 almost 60% of Americans believed the country was spending too much on space — though by then budgets had already been cut and further lunar missions canceled.",
+    "The money still bought remarkable things.",
+    "Nasa commissioned its $100,000 spacesuits from the International Latex Corporation, a bra manufacturer, where seamstresses hand-stitched layered suits that made Rusty Schweickart independent of his spacecraft on a March 1969 spacewalk.",
+    "The Grumman Corporation built the fragile two-stage lunar landers for $388 million, delayed until January 1968, with a single ascent engine that Flight Director Gerry Griffin called one of the program's few single-point failures.",
+    "On Apollo 10, Tom Stafford and Gene Cernan took the lander within 47,000ft (14.2km) of the surface before a switch in the wrong position sent it spinning eight times in 15 seconds; engineers calculated that two seconds more would have meant a crash.",
+    "Astronauts earned between $17,000 and $20,000 a year — the TV anchors covering the mission would have earned far more.",
+    "Buzz Aldrin famously claimed $33.31 in travel expenses, from home to Houston by way of Florida, the Moon and Hawaii, and later made far more through endorsements ranging from insurance to porridge oats."
+  ],
+  "questions": [
+    {
+      "question": "How much did the Apollo program cost?",
+      "options": [
+        "$25 billion",
+        "$2.5 billion",
+        "$175 billion",
+        "$388 million"
+      ],
+      "answer": "$25 billion"
+    },
+    {
+      "question": "Why did President Kennedy privately say he wanted to send a man to the Moon?",
+      "options": [
+        "To defeat the Soviet Union in the space race and prove America could overtake a country that had started ahead.",
+        "To reduce government spending by ending NASA funding before the decade was over.",
+        "To help astronauts earn more money than the television anchors covering the mission.",
+        "To make spacesuits faster by asking a bra manufacturer to produce them."
+      ],
+      "answer": "To defeat the Soviet Union in the space race and prove America could overtake a country that had started ahead."
+    },
+    {
+      "question": "Which statement best describes how American public support for the Apollo missions changed over time?",
+      "options": [
+        "Support shifted over time: it was divided in 1961, turned against the missions after Apollo 1, rose briefly after Apollo 11, and weakened again by Apollo 17.",
+        "Support remained high throughout: most Americans consistently believed that space spending was worthwhile from 1961 through Apollo 17.",
+        "Support began low in 1961 but became permanently strong after the Apollo 1 fire, even as later missions continued to be canceled.",
+        "Support rose steadily from Apollo 1 to Apollo 17 because NASA's share of government spending increased during that period."
+      ],
+      "answer": "Support shifted over time: it was divided in 1961, turned against the missions after Apollo 1, rose briefly after Apollo 11, and weakened again by Apollo 17."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190712-apollo-in-50-numbers-the-cost"
+}

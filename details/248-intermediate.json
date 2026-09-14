@@ -1,0 +1,41 @@
+{
+  "title": "Are breakfast cereals really good for us?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "More than half of Americans — 53% — eat breakfast cereal in a given week, and the boxes promise a healthy start to the day. The truth is more complicated. Fortified cereals can be a useful source of vitamins and minerals, especially for people with restricted diets. In the UK, almost 50% of girls aged 11 to 18 have low iron intakes, while 14% of US adults don't get enough iron. But nutrition professor Sarah Berry warns that many cereals are high in sugar, low in fiber, and have a high glycemic index, so they don't keep you full for long. She found that people whose blood sugar dips after a sugary breakfast eat their next meal about 30 minutes earlier and consume around 100 calories more. There's also concern that some cereals count as ultra-processed food, although not all experts agree — a 2024 Harvard study found ultra-processed breads, cereals, and yogurts did not raise cardiovascular risk, unlike sugary drinks and processed meats. Whole oats look like a strong choice: in a review of more than 470,000 people, those who ate the most oats had a 22% lower likelihood of developing type 2 diabetes. Berry's advice: choose cereals with less than five grams of sugar and more than three grams of fiber per serving, then add nuts, seeds, or yogurt for protein and healthy fats.",
+  "sentences": [
+    "More than half of Americans — 53% — eat breakfast cereal in a given week, and the boxes promise a healthy start to the day.",
+    "The truth is more complicated.",
+    "Fortified cereals can be a useful source of vitamins and minerals, especially for people with restricted diets.",
+    "In the UK, almost 50% of girls aged 11 to 18 have low iron intakes, while 14% of US adults don't get enough iron.",
+    "But nutrition professor Sarah Berry warns that many cereals are high in sugar, low in fiber, and have a high glycemic index, so they don't keep you full for long.",
+    "She found that people whose blood sugar dips after a sugary breakfast eat their next meal about 30 minutes earlier and consume around 100 calories more.",
+    "There's also concern that some cereals count as ultra-processed food, although not all experts agree — a 2024 Harvard study found ultra-processed breads, cereals, and yogurts did not raise cardiovascular risk, unlike sugary drinks and processed meats.",
+    "Whole oats look like a strong choice: in a review of more than 470,000 people, those who ate the most oats had a 22% lower likelihood of developing type 2 diabetes.",
+    "Berry's advice: choose cereals with less than five grams of sugar and more than three grams of fiber per serving, then add nuts, seeds, or yogurt for protein and healthy fats."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of people in the US eat breakfast cereal every week?",
+      "options": [
+        "53%",
+        "22%",
+        "30%",
+        "5%"
+      ],
+      "answer": "53%"
+    },
+    {
+      "question": "Why can fortified cereals be especially useful for people with restricted diets?",
+      "options": [
+        "They can provide vitamins and minerals that these people may not get enough of.",
+        "They always contain less sugar than other breakfast foods.",
+        "They keep everyone full until the next meal.",
+        "They remove the need to eat protein and healthy fats."
+      ],
+      "answer": "They can provide vitamins and minerals that these people may not get enough of."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250422-are-breakfast-cereals-really-good-for-us"
+}

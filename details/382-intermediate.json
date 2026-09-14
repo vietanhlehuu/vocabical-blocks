@@ -1,0 +1,41 @@
+{
+  "title": "Atmospheric Rivers: Inside the giant 'sky rivers' swelling with climate change",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Atmospheric rivers are long ribbons of water vapor in the sky that move over the ocean toward land. Each one can be hundreds of kilometers wide and carry 27 times as much water as the Mississippi River. When they reach a coast like California, they can bring torrential rain, floods, landslides, and heavy snow. Between autumn 2023 and spring 2024, 51 of these storms hit Washington, Oregon, and California — 13 more than the season before. Scientists with a project called Atmospheric River Reconnaissance fly hurricane hunter aircraft over the storms and drop instruments called dropsondes to measure temperature, wind, air pressure, and moisture. Satellites often cannot see the storms because they hide under clouds near the surface. The data goes to forecasting models and helps water managers decide when to empty reservoirs. Forecasts work best three to five days ahead, so researchers are working to improve longer-range ones. The storms are not only harmful: they end up to two-thirds of the West Coast's droughts and supply up to 50% of California's rain and snow.",
+  "sentences": [
+    "Atmospheric rivers are long ribbons of water vapor in the sky that move over the ocean toward land.",
+    "Each one can be hundreds of kilometers wide and carry 27 times as much water as the Mississippi River.",
+    "When they reach a coast like California, they can bring torrential rain, floods, landslides, and heavy snow.",
+    "Between autumn 2023 and spring 2024, 51 of these storms hit Washington, Oregon, and California — 13 more than the season before.",
+    "Scientists with a project called Atmospheric River Reconnaissance fly hurricane hunter aircraft over the storms and drop instruments called dropsondes to measure temperature, wind, air pressure, and moisture.",
+    "Satellites often cannot see the storms because they hide under clouds near the surface.",
+    "The data goes to forecasting models and helps water managers decide when to empty reservoirs.",
+    "Forecasts work best three to five days ahead, so researchers are working to improve longer-range ones.",
+    "The storms are not only harmful: they end up to two-thirds of the West Coast's droughts and supply up to 50% of California's rain and snow."
+  ],
+  "questions": [
+    {
+      "question": "What can atmospheric rivers bring when they reach land?",
+      "options": [
+        "Heavy rain or snow",
+        "Only warm, sunny weather",
+        "Dry air and strong heat",
+        "Small ocean waves"
+      ],
+      "answer": "Heavy rain or snow"
+    },
+    {
+      "question": "Why do scientists fly aircraft into atmospheric rivers and release dropsondes?",
+      "options": [
+        "To make the storms move toward the coast",
+        "To measure conditions that satellites may miss under clouds",
+        "To stop the storms from producing snow",
+        "To count how many rivers flow in the ocean"
+      ],
+      "answer": "To measure conditions that satellites may miss under clouds"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240509-how-to-forecast-the-next-atmospheric-river-storms"
+}

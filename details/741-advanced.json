@@ -1,0 +1,51 @@
+{
+  "title": "The 'megascale' structures that humans could one day build",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Megascale engineering — projects that would reshape the planet or build objects the size of worlds — has tempted mathematicians for as long as we've had mathematics, argues Anders Sandberg of Oxford's Future of Humanity Institute. In 1603, Jesuit priest Christoph Grienberger worked out that 24 linked gears attached to a treadmill could lift the entire Earth, albeit imperceptibly slowly, while leaving the practical details for others to work out. The habit descends from Archimedes' boast about levers, and every time physics revealed a universal law, someone scaled it up: Newton showed a cannon could in principle propel a satellite into orbit, an idea the New York Times ridiculed when applied to rockets in 1920, only to retract it in 1969 as Apollo 11 lifted off. The speculative catalogue runs from space elevators — barely possible on Earth, more practical on the Moon or Mars — to terraforming planets, Dyson spheres, lengthening the Sun's life, or moving stars between galaxies. None violate mathematics or physics. Earthbound blueprints have been stranger still: Sörgel's Atlantropa scheme would have dammed Gibraltar and the Dardanelles, dropping the Mediterranean 200m (656ft); Project Plowshare spent 1957-1977 exploring nuclear explosives for peaceful construction, though interest in mildly radioactive infrastructure never truly caught on. Geoengineering, by contrast, is now genuinely studied, appears possible, and may even become necessary — though solar-input control is definitely a risky idea. His key insight is about what succeeds: the projects that actually happened — Dutch land reclamation, Southeast Asian terracing, the Interstate Highway System, the internet — were piecemeal, resumable, and tolerant of partial failure, unlike brittle top-down visions. Grand utopias may be better left on paper, but they chart what the laws of nature permit, and we already inhabit megascale structures we barely notice, including a collider 27km (17 miles) around.",
+  "sentences": [
+    "Megascale engineering — projects that would reshape the planet or build objects the size of worlds — has tempted mathematicians for as long as we've had mathematics, argues Anders Sandberg of Oxford's Future of Humanity Institute.",
+    "In 1603, Jesuit priest Christoph Grienberger worked out that 24 linked gears attached to a treadmill could lift the entire Earth, albeit imperceptibly slowly, while leaving the practical details for others to work out.",
+    "The habit descends from Archimedes' boast about levers, and every time physics revealed a universal law, someone scaled it up: Newton showed a cannon could in principle propel a satellite into orbit, an idea the New York Times ridiculed when applied to rockets in 1920, only to retract it in 1969 as Apollo 11 lifted off.",
+    "The speculative catalogue runs from space elevators — barely possible on Earth, more practical on the Moon or Mars — to terraforming planets, Dyson spheres, lengthening the Sun's life, or moving stars between galaxies.",
+    "None violate mathematics or physics.",
+    "Earthbound blueprints have been stranger still: Sörgel's Atlantropa scheme would have dammed Gibraltar and the Dardanelles, dropping the Mediterranean 200m (656ft); Project Plowshare spent 1957-1977 exploring nuclear explosives for peaceful construction, though interest in mildly radioactive infrastructure never truly caught on.",
+    "Geoengineering, by contrast, is now genuinely studied, appears possible, and may even become necessary — though solar-input control is definitely a risky idea.",
+    "His key insight is about what succeeds: the projects that actually happened — Dutch land reclamation, Southeast Asian terracing, the Interstate Highway System, the internet — were piecemeal, resumable, and tolerant of partial failure, unlike brittle top-down visions.",
+    "Grand utopias may be better left on paper, but they chart what the laws of nature permit, and we already inhabit megascale structures we barely notice, including a collider 27km (17 miles) around."
+  ],
+  "questions": [
+    {
+      "question": "What did Christoph Grienberger's machine use to lift the Earth?",
+      "options": [
+        "Ropes and gears",
+        "A powerful cannon",
+        "A dam near Gibraltar",
+        "Solar collectors around the Sun"
+      ],
+      "answer": "Ropes and gears"
+    },
+    {
+      "question": "Why did The New York Times retract its criticism of rocket pioneers in 1969?",
+      "options": [
+        "A satellite failed to reach orbit.",
+        "Apollo 11 lifted off.",
+        "Newton published a new law of gravity.",
+        "The Mediterranean was lowered by 200m."
+      ],
+      "answer": "Apollo 11 lifted off."
+    },
+    {
+      "question": "According to the article's key insight, what best distinguishes megascale projects that actually succeed from brittle top-down visions?",
+      "options": [
+        "They depend on one complete plan that cannot change.",
+        "They aim only at projects that already seem easy.",
+        "They are piecemeal, resumable, and tolerant of partial failure.",
+        "They avoid using mathematics or universal laws."
+      ],
+      "answer": "They are piecemeal, resumable, and tolerant of partial failure."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210113-the-megascale-structures-that-humans-could-one-day-build"
+}

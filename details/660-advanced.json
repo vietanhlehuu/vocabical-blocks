@@ -1,0 +1,54 @@
+{
+  "title": "Why Nasa is exploring the deepest oceans on Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa's push toward other planets has led it somewhere unexpected: the bottom of Earth's own oceans. More than 80% of the ocean remains unexplored, and the agency believes the deep sea is the best stand-in for the ice-covered oceans thought to hide inside moons like Europa and Enceladus. The deepest region, the hadal zone, plunges 11km (6.8 miles) below the surface, and few vehicles can survive it. In 2014, Orpheus' predecessor Nereus imploded some 10km (6.2 miles) down in the Kermadec Trench, most likely crushed by pressure, leaving pieces rising from the deep that pushed the team to rethink how they explore. The new robot Orpheus, built with the Woods Hole Oceanographic Institution, is about the size of a quad bike, weighs roughly 550 pounds (250kg), and borrows visual navigation technology from the Perseverance Mars Rover to map terrain it can later recognize. The science case goes back to 1977, when a remotely operated vehicle dropped 8,000ft (2,440m) into the Pacific revealed thriving ecosystems around hydrothermal vents - animals living off chemicals from the sea floor rather than sunlight. Hadal creatures such as snailfish endure roughly 15,000 pounds per square inch thanks to piezolytes, enzymes that keep their proteins from being squeezed. That matters for Europa, whose salt-water ocean may run 40 to 100 miles deep and hold twice as much water as all of Earth's oceans combined. Since 2017, Nasa's Subsea program has run missions at vents near the Lō`ihi seamount and Gorda Ridge that resemble conditions predicted on those ocean worlds. Social scientist Zara Mirmalek even limited scientists to one communication per day to mimic space constraints, and they still met every research goal. Those lessons now flow into Viper, the rover Nasa planned to send in 2023 to hunt for water-ice near the Moon's south pole. And as Laura Lorenzoni points out, understanding these environments is also critical for keeping Earth's own oceans healthy.",
+  "sentences": [
+    "Nasa's push toward other planets has led it somewhere unexpected: the bottom of Earth's own oceans.",
+    "More than 80% of the ocean remains unexplored, and the agency believes the deep sea is the best stand-in for the ice-covered oceans thought to hide inside moons like Europa and Enceladus.",
+    "The deepest region, the hadal zone, plunges 11km (6.8 miles) below the surface, and few vehicles can survive it.",
+    "In 2014, Orpheus' predecessor Nereus imploded some 10km (6.2 miles) down in the Kermadec Trench, most likely crushed by pressure, leaving pieces rising from the deep that pushed the team to rethink how they explore.",
+    "The new robot Orpheus, built with the Woods Hole Oceanographic Institution, is about the size of a quad bike, weighs roughly 550 pounds (250kg), and borrows visual navigation technology from the Perseverance Mars Rover to map terrain it can later recognize.",
+    "The science case goes back to 1977, when a remotely operated vehicle dropped 8,000ft (2,440m) into the Pacific revealed thriving ecosystems around hydrothermal vents - animals living off chemicals from the sea floor rather than sunlight.",
+    "Hadal creatures such as snailfish endure roughly 15,000 pounds per square inch thanks to piezolytes, enzymes that keep their proteins from being squeezed.",
+    "That matters for Europa, whose salt-water ocean may run 40 to 100 miles deep and hold twice as much water as all of Earth's oceans combined.",
+    "Since 2017, Nasa's Subsea program has run missions at vents near the Lō`ihi seamount and Gorda Ridge that resemble conditions predicted on those ocean worlds.",
+    "Social scientist Zara Mirmalek even limited scientists to one communication per day to mimic space constraints, and they still met every research goal.",
+    "Those lessons now flow into Viper, the rover Nasa planned to send in 2023 to hunt for water-ice near the Moon's south pole.",
+    "And as Laura Lorenzoni points out, understanding these environments is also critical for keeping Earth's own oceans healthy."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of NASA's small deep-ocean robot?",
+      "options": [
+        "Orpheus",
+        "Nereus",
+        "Perseverance",
+        "Viper"
+      ],
+      "answer": "Orpheus"
+    },
+    {
+      "question": "Why is Earth's deep sea a useful practice ground for exploring Europa?",
+      "options": [
+        "Europa is thought to have a deep salt-water ocean.",
+        "Europa has no ocean and is covered only by rock.",
+        "Nereus successfully explored Europa in 2014.",
+        "The deep sea has the same temperature as Europa's surface."
+      ],
+      "answer": "Europa is thought to have a deep salt-water ocean."
+    },
+    {
+      "question": "What do Nereus's failure and Orpheus's design suggest about how NASA changed its deep-sea exploration strategy?",
+      "options": [
+        "Extreme pressure led NASA to rethink its approach and build a smaller robot that can map terrain.",
+        "Nereus proved that large robots are safest, so NASA made Orpheus much larger.",
+        "The failure showed that deep oceans cannot teach NASA anything about other worlds.",
+        "Orpheus was designed mainly to study sunlight because pressure is not a serious problem."
+      ],
+      "answer": "Extreme pressure led NASA to rethink its approach and build a smaller robot that can map terrain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220111-why-nasa-is-exploring-the-deepest-oceans-on-earth"
+}

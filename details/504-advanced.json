@@ -1,0 +1,51 @@
+{
+  "title": "How decades-old PCs run space missions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The technology keeping some of space exploration's most famous missions alive is anything but space age. Europe's first four Cluster satellites lasted just 39 seconds in June 1996 before the Ariane 5 rocket veered off course and exploded shortly after liftoff from the European spaceport in French Guiana, yet their replacements — Rumba, Salsa, Samba, and Tango — have celebrated 23 years in orbit against a design life of three years. Keeping them going meant improvising: after cracks and leaks ruined batteries that should have lasted five years, controllers power the satellites down before they enter Earth's shadow and reboot them in an automated sequence, twice a year, like a factory reset. Ground control poses its own problems, since the team runs emulators of obsolete operating systems on modern Linux servers, staffed partly by original engineers who will retire when the mission does. Similar improvisations abound elsewhere. Airbus engineers uploaded new algorithms in 2013 to run XMM-Newton's wearing reaction wheels more slowly, saving fuel and the mission; in September 2021, controllers fighting spinning and dying batteries rescued the Integral gamma ray observatory with only three hours of power remaining. At Mars, engineers pulled hard drives from a password-less Windows 98 PC with bolt cutters, then risked a cold reboot of Mars Express in 2018 using gyroscope-free code adapted from Rosetta — earning an extension until 2028. Nasa's Odyssey, at 95,000 orbits, remains the oldest spacecraft operating around another planet, and its manager jokes about a friendly longevity contest with Mars Express. All these missions will eventually end — except perhaps the twin Voyagers, launched in 1977 and controlled from the same beige JPL cubicle, which will carry their golden records on for millions of years.",
+  "sentences": [
+    "The technology keeping some of space exploration's most famous missions alive is anything but space age.",
+    "Europe's first four Cluster satellites lasted just 39 seconds in June 1996 before the Ariane 5 rocket veered off course and exploded shortly after liftoff from the European spaceport in French Guiana, yet their replacements — Rumba, Salsa, Samba, and Tango — have celebrated 23 years in orbit against a design life of three years.",
+    "Keeping them going meant improvising: after cracks and leaks ruined batteries that should have lasted five years, controllers power the satellites down before they enter Earth's shadow and reboot them in an automated sequence, twice a year, like a factory reset.",
+    "Ground control poses its own problems, since the team runs emulators of obsolete operating systems on modern Linux servers, staffed partly by original engineers who will retire when the mission does.",
+    "Similar improvisations abound elsewhere.",
+    "Airbus engineers uploaded new algorithms in 2013 to run XMM-Newton's wearing reaction wheels more slowly, saving fuel and the mission; in September 2021, controllers fighting spinning and dying batteries rescued the Integral gamma ray observatory with only three hours of power remaining.",
+    "At Mars, engineers pulled hard drives from a password-less Windows 98 PC with bolt cutters, then risked a cold reboot of Mars Express in 2018 using gyroscope-free code adapted from Rosetta — earning an extension until 2028.",
+    "Nasa's Odyssey, at 95,000 orbits, remains the oldest spacecraft operating around another planet, and its manager jokes about a friendly longevity contest with Mars Express.",
+    "All these missions will eventually end — except perhaps the twin Voyagers, launched in 1977 and controlled from the same beige JPL cubicle, which will carry their golden records on for millions of years."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the Cluster satellites' batteries?",
+      "options": [
+        "They stopped working.",
+        "They became stronger.",
+        "They were replaced every month.",
+        "They worked without problems."
+      ],
+      "answer": "They stopped working."
+    },
+    {
+      "question": "Why do controllers shut the Cluster satellites down and reboot them twice a year?",
+      "options": [
+        "Their batteries began to fail, and the satellites pass into Earth's shadow.",
+        "The satellites need new names whenever they enter sunlight.",
+        "Their rocket engines must be tested before every orbit.",
+        "The satellites can only communicate with Earth during winter."
+      ],
+      "answer": "Their batteries began to fail, and the satellites pass into Earth's shadow."
+    },
+    {
+      "question": "What best explains how some old space missions have continued operating far beyond their planned lifetimes?",
+      "options": [
+        "They combine improvised fixes, updated software or methods, and carefully managed old technology.",
+        "They were all designed from the beginning to operate forever without repairs.",
+        "They avoid using computers and depend only on direct signals from Earth.",
+        "They are regularly replaced by new spacecraft while keeping the same mission names."
+      ],
+      "answer": "They combine improvised fixes, updated software or methods, and carefully managed old technology."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230815-the-ancient-tech-keeping-space-missions-alive"
+}

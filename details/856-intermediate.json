@@ -1,0 +1,46 @@
+{
+  "title": "How air pollution is doing more than killing us",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Air pollution may be doing far more damage than we thought. Beyond causing health problems, new research links dirty air to weaker thinking, worse school results, mental health problems, and even higher crime. Sefi Roth of the London School of Economics studied students taking important exams. On the most polluted days, test scores dropped clearly. Eight to ten years later, those students were more likely to attend a lower-ranked university and earn less money. In 2018, Roth's team analyzed two years of crime data from more than 600 London electoral wards. More petty crimes happened on the most polluted days, in rich and poor areas alike. These studies show links, not proof of cause, but researchers see some evidence of a real effect. Even pollution levels the EPA calls \"good\" were linked to more crime. A separate MIT study covering more than 9,000 US cities found that air pollution predicted six major categories of crime. A study of 682 adolescents over 12 years found more delinquent behavior in areas with more PM2.5, particles 30 times smaller than a human hair. Researchers think pollution may raise anxiety and inflammation in the brain. A March 2019 study even connected polluted air to a higher risk of psychotic episodes in teenagers. Experts say checking daily air quality helps, and California's cleaner air has come with less crime, though scientists can't yet say if that's a coincidence.",
+  "sentences": [
+    "Air pollution may be doing far more damage than we thought.",
+    "Beyond causing health problems, new research links dirty air to weaker thinking, worse school results, mental health problems, and even higher crime.",
+    "Sefi Roth of the London School of Economics studied students taking important exams.",
+    "On the most polluted days, test scores dropped clearly.",
+    "Eight to ten years later, those students were more likely to attend a lower-ranked university and earn less money.",
+    "In 2018, Roth's team analyzed two years of crime data from more than 600 London electoral wards.",
+    "More petty crimes happened on the most polluted days, in rich and poor areas alike.",
+    "These studies show links, not proof of cause, but researchers see some evidence of a real effect.",
+    "Even pollution levels the EPA calls \"good\" were linked to more crime.",
+    "A separate MIT study covering more than 9,000 US cities found that air pollution predicted six major categories of crime.",
+    "A study of 682 adolescents over 12 years found more delinquent behavior in areas with more PM2.5, particles 30 times smaller than a human hair.",
+    "Researchers think pollution may raise anxiety and inflammation in the brain.",
+    "A March 2019 study even connected polluted air to a higher risk of psychotic episodes in teenagers.",
+    "Experts say checking daily air quality helps, and California's cleaner air has come with less crime, though scientists can't yet say if that's a coincidence."
+  ],
+  "questions": [
+    {
+      "question": "What happened to students who took tests on days with dirty air?",
+      "options": [
+        "They got higher scores than usual.",
+        "They got lower scores than usual.",
+        "They did not take the tests.",
+        "They immediately entered higher-ranked universities."
+      ],
+      "answer": "They got lower scores than usual."
+    },
+    {
+      "question": "What important limitation did researchers note about studies linking air pollution with crime?",
+      "options": [
+        "They proved that pollution always causes crime.",
+        "They found a link only in wealthy areas.",
+        "They showed links, but not proof that pollution causes crime.",
+        "They showed that pollution levels called good prevent crime."
+      ],
+      "answer": "They showed links, but not proof that pollution causes crime."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190415-how-air-pollution-is-doing-more-than-killing-us"
+}

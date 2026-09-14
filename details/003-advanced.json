@@ -1,0 +1,52 @@
+{
+  "title": "Robots are asking for tips. But who actually gets the money?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tipping used to be a transaction between grateful customers and underpaid humans; now machines are sticking out their digital palms too. The author encountered a 10% \"service fee\" on top of a $17 cocktail at The Tipsy Robot in Las Vegas, a tip prompt from a robot barista at Artly Coffee in New York, and even an unstaffed airport kiosk in Newark suggesting a gratuity on bottled water. Both companies insist their human staff pocket every tip, yet Holona Ochs, a political science professor at Lehigh University and co-author of Gratuity, has reason to believe some unscrupulous employers are quietly keeping robot tips. No legal standard establishes who owns them, and since the Trump administration made tip-related claims harder to pursue, workers often stay quiet out of fear of retribution. The stakes are real: US law lets employers pay tipped staff as little as $2.13 an hour against a $7.25 federal minimum wage — though only human workers are shielded from owners taking a cut. Not everyone sees malice. Abigail Smathers of Artly, which switched off tip prompts and raised wages after complaints, argues robots can fill gaps in a labor-short industry without displacing people, while hospitality researcher Katerina Berezina notes service fees may simply cover maintenance and updates; advocacy group One Fair Wage counters that robots merely prop up low wages. Michael Lynn, professor emeritus at Cornell, points out that almost none of our usual motives for tipping — rewarding service, altruism, social approval — apply to machines: in one study he cites, only about 11% would tip a robot bartender, though roughly 42% came around when the money went to human employees. He predicts robo-tipping stays wildly unpopular, and that norms formed from the bottom up will push businesses to abandon these expansions. Even he hedges: anybody who claims to predict the future, he admits, is lying.",
+  "sentences": [
+    "Tipping used to be a transaction between grateful customers and underpaid humans; now machines are sticking out their digital palms too.",
+    "The author encountered a 10% \"service fee\" on top of a $17 cocktail at The Tipsy Robot in Las Vegas, a tip prompt from a robot barista at Artly Coffee in New York, and even an unstaffed airport kiosk in Newark suggesting a gratuity on bottled water.",
+    "Both companies insist their human staff pocket every tip, yet Holona Ochs, a political science professor at Lehigh University and co-author of Gratuity, has reason to believe some unscrupulous employers are quietly keeping robot tips.",
+    "No legal standard establishes who owns them, and since the Trump administration made tip-related claims harder to pursue, workers often stay quiet out of fear of retribution.",
+    "The stakes are real: US law lets employers pay tipped staff as little as $2.13 an hour against a $7.25 federal minimum wage — though only human workers are shielded from owners taking a cut.",
+    "Not everyone sees malice.",
+    "Abigail Smathers of Artly, which switched off tip prompts and raised wages after complaints, argues robots can fill gaps in a labor-short industry without displacing people, while hospitality researcher Katerina Berezina notes service fees may simply cover maintenance and updates; advocacy group One Fair Wage counters that robots merely prop up low wages.",
+    "Michael Lynn, professor emeritus at Cornell, points out that almost none of our usual motives for tipping — rewarding service, altruism, social approval — apply to machines: in one study he cites, only about 11% would tip a robot bartender, though roughly 42% came around when the money went to human employees.",
+    "He predicts robo-tipping stays wildly unpopular, and that norms formed from the bottom up will push businesses to abandon these expansions.",
+    "Even he hedges: anybody who claims to predict the future, he admits, is lying."
+  ],
+  "questions": [
+    {
+      "question": "Where do robot arms make drinks?",
+      "options": [
+        "At The Tipsy Robot bar in Las Vegas",
+        "At a coffee shop in New York",
+        "At an airport in Newark",
+        "At a restaurant in Chicago"
+      ],
+      "answer": "At The Tipsy Robot bar in Las Vegas"
+    },
+    {
+      "question": "What did the study suggest about people's willingness to tip a robot bartender?",
+      "options": [
+        "About 11% would tip, but about 42% would do so when humans received the money.",
+        "About 42% would tip, but only 11% would do so when humans received the money.",
+        "Almost everyone would tip a robot if the drink cost $17.",
+        "People were equally likely to tip robots and human bartenders."
+      ],
+      "answer": "About 11% would tip, but about 42% would do so when humans received the money."
+    },
+    {
+      "question": "Why does the article suggest that robot tipping could create a serious problem for workers, even when companies say human staff receive every tip?",
+      "options": [
+        "No legal standard clearly assigns robot tips, while protections against owners taking tips apply only to human workers.",
+        "US law requires companies to give robot tips to machine manufacturers instead of workers.",
+        "Robot tips are unpopular because companies must pay every worker at least $17 an hour.",
+        "Human staff cannot receive robot tips because service fees are always used only for maintenance and updates."
+      ],
+      "answer": "No legal standard clearly assigns robot tips, while protections against owners taking tips apply only to human workers."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260818-do-you-have-to-tip-the-robots"
+}

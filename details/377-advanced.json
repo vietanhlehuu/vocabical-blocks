@@ -1,0 +1,50 @@
+{
+  "title": "The mysterious pairs of planets we still can't explain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Mark McCaughrean and Samuel Pearson pointed the James Webb Space Telescope at the Trapezium Cluster, a one-million-year-old star-forming region in the Orion Nebula roughly 1,500 light years away, they expected to study young stars. Instead they found 42 pairs — and one triple — of Jupiter-sized planets drifting free through space, unbound to any star. Dubbed Jupiter Mass Binary Objects, or Jumbos, they range from about half to 13 times the mass of Jupiter, with some pairs separated by as little as 2.8 billion miles, roughly the distance between Neptune and the Sun. \"These things shouldn't exist,\" says Simon Portegies Zwart of Leiden University, because neither leading theory quite fits. Ejected planets would rarely pair up after being flung from a star system, yet the objects seem too light to collapse straight out of a gas cloud the way stars do. Rosalba Perna's team proposes that planets aligned on the same side of a star could be ejected together during a close pass by another star; Jonathan Katz suggests cosmic rays could let low-density gas pockets collapse directly into Jumbos; and Peter Plavchan argues some may simply be higher-mass stars made to look planet-like because Orion's dust reddens their light — a possibility McCaughrean says his analysis largely rules out. Answers may come soon: McCaughrean and Pearson have already taken fresh JWST spectra, Luis Rodriguez is gathering radio data from the Very Long Baseline Array and the Very Long Array, and Nasa's Nancy Grace Roman Space Telescope, launching in 2027, may spot fainter examples still. As Pearson puts it, even if only two or three are real, something is missing from our understanding of how planets and stars form.",
+  "sentences": [
+    "When Mark McCaughrean and Samuel Pearson pointed the James Webb Space Telescope at the Trapezium Cluster, a one-million-year-old star-forming region in the Orion Nebula roughly 1,500 light years away, they expected to study young stars.",
+    "Instead they found 42 pairs — and one triple — of Jupiter-sized planets drifting free through space, unbound to any star.",
+    "Dubbed Jupiter Mass Binary Objects, or Jumbos, they range from about half to 13 times the mass of Jupiter, with some pairs separated by as little as 2.8 billion miles, roughly the distance between Neptune and the Sun.",
+    "\"These things shouldn't exist,\" says Simon Portegies Zwart of Leiden University, because neither leading theory quite fits.",
+    "Ejected planets would rarely pair up after being flung from a star system, yet the objects seem too light to collapse straight out of a gas cloud the way stars do.",
+    "Rosalba Perna's team proposes that planets aligned on the same side of a star could be ejected together during a close pass by another star; Jonathan Katz suggests cosmic rays could let low-density gas pockets collapse directly into Jumbos; and Peter Plavchan argues some may simply be higher-mass stars made to look planet-like because Orion's dust reddens their light — a possibility McCaughrean says his analysis largely rules out.",
+    "Answers may come soon: McCaughrean and Pearson have already taken fresh JWST spectra, Luis Rodriguez is gathering radio data from the Very Long Baseline Array and the Very Long Array, and Nasa's Nancy Grace Roman Space Telescope, launching in 2027, may spot fainter examples still.",
+    "As Pearson puts it, even if only two or three are real, something is missing from our understanding of how planets and stars form."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists find in the Orion Nebula?",
+      "options": [
+        "42 pairs of planets floating without stars",
+        "42 stars orbiting one large planet",
+        "One cloud containing three young stars",
+        "A group of planets orbiting the Sun"
+      ],
+      "answer": "42 pairs of planets floating without stars"
+    },
+    {
+      "question": "Why are astronomers confused by the Jumbos?",
+      "options": [
+        "They are too bright to be seen by the JWST.",
+        "Planets should form around stars, and ejected planets would rarely remain together.",
+        "The objects are all larger than the Sun.",
+        "Scientists have found no possible way for gas clouds to collapse."
+      ],
+      "answer": "Planets should form around stars, and ejected planets would rarely remain together."
+    },
+    {
+      "question": "Which statement best explains why the Jumbos challenge current ideas about how planets and stars form?",
+      "options": [
+        "Their colors prove that every Jumbo is actually a young star.",
+        "Their wide separations show that they must have formed in different galaxies.",
+        "Their apparent pairing is unlikely after ejection, while their low masses also make direct formation like stars difficult to explain.",
+        "Their discovery shows that planets can form only in the Orion Nebula."
+      ],
+      "answer": "Their apparent pairing is unlikely after ejection, while their low masses also make direct formation like stars difficult to explain."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240522-the-mystery-of-orions-free-floating-giant-twin-planets"
+}

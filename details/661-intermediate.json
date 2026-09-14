@@ -1,0 +1,44 @@
+{
+  "title": "The forgotten medieval habit of 'two sleeps'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For most of human history, people slept in two shifts, not one. They fell asleep around 21:00 to 23:00, woke up naturally near midnight, stayed awake for a couple of hours, and then slept again until morning. The historian Roger Ekirch discovered this while digging through old court records at the Public Record Office in London. In a deposition from 1699, nine-year-old Jane Rowth described waking from her \"first sleep\" as if it were completely ordinary. Ekirch went on to find hundreds of references to this pattern in diaries, medical texts, plays, ballads, and famous works like Chaucer's The Canterbury Tales. And it wasn't just England — records show it in France, Italy, Africa, Asia, Australia, South America, and the Middle East. Science backs him up: in the 1990s he read about a study by Thomas Wehr of the National Institute of Mental Health, where 15 men spent weeks with only 10 hours of daylight. Their sleep split into two halves, separated by one to three awake hours, and their melatonin levels shifted too. A 2015 study in Madagascar found a similar pattern among people living without electricity. So why did it end? Ekirch points to the Industrial Revolution: gas and then electric lighting let people stay up later, but they still had to rise early, so the second sleep got squeezed out. He stresses that modern sleep isn't worse — today we don't face cold, bugs, or danger in our beds.",
+  "sentences": [
+    "For most of human history, people slept in two shifts, not one.",
+    "They fell asleep around 21:00 to 23:00, woke up naturally near midnight, stayed awake for a couple of hours, and then slept again until morning.",
+    "The historian Roger Ekirch discovered this while digging through old court records at the Public Record Office in London.",
+    "In a deposition from 1699, nine-year-old Jane Rowth described waking from her \"first sleep\" as if it were completely ordinary.",
+    "Ekirch went on to find hundreds of references to this pattern in diaries, medical texts, plays, ballads, and famous works like Chaucer's The Canterbury Tales.",
+    "And it wasn't just England — records show it in France, Italy, Africa, Asia, Australia, South America, and the Middle East.",
+    "Science backs him up: in the 1990s he read about a study by Thomas Wehr of the National Institute of Mental Health, where 15 men spent weeks with only 10 hours of daylight.",
+    "Their sleep split into two halves, separated by one to three awake hours, and their melatonin levels shifted too.",
+    "A 2015 study in Madagascar found a similar pattern among people living without electricity.",
+    "So why did it end?",
+    "Ekirch points to the Industrial Revolution: gas and then electric lighting let people stay up later, but they still had to rise early, so the second sleep got squeezed out.",
+    "He stresses that modern sleep isn't worse — today we don't face cold, bugs, or danger in our beds."
+  ],
+  "questions": [
+    {
+      "question": "Where did Roger Ekirch find evidence of people's old two-part sleep habit?",
+      "options": [
+        "Old court papers from England",
+        "A modern hospital in London",
+        "Letters written by electric companies",
+        "A school textbook from France"
+      ],
+      "answer": "Old court papers from England"
+    },
+    {
+      "question": "According to Ekirch, why did the second sleep gradually disappear?",
+      "options": [
+        "New lighting let people stay up later while they still had to wake early",
+        "People began feeling tired because scientists changed their melatonin",
+        "People stopped waking at night because court records became less common",
+        "New beds made it uncomfortable for people to sleep until morning"
+      ],
+      "answer": "New lighting let people stay up later while they still had to wake early"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220107-the-lost-medieval-habit-of-biphasic-sleep"
+}

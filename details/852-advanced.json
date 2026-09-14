@@ -1,0 +1,56 @@
+{
+  "title": "The man who discovered umami",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For centuries, everyone from home kitchens to laboratories worked with a simple map of taste: sweet, salty, bitter, and sour. The man who redrew that map was Kikunae Ikeda, a Japanese chemist obsessed with dashi, a broth of seaweed and dried fish flakes whose warm, savory character he set out to explain at the molecular level. Through painstaking chemical separations, he isolated glutamate, an amino acid and a core building block of protein, and in a 1909 paper proposed that the sensation it produces belongs alongside the classic four as a basic taste. He named it umami, riffing on a Japanese word for delicious. His colleagues hardly applauded. The paper sat untranslated in Japanese until 2002, and umami behaved oddly compared with sweetness, since its intensity does not simply rise with higher levels of glutamate. Over the following decades, though, the evidence accumulated. Researchers identified two further umami triggers, inosinate in bonito flakes and guanylate in dried shiitake mushrooms, and showed that combining them is synergistic: a broth of both seaweed and bonito delivers far more umami than either alone. When skeptics suggested umami was merely a form of saltiness, nerve studies revealed the two signals travel separate channels. The decisive turn came roughly twenty years ago, when multiple research groups discovered dedicated receptors in taste buds tuned to glutamate and its partners — fitting, since amino acids are crucial for survival, and breast milk carries about as much glutamate as dashi. Ikeda himself partnered with a manufacturer to produce MSG under the name Aji-No-Moto, still sold today; despite recurring rumors that too much MSG causes headaches, the US Food and Drug Administration has found no evidence for such claims. The story leaves open questions. Some researchers believe we may have a sixth basic taste for fat, though so far there are only good candidates for fat receptors on the tongue, and by the time we can consciously taste fat, we tend not to like the flavor. And Japanese scientists have introduced the idea of kokumi, a sensation of thickness and mouthfulness beyond the five basic tastes — food writer Harold McGee, tasting kokumi preparations of tomato sauce and cheese-flavored potato chips at the 2008 Umami Summit in San Francisco, said the flavors seemed amplified and balanced, clinging to his mouth and lasting longer before fading away.",
+  "sentences": [
+    "For centuries, everyone from home kitchens to laboratories worked with a simple map of taste: sweet, salty, bitter, and sour.",
+    "The man who redrew that map was Kikunae Ikeda, a Japanese chemist obsessed with dashi, a broth of seaweed and dried fish flakes whose warm, savory character he set out to explain at the molecular level.",
+    "Through painstaking chemical separations, he isolated glutamate, an amino acid and a core building block of protein, and in a 1909 paper proposed that the sensation it produces belongs alongside the classic four as a basic taste.",
+    "He named it umami, riffing on a Japanese word for delicious.",
+    "His colleagues hardly applauded.",
+    "The paper sat untranslated in Japanese until 2002, and umami behaved oddly compared with sweetness, since its intensity does not simply rise with higher levels of glutamate.",
+    "Over the following decades, though, the evidence accumulated.",
+    "Researchers identified two further umami triggers, inosinate in bonito flakes and guanylate in dried shiitake mushrooms, and showed that combining them is synergistic: a broth of both seaweed and bonito delivers far more umami than either alone.",
+    "When skeptics suggested umami was merely a form of saltiness, nerve studies revealed the two signals travel separate channels.",
+    "The decisive turn came roughly twenty years ago, when multiple research groups discovered dedicated receptors in taste buds tuned to glutamate and its partners — fitting, since amino acids are crucial for survival, and breast milk carries about as much glutamate as dashi.",
+    "Ikeda himself partnered with a manufacturer to produce MSG under the name Aji-No-Moto, still sold today; despite recurring rumors that too much MSG causes headaches, the US Food and Drug Administration has found no evidence for such claims.",
+    "The story leaves open questions.",
+    "Some researchers believe we may have a sixth basic taste for fat, though so far there are only good candidates for fat receptors on the tongue, and by the time we can consciously taste fat, we tend not to like the flavor.",
+    "And Japanese scientists have introduced the idea of kokumi, a sensation of thickness and mouthfulness beyond the five basic tastes — food writer Harold McGee, tasting kokumi preparations of tomato sauce and cheese-flavored potato chips at the 2008 Umami Summit in San Francisco, said the flavors seemed amplified and balanced, clinging to his mouth and lasting longer before fading away."
+  ],
+  "questions": [
+    {
+      "question": "What did Ikeda call the new savory taste?",
+      "options": [
+        "umami",
+        "dashi",
+        "glutamate",
+        "Aji-No-Moto"
+      ],
+      "answer": "umami"
+    },
+    {
+      "question": "Why did researchers' discovery of special receptors in taste buds help confirm Ikeda's claim?",
+      "options": [
+        "They found receptors that detect amino acids.",
+        "They translated Ikeda's paper into English.",
+        "They showed that the molecules are stronger together.",
+        "They found that breast milk contains glutamate."
+      ],
+      "answer": "They found receptors that detect amino acids."
+    },
+    {
+      "question": "Which statement best summarizes the evidence that umami is distinct from saltiness and can become stronger through combination?",
+      "options": [
+        "Nerve studies found separate signals for umami and saltiness, while combining umami triggers produced a synergistic effect.",
+        "Umami is simply saltiness, and higher glutamate levels always make it stronger.",
+        "Only seaweed produces umami, so other ingredients cannot contribute to the taste.",
+        "The FDA confirmed that MSG causes headaches when umami triggers are combined."
+      ],
+      "answer": "Nerve studies found separate signals for umami and saltiness, while combining umami triggers produced a synergistic effect."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190503-the-mystery-taste-that-always-eluded-us"
+}

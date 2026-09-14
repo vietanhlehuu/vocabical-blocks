@@ -1,0 +1,54 @@
+{
+  "title": "Geoengineering: Goldilocks effect to cloud seeding",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cloud seeding joins a long line of geo-engineering proposals that carry an uncomfortable asymmetry: done right, the payoff is dramatic; done even slightly wrong, you worsen the very problem you set out to fix. The latest variant, studied by Yale climate scientist Trude Storelvmo and her co-workers, takes aim at cirrus clouds — the wispy ice clouds drifting through the upper troposphere at altitudes of roughly 5-15 kilometers. Unlike many cloud effects, which climate science struggles to pin down, cirrus is known with confidence to produce net warming: its ice crystals re-emit infrared radiation absorbed from the sun-warmed surface back toward the ground. Thin them out, the reasoning goes, and more heat escapes into space. The concept dates to 2009, when David Mitchell and William Finnegan of the Desert Research Institute in Nevada proposed seeding cirrus with bismuth tri-iodide, a compound that promotes ice formation on its surface and could be dispersed from aircraft. The trick is counterintuitive: adding particles that encourage ice crystal formation actually suppresses the spontaneous formation of numerous small crystals. A small number of large ones makes clouds more transparent (think of salad dressing: separated into large blobs it turns clearer than when shaken milky), while bigger crystals sink faster and shorten cloud lifetimes. Storelvmo's climate modeling shows the cooling could offset all warming since pre-industrial times — but only within a narrow \"Goldilocks\" window of seed concentration. Too few seeds change nothing; too many create thicker clouds that trap even more heat. And pinning down the window's precise boundaries demands information we don't yet have, such as how well bismuth tri-iodide actually nucleates ice and how quickly crystals settle. One consolation: cloud effects are transient, reversing within weeks if stopped. Even so, the researchers argue we should hold fire until we know more.",
+  "sentences": [
+    "Cloud seeding joins a long line of geo-engineering proposals that carry an uncomfortable asymmetry: done right, the payoff is dramatic; done even slightly wrong, you worsen the very problem you set out to fix.",
+    "The latest variant, studied by Yale climate scientist Trude Storelvmo and her co-workers, takes aim at cirrus clouds — the wispy ice clouds drifting through the upper troposphere at altitudes of roughly 5-15 kilometers.",
+    "Unlike many cloud effects, which climate science struggles to pin down, cirrus is known with confidence to produce net warming: its ice crystals re-emit infrared radiation absorbed from the sun-warmed surface back toward the ground.",
+    "Thin them out, the reasoning goes, and more heat escapes into space.",
+    "The concept dates to 2009, when David Mitchell and William Finnegan of the Desert Research Institute in Nevada proposed seeding cirrus with bismuth tri-iodide, a compound that promotes ice formation on its surface and could be dispersed from aircraft.",
+    "The trick is counterintuitive: adding particles that encourage ice crystal formation actually suppresses the spontaneous formation of numerous small crystals.",
+    "A small number of large ones makes clouds more transparent (think of salad dressing: separated into large blobs it turns clearer than when shaken milky), while bigger crystals sink faster and shorten cloud lifetimes.",
+    "Storelvmo's climate modeling shows the cooling could offset all warming since pre-industrial times — but only within a narrow \"Goldilocks\" window of seed concentration.",
+    "Too few seeds change nothing; too many create thicker clouds that trap even more heat.",
+    "And pinning down the window's precise boundaries demands information we don't yet have, such as how well bismuth tri-iodide actually nucleates ice and how quickly crystals settle.",
+    "One consolation: cloud effects are transient, reversing within weeks if stopped.",
+    "Even so, the researchers argue we should hold fire until we know more."
+  ],
+  "questions": [
+    {
+      "question": "What happens to cirrus clouds when the number of particles is exactly right?",
+      "options": [
+        "They become thinner, so more heat can escape into space.",
+        "They become thicker, so they hold less heat near the ground.",
+        "They disappear completely, so no heat remains in the atmosphere.",
+        "They move lower in the sky, so they warm the oceans."
+      ],
+      "answer": "They become thinner, so more heat can escape into space."
+    },
+    {
+      "question": "Why do researchers say that cirrus cloud seeding should not be tried yet?",
+      "options": [
+        "The correct seed concentration works only within a very narrow range, and key information is still missing.",
+        "Cirrus clouds are too low for aircraft to reach safely.",
+        "The method has already been shown to increase warming at every concentration.",
+        "Scientists have not yet found any particles that can form ice crystals."
+      ],
+      "answer": "The correct seed concentration works only within a very narrow range, and key information is still missing."
+    },
+    {
+      "question": "Which statement best captures both the promise and the central limitation of the proposed cirrus-seeding method?",
+      "options": [
+        "At the right concentration it could offset all warming since pre-industrial times, but a slight error could make warming worse and the precise effective range is not yet known.",
+        "It could cool the planet reliably because adding more particles always makes cirrus clouds thinner.",
+        "It offers only a small temporary cooling effect, but its safe concentration range is already precisely established.",
+        "It could stop warming permanently because the larger ice crystals remain in the clouds for many years."
+      ],
+      "answer": "At the right concentration it could offset all warming since pre-industrial times, but a slight error could make warming worse and the precise effective range is not yet known."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20130304-the-trouble-with-cloud-seeding"
+}

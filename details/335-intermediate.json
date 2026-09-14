@@ -1,0 +1,44 @@
+{
+  "title": "The Earth's deepest living organisms may hold clues to alien life on Mars",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mars may not be as dry as it looks. On 12 August 2024, US researchers reported evidence of a huge amount of liquid water deep in the planet's rocky crust. Nasa's Mars Insight Lander recorded more than 1,300 Marsquakes over four years. A team led by Vashan Wright of the University of California San Diego concluded that the seismic waves had passed through wet rock between 11.5 and 20km (7.1-12.4 miles) below the surface. Underground water raises a big question: could anything live down there? Earth offers a hint. For over 30 years, biologists have found microbes living deep underground, in darkness, cut off from the Sun. Instead of photosynthesis, they use chemosynthesis (getting energy from chemical reactions with rocks and water). These bacteria and archaea are among the oldest life forms on Earth, existing for over three billion years. Some animals, like nematode worms found in South African mines between 0.9 and 3.6km down, live there too. No direct evidence of Martian life exists yet, though plumes of methane in Mars' air are suggestive, since microbes often make that gas on Earth. Scientists urge caution: methane can also come from non-life sources.",
+  "sentences": [
+    "Mars may not be as dry as it looks.",
+    "On 12 August 2024, US researchers reported evidence of a huge amount of liquid water deep in the planet's rocky crust.",
+    "Nasa's Mars Insight Lander recorded more than 1,300 Marsquakes over four years.",
+    "A team led by Vashan Wright of the University of California San Diego concluded that the seismic waves had passed through wet rock between 11.5 and 20km (7.1-12.4 miles) below the surface.",
+    "Underground water raises a big question: could anything live down there?",
+    "Earth offers a hint.",
+    "For over 30 years, biologists have found microbes living deep underground, in darkness, cut off from the Sun.",
+    "Instead of photosynthesis, they use chemosynthesis (getting energy from chemical reactions with rocks and water).",
+    "These bacteria and archaea are among the oldest life forms on Earth, existing for over three billion years.",
+    "Some animals, like nematode worms found in South African mines between 0.9 and 3.6km down, live there too.",
+    "No direct evidence of Martian life exists yet, though plumes of methane in Mars' air are suggestive, since microbes often make that gas on Earth.",
+    "Scientists urge caution: methane can also come from non-life sources."
+  ],
+  "questions": [
+    {
+      "question": "What did the Mars Insight Lander listen for?",
+      "options": [
+        "Marsquakes",
+        "Strong winds",
+        "Signals from Earth",
+        "Sounds from living animals"
+      ],
+      "answer": "Marsquakes"
+    },
+    {
+      "question": "Why do scientists think methane plumes on Mars could be a clue to life, even though they do not prove that life exists there?",
+      "options": [
+        "Microbes often make methane on Earth, but methane can also come from non-life sources.",
+        "Marsquakes always create methane when their waves pass through wet rock.",
+        "Methane is the only gas that all living things on Earth need to survive.",
+        "The Mars Insight Lander found living bacteria inside Mars during its mission."
+      ],
+      "answer": "Microbes often make methane on Earth, but methane can also come from non-life sources."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240821-could-alien-life-survive-in-deep-lakes-below-mars-surface"
+}

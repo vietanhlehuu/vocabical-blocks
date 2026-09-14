@@ -1,0 +1,52 @@
+{
+  "title": "What happens when you stop taking weight-loss drugs?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "GLP-1 agonist drugs such as Novo Nordisk's Ozempic and Wegovy have transformed obesity treatment since the FDA approved Wegovy for chronic weight management in June 2021 — but stopping them almost always means the pounds come back. A landmark trial found participants lost an average of 15% of their body weight over 68 weeks versus 2% on placebo, and 2023 data from the Select trial showed semaglutide can cut heart attack and stroke risk by a fifth in patients with existing cardiovascular disease. In one trial, roughly 800 people lost nearly 11% of their starting weight in four months with injections plus diet, exercise, and counseling; those switched to placebo regained 7% within a year. After the Step 1 extension, patients regained two thirds of their prior loss within 12 months, and some cardiometabolic markers reverted too. Ulster University's Alex Miras estimates only about 10% of patients maintain all their weight loss, with regain concentrated in the first three to six months. One theory holds that appetite-related brain regions stay dysregulated, and GLP-1 drugs merely mask this; Martin Whyte of the University of Surrey adds that high drug doses might suppress natural GLP-1 secretion, leaving the body in a deficit that makes hunger return even harder. Regain also shifts body composition toward more fat and less muscle, though direct evidence remains lacking. Responses vary: nearly 14% of Step 1 participants never lost even 5% of their weight, and some benefits, like improved blood sugar control, can persist for up to three years after quitting. With 25,000 Americans signing up for Wegovy each week, scientists hope to identify which patients fare best — the European Sophia consortium, led from University College Dublin, is hunting for predictors. Planned trials will test higher doses followed by lower maintenance doses, and cheaper generics of Saxenda are expected later in 2024, which could make lifelong prescribing more affordable.",
+  "sentences": [
+    "GLP-1 agonist drugs such as Novo Nordisk's Ozempic and Wegovy have transformed obesity treatment since the FDA approved Wegovy for chronic weight management in June 2021 — but stopping them almost always means the pounds come back.",
+    "A landmark trial found participants lost an average of 15% of their body weight over 68 weeks versus 2% on placebo, and 2023 data from the Select trial showed semaglutide can cut heart attack and stroke risk by a fifth in patients with existing cardiovascular disease.",
+    "In one trial, roughly 800 people lost nearly 11% of their starting weight in four months with injections plus diet, exercise, and counseling; those switched to placebo regained 7% within a year.",
+    "After the Step 1 extension, patients regained two thirds of their prior loss within 12 months, and some cardiometabolic markers reverted too.",
+    "Ulster University's Alex Miras estimates only about 10% of patients maintain all their weight loss, with regain concentrated in the first three to six months.",
+    "One theory holds that appetite-related brain regions stay dysregulated, and GLP-1 drugs merely mask this; Martin Whyte of the University of Surrey adds that high drug doses might suppress natural GLP-1 secretion, leaving the body in a deficit that makes hunger return even harder.",
+    "Regain also shifts body composition toward more fat and less muscle, though direct evidence remains lacking.",
+    "Responses vary: nearly 14% of Step 1 participants never lost even 5% of their weight, and some benefits, like improved blood sugar control, can persist for up to three years after quitting.",
+    "With 25,000 Americans signing up for Wegovy each week, scientists hope to identify which patients fare best — the European Sophia consortium, led from University College Dublin, is hunting for predictors.",
+    "Planned trials will test higher doses followed by lower maintenance doses, and cheaper generics of Saxenda are expected later in 2024, which could make lifelong prescribing more affordable."
+  ],
+  "questions": [
+    {
+      "question": "What usually happens when people stop taking the weight-loss drugs?",
+      "options": [
+        "Most of the lost weight comes back quickly.",
+        "They lose another 15% of their weight.",
+        "Their obesity goes away forever.",
+        "The medicines become cheaper."
+      ],
+      "answer": "Most of the lost weight comes back quickly."
+    },
+    {
+      "question": "In the major 2021 trial, how did the average weight loss of patients taking semaglutide compare with that of people taking a placebo over 68 weeks?",
+      "options": [
+        "Semaglutide users lost 15% on average, while placebo users lost 2%.",
+        "Semaglutide users lost 2% on average, while placebo users lost 15%.",
+        "Both groups lost about 7% on average.",
+        "Both groups lost about 11% on average."
+      ],
+      "answer": "Semaglutide users lost 15% on average, while placebo users lost 2%."
+    },
+    {
+      "question": "Which statement best reflects the advanced summary's account of what may happen after patients stop GLP-1 weight-loss drugs?",
+      "options": [
+        "Most weight returns, although some benefits, such as better blood sugar control, may persist for up to three years.",
+        "All weight-loss effects disappear immediately, including improved blood sugar control.",
+        "Patients usually keep all their weight loss, but their heart risks return.",
+        "Stopping the drugs prevents weight regain by restoring the brain's appetite system."
+      ],
+      "answer": "Most weight returns, although some benefits, such as better blood sugar control, may persist for up to three years."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240521-what-happens-when-you-stop-taking-ozempic"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How much protein is too much?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people believe the more protein they eat, the better. Supermarket shelves are full of protein bars, shakes, and protein versions of everyday foods, and the global protein supplements market was valued at $22.43bn (£17.75bn) in 2021. But experts say most of us don't need any of it. Adults who aren't very active are advised to eat about 0.75g of protein per kilogram of body weight — around 55g a day for men and 45g for women, or two palm-sized portions of meat, fish, tofu, nuts, or pulses. Not eating enough protein can cause hair loss and muscle loss, but this is rare, mostly in people with eating disorders. Kevin Tipton, a sport professor at the University of Stirling, says there's no need for supplements because food provides everything. He calls protein bars \"candy bars with a bit of extra protein.\" Studies show mixed results for protein powder: a 2022 analysis found gains in lean body mass and lower body strength, but not in tests like handgrip, and supplements don't seem to help sore muscles. Some groups may benefit from extra protein, such as athletes and older people, who need more to keep their muscle as they age. Professor Graeme Close suggests older adults aim for around 1.2g per kilogram. Protein can also help with weight loss by keeping you full, though cutting out carbohydrates entirely may harm gut health.",
+  "sentences": [
+    "Many people believe the more protein they eat, the better.",
+    "Supermarket shelves are full of protein bars, shakes, and protein versions of everyday foods, and the global protein supplements market was valued at $22.43bn (£17.75bn) in 2021.",
+    "But experts say most of us don't need any of it.",
+    "Adults who aren't very active are advised to eat about 0.75g of protein per kilogram of body weight — around 55g a day for men and 45g for women, or two palm-sized portions of meat, fish, tofu, nuts, or pulses.",
+    "Not eating enough protein can cause hair loss and muscle loss, but this is rare, mostly in people with eating disorders.",
+    "Kevin Tipton, a sport professor at the University of Stirling, says there's no need for supplements because food provides everything.",
+    "He calls protein bars \"candy bars with a bit of extra protein.\"",
+    "Studies show mixed results for protein powder: a 2022 analysis found gains in lean body mass and lower body strength, but not in tests like handgrip, and supplements don't seem to help sore muscles.",
+    "Some groups may benefit from extra protein, such as athletes and older people, who need more to keep their muscle as they age.",
+    "Professor Graeme Close suggests older adults aim for around 1.2g per kilogram.",
+    "Protein can also help with weight loss by keeping you full, though cutting out carbohydrates entirely may harm gut health."
+  ],
+  "questions": [
+    {
+      "question": "Why does the body need protein?",
+      "options": [
+        "To grow and repair",
+        "To make people exercise more",
+        "To replace all carbohydrates",
+        "To prevent all illnesses"
+      ],
+      "answer": "To grow and repair"
+    },
+    {
+      "question": "According to the summary, in which group is not eating enough protein most common?",
+      "options": [
+        "People with eating disorders",
+        "All inactive adults",
+        "People who eat beans",
+        "Everyone who buys protein bars"
+      ],
+      "answer": "People with eating disorders"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180522-we-dont-need-nearly-as-much-protein-as-we-consume"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Can you tell when someone is lying?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Marty Tankleff was 17 when police found his mother stabbed to death and his father dying in the family's Long Island home. He seemed too calm, so they didn't believe his claims of innocence, and he spent 17 years in prison. Jeffrey Deskovic, 16, had the opposite problem: he seemed too upset when a classmate was found strangled, so detectives judged him guilty too. He served nearly 16 years. Both men were later cleared, and psychologist Maria Hartwig says they were victims of a widespread myth: that you can spot a liar by watching how they act. Research doesn't back this up. A 2003 review by Bella DePaulo covered 116 experiments testing 102 nonverbal cues, like gaze and posture, and none proved reliable. Another review had 24,483 observers judge 6,651 statements, and they chose correctly only about 54% of the time, barely above chance. Police critics said lab studies lacked real consequences, but Mann's ferry studies, where students played smugglers, showed deceivers can hide their nerves while innocent people look guilty under suspicion. So researchers now focus on verbal techniques. Teaching officers to hold back evidence longer during interviews lifted accuracy to about 85%, up from 55%. The UK adopted such science-based interviewing, yet the TSA still uses debunked behavioral cues, which drew 2,251 profiling complaints between 2015 and 2018.",
+  "sentences": [
+    "Marty Tankleff was 17 when police found his mother stabbed to death and his father dying in the family's Long Island home.",
+    "He seemed too calm, so they didn't believe his claims of innocence, and he spent 17 years in prison.",
+    "Jeffrey Deskovic, 16, had the opposite problem: he seemed too upset when a classmate was found strangled, so detectives judged him guilty too.",
+    "He served nearly 16 years.",
+    "Both men were later cleared, and psychologist Maria Hartwig says they were victims of a widespread myth: that you can spot a liar by watching how they act.",
+    "Research doesn't back this up.",
+    "A 2003 review by Bella DePaulo covered 116 experiments testing 102 nonverbal cues, like gaze and posture, and none proved reliable.",
+    "Another review had 24,483 observers judge 6,651 statements, and they chose correctly only about 54% of the time, barely above chance.",
+    "Police critics said lab studies lacked real consequences, but Mann's ferry studies, where students played smugglers, showed deceivers can hide their nerves while innocent people look guilty under suspicion.",
+    "So researchers now focus on verbal techniques.",
+    "Teaching officers to hold back evidence longer during interviews lifted accuracy to about 85%, up from 55%.",
+    "The UK adopted such science-based interviewing, yet the TSA still uses debunked behavioral cues, which drew 2,251 profiling complaints between 2015 and 2018."
+  ],
+  "questions": [
+    {
+      "question": "What did research show about spotting lies by looking at people?",
+      "options": [
+        "People can spot lies very accurately by watching behavior.",
+        "People are only a little better than chance at spotting lies.",
+        "Only trained police officers can spot lies by watching behavior.",
+        "People cannot spot any lies, even when they study what is said."
+      ],
+      "answer": "People are only a little better than chance at spotting lies."
+    },
+    {
+      "question": "What change in interview training raised officers' accuracy from about 55% to about 85%?",
+      "options": [
+        "They were taught to watch eye contact more carefully.",
+        "They were taught to withhold evidence longer during interviews.",
+        "They were taught to decide guilt before asking questions.",
+        "They were taught to rely on passengers' nervous movements."
+      ],
+      "answer": "They were taught to withhold evidence longer during interviews."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210401-how-to-tell-when-someone-is-lying"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "How water shortages are brewing wars",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Unprecedented dam building and water extraction on great rivers are leaving downstream countries thirstier and raising the risk of conflict, and Ali al-Sadr's story shows what that looks like on the ground. He protested in Basra after tainted water sent 120,000 people to the city's hospitals in the summer of 2018; when police opened fire on demonstrators, he left for Europe. As much as a quarter of the world's population faces severe water scarcity at least one month a year, scarcity touches roughly 40% of humanity, and UN and World Bank projections suggest drought could put up to 700 million people at risk of displacement by 2030. Peter Gleick's Water Conflict Chronology logs 925 conflicts stretching back to Hammurabi, categorized as trigger, weapon, or casualty of violence — most tied to agriculture, which consumes 70% of freshwater. The Tigris-Euphrates Basin shows how stress compounds: when Turkey began filling its Ilisu dam in June 2019 during a 50C (122F) heatwave, the flow into Iraq halved, and saltwater pushed up from the Persian Gulf as untreated sewage fouled Basra's canals. Yet the picture resists easy narratives. The WPS partnership's machine-learning tool flags around 2,000 hotspots with 86% accuracy but also reveals counterintuitive trends — before the pandemic, Oman drew hundreds of thousands of migrants each year despite worse drought than Iraq, because governance and infrastructure matter more than rainfall. Kurdistan weathered the same five-year drought that displaced one-and-a-half million Syrian farmers without comparable upheaval. Remedies range from fixing leaks (Iraq loses up to two-thirds of treated water) to desalination and wastewater recycling, which one assessment suggests could cut severe scarcity from 40% to 14%. Internationally, only 43 countries have joined the UN's Water Convention, while the $5 billion Great Ethiopian Renaissance Dam has Egypt and Sudan holding joint war exercises. In December 2020, fewer than 11% of households in Basra had clean drinking water.",
+  "sentences": [
+    "Unprecedented dam building and water extraction on great rivers are leaving downstream countries thirstier and raising the risk of conflict, and Ali al-Sadr's story shows what that looks like on the ground.",
+    "He protested in Basra after tainted water sent 120,000 people to the city's hospitals in the summer of 2018; when police opened fire on demonstrators, he left for Europe.",
+    "As much as a quarter of the world's population faces severe water scarcity at least one month a year, scarcity touches roughly 40% of humanity, and UN and World Bank projections suggest drought could put up to 700 million people at risk of displacement by 2030.",
+    "Peter Gleick's Water Conflict Chronology logs 925 conflicts stretching back to Hammurabi, categorized as trigger, weapon, or casualty of violence — most tied to agriculture, which consumes 70% of freshwater.",
+    "The Tigris-Euphrates Basin shows how stress compounds: when Turkey began filling its Ilisu dam in June 2019 during a 50C (122F) heatwave, the flow into Iraq halved, and saltwater pushed up from the Persian Gulf as untreated sewage fouled Basra's canals.",
+    "Yet the picture resists easy narratives.",
+    "The WPS partnership's machine-learning tool flags around 2,000 hotspots with 86% accuracy but also reveals counterintuitive trends — before the pandemic, Oman drew hundreds of thousands of migrants each year despite worse drought than Iraq, because governance and infrastructure matter more than rainfall.",
+    "Kurdistan weathered the same five-year drought that displaced one-and-a-half million Syrian farmers without comparable upheaval.",
+    "Remedies range from fixing leaks (Iraq loses up to two-thirds of treated water) to desalination and wastewater recycling, which one assessment suggests could cut severe scarcity from 40% to 14%.",
+    "Internationally, only 43 countries have joined the UN's Water Convention, while the $5 billion Great Ethiopian Renaissance Dam has Egypt and Sudan holding joint war exercises.",
+    "In December 2020, fewer than 11% of households in Basra had clean drinking water."
+  ],
+  "questions": [
+    {
+      "question": "What happened to 120,000 people in Basra in the summer of 2018?",
+      "options": [
+        "They went to hospitals because of bad water.",
+        "They moved to Europe because of a long drought.",
+        "They built a dam to save clean water.",
+        "They signed an agreement with nearby countries."
+      ],
+      "answer": "They went to hospitals because of bad water."
+    },
+    {
+      "question": "Why can dams and increased water use by upstream countries raise the risk of conflict with downstream countries?",
+      "options": [
+        "They leave less water for nations downstream, making tensions worse.",
+        "They make downstream nations receive too much water during every season.",
+        "They stop farming from using most of the world's freshwater.",
+        "They force all countries to join the UN's Water Convention."
+      ],
+      "answer": "They leave less water for nations downstream, making tensions worse."
+    },
+    {
+      "question": "What does Oman's experience, compared with Iraq's, suggest about the relationship between drought and displacement?",
+      "options": [
+        "Governance and infrastructure can shape displacement more than rainfall alone.",
+        "Worse drought always causes more displacement than any other factor.",
+        "Migration stops when a country experiences a five-year drought.",
+        "Rainfall has no connection at all to conflict or displacement."
+      ],
+      "answer": "Governance and infrastructure can shape displacement more than rainfall alone."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210816-how-water-shortages-are-brewing-wars"
+}

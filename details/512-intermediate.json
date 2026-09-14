@@ -1,0 +1,44 @@
+{
+  "title": "Why Barbie is being caked in Moon dust",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Barbie has played many roles over the years, including Astronaut Barbie in the 1960s — a doll that sent children on space adventures before Nasa's own astronauts walked on the Moon, and 13 years before Nasa accepted female astronauts. Now the doll is helping space science for real. Moon dust is a serious problem. Researcher Ian Wells of Washington State University calls it \"ubiquitous, abrasive and electrically charged\" — tiny particles that statically cling to spacesuits. On the Apollo missions, standard brushes failed to remove the dust, damaging the suits' seals, and breathing it in can badly injure the lungs; Wells compared it to \"breathing ground-up fibreglass\". His team's fix came from the Leidenfrost effect, the same physics that makes water droplets dance on a hot pan. Spraying a suit with liquid nitrogen knocks the dust loose. Since owning real Moon dust is illegal, they tested with ash from Mount St Helens instead. The study in Acta Astronautica reported 97% removal by mass in ambient conditions and 98.4% in a Moon-like vacuum. The team then dressed a Barbie named Rosie — after Rosie the Riveter — in a tailor-made suit, coated her in ash, and spun her 360 degrees like an astronaut in an airlock, achieving high removal with minimal damage. One question remains: removing the dust kicked into the air before astronauts take their suits off. Next steps include better simulating the Moon environment, and Wells hopes the method will one day be tested on the Moon itself.",
+  "sentences": [
+    "Barbie has played many roles over the years, including Astronaut Barbie in the 1960s — a doll that sent children on space adventures before Nasa's own astronauts walked on the Moon, and 13 years before Nasa accepted female astronauts.",
+    "Now the doll is helping space science for real.",
+    "Moon dust is a serious problem.",
+    "Researcher Ian Wells of Washington State University calls it \"ubiquitous, abrasive and electrically charged\" — tiny particles that statically cling to spacesuits.",
+    "On the Apollo missions, standard brushes failed to remove the dust, damaging the suits' seals, and breathing it in can badly injure the lungs; Wells compared it to \"breathing ground-up fibreglass\".",
+    "His team's fix came from the Leidenfrost effect, the same physics that makes water droplets dance on a hot pan.",
+    "Spraying a suit with liquid nitrogen knocks the dust loose.",
+    "Since owning real Moon dust is illegal, they tested with ash from Mount St Helens instead.",
+    "The study in Acta Astronautica reported 97% removal by mass in ambient conditions and 98.4% in a Moon-like vacuum.",
+    "The team then dressed a Barbie named Rosie — after Rosie the Riveter — in a tailor-made suit, coated her in ash, and spun her 360 degrees like an astronaut in an airlock, achieving high removal with minimal damage.",
+    "One question remains: removing the dust kicked into the air before astronauts take their suits off.",
+    "Next steps include better simulating the Moon environment, and Wells hopes the method will one day be tested on the Moon itself."
+  ],
+  "questions": [
+    {
+      "question": "What liquid did scientists spray on the suits to remove Moon dust?",
+      "options": [
+        "Liquid nitrogen",
+        "Hot water",
+        "A cleaning oil",
+        "Liquid oxygen"
+      ],
+      "answer": "Liquid nitrogen"
+    },
+    {
+      "question": "Why did the researchers use ash from Mount St Helens in their tests instead of real Moon dust?",
+      "options": [
+        "Because the ash was easier to see than Moon dust.",
+        "Because owning real Moon dust is illegal.",
+        "Because the ash was heavier than Moon dust.",
+        "Because the ash had exactly the same composition as Moon dust."
+      ],
+      "answer": "Because owning real Moon dust is illegal."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230721-barbies-surprising-role-in-moon-exploration"
+}

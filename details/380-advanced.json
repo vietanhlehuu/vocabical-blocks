@@ -1,0 +1,52 @@
+{
+  "title": "The mystery over why human brains have shrunk over time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The brains of modern humans are roughly 13% smaller than those of Homo sapiens who lived 100,000 years ago, and no one can say for certain why. Paleoanthropologist Ian Tattersall, who traced braincase volumes across ancient hominin species, argues the shrinkage began around the time humans developed \"symbolic information processing\" — thinking in abstractions made possible, he believes, by the spontaneous invention of language. A reorganized brain could do more with less, making large, energy-hungry brains unnecessary. Cognitive scientist Jeff Morgan Stibel admires the theory but says the fossil data don't support a decline that far back without reversals. His own 2023 study of 298 skulls spanning 50,000 years found brains shrinking for roughly 17,000 years, since the end of the last ice age, in step with warming climates; smaller brains may simply dissipate heat better. Jeremy DeSilva of Dartmouth College initially dated the decline to just 3,000 years ago, when complex societies let knowledge be shared — though he later revised the window to between 20,000 and 5,000 years ago. Eva Jablonka counters that hunter-gatherer societies that never became complex shrank too, and suggests poverty and malnutrition could have stunted developing brains; Marta Lahr similarly suggests nutrient deficiencies tied to agriculture could be at fault. A self-domestication theory — pet dogs and cats have brains 10-15% smaller than wild ancestors' — also has skeptics. The fossil record is too sparse to pin down when shrinking began, and whether smaller brains mean anything for intelligence is equally open. As Stibel puts it, we may offload cognition onto tools, so the species as a whole isn't necessarily getting less smart.",
+  "sentences": [
+    "The brains of modern humans are roughly 13% smaller than those of Homo sapiens who lived 100,000 years ago, and no one can say for certain why.",
+    "Paleoanthropologist Ian Tattersall, who traced braincase volumes across ancient hominin species, argues the shrinkage began around the time humans developed \"symbolic information processing\" — thinking in abstractions made possible, he believes, by the spontaneous invention of language.",
+    "A reorganized brain could do more with less, making large, energy-hungry brains unnecessary.",
+    "Cognitive scientist Jeff Morgan Stibel admires the theory but says the fossil data don't support a decline that far back without reversals.",
+    "His own 2023 study of 298 skulls spanning 50,000 years found brains shrinking for roughly 17,000 years, since the end of the last ice age, in step with warming climates; smaller brains may simply dissipate heat better.",
+    "Jeremy DeSilva of Dartmouth College initially dated the decline to just 3,000 years ago, when complex societies let knowledge be shared — though he later revised the window to between 20,000 and 5,000 years ago.",
+    "Eva Jablonka counters that hunter-gatherer societies that never became complex shrank too, and suggests poverty and malnutrition could have stunted developing brains; Marta Lahr similarly suggests nutrient deficiencies tied to agriculture could be at fault.",
+    "A self-domestication theory — pet dogs and cats have brains 10-15% smaller than wild ancestors' — also has skeptics.",
+    "The fossil record is too sparse to pin down when shrinking began, and whether smaller brains mean anything for intelligence is equally open.",
+    "As Stibel puts it, we may offload cognition onto tools, so the species as a whole isn't necessarily getting less smart."
+  ],
+  "questions": [
+    {
+      "question": "How are modern human brains different from brains 100,000 years ago?",
+      "options": [
+        "They are about 13% smaller.",
+        "They are about 13% larger.",
+        "They are about the same size.",
+        "They are too rare to compare."
+      ],
+      "answer": "They are about 13% smaller."
+    },
+    {
+      "question": "According to Ian Tattersall's idea, why could humans have developed smaller brains after inventing language?",
+      "options": [
+        "Abstract symbols let a better-organized brain do the same work with less energy.",
+        "Language made humans stop sharing information with one another.",
+        "Language caused the climate to become warmer and reduced brain size.",
+        "Abstract symbols gave humans more vitamins for brain growth."
+      ],
+      "answer": "Abstract symbols let a better-organized brain do the same work with less energy."
+    },
+    {
+      "question": "What does Stibel's suggestion about tools imply about the relationship between smaller brains and human intelligence?",
+      "options": [
+        "Smaller brains do not necessarily mean that humans as a species are becoming less intelligent.",
+        "Smaller brains prove that humans as a species are becoming less intelligent.",
+        "Tools have made human intelligence unnecessary in every situation.",
+        "Tools caused all human brains to become smaller at exactly the same time."
+      ],
+      "answer": "Smaller brains do not necessarily mean that humans as a species are becoming less intelligent."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240517-the-human-brain-has-been-shrinking-and-no-one-quite-knows-why"
+}

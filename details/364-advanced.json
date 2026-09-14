@@ -1,0 +1,51 @@
+{
+  "title": "Beyond the aurorae: How solar flares spill out across the Solar System",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In May 2024, one of the strongest geomagnetic storms in two decades pushed aurorae far from their usual ranges, with sightings reported as far south as London and Ohio. The Sun is at or near solar maximum, the peak of its roughly 11-year cycle, and this cycle, number 25, has outperformed forecasts: Noaa predicted an average of 124 sunspots a day for May, but the actual figure averaged 170, with one day exceeding 240. The effects reach across the Solar System. Mercury's surface glows with X-rays under the solar wind, Venus produces auroras in its ionosphere, and at Mars, Nasa's Maven spacecraft recorded its strongest activity ever between 14 and 20 May, including an X8.7 flare and an even larger X12 flare. Images from Nasa's Curiosity Rover came back speckled with streaks and dots where charged particles struck the camera's sensors, ultraviolet aurorae engulfed the planet, and the upper atmosphere expanded by dozens of kilometers, adding drag, while increased radiation degraded solar panels more than a third of a year would typically cause. Even at Jupiter, Saturn, Uranus, and Neptune, aurorae draw partly on the Sun's particles, though storms tend to dissipate as they travel outward. Meanwhile, BepiColombo and Mars Express logged spikes in memory errors, and the day after the coronal mass ejection, Solar Orbiter's magnetometers saw large magnetic swings as a huge plasma bubble swept past at 1,400km/s (870 miles/s). Researchers like Steph Yardley are also probing \"slow solar wind\", which flows below about 500km/s (310 miles/s); her team's work suggests it is produced when closed magnetic loops over active regions occasionally snap. As Jim Wild notes, Earth's technology gives space weather an extra dimension here — and protecting future astronauts on a six-month flight to Mars is an interplanetary problem we still need to solve.",
+  "sentences": [
+    "In May 2024, one of the strongest geomagnetic storms in two decades pushed aurorae far from their usual ranges, with sightings reported as far south as London and Ohio.",
+    "The Sun is at or near solar maximum, the peak of its roughly 11-year cycle, and this cycle, number 25, has outperformed forecasts: Noaa predicted an average of 124 sunspots a day for May, but the actual figure averaged 170, with one day exceeding 240.",
+    "The effects reach across the Solar System.",
+    "Mercury's surface glows with X-rays under the solar wind, Venus produces auroras in its ionosphere, and at Mars, Nasa's Maven spacecraft recorded its strongest activity ever between 14 and 20 May, including an X8.7 flare and an even larger X12 flare.",
+    "Images from Nasa's Curiosity Rover came back speckled with streaks and dots where charged particles struck the camera's sensors, ultraviolet aurorae engulfed the planet, and the upper atmosphere expanded by dozens of kilometers, adding drag, while increased radiation degraded solar panels more than a third of a year would typically cause.",
+    "Even at Jupiter, Saturn, Uranus, and Neptune, aurorae draw partly on the Sun's particles, though storms tend to dissipate as they travel outward.",
+    "Meanwhile, BepiColombo and Mars Express logged spikes in memory errors, and the day after the coronal mass ejection, Solar Orbiter's magnetometers saw large magnetic swings as a huge plasma bubble swept past at 1,400km/s (870 miles/s).",
+    "Researchers like Steph Yardley are also probing \"slow solar wind\", which flows below about 500km/s (310 miles/s); her team's work suggests it is produced when closed magnetic loops over active regions occasionally snap.",
+    "As Jim Wild notes, Earth's technology gives space weather an extra dimension here — and protecting future astronauts on a six-month flight to Mars is an interplanetary problem we still need to solve."
+  ],
+  "questions": [
+    {
+      "question": "What made the whole sky glow on Mars?",
+      "options": [
+        "Particles from a solar storm",
+        "Light from Earth's aurorae",
+        "Heat from Mars's surface",
+        "Signals from a spacecraft"
+      ],
+      "answer": "Particles from a solar storm"
+    },
+    {
+      "question": "Why may scientists see more solar storms in the next couple of years?",
+      "options": [
+        "The Sun is reaching the busiest point of its 11-year cycle",
+        "Mars is moving closer to Earth each year",
+        "Spacecraft are creating new storms near the Sun",
+        "London and Ohio are becoming more active solar regions"
+      ],
+      "answer": "The Sun is reaching the busiest point of its 11-year cycle"
+    },
+    {
+      "question": "What does the difference between NOAA's forecast of 124 sunspots a day for May and the actual average of 170 suggest about solar cycle 25?",
+      "options": [
+        "Solar activity in cycle 25 was stronger than forecast",
+        "Solar activity in cycle 25 was weaker than forecast",
+        "The Sun had already completed its 11-year cycle",
+        "NOAA measured activity only on the quietest days"
+      ],
+      "answer": "Solar activity in cycle 25 was stronger than forecast"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240702-beyond-the-northern-lights-how-solar-flares-spill-out-across-the-solar-system"
+}

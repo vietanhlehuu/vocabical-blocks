@@ -1,0 +1,43 @@
+{
+  "title": "Will Texas become too hot for humans?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Texas is going through a dangerous heatwave. This June, temperatures peaked at 119F (48C), breaking many records across the state, and millions of people received excessive heat warnings. The main cause is a \"heat dome\", a ridge of high pressure that traps hot ocean air like a lid. Warm water in the Gulf of Mexico and the summer solstice added to the problem, according to Texas State Climatologist John Nielsen-Gammon. Climate change is also making extreme heat more frequent and more intense. Extreme heat is currently the deadliest natural hazard in the US. The Texas Tribune found that more than 275 people died from heat-related illness in Texas in 2022, a two-decade high. Young children, adults over 65, sick people, and those who cannot afford air conditioning are most at risk. Austin now has 53 more risky heat days per year than in 1970. Experts say infrastructure upgrades could help, but they cost money — improving wind and solar resources is estimated at US$66.5 billion by 2030. Some scientists warn that if the heat gets worse, many Americans may eventually move to cooler places.",
+  "sentences": [
+    "Texas is going through a dangerous heatwave.",
+    "This June, temperatures peaked at 119F (48C), breaking many records across the state, and millions of people received excessive heat warnings.",
+    "The main cause is a \"heat dome\", a ridge of high pressure that traps hot ocean air like a lid.",
+    "Warm water in the Gulf of Mexico and the summer solstice added to the problem, according to Texas State Climatologist John Nielsen-Gammon.",
+    "Climate change is also making extreme heat more frequent and more intense.",
+    "Extreme heat is currently the deadliest natural hazard in the US.",
+    "The Texas Tribune found that more than 275 people died from heat-related illness in Texas in 2022, a two-decade high.",
+    "Young children, adults over 65, sick people, and those who cannot afford air conditioning are most at risk.",
+    "Austin now has 53 more risky heat days per year than in 1970.",
+    "Experts say infrastructure upgrades could help, but they cost money — improving wind and solar resources is estimated at US$66.5 billion by 2030.",
+    "Some scientists warn that if the heat gets worse, many Americans may eventually move to cooler places."
+  ],
+  "questions": [
+    {
+      "question": "Why are poor people in Texas in greater danger during extreme heat?",
+      "options": [
+        "They cannot afford air conditioning.",
+        "They live near the Gulf of Mexico.",
+        "They work outdoors every day.",
+        "They receive more heat warnings."
+      ],
+      "answer": "They cannot afford air conditioning."
+    },
+    {
+      "question": "According to the summary, which combination of factors added to Texas's dangerous heatwave?",
+      "options": [
+        "A heat dome, warm Gulf water, and the summer solstice.",
+        "A cold front, dry soil, and a short winter.",
+        "Heavy rain, strong ocean winds, and an early spring.",
+        "Cloudy skies, cool Gulf water, and a late autumn."
+      ],
+      "answer": "A heat dome, warm Gulf water, and the summer solstice."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230630-will-texas-become-too-hot-for-humans"
+}

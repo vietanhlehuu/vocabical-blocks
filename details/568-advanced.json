@@ -1,0 +1,61 @@
+{
+  "title": "The unknown giants of the deep oceans",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We have explored astonishingly little of the ocean. Oceanographer Edith Widder estimates that if the oceans were Manhattan island, we would have covered perhaps one block — at first-floor level. The oceans make up roughly 99.5% of the planet's habitats by volume, and up to two million species may live in them, yet fewer than 250,000 are known to science, according to the World Register of Marine Species. That leaves about 1.75 million to find. Scientists estimate what remains through statistics. Tammy Horton of the National Oceanography Centre in Southampton describes revisiting a patch of water again and again and plotting new finds as a curve — a technique called rarefaction. With sharks the curve reaches an asymptote, since bigger things get found first. But with deep-sea sediment samples it never does. Large surprises keep surfacing: in 2021, a 1.4m-long (4.6ft), 25kg (55lb) slickhead from Suruga Bay near Honshū, Japan was named \"Yokozuna\" after sumo's top rank, at depths of around 2,500m (8,250ft). Widder argues we've been looking the wrong way. She built a device with a red-light filter imitated from the stoplight fish, because most deep-sea animals see only blue, plus the pinwheel display of the eyeless Atolla jellyfish — a burglar alarm luring a bigger predator against whatever attacked it. Set beside a brine pool, it worked: she ran only the red light for four hours, then turned on the pinwheel display; 86 seconds later it recorded a squid over 6ft (2m) long, so new it couldn't be placed in any known family. Her next device, the Medusa, drifting on a 750m-long (2,475ft) line, filmed giant squid five times — the first footage of them in their natural habitat. Because dead giant squid float, thanks to ammonia in their tissues, Widder asks how we would even know about animals that sink. The search has turned urgent. In 2021, Nauru set a two-year deadline — July 2023 — for the International Seabed Authority to finalize environmental rules for deep-sea mining; talks stalled in August 2022, so mining could theoretically begin without regulation. A 2022 expedition in the Clarion-Clipperton Zone, which stretches to 5,500m (18,150ft), found 55 species and suspected at least 39 were new. A 1989 simulation showed seafloor ecosystems still unrecovered 26 years later — possibly an irreversible loss of ecosystem functions. \"We are actually destroying the oceans before we know what's in them,\" Widder says.",
+  "sentences": [
+    "We have explored astonishingly little of the ocean.",
+    "Oceanographer Edith Widder estimates that if the oceans were Manhattan island, we would have covered perhaps one block — at first-floor level.",
+    "The oceans make up roughly 99.5% of the planet's habitats by volume, and up to two million species may live in them, yet fewer than 250,000 are known to science, according to the World Register of Marine Species.",
+    "That leaves about 1.75 million to find.",
+    "Scientists estimate what remains through statistics.",
+    "Tammy Horton of the National Oceanography Centre in Southampton describes revisiting a patch of water again and again and plotting new finds as a curve — a technique called rarefaction.",
+    "With sharks the curve reaches an asymptote, since bigger things get found first.",
+    "But with deep-sea sediment samples it never does.",
+    "Large surprises keep surfacing: in 2021, a 1.4m-long (4.6ft), 25kg (55lb) slickhead from Suruga Bay near Honshū, Japan was named \"Yokozuna\" after sumo's top rank, at depths of around 2,500m (8,250ft).",
+    "Widder argues we've been looking the wrong way.",
+    "She built a device with a red-light filter imitated from the stoplight fish, because most deep-sea animals see only blue, plus the pinwheel display of the eyeless Atolla jellyfish — a burglar alarm luring a bigger predator against whatever attacked it.",
+    "Set beside a brine pool, it worked: she ran only the red light for four hours, then turned on the pinwheel display; 86 seconds later it recorded a squid over 6ft (2m) long, so new it couldn't be placed in any known family.",
+    "Her next device, the Medusa, drifting on a 750m-long (2,475ft) line, filmed giant squid five times — the first footage of them in their natural habitat.",
+    "Because dead giant squid float, thanks to ammonia in their tissues, Widder asks how we would even know about animals that sink.",
+    "The search has turned urgent.",
+    "In 2021, Nauru set a two-year deadline — July 2023 — for the International Seabed Authority to finalize environmental rules for deep-sea mining; talks stalled in August 2022, so mining could theoretically begin without regulation.",
+    "A 2022 expedition in the Clarion-Clipperton Zone, which stretches to 5,500m (18,150ft), found 55 species and suspected at least 39 were new.",
+    "A 1989 simulation showed seafloor ecosystems still unrecovered 26 years later — possibly an irreversible loss of ecosystem functions.",
+    "\"We are actually destroying the oceans before we know what's in them,\" Widder says."
+  ],
+  "questions": [
+    {
+      "question": "What happened 86 seconds after Edith Widder turned on her jellyfish-like light display?",
+      "options": [
+        "A large new squid appeared.",
+        "A new fish swam near Japan.",
+        "The camera's red light frightened the animals away.",
+        "Scientists began deep-sea mining."
+      ],
+      "answer": "A large new squid appeared."
+    },
+    {
+      "question": "Why did Edith Widder use red light in her deep-sea camera system?",
+      "options": [
+        "Most deep-sea animals can see only blue light.",
+        "Red light is brighter than blue light in the deep sea.",
+        "The red light copied the warning display of the Atolla jellyfish.",
+        "Scientists needed red light to measure the ocean's temperature."
+      ],
+      "answer": "Most deep-sea animals can see only blue light."
+    },
+    {
+      "question": "What does the difference between the rarefaction curves for sharks and deep-sea sediment samples suggest about our knowledge of deep-sea life?",
+      "options": [
+        "Deep-sea sampling keeps revealing new species, so the known diversity is still far from complete.",
+        "Sharks are the only ocean animals whose total number of species can be estimated accurately.",
+        "Deep-sea sediment contains fewer species than scientists expected, but nearly all of them are already known.",
+        "The curves prove that deep-sea species disappear more quickly than shark species."
+      ],
+      "answer": "Deep-sea sampling keeps revealing new species, so the known diversity is still far from complete."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230209-how-deep-sea-creatures-are-discovered"
+}

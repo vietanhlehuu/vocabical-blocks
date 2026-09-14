@@ -1,0 +1,51 @@
+{
+  "title": "'It's not just an inconvenience': We've underestimated the health impacts of heavy periods",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heavy menstrual bleeding — blood loss exceeding 80ml per cycle, clots larger than a US quarter, or periods lasting beyond seven days — has long been dismissed as something women must simply endure. Yet studies suggest 10 to 30% of reproductive-aged women experience it, possibly up to half once under-reporting is considered. Research attention has been strikingly thin: a PubMed search for \"menstrual blood\" returned just 400 publications over the past decade, versus more than 15,000 for semen. The condition frequently points to underlying issues such as polyps, fibroids, endometriosis, or blood disorders, though scientists still don't fully understand how these drive the blood loss. Ignoring it carries costs: over 40% of affected women develop iron deficiency, which can escalate to anemia serious enough to require transfusions, and unresolved anemia before pregnancy can undermine recovery from childbirth hemorrhage and harm fetal brain development. The lived experience is punishing — Emily Young's 2025 study of forum posts found people needing multiple transfusions before anyone took their symptoms seriously, some describing suicidal thoughts. The toll ripples outward: British adolescents with heavy bleeding miss up to nine school days yearly, and gynecologist Jackie Maybin notes women lose an average of 3.6 workweeks a year, costing economies billions. Treatment options exist but remain limited — ibuprofen, hormonal methods, tranexamic acid, or hysterectomy — and Erica Marsh calls the current interventions \"frighteningly few.\" Maybin's Wellcome Leap-funded program, The Missed Vital Sign, will deploy 13 researchers over three years to shrink diagnostic delays from five years to five months, hunting for biomarkers in menstrual fluid and building smart sensors, while Marsh works with black and Hispanic communities facing higher anemia risk.",
+  "sentences": [
+    "Heavy menstrual bleeding — blood loss exceeding 80ml per cycle, clots larger than a US quarter, or periods lasting beyond seven days — has long been dismissed as something women must simply endure.",
+    "Yet studies suggest 10 to 30% of reproductive-aged women experience it, possibly up to half once under-reporting is considered.",
+    "Research attention has been strikingly thin: a PubMed search for \"menstrual blood\" returned just 400 publications over the past decade, versus more than 15,000 for semen.",
+    "The condition frequently points to underlying issues such as polyps, fibroids, endometriosis, or blood disorders, though scientists still don't fully understand how these drive the blood loss.",
+    "Ignoring it carries costs: over 40% of affected women develop iron deficiency, which can escalate to anemia serious enough to require transfusions, and unresolved anemia before pregnancy can undermine recovery from childbirth hemorrhage and harm fetal brain development.",
+    "The lived experience is punishing — Emily Young's 2025 study of forum posts found people needing multiple transfusions before anyone took their symptoms seriously, some describing suicidal thoughts.",
+    "The toll ripples outward: British adolescents with heavy bleeding miss up to nine school days yearly, and gynecologist Jackie Maybin notes women lose an average of 3.6 workweeks a year, costing economies billions.",
+    "Treatment options exist but remain limited — ibuprofen, hormonal methods, tranexamic acid, or hysterectomy — and Erica Marsh calls the current interventions \"frighteningly few.\"",
+    "Maybin's Wellcome Leap-funded program, The Missed Vital Sign, will deploy 13 researchers over three years to shrink diagnostic delays from five years to five months, hunting for biomarkers in menstrual fluid and building smart sensors, while Marsh works with black and Hispanic communities facing higher anemia risk."
+  ],
+  "questions": [
+    {
+      "question": "What can heavy menstrual bleeding cause?",
+      "options": [
+        "Iron deficiency",
+        "Better sleep",
+        "Stronger bones",
+        "Faster diagnosis"
+      ],
+      "answer": "Iron deficiency"
+    },
+    {
+      "question": "Why might the real number of women with heavy menstrual bleeding be closer to half than to 10 to 30%?",
+      "options": [
+        "Because doctors count the same woman more than once",
+        "Because many people do not report the condition",
+        "Because the condition affects only women over 40",
+        "Because blood loss is always measured incorrectly"
+      ],
+      "answer": "Because many people do not report the condition"
+    },
+    {
+      "question": "Which statement best captures how The Missed Vital Sign program plans to address the continuing problem of delayed diagnosis?",
+      "options": [
+        "It will mainly encourage women to tolerate heavy bleeding until symptoms disappear",
+        "It will replace all current treatments with hysterectomy within five months",
+        "It will use a three-year research effort, including biomarker and sensor development, to reduce diagnosis delays from five years to five months",
+        "It will study only the economic cost of missed school and work and avoid medical testing"
+      ],
+      "answer": "It will use a three-year research effort, including biomarker and sensor development, to reduce diagnosis delays from five years to five months"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260720-weve-been-underestimating-the-health-impacts-of-heavy-periods"
+}

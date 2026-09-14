@@ -1,0 +1,52 @@
+{
+  "title": "'Meat intolerance': Can our bodies forget how to digest flesh?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When vegetarians and vegans return to eating meat after a long hiatus, some report cramps and bloating, fueling recurring social media debates about whether the body can 'forget' how to handle flesh. According to Sander Kersten, a professor of nutrition at Cornell University, the question remains genuinely understudied — \"a lack of evidence doesn't mean it doesn't exist,\" he cautions — but the biology makes the worry look misplaced. Meat is among the easiest foods to digest, unlike plant fiber, and the enzymes that cleave animal proteins are identical to those that handle plant proteins: they recognize particular chemical bonds regardless of whether the amino acids arrived via pea, soybeans, or steak. (For context on how far meat-eating has fallen in the UK: consumption of beef, pork, and lamb dropped 62% between 1980 and 2022.) The lactose analogy doesn't hold either, since digesting meat doesn't depend on any single enzyme the body could stop producing. There's a genuine but unrelated hazard: alpha-gal syndrome, a rare allergy that can trigger anaphylaxis and death, which can emerge even after a lifetime of eating meat — for example, following a tick bite. Meanwhile, the microbiome does morph quickly with diet; one study found a measurable shift away from baseline within a single day of an animal-based diet (it reverted promptly), yet subjects reported no discomfort that made the paper. Kersten, himself a vegetarian who acknowledges the emotional sting of unknowingly consuming meat, adds that the likelier digestive culprit is abruptly loading up on fiber after a long absence. So extending Veganuary into spring shouldn't require worrying about lost enzymes — though the phenomenon remains understudied. \"The body is quite adaptable,\" he says.",
+  "sentences": [
+    "When vegetarians and vegans return to eating meat after a long hiatus, some report cramps and bloating, fueling recurring social media debates about whether the body can 'forget' how to handle flesh.",
+    "According to Sander Kersten, a professor of nutrition at Cornell University, the question remains genuinely understudied — \"a lack of evidence doesn't mean it doesn't exist,\" he cautions — but the biology makes the worry look misplaced.",
+    "Meat is among the easiest foods to digest, unlike plant fiber, and the enzymes that cleave animal proteins are identical to those that handle plant proteins: they recognize particular chemical bonds regardless of whether the amino acids arrived via pea, soybeans, or steak.",
+    "(For context on how far meat-eating has fallen in the UK: consumption of beef, pork, and lamb dropped 62% between 1980 and 2022.)",
+    "The lactose analogy doesn't hold either, since digesting meat doesn't depend on any single enzyme the body could stop producing.",
+    "There's a genuine but unrelated hazard: alpha-gal syndrome, a rare allergy that can trigger anaphylaxis and death, which can emerge even after a lifetime of eating meat — for example, following a tick bite.",
+    "Meanwhile, the microbiome does morph quickly with diet; one study found a measurable shift away from baseline within a single day of an animal-based diet (it reverted promptly), yet subjects reported no discomfort that made the paper.",
+    "Kersten, himself a vegetarian who acknowledges the emotional sting of unknowingly consuming meat, adds that the likelier digestive culprit is abruptly loading up on fiber after a long absence.",
+    "So extending Veganuary into spring shouldn't require worrying about lost enzymes — though the phenomenon remains understudied.",
+    "\"The body is quite adaptable,\" he says."
+  ],
+  "questions": [
+    {
+      "question": "What do most scientists think happens to the body's ability to digest meat after someone stops eating it?",
+      "options": [
+        "The body usually does not lose this ability.",
+        "The body always forgets how to digest meat.",
+        "The body can digest meat only after eating more fiber.",
+        "The body needs a new enzyme to digest meat again."
+      ],
+      "answer": "The body usually does not lose this ability."
+    },
+    {
+      "question": "Why does digesting meat differ from digesting lactose, according to the summary?",
+      "options": [
+        "Meat can be digested only by plant enzymes, while lactose needs animal enzymes.",
+        "Lactose requires one specific enzyme that some people do not produce enough of.",
+        "Meat takes much longer to digest because it contains more fiber than lactose.",
+        "The body stops making meat-digesting enzymes but continues making lactose-digesting enzymes."
+      ],
+      "answer": "Lactose requires one specific enzyme that some people do not produce enough of."
+    },
+    {
+      "question": "Which statement best captures the summary's overall conclusion about digestive problems after a long break from meat?",
+      "options": [
+        "The issue is understudied, but biology makes lost meat-digesting enzymes unlikely; a sudden increase in fiber is a more likely culprit.",
+        "The issue has been fully studied, and losing meat-digesting enzymes is the main proven cause of discomfort.",
+        "The microbiome changes permanently after one day of an animal-based diet, causing discomfort whenever meat is eaten.",
+        "Alpha-gal syndrome is caused by avoiding meat for too long and explains most digestive problems after returning to meat."
+      ],
+      "answer": "The issue is understudied, but biology makes lost meat-digesting enzymes unlikely; a sudden increase in fiber is a more likely culprit."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250310-can-your-body-become-intolerant-to-meat"
+}

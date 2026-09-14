@@ -1,0 +1,41 @@
+{
+  "title": "Why the health risks of overheating go unnoticed",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heatwaves are becoming more frequent and more intense because of human-induced climate change. Right now, 30% of people worldwide are at risk of potentially deadly heat for more than 20 days a year, and that could reach 74% by 2100. One big problem is that heat is easy to miss as a danger. It is one of the biggest weather-related killers, but heat is often not listed on death certificates, so no one knows its true cost. Many people, especially the elderly, don't see themselves at risk: a French study found that only 4% of people aged 65 and over considered themselves at high risk during heatwaves. There are many ways to fight back. Cities can plant more trees — in Baltimore, increasing tree cover by 10% averts 83 deaths a year — and use white paint to reflect sunlight. Air conditioning saves lives, even though it adds to greenhouse gas emissions, and about 3.6 billion cooling appliances are now in use worldwide. Simple human steps matter too, like volunteers checking on vulnerable neighbors during heatwaves, as New York City's Be a Buddy program does.",
+  "sentences": [
+    "Heatwaves are becoming more frequent and more intense because of human-induced climate change.",
+    "Right now, 30% of people worldwide are at risk of potentially deadly heat for more than 20 days a year, and that could reach 74% by 2100.",
+    "One big problem is that heat is easy to miss as a danger.",
+    "It is one of the biggest weather-related killers, but heat is often not listed on death certificates, so no one knows its true cost.",
+    "Many people, especially the elderly, don't see themselves at risk: a French study found that only 4% of people aged 65 and over considered themselves at high risk during heatwaves.",
+    "There are many ways to fight back.",
+    "Cities can plant more trees — in Baltimore, increasing tree cover by 10% averts 83 deaths a year — and use white paint to reflect sunlight.",
+    "Air conditioning saves lives, even though it adds to greenhouse gas emissions, and about 3.6 billion cooling appliances are now in use worldwide.",
+    "Simple human steps matter too, like volunteers checking on vulnerable neighbors during heatwaves, as New York City's Be a Buddy program does."
+  ],
+  "questions": [
+    {
+      "question": "What can make city streets cooler during hot weather?",
+      "options": [
+        "More trees",
+        "Fewer windows",
+        "More traffic",
+        "Darker roads"
+      ],
+      "answer": "More trees"
+    },
+    {
+      "question": "Why is it difficult to know the true cost of heatwaves?",
+      "options": [
+        "Heatwaves happen only in a few countries.",
+        "Heat is often not listed on death certificates.",
+        "Doctors usually count heat deaths twice.",
+        "Most people die before a heatwave begins."
+      ],
+      "answer": "Heat is often not listed on death certificates."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210825-why-the-health-risks-of-overheating-go-unnoticed"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "How to make Google put preferred sources up top when you search",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google's new Preferred Sources tool hands users a measure of control over what rises to the top of their search results — a welcome counterweight, perhaps, to the sheer flood of information a typical query produces, especially now that recently rolled out AI summaries can push trusted publishers down the page. The idea is simple: you select the websites you want prioritized, and Google becomes more likely to surface articles, videos, and updates from those outlets. Your picks stand the best chance of showing up in \"from your sources,\" a nested section within the Top Stories results on both desktop and mobile versions of Google Search. Adding the BBC takes seconds. A direct link brings up a screen where you simply check the box beside BBC.com; if you're not logged into a Google account, you'll be prompted to sign in or create one before reaching that selection page. Alternatively, run any search, look for \"Top Stories\" beside a starred card icon, click it to add BBC.com, and reload to see fresh BBC results. Whichever route you take, the preference sticks — it applies automatically to every future Google search across Google's sites and apps, so the effort pays off well beyond a single query. The feature doesn't guarantee your chosen outlets will dominate every results page; Google says Preferred Sources may appear in Top Stories rather than promising they always will, which is worth keeping in mind if you expect a fully customized feed. Still, for readers who've watched AI answers crowd out the publications they actually trust, it's a small but real lever. And for those who want more, Google's own pitch comes with a nudge toward BBC newsletters: Tech Decoded delivers timely tech news from global correspondents, while The Essential List sends a handpicked selection of features and insights twice a week.",
+  "sentences": [
+    "Google's new Preferred Sources tool hands users a measure of control over what rises to the top of their search results — a welcome counterweight, perhaps, to the sheer flood of information a typical query produces, especially now that recently rolled out AI summaries can push trusted publishers down the page.",
+    "The idea is simple: you select the websites you want prioritized, and Google becomes more likely to surface articles, videos, and updates from those outlets.",
+    "Your picks stand the best chance of showing up in \"from your sources,\" a nested section within the Top Stories results on both desktop and mobile versions of Google Search.",
+    "Adding the BBC takes seconds.",
+    "A direct link brings up a screen where you simply check the box beside BBC.com; if you're not logged into a Google account, you'll be prompted to sign in or create one before reaching that selection page.",
+    "Alternatively, run any search, look for \"Top Stories\" beside a starred card icon, click it to add BBC.com, and reload to see fresh BBC results.",
+    "Whichever route you take, the preference sticks — it applies automatically to every future Google search across Google's sites and apps, so the effort pays off well beyond a single query.",
+    "The feature doesn't guarantee your chosen outlets will dominate every results page; Google says Preferred Sources may appear in Top Stories rather than promising they always will, which is worth keeping in mind if you expect a fully customized feed.",
+    "Still, for readers who've watched AI answers crowd out the publications they actually trust, it's a small but real lever.",
+    "And for those who want more, Google's own pitch comes with a nudge toward BBC newsletters: Tech Decoded delivers timely tech news from global correspondents, while The Essential List sends a handpicked selection of features and insights twice a week."
+  ],
+  "questions": [
+    {
+      "question": "What do you need to add the BBC as a Preferred Source?",
+      "options": [
+        "A Google account",
+        "A paid news subscription",
+        "A new phone",
+        "A special news app"
+      ],
+      "answer": "A Google account"
+    },
+    {
+      "question": "Where are articles from a publisher you choose as a Preferred Source most often shown in Google Search?",
+      "options": [
+        "In a \"from your sources\" section within Top Stories",
+        "Only in paid advertisements",
+        "At the bottom of every search page",
+        "Only in a separate news app"
+      ],
+      "answer": "In a \"from your sources\" section within Top Stories"
+    },
+    {
+      "question": "Which statement best captures the benefit and limitation of Google's Preferred Sources feature?",
+      "options": [
+        "It gives users more control over which publishers are prioritized, but it does not guarantee that those publishers will dominate every results page.",
+        "It completely replaces Google's ranking system with a feed containing only the publishers users choose.",
+        "It guarantees that every article from a chosen publisher will appear at the top of all future searches.",
+        "It mainly helps Google promote newsletters, while having little effect on search results."
+      ],
+      "answer": "It gives users more control over which publishers are prioritized, but it does not guarantee that those publishers will dominate every results page."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260128-how-to-make-google-put-trusted-sources-up-top-when-you-search"
+}

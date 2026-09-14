@@ -1,0 +1,57 @@
+{
+  "title": "Why category 1 hurricanes can be as damaging as the strongest storms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Hurricane Ernesto reached Puerto Rico as a category one storm, it knocked out power to 40% of the island and set off flash flooding — and scientists are cautioning that low-ranked hurricanes can be every bit as damaging as category five storms. Hurricanes are ranked one through five on the Saffir-Simpson scale, developed in the 1970s, which measures only sustained wind speed. That narrow focus, critics argue, breeds complacency. \"The focus on wind speed can lead to a false sense of security,\" says Craig Fugate, former director of FEMA. The deadliest hazard isn't wind at all — it's water. Storm surge, pushed ashore by a hurricane's winds, can lift water levels by at least 30ft (9.1m). One study attributed 49% of US hurricane deaths to storm surge, 27% to rainfall flooding, and just 8% to wind. Michael Wehner of Lawrence Berkeley National Laboratory puts it bluntly: \"Most damages are from water not wind.\" History backs him up. Hurricane Debby, a category one, killed five people with early loss estimates of $12.3bn to $28bn (£9.5-22bn); Sandy, also a category one, caused $88.5bn (£68.2bn) in damages. Katrina, which weakened to a category three before landfall, still killed more than 1,800 people, with surge of 25-28ft (7.6-8.5m) above normal tides in Mississippi. Xilei Zhao of the University of Florida stresses that people in flood zones and mobile homes must heed evacuation orders, which can be issued even for category one storms. Researchers Jeane Camelo and Talea Mayo found better storm surge messaging could save lives, and warned that climate change would significantly increase surge hazards as more people move to the coast. Still, Wehner notes category fives are deadlier when they come ashore — Typhoon Haiyan left more than 6,000 dead in the Philippines. As he warns: \"The public needs to know that the Saffir-Simpson scale is not the whole story.\"",
+  "sentences": [
+    "When Hurricane Ernesto reached Puerto Rico as a category one storm, it knocked out power to 40% of the island and set off flash flooding — and scientists are cautioning that low-ranked hurricanes can be every bit as damaging as category five storms.",
+    "Hurricanes are ranked one through five on the Saffir-Simpson scale, developed in the 1970s, which measures only sustained wind speed.",
+    "That narrow focus, critics argue, breeds complacency.",
+    "\"The focus on wind speed can lead to a false sense of security,\" says Craig Fugate, former director of FEMA.",
+    "The deadliest hazard isn't wind at all — it's water.",
+    "Storm surge, pushed ashore by a hurricane's winds, can lift water levels by at least 30ft (9.1m).",
+    "One study attributed 49% of US hurricane deaths to storm surge, 27% to rainfall flooding, and just 8% to wind.",
+    "Michael Wehner of Lawrence Berkeley National Laboratory puts it bluntly: \"Most damages are from water not wind.\"",
+    "History backs him up.",
+    "Hurricane Debby, a category one, killed five people with early loss estimates of $12.3bn to $28bn (£9.5-22bn); Sandy, also a category one, caused $88.5bn (£68.2bn) in damages.",
+    "Katrina, which weakened to a category three before landfall, still killed more than 1,800 people, with surge of 25-28ft (7.6-8.5m) above normal tides in Mississippi.",
+    "Xilei Zhao of the University of Florida stresses that people in flood zones and mobile homes must heed evacuation orders, which can be issued even for category one storms.",
+    "Researchers Jeane Camelo and Talea Mayo found better storm surge messaging could save lives, and warned that climate change would significantly increase surge hazards as more people move to the coast.",
+    "Still, Wehner notes category fives are deadlier when they come ashore — Typhoon Haiyan left more than 6,000 dead in the Philippines.",
+    "As he warns: \"The public needs to know that the Saffir-Simpson scale is not the whole story.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened after Hurricane Ernesto hit Puerto Rico?",
+      "options": [
+        "It left 40% of the island without power.",
+        "It became a category five storm.",
+        "It killed more than 1,800 people.",
+        "It caused no flooding."
+      ],
+      "answer": "It left 40% of the island without power."
+    },
+    {
+      "question": "Why can focusing too much on hurricane categories create a false sense of security?",
+      "options": [
+        "The scale measures wind speed but ignores dangers such as storm surge and heavy rain.",
+        "The scale ranks storms by the number of people they have already killed.",
+        "The scale measures flooding but ignores how fast the wind is blowing.",
+        "The scale gives every hurricane the same warning and evacuation instructions."
+      ],
+      "answer": "The scale measures wind speed but ignores dangers such as storm surge and heavy rain."
+    },
+    {
+      "question": "Which statement best captures the article’s overall message about hurricane categories and danger?",
+      "options": [
+        "The wind-based scale is useful, but it is not the whole story: water can make weaker storms deadly, so people should heed evacuation orders.",
+        "A storm’s category completely predicts its damage, so evacuation is mainly necessary for category five storms.",
+        "Wind is the main cause of hurricane deaths, while storm surge and rain are usually less important.",
+        "Because weaker storms can be dangerous, category five storms are never more deadly when they come ashore."
+      ],
+      "answer": "The wind-based scale is useful, but it is not the whole story: water can make weaker storms deadly, so people should heed evacuation orders."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240820-why-category-1-hurricane-ernesto-is-still-dangerous"
+}

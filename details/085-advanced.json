@@ -1,0 +1,52 @@
+{
+  "title": "AI chatbots could be making you stupider",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As large language models absorb more of our mental workload, researchers argue that this cognitive offloading carries a genuine price. At MIT Media Lab, scientist Nataliya Kosmyna grew suspicious of polished, near-identical cover letters and students forgetting content faster than before, so she ran a study: 54 students wrote open-ended essays in three groups — ChatGPT users, Google searchers with AI summaries disabled, and an unplugged control group — while their brainwaves were measured. The ChatGPT group showed brain activity reduced by up to 55%, couldn't quote their own essays afterward, and turned in work teachers described as \"soulless\". Though still under peer review, the findings echo other research: the University of Pennsylvania documented \"cognitive surrender\", where people accept AI output with minimal scrutiny, and a multinational study found doctors who relied on AI to screen for colon cancer for three months became worse at spotting tumors without it. Computational neuroscientist Vivienne Ming, author of Robot Proof, sees longer-term stakes. In her unpublished research, most University of Berkeley students simply copied AI predictions, showing little gamma-wave activity — a marker of cognitive effort that other work has linked to cognitive decline. She even predicted decades ago that overreliance on GPS navigation could eventually raise dementia rates; while unproven, GPS use has been tied to worse spatial memory in a three-year study of 13 people. Yet there's a hopeful exception: fewer than 10% of participants used AI as a data-gathering tool, analyzed results themselves, and both outperformed peers and showed stronger brain activation. Ming suggests \"hybrid intelligence\" — thinking first, then deploying tricks like her \"nemesis prompt\", which forces AI to attack your arguments — while Kosmyna recommends building knowledge without AI first. The consensus: our brains love shortcuts, but challenging ourselves is what keeps them healthy.",
+  "sentences": [
+    "As large language models absorb more of our mental workload, researchers argue that this cognitive offloading carries a genuine price.",
+    "At MIT Media Lab, scientist Nataliya Kosmyna grew suspicious of polished, near-identical cover letters and students forgetting content faster than before, so she ran a study: 54 students wrote open-ended essays in three groups — ChatGPT users, Google searchers with AI summaries disabled, and an unplugged control group — while their brainwaves were measured.",
+    "The ChatGPT group showed brain activity reduced by up to 55%, couldn't quote their own essays afterward, and turned in work teachers described as \"soulless\".",
+    "Though still under peer review, the findings echo other research: the University of Pennsylvania documented \"cognitive surrender\", where people accept AI output with minimal scrutiny, and a multinational study found doctors who relied on AI to screen for colon cancer for three months became worse at spotting tumors without it.",
+    "Computational neuroscientist Vivienne Ming, author of Robot Proof, sees longer-term stakes.",
+    "In her unpublished research, most University of Berkeley students simply copied AI predictions, showing little gamma-wave activity — a marker of cognitive effort that other work has linked to cognitive decline.",
+    "She even predicted decades ago that overreliance on GPS navigation could eventually raise dementia rates; while unproven, GPS use has been tied to worse spatial memory in a three-year study of 13 people.",
+    "Yet there's a hopeful exception: fewer than 10% of participants used AI as a data-gathering tool, analyzed results themselves, and both outperformed peers and showed stronger brain activation.",
+    "Ming suggests \"hybrid intelligence\" — thinking first, then deploying tricks like her \"nemesis prompt\", which forces AI to attack your arguments — while Kosmyna recommends building knowledge without AI first.",
+    "The consensus: our brains love shortcuts, but challenging ourselves is what keeps them healthy."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the brain activity of the students who used ChatGPT?",
+      "options": [
+        "It was up to 55% lower.",
+        "It was up to 55% higher.",
+        "It stayed exactly the same.",
+        "It stopped completely."
+      ],
+      "answer": "It was up to 55% lower."
+    },
+    {
+      "question": "Why did researchers warn that outsourcing thinking to AI chatbots may come at a real cost?",
+      "options": [
+        "Because AI users may show weaker brain activity and remember less of their own work.",
+        "Because AI users always spend more time searching for information.",
+        "Because AI tools prevent students from writing essays at all.",
+        "Because researchers found that Google search weakens memory more than ChatGPT."
+      ],
+      "answer": "Because AI users may show weaker brain activity and remember less of their own work."
+    },
+    {
+      "question": "Which conclusion best reflects both the hopeful exception in the research and Ming's advice for using AI?",
+      "options": [
+        "Using AI to gather data while analyzing the results yourself may improve performance and brain activation, so people should think first and use AI to challenge their ideas.",
+        "Using AI for every stage of a task produces the strongest brain activation and the most independent thinking.",
+        "Avoiding all technology is the only reliable way to protect the brain from cognitive decline.",
+        "The findings prove that GPS use causes dementia and that AI should never be used for research."
+      ],
+      "answer": "Using AI to gather data while analyzing the results yourself may improve performance and brain activation, so people should think first and use AI to challenge their ideas."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260417-ai-chatbots-could-be-making-you-stupider"
+}

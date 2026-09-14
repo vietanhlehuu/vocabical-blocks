@@ -1,0 +1,52 @@
+{
+  "title": "What can you absorb through your skin?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ingredient-led beauty has gained real momentum in the skincare industry: influencer Mikayla Nogueira's viral 2021 TikTok test of a toner-and-serum mix exemplifies customers chasing specific actives. The numbers show how fast the trend moved: searches on Net-a-Porter grew nearly 700% between 2020 and 2022, \"What does retinol serum do?\" ranked among the UK's most-Googled skincare questions, and a 2022 survey found that 61% of millennial and 48% of Gen X American beauty shoppers seek out particular ingredients. Yet skin, which spans up to 22 sq ft (2 sq m) and weighs as much as 8lb (3.6kg), is fundamentally a barrier. Most biomolecules never penetrate it; oils, silicones, and waxes are too large to slip past the epidermis and merely act as emollients, sealing water in. Crossing into the dermis requires a lipophilic molecule with a slightly acidic pH (between 4.6 and 5.5) weighing under 500 Daltons — limits companies circumvent with nanoparticles, fatty encapsulation, or microneedles. Deeper penetration carries risk: once something reaches the dermis, it enters systemic circulation, something cosmetics aren't supposed to do. Retinol has been found to inhibit melanocyte growth, raising susceptibility to sun damage, and some studies suggest parabens may affect hormone production — though dermatologist Mary Sommerlad says the jury is still out and these are generally considered safe, with pregnant women perhaps avoiding them as a precaution. The industry is largely self-regulating, many studies involve researchers employed by beauty companies, and precise mechanisms remain unclear — Sebastian Björklund of Malmö University is leading a study on vitamins with first results expected later this year. Transdermal delivery has succeeded for nicotine, fentanyl, and contraceptives, and the US military explored vitamin patches for soldiers starting in 2003, but evidence remains sparse: no results from that study have emerged, no large-scale trials exist, and a small 2019 study found gastric bypass patients using multivitamin patches for a year were twice as likely to be deficient in vitamin D, with lower B2, B12, folate, and ferritin than pill-takers. Ultimately, dermatologists advise gentle cleansers, moisturizers suited to your skin type, sunscreen, fewer ingredients for sensitive skin — and, as Zoe Draelos puts it, handling your skin like a silk scarf, because healthy skin largely takes care of itself.",
+  "sentences": [
+    "Ingredient-led beauty has gained real momentum in the skincare industry: influencer Mikayla Nogueira's viral 2021 TikTok test of a toner-and-serum mix exemplifies customers chasing specific actives.",
+    "The numbers show how fast the trend moved: searches on Net-a-Porter grew nearly 700% between 2020 and 2022, \"What does retinol serum do?\" ranked among the UK's most-Googled skincare questions, and a 2022 survey found that 61% of millennial and 48% of Gen X American beauty shoppers seek out particular ingredients.",
+    "Yet skin, which spans up to 22 sq ft (2 sq m) and weighs as much as 8lb (3.6kg), is fundamentally a barrier.",
+    "Most biomolecules never penetrate it; oils, silicones, and waxes are too large to slip past the epidermis and merely act as emollients, sealing water in.",
+    "Crossing into the dermis requires a lipophilic molecule with a slightly acidic pH (between 4.6 and 5.5) weighing under 500 Daltons — limits companies circumvent with nanoparticles, fatty encapsulation, or microneedles.",
+    "Deeper penetration carries risk: once something reaches the dermis, it enters systemic circulation, something cosmetics aren't supposed to do.",
+    "Retinol has been found to inhibit melanocyte growth, raising susceptibility to sun damage, and some studies suggest parabens may affect hormone production — though dermatologist Mary Sommerlad says the jury is still out and these are generally considered safe, with pregnant women perhaps avoiding them as a precaution.",
+    "The industry is largely self-regulating, many studies involve researchers employed by beauty companies, and precise mechanisms remain unclear — Sebastian Björklund of Malmö University is leading a study on vitamins with first results expected later this year.",
+    "Transdermal delivery has succeeded for nicotine, fentanyl, and contraceptives, and the US military explored vitamin patches for soldiers starting in 2003, but evidence remains sparse: no results from that study have emerged, no large-scale trials exist, and a small 2019 study found gastric bypass patients using multivitamin patches for a year were twice as likely to be deficient in vitamin D, with lower B2, B12, folate, and ferritin than pill-takers.",
+    "Ultimately, dermatologists advise gentle cleansers, moisturizers suited to your skin type, sunscreen, fewer ingredients for sensitive skin — and, as Zoe Draelos puts it, handling your skin like a silk scarf, because healthy skin largely takes care of itself."
+  ],
+  "questions": [
+    {
+      "question": "What do experts say healthy skin needs?",
+      "options": [
+        "Good food, water, sunscreen, and gentle care",
+        "Strong soap, less water, and daily vitamin patches",
+        "Only expensive creams with many ingredients",
+        "More sunlight and rough skin treatments"
+      ],
+      "answer": "Good food, water, sunscreen, and gentle care"
+    },
+    {
+      "question": "According to the summary, what conditions help an ingredient cross into the deeper dermis?",
+      "options": [
+        "It must be fat-loving, slightly acidic with a pH of 4.6–5.5, and smaller than 500 Daltons",
+        "It must be water-loving, strongly alkaline, and larger than 1,000 Daltons",
+        "It must be an oil or wax that stays on the skin's surface",
+        "It must contain many ingredients and have a neutral pH"
+      ],
+      "answer": "It must be fat-loving, slightly acidic with a pH of 4.6–5.5, and smaller than 500 Daltons"
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's evidence about vitamin patches?",
+      "options": [
+        "Although transdermal delivery works for some medicines, evidence for vitamin patches is sparse, and a small 2019 study found worse vitamin D results than with pills",
+        "Vitamin patches are proven to replace pills because large trials show they improve every vitamin level",
+        "Vitamin patches never enter the bloodstream, so they are always safer than oral vitamins",
+        "The US military study proved that vitamin patches prevent deficiencies in all soldiers"
+      ],
+      "answer": "Although transdermal delivery works for some medicines, evidence for vitamin patches is sparse, and a small 2019 study found worse vitamin D results than with pills"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240306-what-can-you-absorb-through-your-skin"
+}

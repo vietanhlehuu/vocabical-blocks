@@ -1,0 +1,40 @@
+{
+  "title": "The new fuel to come from Saudi Arabia",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Saudi Arabia plans to build Neom, a futuristic city on the Red Sea coast that will cost $500bn and house a million people. Instead of oil, it will run on green hydrogen — a carbon-free fuel made by using renewable electricity to split water into hydrogen and oxygen. Air Products & Chemicals, a large US gas company, has been building a hydrogen plant there for four years, powered by four gigawatts of wind and solar electricity. Supporters like Rachel Fakhry of the Natural Resources Defense Council say green hydrogen could clean up industries that are hard to electrify, such as aviation, shipping, and steel manufacturing. Europe is funding hydrogen infrastructure because energy prices are high and it depends on Russian natural gas. But skeptics like analyst Michael Liebreich point to real problems: hydrogen must be compressed to 700 times atmospheric pressure, cooled to -253C, and it escapes through tiny leaks. In the US, it also costs more than natural gas. Analyst Ben Gallagher says the fuel's future is still speculation, though it could become an important part of the fuel mix.",
+  "sentences": [
+    "Saudi Arabia plans to build Neom, a futuristic city on the Red Sea coast that will cost $500bn and house a million people.",
+    "Instead of oil, it will run on green hydrogen — a carbon-free fuel made by using renewable electricity to split water into hydrogen and oxygen.",
+    "Air Products & Chemicals, a large US gas company, has been building a hydrogen plant there for four years, powered by four gigawatts of wind and solar electricity.",
+    "Supporters like Rachel Fakhry of the Natural Resources Defense Council say green hydrogen could clean up industries that are hard to electrify, such as aviation, shipping, and steel manufacturing.",
+    "Europe is funding hydrogen infrastructure because energy prices are high and it depends on Russian natural gas.",
+    "But skeptics like analyst Michael Liebreich point to real problems: hydrogen must be compressed to 700 times atmospheric pressure, cooled to -253C, and it escapes through tiny leaks.",
+    "In the US, it also costs more than natural gas.",
+    "Analyst Ben Gallagher says the fuel's future is still speculation, though it could become an important part of the fuel mix."
+  ],
+  "questions": [
+    {
+      "question": "What fuel will Neom use instead of oil?",
+      "options": [
+        "Green hydrogen",
+        "Natural gas",
+        "Coal",
+        "Nuclear fuel"
+      ],
+      "answer": "Green hydrogen"
+    },
+    {
+      "question": "Why is Europe funding hydrogen infrastructure, according to the summary?",
+      "options": [
+        "Energy prices are high and Europe depends on Russian natural gas.",
+        "Europe has already stopped using all renewable energy.",
+        "Hydrogen is cheaper than natural gas in every country.",
+        "European airlines have replaced all their planes with hydrogen aircraft."
+      ],
+      "answer": "Energy prices are high and Europe depends on Russian natural gas."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201112-the-green-hydrogen-revolution-in-renewable-energy"
+}

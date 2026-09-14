@@ -1,0 +1,43 @@
+{
+  "title": "Want to get better at making decisions? Ask an ant",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Humans like to think we're the best decision-makers on Earth, but insects with tiny brains often do it better. Ants find the shortest path to food without any leader. Scout ants explore at random and leave pheromone trails (chemical scent marks) behind them. Because the fastest ants return sooner, the best trail gets reinforced while others fade away. This \"ant colony optimization\" method is now an algorithm used for railway planning, transport, logistics, and moving data through communication networks. Honeybees use a similar system to pick a new nest: scout bees perform waggle dances, and when roughly a couple of dozen dancers favor the same site, the swarm moves like a democracy. Christian (Kit) Yates, a professor at the University of Bath, studied locusts that switch marching directions after a pause. He tested 19 humans in a game where people could vote X or Y, or abstain. Having the option to abstain helped the group reach consensus more \"quickly and cleanly.\" Cockroach studies by Isaac Planas-Sitjà found that groups with big personality differences decided faster than identical ones. Finally, fruit flies hesitate longer between similar scents and can force themselves to eat bitter but nutritious food — a lesson in balancing feelings and logic.",
+  "sentences": [
+    "Humans like to think we're the best decision-makers on Earth, but insects with tiny brains often do it better.",
+    "Ants find the shortest path to food without any leader.",
+    "Scout ants explore at random and leave pheromone trails (chemical scent marks) behind them.",
+    "Because the fastest ants return sooner, the best trail gets reinforced while others fade away.",
+    "This \"ant colony optimization\" method is now an algorithm used for railway planning, transport, logistics, and moving data through communication networks.",
+    "Honeybees use a similar system to pick a new nest: scout bees perform waggle dances, and when roughly a couple of dozen dancers favor the same site, the swarm moves like a democracy.",
+    "Christian (Kit) Yates, a professor at the University of Bath, studied locusts that switch marching directions after a pause.",
+    "He tested 19 humans in a game where people could vote X or Y, or abstain.",
+    "Having the option to abstain helped the group reach consensus more \"quickly and cleanly.\"",
+    "Cockroach studies by Isaac Planas-Sitjà found that groups with big personality differences decided faster than identical ones.",
+    "Finally, fruit flies hesitate longer between similar scents and can force themselves to eat bitter but nutritious food — a lesson in balancing feelings and logic."
+  ],
+  "questions": [
+    {
+      "question": "What do ants leave on the ground when they look for food?",
+      "options": [
+        "Smell trails",
+        "Small stones",
+        "Feathers",
+        "Drops of water"
+      ],
+      "answer": "Smell trails"
+    },
+    {
+      "question": "In the human game studied by Christian (Kit) Yates, what happened when people were allowed to abstain from voting?",
+      "options": [
+        "The group reached consensus more quickly and cleanly.",
+        "The group stopped making any decision.",
+        "The group always chose both options together.",
+        "The group needed a leader to choose for them."
+      ],
+      "answer": "The group reached consensus more quickly and cleanly."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260810-what-insects-can-teach-us-about-decision-making"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Are breakfast cereals really good for us?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Breakfast cereal occupies an awkward spot in nutrition: it's fortified with vitamins and minerals, yet some scientists flag it as ultra-processed food. Sarah Berry, professor of nutrition at King's College London, acknowledges that fortified cereals make a useful contribution to nutrients many people lack — nearly 50% of UK girls aged 11 to 18 have low iron intakes, as do 14% of US adults. But she balances that against cereals that are high in sugar, low in fiber, and carry a high glycemic index, meaning they don't keep you full for long. Her research shows that a sugary breakfast produces a blood sugar dip two to four hours later; people who experience that dip eat their next meal roughly 30 minutes earlier and take in about 100 extra calories. Sugar-frosted corn flakes illustrate the problem: a 30g serving contains around 11g of sugar, 12% of the UK's recommended intake for sugars. Berry is also cautious about colorants, noting we still don't know enough about how additives may affect the gut microbiome long term — though a 2024 Harvard study complicated the picture by finding that ultra-processed breads, cereals, yogurts, and dairy desserts were actually associated with lower cardiovascular risk, unlike sugary drinks and processed meats. Not all cereals behave alike. A review covering more than 470,000 people found the highest oat eaters had a 22% lower likelihood of developing type 2 diabetes, and those eating at least 19g a day had a 24% lower risk of death from all causes — benefits credited to the fiber beta glucan, which trials show reduces LDL cholesterol. Yet finely ground oat flours and instant oats digest faster and spike blood sugar more than whole rolled oats, even when their nutrients match. Large studies back this up: among over 186,000 UK participants followed for an average of 13 years, daily muesli, bran cereal, and porridge eaters were 15%, 12%, and 11% less likely to die during follow-up, while sweetened-cereal eaters were more likely to die of cancer. Berry's rule: under five grams of sugar and over three grams of fiber per portion — then hack your bowl with nuts, kefir yogurt, or seeds to balance carbs with protein and fat.",
+  "sentences": [
+    "Breakfast cereal occupies an awkward spot in nutrition: it's fortified with vitamins and minerals, yet some scientists flag it as ultra-processed food.",
+    "Sarah Berry, professor of nutrition at King's College London, acknowledges that fortified cereals make a useful contribution to nutrients many people lack — nearly 50% of UK girls aged 11 to 18 have low iron intakes, as do 14% of US adults.",
+    "But she balances that against cereals that are high in sugar, low in fiber, and carry a high glycemic index, meaning they don't keep you full for long.",
+    "Her research shows that a sugary breakfast produces a blood sugar dip two to four hours later; people who experience that dip eat their next meal roughly 30 minutes earlier and take in about 100 extra calories.",
+    "Sugar-frosted corn flakes illustrate the problem: a 30g serving contains around 11g of sugar, 12% of the UK's recommended intake for sugars.",
+    "Berry is also cautious about colorants, noting we still don't know enough about how additives may affect the gut microbiome long term — though a 2024 Harvard study complicated the picture by finding that ultra-processed breads, cereals, yogurts, and dairy desserts were actually associated with lower cardiovascular risk, unlike sugary drinks and processed meats.",
+    "Not all cereals behave alike.",
+    "A review covering more than 470,000 people found the highest oat eaters had a 22% lower likelihood of developing type 2 diabetes, and those eating at least 19g a day had a 24% lower risk of death from all causes — benefits credited to the fiber beta glucan, which trials show reduces LDL cholesterol.",
+    "Yet finely ground oat flours and instant oats digest faster and spike blood sugar more than whole rolled oats, even when their nutrients match.",
+    "Large studies back this up: among over 186,000 UK participants followed for an average of 13 years, daily muesli, bran cereal, and porridge eaters were 15%, 12%, and 11% less likely to die during follow-up, while sweetened-cereal eaters were more likely to die of cancer.",
+    "Berry's rule: under five grams of sugar and over three grams of fiber per portion — then hack your bowl with nuts, kefir yogurt, or seeds to balance carbs with protein and fat."
+  ],
+  "questions": [
+    {
+      "question": "What percentage of people in the US eat breakfast cereal every week?",
+      "options": [
+        "53%",
+        "22%",
+        "30%",
+        "5%"
+      ],
+      "answer": "53%"
+    },
+    {
+      "question": "Why can fortified cereals be especially useful for people with restricted diets?",
+      "options": [
+        "They can provide vitamins and minerals that these people may not get enough of.",
+        "They always contain less sugar than other breakfast foods.",
+        "They keep everyone full until the next meal.",
+        "They remove the need to eat protein and healthy fats."
+      ],
+      "answer": "They can provide vitamins and minerals that these people may not get enough of."
+    },
+    {
+      "question": "What conclusion about oat products is best supported by the advanced summary?",
+      "options": [
+        "Whole rolled oats may be preferable to finely ground or instant oats because they digest more slowly and cause smaller blood-sugar spikes, even when their nutrients are similar.",
+        "Finely ground and instant oats are always healthier than whole rolled oats because they contain more nutrients.",
+        "All oat products have exactly the same effects on digestion and blood sugar when their nutrient levels match.",
+        "Oats lower health risks only when they are eaten with sugary breakfast cereals."
+      ],
+      "answer": "Whole rolled oats may be preferable to finely ground or instant oats because they digest more slowly and cause smaller blood-sugar spikes, even when their nutrients are similar."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250422-are-breakfast-cereals-really-good-for-us"
+}

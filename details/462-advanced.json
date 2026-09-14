@@ -1,0 +1,54 @@
+{
+  "title": "Climate change: The 1.5C threshold explained",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Few numbers carry as much weight in climate diplomacy as 1.5C — the ceiling on how far the world's average surface temperature may rise above pre-industrial levels by 2100, written into the 2015 Paris Agreement as a \"stretch target\" alongside its formal aim of keeping warming \"well below\" 2C. Because the treaty never defined a baseline, the IPCC settled on 1850-1900, the earliest stretch with reliable near-global records, even though industrial-era warming had already begun by then. The target was as much a political anchor as a scientific one: Myles Allen of Oxford admits nobody expected Paris to be so ambitious, yet Pauline Dube argues the figure gave the world a focal point it had lacked. Sea level rise would run about 10cm (4in) lower at 1.5C than at 2C, though irreversible ice-sheet melting could be triggered between the two thresholds. Crucially, impacts don't scale linearly — Allen stresses each tenth of a degree matters more than the last, because ecosystems and economies grew up with the stable climate of the late nineteenth and early twentieth centuries. The measurement itself is slippery: the threshold refers to a decadal average known only to within about a tenth of a degree, even as individual days breach it (roughly one-third of days in 2023) and regions like the Arctic warm nearly four times faster than the global average since 1979. A new analysis suggests the threshold could arrive by 2029, ahead of the IPCC's 50% chance by the mid-2030s. Overshoot is \"fast becoming inevitable,\" and avoiding it outright demands emissions cuts of 43% versus 2019. Clawing back below 1.5C afterward would mean carbon removal on the order of 10-15 billion tonnes of CO2 a year — technologies King calls a necessary but terrible backstop, since permafrost, ice sheets, and ocean acidity would take centuries to recover regardless. Some, including King's CCAG, argue even 1.5C is too high and warming should return below 1C; Bill Gates saw no chance of holding 1.5C, while IEA chief Fatih Birol insists the narrowing odds are still worth fighting. Allen's own math is bracing: fully abating 2022's fossil fuel CO2 would cost about $6tn (£4.7tn) against the $13tn (£10tn) spent on fossil fuels that year. He watches for positive tipping points — renewables, electric vehicles — while Dube wants justice: loss and damage funding for nations that did least to cause a crisis now threatening them.",
+  "sentences": [
+    "Few numbers carry as much weight in climate diplomacy as 1.5C — the ceiling on how far the world's average surface temperature may rise above pre-industrial levels by 2100, written into the 2015 Paris Agreement as a \"stretch target\" alongside its formal aim of keeping warming \"well below\" 2C.",
+    "Because the treaty never defined a baseline, the IPCC settled on 1850-1900, the earliest stretch with reliable near-global records, even though industrial-era warming had already begun by then.",
+    "The target was as much a political anchor as a scientific one: Myles Allen of Oxford admits nobody expected Paris to be so ambitious, yet Pauline Dube argues the figure gave the world a focal point it had lacked.",
+    "Sea level rise would run about 10cm (4in) lower at 1.5C than at 2C, though irreversible ice-sheet melting could be triggered between the two thresholds.",
+    "Crucially, impacts don't scale linearly — Allen stresses each tenth of a degree matters more than the last, because ecosystems and economies grew up with the stable climate of the late nineteenth and early twentieth centuries.",
+    "The measurement itself is slippery: the threshold refers to a decadal average known only to within about a tenth of a degree, even as individual days breach it (roughly one-third of days in 2023) and regions like the Arctic warm nearly four times faster than the global average since 1979.",
+    "A new analysis suggests the threshold could arrive by 2029, ahead of the IPCC's 50% chance by the mid-2030s.",
+    "Overshoot is \"fast becoming inevitable,\" and avoiding it outright demands emissions cuts of 43% versus 2019.",
+    "Clawing back below 1.5C afterward would mean carbon removal on the order of 10-15 billion tonnes of CO2 a year — technologies King calls a necessary but terrible backstop, since permafrost, ice sheets, and ocean acidity would take centuries to recover regardless.",
+    "Some, including King's CCAG, argue even 1.5C is too high and warming should return below 1C; Bill Gates saw no chance of holding 1.5C, while IEA chief Fatih Birol insists the narrowing odds are still worth fighting.",
+    "Allen's own math is bracing: fully abating 2022's fossil fuel CO2 would cost about $6tn (£4.7tn) against the $13tn (£10tn) spent on fossil fuels that year.",
+    "He watches for positive tipping points — renewables, electric vehicles — while Dube wants justice: loss and damage funding for nations that did least to cause a crisis now threatening them."
+  ],
+  "questions": [
+    {
+      "question": "What temperature limit is central to climate change talks?",
+      "options": [
+        "1.0C",
+        "1.5C",
+        "2.5C",
+        "4.0C"
+      ],
+      "answer": "1.5C"
+    },
+    {
+      "question": "Why do scientists use 1850–1900 as the baseline for measuring warming?",
+      "options": [
+        "It was the period with reliable measurements from around the world.",
+        "It was the coldest period ever recorded everywhere.",
+        "It was the year when the Paris Agreement was signed.",
+        "It was when all industrial pollution had stopped."
+      ],
+      "answer": "It was the period with reliable measurements from around the world."
+    },
+    {
+      "question": "Why does the advanced summary describe carbon removal after an overshoot of 1.5C as a necessary but terrible backstop?",
+      "options": [
+        "It could lower temperatures, but ecosystems and societies would still face damage lasting for centuries.",
+        "It would immediately prevent all sea-level rise and restore the climate to its pre-industrial state.",
+        "It is inexpensive today, but countries have not yet agreed on how to share the profits.",
+        "It would make further emissions cuts unnecessary once the machines were widely available."
+      ],
+      "answer": "It could lower temperatures, but ecosystems and societies would still face damage lasting for centuries."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231130-climate-crisis-the-15c-global-warming-threshold-explained"
+}

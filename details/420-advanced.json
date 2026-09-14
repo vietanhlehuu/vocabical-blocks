@@ -1,0 +1,53 @@
+{
+  "title": "Why Julius Caesar's Year of Confusion was the longest year in history",
+  "introduction": null,
+  "language": "en",
+  "main_content": "By the 1st Century BC, the Roman calendar had become so detached from reality that harvest celebrations were falling in mid-spring. The original 10-month calendar counted just 304 days; the two idle winter months simply weren't counted at all, as Helen Parish, visiting professor of history at the University of Reading, explains. Around 731BC, Numa Pompilius added 51 days, creating January and February and stretching the year to 355 days — deliberately one day over the 354-day lunar year, since Romans considered even numbers unlucky. February, the lone even month at 28 days, became associated with purification. Still, the calendar ran roughly 11 days behind the solar year, and by around 200BC things were bad enough that an eclipse recorded as occurring on 11 July actually happened on what we'd call 14 March. Priests patched things up by inserting an ad-hoc month, Mercedonius, often for political favor rather than accuracy. In 46BC, on the advice of Sosigenes, an astronomer from Alexandria, Caesar added two unprecedented months of 33 and 34 days, producing a 445-day year with 15 months — the longest in history. Sosigenes also calculated the leap year: since Earth needs about 365.2421897 rotations per orbit, an extra day every four years would fix most of the mismatch. A Roman counting quirk caused early double-counting until Augustus corrected it, restoring true four-year cycles. The Julian system still ran about 11 minutes short each year, which Pope Gregory addressed in 1582 with century-skipping rules — no leap year every 100 years unless the year divides by 400, which is why 2000 was one. Adoption lagged along political lines, leaving countries on different calendars for centuries, and even now the Gregorian calendar will eventually show a one-day error, around the middle of the 56th Century.",
+  "sentences": [
+    "By the 1st Century BC, the Roman calendar had become so detached from reality that harvest celebrations were falling in mid-spring.",
+    "The original 10-month calendar counted just 304 days; the two idle winter months simply weren't counted at all, as Helen Parish, visiting professor of history at the University of Reading, explains.",
+    "Around 731BC, Numa Pompilius added 51 days, creating January and February and stretching the year to 355 days — deliberately one day over the 354-day lunar year, since Romans considered even numbers unlucky.",
+    "February, the lone even month at 28 days, became associated with purification.",
+    "Still, the calendar ran roughly 11 days behind the solar year, and by around 200BC things were bad enough that an eclipse recorded as occurring on 11 July actually happened on what we'd call 14 March.",
+    "Priests patched things up by inserting an ad-hoc month, Mercedonius, often for political favor rather than accuracy.",
+    "In 46BC, on the advice of Sosigenes, an astronomer from Alexandria, Caesar added two unprecedented months of 33 and 34 days, producing a 445-day year with 15 months — the longest in history.",
+    "Sosigenes also calculated the leap year: since Earth needs about 365.2421897 rotations per orbit, an extra day every four years would fix most of the mismatch.",
+    "A Roman counting quirk caused early double-counting until Augustus corrected it, restoring true four-year cycles.",
+    "The Julian system still ran about 11 minutes short each year, which Pope Gregory addressed in 1582 with century-skipping rules — no leap year every 100 years unless the year divides by 400, which is why 2000 was one.",
+    "Adoption lagged along political lines, leaving countries on different calendars for centuries, and even now the Gregorian calendar will eventually show a one-day error, around the middle of the 56th Century."
+  ],
+  "questions": [
+    {
+      "question": "What did King Numa Pompilius add to the Roman calendar?",
+      "options": [
+        "51 days and the months of January and February",
+        "Two months with 33 and 34 days",
+        "A leap day every four years",
+        "The century-skipping rules"
+      ],
+      "answer": "51 days and the months of January and February"
+    },
+    {
+      "question": "Why did Numa Pompilius make the new Roman year 355 days long, one day longer than the lunar year?",
+      "options": [
+        "Romans believed even numbers were unlucky",
+        "Priests wanted more time to gain political favor",
+        "The solar year was exactly 355 days long",
+        "Harvest festivals had to take place in spring"
+      ],
+      "answer": "Romans believed even numbers were unlucky"
+    },
+    {
+      "question": "Which statement best explains how Roman calendar reforms reduced the gap with the seasons over time and why the Gregorian calendar will eventually be one day out of step?",
+      "options": [
+        "Several reforms reduced the mismatch, but even the Gregorian rules will eventually be off by one day",
+        "Political leaders kept changing the calendar, so no reform ever made it closer to the solar year",
+        "Caesar's 445-day year permanently matched Earth's orbit, so later reforms were unnecessary",
+        "The Gregorian calendar ended all differences between countries and will remain exact forever"
+      ],
+      "answer": "Several reforms reduced the mismatch, but even the Gregorian rules will eventually be off by one day"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240227-how-julius-caesar-made-the-longest-year-in-history-and-brought-us-leap-years"
+}

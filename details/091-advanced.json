@@ -1,0 +1,55 @@
+{
+  "title": "How bad smells affect your health",
+  "introduction": null,
+  "language": "en",
+  "main_content": "That foul smell drifting over the fence may do more than ruin your afternoon. For Elaine Corner, a retired teacher in Westbury, England, odors from a nearby waste treatment plant make her garden unbearable — she compares it to \"walking behind an open bin lorry\" — and her experience reflects a growing body of research on how odor pollution touches both body and mind. Studies tie unpleasant urban odors to complaints ranging from headaches and nausea to breathing difficulty and disturbed sleep. Johan Lundström of Sweden's Karolinska Institute describes smell as part of our behavioral immune system: his work shows the brain processes odor signals within about 300 milliseconds, and people instinctively pull away from a stench. Pairing a smell with an electric shock lowers the concentration at which people detect it, and hydrogen sulfide, the rotten-egg gas from sewage processing, can be perceived at just 0.5 parts per billion. Yet scientists caution that the physiological story is unsettled: a 2021 review found \"biological plausibility\" behind symptoms like headache or vomiting — nasty odors can trigger the vagus nerve — but concluded that more research is needed to draw clear-cut conclusions. Pamela Dalton of the Monell Chemical Senses Center, who has spent 32 years studying odors, argues that anxiety mediates the harm: the more you dread a smell, the more it can affect your health. Persistent stink can also drive maladaptive actions — keeping windows shut in hot weather, skipping exercise — which carry their own costs. Responses vary widely with age, gender, allergies, and lifestyle, and repeated exposure doesn't guarantee habituation. The burden isn't shared evenly either: studies in Europe and the UK suggest low-income communities are likelier to live within 1.25 miles (2km) of incinerators and landfills. Still, complaints have forced plants to scale down, and Chile and Lithuania are among countries tightening rules. There's a consolation: good olfaction matters — a poor sense of smell is linked to a 46% higher risk of dying within 10 years among older adults. Hills Waste Solutions, the site's operator, says it is working with the Environment Agency to address odor concerns.",
+  "sentences": [
+    "That foul smell drifting over the fence may do more than ruin your afternoon.",
+    "For Elaine Corner, a retired teacher in Westbury, England, odors from a nearby waste treatment plant make her garden unbearable — she compares it to \"walking behind an open bin lorry\" — and her experience reflects a growing body of research on how odor pollution touches both body and mind.",
+    "Studies tie unpleasant urban odors to complaints ranging from headaches and nausea to breathing difficulty and disturbed sleep.",
+    "Johan Lundström of Sweden's Karolinska Institute describes smell as part of our behavioral immune system: his work shows the brain processes odor signals within about 300 milliseconds, and people instinctively pull away from a stench.",
+    "Pairing a smell with an electric shock lowers the concentration at which people detect it, and hydrogen sulfide, the rotten-egg gas from sewage processing, can be perceived at just 0.5 parts per billion.",
+    "Yet scientists caution that the physiological story is unsettled: a 2021 review found \"biological plausibility\" behind symptoms like headache or vomiting — nasty odors can trigger the vagus nerve — but concluded that more research is needed to draw clear-cut conclusions.",
+    "Pamela Dalton of the Monell Chemical Senses Center, who has spent 32 years studying odors, argues that anxiety mediates the harm: the more you dread a smell, the more it can affect your health.",
+    "Persistent stink can also drive maladaptive actions — keeping windows shut in hot weather, skipping exercise — which carry their own costs.",
+    "Responses vary widely with age, gender, allergies, and lifestyle, and repeated exposure doesn't guarantee habituation.",
+    "The burden isn't shared evenly either: studies in Europe and the UK suggest low-income communities are likelier to live within 1.25 miles (2km) of incinerators and landfills.",
+    "Still, complaints have forced plants to scale down, and Chile and Lithuania are among countries tightening rules.",
+    "There's a consolation: good olfaction matters — a poor sense of smell is linked to a 46% higher risk of dying within 10 years among older adults.",
+    "Hills Waste Solutions, the site's operator, says it is working with the Environment Agency to address odor concerns."
+  ],
+  "questions": [
+    {
+      "question": "What health problem can bad smells cause?",
+      "options": [
+        "Headaches",
+        "Stomach pain",
+        "A skin rash",
+        "A broken bone"
+      ],
+      "answer": "Headaches"
+    },
+    {
+      "question": "What did researchers find when they paired a smell with an electric shock?",
+      "options": [
+        "People stopped noticing the smell completely.",
+        "People detected the smell at lower concentrations.",
+        "People slept better after smelling it.",
+        "People became unable to breathe near the smell."
+      ],
+      "answer": "People detected the smell at lower concentrations."
+    },
+    {
+      "question": "Which statement best captures why the health effects of persistent bad smells can differ from person to person?",
+      "options": [
+        "Their effects are determined only by how strong the smell is.",
+        "Anxiety, individual characteristics, and behavior can all shape their effects.",
+        "Repeated exposure always makes everyone become accustomed to the smell.",
+        "They affect all communities equally, regardless of living conditions."
+      ],
+      "answer": "Anxiety, individual characteristics, and behavior can all shape their effects."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260403-how-bad-odours-affect-your-health"
+}

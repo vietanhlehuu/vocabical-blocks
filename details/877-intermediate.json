@@ -1,0 +1,42 @@
+{
+  "title": "What is endometriosis?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Endometriosis is a condition linked to menstruation in which tissue similar to the lining of the womb grows elsewhere in the body - in the fallopian tubes, bowel and, in rare cases, even the lungs or brain. In the US and many other countries it affects about one in 10 women of reproductive age; globally, roughly 176 million people have it. The main symptom is severe pelvic pain, often with fatigue and heavy periods. Yet the condition is under-researched: in the US it gets about $16 million in funding each year, while Crohn's disease, which affects fewer people (1 in 100 versus 1 in 10), receives $90 million. Nobody knows what causes it, there is no cure, and diagnosis takes an average of 6.6 years worldwide - up to 27 years in one UK study. Many women are first misdiagnosed or told their pain isn't real. The condition is also linked to infertility: 30-50% of women with endometriosis have fertility problems. A 2012 study across 10 countries found it costs each patient an average of 9,579 euros a year. Hormonal treatments and painkillers can ease symptoms but don't cure the disease, and both have side effects. Australia launched a national action plan in 2017, and awareness is slowly growing, though many patients are still waiting for answers.",
+  "sentences": [
+    "Endometriosis is a condition linked to menstruation in which tissue similar to the lining of the womb grows elsewhere in the body - in the fallopian tubes, bowel and, in rare cases, even the lungs or brain.",
+    "In the US and many other countries it affects about one in 10 women of reproductive age; globally, roughly 176 million people have it.",
+    "The main symptom is severe pelvic pain, often with fatigue and heavy periods.",
+    "Yet the condition is under-researched: in the US it gets about $16 million in funding each year, while Crohn's disease, which affects fewer people (1 in 100 versus 1 in 10), receives $90 million.",
+    "Nobody knows what causes it, there is no cure, and diagnosis takes an average of 6.6 years worldwide - up to 27 years in one UK study.",
+    "Many women are first misdiagnosed or told their pain isn't real.",
+    "The condition is also linked to infertility: 30-50% of women with endometriosis have fertility problems.",
+    "A 2012 study across 10 countries found it costs each patient an average of 9,579 euros a year.",
+    "Hormonal treatments and painkillers can ease symptoms but don't cure the disease, and both have side effects.",
+    "Australia launched a national action plan in 2017, and awareness is slowly growing, though many patients are still waiting for answers."
+  ],
+  "questions": [
+    {
+      "question": "About what percentage of women have endometriosis?",
+      "options": [
+        "About 1%",
+        "About 10%",
+        "About 25%",
+        "About 50%"
+      ],
+      "answer": "About 10%"
+    },
+    {
+      "question": "Why is endometriosis described as under-researched in the United States?",
+      "options": [
+        "It affects fewer people than Crohn's disease but receives more funding.",
+        "It affects more people than Crohn's disease but receives much less funding.",
+        "It affects about the same number of people as Crohn's disease and receives the same funding.",
+        "It affects more people than Crohn's disease and receives much more funding."
+      ],
+      "answer": "It affects more people than Crohn's disease but receives much less funding."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190116-what-is-endometriosis"
+}

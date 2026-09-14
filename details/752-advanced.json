@@ -1,0 +1,52 @@
+{
+  "title": "Should astronauts abandon the space station?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Twenty years after its first crew moved in, the International Space Station remains both a triumph and a target for criticism. When the Zarya module launched in November 1998, few editors thought it mattered; the station was already late, badly over budget, and dismissed by a UK space official as an \"orbiting white elephant.\" Yet it was completed at a cost of roughly $150bn (£116bn), funded by taxpayers in the United States, Russia, Europe, Canada, and Japan. Since Expedition-1 arrived in November 2000, humans have lived aboard continuously — 243 visitors from 19 countries so far, conducting some 3,000 experiments in a structure the size of an American football pitch. Whether that justifies the price is contested. Lord Rees, the UK's Astronomer Royal, argues the ISS has produced little science worth a \"12-figure sum\" and points to robotic missions — Hubble, the Mars and Jupiter probes, even a 2014 landing on a comet 56 billion kilometers from Earth — as delivering far more news and discovery per dollar. Linda Billings of the National Institute of Aerospace goes further, calling human spaceflight \"corrupt\" in the sense of broken: expensive, inefficient, and propelled by what she sees as an ideology of conquest. She also highlights an uncomfortable inequality — with one exception, cosmonaut Valentina Tereshkova, the first astronaut generation was all white men, mostly military test pilots — and attorney Robert Patillo predicts privately owned space stations by the 2050s, raising questions about who benefits. Even Mars settlement advocates face hard physics: any distress call from 225 million kilometers away would take up to 24 minutes each way. Perhaps the station's real legacy, though, is simpler — astronauts consistently say that gazing down at Earth from the window is what moves them most.",
+  "sentences": [
+    "Twenty years after its first crew moved in, the International Space Station remains both a triumph and a target for criticism.",
+    "When the Zarya module launched in November 1998, few editors thought it mattered; the station was already late, badly over budget, and dismissed by a UK space official as an \"orbiting white elephant.\"",
+    "Yet it was completed at a cost of roughly $150bn (£116bn), funded by taxpayers in the United States, Russia, Europe, Canada, and Japan.",
+    "Since Expedition-1 arrived in November 2000, humans have lived aboard continuously — 243 visitors from 19 countries so far, conducting some 3,000 experiments in a structure the size of an American football pitch.",
+    "Whether that justifies the price is contested.",
+    "Lord Rees, the UK's Astronomer Royal, argues the ISS has produced little science worth a \"12-figure sum\" and points to robotic missions — Hubble, the Mars and Jupiter probes, even a 2014 landing on a comet 56 billion kilometers from Earth — as delivering far more news and discovery per dollar.",
+    "Linda Billings of the National Institute of Aerospace goes further, calling human spaceflight \"corrupt\" in the sense of broken: expensive, inefficient, and propelled by what she sees as an ideology of conquest.",
+    "She also highlights an uncomfortable inequality — with one exception, cosmonaut Valentina Tereshkova, the first astronaut generation was all white men, mostly military test pilots — and attorney Robert Patillo predicts privately owned space stations by the 2050s, raising questions about who benefits.",
+    "Even Mars settlement advocates face hard physics: any distress call from 225 million kilometers away would take up to 24 minutes each way.",
+    "Perhaps the station's real legacy, though, is simpler — astronauts consistently say that gazing down at Earth from the window is what moves them most."
+  ],
+  "questions": [
+    {
+      "question": "What do astronauts say is the best thing about space?",
+      "options": [
+        "Looking down at Earth",
+        "Moving to Mars",
+        "Eating food in space",
+        "Building robot ships"
+      ],
+      "answer": "Looking down at Earth"
+    },
+    {
+      "question": "Why does Lord Rees believe that public money should be spent on robot missions instead of the ISS?",
+      "options": [
+        "Robots have sent back much more scientific information from places such as Mars and Jupiter.",
+        "Robots can carry astronauts safely to Mars in less than 24 minutes.",
+        "The ISS has never hosted a scientific experiment or visitor.",
+        "The countries funding the ISS have stopped paying for it."
+      ],
+      "answer": "Robots have sent back much more scientific information from places such as Mars and Jupiter."
+    },
+    {
+      "question": "What broader question is raised by the prediction of privately owned space stations by the 2050s?",
+      "options": [
+        "Who will benefit from privately owned space stations?",
+        "Which country will be the first to build a football stadium in space?",
+        "How can astronauts avoid seeing Earth from the station windows?",
+        "Whether Mars is closer to Earth than Jupiter is."
+      ],
+      "answer": "Who will benefit from privately owned space stations?"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20201030-should-astronauts-abandon-the-space-station"
+}

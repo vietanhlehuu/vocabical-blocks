@@ -1,0 +1,51 @@
+{
+  "title": "The rocket scientists mixing up a giant firework",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep in tropical South American jungle, at Europe's spaceport in Kourou, French Guiana, engineers mix solid rocket fuel in a process its makers compare to baking a cake — except this 'cake' is explosive enough that the whole operation runs behind thick concrete walls, controlled remotely from a blockhouse hundreds of meters away, behind security fences and watchtowers. One of the world's largest mixers blends 12-tonne batches, its blades swirling 500 to 1,000 times a minute while never grazing the sides for fear of a spark. Aluminum, iron oxide and binding chemicals sit in heated pots before ammonium perchlorate powder drops in; the exact recipe, like the Colonel's herbs and spices, is a company secret. The propellant is then poured into carbon-fiber casings around a mandrel, cooked into solidity, tested, and stored for a month to stabilize. Since a lit solid rocket can't be shut off, shipping one across the Atlantic is deemed too dangerous — which is why the factory sits at the launch site. The fuel powers Ariane 5 boosters and Vega's first three stages; Ariane 5 has logged 98 launches with just two failures since 1996, while all 11 Vega flights since 2012 succeeded. Both rockets now face competition, though, so Europe is preparing the P120C — with 140 tonnes of propellant, the largest single-structure solid booster ever made — funded by Esa and shared between Ariane 6 and Vega C, the first time one stage has served two launch vehicles. On the pad, engineer Marco Calcabrini has just 31 days between arrival and launch, eight of them for fitting the satellite. But there's a catch: once ignited, a Vega burns until empty, and its precision carbon-fiber body falls into the ocean, too distorted to reuse — gone forever after all that careful manufacturing.",
+  "sentences": [
+    "Deep in tropical South American jungle, at Europe's spaceport in Kourou, French Guiana, engineers mix solid rocket fuel in a process its makers compare to baking a cake — except this 'cake' is explosive enough that the whole operation runs behind thick concrete walls, controlled remotely from a blockhouse hundreds of meters away, behind security fences and watchtowers.",
+    "One of the world's largest mixers blends 12-tonne batches, its blades swirling 500 to 1,000 times a minute while never grazing the sides for fear of a spark.",
+    "Aluminum, iron oxide and binding chemicals sit in heated pots before ammonium perchlorate powder drops in; the exact recipe, like the Colonel's herbs and spices, is a company secret.",
+    "The propellant is then poured into carbon-fiber casings around a mandrel, cooked into solidity, tested, and stored for a month to stabilize.",
+    "Since a lit solid rocket can't be shut off, shipping one across the Atlantic is deemed too dangerous — which is why the factory sits at the launch site.",
+    "The fuel powers Ariane 5 boosters and Vega's first three stages; Ariane 5 has logged 98 launches with just two failures since 1996, while all 11 Vega flights since 2012 succeeded.",
+    "Both rockets now face competition, though, so Europe is preparing the P120C — with 140 tonnes of propellant, the largest single-structure solid booster ever made — funded by Esa and shared between Ariane 6 and Vega C, the first time one stage has served two launch vehicles.",
+    "On the pad, engineer Marco Calcabrini has just 31 days between arrival and launch, eight of them for fitting the satellite.",
+    "But there's a catch: once ignited, a Vega burns until empty, and its precision carbon-fiber body falls into the ocean, too distorted to reuse — gone forever after all that careful manufacturing."
+  ],
+  "questions": [
+    {
+      "question": "What happens to the rocket fuel after workers cook the liquid?",
+      "options": [
+        "It becomes solid.",
+        "It becomes colder and stays liquid.",
+        "It turns into a gas.",
+        "It disappears completely."
+      ],
+      "answer": "It becomes solid."
+    },
+    {
+      "question": "Why must the rockets be built at the launch site instead of being shipped across the Atlantic?",
+      "options": [
+        "The rockets are too large to fit on ships.",
+        "Once solid fuel is lit, it cannot be stopped, so shipping it is too dangerous.",
+        "The launch site is the only place where workers can find aluminum.",
+        "The rockets need to be tested only in tropical weather."
+      ],
+      "answer": "Once solid fuel is lit, it cannot be stopped, so shipping it is too dangerous."
+    },
+    {
+      "question": "What makes the P120C especially significant for Europe's launch vehicles?",
+      "options": [
+        "It is the first liquid-fuel engine used by both Ariane 6 and Vega C.",
+        "It is the largest solid booster ever made in one structure and will serve both Ariane 6 and Vega C.",
+        "It allows solid rocket fuel to be switched off and reused after launch.",
+        "It replaces every stage of Ariane 5 and Vega with a smaller booster."
+      ],
+      "answer": "It is the largest solid booster ever made in one structure and will serve both Ariane 6 and Vega C."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180706-the-rocket-scientists-mixing-up-a-giant-firework"
+}

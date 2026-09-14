@@ -1,0 +1,42 @@
+{
+  "title": "The switch that saved a Moon mission from disaster",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In November 1969, four months after Apollo 11, Nasa launched Apollo 12 toward an area of the Moon called the Ocean of Storms. Commander Pete Conrad aimed for a precision landing near the unmanned Surveyor 3 probe. On 14 November, the 111-meter Saturn 5 rocket lifted off from Cape Canaveral, Florida. But 36 seconds into the flight, lightning struck the rocket twice, and nearly every electrical system in the capsule failed. In mission control, a young engineer named John Aaron, about 25 years old, suggested an unfamiliar fix: \"Try SCE to Aux\". Commander Conrad didn't know the switch either, but Al Bean did — it was right in front of him — and the systems came back online. Four days later, Conrad and Bean landed just meters from Surveyor 3. Nasa hoped the first live color TV broadcast from the Moon would keep the public interested, but Bean accidentally pointed the camera at the Sun, apparently damaging it beyond repair. TV networks filled the gap with actors and puppets pretending to Moonwalk. Still, in scientific and engineering terms Apollo 12 was a near-flawless mission: its instruments kept sending back data for almost a decade.",
+  "sentences": [
+    "In November 1969, four months after Apollo 11, Nasa launched Apollo 12 toward an area of the Moon called the Ocean of Storms.",
+    "Commander Pete Conrad aimed for a precision landing near the unmanned Surveyor 3 probe.",
+    "On 14 November, the 111-meter Saturn 5 rocket lifted off from Cape Canaveral, Florida.",
+    "But 36 seconds into the flight, lightning struck the rocket twice, and nearly every electrical system in the capsule failed.",
+    "In mission control, a young engineer named John Aaron, about 25 years old, suggested an unfamiliar fix: \"Try SCE to Aux\".",
+    "Commander Conrad didn't know the switch either, but Al Bean did — it was right in front of him — and the systems came back online.",
+    "Four days later, Conrad and Bean landed just meters from Surveyor 3.",
+    "Nasa hoped the first live color TV broadcast from the Moon would keep the public interested, but Bean accidentally pointed the camera at the Sun, apparently damaging it beyond repair.",
+    "TV networks filled the gap with actors and puppets pretending to Moonwalk.",
+    "Still, in scientific and engineering terms Apollo 12 was a near-flawless mission: its instruments kept sending back data for almost a decade."
+  ],
+  "questions": [
+    {
+      "question": "What did John Aaron tell the crew to do after lightning hit the rocket?",
+      "options": [
+        "Flip one switch: SCE to Aux",
+        "Land immediately on the Moon",
+        "Turn off the guidance computer",
+        "Point the TV camera at the Sun"
+      ],
+      "answer": "Flip one switch: SCE to Aux"
+    },
+    {
+      "question": "Why did the first live color TV broadcast from the Moon end early?",
+      "options": [
+        "The camera was accidentally pointed at the Sun and was apparently damaged.",
+        "The astronauts landed far from Surveyor 3 and lost the signal.",
+        "Lightning destroyed all of the mission's scientific instruments.",
+        "Television networks refused to show any pictures from the Moon."
+      ],
+      "answer": "The camera was accidentally pointed at the Sun and was apparently damaged."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20191108-the-switch-that-saved-a-moon-mission-from-disaster"
+}

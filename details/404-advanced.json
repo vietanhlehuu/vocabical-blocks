@@ -1,0 +1,53 @@
+{
+  "title": "We rely heavily on lithium batteries – but there's a growing array of alternatives",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Batteries are central to the push toward electric vehicles and renewable energy, yet the lithium-ion versions that dominate today are difficult to recycle and demand huge amounts of water and energy. Extracting lithium through evaporation ponds, as in Chile, may release contaminants into the environment, and mining-related water scarcity has threatened indigenous livelihoods, while hard rock mining emits roughly 15 tonnes of CO2 for every tonne of lithium mined. The market pressure is enormous: lithium was designated a \"critical raw material\" by the European Union in 2020, and the lithium battery market is predicted to grow from $57bn (£45bn) in 2023 to $187bn (£150bn) by 2032. Sodium-ion batteries, which swap lithium for an element abundant in table salt — there's 23,600 ppm of sodium in the earth's crust versus just 20 ppm of lithium — are among the most promising. James Quinn of UK-based Faradion says sodium is cheaper and far less water-intensive to source, and that sodium cells can be discharged to zero volts for safer storage and transit. Because the same plants that make lithium-ion cells can manufacture sodium batteries, production scales quickly, though the catch is lower energy density, 140-160 Wh/kg against lithium's 150-220 Wh/kg, plus shorter life: about 5,000 charging cycles versus 8,000-10,000 for lithium-iron phosphate, though researchers in China reached 6,000 cycles in 2023. Shirley Meng of the University of Chicago says it is less likely that sodium will be scaled commercially for long-range EVs. Solid-state batteries offer higher energy density and lower flammability risk, and Colorado-based Solid Power claims a sulfide electrolyte design 50-100% denser than modern lithium-ion, aiming to supply 800,000 EVs a year by 2028. Still, an ideal solid electrolyte hasn't been found, and costs remain above lithium-ion; today they mainly serve wearables, IoT devices, and implants like llika's Stereax M300 hip device. Lithium-sulfur batteries could reach nine times lithium-ion's energy density using abundant sulfur — the US alone produces 8.6 million tonnes a year — but prototypes have managed as few as 50 charge cycles. As Maria Forsyth of Deakin University puts it, the goal isn't one replacement but a diversification of battery technology.",
+  "sentences": [
+    "Batteries are central to the push toward electric vehicles and renewable energy, yet the lithium-ion versions that dominate today are difficult to recycle and demand huge amounts of water and energy.",
+    "Extracting lithium through evaporation ponds, as in Chile, may release contaminants into the environment, and mining-related water scarcity has threatened indigenous livelihoods, while hard rock mining emits roughly 15 tonnes of CO2 for every tonne of lithium mined.",
+    "The market pressure is enormous: lithium was designated a \"critical raw material\" by the European Union in 2020, and the lithium battery market is predicted to grow from $57bn (£45bn) in 2023 to $187bn (£150bn) by 2032.",
+    "Sodium-ion batteries, which swap lithium for an element abundant in table salt — there's 23,600 ppm of sodium in the earth's crust versus just 20 ppm of lithium — are among the most promising.",
+    "James Quinn of UK-based Faradion says sodium is cheaper and far less water-intensive to source, and that sodium cells can be discharged to zero volts for safer storage and transit.",
+    "Because the same plants that make lithium-ion cells can manufacture sodium batteries, production scales quickly, though the catch is lower energy density, 140-160 Wh/kg against lithium's 150-220 Wh/kg, plus shorter life: about 5,000 charging cycles versus 8,000-10,000 for lithium-iron phosphate, though researchers in China reached 6,000 cycles in 2023.",
+    "Shirley Meng of the University of Chicago says it is less likely that sodium will be scaled commercially for long-range EVs.",
+    "Solid-state batteries offer higher energy density and lower flammability risk, and Colorado-based Solid Power claims a sulfide electrolyte design 50-100% denser than modern lithium-ion, aiming to supply 800,000 EVs a year by 2028.",
+    "Still, an ideal solid electrolyte hasn't been found, and costs remain above lithium-ion; today they mainly serve wearables, IoT devices, and implants like llika's Stereax M300 hip device.",
+    "Lithium-sulfur batteries could reach nine times lithium-ion's energy density using abundant sulfur — the US alone produces 8.6 million tonnes a year — but prototypes have managed as few as 50 charge cycles.",
+    "As Maria Forsyth of Deakin University puts it, the goal isn't one replacement but a diversification of battery technology."
+  ],
+  "questions": [
+    {
+      "question": "What is one disadvantage of sodium batteries for cars?",
+      "options": [
+        "They are difficult to move safely.",
+        "They store less energy, so cars cannot drive as far on one charge.",
+        "They require much more water to produce than lithium batteries.",
+        "They cannot be made in existing battery factories."
+      ],
+      "answer": "They store less energy, so cars cannot drive as far on one charge."
+    },
+    {
+      "question": "Why can sodium-ion batteries be cheaper and greener to source than lithium-ion batteries?",
+      "options": [
+        "Extracting one tonne of lithium uses 682 times more water than extracting one tonne of sodium.",
+        "Sodium batteries last longer than lithium-iron phosphate batteries.",
+        "Sodium batteries have a higher energy density than lithium batteries.",
+        "Sodium is found only in special minerals that are easy to recycle."
+      ],
+      "answer": "Extracting one tonne of lithium uses 682 times more water than extracting one tonne of sodium."
+    },
+    {
+      "question": "Given the different strengths and limitations of sodium-ion, solid-state, and lithium-sulfur batteries, what broader conclusion does the summary support about the future of battery technology?",
+      "options": [
+        "One new battery type will soon replace lithium-ion batteries in every application.",
+        "Lithium-ion batteries will remain the only practical choice for electric vehicles.",
+        "Different battery types may serve different uses, so battery technology will become more diverse.",
+        "Solid-state batteries will replace lithium-ion batteries as soon as their costs fall."
+      ],
+      "answer": "Different battery types may serve different uses, so battery technology will become more diverse."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240319-the-most-sustainable-alternatives-to-lithium-batteries"
+}

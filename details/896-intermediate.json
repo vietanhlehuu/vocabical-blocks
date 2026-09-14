@@ -1,0 +1,44 @@
+{
+  "title": "Heatwaves: What you should try – and not try – to stay cool",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heatwave advice is everywhere, but which tips hold up under scientific scrutiny? Take drinks. Hot tea or coffee can actually cool you faster than an ice-cold one. A warm drink makes you sweat, and sweating brings your core temperature down — the body can produce up to two liters of sweat per hour. Researchers at the University of Ottawa, led by Ollie Jay, measured with eight thermometers across the body and found hot drinks cooled people more. This fails in very humid conditions, though, when sweat can't evaporate. Fans are trickier. They don't cool the air; they help your body's own cooling. It's thought fans might work up to 35C (95F), but around 37C (98.6F) blowing hot air could add heat and cause dehydration. In a 1999 Cincinnati heatwave, 17 people died and 10 had fans running. And heat isn't only dangerous for the elderly — during Europe's 2003 heatwave, at least 30,000 died, and in France, 1,321 of the 15,000 dead were under 64. Finally, keep windows shut on hot days and open at night, and one or two beers can still hydrate rather than dehydrate you.",
+  "sentences": [
+    "Heatwave advice is everywhere, but which tips hold up under scientific scrutiny?",
+    "Take drinks.",
+    "Hot tea or coffee can actually cool you faster than an ice-cold one.",
+    "A warm drink makes you sweat, and sweating brings your core temperature down — the body can produce up to two liters of sweat per hour.",
+    "Researchers at the University of Ottawa, led by Ollie Jay, measured with eight thermometers across the body and found hot drinks cooled people more.",
+    "This fails in very humid conditions, though, when sweat can't evaporate.",
+    "Fans are trickier.",
+    "They don't cool the air; they help your body's own cooling.",
+    "It's thought fans might work up to 35C (95F), but around 37C (98.6F) blowing hot air could add heat and cause dehydration.",
+    "In a 1999 Cincinnati heatwave, 17 people died and 10 had fans running.",
+    "And heat isn't only dangerous for the elderly — during Europe's 2003 heatwave, at least 30,000 died, and in France, 1,321 of the 15,000 dead were under 64.",
+    "Finally, keep windows shut on hot days and open at night, and one or two beers can still hydrate rather than dehydrate you."
+  ],
+  "questions": [
+    {
+      "question": "Why can a hot drink help cool the body?",
+      "options": [
+        "It makes the body sweat, and sweat cools the body.",
+        "It makes the air outside colder.",
+        "It stops the body from losing water.",
+        "It keeps the windows closed all night."
+      ],
+      "answer": "It makes the body sweat, and sweat cools the body."
+    },
+    {
+      "question": "What did Ollie Jay's team find when they measured people with eight thermometers across the body?",
+      "options": [
+        "Hot drinks cooled people more than ice-cold drinks.",
+        "Ice-cold drinks always cooled people more than hot drinks.",
+        "Neither type of drink changed people's body temperature.",
+        "Hot drinks only worked when the air was very humid."
+      ],
+      "answer": "Hot drinks cooled people more than ice-cold drinks."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20180801-what-you-should-and-shouldnt-do-in-a-heatwave"
+}

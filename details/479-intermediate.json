@@ -1,0 +1,42 @@
+{
+  "title": "The drones looking inside explosively intensifying hurricanes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hurricane Otis struck the coast of southern Mexico on 25 October 2023 as a category five hurricane, with winds of 165mph (270km/h). At least 27 people were killed, and the city of Acapulco suffered widespread damage and power outages. What shocked forecasters was how fast the storm grew: it \"explosively intensified\" by 110mph (177km/h) within 24 hours, going from a tropical storm to a category five hurricane. The National Hurricane Center said no hurricane on record had come close to that intensity for that part of Mexico. Scientists worry that climate change is making rapid intensification more common, since rising ocean temperatures feed these storms. To learn more, NOAA has partnered with the US company Saildrone, which builds wind-propelled drones that look like sailboats. These unmanned vessels carry solar-powered sensors that measure ocean currents, heat exchange, and a hurricane's track and intensity, both in the air and below the waves. The data helps scientists build better computer models, so communities can decide whether to evacuate before a storm arrives. Evacuations are costly and complicated, so accurate forecasts matter. During the 2023 season, 12 saildrones were deployed in the western Atlantic, Caribbean, and Gulf of Mexico.",
+  "sentences": [
+    "Hurricane Otis struck the coast of southern Mexico on 25 October 2023 as a category five hurricane, with winds of 165mph (270km/h).",
+    "At least 27 people were killed, and the city of Acapulco suffered widespread damage and power outages.",
+    "What shocked forecasters was how fast the storm grew: it \"explosively intensified\" by 110mph (177km/h) within 24 hours, going from a tropical storm to a category five hurricane.",
+    "The National Hurricane Center said no hurricane on record had come close to that intensity for that part of Mexico.",
+    "Scientists worry that climate change is making rapid intensification more common, since rising ocean temperatures feed these storms.",
+    "To learn more, NOAA has partnered with the US company Saildrone, which builds wind-propelled drones that look like sailboats.",
+    "These unmanned vessels carry solar-powered sensors that measure ocean currents, heat exchange, and a hurricane's track and intensity, both in the air and below the waves.",
+    "The data helps scientists build better computer models, so communities can decide whether to evacuate before a storm arrives.",
+    "Evacuations are costly and complicated, so accurate forecasts matter.",
+    "During the 2023 season, 12 saildrones were deployed in the western Atlantic, Caribbean, and Gulf of Mexico."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Hurricane Otis's winds in only 24 hours?",
+      "options": [
+        "They increased by 110mph (177km/h).",
+        "They decreased by 110mph (177km/h).",
+        "They stayed at 165mph (270km/h).",
+        "They changed from category five to tropical storm."
+      ],
+      "answer": "They increased by 110mph (177km/h)."
+    },
+    {
+      "question": "Why are scientists concerned that climate change may make rapid intensification more common?",
+      "options": [
+        "Because colder oceans make storms move more slowly.",
+        "Because rising ocean temperatures feed these storms.",
+        "Because power outages make hurricanes intensify.",
+        "Because evacuations cause storms to change direction."
+      ],
+      "answer": "Because rising ocean temperatures feed these storms."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231026-the-mystery-of-why-hurricanes-suddenly-intensify"
+}

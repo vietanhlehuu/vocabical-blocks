@@ -1,0 +1,54 @@
+{
+  "title": "What jet lag does to your body - and how to cope",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Jet lag is an often-unavoidable side effect of long-haul travel, and its reach extends well beyond feeling tired. The chief culprit isn't sleep deprivation but disruption to the body's circadian clock, which runs on a cycle of roughly 24 hours and must be nudged back into sync daily by light-sensitive cells in the eye that trigger the pineal gland to release melatonin. When a long flight scrambles that system, the effects ripple through the whole body: cells and organs come under stress, liver and kidney function shift, digestion goes haywire, and brain fog sets in alongside irritability. Russell Foster, a professor of Circadian Neuroscience at the University of Oxford, likens the brain's master clock — the supra-chiasmatic nuclei — to an orchestra conductor that goes missing mid-flight. Symptoms worsen the more time zones you cross, when the days are short, and when flying east. For airline crews, exposure is chronic: one study found female flight attendants on schedules with little rest between flights had higher cortisol in their saliva and smaller right temporal lobes, plus lower memory scores. In hamsters subjected to the equivalent of flying from New York to Paris twice a week, new brain cell growth in the hippocampus dropped, and effects lingered a month later. Mice studies hint at faster tumor growth and a chain of liver disease under chronic jet lag — though these are animal findings, and the elevated cancer rates observed in airline staff come from observational studies where cosmic radiation can't be ruled out as a cause. Mitigation starts before departure: shift bedtime one to two hours earlier for eastward travel, later for westward. Melatonin helped in the 2002 Cochrane Review, but it carries risks — mistimed doses can make jet lag worse, and long-term use has been linked to heart failure — so consult a doctor first. Controlling light exposure at your destination (sometimes wearing sunglasses) and eating on local mealtimes help too. And don't overthink it: an unpublished University of Surrey study suggests the nocebo effect is real, and your body adjusts anyway — about an hour per day heading east, an hour and a half going west.",
+  "sentences": [
+    "Jet lag is an often-unavoidable side effect of long-haul travel, and its reach extends well beyond feeling tired.",
+    "The chief culprit isn't sleep deprivation but disruption to the body's circadian clock, which runs on a cycle of roughly 24 hours and must be nudged back into sync daily by light-sensitive cells in the eye that trigger the pineal gland to release melatonin.",
+    "When a long flight scrambles that system, the effects ripple through the whole body: cells and organs come under stress, liver and kidney function shift, digestion goes haywire, and brain fog sets in alongside irritability.",
+    "Russell Foster, a professor of Circadian Neuroscience at the University of Oxford, likens the brain's master clock — the supra-chiasmatic nuclei — to an orchestra conductor that goes missing mid-flight.",
+    "Symptoms worsen the more time zones you cross, when the days are short, and when flying east.",
+    "For airline crews, exposure is chronic: one study found female flight attendants on schedules with little rest between flights had higher cortisol in their saliva and smaller right temporal lobes, plus lower memory scores.",
+    "In hamsters subjected to the equivalent of flying from New York to Paris twice a week, new brain cell growth in the hippocampus dropped, and effects lingered a month later.",
+    "Mice studies hint at faster tumor growth and a chain of liver disease under chronic jet lag — though these are animal findings, and the elevated cancer rates observed in airline staff come from observational studies where cosmic radiation can't be ruled out as a cause.",
+    "Mitigation starts before departure: shift bedtime one to two hours earlier for eastward travel, later for westward.",
+    "Melatonin helped in the 2002 Cochrane Review, but it carries risks — mistimed doses can make jet lag worse, and long-term use has been linked to heart failure — so consult a doctor first.",
+    "Controlling light exposure at your destination (sometimes wearing sunglasses) and eating on local mealtimes help too.",
+    "And don't overthink it: an unpublished University of Surrey study suggests the nocebo effect is real, and your body adjusts anyway — about an hour per day heading east, an hour and a half going west."
+  ],
+  "questions": [
+    {
+      "question": "What can help set the body's clock each day?",
+      "options": [
+        "Light in your eyes",
+        "Cold air on your skin",
+        "Loud music in your ears",
+        "Exercise after midnight"
+      ],
+      "answer": "Light in your eyes"
+    },
+    {
+      "question": "According to the summary, why is jet lag mainly caused by disruption to the body's biological clock rather than simply by a lack of sleep?",
+      "options": [
+        "The clock must be reset by daily light, and a long flight disrupts its roughly 24-hour cycle.",
+        "Long flights permanently remove the body's need for sleep.",
+        "Jet lag happens because travelers always eat too much food on airplanes.",
+        "The brain's master clock works only when a person stays in one time zone."
+      ],
+      "answer": "The clock must be reset by daily light, and a long flight disrupts its roughly 24-hour cycle."
+    },
+    {
+      "question": "Which qualification most accurately describes the evidence about long-term health risks from chronic jet lag in airline staff?",
+      "options": [
+        "Some studies report biological and memory changes, but animal findings may not apply to people and observational results cannot rule out other causes.",
+        "Research proves that chronic jet lag directly causes cancer in every airline employee.",
+        "Only short-term tiredness has been observed, with no biological or memory changes.",
+        "Animal experiments and staff observations show exactly the same effects and prove the same cause."
+      ],
+      "answer": "Some studies report biological and memory changes, but animal findings may not apply to people and observational results cannot rule out other causes."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260731-what-jet-lag-does-to-your-body-and-how-to-cope"
+}

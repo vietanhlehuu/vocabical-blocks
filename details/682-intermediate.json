@@ -1,0 +1,40 @@
+{
+  "title": "How America is tackling its greatest source of emissions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2019, more than three-quarters of American workers drove alone to work, and the average gas car emits about 4.6 tonnes of CO2 per year — roughly what a person living in France emits in total. Since 2017, transportation has been the largest source of greenhouse gases in the US, mostly because of cars. Only 2% of new cars sold in 2020 were electric, compared with 75% in Norway. President Biden has promised $174 billion for electric vehicles and said half of all new vehicles sold in 2030 will be zero-emissions. But many experts say electric cars alone won't fix the problem; switching everything over could use half of the country's electricity and send demand soaring for minerals like lithium and cobalt. Cities also need better buses, trains, and bike lanes. One surprising idea involves parking: the US has as many as two billion parking spaces, about eight for every car, and free parking encourages driving. Oregon, Utah, and California are testing a tax on miles driven, though it's not clear drivers will accept having their trips tracked, and some people can't afford to live near their jobs.",
+  "sentences": [
+    "In 2019, more than three-quarters of American workers drove alone to work, and the average gas car emits about 4.6 tonnes of CO2 per year — roughly what a person living in France emits in total.",
+    "Since 2017, transportation has been the largest source of greenhouse gases in the US, mostly because of cars.",
+    "Only 2% of new cars sold in 2020 were electric, compared with 75% in Norway.",
+    "President Biden has promised $174 billion for electric vehicles and said half of all new vehicles sold in 2030 will be zero-emissions.",
+    "But many experts say electric cars alone won't fix the problem; switching everything over could use half of the country's electricity and send demand soaring for minerals like lithium and cobalt.",
+    "Cities also need better buses, trains, and bike lanes.",
+    "One surprising idea involves parking: the US has as many as two billion parking spaces, about eight for every car, and free parking encourages driving.",
+    "Oregon, Utah, and California are testing a tax on miles driven, though it's not clear drivers will accept having their trips tracked, and some people can't afford to live near their jobs."
+  ],
+  "questions": [
+    {
+      "question": "Since 2017, which source has produced the most greenhouse gases in the US?",
+      "options": [
+        "Transportation",
+        "Electricity",
+        "Industry",
+        "Homes"
+      ],
+      "answer": "Transportation"
+    },
+    {
+      "question": "What comparison shows that electric cars were much more common among new car sales in Norway than in the US in 2020?",
+      "options": [
+        "2% in the US compared with 75% in Norway",
+        "75% in the US compared with 2% in Norway",
+        "2% in both the US and Norway",
+        "50% in the US compared with 75% in Norway"
+      ],
+      "answer": "2% in the US compared with 75% in Norway"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211019-climate-change-how-the-us-can-drive-less"
+}

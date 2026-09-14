@@ -1,0 +1,52 @@
+{
+  "title": "Are seed oils really bad for you?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Few everyday ingredients have drawn as much online hostility as seed oils. Canola, corn, cottonseed, grapeseed, soy, rice bran, sunflower, and safflower oil have been branded 'the hateful eight', with critics blaming them for heart disease and type 2 diabetes because of their omega-6 content. Yet controlled trials have found omega-6 fatty acids don't increase inflammation; if anything, they produce molecules like lipoxins with powerful anti-inflammatory effects, says Dariush Mozaffarian, director of the Food is Medicine Institute at Tufts University. A recent study tracking the diet and health of over 200,000 Americans for roughly 30 years found that people eating more plant oils were less likely to die from cardiovascular disease or cancer, while higher butter intake was linked to a greater chance of dying. And when Matti Marklund of Johns Hopkins examined fatty acids measured directly in blood — sidestepping the unreliability of self-reported diets — participants with the highest linoleic acid levels had the lowest risk of cardiovascular disease; a 2019 analysis of 30 studies put it at a 7% lower likelihood of developing heart disease. The one genuine caveat is emerging cancer research: a March 2025 study found linoleic acid can fuel growth of triple negative breast cancer cells in the lab, though researcher Nikolaos Koundouros cautions this doesn't necessarily apply to everyone, since cutting out omega-6 entirely could bring harmful side effects. On balance, both the WHO's 2022 review and researchers like Marklund conclude that seed oils are unlikely to harm you — Marklund calls omega-6 fatty acids 'excellent for health'. Mozaffarian suspects the backlash stems from a misplaced mix of partial truths: seed oils often appear in ultra-processed foods whose real dangers come from excess starch, sugar, salt, and additives. Canola oil, he adds, improves cholesterol better than olive oil. Christopher Gardner puts it plainly: he'd hate to see people tossing out seed oils because of an internet panic.",
+  "sentences": [
+    "Few everyday ingredients have drawn as much online hostility as seed oils.",
+    "Canola, corn, cottonseed, grapeseed, soy, rice bran, sunflower, and safflower oil have been branded 'the hateful eight', with critics blaming them for heart disease and type 2 diabetes because of their omega-6 content.",
+    "Yet controlled trials have found omega-6 fatty acids don't increase inflammation; if anything, they produce molecules like lipoxins with powerful anti-inflammatory effects, says Dariush Mozaffarian, director of the Food is Medicine Institute at Tufts University.",
+    "A recent study tracking the diet and health of over 200,000 Americans for roughly 30 years found that people eating more plant oils were less likely to die from cardiovascular disease or cancer, while higher butter intake was linked to a greater chance of dying.",
+    "And when Matti Marklund of Johns Hopkins examined fatty acids measured directly in blood — sidestepping the unreliability of self-reported diets — participants with the highest linoleic acid levels had the lowest risk of cardiovascular disease; a 2019 analysis of 30 studies put it at a 7% lower likelihood of developing heart disease.",
+    "The one genuine caveat is emerging cancer research: a March 2025 study found linoleic acid can fuel growth of triple negative breast cancer cells in the lab, though researcher Nikolaos Koundouros cautions this doesn't necessarily apply to everyone, since cutting out omega-6 entirely could bring harmful side effects.",
+    "On balance, both the WHO's 2022 review and researchers like Marklund conclude that seed oils are unlikely to harm you — Marklund calls omega-6 fatty acids 'excellent for health'.",
+    "Mozaffarian suspects the backlash stems from a misplaced mix of partial truths: seed oils often appear in ultra-processed foods whose real dangers come from excess starch, sugar, salt, and additives.",
+    "Canola oil, he adds, improves cholesterol better than olive oil.",
+    "Christopher Gardner puts it plainly: he'd hate to see people tossing out seed oils because of an internet panic."
+  ],
+  "questions": [
+    {
+      "question": "What did the large US study find about people who ate more plant oils?",
+      "options": [
+        "They were less likely to die from heart disease or cancer.",
+        "They were more likely to die from heart disease or cancer.",
+        "They had a higher risk of dying because they ate less butter.",
+        "They had no difference in health compared with people who ate more butter."
+      ],
+      "answer": "They were less likely to die from heart disease or cancer."
+    },
+    {
+      "question": "According to the evidence and experts in the summary, what is the better approach to omega-6 and omega-3 fats?",
+      "options": [
+        "Avoid both omega-6 and omega-3 fats completely.",
+        "Eat more omega-3 fats instead of cutting back on omega-6 fats.",
+        "Cut back on omega-3 fats so that omega-6 fats become stronger.",
+        "Replace all plant oils with butter to balance the two types of fat."
+      ],
+      "answer": "Eat more omega-3 fats instead of cutting back on omega-6 fats."
+    },
+    {
+      "question": "What caveat did the March 2025 laboratory study introduce about linoleic acid, and why did the researchers say it does not necessarily mean that everyone should eliminate omega-6 fats?",
+      "options": [
+        "It found that linoleic acid can fuel the growth of triple-negative breast cancer cells in the lab, but eliminating omega-6 entirely could also cause harmful side effects.",
+        "It proved that linoleic acid causes breast cancer in everyone, so all omega-6 fats should be eliminated immediately.",
+        "It showed that linoleic acid prevents all cancer cells from growing, so eating more omega-6 is always advisable.",
+        "It found that omega-6 fats increase inflammation in every person, although the study did not examine cancer cells."
+      ],
+      "answer": "It found that linoleic acid can fuel the growth of triple-negative breast cancer cells in the lab, but eliminating omega-6 entirely could also cause harmful side effects."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250530-are-seed-oils-really-bad-for-you"
+}

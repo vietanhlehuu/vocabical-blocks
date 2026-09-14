@@ -1,0 +1,53 @@
+{
+  "title": "YouTube secretly used AI to edit people's videos. The results could bend reality",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Over the past few months, YouTube quietly applied AI-based enhancements to some creators' videos without telling them or asking permission. Rick Beato, whose music channel has more than five million subscribers and nearly 2,000 videos, noticed his hair looked odd and his skin seemed almost made up. Fellow YouTuber Rhett Shull spotted similar artifacts in his own posts; his video on the subject has drawn over 500,000 views. Complaints on social media date back to at least June, and after months of rumors the company confirmed it is running an experiment on select YouTube Shorts, using \"traditional machine learning technology\" to unblur, denoise and improve clarity. Rene Ritchie, YouTube's head of editorial and creator liaison, announced the test on X, but the company did not answer whether users will ever be given a choice. Samuel Woolley, the Dietrich chair of disinformation studies at the University of Pittsburgh, argues the phrase \"machine learning\" is a misdirection, since machine learning is actually a subfield of artificial intelligence. Unlike phone features users can switch on themselves, he notes, this is a company altering leading creators' work and distributing it publicly without their consent. The episode fits a larger pattern: Netflix's apparent AI remaster of '80s sitcoms drew criticism in March 2025, Samsung was caught enhancing Moon photos in 2023, and Google's Pixel 10 offers generative zoom up to 100x plus Best Take, which compiles smiles into pictures of moments that never happened. Jill Walker Rettberg of the University of Bergen asks what algorithms do to our relationship with reality. Woolley sees echoes of old Photoshop anxieties, but says AI puts those trends \"on steroids,\" and warns it risks blurring what people can trust online. Beato, for his part, remains a fan: \"YouTube changed my life.\"",
+  "sentences": [
+    "Over the past few months, YouTube quietly applied AI-based enhancements to some creators' videos without telling them or asking permission.",
+    "Rick Beato, whose music channel has more than five million subscribers and nearly 2,000 videos, noticed his hair looked odd and his skin seemed almost made up.",
+    "Fellow YouTuber Rhett Shull spotted similar artifacts in his own posts; his video on the subject has drawn over 500,000 views.",
+    "Complaints on social media date back to at least June, and after months of rumors the company confirmed it is running an experiment on select YouTube Shorts, using \"traditional machine learning technology\" to unblur, denoise and improve clarity.",
+    "Rene Ritchie, YouTube's head of editorial and creator liaison, announced the test on X, but the company did not answer whether users will ever be given a choice.",
+    "Samuel Woolley, the Dietrich chair of disinformation studies at the University of Pittsburgh, argues the phrase \"machine learning\" is a misdirection, since machine learning is actually a subfield of artificial intelligence.",
+    "Unlike phone features users can switch on themselves, he notes, this is a company altering leading creators' work and distributing it publicly without their consent.",
+    "The episode fits a larger pattern: Netflix's apparent AI remaster of '80s sitcoms drew criticism in March 2025, Samsung was caught enhancing Moon photos in 2023, and Google's Pixel 10 offers generative zoom up to 100x plus Best Take, which compiles smiles into pictures of moments that never happened.",
+    "Jill Walker Rettberg of the University of Bergen asks what algorithms do to our relationship with reality.",
+    "Woolley sees echoes of old Photoshop anxieties, but says AI puts those trends \"on steroids,\" and warns it risks blurring what people can trust online.",
+    "Beato, for his part, remains a fan: \"YouTube changed my life.\""
+  ],
+  "questions": [
+    {
+      "question": "What did YouTube say it was testing AI on?",
+      "options": [
+        "All videos on the platform",
+        "Some Shorts",
+        "Only music channels",
+        "Users' profile pictures"
+      ],
+      "answer": "Some Shorts"
+    },
+    {
+      "question": "Why does Samuel Woolley say the phrase \"machine learning\" hides what YouTube is really doing?",
+      "options": [
+        "Because machine learning is a subfield of AI, so the phrase hides what is happening.",
+        "Because machine learning means that every video is edited by a human employee.",
+        "Because machine learning is used only for users' profile pictures.",
+        "Because machine learning prevents YouTube from processing Shorts."
+      ],
+      "answer": "Because machine learning is a subfield of AI, so the phrase hides what is happening."
+    },
+    {
+      "question": "What broader concern does the YouTube experiment illustrate, according to the advanced summary?",
+      "options": [
+        "AI enhancements may blur the line between authentic media and altered images, making online reality harder to trust.",
+        "Video platforms will soon stop using any form of image-processing technology.",
+        "Creators generally prefer companies to edit and publish their work without permission.",
+        "Traditional Photoshop is now more powerful and more dangerous than every AI system."
+      ],
+      "answer": "AI enhancements may blur the line between authentic media and altered images, making online reality harder to trust."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250822-youtube-is-using-ai-to-edit-videos-without-permission"
+}

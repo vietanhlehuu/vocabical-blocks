@@ -1,0 +1,44 @@
+{
+  "title": "The problem of thinking in straight lines",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Most of us learn to think in straight lines from an early age, and school math plays a big part. A classic problem asks: if Jane pays £5 for 10 grapefruits, how many grapefruits does she get for £50? The expected answer is 100 grapefruits — ten times the money, ten times the fruit. A linear relationship like this works for some real cases: with a fixed exchange rate, £100 really would be worth NZ$200. But many systems do not follow this pattern, and assuming they do is called linearity bias. Money left in a bank account or a debt grows exponentially — interest builds on interest — so people underestimate how fast it changes. Studies found that people with higher linearity bias have higher debt-to-income ratios. The problem starts early. Researchers give students questions like this one: Laura runs 100m in 13 seconds, so how long would she need for 1km? Most scale it up to 130 seconds, which would beat the 1km world record of two minutes and 11 seconds. Even AI picks up the mistake: ChatGPT claimed nine towels would take nine hours to dry when three took three hours. In reality, nine towels can dry just as fast as three on a long enough line.",
+  "sentences": [
+    "Most of us learn to think in straight lines from an early age, and school math plays a big part.",
+    "A classic problem asks: if Jane pays £5 for 10 grapefruits, how many grapefruits does she get for £50?",
+    "The expected answer is 100 grapefruits — ten times the money, ten times the fruit.",
+    "A linear relationship like this works for some real cases: with a fixed exchange rate, £100 really would be worth NZ$200.",
+    "But many systems do not follow this pattern, and assuming they do is called linearity bias.",
+    "Money left in a bank account or a debt grows exponentially — interest builds on interest — so people underestimate how fast it changes.",
+    "Studies found that people with higher linearity bias have higher debt-to-income ratios.",
+    "The problem starts early.",
+    "Researchers give students questions like this one: Laura runs 100m in 13 seconds, so how long would she need for 1km?",
+    "Most scale it up to 130 seconds, which would beat the 1km world record of two minutes and 11 seconds.",
+    "Even AI picks up the mistake: ChatGPT claimed nine towels would take nine hours to dry when three took three hours.",
+    "In reality, nine towels can dry just as fast as three on a long enough line."
+  ],
+  "questions": [
+    {
+      "question": "In the example, what can £5 buy?",
+      "options": [
+        "10 grapefruits",
+        "50 grapefruits",
+        "100 grapefruits",
+        "3 grapefruits"
+      ],
+      "answer": "10 grapefruits"
+    },
+    {
+      "question": "Why can people underestimate how quickly money in a bank account or debt changes?",
+      "options": [
+        "Because banks always change their exchange rates",
+        "Because people assume that money disappears at night",
+        "Because interest builds on interest",
+        "Because debt grows only when people spend cash"
+      ],
+      "answer": "Because interest builds on interest"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": null
+}

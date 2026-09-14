@@ -1,0 +1,31 @@
+{
+  "title": "Why AI companies want you to be afraid of them",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Big AI companies say their new computer programs are so smart they could be dangerous. Anthropic says its new model, Claude Mythos, finds security bugs better than people do. The company says the harm could be severe, so it will hold the model back. But critics say the fear is a trick. It moves attention away from real problems like pollution and workers being treated badly. In 2019, OpenAI said its GPT-2 was too dangerous to share. Months later, it released it anyway. More than 40 groups now work with Anthropic to fix bugs. One expert says these are products we can control with rules.",
+  "sentences": [
+    "Big AI companies say their new computer programs are so smart they could be dangerous.",
+    "Anthropic says its new model, Claude Mythos, finds security bugs better than people do.",
+    "The company says the harm could be severe, so it will hold the model back.",
+    "But critics say the fear is a trick.",
+    "It moves attention away from real problems like pollution and workers being treated badly.",
+    "In 2019, OpenAI said its GPT-2 was too dangerous to share.",
+    "Months later, it released it anyway.",
+    "More than 40 groups now work with Anthropic to fix bugs.",
+    "One expert says these are products we can control with rules."
+  ],
+  "questions": [
+    {
+      "question": "Why will Anthropic hold back Claude Mythos?",
+      "options": [
+        "Because the model may cause severe harm",
+        "Because the model is less useful than older programs",
+        "Because more than 40 groups asked the company to stop",
+        "Because OpenAI bought the model"
+      ],
+      "answer": "Because the model may cause severe harm"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20260428-ai-companies-want-you-to-be-afraid-of-them"
+}

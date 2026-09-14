@@ -1,0 +1,43 @@
+{
+  "title": "Snug with your bugs? How microbes control your sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "New research suggests the bacteria in your gut and mouth may affect how well you sleep. A recent study found that teenagers and young adults with more kinds of microbes in their mouths slept longer. Other research shows people with diagnosed insomnia have less bacterial variety in their guts, which is linked to weaker immune systems. In one study, 40 volunteers wore sleep trackers for a month, and poor sleep matched a smaller mix of gut microbes. Researchers found nine microbe species more common and eight less common in people whose weekend sleep differs a lot from their weekday sleep. Jaime Tartar of Nova Southeastern University believes some bacteria improve sleep while others impair it. In tests on mice, animals given gut microbes from people with jetlag or insomnia developed insomnia-like behaviors. Small human trials in China suggest such transplants may help patients with long-term sleep problems, though researchers note that a patient's mindset might partly explain the results. One probiotic improved sleep for 94 medical students during a stressful period. Zoe's six-week BIOME study with 399 UK adults found better self-reported sleep among those taking a prebiotic blend. But Jennifer Martin cautions that larger trials are needed, since proven treatments like cognitive behavioral therapy already exist.",
+  "sentences": [
+    "New research suggests the bacteria in your gut and mouth may affect how well you sleep.",
+    "A recent study found that teenagers and young adults with more kinds of microbes in their mouths slept longer.",
+    "Other research shows people with diagnosed insomnia have less bacterial variety in their guts, which is linked to weaker immune systems.",
+    "In one study, 40 volunteers wore sleep trackers for a month, and poor sleep matched a smaller mix of gut microbes.",
+    "Researchers found nine microbe species more common and eight less common in people whose weekend sleep differs a lot from their weekday sleep.",
+    "Jaime Tartar of Nova Southeastern University believes some bacteria improve sleep while others impair it.",
+    "In tests on mice, animals given gut microbes from people with jetlag or insomnia developed insomnia-like behaviors.",
+    "Small human trials in China suggest such transplants may help patients with long-term sleep problems, though researchers note that a patient's mindset might partly explain the results.",
+    "One probiotic improved sleep for 94 medical students during a stressful period.",
+    "Zoe's six-week BIOME study with 399 UK adults found better self-reported sleep among those taking a prebiotic blend.",
+    "But Jennifer Martin cautions that larger trials are needed, since proven treatments like cognitive behavioral therapy already exist."
+  ],
+  "questions": [
+    {
+      "question": "What happened to mice that received germs from people with poor sleep?",
+      "options": [
+        "They developed sleep problems too.",
+        "They slept longer than usual.",
+        "They became free of all gut germs.",
+        "They immediately slept normally."
+      ],
+      "answer": "They developed sleep problems too."
+    },
+    {
+      "question": "What difference in microbes did researchers find between people with very different weekend and weekday sleep?",
+      "options": [
+        "Nine species were more common and eight were less common.",
+        "All species became more common on weekends.",
+        "Only one species changed between the two sleep patterns.",
+        "No species differed between the two groups."
+      ],
+      "answer": "Nine species were more common and eight were less common."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250905-how-your-microbiome-affects-your-sleep"
+}

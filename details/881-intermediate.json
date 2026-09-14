@@ -1,0 +1,45 @@
+{
+  "title": "The 'weird events' that make machines hallucinate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Tricks called 'weird events' can make AI systems see and hear things that are not there. A car speeds toward a train going 125mph, and its passenger realizes there is no driver. This scene is not real, but it shows a serious weakness in today's artificial intelligence. Scientists have found ways to trick machines into seeing and hearing things that are not there. Anish Athalye of MIT changed a picture of a cat so people saw a normal cat, but a computer saw guacamole. His team also fooled computers with physical objects: a 3D-printed turtle that looked like a rifle and a baseball read as an espresso, plus about 200 other examples. In another test, small stickers made a neural network misread road stop signs as speed limit signs. The tricks work with sound too. Nicholas Carlini at Google Brain showed that scratchy background noise could turn a spoken sentence into 'Ok Google browse to evil dot com', and an excerpt from Bach's Cello Suit 1 was transcribed as speech. Experts admit they don't understand why this happens well enough to fix it. Aleksander Madry, also at MIT, says training networks on harder examples helps, but it probably has limits. Simon Stringer in Oxford believes the answer may lie in how real brains connect features together. He hopes to give a machine rat-like intelligence within 20 years.",
+  "sentences": [
+    "Tricks called 'weird events' can make AI systems see and hear things that are not there.",
+    "A car speeds toward a train going 125mph, and its passenger realizes there is no driver.",
+    "This scene is not real, but it shows a serious weakness in today's artificial intelligence.",
+    "Scientists have found ways to trick machines into seeing and hearing things that are not there.",
+    "Anish Athalye of MIT changed a picture of a cat so people saw a normal cat, but a computer saw guacamole.",
+    "His team also fooled computers with physical objects: a 3D-printed turtle that looked like a rifle and a baseball read as an espresso, plus about 200 other examples.",
+    "In another test, small stickers made a neural network misread road stop signs as speed limit signs.",
+    "The tricks work with sound too.",
+    "Nicholas Carlini at Google Brain showed that scratchy background noise could turn a spoken sentence into 'Ok Google browse to evil dot com', and an excerpt from Bach's Cello Suit 1 was transcribed as speech.",
+    "Experts admit they don't understand why this happens well enough to fix it.",
+    "Aleksander Madry, also at MIT, says training networks on harder examples helps, but it probably has limits.",
+    "Simon Stringer in Oxford believes the answer may lie in how real brains connect features together.",
+    "He hopes to give a machine rat-like intelligence within 20 years."
+  ],
+  "questions": [
+    {
+      "question": "What did the computer mistake a baseball for?",
+      "options": [
+        "an espresso",
+        "a rifle",
+        "a stop sign",
+        "a person talking"
+      ],
+      "answer": "an espresso"
+    },
+    {
+      "question": "What did small stickers make the neural network think a stop sign was?",
+      "options": [
+        "a speed limit sign",
+        "a train crossing",
+        "a warning about animals",
+        "an ordinary road sign"
+      ],
+      "answer": "a speed limit sign"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20181204-why-we-should-worry-when-machines-hallucinate"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Do mosquitoes feel the effects of alcohol?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Drinking alcohol seems to make you more attractive to mosquitoes. A small 2002 study by the Journal of the American Mosquito Control Association followed just 13 subjects and found that people who drank a bottle of beer were more likely to have mosquitoes land on them to feed. Nobody is quite sure why. We know mosquitoes track humans using carbon dioxide and octanol, two chemicals we exhale. A later project in Burkina Faso in 2010, with 18 subjects, found the same thing, and researchers suggested the ethanol we release in sweat after drinking may be the signal. Do the mosquitoes themselves get drunk? Entomologist Tanya Dapkey of the University of Pennsylvania suspects not, because blood alcohol levels are so low. Coby Schal of North Carolina State University noted that a human who had 10 drinks might reach a blood alcohol level of 0.2%, but for the mosquito it's like diluting those drinks to 1/25th of their strength. Their bodies also most likely break alcohol down before it reaches the nervous system. Fruit flies are different — they really do get drunk. Genetics matter too, though: it's thought that up to 20% of people may carry traits, like Type O blood, that lead to more bites.",
+  "sentences": [
+    "Drinking alcohol seems to make you more attractive to mosquitoes.",
+    "A small 2002 study by the Journal of the American Mosquito Control Association followed just 13 subjects and found that people who drank a bottle of beer were more likely to have mosquitoes land on them to feed.",
+    "Nobody is quite sure why.",
+    "We know mosquitoes track humans using carbon dioxide and octanol, two chemicals we exhale.",
+    "A later project in Burkina Faso in 2010, with 18 subjects, found the same thing, and researchers suggested the ethanol we release in sweat after drinking may be the signal.",
+    "Do the mosquitoes themselves get drunk?",
+    "Entomologist Tanya Dapkey of the University of Pennsylvania suspects not, because blood alcohol levels are so low.",
+    "Coby Schal of North Carolina State University noted that a human who had 10 drinks might reach a blood alcohol level of 0.2%, but for the mosquito it's like diluting those drinks to 1/25th of their strength.",
+    "Their bodies also most likely break alcohol down before it reaches the nervous system.",
+    "Fruit flies are different — they really do get drunk.",
+    "Genetics matter too, though: it's thought that up to 20% of people may carry traits, like Type O blood, that lead to more bites."
+  ],
+  "questions": [
+    {
+      "question": "What did the 2002 study find about people who drank a bottle of beer?",
+      "options": [
+        "More mosquitoes landed on them.",
+        "Fewer mosquitoes landed on them.",
+        "Mosquitoes stopped finding them by smell.",
+        "They became drunk from mosquito bites."
+      ],
+      "answer": "More mosquitoes landed on them."
+    },
+    {
+      "question": "What did researchers in Burkina Faso suggest might explain why drinking alcohol makes people more attractive to mosquitoes?",
+      "options": [
+        "Ethanol released in sweat may be a signal.",
+        "Carbon dioxide disappears from the breath.",
+        "Alcohol makes the blood much warmer.",
+        "Mosquitoes prefer people who drink nectar."
+      ],
+      "answer": "Ethanol released in sweat may be a signal."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190313-will-mosquitoes-bite-me-more-when-ive-been-drinking"
+}

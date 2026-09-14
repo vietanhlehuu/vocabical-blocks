@@ -1,0 +1,41 @@
+{
+  "title": "The unexpected magic of mushrooms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Under a forest in Crystal Falls, Michigan, scientists found something amazing: a honey mushroom called Armillaria gallica that is actually one single organism. Jim Anderson and his team discovered it in the late 1980s and estimated it covered about 91 acres, weighed 100 tonnes, and was at least 1,500 years old. When they returned between 2015 and 2017, new DNA testing showed it was far bigger and older than predicted: four times larger, 1,000 years older, and around 400 tonnes if gathered together. The biggest surprise was its extremely low mutation rate. In 15 samples, only 163 letters out of 100 million in its genetic code had changed. Anderson believes this stability could offer clues about cancer: in some cancers, mutations can run wild when the systems that repair DNA break down, though his team won't do that cancer research themselves. Fungi may also help fight plastic pollution. A fungus from a landfill near Islamabad, Pakistan, called Aspergillus tubingensis, breaks down polyurethane plastic within weeks instead of years. Companies are already growing mycelium, the thread-like webs fungi produce, into biodegradable packaging, leather-like fabrics, and even fire-retardant bricks tougher than concrete.",
+  "sentences": [
+    "Under a forest in Crystal Falls, Michigan, scientists found something amazing: a honey mushroom called Armillaria gallica that is actually one single organism.",
+    "Jim Anderson and his team discovered it in the late 1980s and estimated it covered about 91 acres, weighed 100 tonnes, and was at least 1,500 years old.",
+    "When they returned between 2015 and 2017, new DNA testing showed it was far bigger and older than predicted: four times larger, 1,000 years older, and around 400 tonnes if gathered together.",
+    "The biggest surprise was its extremely low mutation rate.",
+    "In 15 samples, only 163 letters out of 100 million in its genetic code had changed.",
+    "Anderson believes this stability could offer clues about cancer: in some cancers, mutations can run wild when the systems that repair DNA break down, though his team won't do that cancer research themselves.",
+    "Fungi may also help fight plastic pollution.",
+    "A fungus from a landfill near Islamabad, Pakistan, called Aspergillus tubingensis, breaks down polyurethane plastic within weeks instead of years.",
+    "Companies are already growing mycelium, the thread-like webs fungi produce, into biodegradable packaging, leather-like fabrics, and even fire-retardant bricks tougher than concrete."
+  ],
+  "questions": [
+    {
+      "question": "What did new DNA tests show about the giant fungus?",
+      "options": [
+        "It was four times larger than scientists had thought.",
+        "It was only a few years old.",
+        "It had completely disappeared from the forest.",
+        "It weighed less than one tonne."
+      ],
+      "answer": "It was four times larger than scientists had thought."
+    },
+    {
+      "question": "Why might the fungus's extremely low mutation rate give scientists clues about cancer?",
+      "options": [
+        "It contrasts with the runaway genetic changes that can occur when cancer cells lose DNA-repair control.",
+        "It proves that cancer cells never change their genetic code.",
+        "It shows that the fungus can directly cure every type of cancer.",
+        "It explains why the scientists decided to stop studying the fungus."
+      ],
+      "answer": "It contrasts with the runaway genetic changes that can occur when cancer cells lose DNA-repair control."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190314-the-unexpected-magic-of-mushrooms"
+}

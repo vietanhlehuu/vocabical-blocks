@@ -1,0 +1,40 @@
+{
+  "title": "Fake step counts and point farms: How 'addicted' gamers are cheating a Chinese app designed to help the climate",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ant Forest is a popular mobile game built into Alipay, China's huge payment app. Players earn \"green energy points\" for real-world actions like biking to work or paying for the subway, and the points grow digital trees. Ant Group says each point represents one gram of carbon saved, that users have generated about 38 million tonnes of points, and that a matching fund has planted at least 548 million trees and created 34 conservation areas since 2016. But the BBC found a black market around the game. Sellers on Xianyu, a shopping platform run by Alibaba, offer watering services for 26 yuan a month and sell tree certificates. One retiree, Li Yulan, admitted she uses three phones and a device that swings her phone to fake more than 18,000 steps. Ant Forest's head, Wang Xiaoying, says the company has blocked 26,000 accounts and identified 70 cheating plugins, but admits misuse is hard to stop on a platform this big. Researchers also question whether the game truly changes behavior, or mainly pushes people to spend more on Alipay.",
+  "sentences": [
+    "Ant Forest is a popular mobile game built into Alipay, China's huge payment app.",
+    "Players earn \"green energy points\" for real-world actions like biking to work or paying for the subway, and the points grow digital trees.",
+    "Ant Group says each point represents one gram of carbon saved, that users have generated about 38 million tonnes of points, and that a matching fund has planted at least 548 million trees and created 34 conservation areas since 2016.",
+    "But the BBC found a black market around the game.",
+    "Sellers on Xianyu, a shopping platform run by Alibaba, offer watering services for 26 yuan a month and sell tree certificates.",
+    "One retiree, Li Yulan, admitted she uses three phones and a device that swings her phone to fake more than 18,000 steps.",
+    "Ant Forest's head, Wang Xiaoying, says the company has blocked 26,000 accounts and identified 70 cheating plugins, but admits misuse is hard to stop on a platform this big.",
+    "Researchers also question whether the game truly changes behavior, or mainly pushes people to spend more on Alipay."
+  ],
+  "questions": [
+    {
+      "question": "What do players' green points help grow?",
+      "options": [
+        "Digital trees",
+        "Real forests directly",
+        "Payment accounts",
+        "Cheating machines"
+      ],
+      "answer": "Digital trees"
+    },
+    {
+      "question": "What did sellers on Xianyu offer for 26 yuan a month?",
+      "options": [
+        "Monthly watering services",
+        "Subway rides",
+        "Tree certificates only",
+        "Conservation areas"
+      ],
+      "answer": "Monthly watering services"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20241120-chinas-ant-forest-users-cheat-in-game-that-helps-the-climate"
+}

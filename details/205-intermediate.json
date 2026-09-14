@@ -1,0 +1,42 @@
+{
+  "title": "You might be ghosting the internet. Can it survive?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Google search has changed. Instead of a list of blue links, people often see an AI-written answer first, which Google calls an AI Overview. This year, 900 Americans let the Pew Research Center track their browsing. Searchers who saw an AI summary were almost two times less likely to click links to other sites, and 26% of the time they ended their browsing session completely. That matters because people use Google Search five trillion times a year, and many websites depend on that traffic to sell ads. Lily Ray, a search expert at the marketing agency Amsive, says many sites are seeing 20%, 30%, or even 40% declines in their revenue, and the change removes the incentive to create high-quality content. Google disagrees. A spokesperson says the company sends billions of clicks to websites daily and called the Pew study's methodology flawed. Pew stands by its findings, pointing to independent studies that show traffic drops of 30% to 70%. Ray adds that AI answers sometimes get things badly wrong, which also hurts users.",
+  "sentences": [
+    "Google search has changed.",
+    "Instead of a list of blue links, people often see an AI-written answer first, which Google calls an AI Overview.",
+    "This year, 900 Americans let the Pew Research Center track their browsing.",
+    "Searchers who saw an AI summary were almost two times less likely to click links to other sites, and 26% of the time they ended their browsing session completely.",
+    "That matters because people use Google Search five trillion times a year, and many websites depend on that traffic to sell ads.",
+    "Lily Ray, a search expert at the marketing agency Amsive, says many sites are seeing 20%, 30%, or even 40% declines in their revenue, and the change removes the incentive to create high-quality content.",
+    "Google disagrees.",
+    "A spokesperson says the company sends billions of clicks to websites daily and called the Pew study's methodology flawed.",
+    "Pew stands by its findings, pointing to independent studies that show traffic drops of 30% to 70%.",
+    "Ray adds that AI answers sometimes get things badly wrong, which also hurts users."
+  ],
+  "questions": [
+    {
+      "question": "What did about 26% of Americans do when they saw an AI answer?",
+      "options": [
+        "They clicked many more links.",
+        "They searched for a different website.",
+        "They closed the browser.",
+        "They wrote a new AI answer."
+      ],
+      "answer": "They closed the browser."
+    },
+    {
+      "question": "Why can fewer clicks from Google be a serious problem for many websites?",
+      "options": [
+        "Many websites depend on that traffic to sell ads.",
+        "Google charges websites for every blue link.",
+        "Most websites can only be opened through an AI summary.",
+        "People stop using the internet after one search."
+      ],
+      "answer": "Many websites depend on that traffic to sell ads."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250728-you-might-be-ghosting-the-internet-can-it-survive"
+}

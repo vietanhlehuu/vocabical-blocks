@@ -1,0 +1,52 @@
+{
+  "title": "Why it’s not surprising that ship collisions still happen",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A tanker carrying nearly 12,000 tonnes of oil smashed into the side of the USS John S McCain off Malaysia in the middle of the night, leaving ten sailors missing — barely two months after the USS Fitzgerald was struck by a container ship off Japan, where seven US sailors died. That such collisions happen at all seems baffling, since both warships bristled with radar, GPS tracking, automatic identification systems, and radio communications. \"Provided you are keeping a radar watch and a visual lookout, then collisions are avoidable,\" says Peter Roberts of the Royal United Services Institute, though he admits he has traveled on commercial ships where nobody stood on the bridge and the crew relied on alarms to wake whoever was on watch. The back-to-back accidents fueled speculation about sabotage — reports of GPS position spoofing in the Black Sea have made some observers nervous that nation states might be throwing ships off course — but there's no evidence yet that hacking played any role, even as Roberts argues every possibility should stay open. Maritime surveyor Henrik Uth counters that investigations usually point to plain human error, and that crews deserve credit for the dangerous near-misses they quietly prevent. Former navigator Aron Soerensen of Bimco worries instead about sailors' fixation on instruments: \"you have to look out the window\" to see how a situation actually evolves, he says. The seas keep getting busier — the UK government counted around 58,000 vessels in the world trading fleet at the end of 2016 — and Uth suggests companies squeezed since the 2008 financial crisis may have underinvested in crews. Countermeasures do exist: traffic separation schemes, first set up in the Dover Strait in 1967, now number around 100 worldwide, and international rules hold both parties liable for collisions regardless of right of way. Meanwhile, the MV Cheshire, loaded with thousands of tonnes of fertilizer, burned and drifted near the Canary Islands for days, its crew airlifted to safety. Yet Allianz data shows 85 total losses of large ships in 2016, down 16% on the previous year, with just one caused by a collision — the industry has been getting safer, but life at sea remains dangerous.",
+  "sentences": [
+    "A tanker carrying nearly 12,000 tonnes of oil smashed into the side of the USS John S McCain off Malaysia in the middle of the night, leaving ten sailors missing — barely two months after the USS Fitzgerald was struck by a container ship off Japan, where seven US sailors died.",
+    "That such collisions happen at all seems baffling, since both warships bristled with radar, GPS tracking, automatic identification systems, and radio communications.",
+    "\"Provided you are keeping a radar watch and a visual lookout, then collisions are avoidable,\" says Peter Roberts of the Royal United Services Institute, though he admits he has traveled on commercial ships where nobody stood on the bridge and the crew relied on alarms to wake whoever was on watch.",
+    "The back-to-back accidents fueled speculation about sabotage — reports of GPS position spoofing in the Black Sea have made some observers nervous that nation states might be throwing ships off course — but there's no evidence yet that hacking played any role, even as Roberts argues every possibility should stay open.",
+    "Maritime surveyor Henrik Uth counters that investigations usually point to plain human error, and that crews deserve credit for the dangerous near-misses they quietly prevent.",
+    "Former navigator Aron Soerensen of Bimco worries instead about sailors' fixation on instruments: \"you have to look out the window\" to see how a situation actually evolves, he says.",
+    "The seas keep getting busier — the UK government counted around 58,000 vessels in the world trading fleet at the end of 2016 — and Uth suggests companies squeezed since the 2008 financial crisis may have underinvested in crews.",
+    "Countermeasures do exist: traffic separation schemes, first set up in the Dover Strait in 1967, now number around 100 worldwide, and international rules hold both parties liable for collisions regardless of right of way.",
+    "Meanwhile, the MV Cheshire, loaded with thousands of tonnes of fertilizer, burned and drifted near the Canary Islands for days, its crew airlifted to safety.",
+    "Yet Allianz data shows 85 total losses of large ships in 2016, down 16% on the previous year, with just one caused by a collision — the industry has been getting safer, but life at sea remains dangerous."
+  ],
+  "questions": [
+    {
+      "question": "What happened to ten sailors from the John S McCain?",
+      "options": [
+        "They are missing.",
+        "They were rescued immediately.",
+        "They died in a fire.",
+        "They moved to another ship."
+      ],
+      "answer": "They are missing."
+    },
+    {
+      "question": "Why did some observers wonder whether sabotage or hacked navigation systems had caused the two accidents?",
+      "options": [
+        "The accidents happened close together, and GPS spoofing had been reported elsewhere.",
+        "The ships had no radar, GPS, or other safety systems.",
+        "Investigators found hackers controlling both ships.",
+        "The crews had publicly planned to damage the ships."
+      ],
+      "answer": "The accidents happened close together, and GPS spoofing had been reported elsewhere."
+    },
+    {
+      "question": "What best explains how the article can say that collisions are avoidable even though modern warships have many safety systems?",
+      "options": [
+        "Technology helps, but crews must still maintain radar and visual watches instead of relying only on instruments and alarms.",
+        "The safety systems are designed to move ships away from danger without any crew action.",
+        "Modern warships avoid collisions mainly because they travel in empty seas with little traffic.",
+        "The accidents prove that radar, GPS, and communication systems cannot help ships at night."
+      ],
+      "answer": "Technology helps, but crews must still maintain radar and visual watches instead of relying only on instruments and alarms."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20170822-why-its-not-surprising-that-ship-collisions-still-happen"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "How ultra-processed foods affect our gut microbiome",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Ultra-processed foods contain many additives, and scientists are studying what these do to the microbes living in our guts. A diverse microbiome is linked to better health, while low diversity is connected to sleep problems, inflammation, and poorer gut health. Emulsifiers, which mix oil and water and keep foods like ice cream and bread fresh, are extremely common. One analysis found 6,640 food products in UK supermarkets contained them, about half of those analyzed. Studies on mice showed that low doses of two emulsifiers moved gut bacteria closer to the gut wall, causing inflammation. A French study of more than 100,000 adults in 2024 linked higher emulsifier exposure to a greater risk of type 2 diabetes, and another study of more than 90,000 adults found a possible link to breast and prostate cancers. In a small trial, when healthy people ate one common emulsifier, their healthy gut microbes were disrupted and reduced. Researchers still don't know how many additives are harmful, or whether it's the combination of them. Experts say cooking from scratch with fresh ingredients as much as possible is the best approach, but avoiding all additives isn't realistic or necessary.",
+  "sentences": [
+    "Ultra-processed foods contain many additives, and scientists are studying what these do to the microbes living in our guts.",
+    "A diverse microbiome is linked to better health, while low diversity is connected to sleep problems, inflammation, and poorer gut health.",
+    "Emulsifiers, which mix oil and water and keep foods like ice cream and bread fresh, are extremely common.",
+    "One analysis found 6,640 food products in UK supermarkets contained them, about half of those analyzed.",
+    "Studies on mice showed that low doses of two emulsifiers moved gut bacteria closer to the gut wall, causing inflammation.",
+    "A French study of more than 100,000 adults in 2024 linked higher emulsifier exposure to a greater risk of type 2 diabetes, and another study of more than 90,000 adults found a possible link to breast and prostate cancers.",
+    "In a small trial, when healthy people ate one common emulsifier, their healthy gut microbes were disrupted and reduced.",
+    "Researchers still don't know how many additives are harmful, or whether it's the combination of them.",
+    "Experts say cooking from scratch with fresh ingredients as much as possible is the best approach, but avoiding all additives isn't realistic or necessary."
+  ],
+  "questions": [
+    {
+      "question": "What did about half of the 6,640 UK supermarket food products contain?",
+      "options": [
+        "Emulsifiers",
+        "Fresh vegetables",
+        "Antibiotics",
+        "Natural sugars"
+      ],
+      "answer": "Emulsifiers"
+    },
+    {
+      "question": "What happened in mouse studies when low doses of two emulsifiers were used?",
+      "options": [
+        "Gut bacteria moved closer to the gut wall, causing inflammation.",
+        "Gut bacteria became more diverse and improved sleep.",
+        "The emulsifiers were quickly removed without any effect.",
+        "The mice lost weight because they ate fewer nutrients."
+      ],
+      "answer": "Gut bacteria moved closer to the gut wall, causing inflammation."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260220-how-ultra-processed-foods-influence-our-gut-microbiome"
+}

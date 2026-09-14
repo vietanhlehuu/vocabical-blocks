@@ -1,0 +1,55 @@
+{
+  "title": "Can we really fuel planes with fat and sugar?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When a Virgin Atlantic Boeing 787 landed in New York after crossing the Atlantic on 100% Sustainable Aviation Fuel, Richard Branson gave a double thumbs-up, and a Conservative MP hailed it as \"a significant UK aviation achievement.\" The fuel was made from plant sugars and waste fats rather than fossil fuels. The flight, partly government-funded, required a special permit from the UK's Civil Aviation Authority, since international rules cap SAF blends at 50%. David Lee of Manchester Metropolitan University says the demonstration proved the fuel is safe and can deliver carbon savings of roughly 70%, depending on the biomass source. But scaling it up is another matter. An August paper calculated that growing sugar cane for biofuel would demand 125 million hectares — the combined area of California, Oregon, Washington, Nevada, and Louisiana. SAF today accounts for just 0.1% of aviation fuel; IATA projects the industry will need 450 billion liters by 2050 against 300 million produced in 2022, and even the US estimate of 2.1 billion gallons annually by 2030 falls short of President Biden's 3-billion-gallon target. Waste feedstocks are limited too. Hannah Daly of University College Cork notes that all of Ireland's biomass waste could offset only about 4% of its fossil fuels, and she warns \"waste cooking oil\" risks being fraudulently relabeled virgin palm oil, potentially driving deforestation. Chelsea Baldino of the ICCT calculates UK waste-based SAF could meet at most 15% of that country's 2030 jet fuel demand, and calls e-fuels \"essential.\" Economist Josh Moos dismisses the flight as greenwashing, favoring levies on frequent flyers, measures he admits are politically and socially unpalatable. Virgin Atlantic insists it remains committed to Net Zero 2050, targeting 10% SAF by 2030, yet Daly cautions that growing air travel — Eurocontrol predicts 16 million flights yearly by 2050, up 44% on 2019 — could wipe out any gains. \"I would love guilt-free flying myself — but it's just not possible,\" she says.",
+  "sentences": [
+    "When a Virgin Atlantic Boeing 787 landed in New York after crossing the Atlantic on 100% Sustainable Aviation Fuel, Richard Branson gave a double thumbs-up, and a Conservative MP hailed it as \"a significant UK aviation achievement.\"",
+    "The fuel was made from plant sugars and waste fats rather than fossil fuels.",
+    "The flight, partly government-funded, required a special permit from the UK's Civil Aviation Authority, since international rules cap SAF blends at 50%.",
+    "David Lee of Manchester Metropolitan University says the demonstration proved the fuel is safe and can deliver carbon savings of roughly 70%, depending on the biomass source.",
+    "But scaling it up is another matter.",
+    "An August paper calculated that growing sugar cane for biofuel would demand 125 million hectares — the combined area of California, Oregon, Washington, Nevada, and Louisiana.",
+    "SAF today accounts for just 0.1% of aviation fuel; IATA projects the industry will need 450 billion liters by 2050 against 300 million produced in 2022, and even the US estimate of 2.1 billion gallons annually by 2030 falls short of President Biden's 3-billion-gallon target.",
+    "Waste feedstocks are limited too.",
+    "Hannah Daly of University College Cork notes that all of Ireland's biomass waste could offset only about 4% of its fossil fuels, and she warns \"waste cooking oil\" risks being fraudulently relabeled virgin palm oil, potentially driving deforestation.",
+    "Chelsea Baldino of the ICCT calculates UK waste-based SAF could meet at most 15% of that country's 2030 jet fuel demand, and calls e-fuels \"essential.\"",
+    "Economist Josh Moos dismisses the flight as greenwashing, favoring levies on frequent flyers, measures he admits are politically and socially unpalatable.",
+    "Virgin Atlantic insists it remains committed to Net Zero 2050, targeting 10% SAF by 2030, yet Daly cautions that growing air travel — Eurocontrol predicts 16 million flights yearly by 2050, up 44% on 2019 — could wipe out any gains.",
+    "\"I would love guilt-free flying myself — but it's just not possible,\" she says."
+  ],
+  "questions": [
+    {
+      "question": "What was special about the Virgin Atlantic flight?",
+      "options": [
+        "It was the first commercial plane to cross the Atlantic using only biofuel.",
+        "It was the first plane to fly from New York to London without passengers.",
+        "It was the first plane to use only normal jet fuel on a long flight.",
+        "It was the first plane to cross the Atlantic without a special permit."
+      ],
+      "answer": "It was the first commercial plane to cross the Atlantic using only biofuel."
+    },
+    {
+      "question": "Why did the Virgin Atlantic flight need a special permit to use 100% SAF?",
+      "options": [
+        "The plane was carrying too many passengers for international rules.",
+        "International rules currently limit flights to 50% SAF.",
+        "SAF can be used only on flights between London and New York.",
+        "The airline had not produced enough normal jet fuel for the flight."
+      ],
+      "answer": "International rules currently limit flights to 50% SAF."
+    },
+    {
+      "question": "Which statement best captures the article's overall view of Virgin Atlantic's 100% SAF flight?",
+      "options": [
+        "The flight demonstrated that SAF is safe and can reduce emissions, but limited supplies and rising air travel may prevent it from delivering large overall gains.",
+        "The flight showed that SAF is already widely available and can completely replace fossil fuels across the aviation industry.",
+        "The flight proved that cutting air travel is unnecessary because future SAF production will easily meet projected demand.",
+        "The flight had no environmental value because SAF never reduces carbon emissions, regardless of its biomass source."
+      ],
+      "answer": "The flight demonstrated that SAF is safe and can reduce emissions, but limited supplies and rising air travel may prevent it from delivering large overall gains."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231201-can-we-really-fuel-planes-with-fat-and-sugar"
+}

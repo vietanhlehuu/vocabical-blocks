@@ -1,0 +1,53 @@
+{
+  "title": "When rockets go wrong – protecting the environment from catastrophe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When SpaceX's Starship lifted off in Texas on 20 April 2023, the maiden flight of the world's most powerful rocket lasted just under four minutes before it exploded. The blast carved a crater in the launchpad and hurled sand, soil, metal, and concrete up to 10km (6.2 miles) away. No one was hurt, but ash fell on nearby communities and conservation lands ended up strewn with wreckage — damage the US Fish and Wildlife Service officially documented. The episode sharpened a growing worry among environmental groups, one renewed by Blue Origin's New Glenn explosion during an engine test on 28 May 2026; initial reports said it had destroyed its pad at Cape Canaveral and damaged several nearby buildings, while the company said potentially hazardous debris thrown into the ocean was expected to wash ashore. The cape borders the Merritt Island National Wildlife Refuge, home to roughly 1,133 plant species, 318 birds, and 21 federally protected species including manatees and sea turtles. Sarah Gaines Barmeyer of the National Parks Conservation Association warns that new launch proposals keep creeping closer to protected areas; her group is fighting a commercial spaceport on Georgia's coast and watching expansion plans in Florida. Not every record is grim: Nasa, monitoring launches for over 40 years, found that 135 shuttle flights mainly caused aluminum buildup, vegetation damage, and briefly lower water pH, with minimal harm to wildlife. Baikonur in Kazakhstan tells a darker story — carcinogenic fuel from discarded rockets has poisoned vast steppe. Yet security buffers around Cape Canaveral have paradoxically shielded the coast from overdevelopment, and at Esa's Kourou spaceport in French Guiana, hunting is banned and exhaust effects extend only about 500m (1,650ft). With Esa's Ariane 6 preparing for its July debut — its predecessor, Ariane 5, blew up 39 seconds into its first flight in 1996 — planners rely on worst-case scenarios, launching only with winds carrying debris out to sea. Barmeyer remains hopeful that industry and conservation can coexist.",
+  "sentences": [
+    "When SpaceX's Starship lifted off in Texas on 20 April 2023, the maiden flight of the world's most powerful rocket lasted just under four minutes before it exploded.",
+    "The blast carved a crater in the launchpad and hurled sand, soil, metal, and concrete up to 10km (6.2 miles) away.",
+    "No one was hurt, but ash fell on nearby communities and conservation lands ended up strewn with wreckage — damage the US Fish and Wildlife Service officially documented.",
+    "The episode sharpened a growing worry among environmental groups, one renewed by Blue Origin's New Glenn explosion during an engine test on 28 May 2026; initial reports said it had destroyed its pad at Cape Canaveral and damaged several nearby buildings, while the company said potentially hazardous debris thrown into the ocean was expected to wash ashore.",
+    "The cape borders the Merritt Island National Wildlife Refuge, home to roughly 1,133 plant species, 318 birds, and 21 federally protected species including manatees and sea turtles.",
+    "Sarah Gaines Barmeyer of the National Parks Conservation Association warns that new launch proposals keep creeping closer to protected areas; her group is fighting a commercial spaceport on Georgia's coast and watching expansion plans in Florida.",
+    "Not every record is grim: Nasa, monitoring launches for over 40 years, found that 135 shuttle flights mainly caused aluminum buildup, vegetation damage, and briefly lower water pH, with minimal harm to wildlife.",
+    "Baikonur in Kazakhstan tells a darker story — carcinogenic fuel from discarded rockets has poisoned vast steppe.",
+    "Yet security buffers around Cape Canaveral have paradoxically shielded the coast from overdevelopment, and at Esa's Kourou spaceport in French Guiana, hunting is banned and exhaust effects extend only about 500m (1,650ft).",
+    "With Esa's Ariane 6 preparing for its July debut — its predecessor, Ariane 5, blew up 39 seconds into its first flight in 1996 — planners rely on worst-case scenarios, launching only with winds carrying debris out to sea.",
+    "Barmeyer remains hopeful that industry and conservation can coexist."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the launchpad when SpaceX's Starship rocket exploded in Texas in 2023?",
+      "options": [
+        "It was damaged.",
+        "It was moved to Florida.",
+        "It was protected by a new wall.",
+        "It was not affected."
+      ],
+      "answer": "It was damaged."
+    },
+    {
+      "question": "Why do conservationists want stronger testing before rockets launch near sensitive habitats?",
+      "options": [
+        "Because launch failures can scatter debris and damage protected habitats.",
+        "Because rockets cannot fly in Florida's weather.",
+        "Because every launch has already killed many people.",
+        "Because protected areas need more launchpads for tourism."
+      ],
+      "answer": "Because launch failures can scatter debris and damage protected habitats."
+    },
+    {
+      "question": "What nuanced conclusion does the passage support about the relationship between space launches and conservation?",
+      "options": [
+        "Space launches can coexist with conservation when safeguards and careful planning limit environmental harm.",
+        "Space launches always protect wildlife because launch sites prevent development.",
+        "Environmental damage is unavoidable whenever a rocket is launched.",
+        "Conservation groups support all new launchpads if they are built near the coast."
+      ],
+      "answer": "Space launches can coexist with conservation when safeguards and careful planning limit environmental harm."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240627-the-environmental-cost-of-rocket-launches"
+}

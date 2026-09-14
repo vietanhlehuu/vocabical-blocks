@@ -1,0 +1,37 @@
+{
+  "title": "Should everyone be taking vitamin D?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people take vitamin D pills in winter. There is not much sun then. Vitamin D is not really a vitamin. It is a hormone. Our skin makes it from sunlight. It helps the body use calcium, which keeps bones strong. About 20% of people in the UK have very low vitamin D. Low vitamin D may cause tiredness and weak muscles. Experts do not agree about pills. Some say healthy people do not need them. Studies show the pills may not stop sickness in healthy people. Very big doses can make older people fall more often. One study says the risk went up by 20-30%. Doctors say a short time outside is enough. A blood test can show your level.",
+  "sentences": [
+    "Many people take vitamin D pills in winter.",
+    "There is not much sun then.",
+    "Vitamin D is not really a vitamin.",
+    "It is a hormone.",
+    "Our skin makes it from sunlight.",
+    "It helps the body use calcium, which keeps bones strong.",
+    "About 20% of people in the UK have very low vitamin D.",
+    "Low vitamin D may cause tiredness and weak muscles.",
+    "Experts do not agree about pills.",
+    "Some say healthy people do not need them.",
+    "Studies show the pills may not stop sickness in healthy people.",
+    "Very big doses can make older people fall more often.",
+    "One study says the risk went up by 20-30%.",
+    "Doctors say a short time outside is enough.",
+    "A blood test can show your level."
+  ],
+  "questions": [
+    {
+      "question": "What does vitamin D help the body use?",
+      "options": [
+        "Calcium",
+        "Sunlight",
+        "Vitamin C",
+        "Protein"
+      ],
+      "answer": "Calcium"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20181010-do-vitamin-d-supplements-work"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "How the Amazon's 'Boiling River' foreshadows a warmer world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Deep in east-central Peru, a tributary of the Amazon runs so hot that steam billows above the trees. The Boiling River, or Shanay-timpishka, regularly reaches temperatures above 90C (194F), warmed by geothermal sources deep underground. Oil companies scoured these hills in the 1930s, but Western scientists are only now documenting what locals always knew. When a team from the US and Peru, including Riley Fortier and plant ecologist Alyssa Kullberg, visited in 2022, the forest grew visibly thinner and drier toward the water. Their findings, published in October, rest on a year of air-temperature data gathered by 13 logging devices along a stretch of river no longer than roughly 2km (1.24 miles). Average annual temperatures ranged from 24-25C (75-77F) in cooler zones typical of the wider forest to 28-29C (82-84F) in the warmest parts, with maximum readings approaching 45C (113F). Where the river ran hotter, the understory thinned out and some species vanished entirely. Guarea grandifolia, an evergreen that can grow up to 50m (164ft), struggled near the hottest patches, while heat-tolerant species thrived — a surprising effect even over short distances. Chris Boulton of the University of Exeter praised the natural-experiment framing. Rodolfo Nóbrega of the University of Bristol suggested plants are stressed by heat even with water around, though he noted the authors did not measure groundwater. Diego Oliveira Brandao of the Science Panel for the Amazon worried about Indigenous peoples who depend on biological resources. The researchers urge caution: nowhere else gets so much steam, and shifting storms and rainfall will shape the forest differently across its more than 6.7 million sq km (2.6 million square miles), spanning portions of nine countries. Boulton has studied a possible \"tipping point\" where sudden tree dieback could unfold within a decade or so, worsened by deforestation cutting off the atmospheric rivers that carry rainfall into the forest. A major 2023 report by more than 200 researchers raised the risk of the Amazon turning into a drier place resembling savannah rather than jungle. Fortier sees practical value: identifying resilient species like the giant Ceiba lupuna, which stores water in its trunk and grows up to 50m (164ft) tall, could help conservationists target protection. And if the forest ever reaches a catastrophic tipping point, Boulton warns, its stored carbon will rise into the atmosphere and affect the climate worldwide. It would not be just local; it would be global.",
+  "sentences": [
+    "Deep in east-central Peru, a tributary of the Amazon runs so hot that steam billows above the trees.",
+    "The Boiling River, or Shanay-timpishka, regularly reaches temperatures above 90C (194F), warmed by geothermal sources deep underground.",
+    "Oil companies scoured these hills in the 1930s, but Western scientists are only now documenting what locals always knew.",
+    "When a team from the US and Peru, including Riley Fortier and plant ecologist Alyssa Kullberg, visited in 2022, the forest grew visibly thinner and drier toward the water.",
+    "Their findings, published in October, rest on a year of air-temperature data gathered by 13 logging devices along a stretch of river no longer than roughly 2km (1.24 miles).",
+    "Average annual temperatures ranged from 24-25C (75-77F) in cooler zones typical of the wider forest to 28-29C (82-84F) in the warmest parts, with maximum readings approaching 45C (113F).",
+    "Where the river ran hotter, the understory thinned out and some species vanished entirely.",
+    "Guarea grandifolia, an evergreen that can grow up to 50m (164ft), struggled near the hottest patches, while heat-tolerant species thrived — a surprising effect even over short distances.",
+    "Chris Boulton of the University of Exeter praised the natural-experiment framing.",
+    "Rodolfo Nóbrega of the University of Bristol suggested plants are stressed by heat even with water around, though he noted the authors did not measure groundwater.",
+    "Diego Oliveira Brandao of the Science Panel for the Amazon worried about Indigenous peoples who depend on biological resources.",
+    "The researchers urge caution: nowhere else gets so much steam, and shifting storms and rainfall will shape the forest differently across its more than 6.7 million sq km (2.6 million square miles), spanning portions of nine countries.",
+    "Boulton has studied a possible \"tipping point\" where sudden tree dieback could unfold within a decade or so, worsened by deforestation cutting off the atmospheric rivers that carry rainfall into the forest.",
+    "A major 2023 report by more than 200 researchers raised the risk of the Amazon turning into a drier place resembling savannah rather than jungle.",
+    "Fortier sees practical value: identifying resilient species like the giant Ceiba lupuna, which stores water in its trunk and grows up to 50m (164ft) tall, could help conservationists target protection.",
+    "And if the forest ever reaches a catastrophic tipping point, Boulton warns, its stored carbon will rise into the atmosphere and affect the climate worldwide.",
+    "It would not be just local; it would be global."
+  ],
+  "questions": [
+    {
+      "question": "How hot can the Boiling River's water become?",
+      "options": [
+        "More than 90C (194F)",
+        "About 45C (113F)",
+        "About 28C (84F)",
+        "Less than 10C (50F)"
+      ],
+      "answer": "More than 90C (194F)"
+    },
+    {
+      "question": "What heats the Boiling River's water to over 90C (194F)?",
+      "options": [
+        "Sunlight reflecting off the river",
+        "Geothermal sources deep underground",
+        "Warm air from the Amazon canopy",
+        "Heat released by nearby trees"
+      ],
+      "answer": "Geothermal sources deep underground"
+    },
+    {
+      "question": "Why do the researchers caution that the Boiling River may not represent how the entire Amazon basin will change?",
+      "options": [
+        "The river is too cold to affect nearby plants",
+        "The study measured only water temperature, not air temperature",
+        "Local storms and rainfall patterns may shape other parts of the forest differently",
+        "The Amazon basin contains no other areas with different plant species"
+      ],
+      "answer": "Local storms and rainfall patterns may shape other parts of the forest differently"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241210-how-the-amazons-boiling-river-foreshadows-climate-change"
+}

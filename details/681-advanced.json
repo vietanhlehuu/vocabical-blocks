@@ -1,0 +1,52 @@
+{
+  "title": "The coffee with zero air miles",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In an office in Devon, England, Will Little tends a 30-year-old coffee tree his parents received as a gift from an Ethiopian agent before relocating their roasting business there from Finland. After years of doing nothing, it flowered, and in 2020 delivered a bumper harvest of nearly 400g of cherries — roughly 50g of beans, just enough to roast two 25g batches on a sample roaster. To everyone's surprise, the brew wasn't cardboard; a YouTuber who tasted the rest described a nutty, chocolatey flavor, though missing some citrus notes of pure Ethiopian coffee. Whether or not homegrown coffee catches on, the drink's carbon footprint is real: a daily cup generates over 300g of CO2e, or 116kg a year, more than a daily glass of wine (113kg) and far more than tea (9kg). Yet transport is negligible; about 50% of coffee's emissions come from farming, 20% from waste, and 17% from converting land. What matters is where coffee grows. Arabica is especially climate-sensitive, and modeling by Oriana Ovalle-Rivera and colleagues suggests suitable land could decline by up to 60% in Brazil and 90% in Nicaragua while Kenya and Ethiopia improve. Helena Dove of the Royal Botanic Gardens at Kew argues now is the time to find resilient cultivars — 60% of wild coffee varieties are threatened with extinction — including stenophylla, a prized variety recently rediscovered after not being seen in the wild since 1954, which tolerates temperatures 6-7C higher than arabica's range. Grafting onto hardier roots could speed things along: a grafted tree might fruit in 3-5 years instead of the three decades Little's took indoors. Still, Little doubts British coffee would rival the best from Colombia or East Africa, and recommends simply eating your handful of cherries — antioxidants and a caffeine buzz included.",
+  "sentences": [
+    "In an office in Devon, England, Will Little tends a 30-year-old coffee tree his parents received as a gift from an Ethiopian agent before relocating their roasting business there from Finland.",
+    "After years of doing nothing, it flowered, and in 2020 delivered a bumper harvest of nearly 400g of cherries — roughly 50g of beans, just enough to roast two 25g batches on a sample roaster.",
+    "To everyone's surprise, the brew wasn't cardboard; a YouTuber who tasted the rest described a nutty, chocolatey flavor, though missing some citrus notes of pure Ethiopian coffee.",
+    "Whether or not homegrown coffee catches on, the drink's carbon footprint is real: a daily cup generates over 300g of CO2e, or 116kg a year, more than a daily glass of wine (113kg) and far more than tea (9kg).",
+    "Yet transport is negligible; about 50% of coffee's emissions come from farming, 20% from waste, and 17% from converting land.",
+    "What matters is where coffee grows.",
+    "Arabica is especially climate-sensitive, and modeling by Oriana Ovalle-Rivera and colleagues suggests suitable land could decline by up to 60% in Brazil and 90% in Nicaragua while Kenya and Ethiopia improve.",
+    "Helena Dove of the Royal Botanic Gardens at Kew argues now is the time to find resilient cultivars — 60% of wild coffee varieties are threatened with extinction — including stenophylla, a prized variety recently rediscovered after not being seen in the wild since 1954, which tolerates temperatures 6-7C higher than arabica's range.",
+    "Grafting onto hardier roots could speed things along: a grafted tree might fruit in 3-5 years instead of the three decades Little's took indoors.",
+    "Still, Little doubts British coffee would rival the best from Colombia or East Africa, and recommends simply eating your handful of cherries — antioxidants and a caffeine buzz included."
+  ],
+  "questions": [
+    {
+      "question": "What did the coffee plant produce in 2020?",
+      "options": [
+        "Almost 400g of cherries",
+        "About 50g of coffee cherries",
+        "One large bag of roasted beans",
+        "Nothing at all"
+      ],
+      "answer": "Almost 400g of cherries"
+    },
+    {
+      "question": "Why does growing coffee at home matter less for the climate than many people might think?",
+      "options": [
+        "Transporting coffee adds very little CO2, while farming causes about half of its emissions.",
+        "Home-grown coffee always uses more water than coffee from farms.",
+        "Coffee farming produces no greenhouse-gas emissions in warm countries.",
+        "Most coffee emissions come from roasting and serving the drink at home."
+      ],
+      "answer": "Transporting coffee adds very little CO2, while farming causes about half of its emissions."
+    },
+    {
+      "question": "Which conclusion best combines the evidence about climate change, coffee varieties, and the proposed use of grafting?",
+      "options": [
+        "Because climate change is shifting suitable land and threatening wild varieties, researchers should search now for hardier plants; grafting may shorten the wait for fruit, although British coffee may still not match the best origins.",
+        "Because transport causes most coffee emissions, moving coffee farms to Britain and grafting every tree would solve the climate problem.",
+        "Because Ethiopia and Kenya are improving, arabica is no longer climate-sensitive and wild coffee varieties no longer need protection.",
+        "Because Little's tree fruited after 30 years, grafting is unlikely to help farmers produce coffee any faster in changing climates."
+      ],
+      "answer": "Because climate change is shifting suitable land and threatening wild varieties, researchers should search now for hardier plants; grafting may shorten the wait for fruit, although British coffee may still not match the best origins."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20211021-the-coffee-with-zero-air-miles"
+}

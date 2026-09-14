@@ -1,0 +1,53 @@
+{
+  "title": "Trees might not be acting in the way we thought - this forest fitted with pipes can tell us why",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In a quiet patch of woodland in Staffordshire, England, atmospheric scientist Rob MacKenzie directs an experiment that sends a mature forest into the future. Using free-air CO2 enrichment (Face), his team at the University of Birmingham pumps elevated carbon dioxide through eight-story-high drainpipes among towering oaks, birches, and sycamores, simulating the atmosphere expected by the 2050s. The CO2 comes from anaerobic digestion of waste food and lingers about a minute before trees absorb it or it dissipates. After seven years, findings have defied expectations: rather than losing capacity with age, mature temperate forests continue to capture carbon, and when exposed to predicted mid-century CO2 levels their wood production rose by 10%. Since wood holds carbon for decades while leaves and roots decay quickly, that extra bark growth makes old forests especially valuable as long-term carbon stores. The team also documented something entirely new in 2024: microbes in the canopy consume methane, a greenhouse gas responsible for roughly a third of warming since preindustrial times. Trees appear to absorb 25 to 50 million tonnes of atmospheric methane annually, making them 7-12% better for the climate than current estimates credit. Parallel Face experiments in the Amazon near Manaus, launched in 2023, suggest tropical responses may be less favorable: faster growth favors short-lived, low-density species less resistant to drought, and carbon may cycle back to the atmosphere instead of staying in soil. There are wider warning signs, too. With over a third of tree species at risk of extinction per the IUCN's 2024 Red List update, and natural carbon sinks showing signs of strain, MacKenzie insists no amount of reforestation would allow continued fossil fuel burning at today's rate. Forests play a real role, he says, but they're no silver bullet.",
+  "sentences": [
+    "In a quiet patch of woodland in Staffordshire, England, atmospheric scientist Rob MacKenzie directs an experiment that sends a mature forest into the future.",
+    "Using free-air CO2 enrichment (Face), his team at the University of Birmingham pumps elevated carbon dioxide through eight-story-high drainpipes among towering oaks, birches, and sycamores, simulating the atmosphere expected by the 2050s.",
+    "The CO2 comes from anaerobic digestion of waste food and lingers about a minute before trees absorb it or it dissipates.",
+    "After seven years, findings have defied expectations: rather than losing capacity with age, mature temperate forests continue to capture carbon, and when exposed to predicted mid-century CO2 levels their wood production rose by 10%.",
+    "Since wood holds carbon for decades while leaves and roots decay quickly, that extra bark growth makes old forests especially valuable as long-term carbon stores.",
+    "The team also documented something entirely new in 2024: microbes in the canopy consume methane, a greenhouse gas responsible for roughly a third of warming since preindustrial times.",
+    "Trees appear to absorb 25 to 50 million tonnes of atmospheric methane annually, making them 7-12% better for the climate than current estimates credit.",
+    "Parallel Face experiments in the Amazon near Manaus, launched in 2023, suggest tropical responses may be less favorable: faster growth favors short-lived, low-density species less resistant to drought, and carbon may cycle back to the atmosphere instead of staying in soil.",
+    "There are wider warning signs, too.",
+    "With over a third of tree species at risk of extinction per the IUCN's 2024 Red List update, and natural carbon sinks showing signs of strain, MacKenzie insists no amount of reforestation would allow continued fossil fuel burning at today's rate.",
+    "Forests play a real role, he says, but they're no silver bullet."
+  ],
+  "questions": [
+    {
+      "question": "What happened to wood production when the trees received extra CO2?",
+      "options": [
+        "It increased by 10%.",
+        "It decreased by 10%.",
+        "It stayed the same.",
+        "It stopped completely."
+      ],
+      "answer": "It increased by 10%."
+    },
+    {
+      "question": "Why do the results show that mature forests are important for the climate?",
+      "options": [
+        "Their wood stores carbon for decades.",
+        "Their leaves disappear within a few days.",
+        "They prevent all fossil-fuel burning.",
+        "They grow only in tropical regions."
+      ],
+      "answer": "Their wood stores carbon for decades."
+    },
+    {
+      "question": "What does the comparison between the Staffordshire experiment and the Amazon experiments suggest about forests as future carbon stores?",
+      "options": [
+        "All forests will respond equally well, so location does not matter.",
+        "Mature temperate forests may store carbon more reliably than tropical forests whose faster growth can favor short-lived trees.",
+        "Tropical forests will stop absorbing carbon, while temperate forests will release it immediately.",
+        "Neither temperate nor tropical forests can store carbon for more than one year."
+      ],
+      "answer": "Mature temperate forests may store carbon more reliably than tropical forests whose faster growth can favor short-lived trees."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250120-experimental-forests-reveal-the-ways-trees-help-cool-the-climate"
+}

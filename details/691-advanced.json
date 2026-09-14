@@ -1,0 +1,52 @@
+{
+  "title": "How aircraft conquered Antarctica",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Antarctica was the last great hole in the map until aircraft arrived. The turning point came on 20 December 1928, when Australian Sir George Hubert Wilkins lifted off from Deception Island in his sleek, bullet-shaped Lockheed Vega, designed by Jack Northrop, who later founded the company behind the B-2 Stealth Bomber. With co-pilot Carl Ben Eielson, Wilkins crossed at least 1,000 miles (1,600km) of previously unrecorded territory in a 10-hour flight, viewing an estimated 100,000sq miles (258,998sq km) of the continent and mistakenly concluding that the Antarctic Peninsula was three islands rather than part of the mainland. Rivalry followed quickly. Richard Byrd's \"million-dollar expedition\" reached the Bay of Whales in January 1929, and after hesitating, he flew to the South Pole, arriving at 1am on 29 November 1929 after his plane barely cleared an ice wall with help from an updraft. Exploration, as geopolitics professor Klaus Dodds notes, was never neutral: the \"mapping wars\" of the 1920s through 1940s served imperial claims driven by whaling, coal, oil, and uranium. Yet Antarctica wasn't carved up. Operation Highjump in January 1946 fielded 13 ships, 33 aircraft, and 4,700 men, and the International Geophysical Year of 1957–58 drew scientists from about 70 nations, paving the way for the Antarctic Treaty of 1959 — signed by 12 nations, now 46 — which froze territorial claims rather than resolving them. Those tensions linger as Russia and China seek influence and melting ice could make mining easier, though surveying for resources is banned. Flying remains dangerous — a 2019 Chilean C-130 crash killed 38 people — but as pilot Victoria Auld's British Antarctic Survey Twin Otter missions show, aviation keeps science flowing, drones are coming, and a proposed Australian concrete runway could one day allow flights year-round.",
+  "sentences": [
+    "Antarctica was the last great hole in the map until aircraft arrived.",
+    "The turning point came on 20 December 1928, when Australian Sir George Hubert Wilkins lifted off from Deception Island in his sleek, bullet-shaped Lockheed Vega, designed by Jack Northrop, who later founded the company behind the B-2 Stealth Bomber.",
+    "With co-pilot Carl Ben Eielson, Wilkins crossed at least 1,000 miles (1,600km) of previously unrecorded territory in a 10-hour flight, viewing an estimated 100,000sq miles (258,998sq km) of the continent and mistakenly concluding that the Antarctic Peninsula was three islands rather than part of the mainland.",
+    "Rivalry followed quickly.",
+    "Richard Byrd's \"million-dollar expedition\" reached the Bay of Whales in January 1929, and after hesitating, he flew to the South Pole, arriving at 1am on 29 November 1929 after his plane barely cleared an ice wall with help from an updraft.",
+    "Exploration, as geopolitics professor Klaus Dodds notes, was never neutral: the \"mapping wars\" of the 1920s through 1940s served imperial claims driven by whaling, coal, oil, and uranium.",
+    "Yet Antarctica wasn't carved up.",
+    "Operation Highjump in January 1946 fielded 13 ships, 33 aircraft, and 4,700 men, and the International Geophysical Year of 1957–58 drew scientists from about 70 nations, paving the way for the Antarctic Treaty of 1959 — signed by 12 nations, now 46 — which froze territorial claims rather than resolving them.",
+    "Those tensions linger as Russia and China seek influence and melting ice could make mining easier, though surveying for resources is banned.",
+    "Flying remains dangerous — a 2019 Chilean C-130 crash killed 38 people — but as pilot Victoria Auld's British Antarctic Survey Twin Otter missions show, aviation keeps science flowing, drones are coming, and a proposed Australian concrete runway could one day allow flights year-round."
+  ],
+  "questions": [
+    {
+      "question": "Who flew to the South Pole in November 1929?",
+      "options": [
+        "Richard Byrd",
+        "Sir George Hubert Wilkins",
+        "Victoria Auld",
+        "Carl Ben Eielson"
+      ],
+      "answer": "Richard Byrd"
+    },
+    {
+      "question": "What important result followed aviation's role in pushing countries toward science instead of war?",
+      "options": [
+        "The Antarctic Treaty was signed in 1959.",
+        "The Antarctic Treaty was signed in 1946.",
+        "Operation Highjump brought 12 ships to Antarctica.",
+        "The cause of the 2019 crash was known."
+      ],
+      "answer": "The Antarctic Treaty was signed in 1959."
+    },
+    {
+      "question": "Which statement best captures the Antarctic Treaty's significance, given the earlier mapping rivalries and imperial claims?",
+      "options": [
+        "It froze territorial claims without resolving them, helping keep Antarctica from being carved up.",
+        "It permanently resolved every territorial dispute before any country could claim Antarctica.",
+        "It allowed countries to compete freely for Antarctic resources through mining and whaling.",
+        "It replaced scientific cooperation with a new period of military rivalry across the continent."
+      ],
+      "answer": "It froze territorial claims without resolving them, helping keep Antarctica from being carved up."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210829-the-aircraft-that-opened-up-antarctica"
+}

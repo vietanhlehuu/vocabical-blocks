@@ -1,0 +1,57 @@
+{
+  "title": "The animals that detect disasters",
+  "introduction": null,
+  "language": "en",
+  "main_content": "For millennia, people have reported alarmed animal behavior in the run-up to disasters, and scientists are now giving the idea serious attention. When the 2004 tsunami — set off by a 9.1 magnitude undersea quake off Indonesia — killed at least 225,000 people across a dozen countries, manmade warning systems failed, yet eyewitnesses described elephants running for higher ground and dogs refusing to go outdoors. In the Thai village of Bang Koey, buffalo reportedly stampeded uphill minutes before waves up to 9m (30ft) struck; Irina Rafliana, a researcher at the German Development Institute in Bonn, says many survivors ran along with fleeing animals. The pattern is old: Thucydides recorded rats, dogs, snakes and weasels deserting Helice before an earthquake in 373 BC. The strongest evidence comes from biologging. Martin Wikelski's team at the Max Planck Institute of Animal Behavior fitted cows, sheep and dogs on an Italian farm with sensor collars between October 2016 and April 2017, during which more than 18,000 quakes were recorded. When the animals were collectively 50% more active for over 45 minutes, the team predicted quakes above magnitude 4.0, getting seven of eight right. Rachel Grant's camera traps in Peru's Yanachaga National Park showed animal activity falling about 23 days before the 2011 Contamana quake, coinciding with perturbations in atmospheric electric charges. One theory involves \"positive holes\" — charge carriers from stressed rock that ionize air and generate ultra-low frequency waves, and that may trigger chemicals like hydrogen peroxide. A surge in carbon monoxide was detected by satellite before the 7.7 magnitude Gujarat quake in 2001. Wikelski has proposed a prototype early warning system based on these delays, and he and others are turning to Icarus, an animal observation system on the International Space Station. China already runs its own Quake Alert program, monitoring farmed snakes; their behavior helped prompt the evacuation of Haicheng before the 1975 quake. Birds matter too: golden-winged warblers in Tennessee flew 700km (435 miles) away just before tornadoes killed 35 people and caused over $1bn (£740m) in damage in 2014, possibly sensing infrasound. France's Kivi Kuaka project is tracking 56 birds across the Pacific to test whether they dodge storms and could help warn of typhoons or tsunamis. Yet not all experts think animal warning systems are viable, and even supporters stress animal movements alone won't suffice — humans will need a combination of early warning signals.",
+  "sentences": [
+    "For millennia, people have reported alarmed animal behavior in the run-up to disasters, and scientists are now giving the idea serious attention.",
+    "When the 2004 tsunami — set off by a 9.1 magnitude undersea quake off Indonesia — killed at least 225,000 people across a dozen countries, manmade warning systems failed, yet eyewitnesses described elephants running for higher ground and dogs refusing to go outdoors.",
+    "In the Thai village of Bang Koey, buffalo reportedly stampeded uphill minutes before waves up to 9m (30ft) struck; Irina Rafliana, a researcher at the German Development Institute in Bonn, says many survivors ran along with fleeing animals.",
+    "The pattern is old: Thucydides recorded rats, dogs, snakes and weasels deserting Helice before an earthquake in 373 BC.",
+    "The strongest evidence comes from biologging.",
+    "Martin Wikelski's team at the Max Planck Institute of Animal Behavior fitted cows, sheep and dogs on an Italian farm with sensor collars between October 2016 and April 2017, during which more than 18,000 quakes were recorded.",
+    "When the animals were collectively 50% more active for over 45 minutes, the team predicted quakes above magnitude 4.0, getting seven of eight right.",
+    "Rachel Grant's camera traps in Peru's Yanachaga National Park showed animal activity falling about 23 days before the 2011 Contamana quake, coinciding with perturbations in atmospheric electric charges.",
+    "One theory involves \"positive holes\" — charge carriers from stressed rock that ionize air and generate ultra-low frequency waves, and that may trigger chemicals like hydrogen peroxide.",
+    "A surge in carbon monoxide was detected by satellite before the 7.7 magnitude Gujarat quake in 2001.",
+    "Wikelski has proposed a prototype early warning system based on these delays, and he and others are turning to Icarus, an animal observation system on the International Space Station.",
+    "China already runs its own Quake Alert program, monitoring farmed snakes; their behavior helped prompt the evacuation of Haicheng before the 1975 quake.",
+    "Birds matter too: golden-winged warblers in Tennessee flew 700km (435 miles) away just before tornadoes killed 35 people and caused over $1bn (£740m) in damage in 2014, possibly sensing infrasound.",
+    "France's Kivi Kuaka project is tracking 56 birds across the Pacific to test whether they dodge storms and could help warn of typhoons or tsunamis.",
+    "Yet not all experts think animal warning systems are viable, and even supporters stress animal movements alone won't suffice — humans will need a combination of early warning signals."
+  ],
+  "questions": [
+    {
+      "question": "What did elephants do before the 2004 tsunami?",
+      "options": [
+        "They ran to high ground.",
+        "They went into the sea.",
+        "They stayed inside buildings.",
+        "They warned people with loud cries."
+      ],
+      "answer": "They ran to high ground."
+    },
+    {
+      "question": "What did the Italian study find about the animals before strong earthquakes?",
+      "options": [
+        "They became about 50% more active, and the team predicted seven of eight strong earthquakes correctly.",
+        "They became about 50% less active, and the team predicted every strong earthquake correctly.",
+        "They became more active only after earthquakes, and the team predicted one of eight correctly.",
+        "They showed no change, so the team stopped studying them."
+      ],
+      "answer": "They became about 50% more active, and the team predicted seven of eight strong earthquakes correctly."
+    },
+    {
+      "question": "What conclusion about animal-based earthquake warning systems is supported by the evidence and the researchers' cautions?",
+      "options": [
+        "Animal movements may provide useful clues, but they cannot replace a combination of other early warning signals.",
+        "Animal movements are reliable enough to replace all human-made warning systems.",
+        "Animal movements are unrelated to earthquakes because every study found no useful pattern.",
+        "Animal movements can predict the exact time and location of every natural disaster."
+      ],
+      "answer": "Animal movements may provide useful clues, but they cannot replace a combination of other early warning signals."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220211-the-animals-that-predict-disasters"
+}

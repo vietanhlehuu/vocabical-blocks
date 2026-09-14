@@ -1,0 +1,51 @@
+{
+  "title": "The pollution caused by rocket launches",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rocket launches were long treated as environmentally harmless, but a boom in launches — from about 70 commercial launches a year to double that figure, with a possible tenfold increase expected within 10 to 20 years — is pushing scientists to take a closer look. The history is troubling: at Kazakhstan's Baikonur Cosmodrome, the Soviet-era propellant UDMH, dubbed \"devil's venom,\" was highly carcinogenic, and spills from Proton rocket stages reportedly poisoned the steppe for decades. Recent research suggests the concern isn't just volume. Because rockets deposit pollutants from the surface up into the mesosphere, Eloise Marais of University College London argues that comparing them with aviation is \"erroneous\" — upper-atmosphere emissions linger far longer, even though the industry burns only about 1% of the fossil fuels conventional aviation does. Marais's team found rocket particles are nearly 500 times more efficient at trapping heat than all other sources of soot combined, and that just three additional years of space tourism would more than double black carbon emissions. Maloney's group estimates RP-1 launches expel about 1 gigagram of black carbon into the stratosphere yearly, potentially reaching 10 gigagrams in a couple of decades, warming parts of the stratosphere by as much as 1.5 degrees Celsius and thinning ozone — possibly undermining the recovery achieved under the 1987 Montreal Protocol. A University of Nicosia model of a 2016 Falcon 9 launch found roughly 116 tons of CO2 emitted in 165 seconds. Alternatives are emerging: liquid methane offers performance and less soot, though methane itself is roughly 80 times more warming than CO2 over its lifetime; Scotland's Orbex plans bio-propane launches that could cut emissions around 90% versus RP-1. Still, researchers fear the industry has little incentive to change without regulation — a view Orbex CEO Chris Larmour shares, though Virgin Orbit's William Pomerantz warns one-size-fits-all rules are tricky for such varied technology.",
+  "sentences": [
+    "Rocket launches were long treated as environmentally harmless, but a boom in launches — from about 70 commercial launches a year to double that figure, with a possible tenfold increase expected within 10 to 20 years — is pushing scientists to take a closer look.",
+    "The history is troubling: at Kazakhstan's Baikonur Cosmodrome, the Soviet-era propellant UDMH, dubbed \"devil's venom,\" was highly carcinogenic, and spills from Proton rocket stages reportedly poisoned the steppe for decades.",
+    "Recent research suggests the concern isn't just volume.",
+    "Because rockets deposit pollutants from the surface up into the mesosphere, Eloise Marais of University College London argues that comparing them with aviation is \"erroneous\" — upper-atmosphere emissions linger far longer, even though the industry burns only about 1% of the fossil fuels conventional aviation does.",
+    "Marais's team found rocket particles are nearly 500 times more efficient at trapping heat than all other sources of soot combined, and that just three additional years of space tourism would more than double black carbon emissions.",
+    "Maloney's group estimates RP-1 launches expel about 1 gigagram of black carbon into the stratosphere yearly, potentially reaching 10 gigagrams in a couple of decades, warming parts of the stratosphere by as much as 1.5 degrees Celsius and thinning ozone — possibly undermining the recovery achieved under the 1987 Montreal Protocol.",
+    "A University of Nicosia model of a 2016 Falcon 9 launch found roughly 116 tons of CO2 emitted in 165 seconds.",
+    "Alternatives are emerging: liquid methane offers performance and less soot, though methane itself is roughly 80 times more warming than CO2 over its lifetime; Scotland's Orbex plans bio-propane launches that could cut emissions around 90% versus RP-1.",
+    "Still, researchers fear the industry has little incentive to change without regulation — a view Orbex CEO Chris Larmour shares, though Virgin Orbit's William Pomerantz warns one-size-fits-all rules are tricky for such varied technology."
+  ],
+  "questions": [
+    {
+      "question": "How has the number of rocket launches changed?",
+      "options": [
+        "It doubled.",
+        "It fell by half.",
+        "It stayed at about 70 a year.",
+        "It stopped completely."
+      ],
+      "answer": "It doubled."
+    },
+    {
+      "question": "Why did few people worry about rocket pollution for many years?",
+      "options": [
+        "Rocket fuel was known to be harmless.",
+        "There were only around 70 commercial launches each year.",
+        "Scientists had already solved the pollution problem.",
+        "Companies used cleaner fuels for every launch."
+      ],
+      "answer": "There were only around 70 commercial launches each year."
+    },
+    {
+      "question": "Why does Eloise Marais argue that comparing rocket pollution with aviation pollution is erroneous?",
+      "options": [
+        "Rockets burn far more fossil fuel than conventional aviation.",
+        "Aviation pollution disappears quickly, while rocket pollution stays near the ground.",
+        "Rocket emissions enter the upper atmosphere, where they remain much longer despite the industry using only about 1% as much fossil fuel as aviation.",
+        "Rocket pollution is harmless because it is released above the clouds."
+      ],
+      "answer": "Rocket emissions enter the upper atmosphere, where they remain much longer despite the industry using only about 1% as much fossil fuel as aviation."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220713-how-to-make-rocket-launches-less-polluting"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "How the mournful songs of icebergs reverberate around the world",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Icebergs produce some of the loudest natural noises in the oceans, and scientists are increasingly eavesdropping on them to understand how these giants are born, live, and die. When slabs calve off Antarctica's ice shelves and drift into the Southern Ocean, their craggy undersides grind along the seafloor and scrape against one another, producing an eerie, whale-like song. Alexander Gavrilov of Curtin University in Australia compares an iceberg to a tuning fork whose frequencies depend on its dimensions; the sound can carry thousands of miles to listening stations in the Indian Ocean, including three hydroacoustic stations operated under the Comprehensive Nuclear Test Ban Treaty. Gavrilov's preliminary analysis of recordings from 2002 to 2022 found no obvious year-to-year trend, though he cautions the unpublished work needs deeper study. As icebergs reach warmer water and collapse, the song gives way to raucous clanging and deep booming \"bloops.\" Vera Schlindwein of the University of Bremen notes that continuous distant songs are hard to tie to single events, so researchers must place seismometers and hydrophones near the ice—expensive, logistics-heavy work. At Ukraine's Vernadsky Station, despite the war, equipment now monitors avalanches and calving remotely. In the Arctic, where icebergs don't sing but calving glaciers roar, researchers at the Scripps Institution of Oceanography can estimate ice loss from underwater noise alone. The racket matters for wildlife, too: a 2019 calving at Greenland's Bowdoin Glacier produced a detonation-like sound lasting roughly 30 minutes, equal to 0.1-7.6 metric tons of TNT, at frequencies narwhals use—possibly risking their hearing. Meanwhile, French researchers suggest blue whales may be deepening their calls to compensate for iceberg noise. With warming thinning ice shelves up to 600m (1,980ft) thick, Schlindwein won't predict the outcome, but the songs could one day fall silent altogether.",
+  "sentences": [
+    "Icebergs produce some of the loudest natural noises in the oceans, and scientists are increasingly eavesdropping on them to understand how these giants are born, live, and die.",
+    "When slabs calve off Antarctica's ice shelves and drift into the Southern Ocean, their craggy undersides grind along the seafloor and scrape against one another, producing an eerie, whale-like song.",
+    "Alexander Gavrilov of Curtin University in Australia compares an iceberg to a tuning fork whose frequencies depend on its dimensions; the sound can carry thousands of miles to listening stations in the Indian Ocean, including three hydroacoustic stations operated under the Comprehensive Nuclear Test Ban Treaty.",
+    "Gavrilov's preliminary analysis of recordings from 2002 to 2022 found no obvious year-to-year trend, though he cautions the unpublished work needs deeper study.",
+    "As icebergs reach warmer water and collapse, the song gives way to raucous clanging and deep booming \"bloops.\"",
+    "Vera Schlindwein of the University of Bremen notes that continuous distant songs are hard to tie to single events, so researchers must place seismometers and hydrophones near the ice—expensive, logistics-heavy work.",
+    "At Ukraine's Vernadsky Station, despite the war, equipment now monitors avalanches and calving remotely.",
+    "In the Arctic, where icebergs don't sing but calving glaciers roar, researchers at the Scripps Institution of Oceanography can estimate ice loss from underwater noise alone.",
+    "The racket matters for wildlife, too: a 2019 calving at Greenland's Bowdoin Glacier produced a detonation-like sound lasting roughly 30 minutes, equal to 0.1-7.6 metric tons of TNT, at frequencies narwhals use—possibly risking their hearing.",
+    "Meanwhile, French researchers suggest blue whales may be deepening their calls to compensate for iceberg noise.",
+    "With warming thinning ice shelves up to 600m (1,980ft) thick, Schlindwein won't predict the outcome, but the songs could one day fall silent altogether."
+  ],
+  "questions": [
+    {
+      "question": "How far can the sounds made by icebergs travel?",
+      "options": [
+        "Only a few feet",
+        "A few hundred miles",
+        "Thousands of miles",
+        "Across the whole planet"
+      ],
+      "answer": "Thousands of miles"
+    },
+    {
+      "question": "According to Alexander Gavrilov, what determines the sound made by an iceberg?",
+      "options": [
+        "The iceberg's color",
+        "The iceberg's size",
+        "The distance from Antarctica",
+        "The number of whales nearby"
+      ],
+      "answer": "The iceberg's size"
+    },
+    {
+      "question": "Which statement most accurately summarizes both the finding and the limitation of Gavrilov's preliminary analysis of iceberg recordings from 2002 to 2022?",
+      "options": [
+        "It proved that iceberg sounds became steadily louder every year.",
+        "It found no obvious year-to-year trend, but the unpublished work needs deeper study.",
+        "It showed that iceberg sounds stopped completely after 2022.",
+        "It confirmed that all iceberg sounds come from whale calls."
+      ],
+      "answer": "It found no obvious year-to-year trend, but the unpublished work needs deeper study."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20241206-how-the-sounds-of-icebergs-reverberate-around-the-world"
+}

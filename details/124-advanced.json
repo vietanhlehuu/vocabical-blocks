@@ -1,0 +1,50 @@
+{
+  "title": "TikTok is tracking you, even if you don't use the app. Here's how to stop it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Even if you've never installed TikTok, the company may hold surprisingly intimate records about you. Through invisible \"tracking pixels\" embedded in partner websites, TikTok receives data from across the web — and over the past week, reporter observations documented sites transmitting cancer diagnoses, fertility information, and mental health crisis signals to the platform. DuckDuckGo estimates TikTok trackers sit on 5% of the world's top websites, modest next to Google's nearly 72% and Meta's roughly 21%, but critics warn TikTok is following the same playbook those giants used to build their surveillance empires. The stakes rose on 22 January 2026, when TikTok's US operations officially changed hands shortly after its sale to a group with ties to President Donald Trump, and users had to accept new data collection practices tied to an expanded advertising network. The refreshed pixel now helps advertisers follow users off-platform and, per Disconnect's analysis, silently intercepts traffic websites send to Google — behavior experts called unusually invasive, though TikTok insists it is transparent and that websites must follow privacy laws. Complete protection isn't possible: companies also ship data directly from their own servers, what DuckDuckGo's Peter Dolanjski calls a black box. Still, five minutes of effort helps — switch to DuckDuckGo, Brave, Firefox, or Safari (Chrome, used by roughly 71% of people, leaks more per preliminary research), or install blockers like Privacy Badger, Ghostery, AdBlock Plus, or uBlock Origin. Arielle Garcia of Check My Ads argues that only stronger privacy regulation will fix the broader ad-tech ecosystem.",
+  "sentences": [
+    "Even if you've never installed TikTok, the company may hold surprisingly intimate records about you.",
+    "Through invisible \"tracking pixels\" embedded in partner websites, TikTok receives data from across the web — and over the past week, reporter observations documented sites transmitting cancer diagnoses, fertility information, and mental health crisis signals to the platform.",
+    "DuckDuckGo estimates TikTok trackers sit on 5% of the world's top websites, modest next to Google's nearly 72% and Meta's roughly 21%, but critics warn TikTok is following the same playbook those giants used to build their surveillance empires.",
+    "The stakes rose on 22 January 2026, when TikTok's US operations officially changed hands shortly after its sale to a group with ties to President Donald Trump, and users had to accept new data collection practices tied to an expanded advertising network.",
+    "The refreshed pixel now helps advertisers follow users off-platform and, per Disconnect's analysis, silently intercepts traffic websites send to Google — behavior experts called unusually invasive, though TikTok insists it is transparent and that websites must follow privacy laws.",
+    "Complete protection isn't possible: companies also ship data directly from their own servers, what DuckDuckGo's Peter Dolanjski calls a black box.",
+    "Still, five minutes of effort helps — switch to DuckDuckGo, Brave, Firefox, or Safari (Chrome, used by roughly 71% of people, leaks more per preliminary research), or install blockers like Privacy Badger, Ghostery, AdBlock Plus, or uBlock Origin.",
+    "Arielle Garcia of Check My Ads argues that only stronger privacy regulation will fix the broader ad-tech ecosystem."
+  ],
+  "questions": [
+    {
+      "question": "What can a TikTok pixel send to TikTok?",
+      "options": [
+        "Email addresses and health information",
+        "Only public videos and comments",
+        "Passwords and bank account numbers",
+        "The names of every website visitor"
+      ],
+      "answer": "Email addresses and health information"
+    },
+    {
+      "question": "Why do companies place tracking pixels on their websites?",
+      "options": [
+        "To make their websites load faster",
+        "To see whether ads lead to sales",
+        "To prevent users from opening other apps",
+        "To replace all forms of website advertising"
+      ],
+      "answer": "To see whether ads lead to sales"
+    },
+    {
+      "question": "What does the advanced summary suggest about TikTok's tracking compared with Google's and Meta's?",
+      "options": [
+        "TikTok tracks more top websites than Google and Meta, so its system is the main source of online surveillance.",
+        "TikTok's tracking is limited to people who have installed the app, and it stops when they leave TikTok.",
+        "Although TikTok's trackers are less widespread than Google's and Meta's, critics say TikTok is using a similar surveillance model, including tracking users off-platform.",
+        "TikTok's privacy practices are fully safe because its pixel sends data only to the websites that collect it."
+      ],
+      "answer": "Although TikTok's trackers are less widespread than Google's and Meta's, critics say TikTok is using a similar surveillance model, including tracking users off-platform."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260210-tiktok-is-tracking-you-even-if-you-dont-use-the-app-heres-how-to-stop-it"
+}

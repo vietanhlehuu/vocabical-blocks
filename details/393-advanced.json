@@ -1,0 +1,57 @@
+{
+  "title": "Mercury: The Solar System's smallest planet may once have been as large as Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Mercury has always been a planet of extremes. It is the smallest world in the Solar System, with a volume barely larger than the Moon, yet it circles the Sun once every 88 Earth-days. With no atmosphere to trap heat, its surface swings from 400C by day to -170C at night. Stranger still, the Mariner 10 and Messenger missions revealed a planet with a surprisingly thin crust wrapped around what Mari calls an \"absurd\" iron core, one probably partly molten, plus an unexpected magnetic field. Spectrometry also showed unusually high levels of thorium, an element that should have evaporated in the early Solar System's extreme heat near the Sun; Mercury's surface chemistry looks closer to Mars, three planets away. These anomalies led some scientists to propose that Mercury formed farther out, near Mars, at roughly Earth's size, before colliding with another body that stripped away its crust and much of its mantle. \"The Mercury we see today may be nothing more than the kernel of the planet that was once there,\" says Nicola Mari, a planetary geologist at the University of Pavia. Since no probe has landed there, researchers hunt for geochemical analogues on Earth. Mari trekked through Cyprus's remote mountains — an ordeal that genuinely frightened him — hunting boninite, a lava rock suspected of resembling Mercury's. Analyzed with Nasa and Italy's Museum of Planetary Science, the samples proved identical to Mercury's rocks apart from oxidation. Mari remains skeptical of the rival idea that aubrite meteorites are collision debris; the evidence suggests they came from asteroids that formed nearby but were never part of the planet. More answers should come from BepiColombo, the European-Japanese mission launched in October 2018 and named after mathematician Giuseppe (Bepi) Colombo. After three flybys it arrives in 2025, splitting into two orbiters — one mapping the magnetic field, the other studying the surface and interior. Project scientist Johannes Benkhoff expects lab work on Mercury-like analogues to sharpen the interpretation of spectrometer data, noting that fifteen years ago Mercury seemed boring — though he expects many more surprises. Full science operations begin in 2026.",
+  "sentences": [
+    "Mercury has always been a planet of extremes.",
+    "It is the smallest world in the Solar System, with a volume barely larger than the Moon, yet it circles the Sun once every 88 Earth-days.",
+    "With no atmosphere to trap heat, its surface swings from 400C by day to -170C at night.",
+    "Stranger still, the Mariner 10 and Messenger missions revealed a planet with a surprisingly thin crust wrapped around what Mari calls an \"absurd\" iron core, one probably partly molten, plus an unexpected magnetic field.",
+    "Spectrometry also showed unusually high levels of thorium, an element that should have evaporated in the early Solar System's extreme heat near the Sun; Mercury's surface chemistry looks closer to Mars, three planets away.",
+    "These anomalies led some scientists to propose that Mercury formed farther out, near Mars, at roughly Earth's size, before colliding with another body that stripped away its crust and much of its mantle.",
+    "\"The Mercury we see today may be nothing more than the kernel of the planet that was once there,\" says Nicola Mari, a planetary geologist at the University of Pavia.",
+    "Since no probe has landed there, researchers hunt for geochemical analogues on Earth.",
+    "Mari trekked through Cyprus's remote mountains — an ordeal that genuinely frightened him — hunting boninite, a lava rock suspected of resembling Mercury's.",
+    "Analyzed with Nasa and Italy's Museum of Planetary Science, the samples proved identical to Mercury's rocks apart from oxidation.",
+    "Mari remains skeptical of the rival idea that aubrite meteorites are collision debris; the evidence suggests they came from asteroids that formed nearby but were never part of the planet.",
+    "More answers should come from BepiColombo, the European-Japanese mission launched in October 2018 and named after mathematician Giuseppe (Bepi) Colombo.",
+    "After three flybys it arrives in 2025, splitting into two orbiters — one mapping the magnetic field, the other studying the surface and interior.",
+    "Project scientist Johannes Benkhoff expects lab work on Mercury-like analogues to sharpen the interpretation of spectrometer data, noting that fifteen years ago Mercury seemed boring — though he expects many more surprises.",
+    "Full science operations begin in 2026."
+  ],
+  "questions": [
+    {
+      "question": "What is Mercury in our Solar System?",
+      "options": [
+        "The smallest planet",
+        "The largest planet",
+        "The planet farthest from the Sun",
+        "A moon of Earth"
+      ],
+      "answer": "The smallest planet"
+    },
+    {
+      "question": "Why do scientists search for clues about Mercury on Earth?",
+      "options": [
+        "No probe has ever landed on Mercury",
+        "Mercury has no rocks on its surface",
+        "Earth is closer to the Sun than Mercury",
+        "A spacecraft brought all of Mercury's rocks to Earth"
+      ],
+      "answer": "No probe has ever landed on Mercury"
+    },
+    {
+      "question": "Why do some scientists think today's Mercury may be only the remnant of a much larger planet?",
+      "options": [
+        "It may have formed farther from the Sun at about Earth's size, then lost its outer layers in a collision",
+        "It may have started as a small moon and slowly collected Earth's oceans",
+        "It may have moved closer to the Sun after its atmosphere froze into a thick crust",
+        "It may have been made larger when two asteroids added new layers to its surface"
+      ],
+      "answer": "It may have formed farther from the Sun at about Earth's size, then lost its outer layers in a collision"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240410-mercury-the-solar-systems-smallest-planet-may-once-have-been-as-large-as-earth"
+}

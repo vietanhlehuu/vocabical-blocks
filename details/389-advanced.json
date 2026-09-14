@@ -1,0 +1,55 @@
+{
+  "title": "These tricks make wind farms more bird-friendly",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wind farms are a crucial weapon against climate change, yet their giant blades pose a deadly risk to migrating birds — including the vultures that were close to extinction across much of Europe by the end of the 20th Century. Nearly wiped out by hunting, poisoning and habitat loss, bearded, cinereous and griffon vultures are recovering across the Alps and Andalucia in Spain, even reviving ancient routes from Europe to Africa via the Strait of Gibraltar and overwintering as far south as Mali. Migratory birds account for almost 20% of all bird species, and collisions are highest during seasonal migration, when billions of birds fill the sky — especially at bottlenecks like narrow sea crossings and mountain passes, where winds funnel at high speeds. Part of the problem is how birds see: most have eyes on the sides of their heads, with their sharpest vision pointing sideways, explains Graham Martin, emeritus professor at the University of Birmingham. On migration they may hardly look ahead at all, and may even be effectively blind in the direction they travel. In the US alone, reports suggest between 140,000 and 573,000 birds are killed by turbines every year, and avian collisions cost the American wind energy sector hundreds of millions of dollars annually. Fixes are emerging. At Norway's Smola wind farm — 68 turbines covering 18 sq km (7 sq miles) — researchers painted one blade per turbine black in 2020, and fatalities dropped by 70%. Others favor black-and-white striped blades that create a flickering effect when spinning, or relatively cheap reflectors and spirals fitted to cables, sometimes by drone without interrupting the current. Martin cautions that making turbines more visible may send birds on longer detours around wind farm fields, expending more energy and delaying their return to hungry chicks — and stripes, reflectors or spinners may still fail if birds simply aren't looking that way. That limitation is what motivated researchers at William and Mary University in Virginia to try sound instead: on the Delmarva Peninsula, Timothy Boycott field-tested an acoustic lighthouse projecting directional white noise pitched at 4-6kHz, and small birds angled away from communications towers most strongly. He's now in talks with energy companies about offshore developments. As Boycott puts it, climate change and biodiversity loss \"must be addressed in tandem.\"",
+  "sentences": [
+    "Wind farms are a crucial weapon against climate change, yet their giant blades pose a deadly risk to migrating birds — including the vultures that were close to extinction across much of Europe by the end of the 20th Century.",
+    "Nearly wiped out by hunting, poisoning and habitat loss, bearded, cinereous and griffon vultures are recovering across the Alps and Andalucia in Spain, even reviving ancient routes from Europe to Africa via the Strait of Gibraltar and overwintering as far south as Mali.",
+    "Migratory birds account for almost 20% of all bird species, and collisions are highest during seasonal migration, when billions of birds fill the sky — especially at bottlenecks like narrow sea crossings and mountain passes, where winds funnel at high speeds.",
+    "Part of the problem is how birds see: most have eyes on the sides of their heads, with their sharpest vision pointing sideways, explains Graham Martin, emeritus professor at the University of Birmingham.",
+    "On migration they may hardly look ahead at all, and may even be effectively blind in the direction they travel.",
+    "In the US alone, reports suggest between 140,000 and 573,000 birds are killed by turbines every year, and avian collisions cost the American wind energy sector hundreds of millions of dollars annually.",
+    "Fixes are emerging.",
+    "At Norway's Smola wind farm — 68 turbines covering 18 sq km (7 sq miles) — researchers painted one blade per turbine black in 2020, and fatalities dropped by 70%.",
+    "Others favor black-and-white striped blades that create a flickering effect when spinning, or relatively cheap reflectors and spirals fitted to cables, sometimes by drone without interrupting the current.",
+    "Martin cautions that making turbines more visible may send birds on longer detours around wind farm fields, expending more energy and delaying their return to hungry chicks — and stripes, reflectors or spinners may still fail if birds simply aren't looking that way.",
+    "That limitation is what motivated researchers at William and Mary University in Virginia to try sound instead: on the Delmarva Peninsula, Timothy Boycott field-tested an acoustic lighthouse projecting directional white noise pitched at 4-6kHz, and small birds angled away from communications towers most strongly.",
+    "He's now in talks with energy companies about offshore developments.",
+    "As Boycott puts it, climate change and biodiversity loss \"must be addressed in tandem.\""
+  ],
+  "questions": [
+    {
+      "question": "What happened after workers painted one blade of each wind turbine black in Norway?",
+      "options": [
+        "Bird deaths dropped by 70 percent.",
+        "The turbines stopped working.",
+        "The birds flew to Asia instead.",
+        "The turbines became shorter."
+      ],
+      "answer": "Bird deaths dropped by 70 percent."
+    },
+    {
+      "question": "Why are wind farms especially dangerous for migrating birds at narrow sea crossings and mountain passes?",
+      "options": [
+        "Birds funnel through these places in huge numbers, while wind farms compete for the best windy spots.",
+        "Birds stop migrating when they reach these places.",
+        "Wind farms are built only where birds spend the winter.",
+        "These places have no wind, so birds must fly lower."
+      ],
+      "answer": "Birds funnel through these places in huge numbers, while wind farms compete for the best windy spots."
+    },
+    {
+      "question": "What limitation does Graham Martin identify in making turbines more visible to migrating birds?",
+      "options": [
+        "Birds may take longer detours, using more energy and returning later to hungry chicks.",
+        "Birds may stop using their ancient migration routes permanently.",
+        "More visible turbines always make birds fly directly into the blades.",
+        "Making turbines visible prevents wind farms from producing electricity."
+      ],
+      "answer": "Birds may take longer detours, using more energy and returning later to hungry chicks."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240425-these-tricks-made-wind-farms-more-bird-friendly"
+}

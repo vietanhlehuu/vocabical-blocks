@@ -1,0 +1,42 @@
+{
+  "title": "Trees might not be acting in the way we thought - this forest fitted with pipes can tell us why",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In a small woodland in Staffordshire, England, scientists led by Rob MacKenzie of the University of Birmingham are running an unusual experiment. Pipes and metal towers carry extra carbon dioxide over mature oak, birch, and sycamore trees, copying the atmosphere expected by the 2050s. After seven years, the results surprised them. Contrary to some earlier analyses, mature forests keep absorbing more carbon as they age, and under future CO2 levels their wood production increased by 10%. Because wood stores carbon for decades, this shows how important old temperate forests are for the climate. The team also discovered, for the first time in 2024, that microbes living on the leaves eat methane, a powerful greenhouse gas. They estimate trees remove 25 to 50 million tonnes of methane per year, making them 7-12% better for climate than currently credited. Similar experiments are running in the Amazon rainforest near Manaus, Brazil. Still, MacKenzie warns there is no amount of reforestation that would let us keep burning fossil fuels at today's rate. Forests matter, but they are not a silver bullet.",
+  "sentences": [
+    "In a small woodland in Staffordshire, England, scientists led by Rob MacKenzie of the University of Birmingham are running an unusual experiment.",
+    "Pipes and metal towers carry extra carbon dioxide over mature oak, birch, and sycamore trees, copying the atmosphere expected by the 2050s.",
+    "After seven years, the results surprised them.",
+    "Contrary to some earlier analyses, mature forests keep absorbing more carbon as they age, and under future CO2 levels their wood production increased by 10%.",
+    "Because wood stores carbon for decades, this shows how important old temperate forests are for the climate.",
+    "The team also discovered, for the first time in 2024, that microbes living on the leaves eat methane, a powerful greenhouse gas.",
+    "They estimate trees remove 25 to 50 million tonnes of methane per year, making them 7-12% better for climate than currently credited.",
+    "Similar experiments are running in the Amazon rainforest near Manaus, Brazil.",
+    "Still, MacKenzie warns there is no amount of reforestation that would let us keep burning fossil fuels at today's rate.",
+    "Forests matter, but they are not a silver bullet."
+  ],
+  "questions": [
+    {
+      "question": "What happened to wood production when the trees received extra CO2?",
+      "options": [
+        "It increased by 10%.",
+        "It decreased by 10%.",
+        "It stayed the same.",
+        "It stopped completely."
+      ],
+      "answer": "It increased by 10%."
+    },
+    {
+      "question": "Why do the results show that mature forests are important for the climate?",
+      "options": [
+        "Their wood stores carbon for decades.",
+        "Their leaves disappear within a few days.",
+        "They prevent all fossil-fuel burning.",
+        "They grow only in tropical regions."
+      ],
+      "answer": "Their wood stores carbon for decades."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20250120-experimental-forests-reveal-the-ways-trees-help-cool-the-climate"
+}

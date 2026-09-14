@@ -1,0 +1,40 @@
+{
+  "title": "Four benefits of going out in the rain",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rain may do more than ruin your day — it might actually lift your mood. When raindrops crash into the ground or split apart in the air, they release negative air ions, oxygen molecules with an extra electron. In high amounts, these ions seem to boost serotonin and alpha waves in the brain, which are tied to a happier, more relaxed state. Rain also cleans the air as it falls. Its electrical charge acts like a magnet, sweeping up pollution, dust, bacteria, and allergens — and heavier rain does a better job of it. The smell after a storm, called petrichor, rises when rain shatters plant oils and releases geosmin, a compound made by soil bacteria. Humans are more sensitive to it than sharks are to blood, perhaps because our ancestors connected it with fresh water and safety. Even listening helps: one recent study found rain sounds between 40 and 50 decibels lowered stress levels by up to 65%.",
+  "sentences": [
+    "Rain may do more than ruin your day — it might actually lift your mood.",
+    "When raindrops crash into the ground or split apart in the air, they release negative air ions, oxygen molecules with an extra electron.",
+    "In high amounts, these ions seem to boost serotonin and alpha waves in the brain, which are tied to a happier, more relaxed state.",
+    "Rain also cleans the air as it falls.",
+    "Its electrical charge acts like a magnet, sweeping up pollution, dust, bacteria, and allergens — and heavier rain does a better job of it.",
+    "The smell after a storm, called petrichor, rises when rain shatters plant oils and releases geosmin, a compound made by soil bacteria.",
+    "Humans are more sensitive to it than sharks are to blood, perhaps because our ancestors connected it with fresh water and safety.",
+    "Even listening helps: one recent study found rain sounds between 40 and 50 decibels lowered stress levels by up to 65%."
+  ],
+  "questions": [
+    {
+      "question": "How does rain help clean the air?",
+      "options": [
+        "It pulls dust, pollution, and allergens down.",
+        "It makes the air warmer and drier.",
+        "It adds more bacteria and dust to the air.",
+        "It changes pollution into fresh water."
+      ],
+      "answer": "It pulls dust, pollution, and allergens down."
+    },
+    {
+      "question": "Why does heavier rain clean the air more effectively than lighter rain?",
+      "options": [
+        "Its electrical charge sweeps up more pollution, dust, bacteria, and allergens.",
+        "It produces more sunlight, which destroys all airborne particles.",
+        "Its warmer water pushes pollution higher into the sky.",
+        "It stops allergens from being made by plants and soil."
+      ],
+      "answer": "Its electrical charge sweeps up more pollution, dust, bacteria, and allergens."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260415-why-going-out-in-the-rain-gives-your-mood-and-brain-a-boost"
+}

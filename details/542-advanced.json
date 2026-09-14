@@ -1,0 +1,59 @@
+{
+  "title": "Protein powders: Are they bad for your health?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Protein powders have escaped the gym. They're marketed everywhere — from cereal bars to ice cream — and people use them to bulk up, to snack between meals, or simply because they worry their diet falls short. Yet the evidence suggests most of us don't need them. Most adults in high-income countries already hit recommended levels: in a meta-analysis of 49 studies, average intake at the start of the research was more than 75% above US and Canadian recommendations. Scientists like Stuart Phillips of McMaster University argue those recommendations may be too low for some — older people with small appetites and endurance athletes among them — but that's different from saying everyone needs a scoop of powder. The trials are fairly consistent on what works. In a 2014 meta-analysis combining 14 randomized controlled trials, whey protein increased lean body mass only when paired with resistance exercise; without it, there was no statistically significant change. A more rigorous 2022 review of healthy, non-overweight adults echoed this, finding gains in lean mass and lower-body strength (plus a slight bench-press edge) only alongside training — handgrip strength didn't budge. Even then, Phillips puts the payoff bluntly: two or three workouts a week yields minimal benefit; four or five, perhaps a small one. Timing and type barely matter either, per that same 49-study meta-analysis. Safety is murkier. Online stories about young gym-goers having heart attacks are hard to interpret, since underlying conditions can't be ruled out, and human research is sparse. A 2020 Washington University study in Nature Metabolism fed mice a high-fat diet; those also given three times the protein gained less weight but developed 30% more arterial plaque — suggestive, though hard to generalize to humans. Meanwhile, a nine-trial meta-analysis found weight loss and improved blood pressure and cholesterol, but in overweight participants only. Smaller studies hint at blood pressure and anti-inflammatory effects. The honest answer is that we don't know the long-term consequences for hearts, kidneys, or anything else. As dietitians stress, intact food seems best — we just don't know exactly why.",
+  "sentences": [
+    "Protein powders have escaped the gym.",
+    "They're marketed everywhere — from cereal bars to ice cream — and people use them to bulk up, to snack between meals, or simply because they worry their diet falls short.",
+    "Yet the evidence suggests most of us don't need them.",
+    "Most adults in high-income countries already hit recommended levels: in a meta-analysis of 49 studies, average intake at the start of the research was more than 75% above US and Canadian recommendations.",
+    "Scientists like Stuart Phillips of McMaster University argue those recommendations may be too low for some — older people with small appetites and endurance athletes among them — but that's different from saying everyone needs a scoop of powder.",
+    "The trials are fairly consistent on what works.",
+    "In a 2014 meta-analysis combining 14 randomized controlled trials, whey protein increased lean body mass only when paired with resistance exercise; without it, there was no statistically significant change.",
+    "A more rigorous 2022 review of healthy, non-overweight adults echoed this, finding gains in lean mass and lower-body strength (plus a slight bench-press edge) only alongside training — handgrip strength didn't budge.",
+    "Even then, Phillips puts the payoff bluntly: two or three workouts a week yields minimal benefit; four or five, perhaps a small one.",
+    "Timing and type barely matter either, per that same 49-study meta-analysis.",
+    "Safety is murkier.",
+    "Online stories about young gym-goers having heart attacks are hard to interpret, since underlying conditions can't be ruled out, and human research is sparse.",
+    "A 2020 Washington University study in Nature Metabolism fed mice a high-fat diet; those also given three times the protein gained less weight but developed 30% more arterial plaque — suggestive, though hard to generalize to humans.",
+    "Meanwhile, a nine-trial meta-analysis found weight loss and improved blood pressure and cholesterol, but in overweight participants only.",
+    "Smaller studies hint at blood pressure and anti-inflammatory effects.",
+    "The honest answer is that we don't know the long-term consequences for hearts, kidneys, or anything else.",
+    "As dietitians stress, intact food seems best — we just don't know exactly why."
+  ],
+  "questions": [
+    {
+      "question": "When can protein powder help build muscle?",
+      "options": [
+        "When it is combined with muscle training",
+        "When it is taken after every meal",
+        "When it is mixed with milk",
+        "When it replaces all real food"
+      ],
+      "answer": "When it is combined with muscle training"
+    },
+    {
+      "question": "What did an analysis of 49 studies find about average protein intake in high-income countries?",
+      "options": [
+        "It was more than 75% above US and Canadian recommendations",
+        "It was exactly equal to US and Canadian recommendations",
+        "It was less than half of US and Canadian recommendations",
+        "It was measured only in professional bodybuilders"
+      ],
+      "answer": "It was more than 75% above US and Canadian recommendations"
+    },
+    {
+      "question": "What important qualification applied to the findings about weight loss and improved blood pressure and cholesterol?",
+      "options": [
+        "The effects were found only in overweight participants",
+        "The effects were found only in young athletes",
+        "The effects were found in everyone who used protein powder",
+        "The effects were shown only in the mouse study"
+      ],
+      "answer": "The effects were found only in overweight participants"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230426-protein-powders-when-should-you-use-them"
+}

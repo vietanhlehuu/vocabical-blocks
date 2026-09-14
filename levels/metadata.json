@@ -1,15 +1,182 @@
 {
-  "processed_batches": [
-    "batch-1.json",
-    "batch-2.json",
-    "batch-3.json",
-    "batch-4.json",
-    "batch-5.json",
-    "batch-6.json",
-    "batch-7.json",
-    "batch-8.json",
-    "batch-9.json",
-    "batch-10.json",
-    "batch-11.json"
+  "schema_version": 2,
+  "source": "bbc-english-learners",
+  "dataset_version": "c237cb415f8e6abf7fecafd98dcac5832bc34c8ef2e79a607bbbb9fca1b92dc0",
+  "article_count": 973,
+  "detail_count": 2919,
+  "levels": {
+    "easy": 973,
+    "intermediate": 973,
+    "advanced": 973
+  },
+  "languages": {
+    "vi": {
+      "file": "vi.json",
+      "articles": 2919,
+      "bytes": 12231661,
+      "sha256": "d767bcd4e5eaf5bf3ae972b2863b37afa23f70a09ffe12003eb9f64dd74bfbce"
+    },
+    "zh": {
+      "file": "zh.json",
+      "articles": 2919,
+      "bytes": 8411628,
+      "sha256": "911c53b58f3d8bd2c11f135994cf9bf151ad5a9359729e6d4a8c58ada85c0dc1"
+    },
+    "es": {
+      "file": "es.json",
+      "articles": 2919,
+      "bytes": 10286185,
+      "sha256": "a6fb8b4840c468acc11d688db245363e3f34cbdaf79c135222165ebdf453470e"
+    },
+    "ja": {
+      "file": "ja.json",
+      "articles": 2917,
+      "bytes": 11892241,
+      "sha256": "1c12ea3782221b7cc803f9922d4aa832cddb003ecf471a7b2535614a9da8f7e0"
+    },
+    "ko": {
+      "file": "ko.json",
+      "articles": 2917,
+      "bytes": 11260744,
+      "sha256": "30e646145a2753ed7e6eec2763c6a4f3e93c57efa34b0cae663cdf01009af850"
+    },
+    "th": {
+      "file": "th.json",
+      "articles": 2917,
+      "bytes": 22920664,
+      "sha256": "2efafec24f4a01c963b59fdffaeb5f813e338486157ba871ec78c5831c913da6"
+    },
+    "pt-BR": {
+      "file": "pt-BR.json",
+      "articles": 2917,
+      "bytes": 10063666,
+      "sha256": "24e56d6dcf0f4f7820cb8f86b8d8fa6ed0e389234f6af8c3cbb8720d31453379"
+    },
+    "ar": {
+      "file": "ar.json",
+      "articles": 2917,
+      "bytes": 14222491,
+      "sha256": "28d5d8989f9e907a506e68af39ec1b4eff4a894f8cbaf15e6fd0f4d7e218e118"
+    },
+    "fr": {
+      "file": "fr.json",
+      "articles": 2917,
+      "bytes": 11179122,
+      "sha256": "e352de143e5b71ec25361924bf4751205b4fe744184b290350209617471d15a5"
+    },
+    "id": {
+      "file": "id.json",
+      "articles": 2917,
+      "bytes": 10203826,
+      "sha256": "4bcc83b1dd9da0b30953b6e3818cc54e7b38376ffa91d5f34e2a087e77c4e92c"
+    }
+  },
+  "omitted_translations": [
+    {
+      "id": "964-intermediate",
+      "language": "ja",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 2
+    },
+    {
+      "id": "964-intermediate",
+      "language": "ko",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-intermediate",
+      "language": "th",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-intermediate",
+      "language": "pt-BR",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-intermediate",
+      "language": "ar",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-intermediate",
+      "language": "fr",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-intermediate",
+      "language": "id",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 12,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "ja",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "ko",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "th",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "pt-BR",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "ar",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "fr",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    },
+    {
+      "id": "964-advanced",
+      "language": "id",
+      "reason": "Incomplete title, question, or aligned sentences",
+      "english_sentences": 16,
+      "translated_sentences": 0
+    }
+  ],
+  "missing_source_urls": [
+    "233",
+    "425",
+    "450",
+    "562",
+    "593",
+    "774"
   ]
 }

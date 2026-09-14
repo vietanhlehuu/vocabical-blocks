@@ -1,0 +1,53 @@
+{
+  "title": "Sunscreen: Are you using it correctly?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wearing sunscreen is widely considered one of the best things you can do for your health, yet confusion about how and when to apply it remains widespread. The stakes are high: more than 80% of melanoma skin cancer cases are caused by sunburn, a figure rising year on year, and there are an estimated 1.5 million new skin cancer cases globally each year — a number expected to climb by 50% by 2040. UV radiation damages the DNA, proteins and other molecules in skin cells. In moderate amounts it helps the body make vitamin D, but Richard Gallo, professor of medicine at the University of California, explains that when exposure is too high the skin can't protect itself, and the resulting DNA damage can speed up aging and raise cancer risk. Even low doses of solar radiation are a potential carcinogen, he notes, so low-SPF sunscreen in most cases still allows the harmful effects to occur. Timing matters: protection starts working quickly but takes about 10 minutes to stabilize, so experts advise applying sunscreen 20-30 minutes before sun exposure — and applying it twice, since studies show people routinely underapply. The FDA's testing standard is 2 mg/cm2, roughly six teaspoons for an average adult's face and body. Reapply after sweating, swimming, or contact with clothing or sand, and don't blend sunscreen with moisturizers or other brands, warns Richard Blackburn of the University of Leeds, because ingredients like zinc oxide may react. He recommends at least 30 SPF with a five-star UVA rating, plus covering up with clothing. Glass filters UVB but lets in UVA — thought to drive 90% of visible aging — so damage can occur even indoors by a window. A review of studies found the risk of sunscreen blocking vitamin D absorption is low, and despite worries about \"toxins,\" Gallo calls those myths a sensational exaggeration: sunscreens are safe when used as directed, and much better than getting skin cancer.",
+  "sentences": [
+    "Wearing sunscreen is widely considered one of the best things you can do for your health, yet confusion about how and when to apply it remains widespread.",
+    "The stakes are high: more than 80% of melanoma skin cancer cases are caused by sunburn, a figure rising year on year, and there are an estimated 1.5 million new skin cancer cases globally each year — a number expected to climb by 50% by 2040.",
+    "UV radiation damages the DNA, proteins and other molecules in skin cells.",
+    "In moderate amounts it helps the body make vitamin D, but Richard Gallo, professor of medicine at the University of California, explains that when exposure is too high the skin can't protect itself, and the resulting DNA damage can speed up aging and raise cancer risk.",
+    "Even low doses of solar radiation are a potential carcinogen, he notes, so low-SPF sunscreen in most cases still allows the harmful effects to occur.",
+    "Timing matters: protection starts working quickly but takes about 10 minutes to stabilize, so experts advise applying sunscreen 20-30 minutes before sun exposure — and applying it twice, since studies show people routinely underapply.",
+    "The FDA's testing standard is 2 mg/cm2, roughly six teaspoons for an average adult's face and body.",
+    "Reapply after sweating, swimming, or contact with clothing or sand, and don't blend sunscreen with moisturizers or other brands, warns Richard Blackburn of the University of Leeds, because ingredients like zinc oxide may react.",
+    "He recommends at least 30 SPF with a five-star UVA rating, plus covering up with clothing.",
+    "Glass filters UVB but lets in UVA — thought to drive 90% of visible aging — so damage can occur even indoors by a window.",
+    "A review of studies found the risk of sunscreen blocking vitamin D absorption is low, and despite worries about \"toxins,\" Gallo calls those myths a sensational exaggeration: sunscreens are safe when used as directed, and much better than getting skin cancer."
+  ],
+  "questions": [
+    {
+      "question": "When should you put on sunscreen before going outside?",
+      "options": [
+        "20-30 minutes before",
+        "Only after you get sunburned",
+        "Immediately after coming back inside",
+        "One week before"
+      ],
+      "answer": "20-30 minutes before"
+    },
+    {
+      "question": "According to Richard Gallo, why can low-SPF sunscreen still allow most harmful effects of the sun to happen?",
+      "options": [
+        "Even low doses of solar radiation are potential carcinogens",
+        "Low-SPF sunscreen blocks all harmful ultraviolet radiation",
+        "Sunscreen makes skin more sensitive to solar radiation",
+        "Only sunlight passing through glass can cause harm"
+      ],
+      "answer": "Even low doses of solar radiation are potential carcinogens"
+    },
+    {
+      "question": "Why do experts advise applying sunscreen 20-30 minutes before sun exposure, even though protection starts working quickly?",
+      "options": [
+        "The protection needs about 10 minutes to stabilize before exposure",
+        "The sunscreen becomes safe only after sitting in sunlight for 20-30 minutes",
+        "The skin cannot be harmed during the first 20-30 minutes outdoors",
+        "Early application stops the body from making vitamin D"
+      ],
+      "answer": "The protection needs about 10 minutes to stabilize before exposure"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240607-are-you-using-suncream-correctly"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Sunscreen: Are you using it correctly?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The sun's rays can hurt your skin. Melanoma is a dangerous skin cancer. More than 80% of these cases come from sunburn. About 1.5 million people get skin cancer each year. The sun is strongest between 10am and 4pm. Doctors say sunscreen is one of the best things for your health. Put it on 20-30 minutes before you go outside. Put it on twice, because most people use too little. Use it again after you swim or sweat. Keep babies under six months out of the sun. Sunscreen is safe and works for about three years.",
+  "sentences": [
+    "The sun's rays can hurt your skin.",
+    "Melanoma is a dangerous skin cancer.",
+    "More than 80% of these cases come from sunburn.",
+    "About 1.5 million people get skin cancer each year.",
+    "The sun is strongest between 10am and 4pm.",
+    "Doctors say sunscreen is one of the best things for your health.",
+    "Put it on 20-30 minutes before you go outside.",
+    "Put it on twice, because most people use too little.",
+    "Use it again after you swim or sweat.",
+    "Keep babies under six months out of the sun.",
+    "Sunscreen is safe and works for about three years."
+  ],
+  "questions": [
+    {
+      "question": "When should you put on sunscreen before going outside?",
+      "options": [
+        "20-30 minutes before",
+        "Only after you get sunburned",
+        "Immediately after coming back inside",
+        "One week before"
+      ],
+      "answer": "20-30 minutes before"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20240607-are-you-using-suncream-correctly"
+}

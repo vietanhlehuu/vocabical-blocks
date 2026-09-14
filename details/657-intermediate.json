@@ -1,0 +1,39 @@
+{
+  "title": "The tiny islands leading the green transition",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rathlin is a tiny island off the coast of Northern Ireland with about 160 residents. It got mains electricity only in the early 1990s, thanks to three wind turbines, but those failed after about 10 years because parts and repairs were impossible to find, so the island went back to diesel generators. The island connected to the main grid in 2007, but locals still dream of clean energy. By 2030, Rathlin wants to become carbon-neutral. Its plan includes a wind turbine of around 300 kilowatts, enough to power about 100 homes, plus an electric community car, 20 e-bikes, and possible hydrogen production from extra wind energy. Other islands are moving too: Denmark's Samsø runs on renewables, Greek Tilos became energy self-sufficient, and South Korea's Jeju also aims for carbon neutrality by the end of the decade. Some critics, though, say these small projects may be symbolic victories that distract governments from bigger changes on the mainland.",
+  "sentences": [
+    "Rathlin is a tiny island off the coast of Northern Ireland with about 160 residents.",
+    "It got mains electricity only in the early 1990s, thanks to three wind turbines, but those failed after about 10 years because parts and repairs were impossible to find, so the island went back to diesel generators.",
+    "The island connected to the main grid in 2007, but locals still dream of clean energy.",
+    "By 2030, Rathlin wants to become carbon-neutral.",
+    "Its plan includes a wind turbine of around 300 kilowatts, enough to power about 100 homes, plus an electric community car, 20 e-bikes, and possible hydrogen production from extra wind energy.",
+    "Other islands are moving too: Denmark's Samsø runs on renewables, Greek Tilos became energy self-sufficient, and South Korea's Jeju also aims for carbon neutrality by the end of the decade.",
+    "Some critics, though, say these small projects may be symbolic victories that distract governments from bigger changes on the mainland."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Rathlin's first wind machines after about ten years?",
+      "options": [
+        "They broke.",
+        "They became much larger.",
+        "They were sold to another island.",
+        "They were connected to the main power lines."
+      ],
+      "answer": "They broke."
+    },
+    {
+      "question": "Why did Rathlin return to diesel generators after its wind turbines failed?",
+      "options": [
+        "Because parts and repairs were impossible to find.",
+        "Because the island had too much wind energy.",
+        "Because residents wanted to increase carbon emissions.",
+        "Because the main grid stopped supplying electricity."
+      ],
+      "answer": "Because parts and repairs were impossible to find."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220131-the-worlds-tiny-islands-inspiring-green-action"
+}

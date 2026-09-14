@@ -1,0 +1,33 @@
+{
+  "title": "To find aliens, we need to build a giant space parasol",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists want to find planets like Earth. They have found thousands of planets around other stars. But it is very hard to see these planets, because their stars are too bright. A Sun-like star is 10 billion times brighter than an Earth-size planet. So scientists at Nasa want to build a big machine called Starshade. It looks like a flower. It will open in space and block the light from a star. Then a telescope can see the planets near the star. The shade can grow as wide as 34m (112ft). Scientists tested a small model in the desert and in a lab. If they get enough money, Nasa could launch it as early as 2026.",
+  "sentences": [
+    "Scientists want to find planets like Earth.",
+    "They have found thousands of planets around other stars.",
+    "But it is very hard to see these planets, because their stars are too bright.",
+    "A Sun-like star is 10 billion times brighter than an Earth-size planet.",
+    "So scientists at Nasa want to build a big machine called Starshade.",
+    "It looks like a flower.",
+    "It will open in space and block the light from a star.",
+    "Then a telescope can see the planets near the star.",
+    "The shade can grow as wide as 34m (112ft).",
+    "Scientists tested a small model in the desert and in a lab.",
+    "If they get enough money, Nasa could launch it as early as 2026."
+  ],
+  "questions": [
+    {
+      "question": "What is Starshade designed to do?",
+      "options": [
+        "To block a star's light so a telescope can see nearby planets",
+        "To make Earth-size planets brighter than their stars",
+        "To carry astronauts to planets around other stars",
+        "To measure how wide a star is in space"
+      ],
+      "answer": "To block a star's light so a telescope can see nearby planets"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20151115-to-find-aliens-we-need-to-build-a-giant-space-parasol"
+}

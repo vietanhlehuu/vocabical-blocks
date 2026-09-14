@@ -1,0 +1,44 @@
+{
+  "title": "The words you can't say on the internet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On social media, many people avoid normal words. They say \"unalived\" instead of \"killed\" and \"seggs\" instead of sex. This coded language is called algospeak. Users believe algorithms hide posts with forbidden words, but YouTube, Meta, and TikTok all deny having banned-word lists. The truth is more complicated. Investigations found that platforms have quietly suppressed content before. In 2019, leaked documents showed TikTok told moderators to hide videos from users who were \"ugly\", poor, disabled, or LGBTQ+. In 2023, TikTok admitted it had a secret \"heating\" button used to make hand-picked videos go viral. Creator Alex Pearlman, who has millions of followers, said TikTok removed several of his videos about Jeffrey Epstein in a single day and left strikes on his account. In August 2025, thousands of Americans called protests against ICE raids a fake \"music festival\" to fool the algorithm — yet linguist Adam Aleksic found no evidence that companies actually suppressed the protest news. Researchers call this the \"algorithmic imaginary\": people change their behavior based on beliefs about algorithms, and those beliefs end up shaping the platforms. UCLA professor Sarah T Roberts says it is not really about politics; it is about money from advertising.",
+  "sentences": [
+    "On social media, many people avoid normal words.",
+    "They say \"unalived\" instead of \"killed\" and \"seggs\" instead of sex.",
+    "This coded language is called algospeak.",
+    "Users believe algorithms hide posts with forbidden words, but YouTube, Meta, and TikTok all deny having banned-word lists.",
+    "The truth is more complicated.",
+    "Investigations found that platforms have quietly suppressed content before.",
+    "In 2019, leaked documents showed TikTok told moderators to hide videos from users who were \"ugly\", poor, disabled, or LGBTQ+.",
+    "In 2023, TikTok admitted it had a secret \"heating\" button used to make hand-picked videos go viral.",
+    "Creator Alex Pearlman, who has millions of followers, said TikTok removed several of his videos about Jeffrey Epstein in a single day and left strikes on his account.",
+    "In August 2025, thousands of Americans called protests against ICE raids a fake \"music festival\" to fool the algorithm — yet linguist Adam Aleksic found no evidence that companies actually suppressed the protest news.",
+    "Researchers call this the \"algorithmic imaginary\": people change their behavior based on beliefs about algorithms, and those beliefs end up shaping the platforms.",
+    "UCLA professor Sarah T Roberts says it is not really about politics; it is about money from advertising."
+  ],
+  "questions": [
+    {
+      "question": "What is algospeak?",
+      "options": [
+        "Using strange or coded words instead of normal words",
+        "Writing computer programs for social media apps",
+        "Making every video popular with paid advertising",
+        "Deleting all social media accounts permanently"
+      ],
+      "answer": "Using strange or coded words instead of normal words"
+    },
+    {
+      "question": "Why did thousands of Americans describe protests against ICE raids as a fictional music festival in August 2025?",
+      "options": [
+        "To fool the algorithm",
+        "To advertise a real music festival in Los Angeles",
+        "To hide the protests from people who supported ICE raids",
+        "To show that linguists had confirmed the news was false"
+      ],
+      "answer": "To fool the algorithm"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20251118-the-words-you-cant-say-on-the-internet"
+}

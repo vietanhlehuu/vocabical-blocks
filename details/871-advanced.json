@@ -1,0 +1,51 @@
+{
+  "title": "Could gut bacteria microbes make you fat?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Our guts harbor roughly 100 trillion microbes, and researchers are now mapping how this microbiota might tip the scales toward obesity or leanness — while stressing that causation is far from settled. At the Mayo Clinic, Purna Kashyap tested whether gut bacteria could undercut dieting: in a pilot study, 26 participants on a lower-calorie diet high in fruit and vegetables lost uneven amounts of weight, and those who struggled carried Dialister, a bacterium adept at extracting extra energy from carbohydrates. Kashyap cautions, though, that only a fraction of weight loss can hinge on microbes, since they supply just a few extra calories. Dietary patterns matter too. Louise Brunkwall's analysis of plasma and stool samples from 600 obese and non-obese people identified 19 metabolites tied to four bacterial types, including glutamate and BCAAs — branched chain amino acids found in animal products, associated with higher insulin secretion and disease risk. Oluf Pedersen's team, comparing 123 non-obese with 169 obese adults, found the 23% with comparatively low microbial diversity were more likely to be obese, insulin resistant, and inflamed; whether diversity is cause or consequence remains unclear, though multiple antibiotic treatments can permanently thin it. Fiber may help too: Ana Valdes' work found guts turn fiber into butyrate, an anti-inflammatory substance linked to leanness, and high-fiber diets improved diabetes status in people with type 2 diabetes. Most strikingly, Christensenellaceae — present in about 97% of us but richer in lean people — protected mice from weight gain when added to an obesity-associated microbiome, and Jillian Waters suspects the missing 60% of its abundance comes from diet and lifestyle. Meanwhile, the Weizmann Institute's algorithm, built from 1,000 participants' food and glucose logs and licensed to start-up Day Two, produced personalized diets that balanced blood sugar — and Eran Segal reports longer-term maintenance may even reverse pre-diabetes and diabetes.",
+  "sentences": [
+    "Our guts harbor roughly 100 trillion microbes, and researchers are now mapping how this microbiota might tip the scales toward obesity or leanness — while stressing that causation is far from settled.",
+    "At the Mayo Clinic, Purna Kashyap tested whether gut bacteria could undercut dieting: in a pilot study, 26 participants on a lower-calorie diet high in fruit and vegetables lost uneven amounts of weight, and those who struggled carried Dialister, a bacterium adept at extracting extra energy from carbohydrates.",
+    "Kashyap cautions, though, that only a fraction of weight loss can hinge on microbes, since they supply just a few extra calories.",
+    "Dietary patterns matter too.",
+    "Louise Brunkwall's analysis of plasma and stool samples from 600 obese and non-obese people identified 19 metabolites tied to four bacterial types, including glutamate and BCAAs — branched chain amino acids found in animal products, associated with higher insulin secretion and disease risk.",
+    "Oluf Pedersen's team, comparing 123 non-obese with 169 obese adults, found the 23% with comparatively low microbial diversity were more likely to be obese, insulin resistant, and inflamed; whether diversity is cause or consequence remains unclear, though multiple antibiotic treatments can permanently thin it.",
+    "Fiber may help too: Ana Valdes' work found guts turn fiber into butyrate, an anti-inflammatory substance linked to leanness, and high-fiber diets improved diabetes status in people with type 2 diabetes.",
+    "Most strikingly, Christensenellaceae — present in about 97% of us but richer in lean people — protected mice from weight gain when added to an obesity-associated microbiome, and Jillian Waters suspects the missing 60% of its abundance comes from diet and lifestyle.",
+    "Meanwhile, the Weizmann Institute's algorithm, built from 1,000 participants' food and glucose logs and licensed to start-up Day Two, produced personalized diets that balanced blood sugar — and Eran Segal reports longer-term maintenance may even reverse pre-diabetes and diabetes."
+  ],
+  "questions": [
+    {
+      "question": "What may Dialister have done to people trying to lose weight?",
+      "options": [
+        "It may have slowed their weight loss.",
+        "It may have helped them digest less food.",
+        "It may have made them lose weight immediately.",
+        "It may have removed all the bacteria in their guts."
+      ],
+      "answer": "It may have slowed their weight loss."
+    },
+    {
+      "question": "What did Oluf Pedersen's study suggest about the 23% of adults with low bacterial diversity?",
+      "options": [
+        "They were more likely to be obese and have insulin resistance.",
+        "They were less likely to be obese but more likely to have strong immunity.",
+        "They all lost weight after eating more meat.",
+        "They had more kinds of bacteria than the other adults."
+      ],
+      "answer": "They were more likely to be obese and have insulin resistance."
+    },
+    {
+      "question": "What qualification did the researchers make about the link between low microbial diversity and obesity or insulin resistance?",
+      "options": [
+        "Low diversity was associated with these conditions, but it was unclear whether it caused them or resulted from them.",
+        "Low diversity was proven to be the only cause of obesity and insulin resistance.",
+        "Obesity was proven to increase microbial diversity in every person.",
+        "The researchers found no connection between microbial diversity and health."
+      ],
+      "answer": "Low diversity was associated with these conditions, but it was unclear whether it caused them or resulted from them."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190212-could-gut-bacteria-microbes-make-you-fat"
+}

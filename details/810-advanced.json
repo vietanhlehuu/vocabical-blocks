@@ -1,0 +1,51 @@
+{
+  "title": "Should we give up flying for the sake of the climate?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Aviation accounts for roughly 2.4% of global CO2 emissions, but when contrails, soot, and nitrous oxides are included, the industry drives around 5% of global warming. The burden falls on a small share of humanity: even in the UK and US only about half of people fly in any given year, 12-15% are frequent fliers, and Dan Rutherford of the International Council on Clean Transportation estimates just 3% of the global population flies regularly. For those who do, flying is the most damaging way to travel mile for mile: a London-San Francisco return trip emits about 5.5 tons of CO2e per person, more than double a family car's yearly emissions, and even a London-Berlin return emits some 0.6 tons. Emissions grew 32% between 2013 and 2018, and fuel efficiency gains of roughly 1% a year cannot keep pace with traffic growing at 6%, with passenger numbers projected to double within 20 years. The alternatives are strikingly better: BEIS figures put a domestic flight at 254g of CO2 per kilometer against 41g for an intercity train and 28g for a coach, and driving beats flying when you carry passengers. Staci Montori, who crossed America by rail with her daughter, found slow travel rewarding rather than a sacrifice. Still, trains can cost more and take longer, and the US lags Europe in rail infrastructure. When flying is unavoidable, Rutherford's four-step method—newest aircraft, economy class, lighter luggage, direct routes—cuts per-flight emissions by an estimated 20% to 45%, though he calls it a short-term hack. Carbon offsets remain uncertain: trees take years to grow, permanence can't be guaranteed, and critics argue offsetting lets wealthier travelers avoid changing their behavior.",
+  "sentences": [
+    "Aviation accounts for roughly 2.4% of global CO2 emissions, but when contrails, soot, and nitrous oxides are included, the industry drives around 5% of global warming.",
+    "The burden falls on a small share of humanity: even in the UK and US only about half of people fly in any given year, 12-15% are frequent fliers, and Dan Rutherford of the International Council on Clean Transportation estimates just 3% of the global population flies regularly.",
+    "For those who do, flying is the most damaging way to travel mile for mile: a London-San Francisco return trip emits about 5.5 tons of CO2e per person, more than double a family car's yearly emissions, and even a London-Berlin return emits some 0.6 tons.",
+    "Emissions grew 32% between 2013 and 2018, and fuel efficiency gains of roughly 1% a year cannot keep pace with traffic growing at 6%, with passenger numbers projected to double within 20 years.",
+    "The alternatives are strikingly better: BEIS figures put a domestic flight at 254g of CO2 per kilometer against 41g for an intercity train and 28g for a coach, and driving beats flying when you carry passengers.",
+    "Staci Montori, who crossed America by rail with her daughter, found slow travel rewarding rather than a sacrifice.",
+    "Still, trains can cost more and take longer, and the US lags Europe in rail infrastructure.",
+    "When flying is unavoidable, Rutherford's four-step method—newest aircraft, economy class, lighter luggage, direct routes—cuts per-flight emissions by an estimated 20% to 45%, though he calls it a short-term hack.",
+    "Carbon offsets remain uncertain: trees take years to grow, permanence can't be guaranteed, and critics argue offsetting lets wealthier travelers avoid changing their behavior."
+  ],
+  "questions": [
+    {
+      "question": "How much CO2 does a flight from London to San Francisco emit?",
+      "options": [
+        "About 1 ton of CO2",
+        "About 2.4 tons of CO2",
+        "About 5.5 tons of CO2",
+        "About 10 tons of CO2"
+      ],
+      "answer": "About 5.5 tons of CO2"
+    },
+    {
+      "question": "Why can flying make up a large part of the personal carbon footprint of people who fly, even though only a small share of the world's population flies regularly?",
+      "options": [
+        "Because regular flyers take trains less often than other people.",
+        "Because each flight can produce a large amount of emissions per person.",
+        "Because most people fly every day for work.",
+        "Because flying is the only activity that creates personal emissions."
+      ],
+      "answer": "Because each flight can produce a large amount of emissions per person."
+    },
+    {
+      "question": "What best explains why aviation emissions could keep increasing despite planes becoming about 1% more fuel-efficient each year?",
+      "options": [
+        "Passenger and traffic growth is much faster than the efficiency gains.",
+        "Fuel efficiency improves only when planes fly shorter routes.",
+        "Trains and coaches are becoming more expensive than planes.",
+        "Most passengers have already stopped choosing direct flights."
+      ],
+      "answer": "Passenger and traffic growth is much faster than the efficiency gains."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200218-climate-change-how-to-cut-your-carbon-emissions-when-flying"
+}

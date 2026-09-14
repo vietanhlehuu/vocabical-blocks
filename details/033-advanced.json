@@ -1,0 +1,54 @@
+{
+  "title": "There are six types of motivation. Take this interactive quiz to learn yours and boost your success at work",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A new BBC study invites readers to discover their motivational style, and its authors argue that knowing your primary driver could help you reach your goals. Science writer David Robson and psychologist Ian MacRae designed the anonymous questionnaire; it takes only a few minutes, and participants get a personalized report showing how they compare to the average respondent. Depending on your answers, you might be a Self Starter (driven by autonomy), a High Flier (recognition), a Bridge Builder (affiliation), a Wealth Builder (compensation), a ChillMaxxer (conditions), or a Solid Grounder (security). The framework rests on MacRae's earlier paper with Adrian Furnham of University College London and Jessica Tetchner of the University of Greenwich, who asked more than 750 professionals to rate 44 factors tied to job satisfaction. The responses clustered into three intrinsic motivators — autonomy, recognition, affiliation — and three extrinsic ones — compensation, conditions, security. The intrinsic/extrinsic split echoes self-determination theory, which holds that \"want to\" motivators produce better outcomes than \"have to\" ones. Marina Milyavskaya of Carleton University and colleagues surveyed 344 undergraduates about their goals for the coming semester; as predicted, intrinsically motivated students made more progress, apparently because they perceived obstacles and temptations differently — dieters, for instance, were less distracted by fast food when weight loss felt like a personal choice rather than a social imposition. The authors are careful to note that real life resists tidy categories: most actions blend several motives, and priorities shift with circumstances. Younger people tilt toward extrinsic rewards like pay, yet those age differences vanish once current income enters the picture — if you're struggling with rent, a higher salary has the potential to vastly improve your wellbeing. Robson, who tested an early version and found himself a Self Starter, says his result explained why self-pitched stories fire him up more than assignments. He now plans regular meetups to feed his weaker affiliation score. Once the data is collected, the team will publish general findings later this year, and readers may want to retake the quiz when their drive dwindles.",
+  "sentences": [
+    "A new BBC study invites readers to discover their motivational style, and its authors argue that knowing your primary driver could help you reach your goals.",
+    "Science writer David Robson and psychologist Ian MacRae designed the anonymous questionnaire; it takes only a few minutes, and participants get a personalized report showing how they compare to the average respondent.",
+    "Depending on your answers, you might be a Self Starter (driven by autonomy), a High Flier (recognition), a Bridge Builder (affiliation), a Wealth Builder (compensation), a ChillMaxxer (conditions), or a Solid Grounder (security).",
+    "The framework rests on MacRae's earlier paper with Adrian Furnham of University College London and Jessica Tetchner of the University of Greenwich, who asked more than 750 professionals to rate 44 factors tied to job satisfaction.",
+    "The responses clustered into three intrinsic motivators — autonomy, recognition, affiliation — and three extrinsic ones — compensation, conditions, security.",
+    "The intrinsic/extrinsic split echoes self-determination theory, which holds that \"want to\" motivators produce better outcomes than \"have to\" ones.",
+    "Marina Milyavskaya of Carleton University and colleagues surveyed 344 undergraduates about their goals for the coming semester; as predicted, intrinsically motivated students made more progress, apparently because they perceived obstacles and temptations differently — dieters, for instance, were less distracted by fast food when weight loss felt like a personal choice rather than a social imposition.",
+    "The authors are careful to note that real life resists tidy categories: most actions blend several motives, and priorities shift with circumstances.",
+    "Younger people tilt toward extrinsic rewards like pay, yet those age differences vanish once current income enters the picture — if you're struggling with rent, a higher salary has the potential to vastly improve your wellbeing.",
+    "Robson, who tested an early version and found himself a Self Starter, says his result explained why self-pitched stories fire him up more than assignments.",
+    "He now plans regular meetups to feed his weaker affiliation score.",
+    "Once the data is collected, the team will publish general findings later this year, and readers may want to retake the quiz when their drive dwindles."
+  ],
+  "questions": [
+    {
+      "question": "What keeps you going while you work toward a goal?",
+      "options": [
+        "Motivation",
+        "A mountain",
+        "A quiz report",
+        "A work schedule"
+      ],
+      "answer": "Motivation"
+    },
+    {
+      "question": "According to self-determination theory, which kind of motivators lead to better results?",
+      "options": [
+        "Motivators that make people feel they have to act",
+        "Motivators that make people want to act",
+        "Motivators based only on age",
+        "Motivators related only to working conditions"
+      ],
+      "answer": "Motivators that make people want to act"
+    },
+    {
+      "question": "What does the study suggest about why younger people may seem more motivated by pay, especially after their current income is taken into account?",
+      "options": [
+        "People's age alone determines whether pay motivates them.",
+        "Older workers always prefer intrinsic motivators over pay.",
+        "An apparent age-related preference for pay may reflect current income and financial pressures rather than age itself.",
+        "Pay has little effect on wellbeing when rent is difficult to afford."
+      ],
+      "answer": "An apparent age-related preference for pay may reflect current income and financial pressures rather than age itself."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260717-there-are-six-types-of-motivation-take-this-interactive-quiz-to-learn-yours-and-boost-your-success-at-work"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "How I rewired my brain in six weeks",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Science journalist Melissa Hogenboom tested whether simple daily habits can change the brain. The brain is plastic, meaning it adapts and grows all our lives, not just when we are young. With help from Thorsten Barnhofer, a professor of clinical psychology at the University of Surrey, she followed a mindfulness course for six weeks. She meditated 30 minutes a day, either in one session or two 15-minute ones, plus a weekly guided session over Zoom. Research suggests mindfulness can improve attention, reduce stress, and ease some depression and anxiety symptoms after a few months. Barnhofer explains that high levels of the stress hormone cortisol can become toxic for the brain, so managing stress keeps it more plastic. She also kept running a 5k in about 21 minutes, since exercise boosts plasticity too. After a second brain scan, one half of her amygdala had slightly reduced in volume, and her cingulate cortex had slightly grown. Still, she warns these changes could also be random, since the brain changes constantly anyway.",
+  "sentences": [
+    "Science journalist Melissa Hogenboom tested whether simple daily habits can change the brain.",
+    "The brain is plastic, meaning it adapts and grows all our lives, not just when we are young.",
+    "With help from Thorsten Barnhofer, a professor of clinical psychology at the University of Surrey, she followed a mindfulness course for six weeks.",
+    "She meditated 30 minutes a day, either in one session or two 15-minute ones, plus a weekly guided session over Zoom.",
+    "Research suggests mindfulness can improve attention, reduce stress, and ease some depression and anxiety symptoms after a few months.",
+    "Barnhofer explains that high levels of the stress hormone cortisol can become toxic for the brain, so managing stress keeps it more plastic.",
+    "She also kept running a 5k in about 21 minutes, since exercise boosts plasticity too.",
+    "After a second brain scan, one half of her amygdala had slightly reduced in volume, and her cingulate cortex had slightly grown.",
+    "Still, she warns these changes could also be random, since the brain changes constantly anyway."
+  ],
+  "questions": [
+    {
+      "question": "What did Melissa do for 30 minutes each day?",
+      "options": [
+        "She meditated.",
+        "She ran in a park.",
+        "She read science books.",
+        "She slept."
+      ],
+      "answer": "She meditated."
+    },
+    {
+      "question": "Why did Barnhofer say that managing stress helps keep the brain plastic?",
+      "options": [
+        "High levels of cortisol can become toxic to the brain.",
+        "Stress makes people run faster.",
+        "Cortisol makes the brain stop changing when people are young.",
+        "Managing stress makes meditation unnecessary."
+      ],
+      "answer": "High levels of cortisol can become toxic to the brain."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230912-how-i-hacked-my-brain"
+}

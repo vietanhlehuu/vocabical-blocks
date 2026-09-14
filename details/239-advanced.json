@@ -1,0 +1,50 @@
+{
+  "title": "The grid is weak. The bikes are electric. Rwanda is betting it'll work anyway",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Rwanda is betting that it can convert its fleet of more than 100,000 motorbikes to electric even though its national grid is fragile. After the government pledged to cut rising emissions by 38% between 2015 and 2030 — about 4.6 metric tonnes — startups like Ampersand, Spiro, eWaka and Rwanda Electric Motors have sold, rented and leased thousands of e-bikes, often by separating battery costs so riders pay as they go. The climate case is real: Ampersand says its 2,750 bikes eliminate 75% to 100% of the emissions a traditional motorcycle would produce each year, curbing about 7,000 tonnes annually, figures a government official confirmed alongside the count of roughly 4,800 electric motorcycles as of March 2024. Riders also save $400 to $750 a year, since recharging costs less than half of buying fuel. But electricity remains the sticking point. Grid connections rose only from 43% of households in 2018 to 53% in 2024, well short of promises, and researcher Emmanuel Mayani warns that bikes charging three to five times daily could deepen load shedding unless alternatives ease the strain. The answer taking shape is off-grid power: solar panels at swap stations where 20 to 40 batteries stay charging and riders trade a spent pack in about two minutes; a partnership letting Ampersand tap solar generators at TotalEnergies gas stations; and second-life batteries repacked with SLS Energy into mini-grids — including a 120kWh system in Zambia that can power more than 100 rural homes for two days. If it scales, Rwanda's experiment may offer a template for e-mobility across the developing world.",
+  "sentences": [
+    "Rwanda is betting that it can convert its fleet of more than 100,000 motorbikes to electric even though its national grid is fragile.",
+    "After the government pledged to cut rising emissions by 38% between 2015 and 2030 — about 4.6 metric tonnes — startups like Ampersand, Spiro, eWaka and Rwanda Electric Motors have sold, rented and leased thousands of e-bikes, often by separating battery costs so riders pay as they go.",
+    "The climate case is real: Ampersand says its 2,750 bikes eliminate 75% to 100% of the emissions a traditional motorcycle would produce each year, curbing about 7,000 tonnes annually, figures a government official confirmed alongside the count of roughly 4,800 electric motorcycles as of March 2024.",
+    "Riders also save $400 to $750 a year, since recharging costs less than half of buying fuel.",
+    "But electricity remains the sticking point.",
+    "Grid connections rose only from 43% of households in 2018 to 53% in 2024, well short of promises, and researcher Emmanuel Mayani warns that bikes charging three to five times daily could deepen load shedding unless alternatives ease the strain.",
+    "The answer taking shape is off-grid power: solar panels at swap stations where 20 to 40 batteries stay charging and riders trade a spent pack in about two minutes; a partnership letting Ampersand tap solar generators at TotalEnergies gas stations; and second-life batteries repacked with SLS Energy into mini-grids — including a 120kWh system in Zambia that can power more than 100 rural homes for two days.",
+    "If it scales, Rwanda's experiment may offer a template for e-mobility across the developing world."
+  ],
+  "questions": [
+    {
+      "question": "What does Rwanda want to change into electric bikes?",
+      "options": [
+        "Gas motorcycles",
+        "Solar stations",
+        "Village lights",
+        "Old batteries"
+      ],
+      "answer": "Gas motorcycles"
+    },
+    {
+      "question": "Why could charging thousands of electric motorcycles three to five times a day make Rwanda's planned power cuts worse?",
+      "options": [
+        "The national grid is still limited, and outages are already common.",
+        "Electric motorcycles require more fuel than gas-powered motorcycles.",
+        "Most riders can charge their batteries only at rural homes.",
+        "Solar swap stations stop working whenever a motorcycle is rented."
+      ],
+      "answer": "The national grid is still limited, and outages are already common."
+    },
+    {
+      "question": "Which statement best explains how Rwanda's solar stations and second-life batteries could support a nationwide shift to electric motorcycles despite the country's fragile grid?",
+      "options": [
+        "They provide off-grid charging and reuse batteries to supply electricity elsewhere, reducing pressure on the national grid.",
+        "They replace every gas station with a large power plant before any motorcycles are converted.",
+        "They make electric motorcycles use more electricity from the national grid but eliminate the need for batteries.",
+        "They limit electric motorcycles to cities so that rural communities cannot use the stored power."
+      ],
+      "answer": "They provide off-grid charging and reuse batteries to supply electricity elsewhere, reducing pressure on the national grid."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20250508-rwanda-is-sparking-africas-e-bike-revolution"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Could humans have contaminated Mars with life?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Nasa's Perseverance rover landed on Mars on 18 February 2021. Since the space age began, humans have sent around 30 spacecraft to the Red Planet. Nasa follows strict international rules to keep spacecraft clean, but getting to zero germs is almost impossible. Geneticist Christopher Mason and his team studied the microbes in Nasa's clean rooms at the Jet Propulsion Laboratory (JPL). They found that some of these organisms have extra genes for DNA repair, so they resist radiation better, can form biofilms, and survive cold, dry conditions. The clean rooms may act like a filter that selects the toughest microbes — the ones most likely to survive a trip to Mars. This matters for \"forward contamination\": bringing Earth life to another planet by accident. If scientists later find life on Mars, they must check carefully that it did not come from Earth. The good news is that new tools, like a \"planetary genetic index\" of DNA from more than 100 cities, can help tell Earth microbes apart from real Martian life. A mission in 2028 also plans to bring Mars samples back to Earth in 2032, inside a multi-layered isolation system.",
+  "sentences": [
+    "Nasa's Perseverance rover landed on Mars on 18 February 2021.",
+    "Since the space age began, humans have sent around 30 spacecraft to the Red Planet.",
+    "Nasa follows strict international rules to keep spacecraft clean, but getting to zero germs is almost impossible.",
+    "Geneticist Christopher Mason and his team studied the microbes in Nasa's clean rooms at the Jet Propulsion Laboratory (JPL).",
+    "They found that some of these organisms have extra genes for DNA repair, so they resist radiation better, can form biofilms, and survive cold, dry conditions.",
+    "The clean rooms may act like a filter that selects the toughest microbes — the ones most likely to survive a trip to Mars.",
+    "This matters for \"forward contamination\": bringing Earth life to another planet by accident.",
+    "If scientists later find life on Mars, they must check carefully that it did not come from Earth.",
+    "The good news is that new tools, like a \"planetary genetic index\" of DNA from more than 100 cities, can help tell Earth microbes apart from real Martian life.",
+    "A mission in 2028 also plans to bring Mars samples back to Earth in 2032, inside a multi-layered isolation system."
+  ],
+  "questions": [
+    {
+      "question": "When will a mission bring pieces of Mars back to Earth?",
+      "options": [
+        "In 2021",
+        "In 2028",
+        "In 2032",
+        "In 500 years"
+      ],
+      "answer": "In 2032"
+    },
+    {
+      "question": "Why might the clean rooms at JPL select microbes that are more likely to survive a trip to Mars?",
+      "options": [
+        "They allow only the largest microbes to enter.",
+        "They favor microbes that can resist radiation and survive cold, dry conditions.",
+        "They add Martian soil to help all microbes grow.",
+        "They remove every microbe before spacecraft launch."
+      ],
+      "answer": "They favor microbes that can resist radiation and survive cold, dry conditions."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20210510-could-the-perseverance-rover-have-carried-life-to-mars"
+}

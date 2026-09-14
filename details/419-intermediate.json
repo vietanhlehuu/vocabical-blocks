@@ -1,0 +1,41 @@
+{
+  "title": "The mathematical muddle created by leap years",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Every four years we add a day to the calendar: February 29. But there are exceptions. At the end of each century, we skip the leap day, even though the year can be divided by four. Then comes another exception: if the year is a multiple of 400, we keep the extra day. That's why the year 2000 had a February 29. The reason is that a solar year isn't exactly 365 days — it takes Earth about 365.24219 days to travel around the sun. Julius Caesar tried to fix the mismatch in 46 BCE by adding a leap day every four years, which gives an average year of 365.25 days — slightly too long. The Gregorian calendar later dropped leap days in years ending in 00, then added one back every 400 years. Without these fixes, calendars would drift away from the seasons: after about 750 years, people in the northern half of the world would celebrate Christmas in summer.",
+  "sentences": [
+    "Every four years we add a day to the calendar: February 29.",
+    "But there are exceptions.",
+    "At the end of each century, we skip the leap day, even though the year can be divided by four.",
+    "Then comes another exception: if the year is a multiple of 400, we keep the extra day.",
+    "That's why the year 2000 had a February 29.",
+    "The reason is that a solar year isn't exactly 365 days — it takes Earth about 365.24219 days to travel around the sun.",
+    "Julius Caesar tried to fix the mismatch in 46 BCE by adding a leap day every four years, which gives an average year of 365.25 days — slightly too long.",
+    "The Gregorian calendar later dropped leap days in years ending in 00, then added one back every 400 years.",
+    "Without these fixes, calendars would drift away from the seasons: after about 750 years, people in the northern half of the world would celebrate Christmas in summer."
+  ],
+  "questions": [
+    {
+      "question": "What happens in a year that can be divided by 400?",
+      "options": [
+        "It has a leap day.",
+        "It always has 365 days.",
+        "It skips February.",
+        "It starts a new season."
+      ],
+      "answer": "It has a leap day."
+    },
+    {
+      "question": "Why did the year 2000 have a February 29 even though it ended in 00?",
+      "options": [
+        "Because 2000 is a multiple of 400.",
+        "Because every year ending in 00 gets a leap day.",
+        "Because a solar year is exactly 365 days.",
+        "Because Julius Caesar created the Gregorian calendar in 2000."
+      ],
+      "answer": "Because 2000 is a multiple of 400."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240228-leap-year-the-imperfect-solution-to-fix-the-calendar"
+}

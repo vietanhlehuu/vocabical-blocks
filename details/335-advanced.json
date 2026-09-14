@@ -1,0 +1,56 @@
+{
+  "title": "The Earth's deepest living organisms may hold clues to alien life on Mars",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On 12 August 2024, US researchers announced evidence of a vast reservoir of liquid water locked in the rocky crust of Mars, between 11.5 and 20km (7.1-12.4 miles) beneath the surface. The finding came from Nasa's Mars Insight Lander, which logged more than 1,300 Marsquakes over four years; a team led by Vashan Wright of the Scripps Institution of Oceanography concluded the seismic waves had traveled through wet rock. \"If they are correct,\" says subsurface microbiologist Karen Lloyd, \"I think this is a game-changer.\" Water, after all, is a prerequisite for life as we know it, and on Earth, an enormous biosphere thrives without sunlight. For over 30 years, biologists have documented single-celled bacteria and archaea — lineages older than three billion years — living in buried sediments and solid rock, powered not by photosynthesis but by chemosynthesis: chemical reactions with gases like methane or hydrogen sulfide drawn from surrounding rock and water. The scale is staggering. A 2018 estimate put 2 to 6 × 10^29 cells under Earth's continents, and about 70% of all bacteria and archaea live underground. Life there can be astonishingly slow; with scant nutrients, cells may persist nearly in stasis for thousands of years or longer. Methanopyrus kandleri, an archaean, even reproduces at 122C (252F). Mars once had running water, and much of it may now sit underground, where chemosynthetic microbes could plausibly cling to life. The strongest clue so far is seasonal methane plumes in the Martian air — possibly microbial waste, though Lloyd cautions there are many non-life explanations, and life also needs energy and a habitable pore space. Finding it would be hard: drilling 10km (6.2 miles) deep on Mars is far tougher than on Earth, so scientists pin hopes on Nasa's planned Mars Sample Return mission, chasing the methane, or sampling mud volcanoes that exhume deep material. An answer may take decades, and Mars' inactivity suggests any life could be sparse — perhaps only fossils remain. \"Either way,\" Lloyd says, \"it's life on Mars.\"",
+  "sentences": [
+    "On 12 August 2024, US researchers announced evidence of a vast reservoir of liquid water locked in the rocky crust of Mars, between 11.5 and 20km (7.1-12.4 miles) beneath the surface.",
+    "The finding came from Nasa's Mars Insight Lander, which logged more than 1,300 Marsquakes over four years; a team led by Vashan Wright of the Scripps Institution of Oceanography concluded the seismic waves had traveled through wet rock.",
+    "\"If they are correct,\" says subsurface microbiologist Karen Lloyd, \"I think this is a game-changer.\"",
+    "Water, after all, is a prerequisite for life as we know it, and on Earth, an enormous biosphere thrives without sunlight.",
+    "For over 30 years, biologists have documented single-celled bacteria and archaea — lineages older than three billion years — living in buried sediments and solid rock, powered not by photosynthesis but by chemosynthesis: chemical reactions with gases like methane or hydrogen sulfide drawn from surrounding rock and water.",
+    "The scale is staggering.",
+    "A 2018 estimate put 2 to 6 × 10^29 cells under Earth's continents, and about 70% of all bacteria and archaea live underground.",
+    "Life there can be astonishingly slow; with scant nutrients, cells may persist nearly in stasis for thousands of years or longer.",
+    "Methanopyrus kandleri, an archaean, even reproduces at 122C (252F).",
+    "Mars once had running water, and much of it may now sit underground, where chemosynthetic microbes could plausibly cling to life.",
+    "The strongest clue so far is seasonal methane plumes in the Martian air — possibly microbial waste, though Lloyd cautions there are many non-life explanations, and life also needs energy and a habitable pore space.",
+    "Finding it would be hard: drilling 10km (6.2 miles) deep on Mars is far tougher than on Earth, so scientists pin hopes on Nasa's planned Mars Sample Return mission, chasing the methane, or sampling mud volcanoes that exhume deep material.",
+    "An answer may take decades, and Mars' inactivity suggests any life could be sparse — perhaps only fossils remain.",
+    "\"Either way,\" Lloyd says, \"it's life on Mars.\""
+  ],
+  "questions": [
+    {
+      "question": "What did the Mars Insight Lander listen for?",
+      "options": [
+        "Marsquakes",
+        "Strong winds",
+        "Signals from Earth",
+        "Sounds from living animals"
+      ],
+      "answer": "Marsquakes"
+    },
+    {
+      "question": "Why do scientists think methane plumes on Mars could be a clue to life, even though they do not prove that life exists there?",
+      "options": [
+        "Microbes often make methane on Earth, but methane can also come from non-life sources.",
+        "Marsquakes always create methane when their waves pass through wet rock.",
+        "Methane is the only gas that all living things on Earth need to survive.",
+        "The Mars Insight Lander found living bacteria inside Mars during its mission."
+      ],
+      "answer": "Microbes often make methane on Earth, but methane can also come from non-life sources."
+    },
+    {
+      "question": "Which conclusion best reflects the advanced summary's overall view of the possibility of life on Mars beneath the surface?",
+      "options": [
+        "Life beneath Mars is plausible because underground water and Earth's chemosynthetic microbes support the idea, but methane is not proof and any life could be rare or fossilized.",
+        "Life beneath Mars is confirmed because underground water and methane are direct biological evidence, while the summary rejects all possible non-life explanations.",
+        "Life beneath Mars is unlikely because organisms cannot survive in dark rock for long, even when underground water and chemical energy are available.",
+        "Life beneath Mars will soon be identified because drilling 10km into the planet is practical, making methane searches and future sampling missions unnecessary."
+      ],
+      "answer": "Life beneath Mars is plausible because underground water and Earth's chemosynthetic microbes support the idea, but methane is not proof and any life could be rare or fossilized."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240821-could-alien-life-survive-in-deep-lakes-below-mars-surface"
+}

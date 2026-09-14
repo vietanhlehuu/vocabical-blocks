@@ -1,0 +1,54 @@
+{
+  "title": "What is endometriosis?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Endometriosis is a gynecological condition in which tissue similar to the womb's lining shows up elsewhere in the body - the fallopian tubes, pelvis, bowel and, rarely, even the lungs or brain. An estimated one in 10 women of reproductive age has it, some 176 million people worldwide, yet its cause remains unknown and there is still no cure. Its hallmark is severe, sometimes debilitating pelvic pain, along with fatigue and heavy periods. Funding tells the story of neglect: in the US the condition draws about $16 million in research money each year, while Crohn's disease - which affects 1 in 100 people rather than 1 in 10 - receives $90 million. Patients bear heavy costs, too. A 2012 study across 10 countries put the average annual burden at 9,579 euros per person in healthcare, lost productivity and quality of life; research from 2022 suggests indirect costs in the US have since risen to $16,000. Diagnosis is slow - 6.6 years on average globally, up to 27 years in one UK study - and the gold standard remains laparoscopy, a form of keyhole surgery. Women interviewed for the article described years of dismissed symptoms and misdiagnoses; a UK government survey of 10,000 patients found 58% had visited a doctor 10 or more times before being referred to a specialist. Katy Vincent, a senior pain fellow at the University of Oxford, says serious pain changes the central nervous system and leaves people more open to other chronic pain conditions - and she doesn't hesitate to blame gender bias for the delays. Treatment options are limited. Hormonal therapies manage symptoms without curing them and carry side effects; pregnancy is sometimes offered as a fix, though it only helps while it lasts and can be risky; hysterectomy is controversial because lesions grow outside the uterus and can recur afterward; and long-term opioid use left Alice Bodenham, one of the women interviewed, with side effects including anemia and hypertension. Australia's 2017 National Action Plan and updated UK guidelines from NICE mark progress, but as researcher Krina Zondervan points out, drug treatments remain entirely hormone-based, and the search for something better continues.",
+  "sentences": [
+    "Endometriosis is a gynecological condition in which tissue similar to the womb's lining shows up elsewhere in the body - the fallopian tubes, pelvis, bowel and, rarely, even the lungs or brain.",
+    "An estimated one in 10 women of reproductive age has it, some 176 million people worldwide, yet its cause remains unknown and there is still no cure.",
+    "Its hallmark is severe, sometimes debilitating pelvic pain, along with fatigue and heavy periods.",
+    "Funding tells the story of neglect: in the US the condition draws about $16 million in research money each year, while Crohn's disease - which affects 1 in 100 people rather than 1 in 10 - receives $90 million.",
+    "Patients bear heavy costs, too.",
+    "A 2012 study across 10 countries put the average annual burden at 9,579 euros per person in healthcare, lost productivity and quality of life; research from 2022 suggests indirect costs in the US have since risen to $16,000.",
+    "Diagnosis is slow - 6.6 years on average globally, up to 27 years in one UK study - and the gold standard remains laparoscopy, a form of keyhole surgery.",
+    "Women interviewed for the article described years of dismissed symptoms and misdiagnoses; a UK government survey of 10,000 patients found 58% had visited a doctor 10 or more times before being referred to a specialist.",
+    "Katy Vincent, a senior pain fellow at the University of Oxford, says serious pain changes the central nervous system and leaves people more open to other chronic pain conditions - and she doesn't hesitate to blame gender bias for the delays.",
+    "Treatment options are limited.",
+    "Hormonal therapies manage symptoms without curing them and carry side effects; pregnancy is sometimes offered as a fix, though it only helps while it lasts and can be risky; hysterectomy is controversial because lesions grow outside the uterus and can recur afterward; and long-term opioid use left Alice Bodenham, one of the women interviewed, with side effects including anemia and hypertension.",
+    "Australia's 2017 National Action Plan and updated UK guidelines from NICE mark progress, but as researcher Krina Zondervan points out, drug treatments remain entirely hormone-based, and the search for something better continues."
+  ],
+  "questions": [
+    {
+      "question": "About what percentage of women have endometriosis?",
+      "options": [
+        "About 1%",
+        "About 10%",
+        "About 25%",
+        "About 50%"
+      ],
+      "answer": "About 10%"
+    },
+    {
+      "question": "Why is endometriosis described as under-researched in the United States?",
+      "options": [
+        "It affects fewer people than Crohn's disease but receives more funding.",
+        "It affects more people than Crohn's disease but receives much less funding.",
+        "It affects about the same number of people as Crohn's disease and receives the same funding.",
+        "It affects more people than Crohn's disease and receives much more funding."
+      ],
+      "answer": "It affects more people than Crohn's disease but receives much less funding."
+    },
+    {
+      "question": "Why is a hysterectomy described as controversial as a treatment for endometriosis?",
+      "options": [
+        "Because the condition is caused only by problems inside the uterus, so surgery is unnecessary.",
+        "Because the lesions grow outside the uterus and may return after the uterus is removed.",
+        "Because it cures the disease but always causes severe anemia and hypertension.",
+        "Because it is a hormone-based treatment that works only while a patient is pregnant."
+      ],
+      "answer": "Because the lesions grow outside the uterus and may return after the uterus is removed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190116-what-is-endometriosis"
+}

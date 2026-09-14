@@ -1,0 +1,52 @@
+{
+  "title": "Should we geoengineer volcanoes?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1986, a cloud of CO2 crept out of a volcanic lake in Cameroon and suffocated more than 1,700 people and 3,000 livestock. Engineers responded by siphoning the gas from the bottom of Lake Nyos — starting, improbably, with a garden hose — and CO2 levels there have been controlled ever since. It's a striking case of volcano \"geoengineering\" done safely, and it anchors a growing argument that the field deserves more serious attention. Volcanologist Michael Cassidy of the University of Birmingham, risk researcher Lara Mani of the University of Cambridge, and philosopher Anders Sandberg of the University of Oxford contend that the real question is not whether we could control volcanoes but whether we should. The track record is mixed: drilling tunnels at Mt Kelud in Indonesia reduced the crater lake by 90% before the 1951 eruption, yet unintentionally deepened it, contributing to lahars that killed 300 people in 1966. Meanwhile, drillers in Iceland, Hawaii, and Kenya have accidentally punched into magma chambers without disaster, hinting that deliberate degassing might someday defuse eruptions. The stakes are global as well as local: Eyjafjallajökull's 2010 ash cloud grounded thousands of planes and cost billions, and Cassidy and Mani have sketched worst cases including three degrees of global cooling and supply-chain collapse. Still, Cassidy's team is explicit that deployment isn't justified in the short term; the uncertainties are too large and governance structures absent. They instead call for careful, exploratory research alongside honest debate about ethics — who wins and loses when lava is redirected, legal liability if interventions go wrong (six Italian geologists were convicted of manslaughter after L'Aquila, though later exonerated), cultural sensitivities around sacred volcanoes, and whether risking a few hundred local lives to spare millions is ever acceptable. Many volcanologists, they note, have quietly chosen \"do no harm\" without much debate.",
+  "sentences": [
+    "In 1986, a cloud of CO2 crept out of a volcanic lake in Cameroon and suffocated more than 1,700 people and 3,000 livestock.",
+    "Engineers responded by siphoning the gas from the bottom of Lake Nyos — starting, improbably, with a garden hose — and CO2 levels there have been controlled ever since.",
+    "It's a striking case of volcano \"geoengineering\" done safely, and it anchors a growing argument that the field deserves more serious attention.",
+    "Volcanologist Michael Cassidy of the University of Birmingham, risk researcher Lara Mani of the University of Cambridge, and philosopher Anders Sandberg of the University of Oxford contend that the real question is not whether we could control volcanoes but whether we should.",
+    "The track record is mixed: drilling tunnels at Mt Kelud in Indonesia reduced the crater lake by 90% before the 1951 eruption, yet unintentionally deepened it, contributing to lahars that killed 300 people in 1966.",
+    "Meanwhile, drillers in Iceland, Hawaii, and Kenya have accidentally punched into magma chambers without disaster, hinting that deliberate degassing might someday defuse eruptions.",
+    "The stakes are global as well as local: Eyjafjallajökull's 2010 ash cloud grounded thousands of planes and cost billions, and Cassidy and Mani have sketched worst cases including three degrees of global cooling and supply-chain collapse.",
+    "Still, Cassidy's team is explicit that deployment isn't justified in the short term; the uncertainties are too large and governance structures absent.",
+    "They instead call for careful, exploratory research alongside honest debate about ethics — who wins and loses when lava is redirected, legal liability if interventions go wrong (six Italian geologists were convicted of manslaughter after L'Aquila, though later exonerated), cultural sensitivities around sacred volcanoes, and whether risking a few hundred local lives to spare millions is ever acceptable.",
+    "Many volcanologists, they note, have quietly chosen \"do no harm\" without much debate."
+  ],
+  "questions": [
+    {
+      "question": "What happened after scientists used pipes to remove gas from the lake?",
+      "options": [
+        "The gas was brought under control.",
+        "The lake became completely dry.",
+        "More than 1,700 people died.",
+        "The gas moved up the hills."
+      ],
+      "answer": "The gas was brought under control."
+    },
+    {
+      "question": "Why did cooling the lava with seawater at Heimaey have a mixed result?",
+      "options": [
+        "It saved the harbor but caused pressure to build elsewhere.",
+        "It stopped the eruption but destroyed the entire island.",
+        "It moved the lava away but released a deadly gas cloud.",
+        "It cooled the lava everywhere but made the harbor unusable."
+      ],
+      "answer": "It saved the harbor but caused pressure to build elsewhere."
+    },
+    {
+      "question": "Given the large uncertainties and the absence of governance structures, what does Cassidy’s team recommend about volcano geoengineering?",
+      "options": [
+        "Begin careful exploratory research and honest ethical debate, but do not deploy it in the short term.",
+        "Deploy volcano geoengineering immediately wherever it could protect the most people.",
+        "Stop all research because controlling volcanoes is impossible and always harmful.",
+        "Let local authorities choose interventions without wider ethical or legal discussion."
+      ],
+      "answer": "Begin careful exploratory research and honest ethical debate, but do not deploy it in the short term."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231221-volcano-geoengineering-eruption-lava-iceland-reykjanes"
+}

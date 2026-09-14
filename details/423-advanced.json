@@ -1,0 +1,54 @@
+{
+  "title": "Odysseus: The Moon mission to prevent 'spaceship sandblasting'",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Intuitive Machines, a Houston-based firm, has pulled off the first commercial landing on the Moon, setting its strikingly tall, hexagonal Nova-C lander Odysseus down in Malapert A crater near the lunar south pole at around 10:23pm GMT on 22 February, after launching on a SpaceX Falcon 9 on 15 February. It's the first American lunar landing since Apollo 17 in December 1972, part of Nasa's Commercial Lunar Payload Services initiative supporting Artemis, which aims not only to return astronauts but eventually to build a permanent base camp. An earlier CLPS attempt, Astrobotic's Peregrine mission, failed in January 2024. The real work now begins with the science payload. Four tiny Nasa-funded cameras called Scalpss will film how Odysseus's exhaust plume churns the dusty surface, letting scientists build before-and-after 3D models of the site. The concern is real: when Apollo 12 landed within 200m (656ft) of the robotic Surveyor 3 in November 1969, analysis showed the landing had sandblasted it. Phil Metzger, now a planetary physicist at the University of Central Florida, notes that rocket exhaust typically moves about three or four kilometers per second (6,710-8,947mph), accelerating fine particles to five times the speed of a bullet, and with no atmosphere to slow them, the debris circles the Moon and can sandblast orbiting spacecraft. Frequent, precise landings near each other at a base camp could therefore shape site selection, spacecraft design, and mission planning; landing pads or berms might block the dust, but designers need data on materials. It also raises diplomatic stakes, since China leads its own group building the International Lunar Research Station, with Chang'e-7 slated for 2026 near Shackleton crater, close to the area considered for Nasa's crewed Artemis 3. Damaging another country's hardware could even cause an international incident, so shared physics-based data should inform landing-distance rules. Meanwhile, a 5cm (2in), 20g (0.7oz) aluminum hemisphere carrying eight glass retroreflectors, the Laser Retroreflective Array, can bounce laser pulses back to their source, helping build precise maps, GPS-like navigation services, and range-finding for landings in dark places near permanently shadowed regions. If all goes well, Odysseus could help pave the way toward safer missions and, someday, a lunar settlement.",
+  "sentences": [
+    "Intuitive Machines, a Houston-based firm, has pulled off the first commercial landing on the Moon, setting its strikingly tall, hexagonal Nova-C lander Odysseus down in Malapert A crater near the lunar south pole at around 10:23pm GMT on 22 February, after launching on a SpaceX Falcon 9 on 15 February.",
+    "It's the first American lunar landing since Apollo 17 in December 1972, part of Nasa's Commercial Lunar Payload Services initiative supporting Artemis, which aims not only to return astronauts but eventually to build a permanent base camp.",
+    "An earlier CLPS attempt, Astrobotic's Peregrine mission, failed in January 2024.",
+    "The real work now begins with the science payload.",
+    "Four tiny Nasa-funded cameras called Scalpss will film how Odysseus's exhaust plume churns the dusty surface, letting scientists build before-and-after 3D models of the site.",
+    "The concern is real: when Apollo 12 landed within 200m (656ft) of the robotic Surveyor 3 in November 1969, analysis showed the landing had sandblasted it.",
+    "Phil Metzger, now a planetary physicist at the University of Central Florida, notes that rocket exhaust typically moves about three or four kilometers per second (6,710-8,947mph), accelerating fine particles to five times the speed of a bullet, and with no atmosphere to slow them, the debris circles the Moon and can sandblast orbiting spacecraft.",
+    "Frequent, precise landings near each other at a base camp could therefore shape site selection, spacecraft design, and mission planning; landing pads or berms might block the dust, but designers need data on materials.",
+    "It also raises diplomatic stakes, since China leads its own group building the International Lunar Research Station, with Chang'e-7 slated for 2026 near Shackleton crater, close to the area considered for Nasa's crewed Artemis 3.",
+    "Damaging another country's hardware could even cause an international incident, so shared physics-based data should inform landing-distance rules.",
+    "Meanwhile, a 5cm (2in), 20g (0.7oz) aluminum hemisphere carrying eight glass retroreflectors, the Laser Retroreflective Array, can bounce laser pulses back to their source, helping build precise maps, GPS-like navigation services, and range-finding for landings in dark places near permanently shadowed regions.",
+    "If all goes well, Odysseus could help pave the way toward safer missions and, someday, a lunar settlement."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the lander that landed on the Moon?",
+      "options": [
+        "Odysseus",
+        "Apollo 17",
+        "Falcon 9",
+        "Surveyor 3"
+      ],
+      "answer": "Odysseus"
+    },
+    {
+      "question": "What does the summary say allows Moon-dust particles to travel far and damage spacecraft orbiting the Moon?",
+      "options": [
+        "They move very fast, and the Moon has no air to slow them down",
+        "The Moon's atmosphere pushes them upward",
+        "Orbiting spacecraft attract all Moon dust",
+        "The particles move more slowly than a bullet"
+      ],
+      "answer": "They move very fast, and the Moon has no air to slow them down"
+    },
+    {
+      "question": "What broader concern does the risk from dust suggest about frequent, precise landings near a future lunar base camp?",
+      "options": [
+        "It could affect site selection, spacecraft design, mission planning, and rules about landing distances",
+        "It proves that a permanent base camp cannot be built anywhere on the Moon",
+        "It means future spacecraft will no longer need cameras or scientific instruments",
+        "It shows that international cooperation is unnecessary for lunar missions"
+      ],
+      "answer": "It could affect site selection, spacecraft design, mission planning, and rules about landing distances"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240222-how-odysseus-will-help-future-moon-missions"
+}

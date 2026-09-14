@@ -1,0 +1,55 @@
+{
+  "title": "Why the way we talk to children really matters",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It's tempting to assume a newborn is too young for conversation to matter, but a growing body of research suggests otherwise — and it comes with an uncomfortable history. In the mid-1990s, Betty Hart and Todd Risley spent more than two years recording an hour per month inside homes across socioeconomic groups and concluded that children from the poorest backgrounds heard one-third as many words per hour as wealthier peers, projecting a 30-million word gap by age four. That study was far from perfect: its sample was small, and critics argue the gap shrinks once overheard speech is counted — though another group countered that young children don't profit from adult small talk they merely overhear. Either way, the broader pattern has been replicated repeatedly. Meredith Rowe of Harvard showed in 2008 that conversational styles differ by income group, partly because parenting knowledge — how much parents understand about child development — contributes to vocabulary growth; the source adds, more tentatively, that poverty may matter through both lower education and greater stress. Crucially, socioeconomic status isn't determinism. Rachel Romeo's team at Boston Children's Hospital found that children who engaged in more turn-taking conversations performed better on language comprehension tasks and showed stronger white matter connections in two language-related brain regions; a small follow-up even found increases in gray matter after coaching parents about turn-taking. At the Princeton Baby Lab, Elise Piazza's group observed that during interactive play, their brain activity patterns converged — \"neural synchrony\" that vanished during separate activities. Hirsh-Pasek's 2015 study of 60 low-income two-year-olds reinforced the point: more conversations at two predicted stronger language a year later. The interventions are strikingly cheap. Prompt posters in some of Philadelphia's poorest neighborhoods boosted meaningful conversation by as much as 33%, while the city's \"Playful Learning Landscapes\" — games installed at bus stops, libraries, and the Please Touch museum — lifted conversations by 30-55%. Britain's three-year Hungry Little Minds campaign pursues a similar goal online. The takeaway: how we talk to, and listen to, young children may literally shape their growing brains.",
+  "sentences": [
+    "It's tempting to assume a newborn is too young for conversation to matter, but a growing body of research suggests otherwise — and it comes with an uncomfortable history.",
+    "In the mid-1990s, Betty Hart and Todd Risley spent more than two years recording an hour per month inside homes across socioeconomic groups and concluded that children from the poorest backgrounds heard one-third as many words per hour as wealthier peers, projecting a 30-million word gap by age four.",
+    "That study was far from perfect: its sample was small, and critics argue the gap shrinks once overheard speech is counted — though another group countered that young children don't profit from adult small talk they merely overhear.",
+    "Either way, the broader pattern has been replicated repeatedly.",
+    "Meredith Rowe of Harvard showed in 2008 that conversational styles differ by income group, partly because parenting knowledge — how much parents understand about child development — contributes to vocabulary growth; the source adds, more tentatively, that poverty may matter through both lower education and greater stress.",
+    "Crucially, socioeconomic status isn't determinism.",
+    "Rachel Romeo's team at Boston Children's Hospital found that children who engaged in more turn-taking conversations performed better on language comprehension tasks and showed stronger white matter connections in two language-related brain regions; a small follow-up even found increases in gray matter after coaching parents about turn-taking.",
+    "At the Princeton Baby Lab, Elise Piazza's group observed that during interactive play, their brain activity patterns converged — \"neural synchrony\" that vanished during separate activities.",
+    "Hirsh-Pasek's 2015 study of 60 low-income two-year-olds reinforced the point: more conversations at two predicted stronger language a year later.",
+    "The interventions are strikingly cheap.",
+    "Prompt posters in some of Philadelphia's poorest neighborhoods boosted meaningful conversation by as much as 33%, while the city's \"Playful Learning Landscapes\" — games installed at bus stops, libraries, and the Please Touch museum — lifted conversations by 30-55%.",
+    "Britain's three-year Hungry Little Minds campaign pursues a similar goal online.",
+    "The takeaway: how we talk to, and listen to, young children may literally shape their growing brains."
+  ],
+  "questions": [
+    {
+      "question": "What kind of talk helps children's brains most?",
+      "options": [
+        "Back-and-forth talk",
+        "Listening to adult small talk",
+        "Hearing the same word many times",
+        "Looking at posters without talking"
+      ],
+      "answer": "Back-and-forth talk"
+    },
+    {
+      "question": "Why did later critics say that the 30-million-word gap might be smaller than Hart and Risley proposed?",
+      "options": [
+        "They counted words heard by children from low-income homes when those children overheard speech.",
+        "They found that wealthy children heard fewer words than the original study reported.",
+        "They discovered that the original researchers recorded families for only a few days.",
+        "They proved that children do not learn language from conversations at home."
+      ],
+      "answer": "They counted words heard by children from low-income homes when those children overheard speech."
+    },
+    {
+      "question": "What do the research findings and low-cost interventions together suggest about socioeconomic status and children's language development?",
+      "options": [
+        "Socioeconomic status is linked to different language opportunities, but it does not determine outcomes because responsive conversation and low-cost prompts can support richer interaction.",
+        "Socioeconomic status has no relationship with language development once children reach school age.",
+        "Only expensive educational programs can overcome the language effects of poverty.",
+        "The amount of speech children hear matters more than the quality of interaction in every situation."
+      ],
+      "answer": "Socioeconomic status is linked to different language opportunities, but it does not determine outcomes because responsive conversation and low-cost prompts can support richer interaction."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191001-the-word-gap-that-affects-how-your-babys-brain-grows"
+}

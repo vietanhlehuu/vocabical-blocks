@@ -1,0 +1,51 @@
+{
+  "title": "How to eat your way to a healthy gut",
+  "introduction": null,
+  "language": "en",
+  "main_content": "As research links the microbiome — our collective gut bacteria — to mood, mental health, tendency to obesity, and cardiovascular health, the temptation to \"hack\" our guts with so-called \"wonder foods\" is very high. Yet Sonia Fonseca, a researcher at the Quadram Institute who studies diet, gut, microbiome and brain interactions, cautions that many studies rest on correlations, which are sometimes even contradictory, while only a few probe causation. Kevin Whelan, professor of dietetics at King's College London, sees four trends with solid support behind them. Probiotics — bacteria like bifidobacteria and lactobacillus found in supplements and live yogurts — genuinely raise their own numbers in the gut, but that's quantity, not diversity: individuals typically carry 150-250 bacterial types, and people with diseases generally sit nearer the 150 end, so sprinkling in a few strains barely moves the needle. Prebiotics, indigestible molecules such as inulin that feed particular strains, similarly boost specific bacteria without increasing variety. What likely does build diversity is dietary variety itself — challenging the habit of rotating the same three or four dinners all year, so fish doesn't always mean salmon and whole grains don't always mean bread. Fermented foods like kombucha and kefir are intriguing, especially in \"psychobiotic\" research: one study found people consuming fermented milk products had lower cortisol, a stress marker, and more diverse microbiomes than a placebo group. Still, such trials often involve only around two dozen participants, and Whelan notes nobody has yet researched whether kombucha actually changes the microbiome. Fonseca's bottom line: scientific studies are never that conclusive, so treat wonder-food claims skeptically — and consider ditching your routine for something new.",
+  "sentences": [
+    "As research links the microbiome — our collective gut bacteria — to mood, mental health, tendency to obesity, and cardiovascular health, the temptation to \"hack\" our guts with so-called \"wonder foods\" is very high.",
+    "Yet Sonia Fonseca, a researcher at the Quadram Institute who studies diet, gut, microbiome and brain interactions, cautions that many studies rest on correlations, which are sometimes even contradictory, while only a few probe causation.",
+    "Kevin Whelan, professor of dietetics at King's College London, sees four trends with solid support behind them.",
+    "Probiotics — bacteria like bifidobacteria and lactobacillus found in supplements and live yogurts — genuinely raise their own numbers in the gut, but that's quantity, not diversity: individuals typically carry 150-250 bacterial types, and people with diseases generally sit nearer the 150 end, so sprinkling in a few strains barely moves the needle.",
+    "Prebiotics, indigestible molecules such as inulin that feed particular strains, similarly boost specific bacteria without increasing variety.",
+    "What likely does build diversity is dietary variety itself — challenging the habit of rotating the same three or four dinners all year, so fish doesn't always mean salmon and whole grains don't always mean bread.",
+    "Fermented foods like kombucha and kefir are intriguing, especially in \"psychobiotic\" research: one study found people consuming fermented milk products had lower cortisol, a stress marker, and more diverse microbiomes than a placebo group.",
+    "Still, such trials often involve only around two dozen participants, and Whelan notes nobody has yet researched whether kombucha actually changes the microbiome.",
+    "Fonseca's bottom line: scientific studies are never that conclusive, so treat wonder-food claims skeptically — and consider ditching your routine for something new."
+  ],
+  "questions": [
+    {
+      "question": "What is probably the best plan for gut health?",
+      "options": [
+        "Eating many different healthy foods",
+        "Eating the same lunch every day",
+        "Taking only probiotic supplements",
+        "Drinking fermented milk at every meal"
+      ],
+      "answer": "Eating many different healthy foods"
+    },
+    {
+      "question": "Why does adding probiotics not increase the diversity of gut bacteria very much?",
+      "options": [
+        "They add only a few bacterial strains to the many types already present",
+        "They remove all the bacteria that are already in the gut",
+        "They feed every type of gut bacteria equally",
+        "They work only when a person eats the same foods every day"
+      ],
+      "answer": "They add only a few bacterial strains to the many types already present"
+    },
+    {
+      "question": "Why does the summary advise people to be skeptical of claims about gut “wonder foods”?",
+      "options": [
+        "The evidence often shows links rather than causes, and promising trials are usually very small",
+        "Researchers have proved that all fermented foods harm mental health",
+        "Probiotics and prebiotics have been shown to eliminate every type of gut problem",
+        "Scientists agree that eating a varied diet cannot change the gut microbiome"
+      ],
+      "answer": "The evidence often shows links rather than causes, and promising trials are usually very small"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190205-how-to-eat-your-way-to-a-healthy-gut"
+}

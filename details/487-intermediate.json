@@ -1,0 +1,45 @@
+{
+  "title": "In search of the Old Ones: Where to find the world’s longest-lived trees",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 2023, someone cut down the famous sycamore at Sycamore Gap in Northumberland, England. The tree was only about 200 years old, but many people grieved, since it stood in a gap in Hadrian's Wall and appeared in Robin Hood: Prince of Thieves (1991). Next to the world's oldest trees, though, it was young by comparison. Of some 140,000 species of woody plants, only about 25-30 can produce trees that reach 1,000 years without human help. Only about 10 can reach 2,000 years, and just one known species, the Great Basin bristlecone pine, comes close to 5,000. Scientists measure age three ways. Counting growth rings is exact, but it needs wood from the center, so researchers take core samples with an increment borer instead of felling trees. Those rings also record past climate. When boring won't work, they turn to radiocarbon dating, which gives reliable date ranges but no exact date. A third method estimates age from a trunk's size and shape. Long-lived trees tend to grow in two kinds of places: near people, in churchyards, shrines, and temple grounds, or far away in harsh habitats like cliffs, lava fields, and blackwater rivers. Bald cypresses in North Carolina's Black River turned out to be more than 2,600 years old. Now scientists worry about climate change: warmer weather has sped up growth in high-elevation bristlecones, but hotter droughts have brought bark-beetle deaths to lower ones, something never seen before.",
+  "sentences": [
+    "In 2023, someone cut down the famous sycamore at Sycamore Gap in Northumberland, England.",
+    "The tree was only about 200 years old, but many people grieved, since it stood in a gap in Hadrian's Wall and appeared in Robin Hood: Prince of Thieves (1991).",
+    "Next to the world's oldest trees, though, it was young by comparison.",
+    "Of some 140,000 species of woody plants, only about 25-30 can produce trees that reach 1,000 years without human help.",
+    "Only about 10 can reach 2,000 years, and just one known species, the Great Basin bristlecone pine, comes close to 5,000.",
+    "Scientists measure age three ways.",
+    "Counting growth rings is exact, but it needs wood from the center, so researchers take core samples with an increment borer instead of felling trees.",
+    "Those rings also record past climate.",
+    "When boring won't work, they turn to radiocarbon dating, which gives reliable date ranges but no exact date.",
+    "A third method estimates age from a trunk's size and shape.",
+    "Long-lived trees tend to grow in two kinds of places: near people, in churchyards, shrines, and temple grounds, or far away in harsh habitats like cliffs, lava fields, and blackwater rivers.",
+    "Bald cypresses in North Carolina's Black River turned out to be more than 2,600 years old.",
+    "Now scientists worry about climate change: warmer weather has sped up growth in high-elevation bristlecones, but hotter droughts have brought bark-beetle deaths to lower ones, something never seen before."
+  ],
+  "questions": [
+    {
+      "question": "How old was the famous sycamore tree at Sycamore Gap?",
+      "options": [
+        "About 200 years",
+        "About 1,000 years",
+        "About 2,000 years",
+        "About 4,900 years"
+      ],
+      "answer": "About 200 years"
+    },
+    {
+      "question": "Why do scientists use an increment borer when counting a tree's growth rings?",
+      "options": [
+        "To take a core sample without cutting down the tree",
+        "To make the tree grow new branches",
+        "To measure the temperature of the surrounding air",
+        "To replace radiocarbon dating with an exact date"
+      ],
+      "answer": "To take a core sample without cutting down the tree"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231016-where-to-find-the-oldest-trees-in-the-world"
+}

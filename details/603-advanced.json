@@ -1,0 +1,52 @@
+{
+  "title": "How India's lattice buildings cool without air con",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Jaali, the perforated lattice screen whose name means \"net,\" was a defining feature of Indian architecture between the 16th and 18th centuries, carved from marble and red sandstone in ornamental patterns. The Taj Mahal's exquisitely carved screens play light against shadow, while the Hawa Mahal in Jaipur, built in 1799, has 953 latticed windows designed to admit a gentle breeze. Beyond their beauty, the screens let air circulate, block direct sunlight, and provide privacy, says architect Yatin Pandya. The revival comes at a pressing moment: building emissions hit a record in 2019, accounting for 38% of global CO2, and air conditioning units worldwide are expected to more than triple by 2050, consuming as much electricity as all of India and China today. With Delhi reaching a record 49C (120F) in May, India launched its India Cooling Action Plan in 2019, emphasizing passive cooling. Jaali works partly through the Venturi effect — air compressed through small apertures cools as it is released — and passive techniques can cut energy use by up to 70%. Modern projects prove the point: the Punjab Kesari headquarters in New Delhi uses a double jaali that pulls cooler air inside like a chimney, with facades tuned by digital simulations (81% opacity facing north, 27% facing south), while a student block in Gurugram reduced its air conditioning need by 35%. Even the Al-Bahr Towers in Abu Dhabi adapt the idea with a kinetic mashrabiya that tracks the sun, saving 40% in carbon emissions according to Arup. Caveats remain: holes may admit pests, kinetic facades are expensive, traditional materials like marble may not be viable, and no single design suits every climate — in hot-arid regions, screens with 30% holes at 10cm (4in) depth perform best. Still, architect Sachin Rastogi insists traditional jaali \"holds the key\" to viable, sustainable architecture.",
+  "sentences": [
+    "Jaali, the perforated lattice screen whose name means \"net,\" was a defining feature of Indian architecture between the 16th and 18th centuries, carved from marble and red sandstone in ornamental patterns.",
+    "The Taj Mahal's exquisitely carved screens play light against shadow, while the Hawa Mahal in Jaipur, built in 1799, has 953 latticed windows designed to admit a gentle breeze.",
+    "Beyond their beauty, the screens let air circulate, block direct sunlight, and provide privacy, says architect Yatin Pandya.",
+    "The revival comes at a pressing moment: building emissions hit a record in 2019, accounting for 38% of global CO2, and air conditioning units worldwide are expected to more than triple by 2050, consuming as much electricity as all of India and China today.",
+    "With Delhi reaching a record 49C (120F) in May, India launched its India Cooling Action Plan in 2019, emphasizing passive cooling.",
+    "Jaali works partly through the Venturi effect — air compressed through small apertures cools as it is released — and passive techniques can cut energy use by up to 70%.",
+    "Modern projects prove the point: the Punjab Kesari headquarters in New Delhi uses a double jaali that pulls cooler air inside like a chimney, with facades tuned by digital simulations (81% opacity facing north, 27% facing south), while a student block in Gurugram reduced its air conditioning need by 35%.",
+    "Even the Al-Bahr Towers in Abu Dhabi adapt the idea with a kinetic mashrabiya that tracks the sun, saving 40% in carbon emissions according to Arup.",
+    "Caveats remain: holes may admit pests, kinetic facades are expensive, traditional materials like marble may not be viable, and no single design suits every climate — in hot-arid regions, screens with 30% holes at 10cm (4in) depth perform best.",
+    "Still, architect Sachin Rastogi insists traditional jaali \"holds the key\" to viable, sustainable architecture."
+  ],
+  "questions": [
+    {
+      "question": "How many jaali windows does the Hawa Mahal have?",
+      "options": [
+        "953",
+        "395",
+        "1799",
+        "38"
+      ],
+      "answer": "953"
+    },
+    {
+      "question": "According to the summary, how does the Venturi effect help jaali cool the air?",
+      "options": [
+        "Air is compressed through small holes and comes out cooler.",
+        "Sunlight is trapped in the holes and turned into cold air.",
+        "The screens heat the air before sending it into the building.",
+        "Water flows through the holes and removes all indoor heat."
+      ],
+      "answer": "Air is compressed through small holes and comes out cooler."
+    },
+    {
+      "question": "Which conclusion best reflects both the promise and the limitations of reviving jaali in modern architecture?",
+      "options": [
+        "Jaali can reduce cooling needs and energy use, but its design and materials must be adapted to each climate and project.",
+        "Jaali is mainly decorative, so it cannot meaningfully reduce energy use in modern buildings.",
+        "A single traditional jaali pattern can provide the best cooling solution in every climate and building.",
+        "Modern jaali always replaces air conditioning completely and has no practical disadvantages."
+      ],
+      "answer": "Jaali can reduce cooling needs and energy use, but its design and materials must be adapted to each climate and project."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220920-how-indias-lattice-buildings-cool-without-air-con"
+}

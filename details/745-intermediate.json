@@ -1,0 +1,43 @@
+{
+  "title": "How your fridge is heating up the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Fridges and air conditioners keep food fresh and store life-saving medicines like insulin, but they carry a heavy climate cost. The cooling industry produces around 10% of global CO2 emissions — three times what aviation and shipping create together. The main problem is refrigerants, chemicals that pull heat out of fridges and buildings. Older coolants called CFCs also damaged the ozone layer, so over 200 countries agreed to phase them out under the 1987 Montreal Protocol. Their replacements, HFCs and HCFCs, spare the ozone but warm the atmosphere thousands of times more than CO2; some are up to 13,850 times stronger. In 2016, officials from over 150 countries signed the Kigali Amendment, agreeing to cut HFC use by 80% by 2047, which could avoid more than 0.4C of warming by the end of the century. Meanwhile demand for cooling keeps growing as the world gets hotter and richer. Cooling devices could rise from 3.6 billion today to 9.5 billion by 2050. Most emissions happen at the very end of an appliance's life — about 90%, experts estimate — so proper disposal really matters. In the EU, owners must take broken fridges to licensed facilities where technicians remove the gas. Manufacturers like Coca Cola and Unilever are already switching to natural refrigerants such as propane and CO2, which have little or no warming effect.",
+  "sentences": [
+    "Fridges and air conditioners keep food fresh and store life-saving medicines like insulin, but they carry a heavy climate cost.",
+    "The cooling industry produces around 10% of global CO2 emissions — three times what aviation and shipping create together.",
+    "The main problem is refrigerants, chemicals that pull heat out of fridges and buildings.",
+    "Older coolants called CFCs also damaged the ozone layer, so over 200 countries agreed to phase them out under the 1987 Montreal Protocol.",
+    "Their replacements, HFCs and HCFCs, spare the ozone but warm the atmosphere thousands of times more than CO2; some are up to 13,850 times stronger.",
+    "In 2016, officials from over 150 countries signed the Kigali Amendment, agreeing to cut HFC use by 80% by 2047, which could avoid more than 0.4C of warming by the end of the century.",
+    "Meanwhile demand for cooling keeps growing as the world gets hotter and richer.",
+    "Cooling devices could rise from 3.6 billion today to 9.5 billion by 2050.",
+    "Most emissions happen at the very end of an appliance's life — about 90%, experts estimate — so proper disposal really matters.",
+    "In the EU, owners must take broken fridges to licensed facilities where technicians remove the gas.",
+    "Manufacturers like Coca Cola and Unilever are already switching to natural refrigerants such as propane and CO2, which have little or no warming effect."
+  ],
+  "questions": [
+    {
+      "question": "What do fridges and air conditioners use to make things cold?",
+      "options": [
+        "Cooling gases called refrigerants",
+        "Only clean water",
+        "Hot air from outside",
+        "Oxygen from the room"
+      ],
+      "answer": "Cooling gases called refrigerants"
+    },
+    {
+      "question": "Why did more than 200 countries agree to phase out CFCs under the 1987 Montreal Protocol?",
+      "options": [
+        "They made cooling devices too expensive to use.",
+        "They were damaging the ozone layer.",
+        "They produced no cooling effect.",
+        "They caused all refrigerant leaks during disposal."
+      ],
+      "answer": "They were damaging the ozone layer."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201204-climate-change-how-chemicals-in-your-fridge-warm-the-planet"
+}

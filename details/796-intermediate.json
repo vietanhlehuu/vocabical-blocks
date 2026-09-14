@@ -1,0 +1,42 @@
+{
+  "title": "How our daily travel harms the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The way we travel every day is one of our biggest climate choices. Around the world, transport causes about a quarter of CO2 emissions, and road vehicles like cars and trucks account for nearly three quarters of that. In the US, the average passenger vehicle releases 650g of CO2 per kilometer, while a UK gasoline car produces 180g. Bigger cars pollute more. Often, the simplest fix is walking. Stephen Edwards of the charity Living Streets calls short walkable trips \"the really low hanging fruit.\" His organization's walk-to-school program raised walking rates by 23% in five weeks while car journeys fell by around 30%. Cycling is growing too: bikes carry 26% of trips in the Netherlands. Public transport helps as well — riding light rail or the London Underground emits around a sixth of the equivalent car journey, and a local bus emits a little over half of a single-occupancy car trip. But experts warn that real change also needs governments to build safer streets and better transit.",
+  "sentences": [
+    "The way we travel every day is one of our biggest climate choices.",
+    "Around the world, transport causes about a quarter of CO2 emissions, and road vehicles like cars and trucks account for nearly three quarters of that.",
+    "In the US, the average passenger vehicle releases 650g of CO2 per kilometer, while a UK gasoline car produces 180g.",
+    "Bigger cars pollute more.",
+    "Often, the simplest fix is walking.",
+    "Stephen Edwards of the charity Living Streets calls short walkable trips \"the really low hanging fruit.\"",
+    "His organization's walk-to-school program raised walking rates by 23% in five weeks while car journeys fell by around 30%.",
+    "Cycling is growing too: bikes carry 26% of trips in the Netherlands.",
+    "Public transport helps as well — riding light rail or the London Underground emits around a sixth of the equivalent car journey, and a local bus emits a little over half of a single-occupancy car trip.",
+    "But experts warn that real change also needs governments to build safer streets and better transit."
+  ],
+  "questions": [
+    {
+      "question": "What happened at the schools after five weeks of the walk-to-school program?",
+      "options": [
+        "Walking increased by 23%.",
+        "Car journeys increased by 23%.",
+        "Walking stopped completely.",
+        "Bus use doubled."
+      ],
+      "answer": "Walking increased by 23%."
+    },
+    {
+      "question": "Compared with an average UK gasoline car, how much CO2 does an average US passenger vehicle release per kilometer?",
+      "options": [
+        "About 180g, compared with 650g in the US.",
+        "About 300g, compared with 350g in the US.",
+        "About 650g, compared with 180g in the UK.",
+        "About 60g, compared with 23g in the US."
+      ],
+      "answer": "About 650g, compared with 180g in the UK."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20200317-climate-change-cut-carbon-emissions-from-your-commute"
+}

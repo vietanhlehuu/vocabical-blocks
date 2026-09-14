@@ -1,0 +1,53 @@
+{
+  "title": "Our skin is teeming with microbes. We should learn to love them",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Your skin hosts a bustling ecosystem of bacteria, fungi, and viruses — up to one million microbes per square centimeter — and researchers increasingly argue this community is a vital ally rather than something to scrub away. The skin microbiome ranks second only to the gut in bacterial diversity, remarkable given how hostile skin is: dry, exposed, and inhospitable. Different species colonize different regions, from oil-loving Cutibacterium on the forehead to moisture-preferring Staphylococcus and Corynebacterium in armpits. The benefits are substantial. Resident bacteria crowd out pathogens, produce antimicrobial molecules — Staphylococcus epidermidis inhibits Staphylococcus aureus, a species associated with MRSA infections — and may help train the immune system in childhood, with bacterial diversity tentatively linked to lower allergy risk. Helpful microbes also stimulate lipid production, keeping skin hydrated. Some evidence suggests the microbiome protects against ultraviolet damage too: in an unpublished study, Catherine O'Neill of the University of Manchester found that when the microbiome was removed, skin cells kept dividing despite damaged DNA, a troubling loss of tumor protection. The picture complicates when balance breaks. Dysbiosis is linked to eczema, rosacea, acne, and psoriasis, though it remains hard to establish whether microbes cause these conditions or merely shift in response. Aging shifts the balance toward pathogens, and chronic non-healing wounds — affecting one in four diabetics and one in 20 people over 65 — are associated with Staphylococcus aureus, which appears to trap wounds in a perpetual inflammatory loop. Encouragingly, researchers including Holly Wilkinson at the University of Hull are testing bacteriophages to wipe out S. aureus while sparing beneficial species, hoping to predict and prevent wounds before amputation becomes necessary.",
+  "sentences": [
+    "Your skin hosts a bustling ecosystem of bacteria, fungi, and viruses — up to one million microbes per square centimeter — and researchers increasingly argue this community is a vital ally rather than something to scrub away.",
+    "The skin microbiome ranks second only to the gut in bacterial diversity, remarkable given how hostile skin is: dry, exposed, and inhospitable.",
+    "Different species colonize different regions, from oil-loving Cutibacterium on the forehead to moisture-preferring Staphylococcus and Corynebacterium in armpits.",
+    "The benefits are substantial.",
+    "Resident bacteria crowd out pathogens, produce antimicrobial molecules — Staphylococcus epidermidis inhibits Staphylococcus aureus, a species associated with MRSA infections — and may help train the immune system in childhood, with bacterial diversity tentatively linked to lower allergy risk.",
+    "Helpful microbes also stimulate lipid production, keeping skin hydrated.",
+    "Some evidence suggests the microbiome protects against ultraviolet damage too: in an unpublished study, Catherine O'Neill of the University of Manchester found that when the microbiome was removed, skin cells kept dividing despite damaged DNA, a troubling loss of tumor protection.",
+    "The picture complicates when balance breaks.",
+    "Dysbiosis is linked to eczema, rosacea, acne, and psoriasis, though it remains hard to establish whether microbes cause these conditions or merely shift in response.",
+    "Aging shifts the balance toward pathogens, and chronic non-healing wounds — affecting one in four diabetics and one in 20 people over 65 — are associated with Staphylococcus aureus, which appears to trap wounds in a perpetual inflammatory loop.",
+    "Encouragingly, researchers including Holly Wilkinson at the University of Hull are testing bacteriophages to wipe out S. aureus while sparing beneficial species, hoping to predict and prevent wounds before amputation becomes necessary."
+  ],
+  "questions": [
+    {
+      "question": "What can helpful bacteria on the skin do?",
+      "options": [
+        "Fight bad germs",
+        "Cause all skin diseases",
+        "Make wounds heal slowly",
+        "Remove the immune system"
+      ],
+      "answer": "Fight bad germs"
+    },
+    {
+      "question": "Why are scientists unsure whether skin dysbiosis causes diseases such as eczema and acne?",
+      "options": [
+        "The diseases occur only in old people.",
+        "They cannot tell whether microbes cause the diseases or change because of them.",
+        "The skin has no bacteria during childhood.",
+        "Every skin microbe produces chemicals that damage the immune system."
+      ],
+      "answer": "They cannot tell whether microbes cause the diseases or change because of them."
+    },
+    {
+      "question": "What is the main potential advantage of using bacteriophages to treat chronic wounds, according to the summary?",
+      "options": [
+        "They increase all bacteria on the skin to improve diversity.",
+        "They remove the entire skin microbiome before a wound becomes inflamed.",
+        "They may target harmful S. aureus while preserving beneficial microbes and helping prevent severe outcomes.",
+        "They guarantee that every chronic wound will heal without further treatment."
+      ],
+      "answer": "They may target harmful S. aureus while preserving beneficial microbes and helping prevent severe outcomes."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240813-the-surprising-benefits-of-the-microbes-that-live-on-your-skin"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Why you age slower on a plane (and other incredibly strange effects of relativity)",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Einstein's relativity holds that time is not universal: the faster you travel, the more slowly it passes for you, and gravity shifts the rate as well. Physicists Joseph Hafele and Richard Keating demonstrated this in 1971 by carrying atomic clocks — capable of losing no more than one second every 30 million years — on commercial jets flying west and then east around the globe. Compared with clocks left in their Washington DC laboratory, the well-traveled timepieces disagreed: travel itself had measurably altered the passage of time. The everyday effect is tiny; after a transatlantic flight from London to New York, your watch trails a ground-bound one by a ten-millionth of a second. Gravity works the other way — farther from Earth's pull, time speeds up — so your head is ever so slightly older than your feet. At greater distances it matters enough that GPS satellites orbiting 20,000km (12,400 miles) overhead must correct for it to work properly. Around black holes, astrophysicist Chris Lintott explains, these effects turn spectacular. Imagine a traveler falling toward one aboard a magical spacecraft that shields them from \"spaghettification\", the terminal stretching that happens close to such objects. They would feel time pass normally, yet looking back they might see the outside universe race ahead — even watching humanity's broadcasts until the Sun's evolution into a red giant swallows the planet. From a station safely in orbit, however, observers would see the faller slow, waving ever more sluggishly as they fall toward the event horizon — an effect the film Interstellar exploits. Relativity says there is no \"correct\" time to judge between them. Inside the horizon, things reverse: forced ceaselessly toward the center, an astronaut might, some people think, be able to move back and forth in time, making the black hole something like a time machine reaching back to its own creation — with the catch that there is no way out. Such possibilities give physicists their most precise tests of Einstein's theories, and might lead to a deeper understanding of what time actually is.",
+  "sentences": [
+    "Einstein's relativity holds that time is not universal: the faster you travel, the more slowly it passes for you, and gravity shifts the rate as well.",
+    "Physicists Joseph Hafele and Richard Keating demonstrated this in 1971 by carrying atomic clocks — capable of losing no more than one second every 30 million years — on commercial jets flying west and then east around the globe.",
+    "Compared with clocks left in their Washington DC laboratory, the well-traveled timepieces disagreed: travel itself had measurably altered the passage of time.",
+    "The everyday effect is tiny; after a transatlantic flight from London to New York, your watch trails a ground-bound one by a ten-millionth of a second.",
+    "Gravity works the other way — farther from Earth's pull, time speeds up — so your head is ever so slightly older than your feet.",
+    "At greater distances it matters enough that GPS satellites orbiting 20,000km (12,400 miles) overhead must correct for it to work properly.",
+    "Around black holes, astrophysicist Chris Lintott explains, these effects turn spectacular.",
+    "Imagine a traveler falling toward one aboard a magical spacecraft that shields them from \"spaghettification\", the terminal stretching that happens close to such objects.",
+    "They would feel time pass normally, yet looking back they might see the outside universe race ahead — even watching humanity's broadcasts until the Sun's evolution into a red giant swallows the planet.",
+    "From a station safely in orbit, however, observers would see the faller slow, waving ever more sluggishly as they fall toward the event horizon — an effect the film Interstellar exploits.",
+    "Relativity says there is no \"correct\" time to judge between them.",
+    "Inside the horizon, things reverse: forced ceaselessly toward the center, an astronaut might, some people think, be able to move back and forth in time, making the black hole something like a time machine reaching back to its own creation — with the catch that there is no way out.",
+    "Such possibilities give physicists their most precise tests of Einstein's theories, and might lead to a deeper understanding of what time actually is."
+  ],
+  "questions": [
+    {
+      "question": "After a flight from London to New York, what happens to your watch?",
+      "options": [
+        "It falls behind by a ten-millionth of a second.",
+        "It gets ahead by one full second.",
+        "It stops working during the flight.",
+        "It shows exactly the same time as every clock on Earth."
+      ],
+      "answer": "It falls behind by a ten-millionth of a second."
+    },
+    {
+      "question": "Why must GPS satellites account for the effects of gravity?",
+      "options": [
+        "Gravity changes how quickly time passes at their height, so corrections are needed for GPS to work properly.",
+        "Gravity prevents satellites from flying more than 20,000km above Earth.",
+        "Gravity makes GPS satellites travel twice around the world before sending signals.",
+        "Gravity causes every clock on Earth to run at exactly the same speed."
+      ],
+      "answer": "Gravity changes how quickly time passes at their height, so corrections are needed for GPS to work properly."
+    },
+    {
+      "question": "Which statement best describes the different experiences of a traveler falling toward a black hole and observers watching safely from far away?",
+      "options": [
+        "The traveler feels time pass normally and sees the outside universe speed up, while distant observers see the traveler slow down near the event horizon.",
+        "Both the traveler and distant observers see the traveler’s clock run at exactly the same speed.",
+        "The traveler sees the outside universe slow down, while distant observers see the traveler reach the center immediately.",
+        "The traveler’s time stops completely, while distant observers see the outside universe remain unchanged."
+      ],
+      "answer": "The traveler feels time pass normally and sees the outside universe speed up, while distant observers see the traveler slow down near the event horizon."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231117-time-dilation-planes-einstein-relativity-black-holes"
+}

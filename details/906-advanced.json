@@ -1,0 +1,56 @@
+{
+  "title": "What it's like to live in Nasa's new spacecraft",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Nasa's original seven astronauts saw their tiny Mercury capsule in 1959, they weren't impressed: no windows, few controls, what the elite test pilots dismissed as being little more than 'spam in a can.' Nearly 60 years later, a slower version of that fight is playing out in Houston, where astronauts are negotiating with engineers over the interior of Orion, Nasa's new four-person spacecraft. It first flew uncrewed in 2014 and is due to launch with astronauts within five years. Leading the astronaut side this time is Steve Bowen, a former submarine commander and veteran of three Space Shuttle missions, whose verdict is blunt: it's really cramped, so tight that the two people in back stare at the seat pans of the pilot and commander above them. Orion resembles the conical Apollo craft that took three astronauts to the Moon, only somewhat larger — it still has to sit atop a rocket. The difference is duration: Apollo lasted days, while Orion missions run a minimum of three weeks with no moonwalk to break things up. For early flights, everything happens in nine cubic meters (316 cubic feet); Mars missions would almost certainly add a habitation module. Bowen figures the tight quarters aren't prohibitive, but nobody finds them too spacious either. One big criticism of the Space Shuttle was the lack of any escape system — made horribly apparent when Challenger broke apart after liftoff in 1986, killing all seven crew members. Like Apollo, Orion gets an escape rocket to haul it clear of the SLS launcher, with an abort test coming up within months. Recovery may be one of the riskiest stages of any mission. Reentering at some 11km/s (6.8mps), Orion splashes down and wallows — no keel, no propulsion — and Bowen, who oversaw a recovery test off the California coast, warns even salty sailors get violently ill. The navy can't helicopter the heavy capsule aboard, so the crew might wait inside rather than risk drowning scrambling out. Still, with welding underway on the first crewed vehicle and a maiden flight plausible by 2025, Bowen diplomatically notes his name remains on the list.",
+  "sentences": [
+    "When Nasa's original seven astronauts saw their tiny Mercury capsule in 1959, they weren't impressed: no windows, few controls, what the elite test pilots dismissed as being little more than 'spam in a can.'",
+    "Nearly 60 years later, a slower version of that fight is playing out in Houston, where astronauts are negotiating with engineers over the interior of Orion, Nasa's new four-person spacecraft.",
+    "It first flew uncrewed in 2014 and is due to launch with astronauts within five years.",
+    "Leading the astronaut side this time is Steve Bowen, a former submarine commander and veteran of three Space Shuttle missions, whose verdict is blunt: it's really cramped, so tight that the two people in back stare at the seat pans of the pilot and commander above them.",
+    "Orion resembles the conical Apollo craft that took three astronauts to the Moon, only somewhat larger — it still has to sit atop a rocket.",
+    "The difference is duration: Apollo lasted days, while Orion missions run a minimum of three weeks with no moonwalk to break things up.",
+    "For early flights, everything happens in nine cubic meters (316 cubic feet); Mars missions would almost certainly add a habitation module.",
+    "Bowen figures the tight quarters aren't prohibitive, but nobody finds them too spacious either.",
+    "One big criticism of the Space Shuttle was the lack of any escape system — made horribly apparent when Challenger broke apart after liftoff in 1986, killing all seven crew members.",
+    "Like Apollo, Orion gets an escape rocket to haul it clear of the SLS launcher, with an abort test coming up within months.",
+    "Recovery may be one of the riskiest stages of any mission.",
+    "Reentering at some 11km/s (6.8mps), Orion splashes down and wallows — no keel, no propulsion — and Bowen, who oversaw a recovery test off the California coast, warns even salty sailors get violently ill.",
+    "The navy can't helicopter the heavy capsule aboard, so the crew might wait inside rather than risk drowning scrambling out.",
+    "Still, with welding underway on the first crewed vehicle and a maiden flight plausible by 2025, Bowen diplomatically notes his name remains on the list."
+  ],
+  "questions": [
+    {
+      "question": "How many astronauts will Orion carry into space?",
+      "options": [
+        "Four astronauts",
+        "Three astronauts",
+        "Six astronauts",
+        "Two astronauts"
+      ],
+      "answer": "Four astronauts"
+    },
+    {
+      "question": "Why will Orion carry a small escape rocket?",
+      "options": [
+        "To help the capsule land more slowly in the ocean",
+        "To pull the capsule away if the launcher fails",
+        "To give the astronauts more room inside the capsule",
+        "To lift the heavy capsule onto a helicopter"
+      ],
+      "answer": "To pull the capsule away if the launcher fails"
+    },
+    {
+      "question": "What design trade-off must Orion balance during its missions?",
+      "options": [
+        "Keeping the spacecraft compact enough to fit on a rocket while supporting astronauts for at least three weeks",
+        "Making the spacecraft large enough for a moonwalk while keeping every mission to only a few days",
+        "Giving astronauts unlimited room while ensuring the capsule can be lifted by helicopters",
+        "Adding a habitation module to every early flight while removing the escape system"
+      ],
+      "answer": "Keeping the spacecraft compact enough to fit on a rocket while supporting astronauts for at least three weeks"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180425-inside-the-cramped-confines-of-nasas-new-spacecraft"
+}

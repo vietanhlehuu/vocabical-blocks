@@ -1,0 +1,53 @@
+{
+  "title": "How our daily travel harms the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Transport is now the largest source of greenhouse gases in countries like the UK and the US, and it accounts for roughly a quarter of global CO2 emissions — with road vehicles responsible for nearly three quarters of that. The numbers behind individual choices are stark: the average UK gasoline car emits 180g of CO2 per kilometer, diesel 173g, and the average American passenger vehicle 650g. The lowest-hanging fruit, as Living Streets' Stephen Edwards puts it, is the short trip that could be walked — in England, around 60% of one-to-two-mile journeys are still driven. His charity's school program has shown what's possible: walking rates rose 23% after five weeks, while car journeys fell by about 30%. Cycling is expanding its reach too, helped by e-bikes and segregated lanes; on Copenhagen's Farum cycle superhighway, the average bike commute is now 15km. Public transport performs well — light rail and the London Underground emit around a sixth of the comparable car journey — though local buses emit slightly more than coaches, perhaps because they travel slower and stop more often. But individuals alone can't fix the problem: Leo Murray of Possible argues car dominance \"actively militates\" against responsible choices, so policy must change the conditions people decide in. There's also a troubling counter-trend: SUVs have jumped from 17% to 39% of global yearly car sales, and the IEA says demand for larger cars was the second largest contributor to rising global emissions between 2010 and 2018. Ride-hailing isn't a clean escape either — Union of Concerned Scientists research found services like Uber emit 69% more climate pollution than the trips they displace, largely due to deadheading. Even online shopping's impact remains uncertain, according to researcher Susan Shaheen. The realistic path blends personal action — sharing rides, walking, choosing efficient vehicles — with campaigning for structural change.",
+  "sentences": [
+    "Transport is now the largest source of greenhouse gases in countries like the UK and the US, and it accounts for roughly a quarter of global CO2 emissions — with road vehicles responsible for nearly three quarters of that.",
+    "The numbers behind individual choices are stark: the average UK gasoline car emits 180g of CO2 per kilometer, diesel 173g, and the average American passenger vehicle 650g.",
+    "The lowest-hanging fruit, as Living Streets' Stephen Edwards puts it, is the short trip that could be walked — in England, around 60% of one-to-two-mile journeys are still driven.",
+    "His charity's school program has shown what's possible: walking rates rose 23% after five weeks, while car journeys fell by about 30%.",
+    "Cycling is expanding its reach too, helped by e-bikes and segregated lanes; on Copenhagen's Farum cycle superhighway, the average bike commute is now 15km.",
+    "Public transport performs well — light rail and the London Underground emit around a sixth of the comparable car journey — though local buses emit slightly more than coaches, perhaps because they travel slower and stop more often.",
+    "But individuals alone can't fix the problem: Leo Murray of Possible argues car dominance \"actively militates\" against responsible choices, so policy must change the conditions people decide in.",
+    "There's also a troubling counter-trend: SUVs have jumped from 17% to 39% of global yearly car sales, and the IEA says demand for larger cars was the second largest contributor to rising global emissions between 2010 and 2018.",
+    "Ride-hailing isn't a clean escape either — Union of Concerned Scientists research found services like Uber emit 69% more climate pollution than the trips they displace, largely due to deadheading.",
+    "Even online shopping's impact remains uncertain, according to researcher Susan Shaheen.",
+    "The realistic path blends personal action — sharing rides, walking, choosing efficient vehicles — with campaigning for structural change."
+  ],
+  "questions": [
+    {
+      "question": "What happened at the schools after five weeks of the walk-to-school program?",
+      "options": [
+        "Walking increased by 23%.",
+        "Car journeys increased by 23%.",
+        "Walking stopped completely.",
+        "Bus use doubled."
+      ],
+      "answer": "Walking increased by 23%."
+    },
+    {
+      "question": "Compared with an average UK gasoline car, how much CO2 does an average US passenger vehicle release per kilometer?",
+      "options": [
+        "About 180g, compared with 650g in the US.",
+        "About 300g, compared with 350g in the US.",
+        "About 650g, compared with 180g in the UK.",
+        "About 60g, compared with 23g in the US."
+      ],
+      "answer": "About 650g, compared with 180g in the UK."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about how transport emissions can realistically be reduced?",
+      "options": [
+        "Personal choices alone can solve the transport-emissions problem if enough people walk or cycle.",
+        "Real progress requires both personal actions and policies that make responsible travel choices easier.",
+        "Ride-hailing is a clean replacement for private cars because it removes most unnecessary driving.",
+        "Larger cars are becoming less important, so structural policy changes are no longer needed."
+      ],
+      "answer": "Real progress requires both personal actions and policies that make responsible travel choices easier."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200317-climate-change-cut-carbon-emissions-from-your-commute"
+}

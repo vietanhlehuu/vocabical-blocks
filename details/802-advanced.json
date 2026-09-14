@@ -1,0 +1,55 @@
+{
+  "title": "The countries building miniature nuclear reactors",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Small modular reactors (SMRs) are drawing investment from governments and companies on several continents, and the fight over whether they can rescue nuclear power is heating up. At a control-room mock-up in Corvallis, Oregon, engineers at Nuscale Power watch screens showing 12 miniature reactors that together would match a conventional plant's output—enough electricity for 540,000 homes. The company has sunk more than $900m into the technology, expects final design approval from the US Nuclear Regulatory Commission by the end of 2020, and plans to break ground on a 720-megawatt project for a utility in Idaho. Russia has floated a 70MW reactor in the Arctic (its construction costs ran four times over estimates), China announced a state-funded floating design in 2016, three Canadian provinces signed a memorandum on SMRs, and the Rolls-Royce Consortium is developing a 440MW unit in Britain, though it says operation is at least a decade away. Proponents argue that cutting CO2 sharply by mid-century requires new nuclear in the mix, especially since conventional plants can top $10bn and routinely overrun budgets. SMRs generally produce 50 to 300MW rather than a traditional 1,000MW; their small cores give off far less heat, and Nuscale's design drops coolant pumps altogether—the core's own heat drives the cooling—so co-founder José Reyes says the reactor shuts down safely and stays cool indefinitely even if all outside power is lost. Building small units at a central factory could open markets in Africa and South America, whose weaker grids might not be able to support large reactors, or replace shuttered coal plants. Skeptics remain unconvinced. Renewables keep getting cheaper: Los Angeles accepted a bid for solar plus storage at 2 cents per kWh, well under Nuscale's 6.5-cent cap. Recent history feeds the doubt—Westinghouse gave up on an SMR in 2014 after a decade, Transatomic Power walked away in 2018, and Babcock & Wilcox folded in 2017 despite $111m from the government. Radioactive waste stays unresolved: no nation has permanent storage, and 70% of America's spent fuel sits in aging cooling pools. Even the Union of Concerned Scientists calls it irresponsible to relax safety rules for any reactor size. Former regulator Peter Bradford thinks low-carbon sources should compete on delivering carbon cuts at the least cost.",
+  "sentences": [
+    "Small modular reactors (SMRs) are drawing investment from governments and companies on several continents, and the fight over whether they can rescue nuclear power is heating up.",
+    "At a control-room mock-up in Corvallis, Oregon, engineers at Nuscale Power watch screens showing 12 miniature reactors that together would match a conventional plant's output—enough electricity for 540,000 homes.",
+    "The company has sunk more than $900m into the technology, expects final design approval from the US Nuclear Regulatory Commission by the end of 2020, and plans to break ground on a 720-megawatt project for a utility in Idaho.",
+    "Russia has floated a 70MW reactor in the Arctic (its construction costs ran four times over estimates), China announced a state-funded floating design in 2016, three Canadian provinces signed a memorandum on SMRs, and the Rolls-Royce Consortium is developing a 440MW unit in Britain, though it says operation is at least a decade away.",
+    "Proponents argue that cutting CO2 sharply by mid-century requires new nuclear in the mix, especially since conventional plants can top $10bn and routinely overrun budgets.",
+    "SMRs generally produce 50 to 300MW rather than a traditional 1,000MW; their small cores give off far less heat, and Nuscale's design drops coolant pumps altogether—the core's own heat drives the cooling—so co-founder José Reyes says the reactor shuts down safely and stays cool indefinitely even if all outside power is lost.",
+    "Building small units at a central factory could open markets in Africa and South America, whose weaker grids might not be able to support large reactors, or replace shuttered coal plants.",
+    "Skeptics remain unconvinced.",
+    "Renewables keep getting cheaper: Los Angeles accepted a bid for solar plus storage at 2 cents per kWh, well under Nuscale's 6.5-cent cap.",
+    "Recent history feeds the doubt—Westinghouse gave up on an SMR in 2014 after a decade, Transatomic Power walked away in 2018, and Babcock & Wilcox folded in 2017 despite $111m from the government.",
+    "Radioactive waste stays unresolved: no nation has permanent storage, and 70% of America's spent fuel sits in aging cooling pools.",
+    "Even the Union of Concerned Scientists calls it irresponsible to relax safety rules for any reactor size.",
+    "Former regulator Peter Bradford thinks low-carbon sources should compete on delivering carbon cuts at the least cost."
+  ],
+  "questions": [
+    {
+      "question": "What does Nuscale hope its first plant will do by 2027?",
+      "options": [
+        "Start running",
+        "Close permanently",
+        "Produce only wind power",
+        "Move to Russia"
+      ],
+      "answer": "Start running"
+    },
+    {
+      "question": "Why do supporters say SMRs can help balance variable wind and solar power?",
+      "options": [
+        "They are easier to turn on and leave running.",
+        "They produce more electricity than every large plant.",
+        "They make wind and sunlight available at all times.",
+        "They eliminate the need for batteries and other energy sources."
+      ],
+      "answer": "They are easier to turn on and leave running."
+    },
+    {
+      "question": "Why could building SMRs in central factories make them suitable for markets in Africa and South America, according to the summary?",
+      "options": [
+        "Those markets have the world's largest nuclear plants.",
+        "Their weaker electricity grids may not support large reactors.",
+        "They have already solved the problem of radioactive waste.",
+        "Their governments require all electricity to come from nuclear power."
+      ],
+      "answer": "Their weaker electricity grids may not support large reactors."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200309-are-small-nuclear-power-plants-safe-and-efficient"
+}

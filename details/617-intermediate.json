@@ -1,0 +1,43 @@
+{
+  "title": "What science says about staying cool in a heatwave",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Heatwaves are one of the deadliest natural hazards, and they often get little attention. In 2019, extreme heat is estimated to have killed about 356,000 people worldwide, though counts vary widely — the World Health Organization recorded 166,000 deaths between 1998 and 2017. Climate change is likely to make heatwaves more frequent and stronger. One analysis found the 2023 \"heat dome\" in the southern US was five times more likely because of it; temperatures passed 119F (48C) and about 110 million Americans were under heat warnings. To stay safe, stay out of the sun between 11am and 3pm, drink plenty of fluids, and eat foods with lots of water, such as watermelon and cucumber. Wear loose clothes — the evidence on color is mixed. Don't open every window; if it is hotter outside than inside, close the curtains instead. Fans generally help up to about 35C (95F), but above that they could make things worse and increase dehydration. For better sleep, keep the room near 19–21C and use a thin sheet rather than nothing at all. Watch for heat exhaustion — feeling faint, sweating a lot, cramps — and get medical help for heatstroke. Older people and those with health conditions face the greatest risk.",
+  "sentences": [
+    "Heatwaves are one of the deadliest natural hazards, and they often get little attention.",
+    "In 2019, extreme heat is estimated to have killed about 356,000 people worldwide, though counts vary widely — the World Health Organization recorded 166,000 deaths between 1998 and 2017.",
+    "Climate change is likely to make heatwaves more frequent and stronger.",
+    "One analysis found the 2023 \"heat dome\" in the southern US was five times more likely because of it; temperatures passed 119F (48C) and about 110 million Americans were under heat warnings.",
+    "To stay safe, stay out of the sun between 11am and 3pm, drink plenty of fluids, and eat foods with lots of water, such as watermelon and cucumber.",
+    "Wear loose clothes — the evidence on color is mixed.",
+    "Don't open every window; if it is hotter outside than inside, close the curtains instead.",
+    "Fans generally help up to about 35C (95F), but above that they could make things worse and increase dehydration.",
+    "For better sleep, keep the room near 19–21C and use a thin sheet rather than nothing at all.",
+    "Watch for heat exhaustion — feeling faint, sweating a lot, cramps — and get medical help for heatstroke.",
+    "Older people and those with health conditions face the greatest risk."
+  ],
+  "questions": [
+    {
+      "question": "When should people stay out of the sun during a heatwave?",
+      "options": [
+        "Between 11am and 3pm",
+        "Between 3pm and 7pm",
+        "Only before 11am",
+        "Only after sunset"
+      ],
+      "answer": "Between 11am and 3pm"
+    },
+    {
+      "question": "Why does the summary advise people not to open every window when the air outside is hotter than the air inside?",
+      "options": [
+        "It can let hot air in and reduce the benefit of the cooler indoor space.",
+        "It prevents fans from working at temperatures below 35C (95F).",
+        "It makes the room too dark for people to sleep.",
+        "It causes people to lose more water through sweating immediately."
+      ],
+      "answer": "It can let hot air in and reduce the benefit of the cooler indoor space."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20220718-the-tips-from-science-for-staying-cool-in-a-heatwave"
+}

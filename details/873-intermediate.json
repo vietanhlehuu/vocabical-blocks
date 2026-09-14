@@ -1,0 +1,44 @@
+{
+  "title": "How to eat your way to a healthy gut",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Scientists have found that gut bacteria — called the microbiome — are linked to mood, mental health, obesity, and heart health. That's why so many people want to \"hack\" their gut with special foods. But researcher Sonia Fonseca, of the Quadram Institute, warns that many studies only show connections, not causes. Kevin Whelan, a professor at King's College London, says there are four main ways to improve gut health. Probiotics, like live yogurt with bifidobacteria and lactobacillus, do increase those bacteria in your gut. However, each person usually has 150-250 types of bacteria, and sick people tend to be closer to 150. Adding a few strains won't boost diversity much. Prebiotics feed certain bacteria but don't increase the number of types either. The better answer is eating a wide variety of foods — not salmon or whole grain bread every single day. Fermented foods like kombucha and kefir look promising; one study found lower levels of cortisol, a stress marker, in people drinking fermented milk products. But those studies often had only about two dozen people, so larger trials are needed. For now, be skeptical of wonder-food headlines, and try something new instead of eating the same routine.",
+  "sentences": [
+    "Scientists have found that gut bacteria — called the microbiome — are linked to mood, mental health, obesity, and heart health.",
+    "That's why so many people want to \"hack\" their gut with special foods.",
+    "But researcher Sonia Fonseca, of the Quadram Institute, warns that many studies only show connections, not causes.",
+    "Kevin Whelan, a professor at King's College London, says there are four main ways to improve gut health.",
+    "Probiotics, like live yogurt with bifidobacteria and lactobacillus, do increase those bacteria in your gut.",
+    "However, each person usually has 150-250 types of bacteria, and sick people tend to be closer to 150.",
+    "Adding a few strains won't boost diversity much.",
+    "Prebiotics feed certain bacteria but don't increase the number of types either.",
+    "The better answer is eating a wide variety of foods — not salmon or whole grain bread every single day.",
+    "Fermented foods like kombucha and kefir look promising; one study found lower levels of cortisol, a stress marker, in people drinking fermented milk products.",
+    "But those studies often had only about two dozen people, so larger trials are needed.",
+    "For now, be skeptical of wonder-food headlines, and try something new instead of eating the same routine."
+  ],
+  "questions": [
+    {
+      "question": "What is probably the best plan for gut health?",
+      "options": [
+        "Eating many different healthy foods",
+        "Eating the same lunch every day",
+        "Taking only probiotic supplements",
+        "Drinking fermented milk at every meal"
+      ],
+      "answer": "Eating many different healthy foods"
+    },
+    {
+      "question": "Why does adding probiotics not increase the diversity of gut bacteria very much?",
+      "options": [
+        "They add only a few bacterial strains to the many types already present",
+        "They remove all the bacteria that are already in the gut",
+        "They feed every type of gut bacteria equally",
+        "They work only when a person eats the same foods every day"
+      ],
+      "answer": "They add only a few bacterial strains to the many types already present"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190205-how-to-eat-your-way-to-a-healthy-gut"
+}

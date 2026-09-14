@@ -1,0 +1,34 @@
+{
+  "title": "Still booting after all these years: The people stuck using ancient Windows computers",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many old Windows computers still do important jobs today. Some ATMs use Windows XP. Microsoft stopped supporting XP in 2014. Those machines keep working anyway because they are stable. In Germany, some trains use systems like Windows 3.11 and MS-DOS. A spokesperson said trains can work for up to 30 years or longer. In San Francisco, workers start the trains every morning. First, they put a floppy disk into a computer. A printing business in San Diego still uses Windows 2000. New software would cost $50,000 to $60,000. One doctor said logging in sometimes took 15 minutes. Experts say companies avoid updating old systems.",
+  "sentences": [
+    "Many old Windows computers still do important jobs today.",
+    "Some ATMs use Windows XP.",
+    "Microsoft stopped supporting XP in 2014.",
+    "Those machines keep working anyway because they are stable.",
+    "In Germany, some trains use systems like Windows 3.11 and MS-DOS.",
+    "A spokesperson said trains can work for up to 30 years or longer.",
+    "In San Francisco, workers start the trains every morning.",
+    "First, they put a floppy disk into a computer.",
+    "A printing business in San Diego still uses Windows 2000.",
+    "New software would cost $50,000 to $60,000.",
+    "One doctor said logging in sometimes took 15 minutes.",
+    "Experts say companies avoid updating old systems."
+  ],
+  "questions": [
+    {
+      "question": "What did Microsoft stop doing in 2014?",
+      "options": [
+        "Supporting Windows XP",
+        "Making floppy disks",
+        "Building ATM machines",
+        "Running trains in Germany"
+      ],
+      "answer": "Supporting Windows XP"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20250516-the-people-stuck-using-ancient-windows-computers"
+}

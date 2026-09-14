@@ -1,0 +1,51 @@
+{
+  "title": "Why don’t we shoot garbage into the Sun?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It’s one of those ideas that sounds almost sensible at first: if we can detect gravitational waves and land a probe on a comet, surely we could fling our garbage into the Sun and be done with it? That was the question Elisabeth Hill sent in via BBC Future’s Facebook page, and it fell to Drs Adam Rutherford and Hannah Fry, hosts of Radio 4’s Curious Cases series, to work out why it doesn’t hold up. The trouble starts with sheer tonnage. The average Briton produces 1.85kg (4lb) of waste a day; Americans produce 2.3kg (5lb). Andrew Pontzen of University College London points out that simply getting the Ariane V rocket into an orbit ready for deeper space costs $200m (£143m), which works out at around $41,000 (£29,000) per kilogram of payload — a hefty price to pay for a few plastic wrappers and a bottle or two. Commercial operators like SpaceX hope to bring launches down toward $90m over the coming decade, and in the far future space elevators might offer another route. But even then, the Sun sits 93 million miles away, and taking the direct route would demand an enormous amount of expensive fuel; unless a mission were planned extremely carefully, Pontzen estimates you’d need roughly 10 times more energy for the trip between Earth and the Sun’s surface than you’d already spent getting into orbit. So the verdict stands: shooting garbage into the Sun is theoretically possible but realistically undesirable. For all our spacefaring ambitions, the humble landfill isn't going anywhere.",
+  "sentences": [
+    "It’s one of those ideas that sounds almost sensible at first: if we can detect gravitational waves and land a probe on a comet, surely we could fling our garbage into the Sun and be done with it?",
+    "That was the question Elisabeth Hill sent in via BBC Future’s Facebook page, and it fell to Drs Adam Rutherford and Hannah Fry, hosts of Radio 4’s Curious Cases series, to work out why it doesn’t hold up.",
+    "The trouble starts with sheer tonnage.",
+    "The average Briton produces 1.85kg (4lb) of waste a day; Americans produce 2.3kg (5lb).",
+    "Andrew Pontzen of University College London points out that simply getting the Ariane V rocket into an orbit ready for deeper space costs $200m (£143m), which works out at around $41,000 (£29,000) per kilogram of payload — a hefty price to pay for a few plastic wrappers and a bottle or two.",
+    "Commercial operators like SpaceX hope to bring launches down toward $90m over the coming decade, and in the far future space elevators might offer another route.",
+    "But even then, the Sun sits 93 million miles away, and taking the direct route would demand an enormous amount of expensive fuel; unless a mission were planned extremely carefully, Pontzen estimates you’d need roughly 10 times more energy for the trip between Earth and the Sun’s surface than you’d already spent getting into orbit.",
+    "So the verdict stands: shooting garbage into the Sun is theoretically possible but realistically undesirable.",
+    "For all our spacefaring ambitions, the humble landfill isn't going anywhere."
+  ],
+  "questions": [
+    {
+      "question": "What is the biggest problem with sending garbage to the Sun?",
+      "options": [
+        "The weight of the garbage",
+        "The garbage would freeze immediately",
+        "The rockets cannot leave the UK",
+        "The Sun is too cold"
+      ],
+      "answer": "The weight of the garbage"
+    },
+    {
+      "question": "Why could reaching the Sun's surface require about ten times more energy than getting into orbit?",
+      "options": [
+        "Because probes cannot travel beyond Earth's orbit",
+        "Because the Sun is very far away and a direct trip would need enormous fuel",
+        "Because US garbage is heavier than UK garbage",
+        "Because Ariane V can carry only 7kg"
+      ],
+      "answer": "Because the Sun is very far away and a direct trip would need enormous fuel"
+    },
+    {
+      "question": "Why do the scientists judge that shooting garbage into the Sun is theoretically possible but realistically undesirable?",
+      "options": [
+        "Because future space elevators have already made launches cheap",
+        "Because garbage cannot survive Earth's atmosphere",
+        "Because even with possible cheaper launches, the huge tonnage, great distance, and enormous energy and fuel needs make it impractical",
+        "Because landfills are no longer allowed on Earth"
+      ],
+      "answer": "Because even with possible cheaper launches, the huge tonnage, great distance, and enormous energy and fuel needs make it impractical"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20160226-why-dont-we-shoot-garbage-into-the-sun"
+}

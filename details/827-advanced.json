@@ -1,0 +1,53 @@
+{
+  "title": "What would happen in an apocalyptic blackout?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When Venezuela's power failed nationwide in March 2019 for five days, the consequences went far beyond dark streets. In a nine-floor hospital in Maracay, doctors watched helplessly as an elderly woman died of a blood clot in her lungs — the ventilator that could have saved her sat several floors below, unreachable because the elevators were dead. Doctors for Health, a group of medics monitoring the crisis, estimated that 26 people died in Venezuelan hospitals over those five days; staff operated by mobile-phone light, wrapped babies in blankets when incubators shut down, and squeezed rubber lungs by hand in shifts to keep patients breathing. Beyond the wards, food spoiled, traffic lights failed, water pumps stopped, and desperate residents searched rivers — even sewers — for water, in a country that holds the world's largest proven oil reserves. The government blames sabotage, but others point to years of underinvestment in the grid. Such events are hardly unique: nearly 40 million people across Argentina, Uruguay and Paraguay lost power in June 2019, lightning knocked out almost a million UK customers in August, and blackouts in India in 2012 cut electricity to more than 600 million people over two days. Experts worry that rising demand from electric cars, intermittent wind and solar power, extreme weather, cyberattacks, and even solar storms could trigger far larger \"black sky\" events — the fragility was clear when two fallen trees in the Swiss Alps cascaded into a total Italian blackout in September 2003. Since grids can't be made failure-proof, says Juliet Mian of the Resilience Shift, the goal is designing systems that recover quickly. Preparation matters: after Kentucky's 2009 ice storms left 114 of its 120 counties in a state of emergency and the last house dark for four and a half weeks, around 35 people there died, eight of them from carbon monoxide poisoning from indoor generators and heaters. The Emergency All-sector Response Transnational Hazard Exercise (Earth Ex) helps organizations and families rehearse their response, and the EIS advises storing two weeks of water — two liters a day per person, plus one liter for pets. In Venezuela itself, hospital deaths fell after staff drew up schedules for manual ventilation and secured fuel for generators — Castro says the planning is keeping people alive.",
+  "sentences": [
+    "When Venezuela's power failed nationwide in March 2019 for five days, the consequences went far beyond dark streets.",
+    "In a nine-floor hospital in Maracay, doctors watched helplessly as an elderly woman died of a blood clot in her lungs — the ventilator that could have saved her sat several floors below, unreachable because the elevators were dead.",
+    "Doctors for Health, a group of medics monitoring the crisis, estimated that 26 people died in Venezuelan hospitals over those five days; staff operated by mobile-phone light, wrapped babies in blankets when incubators shut down, and squeezed rubber lungs by hand in shifts to keep patients breathing.",
+    "Beyond the wards, food spoiled, traffic lights failed, water pumps stopped, and desperate residents searched rivers — even sewers — for water, in a country that holds the world's largest proven oil reserves.",
+    "The government blames sabotage, but others point to years of underinvestment in the grid.",
+    "Such events are hardly unique: nearly 40 million people across Argentina, Uruguay and Paraguay lost power in June 2019, lightning knocked out almost a million UK customers in August, and blackouts in India in 2012 cut electricity to more than 600 million people over two days.",
+    "Experts worry that rising demand from electric cars, intermittent wind and solar power, extreme weather, cyberattacks, and even solar storms could trigger far larger \"black sky\" events — the fragility was clear when two fallen trees in the Swiss Alps cascaded into a total Italian blackout in September 2003.",
+    "Since grids can't be made failure-proof, says Juliet Mian of the Resilience Shift, the goal is designing systems that recover quickly.",
+    "Preparation matters: after Kentucky's 2009 ice storms left 114 of its 120 counties in a state of emergency and the last house dark for four and a half weeks, around 35 people there died, eight of them from carbon monoxide poisoning from indoor generators and heaters.",
+    "The Emergency All-sector Response Transnational Hazard Exercise (Earth Ex) helps organizations and families rehearse their response, and the EIS advises storing two weeks of water — two liters a day per person, plus one liter for pets.",
+    "In Venezuela itself, hospital deaths fell after staff drew up schedules for manual ventilation and secured fuel for generators — Castro says the planning is keeping people alive."
+  ],
+  "questions": [
+    {
+      "question": "What did nurses use to keep babies warm during the blackout?",
+      "options": [
+        "Blankets",
+        "Phone lights",
+        "Rubber lungs",
+        "Elevators"
+      ],
+      "answer": "Blankets"
+    },
+    {
+      "question": "Why did the elderly woman in the Maracay hospital die during the blackout?",
+      "options": [
+        "The hospital had no food for five days.",
+        "The elevators stopped, so doctors could not reach the ventilator below.",
+        "The staff used phone lights for surgery.",
+        "The hospital was closed because of political protests."
+      ],
+      "answer": "The elevators stopped, so doctors could not reach the ventilator below."
+    },
+    {
+      "question": "What conclusion about preparing for blackouts is best supported by the fall in hospital deaths after Venezuelan staff made plans for manual ventilation and secured generator fuel?",
+      "options": [
+        "Preparation can reduce the harm caused by a blackout, even though it cannot make the power grid failure-proof.",
+        "Preparation can prevent every blackout if hospitals have enough generators.",
+        "Preparation matters only outside hospitals, where people need water and food.",
+        "Preparation makes manual ventilation unnecessary during a major blackout."
+      ],
+      "answer": "Preparation can reduce the harm caused by a blackout, even though it cannot make the power grid failure-proof."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191023-what-would-happen-in-an-apocalyptic-blackout"
+}

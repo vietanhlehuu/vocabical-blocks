@@ -1,0 +1,40 @@
+{
+  "title": "How do you bring wildlife back to the city?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many cities are noisy and polluted, but wildlife is quietly moving back in. In central London, one of the UK's rarest birds, the black redstart, has made a home without any help — there are only an estimated 20 to 40 breeding pairs in the country. Moths, butterflies, woodpeckers, and serotine bats are increasing there too. The Wild West End project brings together six of London's largest landowners, who want to create 100 square meters of green space every 100 meters, using green walls, roofs, rock piles, and log piles. Emily Woodason, a landscape architect at Arup, says you don't need to redesign a whole city — small pockets of greenery at regular intervals are enough. In New York, peregrine falcons dive from skyscrapers after nearly going extinct. The pesticide DDT, banned by the EPA in 1972, had wiped out most of them, but scientists with the Peregrine Fund bred the birds and released them into cities, where they thrived. Green spaces can also help prevent flooding and support pollinators like bees and butterflies, whose numbers keep dropping.",
+  "sentences": [
+    "Many cities are noisy and polluted, but wildlife is quietly moving back in.",
+    "In central London, one of the UK's rarest birds, the black redstart, has made a home without any help — there are only an estimated 20 to 40 breeding pairs in the country.",
+    "Moths, butterflies, woodpeckers, and serotine bats are increasing there too.",
+    "The Wild West End project brings together six of London's largest landowners, who want to create 100 square meters of green space every 100 meters, using green walls, roofs, rock piles, and log piles.",
+    "Emily Woodason, a landscape architect at Arup, says you don't need to redesign a whole city — small pockets of greenery at regular intervals are enough.",
+    "In New York, peregrine falcons dive from skyscrapers after nearly going extinct.",
+    "The pesticide DDT, banned by the EPA in 1972, had wiped out most of them, but scientists with the Peregrine Fund bred the birds and released them into cities, where they thrived.",
+    "Green spaces can also help prevent flooding and support pollinators like bees and butterflies, whose numbers keep dropping."
+  ],
+  "questions": [
+    {
+      "question": "What rare bird now lives in central London?",
+      "options": [
+        "The black redstart",
+        "The peregrine falcon",
+        "The monarch butterfly",
+        "The serotine bat"
+      ],
+      "answer": "The black redstart"
+    },
+    {
+      "question": "What helped peregrine falcons return to cities after DDT had severely reduced their numbers?",
+      "options": [
+        "Scientists bred the birds and released them into cities after DDT was banned.",
+        "Green roofs gave every bird a new breeding site.",
+        "The birds moved to cities because the streets became quieter.",
+        "Landowners brought the birds from London to New York."
+      ],
+      "answer": "Scientists bred the birds and released them into cities after DDT was banned."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20190118-how-do-you-bring-wildlife-back-to-the-city"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Hydroelectricity is a hidden source of methane emissions. These people want to solve that",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Hydroelectricity has long carried a green reputation, but the story is messier than it looks. In reservoirs like Tucuruí in northern Brazil, which runs 25 turbines and ranks among the world's five largest power plants, organic matter decomposing on the bottom releases methane that dissolves into the water. Churn it through turbines and, like a shaken bottle of sparkling water, the gas fizzes out. Dams and their reservoirs emit almost one billion tonnes of carbon dioxide equivalent, and methane — more than 80 times as potent as CO2 over a 20-year span — accounts for much of it. Of the 51 billion tonnes of greenhouse gases humanity emits yearly, three billion come from water; reservoirs contribute 22 million tonnes of methane, not far behind rice production and wastewater treatment at 35 million tonnes each. Rather than letting the gas escape, engineers are learning to capture it. At Cranfield University, Louise Parlons Bentata's start-up Bluemethane is developing modular, patent-pending equipment that harvests methane bubbles as they rise, letting gravity rather than pumps do the work. Being tested with United Utilities in north-west England, the technology slots into infrastructure wastewater companies already run, and could serve breweries and pulp makers too. Captured methane becomes biogas for electricity or heating, or feedstock for hydrogen; burning it releases no more CO2 than decomposition would eventually produce anyway. Measurement remains the weak link, says Carole Helfter of the UK Centre for Ecology and Hydrology, who points out that despite driving roughly a third of global warming, methane draws only about 2% of climate financing. She has found exceptionally high concentrations in sewage-fed lakes in Bangalore, India, where one lake sometimes catches fire. Bluemethane, meanwhile, is surveying 20 hydropower reservoirs from Brazil to Cameroon, and with Open Hydro is offering Brazilian operators methane capture as a service tied to carbon credits.",
+  "sentences": [
+    "Hydroelectricity has long carried a green reputation, but the story is messier than it looks.",
+    "In reservoirs like Tucuruí in northern Brazil, which runs 25 turbines and ranks among the world's five largest power plants, organic matter decomposing on the bottom releases methane that dissolves into the water.",
+    "Churn it through turbines and, like a shaken bottle of sparkling water, the gas fizzes out.",
+    "Dams and their reservoirs emit almost one billion tonnes of carbon dioxide equivalent, and methane — more than 80 times as potent as CO2 over a 20-year span — accounts for much of it.",
+    "Of the 51 billion tonnes of greenhouse gases humanity emits yearly, three billion come from water; reservoirs contribute 22 million tonnes of methane, not far behind rice production and wastewater treatment at 35 million tonnes each.",
+    "Rather than letting the gas escape, engineers are learning to capture it.",
+    "At Cranfield University, Louise Parlons Bentata's start-up Bluemethane is developing modular, patent-pending equipment that harvests methane bubbles as they rise, letting gravity rather than pumps do the work.",
+    "Being tested with United Utilities in north-west England, the technology slots into infrastructure wastewater companies already run, and could serve breweries and pulp makers too.",
+    "Captured methane becomes biogas for electricity or heating, or feedstock for hydrogen; burning it releases no more CO2 than decomposition would eventually produce anyway.",
+    "Measurement remains the weak link, says Carole Helfter of the UK Centre for Ecology and Hydrology, who points out that despite driving roughly a third of global warming, methane draws only about 2% of climate financing.",
+    "She has found exceptionally high concentrations in sewage-fed lakes in Bangalore, India, where one lake sometimes catches fire.",
+    "Bluemethane, meanwhile, is surveying 20 hydropower reservoirs from Brazil to Cameroon, and with Open Hydro is offering Brazilian operators methane capture as a service tied to carbon credits."
+  ],
+  "questions": [
+    {
+      "question": "What gas can big dams release into the air?",
+      "options": [
+        "Oxygen",
+        "Methane",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": "Methane"
+    },
+    {
+      "question": "Why does methane escape when water rushes through the turbines?",
+      "options": [
+        "The water becomes warmer and turns the gas into steam",
+        "The pressure drops, so bubbles form and carry the gas out",
+        "The turbines add oxygen that pushes the gas into the air",
+        "The dam releases the gas through special pipes"
+      ],
+      "answer": "The pressure drops, so bubbles form and carry the gas out"
+    },
+    {
+      "question": "Why could Bluemethane's methane-capture technology be useful in industries beyond hydropower reservoirs?",
+      "options": [
+        "It can be fitted into infrastructure already used by wastewater companies and may also serve breweries and pulp makers",
+        "It replaces every turbine with a pump that uses no energy",
+        "It prevents all organic matter from decomposing at the bottom of reservoirs",
+        "It works only in the world's five largest power plants"
+      ],
+      "answer": "It can be fitted into infrastructure already used by wastewater companies and may also serve breweries and pulp makers"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240326-how-hydroelectric-dams-are-a-hidden-source-of-carbon-emissions"
+}

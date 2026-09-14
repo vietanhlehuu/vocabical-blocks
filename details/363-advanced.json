@@ -1,0 +1,53 @@
+{
+  "title": "The UK's rivers are riddled with sewage pollution – new wetlands could help clean them up",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Britain's rivers are in poor shape, and sewage is a bigger culprit than many people assume. Raw sewage spills into England's waters doubled in 2023, reaching 3.6 million hours compared with 1.75 million hours the previous year, yet only 14% of England's rivers achieve \"good ecological status\" — a target originally meant for all rivers by 2015. Mark Lloyd of The Rivers Trust argues that treated effluent, not just storm overflows, may be the larger ecological threat: its final polishing stage is optional and often left out, so it carries phosphates that fertilize algal blooms, driving eutrophication that suffocates aquatic life. Research by Dania Albini and Oxford colleagues in 2023 even suggests sewage might be worse than agriculture for river health. The most striking response has come from volunteers. The Norfolk Rivers Trust built the Frogshall Wetland in 2014 on an old farm site, channeling treated water through three shallow planted ponds; monitoring in 2024 recorded 70-90% removal of phosphate and ammonia, while bird species jumped from 10 to 26 and endangered species from zero to four. Three more wetlands followed, Ingoldisthorpe lifted the River Ingol from \"bad\" to \"moderate\", and Wessex and Yorkshire Water are now building their own. In London, Thames21's Firs Farm Wetlands turns \"poor\" inflow into \"moderate\" phosphate and \"very good\" ammonia scores, and about 70 Bradford volunteers with the Aire Rivers Trust surveyed 660 outfalls last winter under the Outfall Safari method, flagging 22 high-risk and 39 medium-risk discharges. The trust's Riverfly monitoring, which tracks sensitive invertebrate populations, in turn fed a prosecution over a 2018 pollution incident on Bradford Beck. Yet experts caution volunteers shouldn't be \"the police\": aging combined sewers, population growth, paving, and heavier rains all strain the system, and the £4.5bn ($5.7bn) Thames Tideway super sewer plus \"sponge city\" drainage are only partial answers. Lloyd calls river health \"flatlining at a low level\" without coordinated funding and action.",
+  "sentences": [
+    "Britain's rivers are in poor shape, and sewage is a bigger culprit than many people assume.",
+    "Raw sewage spills into England's waters doubled in 2023, reaching 3.6 million hours compared with 1.75 million hours the previous year, yet only 14% of England's rivers achieve \"good ecological status\" — a target originally meant for all rivers by 2015.",
+    "Mark Lloyd of The Rivers Trust argues that treated effluent, not just storm overflows, may be the larger ecological threat: its final polishing stage is optional and often left out, so it carries phosphates that fertilize algal blooms, driving eutrophication that suffocates aquatic life.",
+    "Research by Dania Albini and Oxford colleagues in 2023 even suggests sewage might be worse than agriculture for river health.",
+    "The most striking response has come from volunteers.",
+    "The Norfolk Rivers Trust built the Frogshall Wetland in 2014 on an old farm site, channeling treated water through three shallow planted ponds; monitoring in 2024 recorded 70-90% removal of phosphate and ammonia, while bird species jumped from 10 to 26 and endangered species from zero to four.",
+    "Three more wetlands followed, Ingoldisthorpe lifted the River Ingol from \"bad\" to \"moderate\", and Wessex and Yorkshire Water are now building their own.",
+    "In London, Thames21's Firs Farm Wetlands turns \"poor\" inflow into \"moderate\" phosphate and \"very good\" ammonia scores, and about 70 Bradford volunteers with the Aire Rivers Trust surveyed 660 outfalls last winter under the Outfall Safari method, flagging 22 high-risk and 39 medium-risk discharges.",
+    "The trust's Riverfly monitoring, which tracks sensitive invertebrate populations, in turn fed a prosecution over a 2018 pollution incident on Bradford Beck.",
+    "Yet experts caution volunteers shouldn't be \"the police\": aging combined sewers, population growth, paving, and heavier rains all strain the system, and the £4.5bn ($5.7bn) Thames Tideway super sewer plus \"sponge city\" drainage are only partial answers.",
+    "Lloyd calls river health \"flatlining at a low level\" without coordinated funding and action."
+  ],
+  "questions": [
+    {
+      "question": "How much of the bad chemicals did the wetland remove?",
+      "options": [
+        "10-20% of the bad chemicals",
+        "30-40% of the bad chemicals",
+        "50-60% of the bad chemicals",
+        "70-90% of the bad chemicals"
+      ],
+      "answer": "70-90% of the bad chemicals"
+    },
+    {
+      "question": "Why can legally treated water from sewage plants still harm rivers?",
+      "options": [
+        "It contains phosphates that can feed algal blooms, reducing light and oxygen.",
+        "It contains salt that makes river water too cold for fish.",
+        "It contains plants that cover the river and stop fish from swimming.",
+        "It contains clean water that washes all insects out of the river."
+      ],
+      "answer": "It contains phosphates that can feed algal blooms, reducing light and oxygen."
+    },
+    {
+      "question": "Which statement best captures both the value and the limitation of the wetlands and volunteer projects described in the article?",
+      "options": [
+        "They can improve local water quality and reveal pollution, but they cannot replace coordinated action on the wider sewage system.",
+        "They solve the UK's sewage problem completely, so new infrastructure and government funding are no longer needed.",
+        "They mainly collect data for scientists, while having little effect on water quality or wildlife.",
+        "They work only by stopping all treated water from entering rivers, regardless of the cost or wider pressures."
+      ],
+      "answer": "They can improve local water quality and reveal pollution, but they cannot replace coordinated action on the wider sewage system."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240704-the-wetlands-cleaning-up-the-uks-sewage-pollution"
+}

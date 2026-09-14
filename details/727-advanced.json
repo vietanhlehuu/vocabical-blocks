@@ -1,0 +1,55 @@
+{
+  "title": "The 'star-fiend' who unlocked the Universe",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In 1923, Edwin Hubble peered through the Mount Wilson observatory's telescope at the Andromeda Nebula and realized it was no nebula at all but a spiral galaxy of roughly a trillion stars, churning about 2.5 million light years away — proof that the cosmos stretched far beyond the Milky Way. Yet his discovery rested on work done by someone who never touched a telescope. Henrietta Swan Leavitt joined Harvard College Observatory in 1895, aged 27, as one of its low-paid female \"human computers\", earning 25 cents an hour (about $1,500 a year) while male staff made at least $2,500. Her job was painstaking: comparing photographic glass plates of the same patch of sky to find variable stars, which wax and wane in brightness. She cataloged more than 2,000 of them herself. While working on the Small Magellanic Cloud, she made a key inference: its stars all lay at roughly the same distance from Earth. Charting their cycles, she spotted a pattern — the brighter the star, the longer its period. A few months later, on 3 March 1912, Pickering published her finding of this \"remarkable relation\", which came to be called the period-luminosity relationship. Because these Cepheid variables act as \"standard candles\", revealing their true luminosity, astronomers could finally measure intergalactic distances. Hubble used one to pin down Andromeda's distance, then found 23 more galaxies, some up to 20 million light years off, and in 1929 showed the Universe is expanding. Wendy Freedman of the University of Chicago later used Cepheids measured by the Hubble Space Telescope, launched in 1990, to settle the Universe's age at 13.7 billion years. Leavitt never knew any of this — she died of stomach cancer in 1921, two years before Hubble's discovery. In 2008, astronomers voted to rename her relationship Leavitt's law in her honor.",
+  "sentences": [
+    "In 1923, Edwin Hubble peered through the Mount Wilson observatory's telescope at the Andromeda Nebula and realized it was no nebula at all but a spiral galaxy of roughly a trillion stars, churning about 2.5 million light years away — proof that the cosmos stretched far beyond the Milky Way.",
+    "Yet his discovery rested on work done by someone who never touched a telescope.",
+    "Henrietta Swan Leavitt joined Harvard College Observatory in 1895, aged 27, as one of its low-paid female \"human computers\", earning 25 cents an hour (about $1,500 a year) while male staff made at least $2,500.",
+    "Her job was painstaking: comparing photographic glass plates of the same patch of sky to find variable stars, which wax and wane in brightness.",
+    "She cataloged more than 2,000 of them herself.",
+    "While working on the Small Magellanic Cloud, she made a key inference: its stars all lay at roughly the same distance from Earth.",
+    "Charting their cycles, she spotted a pattern — the brighter the star, the longer its period.",
+    "A few months later, on 3 March 1912, Pickering published her finding of this \"remarkable relation\", which came to be called the period-luminosity relationship.",
+    "Because these Cepheid variables act as \"standard candles\", revealing their true luminosity, astronomers could finally measure intergalactic distances.",
+    "Hubble used one to pin down Andromeda's distance, then found 23 more galaxies, some up to 20 million light years off, and in 1929 showed the Universe is expanding.",
+    "Wendy Freedman of the University of Chicago later used Cepheids measured by the Hubble Space Telescope, launched in 1990, to settle the Universe's age at 13.7 billion years.",
+    "Leavitt never knew any of this — she died of stomach cancer in 1921, two years before Hubble's discovery.",
+    "In 2008, astronomers voted to rename her relationship Leavitt's law in her honor."
+  ],
+  "questions": [
+    {
+      "question": "What is our galaxy called?",
+      "options": [
+        "The Milky Way",
+        "Andromeda",
+        "Mount Wilson",
+        "The Small Magellanic Cloud"
+      ],
+      "answer": "The Milky Way"
+    },
+    {
+      "question": "Why did Edwin Hubble conclude that Andromeda was a separate galaxy rather than part of the Milky Way?",
+      "options": [
+        "It was too far away to belong to the Milky Way.",
+        "It contained no stars that changed in brightness.",
+        "It was closer to Earth than every Milky Way star.",
+        "It was the first object ever seen through a telescope."
+      ],
+      "answer": "It was too far away to belong to the Milky Way."
+    },
+    {
+      "question": "How did Henrietta Swan Leavitt's discovery make it possible for Hubble to measure the distance to Andromeda?",
+      "options": [
+        "It showed that Cepheid variables could serve as standard candles whose true luminosity revealed distance.",
+        "It proved that every galaxy contained exactly one trillion stars.",
+        "It gave Hubble a larger telescope that could see beyond the Milky Way.",
+        "It established that all stars in the Universe were the same distance from Earth."
+      ],
+      "answer": "It showed that Cepheid variables could serve as standard candles whose true luminosity revealed distance."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20210310-the-star-fiend-who-unlocked-the-universe"
+}

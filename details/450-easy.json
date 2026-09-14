@@ -1,0 +1,32 @@
+{
+  "title": "The problem of thinking in straight lines",
+  "introduction": null,
+  "language": "en",
+  "main_content": "We are trained to think in straight lines. This starts at school. Math problems teach us that more money always buys more things. For example, if £5 buys 10 grapefruits, we say £50 buys 100 grapefruits. But the real world does not work this way all the time. Money in a bank can grow much faster than we think. Debt grows fast too, so people save too little and borrow too much. Even ChatGPT makes this mistake. It said nine towels take nine hours to dry instead of three. The world is not linear (in a straight line), but we often do not notice.",
+  "sentences": [
+    "We are trained to think in straight lines.",
+    "This starts at school.",
+    "Math problems teach us that more money always buys more things.",
+    "For example, if £5 buys 10 grapefruits, we say £50 buys 100 grapefruits.",
+    "But the real world does not work this way all the time.",
+    "Money in a bank can grow much faster than we think.",
+    "Debt grows fast too, so people save too little and borrow too much.",
+    "Even ChatGPT makes this mistake.",
+    "It said nine towels take nine hours to dry instead of three.",
+    "The world is not linear (in a straight line), but we often do not notice."
+  ],
+  "questions": [
+    {
+      "question": "In the example, what can £5 buy?",
+      "options": [
+        "10 grapefruits",
+        "50 grapefruits",
+        "100 grapefruits",
+        "3 grapefruits"
+      ],
+      "answer": "10 grapefruits"
+    }
+  ],
+  "level": "easy",
+  "source_url": null
+}

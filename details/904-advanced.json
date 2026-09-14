@@ -1,0 +1,57 @@
+{
+  "title": "Pain bias: The health inequality rarely discussed",
+  "introduction": null,
+  "language": "en",
+  "main_content": "When women show up in pain, they tend to wait longer in emergency departments and are less likely to be given effective painkillers than men. A BBC Future writer learned this firsthand. In 2009, she landed in the ER with chest pain and a heart rate of 220 beats per minute, was told it was a panic attack, handed Xanax, and told to sleep it off. For nine years, doctors kept reframing her episodes as anxiety until a new cardiologist finally listened, got her diagnosed, and operated in March 2018. The pattern is well documented, even if its causes are harder to pin down. One study found women reporting acute abdominal pain are less likely to receive opioid painkillers and wait longer once prescribed; Esther Chen, the study's co-author, says it's difficult to tease out whether this stems from implicit bias or from assumptions that women's pain is gynecological rather than surgical. A 2014 Swedish study found women waited significantly longer and were less often classified as urgent. The stakes can be lethal: in May 2018, a 22-year-old French woman died of multiple organ failure after a five-hour wait, having been told by an operator she would \"definitely die one day, like everyone else.\" There are genuine complications. Women do have lower pain tolerance in studies dating from 1972 to 2003, estrogen alters both pain perception and drug response, and Karen Sibert argues controlling anxiety before reaching for opioids may sometimes be appropriate. Meanwhile, women are more often written off as psychiatric patients, while men get tests to rule out organic disease. And the assumption that women simply complain more rests on \"surprisingly weak\" evidence — a meta-analysis of back pain and headache studies found men and women equally likely to see a doctor. A deeper cause is research itself. Before the NIH created its Office of Research on Women's Health in 1990, US trials focused on men. A 2015 NIH policy now requires grant applicants to consider sex as a biological variable, or justify studying just one, but it may take years to see whether it changes anything.",
+  "sentences": [
+    "When women show up in pain, they tend to wait longer in emergency departments and are less likely to be given effective painkillers than men.",
+    "A BBC Future writer learned this firsthand.",
+    "In 2009, she landed in the ER with chest pain and a heart rate of 220 beats per minute, was told it was a panic attack, handed Xanax, and told to sleep it off.",
+    "For nine years, doctors kept reframing her episodes as anxiety until a new cardiologist finally listened, got her diagnosed, and operated in March 2018.",
+    "The pattern is well documented, even if its causes are harder to pin down.",
+    "One study found women reporting acute abdominal pain are less likely to receive opioid painkillers and wait longer once prescribed; Esther Chen, the study's co-author, says it's difficult to tease out whether this stems from implicit bias or from assumptions that women's pain is gynecological rather than surgical.",
+    "A 2014 Swedish study found women waited significantly longer and were less often classified as urgent.",
+    "The stakes can be lethal: in May 2018, a 22-year-old French woman died of multiple organ failure after a five-hour wait, having been told by an operator she would \"definitely die one day, like everyone else.\"",
+    "There are genuine complications.",
+    "Women do have lower pain tolerance in studies dating from 1972 to 2003, estrogen alters both pain perception and drug response, and Karen Sibert argues controlling anxiety before reaching for opioids may sometimes be appropriate.",
+    "Meanwhile, women are more often written off as psychiatric patients, while men get tests to rule out organic disease.",
+    "And the assumption that women simply complain more rests on \"surprisingly weak\" evidence — a meta-analysis of back pain and headache studies found men and women equally likely to see a doctor.",
+    "A deeper cause is research itself.",
+    "Before the NIH created its Office of Research on Women's Health in 1990, US trials focused on men.",
+    "A 2015 NIH policy now requires grant applicants to consider sex as a biological variable, or justify studying just one, but it may take years to see whether it changes anything."
+  ],
+  "questions": [
+    {
+      "question": "What did doctors first say was causing the writer's chest pain?",
+      "options": [
+        "A panic attack",
+        "A heart infection",
+        "A broken rib",
+        "An allergic reaction"
+      ],
+      "answer": "A panic attack"
+    },
+    {
+      "question": "According to the summary, what pattern did research find in the treatment of women with acute pain?",
+      "options": [
+        "Women were less likely to receive opioids and waited longer for them.",
+        "Women were more likely to receive opioids and waited less time for them.",
+        "Women and men received opioids at the same rate and waited equally long.",
+        "Women were never given painkillers because doctors treated only anxiety."
+      ],
+      "answer": "Women were less likely to receive opioids and waited longer for them."
+    },
+    {
+      "question": "Which explanation best captures the summary's nuanced account of why women's pain may be treated differently from men's?",
+      "options": [
+        "The difference may reflect both clinical factors and gendered assumptions, including implicit bias and the tendency to label women's symptoms as anxiety.",
+        "The difference is fully explained by women complaining more often, a claim strongly confirmed by research.",
+        "The difference occurs because women have no biological differences in pain or drug response, so doctors rely only on personal preference.",
+        "The difference is caused only by a lack of research before 1990 and has already disappeared because of the 2015 NIH policy."
+      ],
+      "answer": "The difference may reflect both clinical factors and gendered assumptions, including implicit bias and the tendency to label women's symptoms as anxiety."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20180518-the-inequality-in-how-women-are-treated-for-pain"
+}

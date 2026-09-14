@@ -1,0 +1,54 @@
+{
+  "title": "Italy's plan to save Venice from sinking",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Venice, spread across roughly 120 islands and laced together by 177 canals and 391 bridges, faces an existential squeeze between subsidence and rising seas. The threat turned vivid in November 2019, when the second-worst flood since record-keeping began nearly a century ago pushed tides to 187cm, put more than 80% of the city under water, and left an estimated €1bn in damage, according to Mayor Luigi Brugnaro — second only to the catastrophic 1966 flood that hit 194cm. The pattern is accelerating: since records started in 1923, water has hit 150cm or higher just ten times, five of them within the last three years. A 2021 report projects a 32cm sea level rise by 2100 even if warming stays below 2C; at 4C, it could reach 180cm. Meanwhile, Venice itself has sunk roughly 15cm over the past century, worsened by historical groundwater extraction, and there's no simple remedy — architect Sally Stone warns that pumping concrete into the timber-pile foundations would likely cause greater damage than doing nothing. The city's main answer is Mose, a coastal cordon of 78 mobile gates that rise when waters reach 110cm. Conceived in 1992, begun in 2003, and first activated only in 2020, it may cost around €8bn against an initial budget near €4.7bn, plus €323,000 every time it's raised. Critics say it's far from complete: Saint Mark's Basilica floods at around 90cm, below the gate trigger. Fabio Carrera cautions that frequent closures could trap sewage and \"doom\" the lagoon, and argues a Dutch-style Delta Project solution — 18 times bigger than Mose and half a century in the building — will eventually be needed. Boat wakes, or moto ondoso, have damaged 60% of Grand Canal buildings; cruise ships have been banned from the historic center since 2021, and Swedish firm Candela is trialing hydrofoil boats that use 80% less energy and leave wakes of around 5cm, though Carrera doubts the boats can hit the speeds they need in Venice's canals. With 5.5 million tourists in 2019 against 55,000 residents, brain drain compounds the strain, though Venice plans to introduce a €5 day-visitor fee in 2023. Da Mosto remains hopeful about the city's survival, and Carrera shares that faith in the world's attachment to the place: \"I don't think the world will let Venice disappear.\"",
+  "sentences": [
+    "Venice, spread across roughly 120 islands and laced together by 177 canals and 391 bridges, faces an existential squeeze between subsidence and rising seas.",
+    "The threat turned vivid in November 2019, when the second-worst flood since record-keeping began nearly a century ago pushed tides to 187cm, put more than 80% of the city under water, and left an estimated €1bn in damage, according to Mayor Luigi Brugnaro — second only to the catastrophic 1966 flood that hit 194cm.",
+    "The pattern is accelerating: since records started in 1923, water has hit 150cm or higher just ten times, five of them within the last three years.",
+    "A 2021 report projects a 32cm sea level rise by 2100 even if warming stays below 2C; at 4C, it could reach 180cm.",
+    "Meanwhile, Venice itself has sunk roughly 15cm over the past century, worsened by historical groundwater extraction, and there's no simple remedy — architect Sally Stone warns that pumping concrete into the timber-pile foundations would likely cause greater damage than doing nothing.",
+    "The city's main answer is Mose, a coastal cordon of 78 mobile gates that rise when waters reach 110cm.",
+    "Conceived in 1992, begun in 2003, and first activated only in 2020, it may cost around €8bn against an initial budget near €4.7bn, plus €323,000 every time it's raised.",
+    "Critics say it's far from complete: Saint Mark's Basilica floods at around 90cm, below the gate trigger.",
+    "Fabio Carrera cautions that frequent closures could trap sewage and \"doom\" the lagoon, and argues a Dutch-style Delta Project solution — 18 times bigger than Mose and half a century in the building — will eventually be needed.",
+    "Boat wakes, or moto ondoso, have damaged 60% of Grand Canal buildings; cruise ships have been banned from the historic center since 2021, and Swedish firm Candela is trialing hydrofoil boats that use 80% less energy and leave wakes of around 5cm, though Carrera doubts the boats can hit the speeds they need in Venice's canals.",
+    "With 5.5 million tourists in 2019 against 55,000 residents, brain drain compounds the strain, though Venice plans to introduce a €5 day-visitor fee in 2023.",
+    "Da Mosto remains hopeful about the city's survival, and Carrera shares that faith in the world's attachment to the place: \"I don't think the world will let Venice disappear.\""
+  ],
+  "questions": [
+    {
+      "question": "What happens when the water gets too high in Venice?",
+      "options": [
+        "The gates rise up.",
+        "The tourists leave the city.",
+        "The city stops sinking.",
+        "The canals become dry."
+      ],
+      "answer": "The gates rise up."
+    },
+    {
+      "question": "Why can Mose not fully protect places such as Saint Mark's Basilica?",
+      "options": [
+        "They flood at water levels below the gates' trigger level.",
+        "They are located on islands outside Venice.",
+        "They are damaged by tourists before the gates rise.",
+        "They cannot be reached by boats during high tides."
+      ],
+      "answer": "They flood at water levels below the gates' trigger level."
+    },
+    {
+      "question": "Which conclusion is best supported by the advanced summary about why Venice's survival may require more than Mose alone?",
+      "options": [
+        "Mose can help with some flooding, but it cannot address every danger facing the city.",
+        "Mose is unnecessary because Venice has stopped sinking.",
+        "Mose will protect every building if it is raised more often.",
+        "Mose is mainly needed to reduce tourism and boat wakes."
+      ],
+      "answer": "Mose can help with some flooding, but it cannot address every danger facing the city."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220927-italys-plan-to-save-venice-from-sinking"
+}

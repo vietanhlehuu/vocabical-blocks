@@ -1,0 +1,39 @@
+{
+  "title": "The factory making spacecraft for new Moon missions",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In Bremen, Germany, workers at Airbus are building a key piece of Nasa's Artemis Moon missions: the European Service Module (ESM), which provides propulsion, electrical power, and life support for astronauts. Right now three ESMs sit in the company's cleanrooms in different stages of completion. ESM-3 is the star — it will bring the next humans to the surface of the Moon, including the first woman and first person of color to land there. Each module contains about 22,000 parts, measures 4m wide and high, takes 16 months to build, and weighs around 13 metric tons at launch. The first ESM already flew: on 16 November 2022 it pushed an uncrewed Orion capsule around the Moon on a 25-day mission. Airbus is contracted for six modules; the second has already been delivered to Kennedy Space Center for testing, and ESM-3 goes to Nasa in October, ahead of a planned launch in 2025. Engineers who have worked on the program for five or even ten years say the successful first flight gave them a new sense of energy.",
+  "sentences": [
+    "In Bremen, Germany, workers at Airbus are building a key piece of Nasa's Artemis Moon missions: the European Service Module (ESM), which provides propulsion, electrical power, and life support for astronauts.",
+    "Right now three ESMs sit in the company's cleanrooms in different stages of completion.",
+    "ESM-3 is the star — it will bring the next humans to the surface of the Moon, including the first woman and first person of color to land there.",
+    "Each module contains about 22,000 parts, measures 4m wide and high, takes 16 months to build, and weighs around 13 metric tons at launch.",
+    "The first ESM already flew: on 16 November 2022 it pushed an uncrewed Orion capsule around the Moon on a 25-day mission.",
+    "Airbus is contracted for six modules; the second has already been delivered to Kennedy Space Center for testing, and ESM-3 goes to Nasa in October, ahead of a planned launch in 2025.",
+    "Engineers who have worked on the program for five or even ten years say the successful first flight gave them a new sense of energy."
+  ],
+  "questions": [
+    {
+      "question": "What do the European Service Modules give the spacecraft?",
+      "options": [
+        "Power for the spacecraft",
+        "A place to build the spacecraft",
+        "A route to Mars",
+        "A way to measure the Moon"
+      ],
+      "answer": "Power for the spacecraft"
+    },
+    {
+      "question": "Why is ESM-3 especially important in the Artemis Moon program?",
+      "options": [
+        "It was the first module to fly around the Moon.",
+        "It will carry the next humans to the Moon's surface.",
+        "It is the only module being built by Airbus.",
+        "It will test an uncrewed capsule for 25 days."
+      ],
+      "answer": "It will carry the next humans to the Moon's surface."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20230314-the-factory-making-spacecraft-for-new-moon-missions"
+}

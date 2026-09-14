@@ -1,0 +1,43 @@
+{
+  "title": "Our skin is teeming with microbes. We should learn to love them",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Billions of bacteria, fungi, and viruses live on your skin. A single square centimeter can hold between 10,000 and one million bacteria, and the skin microbiome is second only to the gut in bacterial diversity. Different species prefer different spots: Cutibacterium thrives on the oily forehead, while Staphylococcus and Corynebacterium favor warm armpits. These microbes are useful. They crowd out harmful pathogens, produce chemicals that kill bad bacteria, and may help train the immune system during childhood. Some species even help skin hold moisture. But problems appear when the balance breaks. Skin dysbiosis has been linked to eczema, acne, rosacea, and psoriasis, though scientists are not sure whether the microbes cause these diseases or change because of them. Skin aging also brings more harmful bacteria. Chronic, non-healing wounds affect one in four diabetics and one in 20 people over 65, and researchers hope skin bacteria could predict who is at risk. Scientists are now exploring treatments like probiotics and even bacteriophages, viruses that attack specific bad bacteria.",
+  "sentences": [
+    "Billions of bacteria, fungi, and viruses live on your skin.",
+    "A single square centimeter can hold between 10,000 and one million bacteria, and the skin microbiome is second only to the gut in bacterial diversity.",
+    "Different species prefer different spots: Cutibacterium thrives on the oily forehead, while Staphylococcus and Corynebacterium favor warm armpits.",
+    "These microbes are useful.",
+    "They crowd out harmful pathogens, produce chemicals that kill bad bacteria, and may help train the immune system during childhood.",
+    "Some species even help skin hold moisture.",
+    "But problems appear when the balance breaks.",
+    "Skin dysbiosis has been linked to eczema, acne, rosacea, and psoriasis, though scientists are not sure whether the microbes cause these diseases or change because of them.",
+    "Skin aging also brings more harmful bacteria.",
+    "Chronic, non-healing wounds affect one in four diabetics and one in 20 people over 65, and researchers hope skin bacteria could predict who is at risk.",
+    "Scientists are now exploring treatments like probiotics and even bacteriophages, viruses that attack specific bad bacteria."
+  ],
+  "questions": [
+    {
+      "question": "What can helpful bacteria on the skin do?",
+      "options": [
+        "Fight bad germs",
+        "Cause all skin diseases",
+        "Make wounds heal slowly",
+        "Remove the immune system"
+      ],
+      "answer": "Fight bad germs"
+    },
+    {
+      "question": "Why are scientists unsure whether skin dysbiosis causes diseases such as eczema and acne?",
+      "options": [
+        "The diseases occur only in old people.",
+        "They cannot tell whether microbes cause the diseases or change because of them.",
+        "The skin has no bacteria during childhood.",
+        "Every skin microbe produces chemicals that damage the immune system."
+      ],
+      "answer": "They cannot tell whether microbes cause the diseases or change because of them."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20240813-the-surprising-benefits-of-the-microbes-that-live-on-your-skin"
+}

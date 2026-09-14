@@ -1,0 +1,55 @@
+{
+  "title": "Why the US military is listening to shrimp",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Whale skeletons stand guard around the coastline of Fuerteventura in the Canary Islands, a stark reminder that sonar from ships and submarines is thought to be one of the contributing factors to whale strandings, confusing the animals' own sonar until they beach themselves. Lori Adornato, a project manager at the US military research agency Darpa, thinks there could be a quieter way. Her Persistent Aquatic Living Sensors (Pals) project eavesdrops on marine life rather than treating natural sound as interference to be removed. Current air-dropped sonar buoys work for only a few hours over a small area because of limited battery life; Pals could cover wide regions for months, relying on reef species that stay put as sentinels. At Florida Atlantic University, Laurent Cherubin's Grouper Guard team has set machine-learning algorithms trained on a catalog of thousands of recordings to distinguish the alert booms of goliath groupers—fish weighing up to 300kg (660lb), audible from 800m (2,640ft) away—from courtship calls and sounds whose purpose remains a mystery. Raytheon takes a more traditional tack, but with a twist: scientist Alison Laferriere detects the echoes created when pistol shrimp snaps reflect off passing vehicles. Snapping shrimp, arguably the loudest creatures on Earth, close their pincers so fast they create a vacuum bubble that collapses into a burst of plasma measuring thousands of degrees, and a shrimp bed emits a steady roar compared to bacon frying. Separating target echoes from stationary backgrounds requires smart algorithms, since the sound source's location is unknown. Northrop Grumman is building another shrimp-based system, and a Navy team studies how intruders disturb general reef sounds. Sidharth Kaushal of the UK defense thinktank RUSI calls Darpa's approach \"a truly major breakthrough – if achieved,\" but he doubts it will work out, because Cold War efforts by both the Soviets and the Americans to exploit bioluminescent plankton came to nothing—they had no way of differentiating false positives, such as a passing whale, from the real thing. How well Pals can tell a submarine from a shark remains to be seen, though Adornato envisions a reliable tripwire warning to guide conventional hunters. After its feasibility phase and controlled tests this summer, field testing is hoped for in 2023, with technology transferred initially to the US Navy. The same low-impact sensors could help scientists track underwater human activities, from off-shore windfarms to oil drilling and seabed mining.",
+  "sentences": [
+    "Whale skeletons stand guard around the coastline of Fuerteventura in the Canary Islands, a stark reminder that sonar from ships and submarines is thought to be one of the contributing factors to whale strandings, confusing the animals' own sonar until they beach themselves.",
+    "Lori Adornato, a project manager at the US military research agency Darpa, thinks there could be a quieter way.",
+    "Her Persistent Aquatic Living Sensors (Pals) project eavesdrops on marine life rather than treating natural sound as interference to be removed.",
+    "Current air-dropped sonar buoys work for only a few hours over a small area because of limited battery life; Pals could cover wide regions for months, relying on reef species that stay put as sentinels.",
+    "At Florida Atlantic University, Laurent Cherubin's Grouper Guard team has set machine-learning algorithms trained on a catalog of thousands of recordings to distinguish the alert booms of goliath groupers—fish weighing up to 300kg (660lb), audible from 800m (2,640ft) away—from courtship calls and sounds whose purpose remains a mystery.",
+    "Raytheon takes a more traditional tack, but with a twist: scientist Alison Laferriere detects the echoes created when pistol shrimp snaps reflect off passing vehicles.",
+    "Snapping shrimp, arguably the loudest creatures on Earth, close their pincers so fast they create a vacuum bubble that collapses into a burst of plasma measuring thousands of degrees, and a shrimp bed emits a steady roar compared to bacon frying.",
+    "Separating target echoes from stationary backgrounds requires smart algorithms, since the sound source's location is unknown.",
+    "Northrop Grumman is building another shrimp-based system, and a Navy team studies how intruders disturb general reef sounds.",
+    "Sidharth Kaushal of the UK defense thinktank RUSI calls Darpa's approach \"a truly major breakthrough – if achieved,\" but he doubts it will work out, because Cold War efforts by both the Soviets and the Americans to exploit bioluminescent plankton came to nothing—they had no way of differentiating false positives, such as a passing whale, from the real thing.",
+    "How well Pals can tell a submarine from a shark remains to be seen, though Adornato envisions a reliable tripwire warning to guide conventional hunters.",
+    "After its feasibility phase and controlled tests this summer, field testing is hoped for in 2023, with technology transferred initially to the US Navy.",
+    "The same low-impact sensors could help scientists track underwater human activities, from off-shore windfarms to oil drilling and seabed mining."
+  ],
+  "questions": [
+    {
+      "question": "What does the Pals project listen to instead of using sonar?",
+      "options": [
+        "Sea animals",
+        "Underwater radio signals",
+        "Sounds from ships",
+        "Weather reports"
+      ],
+      "answer": "Sea animals"
+    },
+    {
+      "question": "Why does the grouper research team use machine-learning algorithms to study the fish's calls?",
+      "options": [
+        "To separate alert calls from courtship sounds",
+        "To make the fish produce louder calls",
+        "To measure the weight of each fish",
+        "To teach the fish to avoid ships"
+      ],
+      "answer": "To separate alert calls from courtship sounds"
+    },
+    {
+      "question": "Which potential advantage of Pals over current air-dropped sonar buoys is explicitly supported by the article?",
+      "options": [
+        "It could monitor wide regions for months using reef species that stay in place",
+        "It could detect every submarine with no false alarms",
+        "It could operate without any machine-learning algorithms",
+        "It could replace all conventional naval hunters immediately"
+      ],
+      "answer": "It could monitor wide regions for months using reef species that stay in place"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220616-the-new-sonar-built-from-sealife-noises"
+}

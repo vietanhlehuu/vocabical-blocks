@@ -1,0 +1,45 @@
+{
+  "title": "The invisible dangers of travelling through time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Doctor Who loves stories where time travelers mess up the past, like when River Song refuses to shoot the Doctor and time itself falls apart. Real physicists say that kind of paradox actually couldn't happen. \"If your theory creates a paradox, that means your theory cannot be correct,\" says Barak Shoshany of Brock University in Canada. So why does time move in only one direction? Space lets us move freely in any direction, but time doesn't. Quantum experiments suggest that, on tiny scales, processes can run backward. Many physicists follow an idea from Ludwig Boltzmann: reversing big changes isn't impossible, just so unlikely you'd never see it, even after trillions of years. Philosopher Emily Adlam adds another reason: events connected in loops would create logical contradictions, so the Universe may simply forbid them. Two famous paradoxes come up here. In a bootstrap paradox, something causes itself, like a traveler giving his younger self the plans for the very time machine he arrived in. Worse is the grandfather paradox: if you killed your grandfather while he was still a child, you couldn't be born. Proposed answers include Stephen Hawking's 1992 chronology protection conjecture (time travel to the past is just impossible) and Igor Novikov's self-consistency principle from 1990 (you can go back, but you can't change anything). Shoshany favors parallel timelines instead, which he and colleagues modeled in a 2020 study and again this year.",
+  "sentences": [
+    "Doctor Who loves stories where time travelers mess up the past, like when River Song refuses to shoot the Doctor and time itself falls apart.",
+    "Real physicists say that kind of paradox actually couldn't happen.",
+    "\"If your theory creates a paradox, that means your theory cannot be correct,\" says Barak Shoshany of Brock University in Canada.",
+    "So why does time move in only one direction?",
+    "Space lets us move freely in any direction, but time doesn't.",
+    "Quantum experiments suggest that, on tiny scales, processes can run backward.",
+    "Many physicists follow an idea from Ludwig Boltzmann: reversing big changes isn't impossible, just so unlikely you'd never see it, even after trillions of years.",
+    "Philosopher Emily Adlam adds another reason: events connected in loops would create logical contradictions, so the Universe may simply forbid them.",
+    "Two famous paradoxes come up here.",
+    "In a bootstrap paradox, something causes itself, like a traveler giving his younger self the plans for the very time machine he arrived in.",
+    "Worse is the grandfather paradox: if you killed your grandfather while he was still a child, you couldn't be born.",
+    "Proposed answers include Stephen Hawking's 1992 chronology protection conjecture (time travel to the past is just impossible) and Igor Novikov's self-consistency principle from 1990 (you can go back, but you can't change anything).",
+    "Shoshany favors parallel timelines instead, which he and colleagues modeled in a 2020 study and again this year."
+  ],
+  "questions": [
+    {
+      "question": "What did Stephen Hawking say in 1992?",
+      "options": [
+        "Trips to the past may be impossible",
+        "Trips to the future may be impossible",
+        "Time travelers can change the past without limits",
+        "Broken cups can fly back together by themselves"
+      ],
+      "answer": "Trips to the past may be impossible"
+    },
+    {
+      "question": "Why does philosopher Emily Adlam think the Universe may forbid events connected in time loops?",
+      "options": [
+        "They would create logical contradictions",
+        "They would make space unable to move freely",
+        "They would make tiny quantum processes impossible",
+        "They would cause every broken object to repair itself"
+      ],
+      "answer": "They would create logical contradictions"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20231113-the-invisible-dangers-of-travelling-through-time"
+}

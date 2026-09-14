@@ -1,0 +1,51 @@
+{
+  "title": "Why do we think cats are unfriendly?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Cats hold a curious distinction: they are the only asocial animal humans have successfully domesticated, and their reputation for aloofness may say more about us than about them. The numbers suggest no hard feelings on our side — the UK alone may have as many as 10 million domestic cats, and a 2012 study found roughly 25% of households kept at least one. The roots of the mismatch go back roughly 10,000 years to Neolithic villages in the Middle East, where cats largely domesticated themselves, hunting vermin without depending on people for food. Their ancestor, the African wildcat Felis lybica, is solitary, so unlike dogs — which co-evolved with us — cats retain much of their wild independence. Dogs gained another advantage: Portsmouth University researchers found dogs developed a muscle that raises the inner eyebrow, mimicking infants and triggering our urge to nurture. Cats lack it, so their stares can read as cold, though a slow blink actually signals affection, and rubbing against an owner creates a \"common scent\" marking affiliation rather than territory. Kristyn Vitale's Oregon State University study showed that secure cats greeted returning owners and resumed exploring, mirroring dogs' \"secure attachment.\" Karen Hiestand, a vet with International Cat Care, argues that humans wrongly expect cats to behave like dogs; even she felt \"like an absolute idiot\" at a 2007 conference covering basics such as keeping a cat's water and food in separate places. Her bottom line: give cats the right setup and let them relax, and the social bonds will follow.",
+  "sentences": [
+    "Cats hold a curious distinction: they are the only asocial animal humans have successfully domesticated, and their reputation for aloofness may say more about us than about them.",
+    "The numbers suggest no hard feelings on our side — the UK alone may have as many as 10 million domestic cats, and a 2012 study found roughly 25% of households kept at least one.",
+    "The roots of the mismatch go back roughly 10,000 years to Neolithic villages in the Middle East, where cats largely domesticated themselves, hunting vermin without depending on people for food.",
+    "Their ancestor, the African wildcat Felis lybica, is solitary, so unlike dogs — which co-evolved with us — cats retain much of their wild independence.",
+    "Dogs gained another advantage: Portsmouth University researchers found dogs developed a muscle that raises the inner eyebrow, mimicking infants and triggering our urge to nurture.",
+    "Cats lack it, so their stares can read as cold, though a slow blink actually signals affection, and rubbing against an owner creates a \"common scent\" marking affiliation rather than territory.",
+    "Kristyn Vitale's Oregon State University study showed that secure cats greeted returning owners and resumed exploring, mirroring dogs' \"secure attachment.\"",
+    "Karen Hiestand, a vet with International Cat Care, argues that humans wrongly expect cats to behave like dogs; even she felt \"like an absolute idiot\" at a 2007 conference covering basics such as keeping a cat's water and food in separate places.",
+    "Her bottom line: give cats the right setup and let them relax, and the social bonds will follow."
+  ],
+  "questions": [
+    {
+      "question": "What does a slow blink from a cat mean?",
+      "options": [
+        "It feels friendly.",
+        "It is hungry.",
+        "It wants to go for a walk.",
+        "It is angry."
+      ],
+      "answer": "It feels friendly."
+    },
+    {
+      "question": "Why do cats often seem distant and selfish compared with dogs?",
+      "options": [
+        "They came from a solitary ancestor and did not develop strong social instincts.",
+        "They cannot recognise the people who feed them.",
+        "They were trained to avoid humans in domestic homes.",
+        "They spend most of their time competing with dogs."
+      ],
+      "answer": "They came from a solitary ancestor and did not develop strong social instincts."
+    },
+    {
+      "question": "What does the article imply about cats' reputation for aloofness and their ability to bond with people?",
+      "options": [
+        "Their reputation largely reflects human expectations that cats should behave like dogs, while the right conditions can still help them form social bonds.",
+        "Their reputation is accurate because cats can form bonds only when people provide food and never approach them.",
+        "Their reputation comes mainly from cats refusing domestication, so they cannot develop secure attachments to owners.",
+        "Their reputation is caused by their territorial scent-marking, which prevents them from showing affection to people."
+      ],
+      "answer": "Their reputation largely reflects human expectations that cats should behave like dogs, while the right conditions can still help them form social bonds."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20191024-why-do-we-think-cats-are-unfriendly"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "How a silence solved the weird maths inside black holes",
+  "introduction": null,
+  "language": "en",
+  "main_content": "On a September day in 1964, the physicist Roger Penrose was walking near his office at Birkbeck College in London with his old friend, the cosmologist Ivor Robinson. As they crossed the street, their conversation paused. During those few silent seconds, Penrose's mind traveled 2.5 billion light years to a distant quasar — a strange object that seemed far too bright and energetic for its size. Astronomers wondered if quasars might be galaxies collapsing into singularities — points of infinite density — inside objects called black holes, from which not even light can escape. Most scientists doubted this could happen; a famous 1963 paper by a Russian team said collapsing stars would bounce back out before reaching that point. In the silence, Penrose realized the Russians were wrong. The collapse would continue, and singularities were actually unavoidable. He wrote up his idea quickly, and it appeared in Physical Review Letters on 18 January 1965 — only four months after the walk. The paper was heavily debated until errors were found in the Russians' calculations. Penrose's theorem changed cosmology, and Stephen Hawking later built on it. In 2020, 56 years after the street crossing, Penrose won the Nobel Prize in Physics.",
+  "sentences": [
+    "On a September day in 1964, the physicist Roger Penrose was walking near his office at Birkbeck College in London with his old friend, the cosmologist Ivor Robinson.",
+    "As they crossed the street, their conversation paused.",
+    "During those few silent seconds, Penrose's mind traveled 2.5 billion light years to a distant quasar — a strange object that seemed far too bright and energetic for its size.",
+    "Astronomers wondered if quasars might be galaxies collapsing into singularities — points of infinite density — inside objects called black holes, from which not even light can escape.",
+    "Most scientists doubted this could happen; a famous 1963 paper by a Russian team said collapsing stars would bounce back out before reaching that point.",
+    "In the silence, Penrose realized the Russians were wrong.",
+    "The collapse would continue, and singularities were actually unavoidable.",
+    "He wrote up his idea quickly, and it appeared in Physical Review Letters on 18 January 1965 — only four months after the walk.",
+    "The paper was heavily debated until errors were found in the Russians' calculations.",
+    "Penrose's theorem changed cosmology, and Stephen Hawking later built on it.",
+    "In 2020, 56 years after the street crossing, Penrose won the Nobel Prize in Physics."
+  ],
+  "questions": [
+    {
+      "question": "What happened to the center of the falling galaxy?",
+      "options": [
+        "It became so dense that even light could not escape.",
+        "It stopped shrinking when it began to spin faster.",
+        "It turned into a bright star that sent out more light.",
+        "It moved away from the rest of the galaxy."
+      ],
+      "answer": "It became so dense that even light could not escape."
+    },
+    {
+      "question": "Why did Penrose reject the Russian team's conclusion about collapsing stars?",
+      "options": [
+        "Their calculations contained errors, and the collapse would continue to a singularity.",
+        "Their observations showed that quasars were much closer than scientists thought.",
+        "Their paper proved that black holes could not form inside collapsing galaxies.",
+        "Their calculations showed that a collapsing star would become a normal bright star."
+      ],
+      "answer": "Their calculations contained errors, and the collapse would continue to a singularity."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201008-the-weird-mathematics-that-explains-black-holes-exist"
+}

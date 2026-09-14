@@ -1,0 +1,45 @@
+{
+  "title": "What would the world do without GPS?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Satellite navigation, better known as GPS, does far more than guide our phones and cars. Emergency services use it to find people in trouble, port cranes need it to move containers, and supermarkets depend on it for just-in-time deliveries. GPS also provides exact time: its 30 satellites carry atomic clocks accurate to within 100 billionths of a second, and banks and mobile networks rely on that timing. So a failure would be expensive. The London School of Economics estimated that five days without satellite navigation would cost the UK alone more than £5.1bn ($6.5bn), while the US economy could lose an estimated $1bn (£760m) a day — up to $1.5bn (£1.1bn) a day during planting season. Outages happen surprisingly often, through military jamming, signal tests, and technical problems. Criminals buy cheap jammers online to foil car trackers. Possible backups exist. eLoran, a ground-based system with powerful transmitters, could be as accurate as GPS and reach inside buildings and tunnels, but someone would have to fund it. Draper Laboratory's Skymark tracks satellites and stars with a small automated telescope and claims 15m (49ft) accuracy. Inertial navigation already keeps your position updated in tunnels, though it drifts over time; quantum sensors may fix this someday. The UK's National Timing Centre program will provide backup timing from atomic clocks when it becomes operational in 2025. Experts warn progress is slow, even as self-driving cars and delivery drones make us more dependent on GPS.",
+  "sentences": [
+    "Satellite navigation, better known as GPS, does far more than guide our phones and cars.",
+    "Emergency services use it to find people in trouble, port cranes need it to move containers, and supermarkets depend on it for just-in-time deliveries.",
+    "GPS also provides exact time: its 30 satellites carry atomic clocks accurate to within 100 billionths of a second, and banks and mobile networks rely on that timing.",
+    "So a failure would be expensive.",
+    "The London School of Economics estimated that five days without satellite navigation would cost the UK alone more than £5.1bn ($6.5bn), while the US economy could lose an estimated $1bn (£760m) a day — up to $1.5bn (£1.1bn) a day during planting season.",
+    "Outages happen surprisingly often, through military jamming, signal tests, and technical problems.",
+    "Criminals buy cheap jammers online to foil car trackers.",
+    "Possible backups exist.",
+    "eLoran, a ground-based system with powerful transmitters, could be as accurate as GPS and reach inside buildings and tunnels, but someone would have to fund it.",
+    "Draper Laboratory's Skymark tracks satellites and stars with a small automated telescope and claims 15m (49ft) accuracy.",
+    "Inertial navigation already keeps your position updated in tunnels, though it drifts over time; quantum sensors may fix this someday.",
+    "The UK's National Timing Centre program will provide backup timing from atomic clocks when it becomes operational in 2025.",
+    "Experts warn progress is slow, even as self-driving cars and delivery drones make us more dependent on GPS."
+  ],
+  "questions": [
+    {
+      "question": "What can block GPS signals?",
+      "options": [
+        "Wars, space storms, and small jammers",
+        "Only heavy rain",
+        "Faster phone networks",
+        "Atomic clocks in banks"
+      ],
+      "answer": "Wars, space storms, and small jammers"
+    },
+    {
+      "question": "What does the summary say about the cost of a GPS failure for the US during the planting season?",
+      "options": [
+        "The US economy could lose up to $1.5bn a day then.",
+        "GPS satellites carry more atomic clocks then.",
+        "Banks stop using GPS timing during that season.",
+        "Criminals use all their cheap jammers then."
+      ],
+      "answer": "The US economy could lose up to $1.5bn a day then."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20201002-would-the-world-cope-without-gps-satellite-navigation"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "The pollution causing harmful algal blooms",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Green algae are growing fast in lakes and rivers. Fertilizer from farms washes into the water. Dirty water from cities washes in too. The algae can make poison. The poison makes people and animals sick. People can get rashes (red, itchy skin) and fevers. Their liver (an organ inside the body) can get hurt. In 2014, the city of Toledo, Ohio had a problem. Almost 500,000 people could not drink their tap water for three days. In 2019, a bloom in Norway killed millions of salmon. Scientists say warmer weather makes the blooms worse. Using less fertilizer on lawns can help. Planting trees near rivers can help too.",
+  "sentences": [
+    "Green algae are growing fast in lakes and rivers.",
+    "Fertilizer from farms washes into the water.",
+    "Dirty water from cities washes in too.",
+    "The algae can make poison.",
+    "The poison makes people and animals sick.",
+    "People can get rashes (red, itchy skin) and fevers.",
+    "Their liver (an organ inside the body) can get hurt.",
+    "In 2014, the city of Toledo, Ohio had a problem.",
+    "Almost 500,000 people could not drink their tap water for three days.",
+    "In 2019, a bloom in Norway killed millions of salmon.",
+    "Scientists say warmer weather makes the blooms worse.",
+    "Using less fertilizer on lawns can help.",
+    "Planting trees near rivers can help too."
+  ],
+  "questions": [
+    {
+      "question": "What happened to Toledo's tap water in 2014?",
+      "options": [
+        "Almost 500,000 people could not drink it for three days.",
+        "The city had no water for three weeks.",
+        "Scientists found that the water was safe to drink.",
+        "Millions of salmon died in the city."
+      ],
+      "answer": "Almost 500,000 people could not drink it for three days."
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20230110-the-pollution-causing-harmful-algal-blooms"
+}

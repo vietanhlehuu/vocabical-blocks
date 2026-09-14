@@ -1,0 +1,56 @@
+{
+  "title": "How China’s buses shaped the world’s EV revolution",
+  "introduction": null,
+  "language": "en",
+  "main_content": "China's electric bus boom began less as an environmental gesture than as an industrial strategy. After joining the World Trade Organization in 2001, Beijing faced automakers in Europe, the US and Japan that had spent decades perfecting combustion engines — so it chose a new track: vehicles without conventional engines at all. Buses were the ideal spearhead. Their fixed routes let them recharge at depots, and their typical daily mileage of 200km (120 miles) matched what batteries could realistically deliver. The 2009 \"Ten Cities and Thousand Vehicles\" program subsidized public-sector purchases; by the end of 2012 it had reached 25 cities with 27,432 new energy vehicles, missing its original 30,000 target but building manufacturer confidence. Air pollution then became a second driver: a 2013 central government plan tied EV rollout to public health and indirectly to local officials' political performance, since air-quality targets soon flowed down to provinces. Purchase subsidies for individual consumers, discounted electricity tariffs for operators, and battery rental schemes — crucial because batteries account for 40-50% of an e-bus's cost — fueled explosive growth, with pilot cities jumping from 25 to 88 by the end of 2015. There were stumbles, including a 2016 subsidy fraud scandal that pushed Beijing to tie payments to mileage of 30,000km (19,000 miles). Still, by 2017 Shenzhen had fully electrified its bus fleet, and a 2021 study found the move significantly cut greenhouse gases and pollution. New energy vehicle sales grew from 2,300 in 2009 to 6.9 million in 2022, and China built the world's largest charging network — 1.8 million public stations, two-thirds of the global total. Challenges remain: double-deckers are hard to electrify, harsh northern winters can lengthen charging times and shorten battery range, and manufacturing plus coal-heavy power (58.4% of China's mix, per the China Electricity Council) keep e-buses from being truly green. Globally, though, China is in a league of its own: by 2018 it held roughly 421,000 of the world's 425,000 electric buses, while Europe had about 2,250 and the US around 300. Latin American cities like Santiago are buying from Chinese makers — Foton Motor's 1,022-bus order was its biggest overseas deal — while Europe and the US push their own production amid an EU anti-subsidy investigation. ITDP estimates meeting the Paris Agreement would require some 10 million more buses through 2030, all electric.",
+  "sentences": [
+    "China's electric bus boom began less as an environmental gesture than as an industrial strategy.",
+    "After joining the World Trade Organization in 2001, Beijing faced automakers in Europe, the US and Japan that had spent decades perfecting combustion engines — so it chose a new track: vehicles without conventional engines at all.",
+    "Buses were the ideal spearhead.",
+    "Their fixed routes let them recharge at depots, and their typical daily mileage of 200km (120 miles) matched what batteries could realistically deliver.",
+    "The 2009 \"Ten Cities and Thousand Vehicles\" program subsidized public-sector purchases; by the end of 2012 it had reached 25 cities with 27,432 new energy vehicles, missing its original 30,000 target but building manufacturer confidence.",
+    "Air pollution then became a second driver: a 2013 central government plan tied EV rollout to public health and indirectly to local officials' political performance, since air-quality targets soon flowed down to provinces.",
+    "Purchase subsidies for individual consumers, discounted electricity tariffs for operators, and battery rental schemes — crucial because batteries account for 40-50% of an e-bus's cost — fueled explosive growth, with pilot cities jumping from 25 to 88 by the end of 2015.",
+    "There were stumbles, including a 2016 subsidy fraud scandal that pushed Beijing to tie payments to mileage of 30,000km (19,000 miles).",
+    "Still, by 2017 Shenzhen had fully electrified its bus fleet, and a 2021 study found the move significantly cut greenhouse gases and pollution.",
+    "New energy vehicle sales grew from 2,300 in 2009 to 6.9 million in 2022, and China built the world's largest charging network — 1.8 million public stations, two-thirds of the global total.",
+    "Challenges remain: double-deckers are hard to electrify, harsh northern winters can lengthen charging times and shorten battery range, and manufacturing plus coal-heavy power (58.4% of China's mix, per the China Electricity Council) keep e-buses from being truly green.",
+    "Globally, though, China is in a league of its own: by 2018 it held roughly 421,000 of the world's 425,000 electric buses, while Europe had about 2,250 and the US around 300.",
+    "Latin American cities like Santiago are buying from Chinese makers — Foton Motor's 1,022-bus order was its biggest overseas deal — while Europe and the US push their own production amid an EU anti-subsidy investigation.",
+    "ITDP estimates meeting the Paris Agreement would require some 10 million more buses through 2030, all electric."
+  ],
+  "questions": [
+    {
+      "question": "What did the 77% figure mean for China's city buses in 2022?",
+      "options": [
+        "They ran on electricity or other new fuels.",
+        "They were used only in Shenzhen.",
+        "They were all fully electric.",
+        "They could travel only at night."
+      ],
+      "answer": "They ran on electricity or other new fuels."
+    },
+    {
+      "question": "Why were buses a practical starting point for China's electric vehicle program?",
+      "options": [
+        "Their fixed routes let them return to depots to charge, and their daily distance suited batteries.",
+        "They did not need batteries because they used diesel engines.",
+        "Their routes changed often, so they could avoid crowded charging stations.",
+        "They traveled much farther each day than cars, making them better for testing batteries."
+      ],
+      "answer": "Their fixed routes let them return to depots to charge, and their daily distance suited batteries."
+    },
+    {
+      "question": "Why does the article say China's electric buses are not truly green, despite their environmental benefits?",
+      "options": [
+        "They cut greenhouse gases and pollution, but coal-heavy power and manufacturing mean they are not completely green.",
+        "They increased greenhouse gases and pollution because electric buses always use more coal than diesel buses.",
+        "They became completely green once Shenzhen electrified its entire bus fleet.",
+        "They had little environmental effect because China built no charging network for them."
+      ],
+      "answer": "They cut greenhouse gases and pollution, but coal-heavy power and manufacturing mean they are not completely green."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231206-climate-change-how-chinas-electric-vehicle-revolution-began-with-buses"
+}

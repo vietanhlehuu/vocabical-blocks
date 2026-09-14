@@ -1,0 +1,54 @@
+{
+  "title": "A fiery end? How the ISS will end its life in orbit",
+  "introduction": null,
+  "language": "en",
+  "main_content": "After more than two decades in orbit — construction began in 1998 and the first crew arrived in November 2000 — the International Space Station is scheduled for a spectacular retirement in 2031. The structure, 109m (356ft) long and weighing about 400 metric tons, is the largest thing humans have ever assembled in space; it hosts a rotating crew of seven and has welcomed more than 250 visitors from 20 countries. But its hardware is aging: extending operations beyond 2030 is widely considered risky, and nobody wants a repeat of Salyut 7, the Soviet station that tumbled out of control in 1985. Nasa's 2022 plan calls for pushing the entire station into the atmosphere. In 2024, the agency selected SpaceX to build a deorbit vehicle; that followed a March request to Congress for funding a \"space tug\" later estimated at just shy of $1bn (£800m). The sequence begins in 2026, when atmospheric drag will pull the orbit down from 400km (250 miles) to roughly 320km (200 miles) by mid-2030. A final crew will retrieve remaining items before the station sinks below 280km (175 miles) — the point of no return. Russian Progress craft were earmarked for the final push, but recent problems with some Progress vehicles and worsening relations with Russia have Nasa hedging its bets; Russia has even suggested it may leave the ISS as early as 2025. At 120km (75 miles), the station hits thicker air at about 29,000km/h (18,000 mph). Based on studies of the Mir re-entry, the solar panels are expected to rip off around 100km (62 miles); modules break apart near 80km (50 miles) and melt at thousands of degrees, producing sonic booms. If all goes to plan, debris stretching several kilometers wide and possibly up to 6,000km (3,700 miles) long should land harmlessly at Point Nemo, a remote Pacific spacecraft graveyard — though access will need to be restricted during re-entry. Critics like John Klein call destroying it a sunk cost; firms such as CisLunar Industries and Astroscale have pitched salvaging metal or repurposing modules, but Nasa says it hasn't called for such proposals, even while welcoming innovative ideas.",
+  "sentences": [
+    "After more than two decades in orbit — construction began in 1998 and the first crew arrived in November 2000 — the International Space Station is scheduled for a spectacular retirement in 2031.",
+    "The structure, 109m (356ft) long and weighing about 400 metric tons, is the largest thing humans have ever assembled in space; it hosts a rotating crew of seven and has welcomed more than 250 visitors from 20 countries.",
+    "But its hardware is aging: extending operations beyond 2030 is widely considered risky, and nobody wants a repeat of Salyut 7, the Soviet station that tumbled out of control in 1985.",
+    "Nasa's 2022 plan calls for pushing the entire station into the atmosphere.",
+    "In 2024, the agency selected SpaceX to build a deorbit vehicle; that followed a March request to Congress for funding a \"space tug\" later estimated at just shy of $1bn (£800m).",
+    "The sequence begins in 2026, when atmospheric drag will pull the orbit down from 400km (250 miles) to roughly 320km (200 miles) by mid-2030.",
+    "A final crew will retrieve remaining items before the station sinks below 280km (175 miles) — the point of no return.",
+    "Russian Progress craft were earmarked for the final push, but recent problems with some Progress vehicles and worsening relations with Russia have Nasa hedging its bets; Russia has even suggested it may leave the ISS as early as 2025.",
+    "At 120km (75 miles), the station hits thicker air at about 29,000km/h (18,000 mph).",
+    "Based on studies of the Mir re-entry, the solar panels are expected to rip off around 100km (62 miles); modules break apart near 80km (50 miles) and melt at thousands of degrees, producing sonic booms.",
+    "If all goes to plan, debris stretching several kilometers wide and possibly up to 6,000km (3,700 miles) long should land harmlessly at Point Nemo, a remote Pacific spacecraft graveyard — though access will need to be restricted during re-entry.",
+    "Critics like John Klein call destroying it a sunk cost; firms such as CisLunar Industries and Astroscale have pitched salvaging metal or repurposing modules, but Nasa says it hasn't called for such proposals, even while welcoming innovative ideas."
+  ],
+  "questions": [
+    {
+      "question": "Where will the remaining parts of the space station fall?",
+      "options": [
+        "The Atlantic Ocean",
+        "Point Nemo in the Pacific Ocean",
+        "A large city",
+        "The Moon"
+      ],
+      "answer": "Point Nemo in the Pacific Ocean"
+    },
+    {
+      "question": "Why is NASA considering alternatives to using Russian Progress spacecraft for the station's final push?",
+      "options": [
+        "The spacecraft are too small to reach the station.",
+        "Some spacecraft have had problems, and relations with Russia have worsened.",
+        "The station will already be too low for any spacecraft to reach it.",
+        "NASA has decided to keep the station in orbit permanently."
+      ],
+      "answer": "Some spacecraft have had problems, and relations with Russia have worsened."
+    },
+    {
+      "question": "Why will access need to be restricted during re-entry even though the debris is expected to land harmlessly at Point Nemo?",
+      "options": [
+        "The debris may spread across a very large area.",
+        "Point Nemo is close to a crowded capital city.",
+        "The station will remain fully intact after re-entry.",
+        "The ocean will be closed because the station is being reused."
+      ],
+      "answer": "The debris may spread across a very large area."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230502-a-fiery-end-how-the-iss-will-end-its-life-in-orbit"
+}

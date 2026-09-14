@@ -1,0 +1,56 @@
+{
+  "title": "Batteries of the future: How cotton and seawater might power our devices",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Lithium-ion batteries can seem indispensable to modern life, but producing them exacts a growing environmental price. Extracting lithium demands large amounts of water and energy and scars the landscape; the metal is often shipped long distances, sometimes to China, for refining. Graphite, the standard anode material, is either mined or made from fossil fuels, and much of the world's cobalt comes from the Democratic Republic of Congo, where reports describe dangerous working conditions. As analyst Sam Wilkinson of S&P Global Commodity Insights puts it, that carbon footprint \"can really add up.\" Against this backdrop, researchers and startups are hunting for alternatives among abundant natural materials. PJP Eye, a Japanese firm working with Kyushu University, burns cotton above 3,000C (5,432F) to make carbon anodes; 1kg of cotton yields 200g of carbon, and just 2g fills a cell. The process, naturally, is secret. The company claims its single-carbon battery charges up to 10 times faster than existing lithium-ion cells, and an e-bike from Goccia, developed with Hitachi, was set to go on sale in Japan in early 2023 with a top speed of 50km/h and a range of 70km per charge. Stora Enso in Finland is turning lignin from trees into anode material, while researchers at Germany's Helmholtz Institute Ulm have designed a battery that draws sodium straight from seawater — a resource Passerini, the institute's deputy director, calls \"practically unlimited\" — using surplus wind or solar power. Sodium's catch is dramatic: contact with water means, in his words, \"an explosion,\" so no leaks can be tolerated. Others explore calcium cathodes inspired by bones and teeth, quinone pigments including a molecule derived from henna that George John's team at City College of New York-CUNY made more robust by linking four molecules together with lithium, and electrodes from corn waste or melon seed shells. Skeptics urge caution on scale. Wood Mackenzie's Max Reid estimates graphite demand will nearly triple, hitting about two megatonnes annually by 2030 versus 700 kilotonnes now, a bar he thinks no new material clears easily. Battery scientist Jill Pestana notes switching manufacturing would be costly and commercially risky, and she questions whether biowaste sources are always environmentally friendly, though consumer pressure in sustainability-minded markets might push greener options forward.",
+  "sentences": [
+    "Lithium-ion batteries can seem indispensable to modern life, but producing them exacts a growing environmental price.",
+    "Extracting lithium demands large amounts of water and energy and scars the landscape; the metal is often shipped long distances, sometimes to China, for refining.",
+    "Graphite, the standard anode material, is either mined or made from fossil fuels, and much of the world's cobalt comes from the Democratic Republic of Congo, where reports describe dangerous working conditions.",
+    "As analyst Sam Wilkinson of S&P Global Commodity Insights puts it, that carbon footprint \"can really add up.\"",
+    "Against this backdrop, researchers and startups are hunting for alternatives among abundant natural materials.",
+    "PJP Eye, a Japanese firm working with Kyushu University, burns cotton above 3,000C (5,432F) to make carbon anodes; 1kg of cotton yields 200g of carbon, and just 2g fills a cell.",
+    "The process, naturally, is secret.",
+    "The company claims its single-carbon battery charges up to 10 times faster than existing lithium-ion cells, and an e-bike from Goccia, developed with Hitachi, was set to go on sale in Japan in early 2023 with a top speed of 50km/h and a range of 70km per charge.",
+    "Stora Enso in Finland is turning lignin from trees into anode material, while researchers at Germany's Helmholtz Institute Ulm have designed a battery that draws sodium straight from seawater — a resource Passerini, the institute's deputy director, calls \"practically unlimited\" — using surplus wind or solar power.",
+    "Sodium's catch is dramatic: contact with water means, in his words, \"an explosion,\" so no leaks can be tolerated.",
+    "Others explore calcium cathodes inspired by bones and teeth, quinone pigments including a molecule derived from henna that George John's team at City College of New York-CUNY made more robust by linking four molecules together with lithium, and electrodes from corn waste or melon seed shells.",
+    "Skeptics urge caution on scale.",
+    "Wood Mackenzie's Max Reid estimates graphite demand will nearly triple, hitting about two megatonnes annually by 2030 versus 700 kilotonnes now, a bar he thinks no new material clears easily.",
+    "Battery scientist Jill Pestana notes switching manufacturing would be costly and commercially risky, and she questions whether biowaste sources are always environmentally friendly, though consumer pressure in sustainability-minded markets might push greener options forward."
+  ],
+  "questions": [
+    {
+      "question": "What material does PJP Eye use to make carbon for its batteries?",
+      "options": [
+        "Burned cotton",
+        "Seawater",
+        "Trees",
+        "Graphite"
+      ],
+      "answer": "Burned cotton"
+    },
+    {
+      "question": "What do analysts identify as the biggest challenge for using new materials in batteries?",
+      "options": [
+        "Producing enough of the new materials to meet demand.",
+        "Making all batteries work without any energy.",
+        "Burning cotton at temperatures below 3,000C.",
+        "Finding cobalt only in Finland."
+      ],
+      "answer": "Producing enough of the new materials to meet demand."
+    },
+    {
+      "question": "According to the advanced summary, why should claims about greener battery materials be treated cautiously, even when the alternatives come from abundant natural resources?",
+      "options": [
+        "Scaling up alternatives is difficult, manufacturing changes are costly and risky, and some biowaste may not always be environmentally friendly.",
+        "All natural materials charge batteries more slowly than graphite.",
+        "Companies have already replaced most conventional battery materials with seawater.",
+        "The alternatives are available only in countries that do not use lithium-ion batteries."
+      ],
+      "answer": "Scaling up alternatives is difficult, manufacturing changes are costly and risky, and some biowaste may not always be environmentally friendly."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20231108-batteries-of-the-future-how-cotton-and-seawater-might-power-our-devices"
+}

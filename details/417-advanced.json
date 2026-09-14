@@ -1,0 +1,50 @@
+{
+  "title": "How to fix a runway in Antarctica",
+  "introduction": null,
+  "language": "en",
+  "main_content": "At Rothera Research Station on Adelaide Island, home to Antarctica's largest British facility, the British Antarctic Survey has begun modernizing its 32-year-old airstrip as part of the Antarctic Infrastructure Modernisation Programme, launched in 2017. It's no ordinary construction job: the runway sits in the windiest, coldest place on Earth, where the continent's research population swings from around 5,000 in summer to 1,000 in winter, temperatures can hit −128.6°F (−89.2°C), and snow can blanket everything overnight. Maria Gonzalez Rico, Ramboll's lead designer, spent six weeks on site and found that anything above 20 knots (23 mph) meant a hard working day. Her team spent two and a half years planning around worst-case scenarios, upgrading the lighting first and then resurfacing the 900m strip with locally crushed rock — layered large below, small on top, with nothing bigger than 16mm at the surface — and binding it with sea water, whose salt holds it together naturally. Wildlife comes first: trained personnel may move penguins or seals no more than five times daily per species. The airstrip is more than an engineering curiosity. Atmospheric chemist Anna Jones, BAS's director of science, stresses that Antarctica is part of the Earth system: the Southern Ocean absorbs almost three quarters of human-induced warming and one fifth of manmade carbon, while sea ice reflects solar radiation and shields glaciers whose loss could drive drastic sea level rise. From Rothera's fleet of five aircraft, scientists calibrate satellite measurements of sea ice and probe how Southern Ocean clouds form — one of climate modeling's biggest remaining uncertainties.",
+  "sentences": [
+    "At Rothera Research Station on Adelaide Island, home to Antarctica's largest British facility, the British Antarctic Survey has begun modernizing its 32-year-old airstrip as part of the Antarctic Infrastructure Modernisation Programme, launched in 2017.",
+    "It's no ordinary construction job: the runway sits in the windiest, coldest place on Earth, where the continent's research population swings from around 5,000 in summer to 1,000 in winter, temperatures can hit −128.6°F (−89.2°C), and snow can blanket everything overnight.",
+    "Maria Gonzalez Rico, Ramboll's lead designer, spent six weeks on site and found that anything above 20 knots (23 mph) meant a hard working day.",
+    "Her team spent two and a half years planning around worst-case scenarios, upgrading the lighting first and then resurfacing the 900m strip with locally crushed rock — layered large below, small on top, with nothing bigger than 16mm at the surface — and binding it with sea water, whose salt holds it together naturally.",
+    "Wildlife comes first: trained personnel may move penguins or seals no more than five times daily per species.",
+    "The airstrip is more than an engineering curiosity.",
+    "Atmospheric chemist Anna Jones, BAS's director of science, stresses that Antarctica is part of the Earth system: the Southern Ocean absorbs almost three quarters of human-induced warming and one fifth of manmade carbon, while sea ice reflects solar radiation and shields glaciers whose loss could drive drastic sea level rise.",
+    "From Rothera's fleet of five aircraft, scientists calibrate satellite measurements of sea ice and probe how Southern Ocean clouds form — one of climate modeling's biggest remaining uncertainties."
+  ],
+  "questions": [
+    {
+      "question": "Where is the old runway being fixed?",
+      "options": [
+        "At Rothera station on Adelaide Island",
+        "At a research station in the Arctic",
+        "At an airport in mainland Britain",
+        "At a penguin reserve near the South Pole"
+      ],
+      "answer": "At Rothera station on Adelaide Island"
+    },
+    {
+      "question": "Why did Maria Gonzalez Rico's walk along the 900m runway take more than half an hour?",
+      "options": [
+        "Strong wind pushed her backwards",
+        "Heavy snow covered the runway with ice",
+        "She had to stop to move seals and penguins",
+        "The runway was closed for aircraft repairs"
+      ],
+      "answer": "Strong wind pushed her backwards"
+    },
+    {
+      "question": "Why is the Rothera airstrip important beyond being a difficult construction project?",
+      "options": [
+        "It supports climate research that helps scientists understand Earth's system",
+        "It provides a permanent home for most of Antarctica's population",
+        "It protects glaciers by reflecting sunlight from its rocky surface",
+        "It allows researchers to avoid using satellites to measure sea ice"
+      ],
+      "answer": "It supports climate research that helps scientists understand Earth's system"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20240228-how-to-fix-a-runway-in-antarctica"
+}

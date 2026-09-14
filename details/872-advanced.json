@@ -1,0 +1,51 @@
+{
+  "title": "How streaming music could be harming the planet",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Streaming has become the dominant way people listen to music, yet vinyl refuses to die — sales have surged 1,427% since 2007, with roughly four million LPs sold in the UK in 2018 alone. That revival carries an environmental cost. Early gramophone records were pressed from shellac, a natural resin secreted by the female Kerria lacca bug, and because it wasn't fossil-fuel-derived, its carbon footprint was lower than modern PVC. Discarded PVC can take centuries to break down even in ideal conditions, and landfill conditions may cause it to leach plasticizers into the environment. A typical record contains around 135g of PVC; pressing 4.1m records would generate 1.9 thousand tons of CO2 — the annual footprint of nearly 400 people — before counting transport and packaging. CDs, introduced in the 80s, fared somewhat better environmentally but can't be economically recycled because of their mixed polycarbonate-and-aluminum layers, and cheap discs warped and degraded quickly, ending up in landfills. Streaming seems cleaner, but digital files sit on actively cooled servers, and every play pulls data across a power-hungry network. The math hinges on repetition: streaming a hi-fi setup uses an estimated 107 kilowatt hours a year (about £15) versus 34.7 for a CD player, and streaming an album more than 27 times likely exceeds the energy cost of manufacturing a CD. The authors — Sharon George and Deirdre McKay of Keele University — suggest vintage vinyl or local storage as greener paths, and argue that owning treasured music we play repeatedly may be the best option for the environment after all.",
+  "sentences": [
+    "Streaming has become the dominant way people listen to music, yet vinyl refuses to die — sales have surged 1,427% since 2007, with roughly four million LPs sold in the UK in 2018 alone.",
+    "That revival carries an environmental cost.",
+    "Early gramophone records were pressed from shellac, a natural resin secreted by the female Kerria lacca bug, and because it wasn't fossil-fuel-derived, its carbon footprint was lower than modern PVC.",
+    "Discarded PVC can take centuries to break down even in ideal conditions, and landfill conditions may cause it to leach plasticizers into the environment.",
+    "A typical record contains around 135g of PVC; pressing 4.1m records would generate 1.9 thousand tons of CO2 — the annual footprint of nearly 400 people — before counting transport and packaging.",
+    "CDs, introduced in the 80s, fared somewhat better environmentally but can't be economically recycled because of their mixed polycarbonate-and-aluminum layers, and cheap discs warped and degraded quickly, ending up in landfills.",
+    "Streaming seems cleaner, but digital files sit on actively cooled servers, and every play pulls data across a power-hungry network.",
+    "The math hinges on repetition: streaming a hi-fi setup uses an estimated 107 kilowatt hours a year (about £15) versus 34.7 for a CD player, and streaming an album more than 27 times likely exceeds the energy cost of manufacturing a CD.",
+    "The authors — Sharon George and Deirdre McKay of Keele University — suggest vintage vinyl or local storage as greener paths, and argue that owning treasured music we play repeatedly may be the best option for the environment after all."
+  ],
+  "questions": [
+    {
+      "question": "What material is vinyl made from?",
+      "options": [
+        "Plastic",
+        "Wood",
+        "Glass",
+        "Paper"
+      ],
+      "answer": "Plastic"
+    },
+    {
+      "question": "Why is streaming not automatically a greener way to listen to music?",
+      "options": [
+        "Digital files are stored on cooled servers, and data travels through energy-using networks.",
+        "Streaming requires making a new vinyl record for every song.",
+        "Streaming uses shellac, which is difficult to obtain from insects.",
+        "Digital music players use more plastic than all vinyl records combined."
+      ],
+      "answer": "Digital files are stored on cooled servers, and data travels through energy-using networks."
+    },
+    {
+      "question": "What conclusion is best supported by the article's comparison of repeated streaming with owning a physical copy of music?",
+      "options": [
+        "For music played repeatedly, owning a copy may be greener than streaming it more than 27 times.",
+        "Streaming is always greener than every physical format, regardless of how often it is played.",
+        "A CD becomes more energy-efficient than streaming only when it is played fewer than 27 times.",
+        "The environmental impact of music depends only on whether the music is stored digitally."
+      ],
+      "answer": "For music played repeatedly, owning a copy may be greener than streaming it more than 27 times."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20190207-why-streaming-music-may-be-bad-for-climate-change"
+}

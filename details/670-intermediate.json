@@ -1,0 +1,44 @@
+{
+  "title": "Could mRNA make us superhuman?",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A few years ago, almost nobody had heard of mRNA vaccines. Then Covid-19 changed everything. Scientist Anna Blakney calls this new period \"the RNAissance\". mRNA is a molecule that carries genetic code from DNA to a cell's protein-making machinery. Traditional vaccines inject inactivated virus proteins. mRNA vaccines do something smarter: they send the body the genetic instructions for one protein, so the body makes antibodies without ever getting the real virus. This makes them faster and cheaper to produce. After China's Zhang Yongzhen published the Covid-19 genome in January 2020, it took only 11 months to get an approved vaccine. The Pfizer-BioNTech shot was the first mRNA vaccine approved for humans, with 95% efficacy. Researchers are now working on mRNA vaccines for HIV, Zika, Chikungunya, cancer, and flu, which kills an estimated 290,000-650,000 people a year. Some even imagine treatments for lactose intolerance or high cholesterol. Still, open questions remain, including how long protection lasts.",
+  "sentences": [
+    "A few years ago, almost nobody had heard of mRNA vaccines.",
+    "Then Covid-19 changed everything.",
+    "Scientist Anna Blakney calls this new period \"the RNAissance\".",
+    "mRNA is a molecule that carries genetic code from DNA to a cell's protein-making machinery.",
+    "Traditional vaccines inject inactivated virus proteins.",
+    "mRNA vaccines do something smarter: they send the body the genetic instructions for one protein, so the body makes antibodies without ever getting the real virus.",
+    "This makes them faster and cheaper to produce.",
+    "After China's Zhang Yongzhen published the Covid-19 genome in January 2020, it took only 11 months to get an approved vaccine.",
+    "The Pfizer-BioNTech shot was the first mRNA vaccine approved for humans, with 95% efficacy.",
+    "Researchers are now working on mRNA vaccines for HIV, Zika, Chikungunya, cancer, and flu, which kills an estimated 290,000-650,000 people a year.",
+    "Some even imagine treatments for lactose intolerance or high cholesterol.",
+    "Still, open questions remain, including how long protection lasts."
+  ],
+  "questions": [
+    {
+      "question": "What was the Pfizer-BioNTech vaccine's efficacy in trials?",
+      "options": [
+        "95% efficacy",
+        "50% efficacy",
+        "75% efficacy",
+        "100% efficacy"
+      ],
+      "answer": "95% efficacy"
+    },
+    {
+      "question": "Why can mRNA vaccines be produced faster and more cheaply than traditional vaccines, according to the summary?",
+      "options": [
+        "They send genetic instructions for one protein, so the body makes antibodies without using the real virus.",
+        "They contain many different real viruses, so factories can skip laboratory testing.",
+        "They must be grown in millions of chicken eggs before they can be given to people.",
+        "They work only because they permanently change the body's DNA."
+      ],
+      "answer": "They send genetic instructions for one protein, so the body makes antibodies without using the real virus."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20211122-could-mrna-make-us-superhuman"
+}

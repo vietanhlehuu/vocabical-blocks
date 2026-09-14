@@ -1,0 +1,43 @@
+{
+  "title": "Dancing dots: The motion-sickness cure hidden in iPhone settings",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Many people feel nauseous when they read on a moving bus, train, or car. Apple has a little-known iPhone setting called Vehicle Motion Cues that may help. Animated dots appear on the edges of the screen and move in sync with the vehicle, using the phone's accelerometer. Doctors say visual feedback like this can reduce motion sickness, though experts still argue about what causes it. The classic idea is sensory conflict theory: your inner ear feels movement while your eyes see a still world. Tom Stoffregen, a professor emeritus at the University of Minnesota who has studied motion sickness since the 1980s, disagrees; he blames failed predictions by the body's posture system. Kristen Steenerson of Stanford University says the confusion can trigger nausea, and she finds the dots help her a little. Reviews from users are mixed. Zandie Brockett calls the feature a game changer, and Rory Carroll says it solved a problem he had his whole life. On a cruise, Stoffregen once spent 72 to 96 hours in his bunk, unable to eat. But fans admit the dots only matter if you get sick while looking at your phone — which means more screen time, not less.",
+  "sentences": [
+    "Many people feel nauseous when they read on a moving bus, train, or car.",
+    "Apple has a little-known iPhone setting called Vehicle Motion Cues that may help.",
+    "Animated dots appear on the edges of the screen and move in sync with the vehicle, using the phone's accelerometer.",
+    "Doctors say visual feedback like this can reduce motion sickness, though experts still argue about what causes it.",
+    "The classic idea is sensory conflict theory: your inner ear feels movement while your eyes see a still world.",
+    "Tom Stoffregen, a professor emeritus at the University of Minnesota who has studied motion sickness since the 1980s, disagrees; he blames failed predictions by the body's posture system.",
+    "Kristen Steenerson of Stanford University says the confusion can trigger nausea, and she finds the dots help her a little.",
+    "Reviews from users are mixed.",
+    "Zandie Brockett calls the feature a game changer, and Rory Carroll says it solved a problem he had his whole life.",
+    "On a cruise, Stoffregen once spent 72 to 96 hours in his bunk, unable to eat.",
+    "But fans admit the dots only matter if you get sick while looking at your phone — which means more screen time, not less."
+  ],
+  "questions": [
+    {
+      "question": "What is the name of the iPhone setting that may help people who feel sick in a car or train?",
+      "options": [
+        "Vehicle Motion Cues",
+        "Sensory Conflict Control",
+        "Travel Comfort Mode",
+        "Motion Sickness Filter"
+      ],
+      "answer": "Vehicle Motion Cues"
+    },
+    {
+      "question": "According to the intermediate summary, how are the animated dots on the iPhone intended to help reduce motion sickness?",
+      "options": [
+        "They provide visual feedback that moves in sync with the vehicle’s motion.",
+        "They stop the inner ear from sensing any movement.",
+        "They encourage users to read more carefully during a journey.",
+        "They replace the vehicle’s accelerometer with the phone’s screen."
+      ],
+      "answer": "They provide visual feedback that moves in sync with the vehicle’s motion."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260728-dancing-dots-the-motion-sickness-cure-hidden-in-your-iphone-settings"
+}

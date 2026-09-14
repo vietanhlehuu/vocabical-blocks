@@ -1,0 +1,60 @@
+{
+  "title": "Why human brains were bigger 3,000 years ago",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Around 100 generations ago, human brains were larger than ours today. Analyzing cranial fossils, anthropologist Jeremy DeSilva of Dartmouth College and his colleagues found last year that shrinkage began just 3,000 years ago — far more recently than the 30,000 years they had anticipated. The lost volume, on average, is roughly equivalent to four ping pong balls, and our bodies shrinking doesn't come close to explaining it. One hypothesis borrows from ants: species with large societies sometimes evolved bigger brains, but fungus-farming ants — whose divided labor resembles ours in some ways — didn't. Perhaps intelligence goes collective, with cognitive work distributed across group members, or externalized through writing, which appeared roughly 2,000 years before the shrinkage set in. These remain hypotheses, though DeSilva cautions against drawing ant-human parallels too hastily. Other theories fare worse: domestication shrinks brains, but human self-domestication is estimated at tens or even hundreds of thousands of years ago. Do smaller brains make individuals stupider? Not really. A 2018 UK Biobank study of 13,600 people — a bigger sample than all prior brain-size and IQ research combined, notes co-author Philipp Koellinger of Vrije Universiteit Amsterdam — found only a weak, non-deterministic link between brain volume and IQ scores. Koellinger stresses these correlations carry no biodeterminism, noting the West's ugly history of eugenics built on such ideas. Simon Cox of the University of Edinburgh argues structural features matter more: gray matter volume, women's thicker cortex (men's brains run about 11% larger, yet cognitive advantages split by sex), and myelination, which degrades with age. Then there's the French civil servant missing 90% of his brain who scored an IQ of 75 and verbal IQ of 84 — slightly below the French average of 97. The animal kingdom complicates things further. Amy Balanoff of Johns Hopkins notes brain tissue is metabolically expensive — lampreys get by on a few millimeters. Mormyrid fish sport oversized cerebellums, possibly for electro-sensory processing, while island-colonizing birds out-brained mainland relatives. Anjali Goswami of the Natural History Museum in London points out human babies start with 100 billion neurons, pruned as brains fine-tune to their environment. Size, ultimately, is one piece of a puzzle — and our planning looks shaky indeed against the climate crisis.",
+  "sentences": [
+    "Around 100 generations ago, human brains were larger than ours today.",
+    "Analyzing cranial fossils, anthropologist Jeremy DeSilva of Dartmouth College and his colleagues found last year that shrinkage began just 3,000 years ago — far more recently than the 30,000 years they had anticipated.",
+    "The lost volume, on average, is roughly equivalent to four ping pong balls, and our bodies shrinking doesn't come close to explaining it.",
+    "One hypothesis borrows from ants: species with large societies sometimes evolved bigger brains, but fungus-farming ants — whose divided labor resembles ours in some ways — didn't.",
+    "Perhaps intelligence goes collective, with cognitive work distributed across group members, or externalized through writing, which appeared roughly 2,000 years before the shrinkage set in.",
+    "These remain hypotheses, though DeSilva cautions against drawing ant-human parallels too hastily.",
+    "Other theories fare worse: domestication shrinks brains, but human self-domestication is estimated at tens or even hundreds of thousands of years ago.",
+    "Do smaller brains make individuals stupider?",
+    "Not really.",
+    "A 2018 UK Biobank study of 13,600 people — a bigger sample than all prior brain-size and IQ research combined, notes co-author Philipp Koellinger of Vrije Universiteit Amsterdam — found only a weak, non-deterministic link between brain volume and IQ scores.",
+    "Koellinger stresses these correlations carry no biodeterminism, noting the West's ugly history of eugenics built on such ideas.",
+    "Simon Cox of the University of Edinburgh argues structural features matter more: gray matter volume, women's thicker cortex (men's brains run about 11% larger, yet cognitive advantages split by sex), and myelination, which degrades with age.",
+    "Then there's the French civil servant missing 90% of his brain who scored an IQ of 75 and verbal IQ of 84 — slightly below the French average of 97.",
+    "The animal kingdom complicates things further.",
+    "Amy Balanoff of Johns Hopkins notes brain tissue is metabolically expensive — lampreys get by on a few millimeters.",
+    "Mormyrid fish sport oversized cerebellums, possibly for electro-sensory processing, while island-colonizing birds out-brained mainland relatives.",
+    "Anjali Goswami of the Natural History Museum in London points out human babies start with 100 billion neurons, pruned as brains fine-tune to their environment.",
+    "Size, ultimately, is one piece of a puzzle — and our planning looks shaky indeed against the climate crisis."
+  ],
+  "questions": [
+    {
+      "question": "About when did human brains begin to get smaller?",
+      "options": [
+        "About 300 years ago",
+        "About 3,000 years ago",
+        "About 30,000 years ago",
+        "About 300,000 years ago"
+      ],
+      "answer": "About 3,000 years ago"
+    },
+    {
+      "question": "According to DeSilva's team, why might complex societies allow some ants and perhaps humans to have smaller individual brains?",
+      "options": [
+        "Each individual must solve every problem alone",
+        "Thinking and information can be shared across the group",
+        "Complex societies give every member more physical strength",
+        "Fungus farming makes all members develop larger brains"
+      ],
+      "answer": "Thinking and information can be shared across the group"
+    },
+    {
+      "question": "Which statement best captures both the proposed explanation for recent brain shrinkage and the limits of the evidence supporting it?",
+      "options": [
+        "Shared intelligence and writing may have reduced the need for larger individual brains, but these ideas remain hypotheses and the ant comparison should not be applied too quickly to humans",
+        "Human brain shrinkage was proven to result from domestication because the ant evidence directly confirms the same process in humans",
+        "The weak link between brain volume and IQ proves that smaller brains always produce better collective intelligence",
+        "Writing appeared after brain shrinkage began, so neither shared intelligence nor external information could be related to the change"
+      ],
+      "answer": "Shared intelligence and writing may have reduced the need for larger individual brains, but these ideas remain hypotheses and the ant comparison should not be applied too quickly to humans"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20220503-why-human-brains-were-bigger-3000-years-ago"
+}

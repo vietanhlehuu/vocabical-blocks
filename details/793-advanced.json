@@ -1,0 +1,58 @@
+{
+  "title": "Why social distancing might last for some time",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Spanish flu of 1918 remains one of history's deadliest pandemics, infecting over a quarter of the world's population and killing an estimated 50 million to 100 million people. Its lesson comes from two American cities. In September 1918, with 600 soldiers already infected, Philadelphia held a liberty bond parade while Saint Louis, Missouri, canceled its own and curbed public gatherings. A month later, more than 10,000 Philadelphians were dead; in Saint Louis, fatalities stayed below 700. The parade wasn't the only factor, but the gap shows what social distancing, creating physical space so virus transmission can be prevented, can do. The same logic applies to Covid-19, tracked through its reproduction number — how many people each case infects. Most estimates put Covid-19's at 1.4-3.9, while one study found Spanish flu's was about 1.8. Each infected person can seed 244 cases in a month and 59,604 within two. With no proven vaccine or drug yet, Arindam Basu of the University of Canterbury calls prevention \"our best bet.\" Harvard's unpublished modeling warns intermittent distancing may need to continue into 2022 unless vaccines, drug therapies, and aggressive quarantine arrive, since a one-off shutdown might only delay the peak before a late-year resurgence if the virus shows seasonal variation. Evidence backs the strategy: in Wuhan, large-scale controls drove the reproduction number from 2.35 to almost one, and modeling work in China found that the earlier a lockdown was put in place, the smaller the outbreak. Imperial College London's March 16 report estimated 510,000 deaths in the UK and 2.2 million in the US without any measures, prompting the UK government to change course from its earlier herd-immunity aim — which Basu called dangerous, given how little is known about post-infection immunity. Jennifer Dowd and colleagues at Oxford found an estimated fatality rate of 14.8% for people over 80 against 0.4% for ages 40 to 49, helping explain Italy's heavier toll. In Italy, Bergamo and Lodi echo Philadelphia and Saint Louis: both had around 800 cases on March 7, but by March 13, Lodi, which acted quickly, had roughly 1,100 against Bergamo's 2,300. Dowd cautions it's too early to say history repeated itself — these are cases, not deaths, and other factors could differ — though she calls the evidence strongly suggestive. We may see a stop-start approach instead, easing and tightening measures so hospitals aren't overwhelmed, while technology keeps loved ones within reach.",
+  "sentences": [
+    "The Spanish flu of 1918 remains one of history's deadliest pandemics, infecting over a quarter of the world's population and killing an estimated 50 million to 100 million people.",
+    "Its lesson comes from two American cities.",
+    "In September 1918, with 600 soldiers already infected, Philadelphia held a liberty bond parade while Saint Louis, Missouri, canceled its own and curbed public gatherings.",
+    "A month later, more than 10,000 Philadelphians were dead; in Saint Louis, fatalities stayed below 700.",
+    "The parade wasn't the only factor, but the gap shows what social distancing, creating physical space so virus transmission can be prevented, can do.",
+    "The same logic applies to Covid-19, tracked through its reproduction number — how many people each case infects.",
+    "Most estimates put Covid-19's at 1.4-3.9, while one study found Spanish flu's was about 1.8.",
+    "Each infected person can seed 244 cases in a month and 59,604 within two.",
+    "With no proven vaccine or drug yet, Arindam Basu of the University of Canterbury calls prevention \"our best bet.\"",
+    "Harvard's unpublished modeling warns intermittent distancing may need to continue into 2022 unless vaccines, drug therapies, and aggressive quarantine arrive, since a one-off shutdown might only delay the peak before a late-year resurgence if the virus shows seasonal variation.",
+    "Evidence backs the strategy: in Wuhan, large-scale controls drove the reproduction number from 2.35 to almost one, and modeling work in China found that the earlier a lockdown was put in place, the smaller the outbreak.",
+    "Imperial College London's March 16 report estimated 510,000 deaths in the UK and 2.2 million in the US without any measures, prompting the UK government to change course from its earlier herd-immunity aim — which Basu called dangerous, given how little is known about post-infection immunity.",
+    "Jennifer Dowd and colleagues at Oxford found an estimated fatality rate of 14.8% for people over 80 against 0.4% for ages 40 to 49, helping explain Italy's heavier toll.",
+    "In Italy, Bergamo and Lodi echo Philadelphia and Saint Louis: both had around 800 cases on March 7, but by March 13, Lodi, which acted quickly, had roughly 1,100 against Bergamo's 2,300.",
+    "Dowd cautions it's too early to say history repeated itself — these are cases, not deaths, and other factors could differ — though she calls the evidence strongly suggestive.",
+    "We may see a stop-start approach instead, easing and tightening measures so hospitals aren't overwhelmed, while technology keeps loved ones within reach."
+  ],
+  "questions": [
+    {
+      "question": "Which city canceled its parade during the 1918 flu?",
+      "options": [
+        "Philadelphia",
+        "Saint Louis",
+        "Bergamo",
+        "Wuhan"
+      ],
+      "answer": "Saint Louis"
+    },
+    {
+      "question": "Why does the difference in deaths between Philadelphia and Saint Louis show that social distancing matters?",
+      "options": [
+        "It suggests that limiting contact can slow the spread of a virus.",
+        "It proves that parades always cause every pandemic.",
+        "It shows that Saint Louis had a larger population than Philadelphia.",
+        "It means that vaccines were widely available at that time."
+      ],
+      "answer": "It suggests that limiting contact can slow the spread of a virus."
+    },
+    {
+      "question": "Which conclusion is best supported by the comparison of Bergamo and Lodi, while also reflecting the researchers' caution about the evidence?",
+      "options": [
+        "Acting earlier may reduce an outbreak, but the comparison is suggestive rather than conclusive because other factors may differ.",
+        "Acting earlier guarantees that a city will have fewer cases than every city that acts later.",
+        "The similar number of initial cases proves that the two towns had identical conditions and populations.",
+        "The later increase in Bergamo proves that social distancing cannot affect the spread of Covid-19."
+      ],
+      "answer": "Acting earlier may reduce an outbreak, but the comparison is suggestive rather than conclusive because other factors may differ."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20200324-covid-19-how-social-distancing-can-beat-coronavirus"
+}

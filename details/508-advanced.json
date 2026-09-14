@@ -1,0 +1,51 @@
+{
+  "title": "The monster shark of prehistoric Earth",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Long before Hollywood imagined Jason Statham battling one, megalodon was real: a shark that terrorized the oceans for up to 20 million years before vanishing around 3.5 million years ago. Because shark skeletons are cartilage and rarely fossilize, nearly everything scientists know comes from teeth and a few vertebrae. Those teeth reach 16.8cm (6.6in) against a great white's roughly 7.5cm, but size estimates remain contested. Kenshu Shimada argued in 2019 for a maximum length of 15.3m (50.2ft); a year later Victor Perez's team used tooth width as a proxy for gape and endorsed 20m (66ft), an analysis Catalina Pimiento calls convincing. Whatever the exact figure, it dwarfs today's predatory sharks, though not the filter-feeding whale shark or the blue whale, which reaches 30m. Isotope chemistry paints the predator's life: extremely high nitrogen-15 levels suggest a \"hyper-apex predator\" eating whales, though zinc isotopes hint it resembled a great white, and juveniles may have eaten differently from adults, using shallow nurseries such as those identified in Panama. Growth bands in one 9.2m specimen show it died at 46 after being born about 2m long — evidence of live birth and intra-uterine cannibalism, common in modern sharks. Pimiento's team reconstructed the animal digitally, estimating cruising speeds of about 1.4m/s (3mph), faster than any living shark. Partially warm-blooded, it ranged across oceans, yet that high metabolism may have doomed it when sea levels fell and prey collapsed in a marine mass extinction; Shimada considers the 3.5-million-year date more reliable than an earlier estimate of 2.6 million.",
+  "sentences": [
+    "Long before Hollywood imagined Jason Statham battling one, megalodon was real: a shark that terrorized the oceans for up to 20 million years before vanishing around 3.5 million years ago.",
+    "Because shark skeletons are cartilage and rarely fossilize, nearly everything scientists know comes from teeth and a few vertebrae.",
+    "Those teeth reach 16.8cm (6.6in) against a great white's roughly 7.5cm, but size estimates remain contested.",
+    "Kenshu Shimada argued in 2019 for a maximum length of 15.3m (50.2ft); a year later Victor Perez's team used tooth width as a proxy for gape and endorsed 20m (66ft), an analysis Catalina Pimiento calls convincing.",
+    "Whatever the exact figure, it dwarfs today's predatory sharks, though not the filter-feeding whale shark or the blue whale, which reaches 30m.",
+    "Isotope chemistry paints the predator's life: extremely high nitrogen-15 levels suggest a \"hyper-apex predator\" eating whales, though zinc isotopes hint it resembled a great white, and juveniles may have eaten differently from adults, using shallow nurseries such as those identified in Panama.",
+    "Growth bands in one 9.2m specimen show it died at 46 after being born about 2m long — evidence of live birth and intra-uterine cannibalism, common in modern sharks.",
+    "Pimiento's team reconstructed the animal digitally, estimating cruising speeds of about 1.4m/s (3mph), faster than any living shark.",
+    "Partially warm-blooded, it ranged across oceans, yet that high metabolism may have doomed it when sea levels fell and prey collapsed in a marine mass extinction; Shimada considers the 3.5-million-year date more reliable than an earlier estimate of 2.6 million."
+  ],
+  "questions": [
+    {
+      "question": "Why did megalodon die out?",
+      "options": [
+        "Sea levels dropped, leaving too little food.",
+        "Its teeth became too small to catch prey.",
+        "It could not live in warm water.",
+        "It stopped growing after it was born."
+      ],
+      "answer": "Sea levels dropped, leaving too little food."
+    },
+    {
+      "question": "Why do scientists know most about megalodon from its teeth rather than from its skeleton?",
+      "options": [
+        "Its skeleton was made of soft cartilage that fossilized poorly.",
+        "Its skeleton was too large to remove from the ocean.",
+        "Its teeth were the only part that could move.",
+        "Scientists found its skeleton only in shallow nurseries."
+      ],
+      "answer": "Its skeleton was made of soft cartilage that fossilized poorly."
+    },
+    {
+      "question": "What relationship does the advanced summary suggest between megalodon's partial warm-bloodedness and its extinction?",
+      "options": [
+        "The energy cost of its high metabolism may have become unsustainable when sea levels fell and prey collapsed.",
+        "Its warm-bloodedness made it unable to travel across oceans when prey became abundant.",
+        "Its high metabolism allowed it to survive after sea levels fell by reducing its need for prey.",
+        "Its partial warm-bloodedness directly caused sea levels to fall and eliminated all marine life."
+      ],
+      "answer": "The energy cost of its high metabolism may have become unsustainable when sea levels fell and prey collapsed."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20230801-megalodon-the-superpredator-that-ate-its-siblings-in-the-womb"
+}

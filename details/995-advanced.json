@@ -1,0 +1,62 @@
+{
+  "title": "Blood sugar spikes are not necessarily bad for you",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Wearing glucose monitors and cutting out white bread have become wellness trends, built on the idea that every blood sugar spike is dangerous. Experts are now pushing back: in healthy people with no metabolic disease, a rise in blood glucose after eating is a normal physiological response. The mechanism is straightforward. Digesting carbohydrates and sugars breaks them into glucose, which is absorbed into the bloodstream; the pancreas secretes insulin to move glucose into cells for energy. Levels typically peak around one hour after eating and return to baseline within the next two hours. Exercise raises glucose as well — during high-intensity activity, hormones such as adrenaline signal the liver to release extra fuel for working muscles, says Jennifer Sherr, a pediatric endocrinologist at Yale School of Medicine. \"The biggest misconception is that every glucose spike is harmful,\" says Adrian Brown, an associate professor of nutrition and dietetics at University College London. What matters is glucose that stays elevated longer than expected, which could indicate insulin resistance. Being exposed to high blood sugar over a long period can eventually lead to prediabetes and type 2 diabetes. Even there, some experts argue there isn't enough evidence that excessive blood glucose leads to insulin resistance directly. Nicola Guess, a dietitian at the University of Oxford, offers another explanation: calories beyond what the body needs tend to be converted to fat, and the resulting weight gain is a risk factor for type 2 diabetes. Some experts also question the growing market for continuous glucose monitors (CGMs) among healthy people. One study found non-diabetic participants were in the healthy range 96% of the time, and the devices can overestimate levels. Brown and colleagues found \"a lack of consistent, high-quality evidence\" that CGMs improve outcomes in people without diabetes. The exception may be those at risk of type 2, though more evidence is needed. Practical habits still hold. Whole grains and protein keep blood sugar steadier, and eating protein and vegetables before carbohydrates can reduce the post-meal rise. Guess warns that avoiding carbs could backfire: a carbohydrate-rich meal after a period of restriction can cause a larger spike than usual. Individual responses also vary with sleep, stress, activity levels, and the meal itself, says Brown. The jury may be out on monitoring, but most of us already eat too much added sugar.",
+  "sentences": [
+    "Wearing glucose monitors and cutting out white bread have become wellness trends, built on the idea that every blood sugar spike is dangerous.",
+    "Experts are now pushing back: in healthy people with no metabolic disease, a rise in blood glucose after eating is a normal physiological response.",
+    "The mechanism is straightforward.",
+    "Digesting carbohydrates and sugars breaks them into glucose, which is absorbed into the bloodstream; the pancreas secretes insulin to move glucose into cells for energy.",
+    "Levels typically peak around one hour after eating and return to baseline within the next two hours.",
+    "Exercise raises glucose as well — during high-intensity activity, hormones such as adrenaline signal the liver to release extra fuel for working muscles, says Jennifer Sherr, a pediatric endocrinologist at Yale School of Medicine.",
+    "\"The biggest misconception is that every glucose spike is harmful,\" says Adrian Brown, an associate professor of nutrition and dietetics at University College London.",
+    "What matters is glucose that stays elevated longer than expected, which could indicate insulin resistance.",
+    "Being exposed to high blood sugar over a long period can eventually lead to prediabetes and type 2 diabetes.",
+    "Even there, some experts argue there isn't enough evidence that excessive blood glucose leads to insulin resistance directly.",
+    "Nicola Guess, a dietitian at the University of Oxford, offers another explanation: calories beyond what the body needs tend to be converted to fat, and the resulting weight gain is a risk factor for type 2 diabetes.",
+    "Some experts also question the growing market for continuous glucose monitors (CGMs) among healthy people.",
+    "One study found non-diabetic participants were in the healthy range 96% of the time, and the devices can overestimate levels.",
+    "Brown and colleagues found \"a lack of consistent, high-quality evidence\" that CGMs improve outcomes in people without diabetes.",
+    "The exception may be those at risk of type 2, though more evidence is needed.",
+    "Practical habits still hold.",
+    "Whole grains and protein keep blood sugar steadier, and eating protein and vegetables before carbohydrates can reduce the post-meal rise.",
+    "Guess warns that avoiding carbs could backfire: a carbohydrate-rich meal after a period of restriction can cause a larger spike than usual.",
+    "Individual responses also vary with sleep, stress, activity levels, and the meal itself, says Brown.",
+    "The jury may be out on monitoring, but most of us already eat too much added sugar."
+  ],
+  "questions": [
+    {
+      "question": "According to experts, when does your blood sugar usually reach its highest level after a meal?",
+      "options": [
+        "About two hours after the meal",
+        "About one hour after the meal",
+        "Right before you start eating",
+        "About one day after the meal"
+      ],
+      "answer": "About one hour after the meal"
+    },
+    {
+      "question": "According to the article, why can blood sugar rise even when you are not eating?",
+      "options": [
+        "Because continuous glucose monitors often overestimate blood sugar levels",
+        "Because healthy people's bodies release too much insulin after rest",
+        "Because diabetes is the only cause of any blood sugar rise",
+        "Because during high-intensity exercise, adrenaline tells the liver to release extra fuel"
+      ],
+      "answer": "Because during high-intensity exercise, adrenaline tells the liver to release extra fuel"
+    },
+    {
+      "question": "How does Nicola Guess's explanation qualify the idea that long-term high blood sugar leads directly to type 2 diabetes?",
+      "options": [
+        "She suggests that excess calories turning into fat, and the resulting weight gain, are the risk factor, rather than glucose itself acting directly",
+        "She argues that every glucose spike after a meal causes immediate insulin resistance",
+        "She insists that continuous glucose monitors are the proven way to prevent type 2 diabetes",
+        "She claims that cutting out carbohydrates completely is the safest way to protect health"
+      ],
+      "answer": "She suggests that excess calories turning into fat, and the resulting weight gain, are the risk factor, rather than glucose itself acting directly"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261002-do-non-diabetics-need-to-measure-their-blood-sugar"
+}

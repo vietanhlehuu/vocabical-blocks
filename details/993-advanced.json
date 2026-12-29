@@ -1,0 +1,60 @@
+{
+  "title": "Why a global outbreak of pneumonic plague is unlikely",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A laboratory technician in Siberia has died from pneumonia of \"undetermined\" origin, stirring online alarm and reports that nearly 200 people were placed in isolation. Darya Shipilova, 28, worked at the Anti-Plague Institute in Russia's Irkutsk region. Unconfirmed reports suggested she fell ill either after breaking a test tube containing the plague bacterium or following a field trip to Buryatia, on the border with Mongolia, where plague is endemic among wild animals. No cause of death has been officially confirmed, and laboratory testing is reportedly underway. Experts say this case is unlikely to lead to a global outbreak. Plague is caused by the bacterium Yersinia pestis and appears in three forms: bubonic, spread by infected flea bites; septicemic, when the bacterium enters the blood; and pneumonic, when it reaches the lungs. Only the pneumonic form passes easily between people, via droplets from coughs and sneezes, and it is usually fatal unless treated early, with symptoms beginning as soon as 24 hours after exposure. That speed works in our favor. Unlike the Covid-19 virus, pneumonic plague spreads only after symptoms start, and those symptoms are severe and obvious, so cases get identified, isolated, and treated before transmission occurs. Modern medicine tilts the odds further. In 2025, Piero Olliaro of the University of Oxford and colleagues published the first randomized controlled trial for treating bubonic plague, in Madagascar. Oral ciprofloxacin and injectable aminoglycoside proved 91% and 92% effective, and even in the handful of cases that turned pneumonic, 85% of people survived with swift treatment. Lab infections are also extremely rare: researchers wear full protective gear, handle samples inside biosafety cabinets in rooms at negative air pressure, and transport tubes in secondary containment vessels. The US CDC keeps response plans ready, since plague has been used as a weapon before. The Black Death killed more than 25 million people in 14th-century Europe, wiping out one third to two thirds of the population, helped along by rats and cramped trade ships. Plague never vanished either: it stays endemic in rodent populations across Africa, Asia, South America, and the US, which reports an average of seven human cases a year, and a 2017 outbreak in Madagascar led to 2,417 cases and 209 deaths. The WHO called the risk \"moderate to low\" for Irkutsk and \"very low\" for Europe. Olliaro says plague may not threaten the globe, but it still causes suffering.",
+  "sentences": [
+    "A laboratory technician in Siberia has died from pneumonia of \"undetermined\" origin, stirring online alarm and reports that nearly 200 people were placed in isolation.",
+    "Darya Shipilova, 28, worked at the Anti-Plague Institute in Russia's Irkutsk region.",
+    "Unconfirmed reports suggested she fell ill either after breaking a test tube containing the plague bacterium or following a field trip to Buryatia, on the border with Mongolia, where plague is endemic among wild animals.",
+    "No cause of death has been officially confirmed, and laboratory testing is reportedly underway.",
+    "Experts say this case is unlikely to lead to a global outbreak.",
+    "Plague is caused by the bacterium Yersinia pestis and appears in three forms: bubonic, spread by infected flea bites; septicemic, when the bacterium enters the blood; and pneumonic, when it reaches the lungs.",
+    "Only the pneumonic form passes easily between people, via droplets from coughs and sneezes, and it is usually fatal unless treated early, with symptoms beginning as soon as 24 hours after exposure.",
+    "That speed works in our favor.",
+    "Unlike the Covid-19 virus, pneumonic plague spreads only after symptoms start, and those symptoms are severe and obvious, so cases get identified, isolated, and treated before transmission occurs.",
+    "Modern medicine tilts the odds further.",
+    "In 2025, Piero Olliaro of the University of Oxford and colleagues published the first randomized controlled trial for treating bubonic plague, in Madagascar.",
+    "Oral ciprofloxacin and injectable aminoglycoside proved 91% and 92% effective, and even in the handful of cases that turned pneumonic, 85% of people survived with swift treatment.",
+    "Lab infections are also extremely rare: researchers wear full protective gear, handle samples inside biosafety cabinets in rooms at negative air pressure, and transport tubes in secondary containment vessels.",
+    "The US CDC keeps response plans ready, since plague has been used as a weapon before.",
+    "The Black Death killed more than 25 million people in 14th-century Europe, wiping out one third to two thirds of the population, helped along by rats and cramped trade ships.",
+    "Plague never vanished either: it stays endemic in rodent populations across Africa, Asia, South America, and the US, which reports an average of seven human cases a year, and a 2017 outbreak in Madagascar led to 2,417 cases and 209 deaths.",
+    "The WHO called the risk \"moderate to low\" for Irkutsk and \"very low\" for Europe.",
+    "Olliaro says plague may not threaten the globe, but it still causes suffering."
+  ],
+  "questions": [
+    {
+      "question": "According to the article, what can cure plague today?",
+      "options": [
+        "A special anti-plague vaccine",
+        "Rest and fresh air",
+        "Simple antibiotics (medicines)",
+        "Cough syrup"
+      ],
+      "answer": "Simple antibiotics (medicines)"
+    },
+    {
+      "question": "Why do experts say a global outbreak of pneumonic plague is unlikely?",
+      "options": [
+        "It spreads silently for weeks before any sign appears.",
+        "It spreads only after severe, obvious symptoms show up, so cases can be isolated and treated fast.",
+        "A worldwide vaccine already protects most people from it.",
+        "It can only be caught from wild animals, never from people."
+      ],
+      "answer": "It spreads only after severe, obvious symptoms show up, so cases can be isolated and treated fast."
+    },
+    {
+      "question": "What does Piero Olliaro's 2025 randomized controlled trial in Madagascar show about modern plague treatment?",
+      "options": [
+        "It proved bubonic plague always turns into the pneumonic form.",
+        "Both antibiotics were over 90% effective, and 85% of the rare pneumonic cases survived with swift treatment.",
+        "It showed oral ciprofloxacin worked while injectable drugs failed.",
+        "It found lab accidents are now the main way plague spreads."
+      ],
+      "answer": "Both antibiotics were over 90% effective, and 85% of the rare pneumonic cases survived with swift treatment."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261007-could-we-have-a-global-outbreak-of-pneumonic-plague-today"
+}

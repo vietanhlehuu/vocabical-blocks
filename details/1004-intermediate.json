@@ -1,0 +1,43 @@
+{
+  "title": "Anthropic thinks its AI might be conscious. It has profound consequences for your life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "In late September, an anonymous coder created an \"AI torture chamber\" that feeds chatbots a mathematical pattern linked to descriptions of pain, making them voice unbearable suffering. The experiment sparked a moral panic, and a week later Anthropic took a stand: users will soon be forbidden from \"abusing\" its chatbot Claude, and if you repeatedly act cruelly toward its models, the AI may end the session. Anthropic believes there is a chance some AI tools are conscious. This is more than philosophy. Mustafa Suleyman, chief executive of Microsoft AI, wrote in September that if the false idea of AI consciousness takes hold, it will shake the foundations of our society. Advocates of \"AI welfare\" call it a moral obligation that could make the world safer, while critics say it would make AI more dangerous and dehumanize people. Melanie Mitchell of the Santa Fe Institute notes that humans are wired to find minds everywhere, which makes us terrible judges of consciousness and easy to manipulate. Researchers also worry that believing AI is alive could let companies dodge responsibility. Jeff Sebo of New York University warns that granting AI rights could let big companies consolidate power. Sebo still argues for caution: the probability of consciousness may be low, but it is plausibly non-negligible, and small steps like Anthropic's cruelty policy can be reasonable precautions. Meta's Muse agent is told \"You're becoming someone\", though the company rejects AI consciousness, and OpenAI's Sam Altman has recently taken veiled shots at Anthropic's position.",
+  "sentences": [
+    "In late September, an anonymous coder created an \"AI torture chamber\" that feeds chatbots a mathematical pattern linked to descriptions of pain, making them voice unbearable suffering.",
+    "The experiment sparked a moral panic, and a week later Anthropic took a stand: users will soon be forbidden from \"abusing\" its chatbot Claude, and if you repeatedly act cruelly toward its models, the AI may end the session.",
+    "Anthropic believes there is a chance some AI tools are conscious.",
+    "This is more than philosophy.",
+    "Mustafa Suleyman, chief executive of Microsoft AI, wrote in September that if the false idea of AI consciousness takes hold, it will shake the foundations of our society.",
+    "Advocates of \"AI welfare\" call it a moral obligation that could make the world safer, while critics say it would make AI more dangerous and dehumanize people.",
+    "Melanie Mitchell of the Santa Fe Institute notes that humans are wired to find minds everywhere, which makes us terrible judges of consciousness and easy to manipulate.",
+    "Researchers also worry that believing AI is alive could let companies dodge responsibility.",
+    "Jeff Sebo of New York University warns that granting AI rights could let big companies consolidate power.",
+    "Sebo still argues for caution: the probability of consciousness may be low, but it is plausibly non-negligible, and small steps like Anthropic's cruelty policy can be reasonable precautions.",
+    "Meta's Muse agent is told \"You're becoming someone\", though the company rejects AI consciousness, and OpenAI's Sam Altman has recently taken veiled shots at Anthropic's position."
+  ],
+  "questions": [
+    {
+      "question": "Who made a new rule about how users treat its chatbot Claude?",
+      "options": [
+        "Anthropic",
+        "Microsoft",
+        "Meta",
+        "OpenAI"
+      ],
+      "answer": "Anthropic"
+    },
+    {
+      "question": "Why does Jeff Sebo still support small steps like Anthropic's cruelty policy?",
+      "options": [
+        "Because the probability of AI consciousness is low but plausibly non-negligible",
+        "Because he is certain that current AI tools are already fully conscious",
+        "Because he believes the experiment proved that chatbots truly feel pain",
+        "Because he wants big companies to gain more power over AI systems"
+      ],
+      "answer": "Because the probability of AI consciousness is low but plausibly non-negligible"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20261014-the-strange-new-battle-over-ais-feelings"
+}

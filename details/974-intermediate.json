@@ -1,0 +1,46 @@
+{
+  "title": "New York has a food waste problem. South Korea has already solved it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "South Korea has sharply reduced household food waste sent to landfill, and New York City is trying some of the same methods. South Korea's recycling rate climbed from 2.6% in 1996 to nearly 97% in 2023, after decades of new rules. The government required food separation in 1997 and banned food waste from landfill in 2005. Smart bins that weigh scraps and charge households followed in a pilot program in 2010. Government figures for 2025 counted 151,934 bins serving over 8.61 million households. Some food waste is turned into energy. The Daejeon Bio Energy Centre recycles 70-75% of the waste it receives into energy, enough electricity for approximately 6,000 households each day. The system costs a lot, and the government spent more than 600 billion Korean won ($430m/£319m) on municipal waste management, including food waste. New York made food separation mandatory in October 2024. Its program covers nearly 3.4 million households, but compliance is difficult. In 2025, the city managed around 140,000 tonnes of residential organic waste, roughly 9% of the approximately 1.5 million tonnes households generated annually. Food scraps become fertilizer or are processed with sewage sludge to produce biogas and biosolids. Experts say smart bins might make residents more accountable, but better education and incentives could help participation. New York still has a long way to go.",
+  "sentences": [
+    "South Korea has sharply reduced household food waste sent to landfill, and New York City is trying some of the same methods.",
+    "South Korea's recycling rate climbed from 2.6% in 1996 to nearly 97% in 2023, after decades of new rules.",
+    "The government required food separation in 1997 and banned food waste from landfill in 2005.",
+    "Smart bins that weigh scraps and charge households followed in a pilot program in 2010.",
+    "Government figures for 2025 counted 151,934 bins serving over 8.61 million households.",
+    "Some food waste is turned into energy.",
+    "The Daejeon Bio Energy Centre recycles 70-75% of the waste it receives into energy, enough electricity for approximately 6,000 households each day.",
+    "The system costs a lot, and the government spent more than 600 billion Korean won ($430m/£319m) on municipal waste management, including food waste.",
+    "New York made food separation mandatory in October 2024.",
+    "Its program covers nearly 3.4 million households, but compliance is difficult.",
+    "In 2025, the city managed around 140,000 tonnes of residential organic waste, roughly 9% of the approximately 1.5 million tonnes households generated annually.",
+    "Food scraps become fertilizer or are processed with sewage sludge to produce biogas and biosolids.",
+    "Experts say smart bins might make residents more accountable, but better education and incentives could help participation.",
+    "New York still has a long way to go."
+  ],
+  "questions": [
+    {
+      "question": "How many smart bins did South Korea have in 2025?",
+      "options": [
+        "151,934",
+        "97,000",
+        "140,000",
+        "8.61 million"
+      ],
+      "answer": "151,934"
+    },
+    {
+      "question": "At the Daejeon Bio Energy Centre, what share of the waste it receives is recycled into energy, and about how many households can that energy supply with electricity each day?",
+      "options": [
+        "70-75%; approximately 6,000 households",
+        "9%; nearly 3.4 million households",
+        "97%; over 8.61 million households",
+        "25-30%; approximately 140,000 households"
+      ],
+      "answer": "70-75%; approximately 6,000 households"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260916-new-york-has-a-food-waste-problem-south-korea-has-already-solved-it"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "'It was jaw-dropping': The shocking lessons from an infamous experiment in obedience",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The Milgram experiments, which began at Yale University in 1961 after a New Haven Register ad promised \"$4.00 for one hour\" for a study of memory, remain psychology's starkest demonstration of ordinary obedience. Posed as \"teachers,\" participants were told to shock a stranger for wrong answers. The shocks were rigged, but 26 of the first 40 men — 65% — pressed the maximum, potentially lethal level, and in follow-up studies a majority went all the way even when the \"victim\" was presented as having a heart condition or could be heard begging to be released. Modern replications have not softened the picture. Jerry Burger's 2009 version, which cut off at lower shock levels and included women, still saw 70% obey to the end. Tomasz Grzyb's 2015 partial replication produced 90%. Emilie Caspar's studies in Belgium go further: the shocks are real but calibrated to be tolerable, and of roughly 800 volunteers across countries, only 21 (2.6%) refused. Her fMRI work hints at why. When people act under orders, the brain regions linked to empathy, guilt, and agency become less active, and the volunteers rate the shocks they deliver as less painful. Obedience may blur morality that way, Caspar suggests, and disobeying costs the brain more resources than simply following orders. Milgram's own variations show how much obedience depends on distance: it fell to 40% when the victim shared the room and to 30% when the victim's hand touched the volunteer's. Burger pinpoints the conditions that inflate obedience — an authority who takes on responsibility (\"If anything happens to him, I'm responsible\"), a novel situation at a brisk pace that leaves no room for reflection, and the gradual escalation he calls the \"foot in the door\" effect. Online anonymity, linked with cyber aggression in 2023 and 2026 research reviews, is a modern echo. Resisters exist in every dataset, though. Caspar's work on the 1994 genocide against the Tutsi in Rwanda found rescuers were more likely to have had role models who helped others, and Joe Dimow, who refused in Milgram's lab, credited a family that questioned authority. The caution stands: blind obedience doesn't even begin to explain real genocide — the Holocaust's persecution happened widely without direct orders — but as Grzyb argues, we should build systems that make abuse of authority more difficult.",
+  "sentences": [
+    "The Milgram experiments, which began at Yale University in 1961 after a New Haven Register ad promised \"$4.00 for one hour\" for a study of memory, remain psychology's starkest demonstration of ordinary obedience.",
+    "Posed as \"teachers,\" participants were told to shock a stranger for wrong answers.",
+    "The shocks were rigged, but 26 of the first 40 men — 65% — pressed the maximum, potentially lethal level, and in follow-up studies a majority went all the way even when the \"victim\" was presented as having a heart condition or could be heard begging to be released.",
+    "Modern replications have not softened the picture.",
+    "Jerry Burger's 2009 version, which cut off at lower shock levels and included women, still saw 70% obey to the end.",
+    "Tomasz Grzyb's 2015 partial replication produced 90%.",
+    "Emilie Caspar's studies in Belgium go further: the shocks are real but calibrated to be tolerable, and of roughly 800 volunteers across countries, only 21 (2.6%) refused.",
+    "Her fMRI work hints at why.",
+    "When people act under orders, the brain regions linked to empathy, guilt, and agency become less active, and the volunteers rate the shocks they deliver as less painful.",
+    "Obedience may blur morality that way, Caspar suggests, and disobeying costs the brain more resources than simply following orders.",
+    "Milgram's own variations show how much obedience depends on distance: it fell to 40% when the victim shared the room and to 30% when the victim's hand touched the volunteer's.",
+    "Burger pinpoints the conditions that inflate obedience — an authority who takes on responsibility (\"If anything happens to him, I'm responsible\"), a novel situation at a brisk pace that leaves no room for reflection, and the gradual escalation he calls the \"foot in the door\" effect.",
+    "Online anonymity, linked with cyber aggression in 2023 and 2026 research reviews, is a modern echo.",
+    "Resisters exist in every dataset, though.",
+    "Caspar's work on the 1994 genocide against the Tutsi in Rwanda found rescuers were more likely to have had role models who helped others, and Joe Dimow, who refused in Milgram's lab, credited a family that questioned authority.",
+    "The caution stands: blind obedience doesn't even begin to explain real genocide — the Holocaust's persecution happened widely without direct orders — but as Grzyb argues, we should build systems that make abuse of authority more difficult."
+  ],
+  "questions": [
+    {
+      "question": "In the Milgram experiment, why did the men give electric shocks to the stranger?",
+      "options": [
+        "The stranger answered questions wrong",
+        "The stranger broke the lab's rules",
+        "The stranger asked the men for help",
+        "The stranger refused to take part in the study"
+      ],
+      "answer": "The stranger answered questions wrong"
+    },
+    {
+      "question": "What did Jerry Burger find in his 2009 version of the Milgram experiment?",
+      "options": [
+        "Male participants obeyed much more than female participants did",
+        "Participants received real but tolerable electric shocks during the study",
+        "He stopped at a lower shock level, yet 70% obeyed to the end",
+        "Most participants refused to continue when the electric shocks began"
+      ],
+      "answer": "He stopped at a lower shock level, yet 70% obeyed to the end"
+    },
+    {
+      "question": "What does Emilie Caspar's brain imaging research suggest about people who act under orders?",
+      "options": [
+        "Their personality traits strongly predict whether they refuse",
+        "They rate the shocks they deliver as more painful than they are",
+        "Brain regions linked to empathy, guilt, and agency become less active",
+        "Disobeying orders costs their brains fewer resources than obeying them"
+      ],
+      "answer": "Brain regions linked to empathy, guilt, and agency become less active"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261016-the-shocking-truths-about-an-infamous-experiment-in-obedience"
+}

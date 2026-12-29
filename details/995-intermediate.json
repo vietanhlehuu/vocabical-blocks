@@ -1,0 +1,44 @@
+{
+  "title": "Blood sugar spikes are not necessarily bad for you",
+  "introduction": null,
+  "language": "en",
+  "main_content": "It's trendy to worry about blood sugar spikes, but experts say a rise after eating is a normal response. When we digest carbohydrates and sugars, they break down into glucose, which enters the bloodstream. The pancreas then releases insulin, a hormone that moves glucose into our cells for energy. Blood sugar usually peaks around one hour after a meal and returns to normal within the next two hours. \"The biggest misconception is that every glucose spike is harmful,\" says Adrian Brown, a nutrition expert at University College London. It isn't only food that raises glucose: during high-intensity exercise, hormones like adrenaline tell the liver to release extra fuel for working muscles. Problems are real for people with diabetes, whose bodies don't make enough insulin or don't respond to it properly, so their blood sugar can become dangerously high after eating. Some healthy people now wear continuous glucose monitors (CGMs) that track blood sugar all day, but some experts warn these aren't necessary. One study found that non-diabetic participants stayed in the healthy range 96% of the time, and the devices can overestimate levels. Brown and colleagues also found a lack of high-quality evidence that CGMs improve health in people without diabetes. What helps instead: choose whole grains and protein, eat vegetables and protein before carbohydrates, and don't cut carbs entirely, which could backfire. Most of us simply eat too much added sugar.",
+  "sentences": [
+    "It's trendy to worry about blood sugar spikes, but experts say a rise after eating is a normal response.",
+    "When we digest carbohydrates and sugars, they break down into glucose, which enters the bloodstream.",
+    "The pancreas then releases insulin, a hormone that moves glucose into our cells for energy.",
+    "Blood sugar usually peaks around one hour after a meal and returns to normal within the next two hours.",
+    "\"The biggest misconception is that every glucose spike is harmful,\" says Adrian Brown, a nutrition expert at University College London.",
+    "It isn't only food that raises glucose: during high-intensity exercise, hormones like adrenaline tell the liver to release extra fuel for working muscles.",
+    "Problems are real for people with diabetes, whose bodies don't make enough insulin or don't respond to it properly, so their blood sugar can become dangerously high after eating.",
+    "Some healthy people now wear continuous glucose monitors (CGMs) that track blood sugar all day, but some experts warn these aren't necessary.",
+    "One study found that non-diabetic participants stayed in the healthy range 96% of the time, and the devices can overestimate levels.",
+    "Brown and colleagues also found a lack of high-quality evidence that CGMs improve health in people without diabetes.",
+    "What helps instead: choose whole grains and protein, eat vegetables and protein before carbohydrates, and don't cut carbs entirely, which could backfire.",
+    "Most of us simply eat too much added sugar."
+  ],
+  "questions": [
+    {
+      "question": "According to experts, when does your blood sugar usually reach its highest level after a meal?",
+      "options": [
+        "About two hours after the meal",
+        "About one hour after the meal",
+        "Right before you start eating",
+        "About one day after the meal"
+      ],
+      "answer": "About one hour after the meal"
+    },
+    {
+      "question": "According to the article, why can blood sugar rise even when you are not eating?",
+      "options": [
+        "Because continuous glucose monitors often overestimate blood sugar levels",
+        "Because healthy people's bodies release too much insulin after rest",
+        "Because diabetes is the only cause of any blood sugar rise",
+        "Because during high-intensity exercise, adrenaline tells the liver to release extra fuel"
+      ],
+      "answer": "Because during high-intensity exercise, adrenaline tells the liver to release extra fuel"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20261002-do-non-diabetics-need-to-measure-their-blood-sugar"
+}

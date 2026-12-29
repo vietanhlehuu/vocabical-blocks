@@ -1,0 +1,62 @@
+{
+  "title": "How to minimise the amount of polluted air you inhale while exercising",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Outdoor exercise in cities generally benefits health despite polluted air, but the amount of pollution and a person's health matter. Air pollution is linked to heart disease, respiratory problems, cancer, and other chronic conditions. The World Health Organization says 99% of the global population breathes polluted air, linked to 6.7 million premature deaths per year. PM 2.5 particles, only 2.5 micrometres across, can travel deep into the lungs, enter the bloodstream, and reach other parts of the body. A 2025 review of 51 studies analyzed data from over 29 million people and found links between three kinds of air pollution and increased Parkinson's disease risk. PM 2.5 and nitrogen dioxide were among them. The findings show associations, not proof that pollution directly causes the disease. Nitrogen dioxide is also thought to cause lung inflammation and may impair lung development and function over time. Because vigorous exercise speeds and deepens breathing, people exercising intensely may inhale more particles than people walking the same distance. Still, experts say exercise's benefits generally outweigh pollution risks. A review found a 26% reduction in mortality risk associated with exercise in polluted environments, compared with inactivity; in cleaner air the reduction was 31%. A 2016 modeling study estimated that walking and cycling benefits outweighed dirty-air harms, though risks could approach or exceed benefits with prolonged exercise at exceptionally high pollution levels, such as those found in some highly polluted cities, including Delhi, India. Those with asthma or cardiovascular disease should be more cautious. In a 2018 study, healthy volunteers and older adults with COPD or coronary heart disease took a two-hour walk in a park or on a busy London street. The cleaner-air group showed improved lung and blood vessel function; the polluted setting brought smaller benefits, and pollution exposure was associated with worse symptoms for participants with COPD. Pollution can also blunt the cognitive benefits of exercise. Moving one or two streets away from heavy traffic cuts exposure by 20% to 30%; one study found side streets cut it by 50%. Avoiding rush hour and hot, sunny afternoons may help reduce exposure to traffic pollution and ozone peaks. Local air-quality indexes can guide choices; on more polluted days, experts recommend indoor exercise or parks. Individual choices help, but policy targeting emissions at their sources offers the most effective protection.",
+  "sentences": [
+    "Outdoor exercise in cities generally benefits health despite polluted air, but the amount of pollution and a person's health matter.",
+    "Air pollution is linked to heart disease, respiratory problems, cancer, and other chronic conditions.",
+    "The World Health Organization says 99% of the global population breathes polluted air, linked to 6.7 million premature deaths per year.",
+    "PM 2.5 particles, only 2.5 micrometres across, can travel deep into the lungs, enter the bloodstream, and reach other parts of the body.",
+    "A 2025 review of 51 studies analyzed data from over 29 million people and found links between three kinds of air pollution and increased Parkinson's disease risk.",
+    "PM 2.5 and nitrogen dioxide were among them.",
+    "The findings show associations, not proof that pollution directly causes the disease.",
+    "Nitrogen dioxide is also thought to cause lung inflammation and may impair lung development and function over time.",
+    "Because vigorous exercise speeds and deepens breathing, people exercising intensely may inhale more particles than people walking the same distance.",
+    "Still, experts say exercise's benefits generally outweigh pollution risks.",
+    "A review found a 26% reduction in mortality risk associated with exercise in polluted environments, compared with inactivity; in cleaner air the reduction was 31%.",
+    "A 2016 modeling study estimated that walking and cycling benefits outweighed dirty-air harms, though risks could approach or exceed benefits with prolonged exercise at exceptionally high pollution levels, such as those found in some highly polluted cities, including Delhi, India.",
+    "Those with asthma or cardiovascular disease should be more cautious.",
+    "In a 2018 study, healthy volunteers and older adults with COPD or coronary heart disease took a two-hour walk in a park or on a busy London street.",
+    "The cleaner-air group showed improved lung and blood vessel function; the polluted setting brought smaller benefits, and pollution exposure was associated with worse symptoms for participants with COPD.",
+    "Pollution can also blunt the cognitive benefits of exercise.",
+    "Moving one or two streets away from heavy traffic cuts exposure by 20% to 30%; one study found side streets cut it by 50%.",
+    "Avoiding rush hour and hot, sunny afternoons may help reduce exposure to traffic pollution and ozone peaks.",
+    "Local air-quality indexes can guide choices; on more polluted days, experts recommend indoor exercise or parks.",
+    "Individual choices help, but policy targeting emissions at their sources offers the most effective protection."
+  ],
+  "questions": [
+    {
+      "question": "How much can exposure to traffic pollution fall by moving one or two streets away?",
+      "options": [
+        "By 5% to 10%",
+        "By 20% to 30%",
+        "By 40% to 50%",
+        "By 60% to 70%"
+      ],
+      "answer": "By 20% to 30%"
+    },
+    {
+      "question": "What did the review find when comparing mortality risk among people who exercised in polluted environments with those who were inactive?",
+      "options": [
+        "It was 26% lower for those who exercised.",
+        "It was 31% lower for those who exercised.",
+        "It was 26% higher for those who exercised.",
+        "It was the same for both groups."
+      ],
+      "answer": "It was 26% lower for those who exercised."
+    },
+    {
+      "question": "Which conclusion best reflects how the advanced summary qualifies the health benefits of outdoor exercise in polluted cities?",
+      "options": [
+        "Outdoor exercise generally benefits health, but pollution levels and personal health matter; prolonged exercise in exceptionally high pollution may make the risks approach or exceed the benefits.",
+        "Outdoor exercise is harmful in every polluted city, so people should avoid it regardless of pollution levels or personal health.",
+        "Exercise benefits everyone equally in polluted air, and prolonged exercise cannot change the balance of risks and benefits.",
+        "Outdoor exercise is beneficial only in clean air, because pollution always cancels out its health benefits."
+      ],
+      "answer": "Outdoor exercise generally benefits health, but pollution levels and personal health matter; prolonged exercise in exceptionally high pollution may make the risks approach or exceed the benefits."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260917-how-to-minimise-the-amount-of-polluted-air-you-inhale-while-exercising"
+}

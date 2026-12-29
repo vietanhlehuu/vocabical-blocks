@@ -1,0 +1,59 @@
+{
+  "title": "The radical idea that temperature sets when we sleep",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Temperature can shape how deeply we sleep and how refreshed we feel, and some scientists argue it may be as important as light for training the body's circadian clocks. As a boy in cold New Jersey winters, anthropologist Gandhi Yetish opened his window so the frigid air rushed in, and he quickly felt drowsier. Among the Tsimane, an indigenous group in Bolivia's Amazon, he found people going to sleep hours after sunset and rising before sunrise, despite no electricity and days spent outdoors. Work on the Hadza of northern Tanzania and the San in southern Africa, led by neuroscientist Jerome Siegel, turned up the same pattern: sleep seemed to track ambient temperature, not light and dark. Lab evidence backs part of this. Our core body temperature usually falls by around 1C from day to night, and sleep physician Sebastian Herberger says people often get shortened, more disturbed sleep when their room isn't cool enough. In a 2007 study, a bedroom cooled from 27C (81F) to 24C (75F) between 18:00 and 22:00, then rose back to 27C by 07:00. Against a constant 27C room, participants showed higher overnight levels of a melatonin marker and reached their internal temperature low point about an hour earlier on average. A 1974 study found that sleeping in a room about 6C (11F) cooler lengthened sleep-wake cycles by around 23 minutes, an effect it called \"very similar to that of light.\" The caveats are real. Temperature cycles alone can train the circadian rhythms of species from fruit flies to camels, and even human cells, but such findings don't necessarily apply to real humans. Russell Foster of the University of Oxford says temperature may be an extra input shaping our body clocks, but its role as a sleep signal is unknown. Sleep also runs on interacting systems, including an arousal-promoting system that can override the others, which is why a fire alarm can get you out of bed at 03:00. The ideal temperature drop for falling asleep remains unclear, and chronobiologist Christian Cajochen says that in his view, temperature is not the \"new light.\" Siegel, though, thinks \"temperature is more important than light,\" and says constant-temperature homes likely contribute to modern sleep issues, including far higher rates of insomnia in industrial societies. Neither the Tsimane nor the San had a word for insomnia. More research is needed, but opening a window might be worth a try.",
+  "sentences": [
+    "Temperature can shape how deeply we sleep and how refreshed we feel, and some scientists argue it may be as important as light for training the body's circadian clocks.",
+    "As a boy in cold New Jersey winters, anthropologist Gandhi Yetish opened his window so the frigid air rushed in, and he quickly felt drowsier.",
+    "Among the Tsimane, an indigenous group in Bolivia's Amazon, he found people going to sleep hours after sunset and rising before sunrise, despite no electricity and days spent outdoors.",
+    "Work on the Hadza of northern Tanzania and the San in southern Africa, led by neuroscientist Jerome Siegel, turned up the same pattern: sleep seemed to track ambient temperature, not light and dark.",
+    "Lab evidence backs part of this.",
+    "Our core body temperature usually falls by around 1C from day to night, and sleep physician Sebastian Herberger says people often get shortened, more disturbed sleep when their room isn't cool enough.",
+    "In a 2007 study, a bedroom cooled from 27C (81F) to 24C (75F) between 18:00 and 22:00, then rose back to 27C by 07:00.",
+    "Against a constant 27C room, participants showed higher overnight levels of a melatonin marker and reached their internal temperature low point about an hour earlier on average.",
+    "A 1974 study found that sleeping in a room about 6C (11F) cooler lengthened sleep-wake cycles by around 23 minutes, an effect it called \"very similar to that of light.\"",
+    "The caveats are real.",
+    "Temperature cycles alone can train the circadian rhythms of species from fruit flies to camels, and even human cells, but such findings don't necessarily apply to real humans.",
+    "Russell Foster of the University of Oxford says temperature may be an extra input shaping our body clocks, but its role as a sleep signal is unknown.",
+    "Sleep also runs on interacting systems, including an arousal-promoting system that can override the others, which is why a fire alarm can get you out of bed at 03:00.",
+    "The ideal temperature drop for falling asleep remains unclear, and chronobiologist Christian Cajochen says that in his view, temperature is not the \"new light.\"",
+    "Siegel, though, thinks \"temperature is more important than light,\" and says constant-temperature homes likely contribute to modern sleep issues, including far higher rates of insomnia in industrial societies.",
+    "Neither the Tsimane nor the San had a word for insomnia.",
+    "More research is needed, but opening a window might be worth a try."
+  ],
+  "questions": [
+    {
+      "question": "When Gandhi Yetish was a boy, he opened his window at night in winter. What did the cold air do to him?",
+      "options": [
+        "It kept him awake",
+        "It made him sleepy",
+        "It made him feel hungry",
+        "It gave him a headache"
+      ],
+      "answer": "It made him sleepy"
+    },
+    {
+      "question": "In the 2007 study, what happened to the participants who slept in the room that cooled from 27C to 24C in the evening?",
+      "options": [
+        "They slept about 23 minutes longer than those in the steady-temperature room",
+        "They had higher overnight levels of a melatonin marker and felt more refreshed when they woke",
+        "Their core body temperature rose by about 1C during the night",
+        "They needed several hours of darkness before they could fall asleep"
+      ],
+      "answer": "They had higher overnight levels of a melatonin marker and felt more refreshed when they woke"
+    },
+    {
+      "question": "Which contrast is offered as support for Jerome Siegel's view that constant-temperature homes may contribute to modern sleep problems?",
+      "options": [
+        "Insomnia is far more common in industrial societies, while neither the Tsimane nor the San had a word for insomnia",
+        "Temperature cycles trained the rhythms of fruit flies and human cells, proving the findings apply to real humans",
+        "The 1974 study showed cooler rooms shortened sleep-wake cycles, unlike the effect of light",
+        "Fire alarms at 03:00 showed that the arousal system quietly follows the body's temperature clock"
+      ],
+      "answer": "Insomnia is far more common in industrial societies, while neither the Tsimane nor the San had a word for insomnia"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261007-how-does-temperature-affect-your-sleep"
+}

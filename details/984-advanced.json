@@ -1,0 +1,65 @@
+{
+  "title": "'One of the great unsolved mysteries of science': What general anaesthetic reveals about our brains",
+  "introduction": null,
+  "language": "en",
+  "main_content": "General anesthesia can temporarily remove awareness, making surgery possible, but the way it does so remains poorly understood. Its introduction in 1846 transformed operations that had often been performed on fully awake patients. Today, over 350 million surgeries are performed under general anesthesia each year. The drugs vary widely in chemical structure, yet they appear to disrupt communication among nerve cells; MRI scans show a global reduction in brain activity. That observation doesn't settle whether unconsciousness requires the whole brain to shut down or begins in particular regions. Nick Franks points to the thalamus, a central hub that seems to power down first and helps initiate and maintain sleep. Stimulating a specific part of the thalamus can wake an anesthetized animal, and thalamic stimulation has also reportedly awakened some people in a coma. Still, more studies are needed to establish whether anesthesia hijacks the brain's sleep circuitry. Anesthesia may reveal that consciousness isn't simply on or off. An estimated one in 15,000 patients remembers aspects of surgery after waking. Jaideep Pandit proposes that some experience an intermediate “third state.” In his experiment, a tourniquet kept an anesthetic muscle relaxant from paralyzing patients' forearms. One third could squeeze an experimenter's fingers when asked, despite showing no signs of being awake or in pain. This suggests a possible level between ordinary wakefulness and unconsciousness, rather than proving a complete account of it. Andrea Luppi used functional MRI to examine how brain regions coordinate. During wakefulness, patterns of communication can act like a unique fingerprint for each person. Under anesthesia, individual brains became less distinct from one another and less distinguishable from other primates. Luppi suggests that consciousness emerges from coordination among different hubs, including connections between regions that aren't directly linked. Under anesthesia, such indirect communication becomes rare and activity appears less directed. This fits a network account of consciousness, but doesn't locate it or explain subjective experience. Luppi also suggests that comparing anesthesia with psychedelics could be useful: anesthetics dampen communication between regions, while psychedelics such as LSD and psilocybin appear to open new lines of communication. The contrast offers another research avenue, not a settled explanation. As Boris Heifets says, understanding of consciousness remains rudimentary; where it resides and how conscious experience works are still open questions.",
+  "sentences": [
+    "General anesthesia can temporarily remove awareness, making surgery possible, but the way it does so remains poorly understood.",
+    "Its introduction in 1846 transformed operations that had often been performed on fully awake patients.",
+    "Today, over 350 million surgeries are performed under general anesthesia each year.",
+    "The drugs vary widely in chemical structure, yet they appear to disrupt communication among nerve cells; MRI scans show a global reduction in brain activity.",
+    "That observation doesn't settle whether unconsciousness requires the whole brain to shut down or begins in particular regions.",
+    "Nick Franks points to the thalamus, a central hub that seems to power down first and helps initiate and maintain sleep.",
+    "Stimulating a specific part of the thalamus can wake an anesthetized animal, and thalamic stimulation has also reportedly awakened some people in a coma.",
+    "Still, more studies are needed to establish whether anesthesia hijacks the brain's sleep circuitry.",
+    "Anesthesia may reveal that consciousness isn't simply on or off.",
+    "An estimated one in 15,000 patients remembers aspects of surgery after waking.",
+    "Jaideep Pandit proposes that some experience an intermediate “third state.”",
+    "In his experiment, a tourniquet kept an anesthetic muscle relaxant from paralyzing patients' forearms.",
+    "One third could squeeze an experimenter's fingers when asked, despite showing no signs of being awake or in pain.",
+    "This suggests a possible level between ordinary wakefulness and unconsciousness, rather than proving a complete account of it.",
+    "Andrea Luppi used functional MRI to examine how brain regions coordinate.",
+    "During wakefulness, patterns of communication can act like a unique fingerprint for each person.",
+    "Under anesthesia, individual brains became less distinct from one another and less distinguishable from other primates.",
+    "Luppi suggests that consciousness emerges from coordination among different hubs, including connections between regions that aren't directly linked.",
+    "Under anesthesia, such indirect communication becomes rare and activity appears less directed.",
+    "This fits a network account of consciousness, but doesn't locate it or explain subjective experience.",
+    "Luppi also suggests that comparing anesthesia with psychedelics could be useful: anesthetics dampen communication between regions, while psychedelics such as LSD and psilocybin appear to open new lines of communication.",
+    "The contrast offers another research avenue, not a settled explanation.",
+    "As Boris Heifets says, understanding of consciousness remains rudimentary; where it resides and how conscious experience works are still open questions."
+  ],
+  "questions": [
+    {
+      "question": "How many surgeries use general anesthesia each year?",
+      "options": [
+        "Over 350 million",
+        "About 15,000",
+        "About one third",
+        "About 15 million"
+      ],
+      "answer": "Over 350 million"
+    },
+    {
+      "question": "What did experiments in which part of the thalamus was stimulated show, and what remains uncertain?",
+      "options": [
+        "It awakened anesthetized animals, but whether this explains anesthesia is unknown.",
+        "It stopped all brain activity, proving that the whole brain must shut down.",
+        "It awakened every surgical patient, showing that anesthesia never removes awareness.",
+        "It increased communication between brain regions, confirming that the thalamus causes anesthesia."
+      ],
+      "answer": "It awakened anesthetized animals, but whether this explains anesthesia is unknown."
+    },
+    {
+      "question": "What do the less distinctive communication patterns seen under anesthesia support, and what do they still fail to explain?",
+      "options": [
+        "A network account of consciousness, but not where consciousness resides or how subjective experience works.",
+        "The idea that consciousness is located in the thalamus and that subjective experience is fully understood.",
+        "The claim that anesthesia affects only one brain region and leaves communication unchanged.",
+        "The conclusion that individual brain patterns become more distinctive and explain consciousness completely."
+      ],
+      "answer": "A network account of consciousness, but not where consciousness resides or how subjective experience works."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260921-what-general-anaesthetic-reveals-about-our-brains"
+}

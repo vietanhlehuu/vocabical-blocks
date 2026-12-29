@@ -1,0 +1,43 @@
+{
+  "title": "The simple fitness test that predicts your risk of death",
+  "introduction": null,
+  "language": "en",
+  "main_content": "The heart rate recovery (HRR) test measures how quickly your pulse drops in the first minute after you stop exercising. To try it at home, exercise until your heart rate hits 70 to 85% of your maximum (usually around 220 minus your age). Measure your pulse right when you stop, rest for one minute, then measure again and subtract. A drop of at least 18 beats per minute is a good result; fewer than 12 beats could put you at risk of health problems down the line. The test matters because a poor HRR can be an early warning sign about the whole body, not just the heart. In 1999, scientists from the Cleveland Clinic in Ohio tested the HRRs of 2,400 adults, then followed them for six years. People with low heart rate recovery were around four times more likely to die during the study period. Other teams around the world have since found similar results, and in young and middle-aged adults, HRR is even more closely linked to risk of death than high blood pressure. Scientists think the link runs through the vagus nerve, a major nerve between the brain and the body that works like a brake on the heart. Nieca Golderberg, a cardiologist at New York University Grossman School of Medicine, recommends a full cardiac risk assessment if you're worried. The good news: exercise programs can improve your HRR and bring your risk of death back to a normal level.",
+  "sentences": [
+    "The heart rate recovery (HRR) test measures how quickly your pulse drops in the first minute after you stop exercising.",
+    "To try it at home, exercise until your heart rate hits 70 to 85% of your maximum (usually around 220 minus your age).",
+    "Measure your pulse right when you stop, rest for one minute, then measure again and subtract.",
+    "A drop of at least 18 beats per minute is a good result; fewer than 12 beats could put you at risk of health problems down the line.",
+    "The test matters because a poor HRR can be an early warning sign about the whole body, not just the heart.",
+    "In 1999, scientists from the Cleveland Clinic in Ohio tested the HRRs of 2,400 adults, then followed them for six years.",
+    "People with low heart rate recovery were around four times more likely to die during the study period.",
+    "Other teams around the world have since found similar results, and in young and middle-aged adults, HRR is even more closely linked to risk of death than high blood pressure.",
+    "Scientists think the link runs through the vagus nerve, a major nerve between the brain and the body that works like a brake on the heart.",
+    "Nieca Golderberg, a cardiologist at New York University Grossman School of Medicine, recommends a full cardiac risk assessment if you're worried.",
+    "The good news: exercise programs can improve your HRR and bring your risk of death back to a normal level."
+  ],
+  "questions": [
+    {
+      "question": "What does the heart rate recovery (HRR) test look at?",
+      "options": [
+        "How fast your heart slows down after exercise",
+        "How high your blood pressure is at rest",
+        "How long you can exercise without stopping",
+        "How much sleep you get each night"
+      ],
+      "answer": "How fast your heart slows down after exercise"
+    },
+    {
+      "question": "Why is the HRR test considered important?",
+      "options": [
+        "It directly measures how strong your heart muscles are at rest",
+        "It proves whether or not you already have high blood pressure",
+        "A poor result can be an early warning sign about the whole body, not just the heart",
+        "It shows exactly how many years of life you have left"
+      ],
+      "answer": "A poor result can be an early warning sign about the whole body, not just the heart"
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20261020-the-heart-recovery-rate-test-that-predicts-your-heart-health"
+}

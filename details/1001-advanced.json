@@ -1,0 +1,59 @@
+{
+  "title": "The immortal jellyfish can beat ageing. It could inspire treatments for diseases of old age",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Turritopsis dohrnii, a tiny translucent jellyfish found in oceans from the Mediterranean to the Caribbean and Japan, has earned the nickname \"the immortal jellyfish\" for good reason. Under duress — Maria Miglietta, a marine biologist at Texas A&M University at Galveston, has cut, boiled, and starved them — it abandons its tentacled medusa form, sinks to the bottom, and transforms into a ball of cells. Within one to three days, a polyp, an early life stage, buds off and grows into a colony that can eventually sprout hundreds of new medusae, each in principle capable of the same reset. The feat was first reported in 1992, when an Italian scientist forgot to feed his lab jellyfish over a weekend and found new polyps instead of corpses. Stefano Piraino of Italy's University of Salento later showed that adult tissues in the medusa undergo \"transdifferentiation,\" reverting to a stem-cell-type state before specializing again. No other animal comes close, though scientists can't rule out that the jellyfish eventually dies naturally. The medical hope is real but early. Michael Koldobskiy, a pediatric oncologist and physician-scientist at Johns Hopkins, calls regenerative biology — reversing aging-related degeneration — the \"holy grail\" of this kind of work. Researchers dream of finding the molecular switch that controls the process; if humans have something similar, triggering it might speed healing after strokes or heart attacks, or perhaps even reverse the damage in age-driven vision loss and the neurodegeneration of Alzheimer's disease. At the organ and tissue level, Koldobskiy says, it's very much a possibility. Clues are emerging. A 2022 study by Victor Quesada of the University of Oviedo and Maria Pascual-Torner of Spain's Institute of Marine Sciences found that, compared with a related species not known to rejuvenate, the immortal jellyfish carries more copies of genes that repair DNA damage and maintain telomeres. Miglietta's 2019 and 2021 work found heightened activity in mystery genes, plus DNA-repair and telomere genes, during the cyst stage, and a preliminary study hints at overlap with genes linked to human longevity. Yet nature's answer to death is itself fragile. Some of Miglietta's lab animals seem incapable of rejuvenating, and those that do may hit a limit on the number of resets. In the wild, fluctuating plankton, predators, and smothering algae probably kill plenty of them. As Pascual-Torner puts it, the jellyfish reminds us that life and death are inseparable parts of the same reality.",
+  "sentences": [
+    "Turritopsis dohrnii, a tiny translucent jellyfish found in oceans from the Mediterranean to the Caribbean and Japan, has earned the nickname \"the immortal jellyfish\" for good reason.",
+    "Under duress — Maria Miglietta, a marine biologist at Texas A&M University at Galveston, has cut, boiled, and starved them — it abandons its tentacled medusa form, sinks to the bottom, and transforms into a ball of cells.",
+    "Within one to three days, a polyp, an early life stage, buds off and grows into a colony that can eventually sprout hundreds of new medusae, each in principle capable of the same reset.",
+    "The feat was first reported in 1992, when an Italian scientist forgot to feed his lab jellyfish over a weekend and found new polyps instead of corpses.",
+    "Stefano Piraino of Italy's University of Salento later showed that adult tissues in the medusa undergo \"transdifferentiation,\" reverting to a stem-cell-type state before specializing again.",
+    "No other animal comes close, though scientists can't rule out that the jellyfish eventually dies naturally.",
+    "The medical hope is real but early.",
+    "Michael Koldobskiy, a pediatric oncologist and physician-scientist at Johns Hopkins, calls regenerative biology — reversing aging-related degeneration — the \"holy grail\" of this kind of work.",
+    "Researchers dream of finding the molecular switch that controls the process; if humans have something similar, triggering it might speed healing after strokes or heart attacks, or perhaps even reverse the damage in age-driven vision loss and the neurodegeneration of Alzheimer's disease.",
+    "At the organ and tissue level, Koldobskiy says, it's very much a possibility.",
+    "Clues are emerging.",
+    "A 2022 study by Victor Quesada of the University of Oviedo and Maria Pascual-Torner of Spain's Institute of Marine Sciences found that, compared with a related species not known to rejuvenate, the immortal jellyfish carries more copies of genes that repair DNA damage and maintain telomeres.",
+    "Miglietta's 2019 and 2021 work found heightened activity in mystery genes, plus DNA-repair and telomere genes, during the cyst stage, and a preliminary study hints at overlap with genes linked to human longevity.",
+    "Yet nature's answer to death is itself fragile.",
+    "Some of Miglietta's lab animals seem incapable of rejuvenating, and those that do may hit a limit on the number of resets.",
+    "In the wild, fluctuating plankton, predators, and smothering algae probably kill plenty of them.",
+    "As Pascual-Torner puts it, the jellyfish reminds us that life and death are inseparable parts of the same reality."
+  ],
+  "questions": [
+    {
+      "question": "What does the immortal jellyfish do when it is in danger?",
+      "options": [
+        "It grows longer tentacles to scare other animals.",
+        "It sinks to the bottom and its body turns into a ball of cells.",
+        "It swims deeper into the ocean and hides.",
+        "It turns completely clear like glass."
+      ],
+      "answer": "It sinks to the bottom and its body turns into a ball of cells."
+    },
+    {
+      "question": "According to the 2022 study, what did scientists find about the genes of the immortal jellyfish?",
+      "options": [
+        "Its genes let it live for hundreds of years without aging.",
+        "Its genes stop it from ever changing into a polyp.",
+        "It has extra copies of genes that repair DNA damage and protect the ends of DNA strands.",
+        "Its genes make it stronger in boiling water."
+      ],
+      "answer": "It has extra copies of genes that repair DNA damage and protect the ends of DNA strands."
+    },
+    {
+      "question": "Why do scientists think that studying this jellyfish might one day help human medicine?",
+      "options": [
+        "The jellyfish proves that its genes can already cure Alzheimer's disease and other age-driven human diseases today.",
+        "Scientists can copy the jellyfish's exact genes into human patients and heal them with the same reset the animal uses.",
+        "Every animal can rejuvenate the way the jellyfish does, so studying it simply confirms an ability that is common.",
+        "The jellyfish's genes may reveal a repair process that could one day help heal damage at the organ and tissue level in humans."
+      ],
+      "answer": "The jellyfish's genes may reveal a repair process that could one day help heal damage at the organ and tissue level in humans."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261016-the-rejuvenating-secrets-of-the-immortal-jellyfish"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "'Confusion in the immune system': How allergies can develop later in life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "New allergies can appear at any age, not only in childhood. Researchers have linked several possible triggers to changes in the immune system, but some explanations remain uncertain. A 2026 study found that Covid-19 was associated with a significantly higher risk of hay fever and asthma; vaccination was linked to lower risk. Other viruses may have similar effects, at least in children. Antibiotics have also been linked to later allergies, possibly because they disrupt the gut microbiome (the community of bacteria in the digestive tract). Scientists do not yet fully understand its role. Hormonal changes may also affect allergies. About a third of women with existing environmental allergies say symptoms worsen after conception. Pregnancy rhinitis can cause sneezing, congestion, and a runny nose in people without previous allergies, but it probably is not a true allergy and usually ends after delivery. New allergies may also develop after menopause. A bite from a lone star tick can trigger alpha-gal syndrome, a reaction to red meat. After tick exposure, the immune system may treat alpha-gal as a threat. More than 90,000 people in the US were diagnosed from 2017 to 2022. Some approaches might reduce risk, including supporting gut health during antibiotics and controlling inflammation during viral illness, but more research is needed. Drugs such as Xolair and experimental immune-training treatments offer possibilities; no sure way to reverse a new allergy exists now.",
+  "sentences": [
+    "New allergies can appear at any age, not only in childhood.",
+    "Researchers have linked several possible triggers to changes in the immune system, but some explanations remain uncertain.",
+    "A 2026 study found that Covid-19 was associated with a significantly higher risk of hay fever and asthma; vaccination was linked to lower risk.",
+    "Other viruses may have similar effects, at least in children.",
+    "Antibiotics have also been linked to later allergies, possibly because they disrupt the gut microbiome (the community of bacteria in the digestive tract).",
+    "Scientists do not yet fully understand its role.",
+    "Hormonal changes may also affect allergies.",
+    "About a third of women with existing environmental allergies say symptoms worsen after conception.",
+    "Pregnancy rhinitis can cause sneezing, congestion, and a runny nose in people without previous allergies, but it probably is not a true allergy and usually ends after delivery.",
+    "New allergies may also develop after menopause.",
+    "A bite from a lone star tick can trigger alpha-gal syndrome, a reaction to red meat.",
+    "After tick exposure, the immune system may treat alpha-gal as a threat.",
+    "More than 90,000 people in the US were diagnosed from 2017 to 2022.",
+    "Some approaches might reduce risk, including supporting gut health during antibiotics and controlling inflammation during viral illness, but more research is needed.",
+    "Drugs such as Xolair and experimental immune-training treatments offer possibilities; no sure way to reverse a new allergy exists now."
+  ],
+  "questions": [
+    {
+      "question": "What can a bite from a lone star tick lead to?",
+      "options": [
+        "A red meat allergy",
+        "A food allergy to fish",
+        "A permanent stomach infection",
+        "A temporary allergy to medicine"
+      ],
+      "answer": "A red meat allergy"
+    },
+    {
+      "question": "According to the summary, why might antibiotics be linked to later allergies?",
+      "options": [
+        "They may disrupt the gut microbiome.",
+        "They permanently remove helpful gut bacteria.",
+        "They increase alpha-gal in the blood.",
+        "They stop hormonal changes during pregnancy."
+      ],
+      "answer": "They may disrupt the gut microbiome."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20260917-confusion-in-the-immune-system-how-allergies-can-develop-later-in-life"
+}

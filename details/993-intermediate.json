@@ -1,0 +1,44 @@
+{
+  "title": "Why a global outbreak of pneumonic plague is unlikely",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A 28-year-old lab worker named Darya Shipilova died in Siberia after possibly being exposed to the plague. She worked at the Anti-Plague Institute in Russia's Irkutsk region. Unconfirmed reports say she fell ill either after breaking a test tube containing plague bacteria, or after a field trip to the Buryatia region near Mongolia, where plague lives naturally in wild animals. No cause of death has been officially confirmed yet, and lab testing is reportedly underway. Russian media reported that nearly 200 people were placed in isolation. Even so, experts say a global outbreak (a disease spreading across the world) is unlikely. Plague comes from the bacterium Yersinia pestis and has three forms. Only the pneumonic form spreads easily from person to person, through droplets when someone coughs or sneezes, and it's usually fatal unless treated early. But today, simple, widely available antibiotics can beat it. In a 2025 trial in Madagascar, two antibiotics were 91% and 92% effective against bubonic plague. Pneumonic plague also differs from the Covid-19 virus: it can only spread after symptoms start, usually within 24 hours, and the symptoms are severe and obvious, so cases can be found, isolated, and treated fast. The World Health Organization called the risk \"moderate to low\" for Irkutsk and \"very low\" for Europe.",
+  "sentences": [
+    "A 28-year-old lab worker named Darya Shipilova died in Siberia after possibly being exposed to the plague.",
+    "She worked at the Anti-Plague Institute in Russia's Irkutsk region.",
+    "Unconfirmed reports say she fell ill either after breaking a test tube containing plague bacteria, or after a field trip to the Buryatia region near Mongolia, where plague lives naturally in wild animals.",
+    "No cause of death has been officially confirmed yet, and lab testing is reportedly underway.",
+    "Russian media reported that nearly 200 people were placed in isolation.",
+    "Even so, experts say a global outbreak (a disease spreading across the world) is unlikely.",
+    "Plague comes from the bacterium Yersinia pestis and has three forms.",
+    "Only the pneumonic form spreads easily from person to person, through droplets when someone coughs or sneezes, and it's usually fatal unless treated early.",
+    "But today, simple, widely available antibiotics can beat it.",
+    "In a 2025 trial in Madagascar, two antibiotics were 91% and 92% effective against bubonic plague.",
+    "Pneumonic plague also differs from the Covid-19 virus: it can only spread after symptoms start, usually within 24 hours, and the symptoms are severe and obvious, so cases can be found, isolated, and treated fast.",
+    "The World Health Organization called the risk \"moderate to low\" for Irkutsk and \"very low\" for Europe."
+  ],
+  "questions": [
+    {
+      "question": "According to the article, what can cure plague today?",
+      "options": [
+        "A special anti-plague vaccine",
+        "Rest and fresh air",
+        "Simple antibiotics (medicines)",
+        "Cough syrup"
+      ],
+      "answer": "Simple antibiotics (medicines)"
+    },
+    {
+      "question": "Why do experts say a global outbreak of pneumonic plague is unlikely?",
+      "options": [
+        "It spreads silently for weeks before any sign appears.",
+        "It spreads only after severe, obvious symptoms show up, so cases can be isolated and treated fast.",
+        "A worldwide vaccine already protects most people from it.",
+        "It can only be caught from wild animals, never from people."
+      ],
+      "answer": "It spreads only after severe, obvious symptoms show up, so cases can be isolated and treated fast."
+    }
+  ],
+  "level": "intermediate",
+  "source_url": "https://www.bbc.com/future/article/20261007-could-we-have-a-global-outbreak-of-pneumonic-plague-today"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "The simple fitness test that predicts your risk of death",
+  "introduction": null,
+  "language": "en",
+  "main_content": "A simple test looks at how fast your heart slows down after exercise. It is called heart rate recovery, or HRR. First, you exercise hard for a short time. Then you stop. You count your pulse (heartbeat) right away, and again one minute later. The difference between the two numbers is your HRR. Your heart should drop by at least 18 beats in that first minute. If it drops by fewer than 12, you may have a health risk. In 1999, scientists tested 2,400 adults. They watched them for six years. People with a slow recovery were about four times more likely to die. The good news: regular exercise can improve your HRR.",
+  "sentences": [
+    "A simple test looks at how fast your heart slows down after exercise.",
+    "It is called heart rate recovery, or HRR.",
+    "First, you exercise hard for a short time.",
+    "Then you stop.",
+    "You count your pulse (heartbeat) right away, and again one minute later.",
+    "The difference between the two numbers is your HRR.",
+    "Your heart should drop by at least 18 beats in that first minute.",
+    "If it drops by fewer than 12, you may have a health risk.",
+    "In 1999, scientists tested 2,400 adults.",
+    "They watched them for six years.",
+    "People with a slow recovery were about four times more likely to die.",
+    "The good news: regular exercise can improve your HRR."
+  ],
+  "questions": [
+    {
+      "question": "What does the heart rate recovery (HRR) test look at?",
+      "options": [
+        "How fast your heart slows down after exercise",
+        "How high your blood pressure is at rest",
+        "How long you can exercise without stopping",
+        "How much sleep you get each night"
+      ],
+      "answer": "How fast your heart slows down after exercise"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20261020-the-heart-recovery-rate-test-that-predicts-your-heart-health"
+}

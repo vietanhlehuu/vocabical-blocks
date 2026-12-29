@@ -1,0 +1,36 @@
+{
+  "title": "The genetic technique that finds (almost) every infection",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Doctors have a new test called metagenomic testing. It can find almost any infection, even one nobody has seen before. In late December 2019, scientists in China used it on sick patients. They found a new virus. It became Covid-19. The test looks at all the genetic material in a sample. It does not need to know the germ first. The old way took several days to a week. New machines can read DNA in one to two hours. One woman needed a new liver. The test found the real cause: a virus called hepatitis E. She took medicine and got better. Normal tests can miss germs. In one study, this test found them 30% of the time.",
+  "sentences": [
+    "Doctors have a new test called metagenomic testing.",
+    "It can find almost any infection, even one nobody has seen before.",
+    "In late December 2019, scientists in China used it on sick patients.",
+    "They found a new virus.",
+    "It became Covid-19.",
+    "The test looks at all the genetic material in a sample.",
+    "It does not need to know the germ first.",
+    "The old way took several days to a week.",
+    "New machines can read DNA in one to two hours.",
+    "One woman needed a new liver.",
+    "The test found the real cause: a virus called hepatitis E.",
+    "She took medicine and got better.",
+    "Normal tests can miss germs.",
+    "In one study, this test found them 30% of the time."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists in China find in late December 2019 using the new test?",
+      "options": [
+        "A vaccine against the new virus",
+        "A new virus that later became known as Covid-19",
+        "A bacteria spread through seafood",
+        "A medicine that protects the liver"
+      ],
+      "answer": "A new virus that later became known as Covid-19"
+    }
+  ],
+  "level": "easy",
+  "source_url": "https://www.bbc.com/future/article/20261013-how-metagenomics-can-identify-almost-every-infection"
+}

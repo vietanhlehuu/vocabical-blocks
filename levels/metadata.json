@@ -1,74 +1,74 @@
 {
   "schema_version": 2,
   "source": "bbc-english-learners",
-  "dataset_version": "c237cb415f8e6abf7fecafd98dcac5832bc34c8ef2e79a607bbbb9fca1b92dc0",
-  "article_count": 973,
-  "detail_count": 2919,
+  "dataset_version": "f164da6761435400d14f6d0d89ab165088dbdf1f6e8dec3b725131d3c6ff24e7",
+  "article_count": 1000,
+  "detail_count": 3000,
   "levels": {
-    "easy": 973,
-    "intermediate": 973,
-    "advanced": 973
+    "easy": 1000,
+    "intermediate": 1000,
+    "advanced": 1000
   },
   "languages": {
     "vi": {
       "file": "vi.json",
-      "articles": 2919,
-      "bytes": 12231661,
-      "sha256": "d767bcd4e5eaf5bf3ae972b2863b37afa23f70a09ffe12003eb9f64dd74bfbce"
+      "articles": 3000,
+      "bytes": 12628248,
+      "sha256": "7e6a46fd64198cf5a51ca72eb86afe02ed8da9a93ecdf6c16aa959201615c222"
     },
     "zh": {
       "file": "zh.json",
-      "articles": 2919,
-      "bytes": 8411628,
-      "sha256": "911c53b58f3d8bd2c11f135994cf9bf151ad5a9359729e6d4a8c58ada85c0dc1"
+      "articles": 3000,
+      "bytes": 8679231,
+      "sha256": "893cd93c1603f21d4255350c4d77c922ea1d9bb08db7e7d10eb668aa2d09be9a"
     },
     "es": {
       "file": "es.json",
-      "articles": 2919,
-      "bytes": 10286185,
-      "sha256": "a6fb8b4840c468acc11d688db245363e3f34cbdaf79c135222165ebdf453470e"
+      "articles": 3000,
+      "bytes": 10622441,
+      "sha256": "70d9b6d93147301f3f7f6012a2368d3f022462a263f3a422fc97f9c37104b668"
     },
     "ja": {
       "file": "ja.json",
-      "articles": 2917,
-      "bytes": 11892241,
-      "sha256": "1c12ea3782221b7cc803f9922d4aa832cddb003ecf471a7b2535614a9da8f7e0"
+      "articles": 2998,
+      "bytes": 12273998,
+      "sha256": "d715a4de7b95cf06f44c72cc5011b8066af7947084cca63d732a4f8e2ab531f4"
     },
     "ko": {
       "file": "ko.json",
-      "articles": 2917,
-      "bytes": 11260744,
-      "sha256": "30e646145a2753ed7e6eec2763c6a4f3e93c57efa34b0cae663cdf01009af850"
+      "articles": 2998,
+      "bytes": 11615387,
+      "sha256": "2bde364516bfee23a7554a8fcee7fe85f2a238eb5dabe85bdbd58602b6d13c24"
     },
     "th": {
       "file": "th.json",
-      "articles": 2917,
-      "bytes": 22920664,
-      "sha256": "2efafec24f4a01c963b59fdffaeb5f813e338486157ba871ec78c5831c913da6"
+      "articles": 2998,
+      "bytes": 23646910,
+      "sha256": "2183dcff50be4c7974f6b785b6867354d58b7c6e7474359b612ca624e8b6a3f0"
     },
     "pt-BR": {
       "file": "pt-BR.json",
-      "articles": 2917,
-      "bytes": 10063666,
-      "sha256": "24e56d6dcf0f4f7820cb8f86b8d8fa6ed0e389234f6af8c3cbb8720d31453379"
+      "articles": 2998,
+      "bytes": 10383556,
+      "sha256": "c96dff42502b9b1ee966b42a675a758b7a82af1d301ae5594d4034c710057400"
     },
     "ar": {
       "file": "ar.json",
-      "articles": 2917,
-      "bytes": 14222491,
-      "sha256": "28d5d8989f9e907a506e68af39ec1b4eff4a894f8cbaf15e6fd0f4d7e218e118"
+      "articles": 2998,
+      "bytes": 14671291,
+      "sha256": "52efd16527d2bf69ff369c04958199dc120201a65002ff65f4cc9728007ce65e"
     },
     "fr": {
       "file": "fr.json",
-      "articles": 2917,
-      "bytes": 11179122,
-      "sha256": "e352de143e5b71ec25361924bf4751205b4fe744184b290350209617471d15a5"
+      "articles": 2998,
+      "bytes": 11532082,
+      "sha256": "7a258edfa57749bfc4436f226f4ce76a2135f45d878dd45cebffd5d108ca129a"
     },
     "id": {
       "file": "id.json",
-      "articles": 2917,
-      "bytes": 10203826,
-      "sha256": "4bcc83b1dd9da0b30953b6e3818cc54e7b38376ffa91d5f34e2a087e77c4e92c"
+      "articles": 2998,
+      "bytes": 10525062,
+      "sha256": "31aceeed212f18c80ee8710f8df8f4e71ed34cd38057cfdfad28e16a294fcae1"
     }
   },
   "omitted_translations": [

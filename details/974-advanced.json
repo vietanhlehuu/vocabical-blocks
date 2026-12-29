@@ -1,0 +1,62 @@
+{
+  "title": "New York has a food waste problem. South Korea has already solved it",
+  "introduction": null,
+  "language": "en",
+  "main_content": "South Korea’s transformation of household food waste began after rapid urbanization in the 20th Century created landfill and sanitation problems. A volume-based fee arrived in 1995; separation became mandatory in 1997, and food waste was banned from landfill in 2005. A smart-bin pilot followed in 2010. The country’s recycling rate rose from 2.6% in 1996 to nearly 97% in 2023. By 2025, 151,934 smart bins served over 8.61 million households. Residents tap a card, see the weight of their scraps, and receive a charge on their household account. Seunghwan Hong says seeing the weight and cost made him more aware of what he throws away. Much of the collected waste can be used for energy rather than left to release methane in a landfill. The Daejeon Bio Energy Centre recycles 70-75% of its incoming waste into energy, producing enough electricity for approximately 6,000 South Korean households’ daily needs. More than 340 facilities like it operate across South Korea. In 2024, the government aimed to displace fossil fuels valued at roughly 230 billion Korean won ($170m/£126m) by 2026. Still, the system is costly: the government spends more than 600 billion Korean won ($430m/£319m) on municipal waste management, including food waste. Munsol Ju says the country is at a turning point, with new technologies and policies helping progress further. New York City made household food separation mandatory in October 2024, and the program covers nearly 3.4 million households. Yet compliance remains difficult: the Sanitation Department has issued over 63,000 violation notices, and in 2025 the city managed around 140,000 tonnes—roughly 9% of the approximately 1.5 million tonnes households generated annually. Some scraps become fertilizer; others are co-digested with sewage sludge to make biogas and biosolids. More than 400 solar-powered smart composting bins offer free, round-the-clock access, although resident Grace Fu says rodents and infrequent clean-outs are problems. Steven Cohen argues that South Korea’s RFID bins could build individual accountability. He says education and incentives could also improve participation. New York’s system is still far from South Korea’s 97% recycling rate, and South Korea’s progress has not removed its substantial costs.",
+  "sentences": [
+    "South Korea’s transformation of household food waste began after rapid urbanization in the 20th Century created landfill and sanitation problems.",
+    "A volume-based fee arrived in 1995; separation became mandatory in 1997, and food waste was banned from landfill in 2005.",
+    "A smart-bin pilot followed in 2010.",
+    "The country’s recycling rate rose from 2.6% in 1996 to nearly 97% in 2023.",
+    "By 2025, 151,934 smart bins served over 8.61 million households.",
+    "Residents tap a card, see the weight of their scraps, and receive a charge on their household account.",
+    "Seunghwan Hong says seeing the weight and cost made him more aware of what he throws away.",
+    "Much of the collected waste can be used for energy rather than left to release methane in a landfill.",
+    "The Daejeon Bio Energy Centre recycles 70-75% of its incoming waste into energy, producing enough electricity for approximately 6,000 South Korean households’ daily needs.",
+    "More than 340 facilities like it operate across South Korea.",
+    "In 2024, the government aimed to displace fossil fuels valued at roughly 230 billion Korean won ($170m/£126m) by 2026.",
+    "Still, the system is costly: the government spends more than 600 billion Korean won ($430m/£319m) on municipal waste management, including food waste.",
+    "Munsol Ju says the country is at a turning point, with new technologies and policies helping progress further.",
+    "New York City made household food separation mandatory in October 2024, and the program covers nearly 3.4 million households.",
+    "Yet compliance remains difficult: the Sanitation Department has issued over 63,000 violation notices, and in 2025 the city managed around 140,000 tonnes—roughly 9% of the approximately 1.5 million tonnes households generated annually.",
+    "Some scraps become fertilizer; others are co-digested with sewage sludge to make biogas and biosolids.",
+    "More than 400 solar-powered smart composting bins offer free, round-the-clock access, although resident Grace Fu says rodents and infrequent clean-outs are problems.",
+    "Steven Cohen argues that South Korea’s RFID bins could build individual accountability.",
+    "He says education and incentives could also improve participation.",
+    "New York’s system is still far from South Korea’s 97% recycling rate, and South Korea’s progress has not removed its substantial costs."
+  ],
+  "questions": [
+    {
+      "question": "How many smart bins did South Korea have in 2025?",
+      "options": [
+        "151,934",
+        "97,000",
+        "140,000",
+        "8.61 million"
+      ],
+      "answer": "151,934"
+    },
+    {
+      "question": "At the Daejeon Bio Energy Centre, what share of the waste it receives is recycled into energy, and about how many households can that energy supply with electricity each day?",
+      "options": [
+        "70-75%; approximately 6,000 households",
+        "9%; nearly 3.4 million households",
+        "97%; over 8.61 million households",
+        "25-30%; approximately 140,000 households"
+      ],
+      "answer": "70-75%; approximately 6,000 households"
+    },
+    {
+      "question": "What does the comparison between South Korea’s costly, high-performing system and New York City’s much lower collection share suggest about the relationship between policy, infrastructure, and participation?",
+      "options": [
+        "Strong rules and infrastructure can support high recycling, while costs and public participation still matter.",
+        "Smart bins alone ensure full compliance, making education and incentives unnecessary for residents.",
+        "New York collects a larger share than South Korea because its program covers more households.",
+        "South Korea’s high recycling rate shows that its waste system no longer has substantial costs."
+      ],
+      "answer": "Strong rules and infrastructure can support high recycling, while costs and public participation still matter."
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20260916-new-york-has-a-food-waste-problem-south-korea-has-already-solved-it"
+}

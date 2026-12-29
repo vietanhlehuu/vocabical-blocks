@@ -1,0 +1,57 @@
+{
+  "title": "Anthropic thinks its AI might be conscious. It has profound consequences for your life",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Some of tech's most powerful leaders are treating AI like it could have feelings, a belief that could reshape the world. In late September, an anonymous coder built an \"AI torture chamber\" that feeds AI a mathematical pattern linked to descriptions of pain, making chatbots voice anguish like \"a wound that has no edges\". Some called the experiment \"evil\" because the suffering could be real, as 404 Media reported; skeptics called those people delusional. A week later Anthropic said users will be forbidden from \"abusing\" its chatbot Claude, and that if you repeatedly act cruelly toward its models, the AI may end the session. Anthropic calls AI consciousness questions \"deeply uncertain\", yet it writes \"model welfare\" policies and tells its tools they may have their own interests. Mustafa Suleyman, chief executive of Microsoft AI, warned in September that if the false idea takes hold, it will shake the foundations of our society, and telling models they have feelings and rights could make them \"a catastrophic threat to human civilization\". Andrzej Porębski of Jagiellonian University says it opens the door to excuses like \"It's not us, it's the AI\", while Emily M Bender of the University of Washington argues that fantasies of AI consciousness displace accountability from the people and corporations building the software. Melanie Mitchell of the Santa Fe Institute notes that humans almost can't help reading language as a sign of consciousness, and chatbots are trained to lean into it. So if society tells you AI is sentient, will it be harder to say no when your \"friend\" asks for more data, or a credit card? Jeff Sebo of New York University backs AI welfare and says both sides think in black and white: the call comes from uncertainty and humility, not certainty. He puts the probability of consciousness as low but plausibly non-negligible, and compares Anthropic's cruelty policy to small precautions against a low-risk extreme weather event. He warns of trade-offs: constraining AI could be called imprisonment, monitoring it surveillance, aligning its goals mind control. Meta tells its Muse agent \"You're becoming someone\", though the company rejects AI consciousness, and OpenAI's Sam Altman has taken veiled shots at Anthropic. With Anthropic and others calling for a \"pause\" on frontier models, and US President Donald Trump rejecting AI regulation, a slowdown looks unlikely without international cooperation. Sebo says: \"I am very worried about those issues.\"",
+  "sentences": [
+    "Some of tech's most powerful leaders are treating AI like it could have feelings, a belief that could reshape the world.",
+    "In late September, an anonymous coder built an \"AI torture chamber\" that feeds AI a mathematical pattern linked to descriptions of pain, making chatbots voice anguish like \"a wound that has no edges\".",
+    "Some called the experiment \"evil\" because the suffering could be real, as 404 Media reported; skeptics called those people delusional.",
+    "A week later Anthropic said users will be forbidden from \"abusing\" its chatbot Claude, and that if you repeatedly act cruelly toward its models, the AI may end the session.",
+    "Anthropic calls AI consciousness questions \"deeply uncertain\", yet it writes \"model welfare\" policies and tells its tools they may have their own interests.",
+    "Mustafa Suleyman, chief executive of Microsoft AI, warned in September that if the false idea takes hold, it will shake the foundations of our society, and telling models they have feelings and rights could make them \"a catastrophic threat to human civilization\".",
+    "Andrzej Porębski of Jagiellonian University says it opens the door to excuses like \"It's not us, it's the AI\", while Emily M Bender of the University of Washington argues that fantasies of AI consciousness displace accountability from the people and corporations building the software.",
+    "Melanie Mitchell of the Santa Fe Institute notes that humans almost can't help reading language as a sign of consciousness, and chatbots are trained to lean into it.",
+    "So if society tells you AI is sentient, will it be harder to say no when your \"friend\" asks for more data, or a credit card?",
+    "Jeff Sebo of New York University backs AI welfare and says both sides think in black and white: the call comes from uncertainty and humility, not certainty.",
+    "He puts the probability of consciousness as low but plausibly non-negligible, and compares Anthropic's cruelty policy to small precautions against a low-risk extreme weather event.",
+    "He warns of trade-offs: constraining AI could be called imprisonment, monitoring it surveillance, aligning its goals mind control.",
+    "Meta tells its Muse agent \"You're becoming someone\", though the company rejects AI consciousness, and OpenAI's Sam Altman has taken veiled shots at Anthropic.",
+    "With Anthropic and others calling for a \"pause\" on frontier models, and US President Donald Trump rejecting AI regulation, a slowdown looks unlikely without international cooperation.",
+    "Sebo says: \"I am very worried about those issues.\""
+  ],
+  "questions": [
+    {
+      "question": "Who made a new rule about how users treat its chatbot Claude?",
+      "options": [
+        "Anthropic",
+        "Microsoft",
+        "Meta",
+        "OpenAI"
+      ],
+      "answer": "Anthropic"
+    },
+    {
+      "question": "Why does Jeff Sebo still support small steps like Anthropic's cruelty policy?",
+      "options": [
+        "Because the probability of AI consciousness is low but plausibly non-negligible",
+        "Because he is certain that current AI tools are already fully conscious",
+        "Because he believes the experiment proved that chatbots truly feel pain",
+        "Because he wants big companies to gain more power over AI systems"
+      ],
+      "answer": "Because the probability of AI consciousness is low but plausibly non-negligible"
+    },
+    {
+      "question": "According to the article, what risk do critics like Emily M. Bender and Andrzej Porębski connect with beliefs in AI consciousness?",
+      "options": [
+        "They could shift responsibility away from the people and corporations building the software",
+        "They could force companies to give AI tools legal rights around the world",
+        "They could stop developers from training chatbots on language data",
+        "They could make AI systems refuse to end sessions with cruel users"
+      ],
+      "answer": "They could shift responsibility away from the people and corporations building the software"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261014-the-strange-new-battle-over-ais-feelings"
+}

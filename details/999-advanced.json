@@ -1,0 +1,60 @@
+{
+  "title": "The simple fitness test that predicts your risk of death",
+  "introduction": null,
+  "language": "en",
+  "main_content": "If your heart hammers up the stairs, the interesting part may be what happens after you stop. The heart rate recovery (HRR) test compares your peak pulse during exercise with your pulse about a minute later, and it's a surprisingly strong signal about your underlying health. Nieca Golderberg, a cardiologist at New York University Grossman School of Medicine, calls HRR a good indicator of cardiovascular health, able to predict high blood pressure and cardiac events. But the story goes further: a poor result can act as an early warning sign for hidden problems across the body, including your overall risk of death. The evidence starts in 1999, when scientists from the Cleveland Clinic in Ohio measured the HRRs of 2,400 adults and followed them for six years. Those with low heart rate recovery were around four times more likely to die during the study period. Teams around the world have since found similar results. HRR predicts death from any cause whether or not anything seems wrong with your heart, and in young and middle-aged adults it is even more closely linked to mortality risk than high blood pressure. Testing it at home is simple. Exercise until you hit 70 to 85% of your maximum heart rate (about 220 minus your age), take your pulse immediately after stopping, rest one minute, and subtract. You want a drop of at least 18 beats in the first minute; fewer than 12 beats could put you at risk, though results vary with age and individual factors. The mechanism is thought to involve the vagus nerve, which relays signals between the brain and organs like the heart, liver and intestines. Lindsay Bottoms, a professor of exercise and health sciences at the University of Hertfordshire, UK, describes two systems working on the heart: a brake and an accelerator. Exercise presses the accelerator, the sympathetic nervous system, in fight-or-flight mode. Fitter bodies switch faster to the parasympathetic brake, the rest-and-digest state. This higher vagal tone is linked to better mental health, cognitive functioning, immune health and lower inflammation. One big caveat: talk to your doctor before a new exercise regimen, and the test isn't suitable for people with pre-existing heart conditions without medical supervision. And there's room for improvement — research has found exercise programs can improve your HRR and reduce your risk of death back to a normal level.",
+  "sentences": [
+    "If your heart hammers up the stairs, the interesting part may be what happens after you stop.",
+    "The heart rate recovery (HRR) test compares your peak pulse during exercise with your pulse about a minute later, and it's a surprisingly strong signal about your underlying health.",
+    "Nieca Golderberg, a cardiologist at New York University Grossman School of Medicine, calls HRR a good indicator of cardiovascular health, able to predict high blood pressure and cardiac events.",
+    "But the story goes further: a poor result can act as an early warning sign for hidden problems across the body, including your overall risk of death.",
+    "The evidence starts in 1999, when scientists from the Cleveland Clinic in Ohio measured the HRRs of 2,400 adults and followed them for six years.",
+    "Those with low heart rate recovery were around four times more likely to die during the study period.",
+    "Teams around the world have since found similar results.",
+    "HRR predicts death from any cause whether or not anything seems wrong with your heart, and in young and middle-aged adults it is even more closely linked to mortality risk than high blood pressure.",
+    "Testing it at home is simple.",
+    "Exercise until you hit 70 to 85% of your maximum heart rate (about 220 minus your age), take your pulse immediately after stopping, rest one minute, and subtract.",
+    "You want a drop of at least 18 beats in the first minute; fewer than 12 beats could put you at risk, though results vary with age and individual factors.",
+    "The mechanism is thought to involve the vagus nerve, which relays signals between the brain and organs like the heart, liver and intestines.",
+    "Lindsay Bottoms, a professor of exercise and health sciences at the University of Hertfordshire, UK, describes two systems working on the heart: a brake and an accelerator.",
+    "Exercise presses the accelerator, the sympathetic nervous system, in fight-or-flight mode.",
+    "Fitter bodies switch faster to the parasympathetic brake, the rest-and-digest state.",
+    "This higher vagal tone is linked to better mental health, cognitive functioning, immune health and lower inflammation.",
+    "One big caveat: talk to your doctor before a new exercise regimen, and the test isn't suitable for people with pre-existing heart conditions without medical supervision.",
+    "And there's room for improvement — research has found exercise programs can improve your HRR and reduce your risk of death back to a normal level."
+  ],
+  "questions": [
+    {
+      "question": "What does the heart rate recovery (HRR) test look at?",
+      "options": [
+        "How fast your heart slows down after exercise",
+        "How high your blood pressure is at rest",
+        "How long you can exercise without stopping",
+        "How much sleep you get each night"
+      ],
+      "answer": "How fast your heart slows down after exercise"
+    },
+    {
+      "question": "Why is the HRR test considered important?",
+      "options": [
+        "It directly measures how strong your heart muscles are at rest",
+        "It proves whether or not you already have high blood pressure",
+        "A poor result can be an early warning sign about the whole body, not just the heart",
+        "It shows exactly how many years of life you have left"
+      ],
+      "answer": "A poor result can be an early warning sign about the whole body, not just the heart"
+    },
+    {
+      "question": "According to the article, which statement about the HRR test is correct?",
+      "options": [
+        "The test is safe for everyone, including people with heart conditions",
+        "Exercise programs cannot change a person's HRR result in any way",
+        "A drop of fewer than 12 beats is the ideal result for good health",
+        "A poor result can warn of hidden health problems throughout the body"
+      ],
+      "answer": "A poor result can warn of hidden health problems throughout the body"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261020-the-heart-recovery-rate-test-that-predicts-your-heart-health"
+}

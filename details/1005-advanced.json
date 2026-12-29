@@ -1,0 +1,60 @@
+{
+  "title": "The genetic technique that finds (almost) every infection",
+  "introduction": null,
+  "language": "en",
+  "main_content": "Metagenomic testing does something older diagnostics can't: instead of checking for known microbes, it reveals every organism in a sample, known or not. That is how Covid-19 was found. In late December 2019, virologists from three major Chinese cities analyzed swabs from patients hospitalized with severe pneumonia — all present at the Huanan Seafood Market in Wuhan — and drew a blank when the genetic material matched no known pathogen. The test showed the culprit resembled the coronavirus family, which includes viruses that caused earlier pneumonia outbreaks such as Middle East Respiratory Syndrome (Mers). \"It was a gamechanger compared with previous pandemics,\" says Niranjan Nagarajan of the National University of Singapore. The technique is now used more in hospitals, where it can settle life-or-death calls. Patients who reach a neurological ward confused, drowsy, and feverish may have meningitis or encephalitis, and the right treatment depends on whether a virus, bacteria, or autoimmune reaction is to blame. With limited tests and time, doctors often hedge their bets, treating both infection and autoimmunity — suppressing the immune system of a patient who might only be infected. Charles Chiu, infectious diseases expert at the University of California San Francisco, developed a metagenomics test for cerebrospinal fluid that has flagged hidden causes: a patient diagnosed with meningitis and liver failure, scheduled for a transplant, actually had hepatitis E, not commonly tested for in the US. An antiviral medication spared her the surgery. Until recently, speed was the limit. \"Doing the sequencing and the analysis can take several days to a week,\" says Nagarajan. \"The patient might die before you're able to get a result.\" Now machines can sequence DNA in as little as one to two hours, and AI helps clean up datasets full of false signals and pick out which pathogens are causing the damage. That matters for immunocompromised people: studies suggest immunosuppressed patients who develop sepsis are at a 23% higher risk of dying in the hospital. A pilot study in two London hospitals found the tests could identify pathogens that aren't routinely detected 30% of the time — in one case revealing tuberculosis rather than assumed lung cancer, saving a patient from invasive surgery. It also flagged parvovirus B19 months before UK and European agencies issued alerts. Labs in Singapore now test sewage and air samples, and an Italian sewage analysis found Covid-19 traces months before the country's first confirmed cases.",
+  "sentences": [
+    "Metagenomic testing does something older diagnostics can't: instead of checking for known microbes, it reveals every organism in a sample, known or not.",
+    "That is how Covid-19 was found.",
+    "In late December 2019, virologists from three major Chinese cities analyzed swabs from patients hospitalized with severe pneumonia — all present at the Huanan Seafood Market in Wuhan — and drew a blank when the genetic material matched no known pathogen.",
+    "The test showed the culprit resembled the coronavirus family, which includes viruses that caused earlier pneumonia outbreaks such as Middle East Respiratory Syndrome (Mers).",
+    "\"It was a gamechanger compared with previous pandemics,\" says Niranjan Nagarajan of the National University of Singapore.",
+    "The technique is now used more in hospitals, where it can settle life-or-death calls.",
+    "Patients who reach a neurological ward confused, drowsy, and feverish may have meningitis or encephalitis, and the right treatment depends on whether a virus, bacteria, or autoimmune reaction is to blame.",
+    "With limited tests and time, doctors often hedge their bets, treating both infection and autoimmunity — suppressing the immune system of a patient who might only be infected.",
+    "Charles Chiu, infectious diseases expert at the University of California San Francisco, developed a metagenomics test for cerebrospinal fluid that has flagged hidden causes: a patient diagnosed with meningitis and liver failure, scheduled for a transplant, actually had hepatitis E, not commonly tested for in the US.",
+    "An antiviral medication spared her the surgery.",
+    "Until recently, speed was the limit.",
+    "\"Doing the sequencing and the analysis can take several days to a week,\" says Nagarajan.",
+    "\"The patient might die before you're able to get a result.\"",
+    "Now machines can sequence DNA in as little as one to two hours, and AI helps clean up datasets full of false signals and pick out which pathogens are causing the damage.",
+    "That matters for immunocompromised people: studies suggest immunosuppressed patients who develop sepsis are at a 23% higher risk of dying in the hospital.",
+    "A pilot study in two London hospitals found the tests could identify pathogens that aren't routinely detected 30% of the time — in one case revealing tuberculosis rather than assumed lung cancer, saving a patient from invasive surgery.",
+    "It also flagged parvovirus B19 months before UK and European agencies issued alerts.",
+    "Labs in Singapore now test sewage and air samples, and an Italian sewage analysis found Covid-19 traces months before the country's first confirmed cases."
+  ],
+  "questions": [
+    {
+      "question": "What did scientists in China find in late December 2019 using the new test?",
+      "options": [
+        "A vaccine against the new virus",
+        "A new virus that later became known as Covid-19",
+        "A bacteria spread through seafood",
+        "A medicine that protects the liver"
+      ],
+      "answer": "A new virus that later became known as Covid-19"
+    },
+    {
+      "question": "How does metagenomic testing find infections?",
+      "options": [
+        "It looks only for germs that doctors already know about",
+        "It measures how strongly the brain's immune system reacts",
+        "It takes all the genetic material from a sample and lets computers match it against large databases",
+        "It needs several days to a week to match DNA with known viruses"
+      ],
+      "answer": "It takes all the genetic material from a sample and lets computers match it against large databases"
+    },
+    {
+      "question": "What is a risk when doctors 'hedge their bets' because they cannot yet tell whether a brain condition is caused by infection or by autoimmunity?",
+      "options": [
+        "They often give antiviral medicine to patients who only have a bacterial infection",
+        "They may suppress the immune system of a patient who might actually only have an infection",
+        "They must wait one to two hours for AI tools to clean up the data",
+        "They usually schedule a liver transplant before testing the spinal fluid"
+      ],
+      "answer": "They may suppress the immune system of a patient who might actually only have an infection"
+    }
+  ],
+  "level": "advanced",
+  "source_url": "https://www.bbc.com/future/article/20261013-how-metagenomics-can-identify-almost-every-infection"
+}
